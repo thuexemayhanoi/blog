@@ -18,7 +18,7 @@ Nhiều khách hàng đặt câu hỏi xe 50cc thuê có cần giấy phép lái
 
 ## Vậy GPLX xe 50cc hiểu thế nào cho đúng
 
-Về cơ bản, quan hệ giữa GPLX xe 50cc và mốc dung tích xi-lanh là điểm cần nắm đầu tiên. Theo cách phân loại phổ biến hiện nay, xe mô tô hai bánh dung tích xi-lanh từ 50 cm³ trở lên thuộc diện phải có giấy phép lái xe hạng A1, còn nhóm xe gắn máy nhỏ dưới ngưỡng này được xử lý theo quy định riêng về độ tuổi và đăng ký. Nói cách khác, đúng cỡ 50 cm³ thì người lái đã thuộc nhóm cần GPLX, và việc xác định xe bạn thuê thuộc nhóm nào cần dựa vào giấy tờ của xe chứ không qua cảm tính.
+Về cơ bản, quan hệ giữa GPLX xe 50cc và mốc dung tích xi-lanh là điểm cần nắm đầu tiên. Theo cách phân loại phổ biến hiện nay, xe mô tô hai bánh dung tích xi-lanh trên 50 cm³ thuộc diện phải có giấy phép lái xe hạng A1, còn nhóm xe gắn máy đến 50 cm³ được xử lý theo quy định riêng về độ tuổi và đăng ký. Nói cách khác, xe đúng cỡ 50 cm³ có vận tốc thiết kế không quá 50 km/h vẫn là xe gắn máy, người lái không cần GPLX nhưng phải đủ 16 tuổi, và việc xác định xe bạn thuê thuộc nhóm nào cần dựa vào giấy tờ của xe chứ không qua cảm tính.
 
 Điểm dễ nhầm là con số ghi trên tem, nhãn bán hàng đôi khi không khớp với dung tích thực tế trong đăng ký xe. Vì vậy khi thuê, hãy hỏi cửa hàng cho xem bản sao giấy đăng ký và xác nhận nhóm xe trước khi nhận. Nếu cửa hàng chỉ nói miệng mà không đưa tài liệu nào kèm xe, bạn nên cân nhắc kỹ, vì khi bị kiểm tra trên đường, căn cứ xử lý vẫn là giấy tờ kèm theo xe và GPLX bạn mang theo.
 
@@ -40,11 +40,11 @@ Về thủ tục thuê, đa số cửa hàng yêu cầu đặt cọc và ký gi�
 
 ## Những câu hỏi thường gặp
 
-**Xe dưới 50cc có cần GPLX không?** Với nhóm xe gắn máy nhỏ dưới ngưỡng 50 cm³, quy định hiện hành xử lý theo hướng nhẹ hơn về giấy phép lái xe, nhưng vẫn đặt yêu cầu về độ tuổi người điều khiển và vẫn bắt buộc đội mũ bảo hiểm khi tham gia giao thông. Vì ranh giới giữa các nhóm xe dựa vào đăng ký xe, hãy xác nhận nhóm xe với cửa hàng trước khi nhận thay vì chỉ nghe quảng cáo về phân khối.
+**Xe dưới 50cc có cần GPLX không?** Với nhóm xe gắn máy đến 50 cm³, quy định hiện hành không yêu cầu giấy phép lái xe, nhưng vẫn yêu cầu người điều khiển đủ 16 tuổi và vẫn bắt buộc đội mũ bảo hiểm khi tham gia giao thông. Vì ranh giới giữa các nhóm xe dựa vào đăng ký xe, hãy xác nhận nhóm xe với cửa hàng trước khi nhận thay vì chỉ nghe quảng cáo về phân khối.
 
 **Bị kiểm tra mà quên mang GPLX thì sao?** Theo quy định hiện hành, người điều khiển xe thuộc diện bắt buộc GPLX mà không mang theo có thể bị xử lý theo văn bản xử phạt giao thông đang hiệu lực, kèm các biện pháp ngăn chặn với phương tiện. Cách đơn giản nhất là để GPLX vào cùng ví với giấy tờ tùy thân và kiểm tra ví trước khi ra khỏi nhà, tránh để trong cốp xe hoặc túi áo dễ rơi.
 
-**16 tuổi đã lái xe 50cc thuê được chưa?** Độ tuổi tối thiểu để được cấp và sử dụng GPLX hạng A1 hiện nay thấp hơn so với trước, nhưng việc ai được lái chiếc xe nào vẫn phụ thuộc nhóm xe theo đăng ký. Người dưới 18 tuổi không được ký hợp đồng thuê xe, nên nếu đặt xe cho người vị thành niên, người đủ tuổi cần đứng ra thuê và chịu trách nhiệm kèm theo.
+**16 tuổi đã lái xe 50cc thuê được chưa?** Người đủ 16 tuổi được điều khiển xe gắn máy đến 50 cm³, còn GPLX hạng A1 chỉ cấp cho người đủ 18 tuổi; việc ai được lái chiếc xe nào vẫn phụ thuộc nhóm xe theo đăng ký. Người dưới 18 tuổi không được ký hợp đồng thuê xe, nên nếu đặt xe cho người vị thành niên, người đủ tuổi cần đứng ra thuê và chịu trách nhiệm kèm theo.
 
 **Cửa hàng có xe 50cc để cho thuê thường xuyên không?** Tùy từng thời kỳ, danh mục xe sẵn có ở mỗi cửa hàng thay đổi liên tục, nên nếu bạn bắt buộc cần đúng dòng xe 50cc, hãy gọi hỏi trước thay vì ghé trực tiếp. Bạn cũng nên xem cách chọn dòng xe theo nhu cầu trong chuyên mục [dòng xe máy](/xe-may/) để có phương án dự phòng nếu hết đúng dòng bạn muốn.
 

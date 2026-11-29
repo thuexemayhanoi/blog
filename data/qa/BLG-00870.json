@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1198,
+  "word_count": 1210,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-09-29-xe-50cc-co-can-bang-lai-khong.md",
-  "content_sha256": "4ea7af8fe4bffe3c1f42c01508163cc2193309e977c2d47ad22f662ba34cafc8",
+  "content_sha256": "384833575f841db9cb436a92ec82ebce8a7ff9840823e40cbdf25ed361efbf2f",
   "matrix_row_sha256": "a3a560d82d45fe65e83fcb5598f423abb94059471796145581ac02c261a77edd",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -79,5 +79,39 @@
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
     "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); chat diem doc lap xay ra luc rescored_at"
+  },
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Sửa nhẹ ranh giới xe gắn máy (không lớn hơn 50 cm³ / 4 kW), phạm vi hạng A1 (đến 125 cm³) và thông tin hạng A0 trong BLG-00870 theo Luật 36/2024/QH15 — bản vá đã chuẩn bị và phản biện ở lô seo-batch1 2026-11-17 (PR #212)",
+    "reason": "Sửa ranh giới xe gắn máy (không lớn hơn 50 cm³), phạm vi hạng A1 (đến 125 cm³) và thông tin hạng A0 sai theo Luật 36/2024/QH15, đồng thời trả lời trực tiếp truy vấn hạng GPLX của xe 50cc. Evidence đã nguyên vẹn sau lô reattest R18; chủ website MASTER COMMAND 28/11/2026 (total cleanup) duyệt sửa lỗi qua công cụ chuẩn.",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "revise-20261129-legal-00870-50cc",
+    "revised_at": "2026-11-29T08:00:44+00:00",
+    "previous_evidence_sha256": "d29e63332cb0a7388a81c59d5083671d304869283fc6673a3c846068d4ef7643",
+    "previous_content_sha256": "4ea7af8fe4bffe3c1f42c01508163cc2193309e977c2d47ad22f662ba34cafc8",
+    "previous_matrix_row_sha256": "a3a560d82d45fe65e83fcb5598f423abb94059471796145581ac02c261a77edd",
+    "new_content_sha256": "384833575f841db9cb436a92ec82ebce8a7ff9840823e40cbdf25ed361efbf2f",
+    "edit_count": 12,
+    "edits_sha256": "1e43405ac37e4d1702db7a89d057c25786edeca2bc769bae6e0d731534d2f349",
+    "chars_changed": 735,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "ffc8eef2f885ef3d44d669547faaae0a9ca40edb",
+    "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
   }
 }
