@@ -1,8 +1,41 @@
-# SEO CHANGELOG — chương trình SEO Autopilot (đợt 5, từ 17/11/2026)
+# SEO CHANGELOG — chương trình SEO Autopilot (đợt 5 từ 17/11/2026, đợt 6 ngày 29/11/2026)
 
 Nhật ký mọi thay đổi do chương trình Autopilot thực hiện, mới nhất ở trên. Mỗi mục: commit, phạm vi, bằng chứng QA,
 trạng thái deploy. "Đã deploy" chỉ ghi khi commit đã vào `main`, Pages deploy SUCCESS và URL live đã kiểm.
 Lịch sử đợt 1–4: `fix-log.csv`, `deployment-verification.md`, `checkpoint.json`.
+
+## 2026-11-29
+
+Đợt 6 — BLOG TOTAL CLEANUP & PRODUCTION SYNC. Báo cáo: `total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md`. Bảng thay đổi từng mục: `fix-log.csv` (TC-01…TC-15).
+
+### hồ sơ — tái tạo Master Matrix và đồng bộ sổ sách (PR sau #226)
+- `url-inventory.csv`, `MASTER_SEO_MATRIX.csv`, `Master-SEO-Matrix.xlsx` và các bảng phụ sinh lại trên bản build của `main` `1c1c0b38` (8.527 hàng; 1.408 trang chuyển hướng).
+- `build-master-xlsx.py`: sheet "GSC PERFORMANCE" và bảng điều khiển đọc `gsc/gsc-snapshot.json` (trước đây in N/A).
+- `build-seo-master-matrix.py`: nhãn URL cũ theo trạng thái registry (`OLD_URL_STUB_STILL_IN_GOOGLE` khi trang chuyển hướng đang sống); evidence đối chiếu cả
+  `content_sha256` lẫn `matrix_row_sha256` như `validate.py` (5 ID lệch); hàng `content-fix-blocked.csv` có lý do evidence lệch mà nay đã nguyên vẹn
+  không còn bị xếp BLOCKED (BLOCKED 87 → 22, thêm 74 bài `CONTENT_FIX_UNBLOCKED`).
+- `_data/seo-leads.yml` giữ nguyên; lệch so với `build-leads.py` ở 3 hub được ghi ở `total-cleanup-2026-11-29/leads-drift.md` (ISS-17).
+- Deploy: không áp dụng (không đổi tệp nào Jekyll xuất bản).
+
+### 1c1c0b38 — PR #226: sửa gốc 7 bài pháp lý, lành evidence BLG-00872
+- `revise-published.py`: BLG-00614, 00615, 00621, 01480, 01548, 00870 (lô thường) và BLG-00639, BLG-00872 (`--domain-drift`). Sao lưu `reports/qa-audit/revise/revise-20261129-legal-*.json`.
+- Nội dung sửa theo Luật 36/2024/QH15: A1, A, B1 từ đủ 18 tuổi; B1 gồm xe của hạng A1; A1/A/B1 không thời hạn; xe gắn máy không lớn hơn 50 cm³ hoặc 4 kW không cần giấy phép, người lái đủ 16 tuổi; A1 đến 125 cm³.
+- `_data/legal-notices.json`: gỡ mục ở bài đã sửa gốc; gắn `CLASS_B1_TERM` cho BLG-01561, BLG-01687, BLG-01427.
+- Lưu ý: phần thân thông điệp commit trên `main` ghi nhầm "BLG-00615, 01548, 01561, 01687"; nhóm bài sửa đúng là BLG-00615, 00621, 01480, 01548 (01561 và 01687 chỉ được gắn lớp đính chính).
+- QA: Quality gate run 46246134653 xanh cả 2 job trên `c50c65f73`.
+- Đã deploy: Pages run 46248509393 (#5882); production 29/11 09:45 UTC có thân bài của 5/5 bài kiểm trùng bản build cuối.
+
+### 487b21f1 — PR #225: gộp đợt 5, re-attest 294 evidence, a11y, khóa quyết định slug, công cụ phục hồi
+- Gộp toàn bộ PR #212 (B01, L1, 404, snapshot GSC, MASTER_SEO_MATRIX).
+- `reattest-legacy-qa.py`: lô R18 (291 ID) và R19 (3 ID); `validate.py --scope full` 596 → 11 lỗi (→ 7 sau #226).
+- `retire-slug-stubs.py apply` bị khóa bằng `data/factory/slug-stub-policy.json`; `sync-matrix-urls.py` lô s02; `links-apply` lô p48 (ratchet 4 → 1).
+- Viền focus bàn phím, focus menu mobile, menu thả xuống trên cảm ứng, 4 lỗi axe-core; `factory-extract-rows.yml` theo `max_slots`; `repair-agent.py` không ghi đè lock đang sống.
+- QA: Quality gate run 46243836439 (PR) và 46246051549 (push) xanh; 46/46 suite CI.
+- Đã deploy: Pages run 46246051137 (#5881); kiểm production 29/11 09:16 UTC.
+
+### xác minh production sau cả hai PR
+- `factory-liveness.yml` (chỉ đọc, `live_audit=true`, `stub_check=all`) run 46249429339 trên `1c1c0b38`: 7.118/7.118 URL sitemap HTTP 200; 0 liên kết nội bộ hỏng trên 7.120 đích;
+  0 lỗi canonical, 0 soft-404, 0 noindex trong sitemap, 0 trang chuyển hướng trong sitemap; 78 tài nguyên, 0 lỗi; 1.408/1.408 trang chuyển hướng đạt (HTTP 200 + meta refresh + canonical, không phải 301).
 
 ## 2026-11-18
 

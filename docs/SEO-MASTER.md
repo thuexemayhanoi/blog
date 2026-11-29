@@ -187,3 +187,27 @@ Quy tắc của đợt 5:
 - Mỗi bài trong lô: đọc toàn bài → kiểm chứng nguồn chính thức → sửa tối thiểu (chỉ thân bài; title/description/heading/liên kết/URL giữ nguyên)
   → phản biện độc lập → `revise-published.py plan/apply/verify` → `build-post-modified.py` → build + `check-regressions.py`.
   Bài evidence lệch hash: chỉ chuẩn bị bản vá, trạng thái BLOCKED chờ chủ duyệt reattest.
+
+## Đợt 6 (29/11/2026) — Total cleanup & production sync
+
+Báo cáo và bằng chứng: `reports/factory/seo-master/total-cleanup-2026-11-29/` (`TOTAL-CLEANUP-FINAL-REPORT.md`, kiểm toán theo URL, QA trình duyệt,
+8 báo cáo rà Issues/PR/nhánh). Bảng thay đổi: `fix-log.csv` (TC-01…TC-15); QA và checkpoint của đợt: `wave6-changes.json`.
+Điểm vào cho phiên mới không đổi: `SEO_CHECKPOINT.json` → `SEO_PROGRESS.md` (mục 0) → `SEO_ISSUES.csv`.
+
+Công cụ mới (chỉ đọc bản build, đầu ra xác định):
+
+| Tệp | Vai trò |
+|---|---|
+| `scripts/qa/site_index.py` | chỉ mục JSONL của mọi tệp HTML trong bản build (title, meta, canonical, heading, liên kết theo vùng, ảnh, JSON-LD) |
+| `scripts/qa/seo_audit.py` | kiểm toán SEO toàn site từ chỉ mục: lỗi theo URL và mức P0–P3, trạng thái index/sitemap/canonical, liên kết vào, độ sâu click |
+| `scripts/qa/batch_qa.cjs`, `functional_qa.cjs`, `axe_scan.cjs` | QA Chromium: mọi trang ở 1440/820/390, kiểm chức năng, axe-core |
+
+Quy tắc rút ra từ đợt 6:
+- Xác minh production bằng workflow chỉ-đọc `factory-liveness.yml` (`live_audit=true`, `stub_check=all`): crawl sitemap, liên kết nội bộ, tài nguyên và toàn bộ
+  trang chuyển hướng bằng HTTP thật trên runner GitHub. Container agent không gọi thẳng được production.
+- Cổng chất lượng verify lại mọi backup reattest có trong PR, nên **PR reattest phải vào `main` trước PR revise của cùng ID**.
+- `build-seo-master-matrix.py` đối chiếu evidence bằng đúng hai phép kiểm của `validate.py` (`content_sha256`, `matrix_row_sha256`); hàng
+  `content-fix-blocked.csv` có lý do evidence lệch tự hết bị chặn khi evidence nguyên vẹn (phát hiện `CONTENT_FIX_UNBLOCKED`).
+- Nhãn URL cũ theo registry: `OLD_URL_STUB_STILL_IN_GOOGLE` khi trang chuyển hướng đang sống, `OLD_URL_404_STILL_IN_GOOGLE` chỉ khi `RETIRED`.
+- Không chạy `build-leads.py` trong chuỗi tái tạo khi chưa có quyết định cho ISS-17 (đầu ra hiện loại một bài "thuê xe máy" khỏi hub Hà Giang).
+- Gate G1–G9 của refill chỉ bắt trùng từ vựng; chủ đề mới phải được đối chiếu ngữ nghĩa với bài cùng intent trước khi đưa vào batch.

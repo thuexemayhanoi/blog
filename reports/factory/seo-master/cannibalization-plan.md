@@ -54,7 +54,7 @@ Cặp tiêu đề gần trùng trong cùng cụm (INFERRED): **82** dòng.
 
 ### `cach tinh ngay thue xe may` (2 bài)
 - bổ trợ — Một ngày thuê xe máy tính theo 24 giờ hay theo ngày lịch: nên hỏi gì (cụm `C-THUE-THU-TUC`, 1078 từ, `/thue-xe/2026/10/11/mot-ngay-thue-xe-may-tinh-theo-24-gio-hay-theo-ngay-lich-nen-hoi-gi/`)
-- **URL chủ lực đề xuất** — Hỏi: cách tính ngày thuê xe máy như thế nào (cụm `C-HD-GIA`, 1022 từ, `/hoi-dap/2026/10/10/hoi-cach-tinh-ngay-thue-xe-may-nhu-the-nao/`)
+- **URL chủ lực đề xuất** — Hỏi: cách tính ngày thuê xe máy như thế nào (cụm `C-HD-GIA`, 1030 từ, `/hoi-dap/2026/10/10/hoi-cach-tinh-ngay-thue-xe-may-nhu-the-nao/`)
 
 ### `cau long bien i xe may` (2 bài)
 - bổ trợ — Từ phố cổ lên cầu Long Biên bằng xe máy: lối lên cầu, chợ Long Biên và chỗ dừng chụp ảnh (cụm `C-PHO-CO`, 1378 từ, `/du-lich/2026/10/15/tu-pho-co-len-cau-long-bien-bang-xe-may-loi-len-cau-cho-long-bien-va-cho-dung-ch/`)

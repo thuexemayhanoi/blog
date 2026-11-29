@@ -1,6 +1,6 @@
 {
   "schema": "seo-master-checkpoint/1",
-  "updated_at": "2026-11-01T19:30:00+07:00",
+  "updated_at": "2026-11-29T17:00:00+07:00",
   "origin_main_at_session_start": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
   "engine_commit": "ba59ea2796f839fba7859ae5cd5e6863acb19819",
   "head_note": "Commit báo cáo/checkpoint đi sau engine_commit; dùng `git log --oneline -- reports/factory/seo-master` để thấy các commit báo cáo. Đối chiếu HEAD thật bằng `git rev-parse HEAD` trước khi tiếp tục.",
@@ -302,6 +302,60 @@
       "status": "MONITOR",
       "what": "Theo dõi độ mới bài gắn sự kiện: BLG-06271 (cấm xe đêm Lâm Du tới 25/02/2027 hoặc thông báo mới của Sở Xây dựng); BLG-06272 (tiêu đề giả định cầu Long Biên đóng, thân bài nói cầu vẫn mở 31/10/2026 — kiểm khi có thông báo đóng cầu); BLG-06266 (mùa đông 2026–27, kiểm 01/2027); BLG-06267 (hướng dẫn sắp xếp xã của Bộ Nội vụ 9/2026). enrich-inventory chỉ gắn FRESHNESS_REVIEW cho 06266, 06267.",
       "next": "Sửa chỉ qua _data/legal-notices.json hoặc revise-published.py (chủ duyệt)."
+    },
+    {
+      "id": "TC-01..TC-14",
+      "status": "DONE",
+      "what": "Đợt 6 (29/11/2026): re-attest 294 evidence, sửa gốc 7 bài pháp lý, a11y, khóa retire apply, công cụ phục hồi, gộp đợt 5, tái tạo Master Matrix — chi tiết fix-log.csv",
+      "next": ""
+    },
+    {
+      "id": "TC-ISS-14",
+      "status": "BLOCKED_OWNER_DECISION",
+      "what": "5 bài PUBLISHED có evidence lệch hash không công cụ chuẩn nào xử lý được: BLG-00484, 00485, 00493, 01478, 01479",
+      "next": "Chủ chọn hướng (SEO_ISSUES.csv ISS-14)"
+    },
+    {
+      "id": "TC-ISS-19",
+      "status": "BLOCKED_OWNER_DECISION",
+      "what": "Chưa lấy được snapshot Search Console mới của blog sau 15/11",
+      "next": "Chủ bật property blog trong connector hoặc đồng ý tạo project (ISS-19)"
+    },
+    {
+      "id": "TC-ISS-15",
+      "status": "OPEN",
+      "what": "Hàng đợi 92 PLANNED < 100; vùng chủ đề thương mại đã bão hòa",
+      "next": "Batch chủ đề mới thật, khác intent"
+    },
+    {
+      "id": "TC-ISS-16",
+      "status": "OPEN",
+      "what": "Chưa có bước so SHA Pages đã deploy với main; quality-gate không chạy khi chỉ đổi assets/**",
+      "next": "Chủ duyệt bổ sung kiểm tra chỉ-đọc"
+    },
+    {
+      "id": "TC-UNBLOCKED",
+      "status": "OPEN",
+      "what": "74 bài CONTENT_FIX_UNBLOCKED: từng bị chặn sửa vì evidence lệch, nay nguyên vẹn",
+      "next": "Rà lại phần cần sửa trong content-fix-blocked.csv theo lô"
+    },
+    {
+      "id": "TC-ISS-17",
+      "status": "OWNER_REVIEW",
+      "what": "_data/seo-leads.yml lệch đầu ra build-leads.py ở 3 hub",
+      "next": "Chủ quyết định (leads-drift.md)"
+    },
+    {
+      "id": "TC-ISS-18",
+      "status": "OWNER_REVIEW",
+      "what": "227 nhánh remote hết vai trò chưa xóa",
+      "next": "Chủ xóa theo audits/branches.csv"
+    },
+    {
+      "id": "TC-ISS-20",
+      "status": "NOT_RUN",
+      "what": "Firefox, WebKit, quét secret toàn lịch sử, Core Web Vitals thực địa",
+      "next": "Lô kiểm thử kế tiếp"
     }
   ],
   "resume": [
@@ -840,5 +894,18 @@
       "live": "live 01/11 (TinyFish/Firecrawl ttl=0): sitemap.xml HTTP 200, 1.286.546 byte = bản build, 7.117 URL, 254/254 bài đã sửa có <lastmod> mới (vd BLG-01903 10/10 -> 23/10), 0/7.117 lệch bản build; /lien-he/ chữ link Maps mới; aria-current đúng ở /thue-xe/, /lien-he/; khối 'Bài viết liên quan' BLG-01591 (nhánh dự phòng) và BLG-01903 khớp bản build",
       "ci": "46/46 PASS (bản cuối trên a3a675b8; test_multiwriter_sim 1.424,6 s)"
     }
+  },
+  "wave6": {
+    "date": "2026-11-29",
+    "authority": "MASTER COMMAND — BLOG TOTAL CLEANUP & PRODUCTION SYNC (chủ website, 28/11/2026; thực thi tự chủ trong khuôn khổ AGENTS.md: không sửa tay _posts/ PUBLISHED, không đổi URL/canonical, không hạ quality gate, một publisher, chunk_size=2).",
+    "report": "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md",
+    "changes": "reports/factory/seo-master/fix-log.csv (TC-*) + wave6-changes.json",
+    "engine_commit": "1c1c0b38",
+    "deploy": {
+      "pages_run": "46248509393 (#5882) SUCCESS",
+      "quality_gate_runs": "46243836439, 46246134653 (PR, cả 2 job); 46246051549 (push 487b21f1)",
+      "live_audit_run": "46249429339 SUCCESS"
+    },
+    "note": "Điểm vào cho phiên mới vẫn là SEO_CHECKPOINT.json; tệp này giữ làm lịch sử đợt 1–4 và là nguồn của sheet PRIORITY BACKLOG"
   }
 }

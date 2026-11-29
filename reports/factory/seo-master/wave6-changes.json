@@ -1,0 +1,110 @@
+{
+ "wave": "wave6-total-cleanup-2026-11-29",
+ "authority": "MASTER COMMAND — BLOG TOTAL CLEANUP & PRODUCTION SYNC (chủ website, 28/11/2026; thực thi tự chủ trong khuôn khổ AGENTS.md: không sửa tay _posts/ PUBLISHED, không đổi URL/canonical, không hạ quality gate, một publisher, chunk_size=2).",
+ "changes": [],
+ "changes_note": "Danh sách thay đổi của đợt 6 nằm ở fix-log.csv (TC-01…TC-15) để không lặp hàng trong sheet CHANGELOG & CHECKPOINT.",
+ "qa_checks": [
+  {
+   "check": "Suite engine nhóm CI (run-tests.py --suites ci)",
+   "scope": "46 suite",
+   "result": "PASS 46/46",
+   "evidence": "Quality gate run 46243836439 (PR #225) và 46246134653 (PR #226), job Engine unit + concurrency tests"
+  },
+  {
+   "check": "validate.py --scope full",
+   "scope": "toàn bộ matrix + evidence",
+   "result": "FAIL 7 lỗi (5 ID)",
+   "evidence": "596 lỗi trước chiến dịch; còn BLG-00484, 00485, 00493, 01478, 01479 (ISS-14)"
+  },
+  {
+   "check": "test_qa_modes, test_soak_recovery (ngoài nhóm CI)",
+   "scope": "2 suite nặng",
+   "result": "FAIL (có từ baseline)",
+   "evidence": "chỉ vì 5 ID evidence còn lệch"
+  },
+  {
+   "check": "Jekyll build 3.10.0 (cục bộ)",
+   "scope": "8.528 HTML",
+   "result": "PASS",
+   "evidence": "BUILD_EXIT=0 trên nội dung của main 1c1c0b38"
+  },
+  {
+   "check": "check-regressions.py",
+   "scope": "bất biến SEO bề mặt",
+   "result": "PASS 10/10",
+   "evidence": "reports/factory/seo-master/total-cleanup-2026-11-29/qa/built-site-gates.txt"
+  },
+  {
+   "check": "check-built-links.py, check-slug-redirects.py --site, check-site-urls.py",
+   "scope": "bản build",
+   "result": "PASS",
+   "evidence": "reports/factory/seo-master/total-cleanup-2026-11-29/qa/built-site-gates.txt"
+  },
+  {
+   "check": "Kiểm toán SEO toàn site (scripts/qa/seo_audit.py)",
+   "scope": "8.528 HTML",
+   "result": "0 P0, 0 P1",
+   "evidence": "reports/factory/seo-master/total-cleanup-2026-11-29/seo-audit-summary.json, seo-audit-issues.csv"
+  },
+  {
+   "check": "Batch trình duyệt (Chromium)",
+   "scope": "7.120 trang x 1440/820/390",
+   "result": "PASS",
+   "evidence": "0 tràn ngang, 0 lỗi console/JS, 0 request lỗi, 0 ảnh gãy, CLS tối đa 0,012; reports/factory/seo-master/total-cleanup-2026-11-29/qa/browser-batch-summary.json"
+  },
+  {
+   "check": "Chức năng (Chromium)",
+   "scope": "menu, theme, tìm kiếm, máy tính giá, trợ lý, bài, phân trang, 404, WebMCP",
+   "result": "PASS 133/133",
+   "evidence": "reports/factory/seo-master/total-cleanup-2026-11-29/qa/functional-qa-chromium.json"
+  },
+  {
+   "check": "axe-core 4.10.2",
+   "scope": "308 lượt",
+   "result": "0 vi phạm",
+   "evidence": "reports/factory/seo-master/total-cleanup-2026-11-29/qa/axe-summary.json"
+  },
+  {
+   "check": "Khối bài liên quan",
+   "scope": "6.320 bài",
+   "result": "PASS",
+   "evidence": "mỗi bài đúng 4 thẻ; 0 tự trỏ, 0 trùng, 0 trỏ tới trang chuyển hướng"
+  },
+  {
+   "check": "Production: live URL audit (factory-liveness.yml, chỉ đọc)",
+   "scope": "7.118 URL sitemap + 7.120 đích liên kết + 78 tài nguyên + 1.408 trang chuyển hướng",
+   "result": "PASS",
+   "evidence": "run 46249429339 trên 1c1c0b38: 7.118/7.118 HTTP 200; 0 liên kết hỏng; 0 lỗi canonical; 1.408/1.408 trang chuyển hướng đạt"
+  },
+  {
+   "check": "Production: đối chiếu trang với bản build",
+   "scope": "mẫu 46 trang (7 pillar, 15 hub, 24 bài)",
+   "result": "xem reports/factory/seo-master/total-cleanup-2026-11-29/qa/production-verification.json",
+   "evidence": "so title, canonical, H1, thân bài, khối bài liên quan, khối Bài nên đọc trước, liên kết trong <main>"
+  },
+  {
+   "check": "Firefox, WebKit",
+   "scope": "trình duyệt",
+   "result": "BLOCKED",
+   "evidence": "không có trong môi trường kiểm thử"
+  },
+  {
+   "check": "Quét secret toàn lịch sử; Core Web Vitals thực địa",
+   "scope": "",
+   "result": "NOT_RUN",
+   "evidence": "ISS-20"
+  }
+ ],
+ "qa_scores": [],
+ "checkpoint": {
+  "website": "https://blog.thuexemaynguyentu.com (repo thuexemayhanoi/blog, Jekyll/GitHub Pages)",
+  "ngay": "2026-11-29",
+  "giai_doan": "Đợt 6 — Total cleanup & production sync: PR #225 và #226 đã merge, deploy và xác minh production",
+  "engine_commit": "1c1c0b38",
+  "production_head": "1c1c0b388668662c22a5ecd0598e05a541754475 (Pages run 46248509393; live audit run 46249429339)",
+  "diem_hoan_tac": "2c179803 (main trước chiến dịch); từng lô có backup và lệnh rollback của công cụ",
+  "con_lai": "SEO_ISSUES.csv: ISS-14, ISS-19 (chờ chủ); ISS-15, ISS-16, ISS-17, ISS-18, ISS-20",
+  "tep": "reports/factory/seo-master/ (SEO_CHECKPOINT.json, SEO_PROGRESS.md, SEO_ISSUES.csv, fix-log.csv TC-*, total-cleanup-2026-11-29/)",
+  "buoc_tiep": "NEXT_CURSOR trong SEO_CHECKPOINT.json (next_batch)"
+ }
+}
