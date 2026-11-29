@@ -643,11 +643,35 @@ class StaticContract(unittest.TestCase):
                 # refill KHÔNG publish bài — publisher vẫn là DUY NHẤT
                 self.assertNotIn('publish-gate', y)
                 self.assertNotIn("op_publish", y)
+                # Hợp đồng tĩnh của chuỗi refill (Issue #3): stage qua gate G1-G9 -> canonical
+                # refill -> validate TRƯỚC commit; xếp hàng chung concurrency group với publisher;
+                # Python ghim như mọi workflow; không force.
+                body = y[y.index('\njobs:'):]
+                i_stage = body.index('scripts/factory/stage-refill-batch.py --all')
+                i_refill = body.index('scripts/factory/factory-operator.py refill')
+                i_val = body.index('scripts/factory/validate.py --scope chunk')
+                i_commit = body.index('git commit')
+                self.assertTrue(i_stage < i_refill < i_val < i_commit,
+                                'thứ tự stage -> refill -> validate -> commit bị đảo')
+                self.assertIn('group: factory-publish', y)
+                self.assertIn('python-version: "3.12"', y)
+                self.assertNotIn('--force', y)
             else:
                 self.assertIn('contents: read', y)
                 self.assertNotIn('contents: write', y)
                 self.assertNotIn('git push', y)
                 self.assertNotIn('git commit', y)
+
+    def test_refill_suites_locked_in_ci_group(self):
+        """Issue #3: bốn suite hồi quy refill phải nằm trong nhóm CI của run-tests.py
+        (job engine-tests của quality-gate chạy --suites ci); gỡ một suite = đỏ."""
+        src = open(os.path.join(ROOT, 'scripts', 'factory', 'run-tests.py'), encoding='utf-8').read()
+        ci = src[src.index('CI = ['):src.index('DATA = [')]
+        for suite in ('test_refill_safety', 'test_refill_semantics', 'test_refill_drift', 'test_refill_g9'):
+            self.assertIn("'%s'" % suite, ci, suite + ' không còn trong nhóm CI')
+            self.assertTrue(os.path.exists(os.path.join(ROOT, 'scripts', 'factory', 'tests', suite + '.py')))
+        gate = wf_text('quality-gate.yml')
+        self.assertIn('run-tests.py --suites ci', gate)
 
     def test_s7_quality_gate_fast_readonly(self):
         """quality-gate.yml dual-mode (port pattern /shop article-quality
