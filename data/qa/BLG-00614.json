@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1217,
+  "word_count": 1243,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-09-27-cac-hang-bang-lai-xe-may-tai-viet-nam.md",
-  "content_sha256": "759de4a1c75118b21a035ba1090a87207d1559f7989b906456358f3469552d29",
+  "content_sha256": "d2b01530d0e2715aab00e46d6fd2d61f39b96ecdc02e89158a4abc33f733db99",
   "matrix_row_sha256": "c24207a08a23436ad40ca770730205ba086370ca824e59edb50dd18ada8e830d",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -82,5 +82,39 @@
     "previous_evidence_annotations": {
       "hash_sync_note": "cap nhat sau repair-frontmatter 2026-09-28 (chen xuong dong sau --- dong)"
     }
+  },
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Sửa nhẹ thông tin pháp lý BLG-00614 theo Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15 (55/VBHN-VPQH): Điều 56.1, 56.4, 57.1.c, 57.5.a, 59.1 — thay cho PR #26 (sửa tay _posts của bài PUBLISHED, không hợp lệ)",
+    "reason": "Bài nói A1 cấp từ 16 tuổi, B1 không lái được mô tô hai bánh, bằng xe máy có thời hạn — sai so với luật hiện hành. Chủ website MASTER COMMAND 28/11/2026 (total cleanup) duyệt sửa lỗi qua công cụ chuẩn.",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "revise-20261129-legal-00614",
+    "revised_at": "2026-11-29T07:47:53+00:00",
+    "previous_evidence_sha256": "faea45c0d35c3c625dec682b95685febf147d13b0f55db91c4f233bb987bce29",
+    "previous_content_sha256": "759de4a1c75118b21a035ba1090a87207d1559f7989b906456358f3469552d29",
+    "previous_matrix_row_sha256": "c24207a08a23436ad40ca770730205ba086370ca824e59edb50dd18ada8e830d",
+    "new_content_sha256": "d2b01530d0e2715aab00e46d6fd2d61f39b96ecdc02e89158a4abc33f733db99",
+    "edit_count": 11,
+    "edits_sha256": "fd04fdc1712e0fd0254b136b380a13bf7160bfdfdc1fb240a6aa8ed53888fd40",
+    "chars_changed": 1024,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "ed64782b51ee4aedc05ccc7d86624e2ce56801e9",
+    "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
   }
 }
