@@ -1,7 +1,7 @@
 {
  "schema": "production-verification/1",
  "site": "https://blog.thuexemaynguyentu.com",
- "production_head": "1c1c0b388668662c22a5ecd0598e05a541754475",
+ "production_head": "e628bd2bfcf24c48f8ab719983f8bd5d914657e2",
  "deployments": [
   {
    "commit": "487b21f164f714b8c2491dc949a378cabd8fbe83",
@@ -970,5 +970,38 @@
    "components.css chưa minify"
   ],
   "limits": "Chỉ đo trang chủ; dữ liệu người dùng thật ở cấp origin, không có INP."
+ },
+ "closure_2026_11_29": {
+  "checked_at": "29/11/2026 17:07 UTC",
+  "method": "Firecrawl rawHtml (maxAge 0) + scripts/qa/prod_compare.py so với bản build Jekyll cục bộ của cùng nội dung",
+  "pages": [
+   {
+    "url": "/xe-may/2026/10/07/honda-click-thue-cho-hai-nguoi-co-em-khong/",
+    "http": 200,
+    "result": "PASS (canonical tự trỏ, 1 H1, title, thân bài, liên kết trong main, khối liên quan đều khớp)"
+   },
+   {
+    "url": "/xe-may/2026/10/07/xe-thue-co-tieng-keu-khi-phanh-nen-bao-chu-xe-khong/",
+    "http": 200,
+    "result": "PASS (canonical tự trỏ, 1 H1, title, thân bài, liên kết trong main, khối liên quan đều khớp)"
+   },
+   {
+    "url": "/thue-xe/2026/09/27/nhung-yeu-to-lam-gia-thue-xe-may-thay-oi/",
+    "http": 200,
+    "result": "PASS (canonical tự trỏ, 1 H1, title, thân bài, liên kết trong main, khối liên quan đều khớp)"
+   },
+   {
+    "url": "/thue-xe/2026/09/27/bang-gia-thue-xe-may-tai-ha-noi-theo-loai-xe/",
+    "http": 200,
+    "result": "PASS (canonical tự trỏ, 1 H1, title, thân bài, liên kết trong main, khối liên quan đều khớp)"
+   },
+   {
+    "url": "/thue-xe/2026/09/27/cach-so-sanh-bao-gia-thue-xe-giua-cac-cua-hang/",
+    "http": 200,
+    "result": "PASS (canonical tự trỏ, 1 H1, title, thân bài, liên kết trong main, khối liên quan đều khớp)"
+   }
+  ],
+  "note": "Các bài liên quan, khối đính chính, JSON-LD và số liên kết trong `<main>` trùng bản build ở cả 5 URL.",
+  "deployed_commit_note": "e628bd2b = commit refill của bot ngay sau 18617b10 (PR #228)"
  }
 }

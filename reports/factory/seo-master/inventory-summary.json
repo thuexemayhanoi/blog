@@ -39,8 +39,8 @@
     },
     "staleness_risk": {
       "HIGH": 455,
-      "LOW": 3173,
-      "MEDIUM": 2692
+      "LOW": 3171,
+      "MEDIUM": 2694
     }
   },
   "generated_by": "scripts/seo/build-inventory.py",

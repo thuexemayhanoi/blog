@@ -1,911 +1,930 @@
 {
-  "schema": "seo-master-checkpoint/1",
-  "updated_at": "2026-11-29T17:00:00+07:00",
-  "origin_main_at_session_start": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
-  "engine_commit": "ba59ea2796f839fba7859ae5cd5e6863acb19819",
-  "head_note": "Commit báo cáo/checkpoint đi sau engine_commit; dùng `git log --oneline -- reports/factory/seo-master` để thấy các commit báo cáo. Đối chiếu HEAD thật bằng `git rev-parse HEAD` trước khi tiếp tục.",
-  "frozen": {
-    "homepage_approved_commit": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
-    "verify": "python3 scripts/seo/check-regressions.py --site <_site>"
+ "schema": "seo-master-checkpoint/1",
+ "updated_at": "2026-11-29",
+ "origin_main_at_session_start": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
+ "engine_commit": "ba59ea2796f839fba7859ae5cd5e6863acb19819",
+ "head_note": "Commit báo cáo/checkpoint đi sau engine_commit; dùng `git log --oneline -- reports/factory/seo-master` để thấy các commit báo cáo. Đối chiếu HEAD thật bằng `git rev-parse HEAD` trước khi tiếp tục.",
+ "frozen": {
+  "homepage_approved_commit": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
+  "verify": "python3 scripts/seo/check-regressions.py --site <_site>"
+ },
+ "scope_coverage": {
+  "urls_inventoried": 6843,
+  "posts_audited": 6076,
+  "hubs": 56,
+  "pillars": 7,
+  "listing_pages": 689,
+  "pages": 14,
+  "internal_link_targets_broken": 0,
+  "posts_with_zero_inbound_links_in_rendered_html": 0,
+  "cannibalization_key_groups": 49,
+  "cannibalization_posts": 107,
+  "near_title_pairs_same_cluster": 82,
+  "topic_groups_mapped": 34,
+  "commercial_keyword_groups": 12,
+  "completion": "PARTIAL — không báo 100%: còn mục DEFERRED/BLOCKED/OPEN bên dưới; chưa có dữ liệu Search Console của blog",
+  "inventory_enrichment": {
+   "columns": [
+    "seo_role",
+    "cannibalization_role",
+    "keyword_groups",
+    "secondary_keywords",
+    "needs_action",
+    "fix_priority",
+    "action_status",
+    "staleness_risk",
+    "stale_signals"
+   ],
+   "rows_with_role_and_priority": 6843,
+   "see": "inventory-summary.json -> enrichment"
   },
-  "scope_coverage": {
-    "urls_inventoried": 6843,
-    "posts_audited": 6076,
-    "hubs": 56,
-    "pillars": 7,
-    "listing_pages": 689,
-    "pages": 14,
-    "internal_link_targets_broken": 0,
-    "posts_with_zero_inbound_links_in_rendered_html": 0,
-    "cannibalization_key_groups": 49,
-    "cannibalization_posts": 107,
-    "near_title_pairs_same_cluster": 82,
-    "topic_groups_mapped": 34,
-    "commercial_keyword_groups": 12,
-    "completion": "PARTIAL — không báo 100%: còn mục DEFERRED/BLOCKED/OPEN bên dưới; chưa có dữ liệu Search Console của blog",
-    "inventory_enrichment": {
-      "columns": [
-        "seo_role",
-        "cannibalization_role",
-        "keyword_groups",
-        "secondary_keywords",
-        "needs_action",
-        "fix_priority",
-        "action_status",
-        "staleness_risk",
-        "stale_signals"
-      ],
-      "rows_with_role_and_priority": 6843,
-      "see": "inventory-summary.json -> enrichment"
-    },
-    "wave4_urls_inventoried": 7121,
-    "wave4_completion": "PARTIAL — đợt 1, 5, 6 đã deploy; còn SEO-210/211/213 (chờ chủ), SEO-215 (theo dõi); chưa có Search Console/GA4 của blog",
-    "wave4_cannibalization_groups": 50
+  "wave4_urls_inventoried": 7121,
+  "wave4_completion": "PARTIAL — đợt 1, 5, 6 đã deploy; còn SEO-210/211/213 (chờ chủ), SEO-215 (theo dõi); chưa có Search Console/GA4 của blog",
+  "wave4_cannibalization_groups": 50
+ },
+ "items": [
+  {
+   "id": "SEO-001..006",
+   "status": "DONE",
+   "what": "Tối ưu build + sửa head/heading tại template",
+   "evidence": "Pages build 18m05s -> 5m51s; gate job xanh 10m43s; 6.781/6.844 trang chỉ khác khối dự kiến"
   },
-  "items": [
-    {
-      "id": "SEO-001..006",
-      "status": "DONE",
-      "what": "Tối ưu build + sửa head/heading tại template",
-      "evidence": "Pages build 18m05s -> 5m51s; gate job xanh 10m43s; 6.781/6.844 trang chỉ khác khối dự kiến"
-    },
-    {
-      "id": "SEO-007",
-      "status": "DONE",
-      "what": "Giới thiệu 62 pillar/hub (12.789 từ)",
-      "evidence": "validate-hub-intros.py PASS; live /thue-xe/thue-thang/ hiển thị"
-    },
-    {
-      "id": "SEO-008",
-      "status": "DONE",
-      "what": "Khối 'Bài nên đọc trước' 47 hub/204 liên kết",
-      "evidence": "live /thue-xe/thue-thang/ hiển thị 5 liên kết"
-    },
-    {
-      "id": "SEO-009",
-      "status": "DONE",
-      "what": "Footer/menu nổi bật + Xe 50cc, Honda Vision",
-      "evidence": "live trang chủ và hub"
-    },
-    {
-      "id": "SEO-010",
-      "status": "DONE",
-      "what": "Bộ dữ liệu SEO Master + công cụ scripts/seo",
-      "evidence": "reports/factory/seo-master/*"
-    },
-    {
-      "id": "REGRESSION-CHECKER",
-      "status": "DONE",
-      "what": "scripts/seo/check-regressions.py + frozen-homepage.json",
-      "evidence": "9/9 PASS trên bản build cuối; baseline FAIL đúng các lỗi đã sửa"
-    },
-    {
-      "id": "SEO-011",
-      "status": "DONE",
-      "what": "Làm giàu url-inventory.csv: vai trò SEO, hành động, ưu tiên P0–P4, trạng thái, rủi ro lỗi thời (INFERRED), từ khóa phụ",
-      "evidence": "scripts/seo/enrich-inventory.py; chạy lại pipeline 3 bước từ _site cho kết quả byte-giống tệp đã commit"
-    },
-    {
-      "id": "SEO-101",
-      "status": "BLOCKED",
-      "why": "1.410 slug mất chữ đ. BLOCKED_INFRA_301 (GitHub Pages không phát 301/308, chưa có edge xác minh) + permalink bất biến với revise-published.py và gắn evidence (content_sha256/matrix_row_sha256/source_path)",
-      "next": "Chủ duyệt kế hoạch OLD→NEW (slug-d-migration-map.csv, migration_ready=NO) và hạ tầng 301 đã xác minh; bài mới đã được test TestSeoSlugForms chặn tái diễn"
-    },
-    {
-      "id": "SEO-102",
-      "status": "PARTIAL",
-      "why": "107 bài/49 nhóm trùng khóa: khối \"Cùng chủ đề\" hai chiều (#50) + chủ lực đã rà theo intent (#63: 30 SAME_INTENT_MONITOR, 19 DISTINCT_ANGLE_KEEP, 16 chủ lực đổi); chưa gộp/redirect",
-      "next": "Gộp nội dung + 301 chỉ khi có hạ tầng 301, dữ liệu Search Console của blog và chủ duyệt URL chủ lực; nhóm mới phát sinh: thêm mục vào scripts/seo/cannibalization-leads.json"
-    },
-    {
-      "id": "SEO-104",
-      "status": "DONE",
-      "what": "engine-tests đã xanh (commit b96f69f7 của người vận hành); không còn đỏ sẵn trên main",
-      "evidence": "job \"Engine unit + concurrency tests\" success ở gate #44=1282, #46=1289, #49=1292, #51=1295, #50=1296"
-    },
-    {
-      "id": "SEO-106",
-      "status": "DECIDED_KEEP",
-      "why": "LocalBusiness/Organization từ _includes/seo.html chỉ với NAP đã xác minh theo docs/SCHEMA-GEO.md; chưa có bằng chứng lỗi",
-      "next": "Xem lại khi có dữ liệu Search Console của blog"
-    },
-    {
-      "id": "SEO-107",
-      "status": "DECIDED_KEEP",
-      "why": "689 trang danh sách giữ trong sitemap (đường khám phá 6.076 bài); không noindex/đổi canonical hàng loạt",
-      "next": "Quyết định lại khi có dữ liệu lập chỉ mục"
-    },
-    {
-      "id": "SEO-108",
-      "status": "DONE",
-      "what": "4 bài legacy có description > 200 ký tự đã rút gọn (#45; legacy nên sửa trực tiếp được)"
-    },
-    {
-      "id": "SEO-109",
-      "status": "OPEN",
-      "why": "Chưa có dữ liệu Search Console của blog (Windsor searchconsole chỉ có website chính và chatbot; OpenSEO chưa nối tài khoản Google). Xác minh live đã làm được bằng Nimble Extract simplified_html + vx6 (Firecrawl hết tín dụng)",
-      "next": "Chủ website thêm property blog.thuexemaynguyentu.com (hoặc sc-domain) vào Windsor/OpenSEO; khi có số liệu thì xét SEO-107 và SEO-102 theo dữ liệu thật",
-      "evidence_wave2": "2026-10-23 sau đợt 2: nguồn Search Console của blog vẫn chưa có (Windsor searchconsole chỉ có website chính và chatbot; OpenSEO chưa nối tài khoản Google) nên thứ hạng/lập chỉ mục/CTR = UNKNOWN. Xác minh live bằng Nimble Extract (simplified_html + vx6) cho trang chủ, robots.txt, sitemap (6.842 URL trùng bản build), bài đã sửa giá, bài đính chính pháp lý, khối giá hiện hành, khối cùng chủ đề"
-    },
-    {
-      "id": "LINK-CANDIDATES",
-      "status": "OPEN",
-      "what": "internal-link-candidates.csv (tối đa 25 bài/nhóm chưa liên kết về URL chủ lực)",
-      "next": "Bảo trì nhỏ có QA, từng đợt, không chèn cùng một anchor hàng loạt",
-      "decision": "Nhóm địa phương K06–K10 (Long Biên, Hoàn Kiếm, Tây Hồ, Phố Cổ, Ba Đình; còn khoảng 240 bài chưa liên kết về hub khu vực) KHÔNG chèn liên kết hàng loạt: seo-matrix-config.yml ghi website chính đã xếp hạng cho các từ khóa này (main_site_conflict RẤT CAO, INFERRED), nên chỉ thêm liên kết ngữ cảnh khi bài thật sự nói về khu vực đó và không dùng cùng một anchor thương mại. Sửa bài đã xuất bản còn bị chặn bởi SHA bằng chứng QA; hướng khả thi duy nhất là khối trong template, cần quyết định riêng."
-    },
-    {
-      "id": "SEO-110",
-      "status": "DONE",
-      "what": "Đồng bộ giá tuần/tháng với bảng giá chủ xe: 6 trang tĩnh, 26 bài legacy, 213 bài factory (5 lô revise-published, 464 cặp old→new), 68 bài hiển thị khối giá hiện hành",
-      "evidence": "FACT (main d794f64b, price-consistency.csv): factory MISMATCH 155 cụm/56 tệp, REVIEW 26/19, UNBOUND_STALE 36/24 — toàn bộ nằm trong 217 cụm của 74 tệp: 68 bài NOTICE_LAYER (có khối giá hiện hành) + 6 bài REVIEWED_FALSE_POSITIVE đã đọc tay; 0 cụm OPEN; trang tĩnh và legacy 0",
-      "next": "68 bài còn giá cũ trong thân bài: xem SEO-115"
-    },
-    {
-      "id": "SEO-111",
-      "status": "DONE",
-      "what": "scripts/factory/revise-published.py (plan/apply/verify/rollback) — đường bảo trì chính thức sửa bài PUBLISHED có evidence",
-      "evidence": "PR #46 (3fbc0e45); test_revise_published 17 + test_price_phrases 19"
-    },
-    {
-      "id": "SEO-112",
-      "status": "DONE",
-      "what": "120 văn bản đối chiếu; 15 bài sửa gốc, 22 bài khối đính chính, 3 bài sắc thái chờ chủ duyệt",
-      "evidence": "PR #48 (a11be2e2); PR #49 (9a6460d7); PR #51 (aa8b6d82); PR #60 (04871898); PR #61 (926b4287)"
-    },
-    {
-      "id": "SEO-113",
-      "status": "DONE",
-      "what": "3 lớp hiển thị theo dữ liệu (không đổi byte bài): legal-notice 22 bài, price-notice 68 bài, topic-siblings 107 bài",
-      "evidence": "PR #49 (9a6460d7), #50 (ea45d355), #53 (d794f64b)"
-    },
-    {
-      "id": "SEO-114",
-      "status": "BLOCKED_OWNER_INPUT",
-      "why": "Phí trễ 20.000đ/giờ (và \"trễ quá 6 tiếng tính thêm một ngày\") xuất hiện ở 9 trang tĩnh + 14 bài legacy nhưng không có trong data/business-facts.json",
-      "next": "Chủ xác nhận mức phí trễ; nếu xác nhận thì thêm vào business-facts.json rồi đồng bộ; không tự suy đoán"
-    },
-    {
-      "id": "SEO-115",
-      "status": "BLOCKED_OWNER_APPROVAL",
-      "why": "91 bài PUBLISHED chưa sửa được nội dung gốc: 79 lệch hash evidence (reattest plan 81 bài, trừ 2 bài về mức phạt bị gắn cờ nhầm: 28 ELIGIBLE_PROPOSAL_AWAITING_OWNER_APPROVAL, 50 FRESH_QA_FAILED, 1 MANUAL_REVIEW_REQUIRED) + 12 bài title/luận điểm gắn giá cũ; 90 bài đã có khối đính chính hiển thị",
-      "next": "Chủ duyệt reattest-legacy-qa.py apply cho 28 bài (--approval-ref) rồi revise-published; 50 bài FRESH_QA_FAILED cần đường gộp reattest+revise hoặc viết lại; 12 bài title-bound cần chủ quyết định; xem content-fix-blocked.csv"
-    },
-    {
-      "id": "SEO-116",
-      "status": "BLOCKED_OWNER_APPROVAL",
-      "why": "21 bài lệch hash còn sai/lỗi thời về pháp lý (19 có khối đính chính + BLG-00634 + BLG-00869)",
-      "next": "Chủ duyệt reattest-legacy-qa.py apply (--approval-ref) rồi sửa gốc qua revise-published; xem legal-verification.csv + content-fix-blocked.csv"
-    },
-    {
-      "id": "SEO-117",
-      "status": "DONE",
-      "what": "11 bài intact sửa gốc pháp lý (lô legal-02 và legal-03)",
-      "evidence": "PR #60 (04871898); PR #61 (926b4287)"
-    },
-    {
-      "id": "SEO-118",
-      "status": "DONE",
-      "what": "5 cặp REVIEW đã rà (BLG-00228 chủ lực; 4 cặp khác intent: liên kết hai chiều) + sổ chủ lực 49 nhóm theo intent",
-      "evidence": "PR #61 (926b4287); PR #63 (e5e4c542)"
-    },
-    {
-      "id": "SEO-119",
-      "status": "DONE",
-      "what": "Hoàn cọc/mức cọc đồng bộ văn bản chủ duyệt (6 trang tĩnh, 4 bài legacy); BLG-01110 BLOCKED_OWNER_APPROVAL",
-      "evidence": "PR #62 (2b749fcd)"
-    },
-    {
-      "id": "SEO-120",
-      "status": "DONE",
-      "what": "3 bài lệ phí (BLG-05609, BLG-05175, BLG-05973) ghi chính sách miễn/giảm lệ phí có thời hạn theo TT 117/2026/TT-BTC",
-      "evidence": "PR #64 (829c484f)",
-      "next": "Từ 01/3/2027 rà lại 3 ghi chú (chính sách hết hạn 28/02/2027) qua revise-published"
-    },
-    {
-      "id": "SEO-121",
-      "status": "DONE",
-      "what": "12 tệp (trang giá xe số, 8 bài legacy, 3 bài factory) bỏ cam kết hoàn cọc/mức cọc vượt văn bản chủ duyệt; BLG-00529, 00533, 01539 BLOCKED_OWNER_APPROVAL",
-      "evidence": "PR #65 (067bbdd2)",
-      "next": "Chủ duyệt reattest để sửa 3 bài lệch hash; câu hoàn cọc mới viết phải theo văn bản chủ duyệt"
-    },
-    {
-      "id": "SEO-201",
-      "status": "DONE",
-      "what": "Title: hậu tố ngắn ' | Nguyễn Tú' + seo_title 63 hub/10 trang tĩnh + meta description hub 110–160 ký tự",
-      "audit": "HM-01, HM-03, HM-06, KW-03"
-    },
-    {
-      "id": "SEO-202",
-      "status": "DONE",
-      "what": "Schema: LocalBusiness (phường, VN, giờ từ dữ liệu, hasMap, areaServed), WebSite publisher, author.url, dateModified 254 bài (khóa article_id), BreadcrumbList 14 bài",
-      "audit": "SD-01, SD-02, SD-04, SD-05, SD-06"
-    },
-    {
-      "id": "SEO-203",
-      "status": "DONE",
-      "what": "Kiến trúc: /du-lich/ đủ 6 hub; trang giá ↔ hub; 'Chủ đề liên quan' 26 hub; anchor về đúng silo",
-      "audit": "IL-01, IL-04, IL-05, KW-01"
-    },
-    {
-      "id": "SEO-204",
-      "status": "DONE",
-      "what": "Ảnh/OG: max-image-preview:large, twitter summary, gỡ GPS EXIF lossless, WebP responsive trang chủ, logo 96px. og:image ảnh xe thật cho 11 trang: CHƯA bật — chờ chủ xác nhận quyền dùng ảnh (IMG-03, SEO-210); template đã hỗ trợ page.image",
-      "audit": "IMG-01, IMG-03, IMG-04, IMG-06, IMG-07, PERF-01, PERF-04"
-    },
-    {
-      "id": "SEO-205",
-      "status": "DONE",
-      "what": "Accessibility: tương phản AA, gạch chân link trong đoạn văn, scroll-padding html, hộp trợ lý giữ/trả focus, heading",
-      "audit": "A11Y-01..05, HM-07, HM-08, IMG-08"
-    },
-    {
-      "id": "SEO-206",
-      "status": "DONE",
-      "what": "Crawl: mô tả 231 trang phân trang hub, chuẩn hóa 46 href thô, feed autodiscovery 50 bài, bỏ hreflang tự trỏ",
-      "audit": "CRAWL-02, CRAWL-03, CRAWL-06, HM-05"
-    },
-    {
-      "id": "SEO-207",
-      "status": "DONE",
-      "what": "Dữ liệu sai: giá 50cc trên /gioi-thieu/, meta + FAQ /bang-gia-xe-50cc/; trợ lý trả lời 50cc/cọc/giao xe đúng business-facts",
-      "audit": "KW-04, LCRO-03, LCRO-04"
-    },
-    {
-      "id": "SEO-209",
-      "status": "DONE",
-      "what": "Đợt 5: 9 phản biện. Làm: KW-06 (bảng giá 3 hub thuê), KW-08 (sổ cannibalization nhóm Wave), POSTHOC-5 (trợ lý 50cc, dòng giá 50cc /gioi-thieu/). Bác: KW-02, KW-05, KW-09, PERF-02, PERF-03B, LCRO-09 (lý do trong wave4-changes.json -> batch5.verdicts).",
-      "commit": "2ea6120b"
-    },
-    {
-      "id": "SEO-212",
-      "status": "DONE",
-      "audit": "A11Y-06",
-      "what": "Tương phản nhãn 'Đang mở' (mọi trang, giờ mở cửa) 3,07:1 -> 5,14:1 qua token --color-success chế độ sáng",
-      "commit": "2ea6120b"
-    },
-    {
-      "id": "SEO-213",
-      "status": "BLOCKED_OWNER_INPUT",
-      "why": "Phát sinh từ phản biện đợt 5, cần chủ quyết: (1) tiêu đề/meta BLG-03561 (tiền đề 'chỉ niêm yết giá ngày' đã cũ; đang có lớp giá hiện hành); (2) _data/pricing.yml mô tả Honda Wave 'Xe côn truyền thống' (hiện trên 48 trang + 3 hub thuê) — Wave là xe số không côn tay, cần chủ xác nhận câu chữ; (3) /gioi-thieu/ 'Giá theo tháng là mức ưu đãi nhất' — từ 'ưu đãi' thuộc danh sách tránh, đề xuất 'giá tính theo ngày thấp nhất'; (4) BlogPosting author: giữ Person 'Nguyễn Tú' hay chuyển Organization; (5) khi có Search Console: kiểm BLG-00909/BLG-01517 có ăn từ khóa 'thuê xe máy phố cổ hà nội' thay BLG-00427 không (KW-09); (6) nếu muốn bài chủ lực ở pillar (KW-05) hoặc gộp CSS (PERF-02): làm theo điều kiện phản biện ghi trong batch5.verdicts.",
-      "next": "Xem mục 11 của wave4-2026-10-31.md"
-    },
-    {
-      "id": "SEO-208",
-      "status": "DONE",
-      "audit": "CRAWL-01",
-      "commit": "41b4b193",
-      "what": "sitemap <lastmod> 254 bài đã sửa = ngày sửa thật (sitemap.xml nguồn, H7c, runbook revise). Live xác minh 254/254."
-    },
-    {
-      "id": "SEO-103",
-      "status": "DONE",
-      "why": "related-articles quét where ~30% build còn lại",
-      "next": "Thiết kế ảnh chụp thứ tự cụm trong _data, làm mới có kiểm soát (chạm vùng publisher)",
-      "commit": "41b4b193",
-      "what": "related-articles + khung trang chung qua include_cached (không đổi publisher); gate build 10m16s -> 4m05s, Pages build 10m57s -> 3m18s; HTML giữ nguyên byte"
-    },
-    {
-      "id": "SEO-210",
-      "status": "BLOCKED_OWNER_INPUT",
-      "why": "Cần chủ: GA4 ID + Search Console blog (LCRO-02/SEO-109); công khai quy trình nội dung AI (LCRO-01, bản nháp trong báo cáo); quy tắc không bịa trải nghiệm ngôi thứ nhất (LCRO-06); sửa bio about.me (LCRO-07); danh mục GBP; ảnh thật (IMG-05); xác nhận chính sách chưa có trong business-facts (LCRO-12) | Đợt 6: LCRO-10a nút WhatsApp trong CTA HOÃN tới khi có GA4 (đo baseline trước); BLG-06277 câu ngôi thứ nhất 'tôi đọc' (dòng 55) vào danh sách LCRO-06; cần chủ quyết có cho phép cách viết biên tập 'chúng tôi kiểm/không xác minh được' (BLG-06268, 06271, 06272).",
-      "next": "Xem mục 8 của wave4-2026-10-31.md"
-    },
-    {
-      "id": "SEO-211",
-      "status": "BLOCKED_OWNER_APPROVAL",
-      "why": "Engine factory: gate parent_id/child_id khớp taxonomy+matrix; generator danh sách dùng giá trị matrix (10 bài chưa vào hub); cảnh báo title > 70 ký tự; chặn chủ đề chỉ đổi tên xe/dịp | Đợt 6 (32 bài mới BLG-06251, 06252, 06261..06290): 32/32 tiêu đề > 70 ký tự (trung vị 111), 16/32 slug cắt giữa từ; 122 hàng PLANNED trung vị 112 ký tự; lựa chọn (c) của HM-02 không còn vì R30A/B/C đã thành B155 PLANNED (dbd56ae4). Không có công cụ được phép đổi tiêu đề/bỏ hàng PLANNED (cần công cụ factory mới, chủ duyệt). KW-08: 06406/03948 và 06337/03623 nhiều khả năng trùng ý định (06337 hết thời sự sau 29/11/2026); 06400/03734, 06370/04615 là góc khác — cần brief writer.",
-      "audit": "IL-03, KW-07, HM-02, KW-08"
-    },
-    {
-      "id": "SEO-215",
-      "status": "MONITOR",
-      "what": "Theo dõi độ mới bài gắn sự kiện: BLG-06271 (cấm xe đêm Lâm Du tới 25/02/2027 hoặc thông báo mới của Sở Xây dựng); BLG-06272 (tiêu đề giả định cầu Long Biên đóng, thân bài nói cầu vẫn mở 31/10/2026 — kiểm khi có thông báo đóng cầu); BLG-06266 (mùa đông 2026–27, kiểm 01/2027); BLG-06267 (hướng dẫn sắp xếp xã của Bộ Nội vụ 9/2026). enrich-inventory chỉ gắn FRESHNESS_REVIEW cho 06266, 06267.",
-      "next": "Sửa chỉ qua _data/legal-notices.json hoặc revise-published.py (chủ duyệt)."
-    },
-    {
-      "id": "TC-01..TC-14",
-      "status": "DONE",
-      "what": "Đợt 6 (29/11/2026): re-attest 294 evidence, sửa gốc 7 bài pháp lý, a11y, khóa retire apply, công cụ phục hồi, gộp đợt 5, tái tạo Master Matrix — chi tiết fix-log.csv",
-      "next": ""
-    },
-    {
-      "id": "TC-ISS-14",
-      "status": "BLOCKED_OWNER_DECISION",
-      "what": "5 bài PUBLISHED có evidence lệch hash không công cụ chuẩn nào xử lý được: BLG-00484, 00485, 00493, 01478, 01479",
-      "next": "Chủ chọn hướng (SEO_ISSUES.csv ISS-14)"
-    },
-    {
-      "id": "TC-ISS-19",
-      "status": "BLOCKED_OWNER_DECISION",
-      "what": "Chưa lấy được snapshot Search Console mới của blog sau 15/11",
-      "next": "Chủ bật property blog trong connector hoặc đồng ý tạo project (ISS-19)"
-    },
-    {
-      "id": "TC-ISS-15",
-      "status": "OPEN",
-      "what": "Hàng đợi 92 PLANNED < 100; vùng chủ đề thương mại đã bão hòa",
-      "next": "Batch chủ đề mới thật, khác intent"
-    },
-    {
-      "id": "TC-ISS-16",
-      "status": "OPEN",
-      "what": "Chưa có bước so SHA Pages đã deploy với main; quality-gate không chạy khi chỉ đổi assets/**",
-      "next": "Chủ duyệt bổ sung kiểm tra chỉ-đọc"
-    },
-    {
-      "id": "TC-UNBLOCKED",
-      "status": "OPEN",
-      "what": "74 bài CONTENT_FIX_UNBLOCKED: từng bị chặn sửa vì evidence lệch, nay nguyên vẹn",
-      "next": "Rà lại phần cần sửa trong content-fix-blocked.csv theo lô"
-    },
-    {
-      "id": "TC-ISS-17",
-      "status": "OWNER_REVIEW",
-      "what": "_data/seo-leads.yml lệch đầu ra build-leads.py ở 3 hub",
-      "next": "Chủ quyết định (leads-drift.md)"
-    },
-    {
-      "id": "TC-ISS-18",
-      "status": "OWNER_REVIEW",
-      "what": "227 nhánh remote hết vai trò chưa xóa",
-      "next": "Chủ xóa theo audits/branches.csv"
-    },
-    {
-      "id": "TC-ISS-20",
-      "status": "NOT_RUN",
-      "what": "Firefox, WebKit, quét secret toàn lịch sử, Core Web Vitals thực địa",
-      "next": "Lô kiểm thử kế tiếp"
-    }
-  ],
-  "resume": [
-    "git pull --ff-only origin main; đọc reports/factory/seo-master/fix-log.csv và content-fix-blocked.csv trước khi làm",
-    "Build cục bộ: jekyll build --destination /tmp/site (Jekyll 3.10.0, minima 2.5.1, jekyll-sitemap, jekyll-feed, kramdown-parser-gfm); ~12 phút",
-    "python3 scripts/seo/build-inventory.py --site /tmp/site --graph-out /tmp/graph.json && python3 scripts/seo/build-matrix.py --graph /tmp/graph.json && python3 scripts/seo/build-leads.py && python3 scripts/seo/enrich-inventory.py  (enrich luôn chạy sau cùng)",
-    "python3 scripts/seo/check-regressions.py --site /tmp/site  (phải PASS 9/9); python3 scripts/seo/check-price-consistency.py; python3 scripts/seo/build-price-notices.py --check; python3 scripts/seo/build-topic-links.py --check",
-    "Sửa nội dung bài PUBLISHED chỉ qua scripts/factory/revise-published.py (evidence nguyên vẹn) hoặc reattest-legacy-qa.py (cần --approval-ref của chủ); không sửa tay _posts/data/qa",
-    "Chỉ chạm hạng mục OPEN/BLOCKED khi có quyết định của chủ; không làm lại hạng mục DONE; ghi mọi đợt vào fix-log.csv (CRLF)",
-    "Xác minh live: Nimble nimble_extract với output_format=simplified_html, driver=vx6 (đọc được <head>); Firecrawl hết tín dụng",
-    "Sổ chủ lực nhóm trùng khóa: scripts/seo/cannibalization-leads.json; sau khi sửa chạy scripts/seo/build-matrix.py --graph <graph>, build-leads.py, enrich-inventory.py, build-topic-links.py, build-cannibalization-classification.py",
-    "Sửa pháp lý bài intact: scripts/factory/revise-published.py (đã dùng cho lô legal-01/02/03/04); đối chiếu văn bản: legal-verification.json (120 văn bản, có nguồn + câu trích)",
-    "Từ 01/3/2027: rà BLG-05609, BLG-05175, BLG-05973 (ghi chú Thông tư 117/2026/TT-BTC hết hạn 28/02/2027) và gỡ/cập nhật qua revise-published",
-    "Hoàn cọc: chỉ dùng văn bản chủ duyệt \"theo điều khoản hợp đồng sau khi bàn giao xe và hoàn thành các nghĩa vụ liên quan\"; không viết \"hoàn trả đầy đủ\", không gắn cọc với thời gian thuê"
-  ],
-  "do_not": [
-    "đổi URL/slug/canonical hàng loạt (không có 301)",
-    "sửa tay _posts, matrix, data/qa, checkpoint nhà máy (chỉ revise-published.py hoặc reattest-legacy-qa.py có chủ duyệt)",
-    "chạy reattest-legacy-qa.py apply khi chưa có --approval-ref của chủ (AGENTS.md)",
-    "sửa workflow publisher/writer; chiếm lease của writer khác",
-    "đổi H1/title/meta/hero trang chủ đã duyệt",
-    "đổi NAP/giá/cọc/giờ hoặc thêm phí trễ/bảo hiểm/hoàn cọc khi chưa có trong data/business-facts.json"
-  ],
-  "ci": {
-    "pages_run": "5494 success (build 5m51s, deploy 19s)",
-    "quality_gate_run": "1276: job gate success 10m43s; job engine-tests failure = 2 suite đỏ sẵn trên main (giống hệt run 1275 ở 4f61156e)",
-    "engine_commit_checked": "ba59ea27",
-    "pages_run_94d2cb49": "5495 success (build 9m59s, deploy 19s)",
-    "quality_gate_run_94d2cb49": "1277: job gate success 13m16s; job engine-tests failure (904s) = cùng 2 suite/3 test đỏ như 1275 và 1276 (đã đọc log)",
-    "build_time_note": "Runner GitHub dao động: Pages build 5m51s, 9m59s, 5m56s cho cùng nội dung site (trước sửa 18m05s). Theo dõi biên 20 phút của job gate (mẫu cao nhất 13m16s toàn job).",
-    "pages_run_316f01e0": "5497 success (build 5m56s, deploy 23s)",
-    "quality_gate_run_316f01e0": "1278: job gate success 8m25s (19 bước); job engine-tests failure (1072s trong suite, job 17m52s) = cùng 2 suite/3 test đỏ như 1275/1276/1277 (đã đọc log)",
-    "live_verification": "2026-10-23: trang chủ khớp frozen-homepage.json (title/meta/og/canonical/H1/hero), phân trang sâu 45 liên kết, bài mẫu 1 canonical + 1 H1, robots.txt, sitemap 6842 URL trùng bản build",
-    "pages_run_709fa118": "5499 success (02:28:56 -> 02:37:16Z, 8m20s)"
+  {
+   "id": "SEO-007",
+   "status": "DONE",
+   "what": "Giới thiệu 62 pillar/hub (12.789 từ)",
+   "evidence": "validate-hub-intros.py PASS; live /thue-xe/thue-thang/ hiển thị"
   },
-  "enrichment_commit": "316f01e0e7d61170c768997cca118869d0b330f4",
-  "origin_main_before_wave2": "4f61156e5331be4559b947a56e59b2bcd8b9f355 → b96f69f73 (người vận hành sửa test) → wave 2 bên dưới",
-  "head_before_records_commit": "d794f64b01db07ab79ba04374534030a4c6487ca",
-  "wave2": {
-    "date": "2026-10-23",
-    "authority": "MASTER WORK — NGUYỄN TÚ BLOG SEO FULL REPAIR A–Z (chủ phê duyệt AI sửa lỗi phù hợp, tạo PR, kiểm thử, merge khi đạt điều kiện an toàn; sửa bài PUBLISHED qua bảo trì + re-attestation + QA hợp lệ)",
-    "merged_prs": {
-      "43": {
-        "merge_commit": "b322c800",
-        "title": "seo(slug): audit 1.410 URL thiếu chữ đ, bản đồ OLD→NEW, BLOCKED_INFRA_301, test chặn tái diễn",
-        "gate": {
-          "run": 1281,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 548,
-            "Engine": 738
-          }
-        },
-        "pages": {
-          "run_number": 5502,
-          "run_id": 39912269142,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 554
-        }
-      },
-      "44": {
-        "merge_commit": "a89dd8c9",
-        "title": "fix(pricing): đồng bộ giá tuần/tháng với bảng giá chủ cửa hàng và website chính",
-        "gate": {
-          "run": 1282,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 804,
-            "Engine": 660
-          }
-        },
-        "pages": {
-          "run_number": 5504,
-          "run_id": 39914279397,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 451
-        }
-      },
-      "45": {
-        "merge_commit": "002ac9c9",
-        "title": "seo(content): đồng bộ giá tuần/tháng trong 23 bài legacy, rút gọn 4 meta, sửa H1 lạc",
-        "gate": {
-          "run": 1284,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 34,
-            "Engine": 0
-          }
-        },
-        "pages": {
-          "run_number": 5503,
-          "run_id": 39913239237,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 607
-        }
-      },
-      "46": {
-        "merge_commit": "3fbc0e45",
-        "title": "feat(factory): revise-published.py — đường bảo trì chính thức sửa nội dung bài PUBLISHED có evidence",
-        "gate": {
-          "run": 1289,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 793,
-            "Engine": 889
-          }
-        },
-        "pages": {
-          "run_number": 5507,
-          "run_id": 39920905645,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 531
-        }
-      },
-      "47": {
-        "merge_commit": "205be933",
-        "title": "fix(pricing): sửa nốt giá tháng Air Blade 1.400.000đ còn sót trong bang-gia-xe-ga",
-        "gate": {
-          "run": null,
-          "conclusion": null,
-          "jobs_seconds": {}
-        },
-        "pages": {
-          "run_number": 5505,
-          "run_id": 39917966213,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 672
-        }
-      },
-      "48": {
-        "merge_commit": "a11be2e2",
-        "title": "fix(content): Wave có giá tuần/tháng theo bảng giá chủ xe (2 bài legacy) và dẫn đúng TT 108/2026 (BLG-00314)",
-        "gate": {
-          "run": 1290,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 30,
-            "Engine": -1
-          }
-        },
-        "pages": {
-          "run_number": 5506,
-          "run_id": 39919225331,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 596
-        }
-      },
-      "49": {
-        "merge_commit": "9a6460d7",
-        "title": "feat(content): lớp \"Lưu ý cập nhật pháp lý\" có nguồn chính thức cho 22 bài chưa sửa được nội dung gốc",
-        "gate": {
-          "run": 1292,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 858,
-            "Engine": 1093
-          }
-        },
-        "pages": {
-          "run_number": 5508,
-          "run_id": 39924066456,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 474
-        }
-      },
-      "50": {
-        "merge_commit": "ea45d355",
-        "title": "feat(seo): liên kết ngữ cảnh \"Cùng chủ đề\" cho 49 nhóm bài trùng từ khóa chính (107 bài)",
-        "gate": {
-          "run": 1296,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 569,
-            "Engine": 1130
-          }
-        },
-        "pages": {
-          "run_number": 5510,
-          "run_id": 39926152151,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 608
-        }
-      },
-      "51": {
-        "merge_commit": "aa8b6d82",
-        "title": "fix(content): đính chính pháp lý 3 bài PUBLISHED qua revise-published (lô revise-20261023-legal-01)",
-        "gate": {
-          "run": 1295,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 796,
-            "Engine": 1138
-          }
-        },
-        "pages": {
-          "run_number": 5509,
-          "run_id": 39924967708,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 631
-        }
-      },
-      "53": {
-        "merge_commit": "d794f64b",
-        "title": "feat(content): khối \"Giá thuê tham khảo hiện hành\" cho 68 bài còn giá cũ mà chưa sửa được nội dung gốc",
-        "gate": {
-          "run": 1307,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 767,
-            "Engine": 1139
-          }
-        },
-        "pages": {
-          "run_number": 5516,
-          "run_id": 39948121733,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 542
-        }
-      },
-      "54": {
-        "merge_commit": "51be40d8",
-        "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 5/5 (21 bài, revise-published)",
-        "gate": {
-          "run": 1300,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 549,
-            "Engine": 1099
-          }
-        },
-        "pages": {
-          "run_number": 5511,
-          "run_id": 39928808328,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 317
-        }
-      },
-      "55": {
-        "merge_commit": "b2374a12",
-        "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 1/5 (50 bài, revise-published)",
-        "gate": {
-          "run": 1301,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 600,
-            "Engine": 1143
-          }
-        },
-        "pages": {
-          "run_number": 5513,
-          "run_id": 39929436641,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 98
-        }
-      },
-      "56": {
-        "merge_commit": "799afb54",
-        "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 4/5 (42 bài, revise-published)",
-        "gate": {
-          "run": 1302,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 725,
-            "Engine": 961
-          }
-        },
-        "pages": {
-          "run_number": 5512,
-          "run_id": 39929332666,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 54
-        }
-      },
-      "57": {
-        "merge_commit": "29189f71",
-        "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 2/5 (50 bài, revise-published)",
-        "gate": {
-          "run": 1303,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 1004,
-            "Engine": 773
-          }
-        },
-        "pages": {
-          "run_number": 5514,
-          "run_id": 39929584531,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 650
-        }
-      },
-      "58": {
-        "merge_commit": "a44a1885",
-        "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 3/5 (50 bài, revise-published)",
-        "gate": {
-          "run": 1304,
-          "conclusion": "success",
-          "jobs_seconds": {
-            "Qualit": 994,
-            "Engine": 1138
-          }
-        },
-        "pages": {
-          "run_number": 5515,
-          "run_id": 39948101489,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 93
-        }
-      }
-    },
-    "counts": {
-      "posts_fixed_at_source_legacy": 26,
-      "posts_fixed_at_source_factory": 216,
-      "static_pages_fixed": 6,
-      "posts_with_legal_notice": 22,
-      "posts_with_price_notice": 68,
-      "posts_with_topic_links": 107,
-      "cannibalization_groups": 49,
-      "legal_instruments_verified": 44
-    },
-    "live_verification": "Pages #5516 (d794f64b) SUCCESS; trang chủ khớp từng ký tự bản duyệt (H1, SEO title, meta description, hero, canonical); robots.txt đúng; sitemap live 6.842 URL = bản build (0 lệch); 3 bài sửa giá + 1 bài pháp lý + 2 trang khối hiển thị kiểm đúng",
-    "not_done": [
-      "SEO-101 (1.410 slug) BLOCKED",
-      "SEO-115 (91 bài) BLOCKED_OWNER_APPROVAL",
-      "SEO-114 phí trễ BLOCKED_OWNER_INPUT",
-      "SEO-109 Search Console của blog: UNKNOWN"
-    ]
+  {
+   "id": "SEO-008",
+   "status": "DONE",
+   "what": "Khối 'Bài nên đọc trước' 47 hub/204 liên kết",
+   "evidence": "live /thue-xe/thue-thang/ hiển thị 5 liên kết"
   },
-  "wave3": {
-    "date": "2026-10-23",
-    "authority": "MASTER WORK — CONTINUE SEO /BLOG NGUYỄN TÚ (chủ phê duyệt sửa lỗi SEO an toàn, tạo PR, merge khi CI/QA/quy tắc repository đạt; không cần hỏi lại từng bài/PR thông thường)",
-    "merged_prs": {
-      "59": {
-        "merge_commit": "c7a96fd5",
-        "title": "docs(seo-master): hồ sơ đợt 2 (23/10/2026) — kiểm kê lại, fix-log, checkpoint, xác minh live",
-        "gate": null,
-        "gate_run": null,
-        "pages": {
-          "run_number": 5517,
-          "run_id": 39952653303,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 674
-        },
-        "gate_on_push_to_main": "— (không kích hoạt: PR chỉ đổi báo cáo/`.md` gốc ngoài bộ lọc path)"
-      },
-      "60": {
-        "merge_commit": "04871898",
-        "title": "fix(content): đính chính pháp lý 10 bài PUBLISHED qua revise-published (lô legal-02)",
-        "gate": "success",
-        "gate_run": 1314,
-        "pages": {
-          "run_number": 5519,
-          "run_id": 39955494295,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 508
-        },
-        "gate_on_push_to_main": "#1320 success"
-      },
-      "61": {
-        "merge_commit": "926b4287",
-        "title": "fix(content): đính chính BLG-05045 (lô legal-03) và phân biệt intent 5 cặp bài legacy REVIEW",
-        "gate": "success",
-        "gate_run": 1315,
-        "pages": {
-          "run_number": 5520,
-          "run_id": 39956394341,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 658
-        },
-        "gate_on_push_to_main": "#1321 success"
-      },
-      "62": {
-        "merge_commit": "2b749fcd",
-        "title": "fix(content): tiền cọc hoàn trả theo điều khoản hợp đồng — đúng văn bản chủ cửa hàng đã duyệt",
-        "gate": "success",
-        "gate_run": 1318,
-        "pages": {
-          "run_number": 5518,
-          "run_id": 39955065718,
-          "conclusion": "cancelled",
-          "status": "completed",
-          "seconds": 243
-        },
-        "gate_on_push_to_main": "#1319 success"
-      },
-      "63": {
-        "merge_commit": "e5e4c542",
-        "title": "seo(cannibalization): sổ URL chủ lực rà theo intent thay cho \"bài dài nhất\" (49 nhóm, 107 bài)",
-        "gate": "success",
-        "gate_run": 1317,
-        "pages": {
-          "run_number": 5521,
-          "run_id": 39959368743,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 538
-        },
-        "gate_on_push_to_main": "#1322 success"
-      },
-      "64": {
-        "merge_commit": "829c484f",
-        "title": "fix(content): ghi chính sách miễn/giảm lệ phí có thời hạn (TT 117/2026/TT-BTC) vào 3 bài lệ phí",
-        "gate": "success",
-        "gate_run": 1323,
-        "pages": {
-          "run_number": 5522,
-          "run_id": 39963355315,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 717
-        },
-        "gate_on_push_to_main": "#1326 success"
-      },
-      "65": {
-        "merge_commit": "067bbdd2",
-        "title": "fix(content): bỏ cam kết hoàn cọc đầy đủ/ngay và mức cọc theo thời gian thuê (trang giá xe số, 7 bài legacy, 3 bài factory)",
-        "gate": "success",
-        "gate_run": 1325,
-        "pages": {
-          "run_number": 5523,
-          "run_id": 39968701458,
-          "conclusion": "success",
-          "status": "completed",
-          "seconds": 422
-        },
-        "gate_on_push_to_main": "#1327 success"
-      }
-    },
-    "counts": {
-      "legal_instruments_verified": 120,
-      "posts_freshness_note_legal_04": 3,
-      "revise_lots_total": 10,
-      "revise_posts_total": 233,
-      "deposit_02_files": 12,
-      "legal_instruments_with_claim_issues": 16,
-      "posts_with_legal_claim_issues": 33,
-      "posts_fixed_at_source_legal_wave3": 11,
-      "legacy_pair_posts_edited": 10,
-      "legacy_deposit_wording_posts": 4,
-      "static_pages_deposit_wording": 6,
-      "cannibalization_groups_reviewed": 49,
-      "cannibalization_same_intent": 30,
-      "cannibalization_distinct_angle": 19,
-      "cannibalization_lead_changed": 16,
-      "content_fix_blocked_rows": 97
-    },
-    "live_verification": "Pages #5523 (067bbdd2, HEAD main cuối đợt 3) SUCCESS 14:19:53 → 14:26:55Z (7 phút 02 giây); trang chủ khớp từng ký tự bản duyệt (H1, SEO title, meta description, hero, canonical); robots.txt đúng; sitemap live 6.842 URL trùng hoàn toàn bản build (0 thừa, 0 thiếu); các bài sửa đợt 3 hiển thị đúng như dự kiến (bảng bên dưới); thứ hạng/lập chỉ mục của blog = UNKNOWN (chưa có Search Console)",
-    "not_done": [
-      "SEO-101 (1.410 slug) BLOCKED_INFRA_301",
-      "SEO-115 (91+ bài) BLOCKED_OWNER_APPROVAL",
-      "SEO-116 (21 bài pháp lý lệch hash) BLOCKED_OWNER_APPROVAL",
-      "SEO-114 phí trễ BLOCKED_OWNER_INPUT",
-      "SEO-109 Search Console của blog: UNKNOWN",
-      "giá cũ còn trên website chính (ngoài repo): /thue-xe-may-o-pho-co/ Wave 600–700k/tuần, Air Blade 1.400.000/tháng"
-    ],
-    "origin_main_before_wave3": "c7a96fd575ff42c056d7a24b3358c4a78b15f7c0",
-    "head_before_records_commit": "067bbdd2c68437f10aa99b41be3c03754efc0e41",
-    "impact_since_homepage_approval": {
-      "base": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
-      "posts_source_changed": 275,
-      "pages_source_changed": 70,
-      "display_layer_urls_union": 195,
-      "urls_touched_union_posts_and_display": 466,
-      "note": "FACT từ git diff + _data; chưa kể mẫu dùng chung đổi trên toàn 6.844 trang; bài mới do writer xuất bản không tính"
-    },
-    "wave3_only": {
-      "posts_modified": 36,
-      "static_pages_modified": 6,
-      "sibling_blocks_reordered": 11,
-      "note": "so với c7a96fd5 (hồ sơ đợt 2): 36 bài trong _posts + 6 trang tĩnh; 11 bài đổi thứ tự liên kết cùng chủ đề do sổ chủ lực"
-    }
+  {
+   "id": "SEO-009",
+   "status": "DONE",
+   "what": "Footer/menu nổi bật + Xe 50cc, Honda Vision",
+   "evidence": "live trang chủ và hub"
   },
-  "wave4": {
-    "date": "2026-10-31",
-    "authority": "SEO MASTER COMMAND 2026 — FULL AUTONOMOUS SEO A–Z (chủ website ủy quyền thực thi trực tiếp sửa an toàn, kiểm chứng được)",
-    "report": "reports/factory/seo-master/wave4-2026-10-31.md",
-    "audit_findings": "reports/factory/seo-master/wave4-audit-findings.json",
-    "changes": "reports/factory/seo-master/wave4-changes.json",
-    "matrix_xlsx": "reports/factory/seo-master/Master-SEO-Matrix.xlsx",
-    "research": "reports/factory/seo-master/keyword-serp-2026-10-31.json",
-    "engine_commit": "4948afae",
-    "deploy": {
-      "pages_run": 5834,
-      "pages_conclusion": "success",
-      "quality_gate_run": 1735,
-      "gate_job": "success (14m39s)",
-      "engine_tests_job": "success",
-      "quality_gate_conclusion": "success (cả 2 job)"
-    },
-    "note": "Đợt 1, 5, 6 wave 4 đã live và xác minh; còn SEO-210/211/213 (chờ chủ), SEO-215 (theo dõi)",
-    "batch5": {
-      "date": "2026-11-01",
-      "commit": "2ea6120b",
-      "deploy": {
-        "quality_gate": "run #1736 SUCCESS — job gate 14m11s (đợt 1: 14m39s), job engine tests 20m40s",
-        "pages": "run #5837 SUCCESS (04:58→05:10 UTC)"
-      },
-      "live": "live 01/11 (TinyFish ttl=0): 3 hub thuê có H2 \"Giá thuê xe máy tham khảo\" + bảng xe số/xe ga đúng _data/pricing.yml; /gioi-thieu/ có dòng giá 50cc; assistant.js có khối ưu tiên 50cc; tokens.css --color-success #007f33",
-      "verdicts": {
-        "KW-06": "IMPLEMENT_WITH_CHANGES",
-        "KW-08": "IMPLEMENT_WITH_CHANGES",
-        "POSTHOC-5": "IMPLEMENT_WITH_CHANGES",
-        "KW-02": "REJECT",
-        "KW-05": "REJECT",
-        "KW-09": "REJECT",
-        "PERF-02": "REJECT",
-        "PERF-03B": "REJECT",
-        "LCRO-09": "REJECT"
-      }
-    },
-    "batch6": {
-      "date": "2026-11-01",
-      "commit": "41b4b193",
-      "deploy": {
-        "quality_gate": "run #1742 SUCCESS cả 2 job — job gate 7m34s (bước build Jekyll 4m05s; đợt 5: 14m11s / 10m16s); engine tests 20m34s",
-        "pages": "run #5854 SUCCESS — bước Build with Jekyll 3m18s (đợt 5: 10m57s), deploy 17s"
-      },
-      "live": "live 01/11 (TinyFish/Firecrawl ttl=0): sitemap.xml HTTP 200, 1.286.546 byte = bản build, 7.117 URL, 254/254 bài đã sửa có <lastmod> mới (vd BLG-01903 10/10 -> 23/10), 0/7.117 lệch bản build; /lien-he/ chữ link Maps mới; aria-current đúng ở /thue-xe/, /lien-he/; khối 'Bài viết liên quan' BLG-01591 (nhánh dự phòng) và BLG-01903 khớp bản build",
-      "ci": "46/46 PASS (bản cuối trên a3a675b8; test_multiwriter_sim 1.424,6 s)"
-    }
+  {
+   "id": "SEO-010",
+   "status": "DONE",
+   "what": "Bộ dữ liệu SEO Master + công cụ scripts/seo",
+   "evidence": "reports/factory/seo-master/*"
   },
-  "wave6": {
-    "date": "2026-11-29",
-    "authority": "MASTER COMMAND — BLOG TOTAL CLEANUP & PRODUCTION SYNC (chủ website, 28/11/2026; thực thi tự chủ trong khuôn khổ AGENTS.md: không sửa tay _posts/ PUBLISHED, không đổi URL/canonical, không hạ quality gate, một publisher, chunk_size=2).",
-    "report": "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md",
-    "changes": "reports/factory/seo-master/fix-log.csv (TC-*) + wave6-changes.json",
-    "engine_commit": "1c1c0b38",
-    "deploy": {
-      "pages_run": "46248509393 (#5882) SUCCESS",
-      "quality_gate_runs": "46243836439, 46246134653 (PR, cả 2 job); 46246051549 (push 487b21f1)",
-      "live_audit_run": "46249429339 SUCCESS"
-    },
-    "note": "Điểm vào cho phiên mới vẫn là SEO_CHECKPOINT.json; tệp này giữ làm lịch sử đợt 1–4 và là nguồn của sheet PRIORITY BACKLOG"
+  {
+   "id": "REGRESSION-CHECKER",
+   "status": "DONE",
+   "what": "scripts/seo/check-regressions.py + frozen-homepage.json",
+   "evidence": "9/9 PASS trên bản build cuối; baseline FAIL đúng các lỗi đã sửa"
+  },
+  {
+   "id": "SEO-011",
+   "status": "DONE",
+   "what": "Làm giàu url-inventory.csv: vai trò SEO, hành động, ưu tiên P0–P4, trạng thái, rủi ro lỗi thời (INFERRED), từ khóa phụ",
+   "evidence": "scripts/seo/enrich-inventory.py; chạy lại pipeline 3 bước từ _site cho kết quả byte-giống tệp đã commit"
+  },
+  {
+   "id": "SEO-101",
+   "status": "BLOCKED",
+   "why": "1.410 slug mất chữ đ. BLOCKED_INFRA_301 (GitHub Pages không phát 301/308, chưa có edge xác minh) + permalink bất biến với revise-published.py và gắn evidence (content_sha256/matrix_row_sha256/source_path)",
+   "next": "Chủ duyệt kế hoạch OLD→NEW (slug-d-migration-map.csv, migration_ready=NO) và hạ tầng 301 đã xác minh; bài mới đã được test TestSeoSlugForms chặn tái diễn"
+  },
+  {
+   "id": "SEO-102",
+   "status": "PARTIAL",
+   "why": "107 bài/49 nhóm trùng khóa: khối \"Cùng chủ đề\" hai chiều (#50) + chủ lực đã rà theo intent (#63: 30 SAME_INTENT_MONITOR, 19 DISTINCT_ANGLE_KEEP, 16 chủ lực đổi); chưa gộp/redirect",
+   "next": "Gộp nội dung + 301 chỉ khi có hạ tầng 301, dữ liệu Search Console của blog và chủ duyệt URL chủ lực; nhóm mới phát sinh: thêm mục vào scripts/seo/cannibalization-leads.json"
+  },
+  {
+   "id": "SEO-104",
+   "status": "DONE",
+   "what": "engine-tests đã xanh (commit b96f69f7 của người vận hành); không còn đỏ sẵn trên main",
+   "evidence": "job \"Engine unit + concurrency tests\" success ở gate #44=1282, #46=1289, #49=1292, #51=1295, #50=1296"
+  },
+  {
+   "id": "SEO-106",
+   "status": "DECIDED_KEEP",
+   "why": "LocalBusiness/Organization từ _includes/seo.html chỉ với NAP đã xác minh theo docs/SCHEMA-GEO.md; chưa có bằng chứng lỗi",
+   "next": "Xem lại khi có dữ liệu Search Console của blog"
+  },
+  {
+   "id": "SEO-107",
+   "status": "DECIDED_KEEP",
+   "why": "689 trang danh sách giữ trong sitemap (đường khám phá 6.076 bài); không noindex/đổi canonical hàng loạt",
+   "next": "Quyết định lại khi có dữ liệu lập chỉ mục"
+  },
+  {
+   "id": "SEO-108",
+   "status": "DONE",
+   "what": "4 bài legacy có description > 200 ký tự đã rút gọn (#45; legacy nên sửa trực tiếp được)"
+  },
+  {
+   "id": "SEO-109",
+   "status": "OPEN",
+   "why": "Chưa có dữ liệu Search Console của blog (Windsor searchconsole chỉ có website chính và chatbot; OpenSEO chưa nối tài khoản Google). Xác minh live đã làm được bằng Nimble Extract simplified_html + vx6 (Firecrawl hết tín dụng)",
+   "next": "Chủ website thêm property blog.thuexemaynguyentu.com (hoặc sc-domain) vào Windsor/OpenSEO; khi có số liệu thì xét SEO-107 và SEO-102 theo dữ liệu thật",
+   "evidence_wave2": "2026-10-23 sau đợt 2: nguồn Search Console của blog vẫn chưa có (Windsor searchconsole chỉ có website chính và chatbot; OpenSEO chưa nối tài khoản Google) nên thứ hạng/lập chỉ mục/CTR = UNKNOWN. Xác minh live bằng Nimble Extract (simplified_html + vx6) cho trang chủ, robots.txt, sitemap (6.842 URL trùng bản build), bài đã sửa giá, bài đính chính pháp lý, khối giá hiện hành, khối cùng chủ đề"
+  },
+  {
+   "id": "LINK-CANDIDATES",
+   "status": "OPEN",
+   "what": "internal-link-candidates.csv (tối đa 25 bài/nhóm chưa liên kết về URL chủ lực)",
+   "next": "Bảo trì nhỏ có QA, từng đợt, không chèn cùng một anchor hàng loạt",
+   "decision": "Nhóm địa phương K06–K10 (Long Biên, Hoàn Kiếm, Tây Hồ, Phố Cổ, Ba Đình; còn khoảng 240 bài chưa liên kết về hub khu vực) KHÔNG chèn liên kết hàng loạt: seo-matrix-config.yml ghi website chính đã xếp hạng cho các từ khóa này (main_site_conflict RẤT CAO, INFERRED), nên chỉ thêm liên kết ngữ cảnh khi bài thật sự nói về khu vực đó và không dùng cùng một anchor thương mại. Sửa bài đã xuất bản còn bị chặn bởi SHA bằng chứng QA; hướng khả thi duy nhất là khối trong template, cần quyết định riêng."
+  },
+  {
+   "id": "SEO-110",
+   "status": "DONE",
+   "what": "Đồng bộ giá tuần/tháng với bảng giá chủ xe: 6 trang tĩnh, 26 bài legacy, 213 bài factory (5 lô revise-published, 464 cặp old→new), 68 bài hiển thị khối giá hiện hành",
+   "evidence": "FACT (main d794f64b, price-consistency.csv): factory MISMATCH 155 cụm/56 tệp, REVIEW 26/19, UNBOUND_STALE 36/24 — toàn bộ nằm trong 217 cụm của 74 tệp: 68 bài NOTICE_LAYER (có khối giá hiện hành) + 6 bài REVIEWED_FALSE_POSITIVE đã đọc tay; 0 cụm OPEN; trang tĩnh và legacy 0",
+   "next": "68 bài còn giá cũ trong thân bài: xem SEO-115"
+  },
+  {
+   "id": "SEO-111",
+   "status": "DONE",
+   "what": "scripts/factory/revise-published.py (plan/apply/verify/rollback) — đường bảo trì chính thức sửa bài PUBLISHED có evidence",
+   "evidence": "PR #46 (3fbc0e45); test_revise_published 17 + test_price_phrases 19"
+  },
+  {
+   "id": "SEO-112",
+   "status": "DONE",
+   "what": "120 văn bản đối chiếu; 15 bài sửa gốc, 22 bài khối đính chính, 3 bài sắc thái chờ chủ duyệt",
+   "evidence": "PR #48 (a11be2e2); PR #49 (9a6460d7); PR #51 (aa8b6d82); PR #60 (04871898); PR #61 (926b4287)"
+  },
+  {
+   "id": "SEO-113",
+   "status": "DONE",
+   "what": "3 lớp hiển thị theo dữ liệu (không đổi byte bài): legal-notice 22 bài, price-notice 68 bài, topic-siblings 107 bài",
+   "evidence": "PR #49 (9a6460d7), #50 (ea45d355), #53 (d794f64b)"
+  },
+  {
+   "id": "SEO-114",
+   "status": "BLOCKED_OWNER_INPUT",
+   "why": "Phí trễ 20.000đ/giờ (và \"trễ quá 6 tiếng tính thêm một ngày\") xuất hiện ở 9 trang tĩnh + 14 bài legacy nhưng không có trong data/business-facts.json",
+   "next": "Chủ xác nhận mức phí trễ; nếu xác nhận thì thêm vào business-facts.json rồi đồng bộ; không tự suy đoán"
+  },
+  {
+   "id": "SEO-115",
+   "status": "BLOCKED_OWNER_APPROVAL",
+   "why": "91 bài PUBLISHED chưa sửa được nội dung gốc: 79 lệch hash evidence (reattest plan 81 bài, trừ 2 bài về mức phạt bị gắn cờ nhầm: 28 ELIGIBLE_PROPOSAL_AWAITING_OWNER_APPROVAL, 50 FRESH_QA_FAILED, 1 MANUAL_REVIEW_REQUIRED) + 12 bài title/luận điểm gắn giá cũ; 90 bài đã có khối đính chính hiển thị",
+   "next": "Chủ duyệt reattest-legacy-qa.py apply cho 28 bài (--approval-ref) rồi revise-published; 50 bài FRESH_QA_FAILED cần đường gộp reattest+revise hoặc viết lại; 12 bài title-bound cần chủ quyết định; xem content-fix-blocked.csv"
+  },
+  {
+   "id": "SEO-116",
+   "status": "BLOCKED_OWNER_APPROVAL",
+   "why": "21 bài lệch hash còn sai/lỗi thời về pháp lý (19 có khối đính chính + BLG-00634 + BLG-00869)",
+   "next": "Chủ duyệt reattest-legacy-qa.py apply (--approval-ref) rồi sửa gốc qua revise-published; xem legal-verification.csv + content-fix-blocked.csv"
+  },
+  {
+   "id": "SEO-117",
+   "status": "DONE",
+   "what": "11 bài intact sửa gốc pháp lý (lô legal-02 và legal-03)",
+   "evidence": "PR #60 (04871898); PR #61 (926b4287)"
+  },
+  {
+   "id": "SEO-118",
+   "status": "DONE",
+   "what": "5 cặp REVIEW đã rà (BLG-00228 chủ lực; 4 cặp khác intent: liên kết hai chiều) + sổ chủ lực 49 nhóm theo intent",
+   "evidence": "PR #61 (926b4287); PR #63 (e5e4c542)"
+  },
+  {
+   "id": "SEO-119",
+   "status": "DONE",
+   "what": "Hoàn cọc/mức cọc đồng bộ văn bản chủ duyệt (6 trang tĩnh, 4 bài legacy); BLG-01110 BLOCKED_OWNER_APPROVAL",
+   "evidence": "PR #62 (2b749fcd)"
+  },
+  {
+   "id": "SEO-120",
+   "status": "DONE",
+   "what": "3 bài lệ phí (BLG-05609, BLG-05175, BLG-05973) ghi chính sách miễn/giảm lệ phí có thời hạn theo TT 117/2026/TT-BTC",
+   "evidence": "PR #64 (829c484f)",
+   "next": "Từ 01/3/2027 rà lại 3 ghi chú (chính sách hết hạn 28/02/2027) qua revise-published"
+  },
+  {
+   "id": "SEO-121",
+   "status": "DONE",
+   "what": "12 tệp (trang giá xe số, 8 bài legacy, 3 bài factory) bỏ cam kết hoàn cọc/mức cọc vượt văn bản chủ duyệt; BLG-00529, 00533, 01539 BLOCKED_OWNER_APPROVAL",
+   "evidence": "PR #65 (067bbdd2)",
+   "next": "Chủ duyệt reattest để sửa 3 bài lệch hash; câu hoàn cọc mới viết phải theo văn bản chủ duyệt"
+  },
+  {
+   "id": "SEO-201",
+   "status": "DONE",
+   "what": "Title: hậu tố ngắn ' | Nguyễn Tú' + seo_title 63 hub/10 trang tĩnh + meta description hub 110–160 ký tự",
+   "audit": "HM-01, HM-03, HM-06, KW-03"
+  },
+  {
+   "id": "SEO-202",
+   "status": "DONE",
+   "what": "Schema: LocalBusiness (phường, VN, giờ từ dữ liệu, hasMap, areaServed), WebSite publisher, author.url, dateModified 254 bài (khóa article_id), BreadcrumbList 14 bài",
+   "audit": "SD-01, SD-02, SD-04, SD-05, SD-06"
+  },
+  {
+   "id": "SEO-203",
+   "status": "DONE",
+   "what": "Kiến trúc: /du-lich/ đủ 6 hub; trang giá ↔ hub; 'Chủ đề liên quan' 26 hub; anchor về đúng silo",
+   "audit": "IL-01, IL-04, IL-05, KW-01"
+  },
+  {
+   "id": "SEO-204",
+   "status": "DONE",
+   "what": "Ảnh/OG: max-image-preview:large, twitter summary, gỡ GPS EXIF lossless, WebP responsive trang chủ, logo 96px. og:image ảnh xe thật cho 11 trang: CHƯA bật — chờ chủ xác nhận quyền dùng ảnh (IMG-03, SEO-210); template đã hỗ trợ page.image",
+   "audit": "IMG-01, IMG-03, IMG-04, IMG-06, IMG-07, PERF-01, PERF-04"
+  },
+  {
+   "id": "SEO-205",
+   "status": "DONE",
+   "what": "Accessibility: tương phản AA, gạch chân link trong đoạn văn, scroll-padding html, hộp trợ lý giữ/trả focus, heading",
+   "audit": "A11Y-01..05, HM-07, HM-08, IMG-08"
+  },
+  {
+   "id": "SEO-206",
+   "status": "DONE",
+   "what": "Crawl: mô tả 231 trang phân trang hub, chuẩn hóa 46 href thô, feed autodiscovery 50 bài, bỏ hreflang tự trỏ",
+   "audit": "CRAWL-02, CRAWL-03, CRAWL-06, HM-05"
+  },
+  {
+   "id": "SEO-207",
+   "status": "DONE",
+   "what": "Dữ liệu sai: giá 50cc trên /gioi-thieu/, meta + FAQ /bang-gia-xe-50cc/; trợ lý trả lời 50cc/cọc/giao xe đúng business-facts",
+   "audit": "KW-04, LCRO-03, LCRO-04"
+  },
+  {
+   "id": "SEO-209",
+   "status": "DONE",
+   "what": "Đợt 5: 9 phản biện. Làm: KW-06 (bảng giá 3 hub thuê), KW-08 (sổ cannibalization nhóm Wave), POSTHOC-5 (trợ lý 50cc, dòng giá 50cc /gioi-thieu/). Bác: KW-02, KW-05, KW-09, PERF-02, PERF-03B, LCRO-09 (lý do trong wave4-changes.json -> batch5.verdicts).",
+   "commit": "2ea6120b"
+  },
+  {
+   "id": "SEO-212",
+   "status": "DONE",
+   "audit": "A11Y-06",
+   "what": "Tương phản nhãn 'Đang mở' (mọi trang, giờ mở cửa) 3,07:1 -> 5,14:1 qua token --color-success chế độ sáng",
+   "commit": "2ea6120b"
+  },
+  {
+   "id": "SEO-213",
+   "status": "BLOCKED_OWNER_INPUT",
+   "why": "Phát sinh từ phản biện đợt 5, cần chủ quyết: (1) tiêu đề/meta BLG-03561 (tiền đề 'chỉ niêm yết giá ngày' đã cũ; đang có lớp giá hiện hành); (2) _data/pricing.yml mô tả Honda Wave 'Xe côn truyền thống' (hiện trên 48 trang + 3 hub thuê) — Wave là xe số không côn tay, cần chủ xác nhận câu chữ; (3) /gioi-thieu/ 'Giá theo tháng là mức ưu đãi nhất' — từ 'ưu đãi' thuộc danh sách tránh, đề xuất 'giá tính theo ngày thấp nhất'; (4) BlogPosting author: giữ Person 'Nguyễn Tú' hay chuyển Organization; (5) khi có Search Console: kiểm BLG-00909/BLG-01517 có ăn từ khóa 'thuê xe máy phố cổ hà nội' thay BLG-00427 không (KW-09); (6) nếu muốn bài chủ lực ở pillar (KW-05) hoặc gộp CSS (PERF-02): làm theo điều kiện phản biện ghi trong batch5.verdicts.",
+   "next": "Xem mục 11 của wave4-2026-10-31.md"
+  },
+  {
+   "id": "SEO-208",
+   "status": "DONE",
+   "audit": "CRAWL-01",
+   "commit": "41b4b193",
+   "what": "sitemap <lastmod> 254 bài đã sửa = ngày sửa thật (sitemap.xml nguồn, H7c, runbook revise). Live xác minh 254/254."
+  },
+  {
+   "id": "SEO-103",
+   "status": "DONE",
+   "why": "related-articles quét where ~30% build còn lại",
+   "next": "Thiết kế ảnh chụp thứ tự cụm trong _data, làm mới có kiểm soát (chạm vùng publisher)",
+   "commit": "41b4b193",
+   "what": "related-articles + khung trang chung qua include_cached (không đổi publisher); gate build 10m16s -> 4m05s, Pages build 10m57s -> 3m18s; HTML giữ nguyên byte"
+  },
+  {
+   "id": "SEO-210",
+   "status": "BLOCKED_OWNER_INPUT",
+   "why": "Cần chủ: GA4 ID + Search Console blog (LCRO-02/SEO-109); công khai quy trình nội dung AI (LCRO-01, bản nháp trong báo cáo); quy tắc không bịa trải nghiệm ngôi thứ nhất (LCRO-06); sửa bio about.me (LCRO-07); danh mục GBP; ảnh thật (IMG-05); xác nhận chính sách chưa có trong business-facts (LCRO-12) | Đợt 6: LCRO-10a nút WhatsApp trong CTA HOÃN tới khi có GA4 (đo baseline trước); BLG-06277 câu ngôi thứ nhất 'tôi đọc' (dòng 55) vào danh sách LCRO-06; cần chủ quyết có cho phép cách viết biên tập 'chúng tôi kiểm/không xác minh được' (BLG-06268, 06271, 06272).",
+   "next": "Xem mục 8 của wave4-2026-10-31.md"
+  },
+  {
+   "id": "SEO-211",
+   "status": "BLOCKED_OWNER_APPROVAL",
+   "why": "Engine factory: gate parent_id/child_id khớp taxonomy+matrix; generator danh sách dùng giá trị matrix (10 bài chưa vào hub); cảnh báo title > 70 ký tự; chặn chủ đề chỉ đổi tên xe/dịp | Đợt 6 (32 bài mới BLG-06251, 06252, 06261..06290): 32/32 tiêu đề > 70 ký tự (trung vị 111), 16/32 slug cắt giữa từ; 122 hàng PLANNED trung vị 112 ký tự; lựa chọn (c) của HM-02 không còn vì R30A/B/C đã thành B155 PLANNED (dbd56ae4). Không có công cụ được phép đổi tiêu đề/bỏ hàng PLANNED (cần công cụ factory mới, chủ duyệt). KW-08: 06406/03948 và 06337/03623 nhiều khả năng trùng ý định (06337 hết thời sự sau 29/11/2026); 06400/03734, 06370/04615 là góc khác — cần brief writer.",
+   "audit": "IL-03, KW-07, HM-02, KW-08"
+  },
+  {
+   "id": "SEO-215",
+   "status": "MONITOR",
+   "what": "Theo dõi độ mới bài gắn sự kiện: BLG-06271 (cấm xe đêm Lâm Du tới 25/02/2027 hoặc thông báo mới của Sở Xây dựng); BLG-06272 (tiêu đề giả định cầu Long Biên đóng, thân bài nói cầu vẫn mở 31/10/2026 — kiểm khi có thông báo đóng cầu); BLG-06266 (mùa đông 2026–27, kiểm 01/2027); BLG-06267 (hướng dẫn sắp xếp xã của Bộ Nội vụ 9/2026). enrich-inventory chỉ gắn FRESHNESS_REVIEW cho 06266, 06267.",
+   "next": "Sửa chỉ qua _data/legal-notices.json hoặc revise-published.py (chủ duyệt)."
+  },
+  {
+   "id": "TC-01..TC-14",
+   "status": "DONE",
+   "what": "Đợt 6 (29/11/2026): re-attest 294 evidence, sửa gốc 7 bài pháp lý, a11y, khóa retire apply, công cụ phục hồi, gộp đợt 5, tái tạo Master Matrix — chi tiết fix-log.csv",
+   "next": ""
+  },
+  {
+   "id": "TC-ISS-14",
+   "status": "DONE",
+   "what": "5 bài PUBLISHED có evidence lệch hash không công cụ chuẩn nào xử lý được: BLG-00484, 00485, 00493, 01478, 01479",
+   "next": "Đã viết lại có chủ duyệt, main 18617b10"
+  },
+  {
+   "id": "TC-ISS-19",
+   "status": "BLOCKED_EXTERNAL",
+   "what": "Chưa lấy được snapshot Search Console mới của blog sau 15/11",
+   "next": "Chủ bật property blog trong connector Console GSC"
+  },
+  {
+   "id": "TC-ISS-15",
+   "status": "DONE",
+   "what": "Hàng đợi 92 PLANNED < 100; vùng chủ đề thương mại đã bão hòa",
+   "next": "PLANNED 102"
+  },
+  {
+   "id": "TC-ISS-16",
+   "status": "OPEN",
+   "what": "Chưa có bước so SHA Pages đã deploy với main; quality-gate không chạy khi chỉ đổi assets/**",
+   "next": "Chủ duyệt bổ sung kiểm tra chỉ-đọc"
+  },
+  {
+   "id": "TC-UNBLOCKED",
+   "status": "OPEN",
+   "what": "74 bài CONTENT_FIX_UNBLOCKED: từng bị chặn sửa vì evidence lệch, nay nguyên vẹn",
+   "next": "Rà lại phần cần sửa trong content-fix-blocked.csv theo lô"
+  },
+  {
+   "id": "TC-ISS-17",
+   "status": "OWNER_REVIEW",
+   "what": "_data/seo-leads.yml lệch đầu ra build-leads.py ở 3 hub",
+   "next": "Chủ quyết định (leads-drift.md)"
+  },
+  {
+   "id": "TC-ISS-18",
+   "status": "OWNER_REVIEW",
+   "what": "227 nhánh remote hết vai trò chưa xóa",
+   "next": "Chủ xóa theo audits/branches.csv"
+  },
+  {
+   "id": "TC-ISS-20",
+   "status": "DONE",
+   "what": "Firefox, WebKit, quét secret toàn lịch sử, Core Web Vitals thực địa",
+   "next": "Không"
+  },
+  {
+   "id": "TC-ISS-21",
+   "status": "APPROVED_EXCEPTION",
+   "what": "BLG-00485, BLG-00576 giữ nguyên URL, không di trú đ->d",
+   "next": "Không"
   }
+ ],
+ "resume": [
+  "git pull --ff-only origin main; đọc reports/factory/seo-master/fix-log.csv và content-fix-blocked.csv trước khi làm",
+  "Build cục bộ: jekyll build --destination /tmp/site (Jekyll 3.10.0, minima 2.5.1, jekyll-sitemap, jekyll-feed, kramdown-parser-gfm); ~12 phút",
+  "python3 scripts/seo/build-inventory.py --site /tmp/site --graph-out /tmp/graph.json && python3 scripts/seo/build-matrix.py --graph /tmp/graph.json && python3 scripts/seo/build-leads.py && python3 scripts/seo/enrich-inventory.py  (enrich luôn chạy sau cùng)",
+  "python3 scripts/seo/check-regressions.py --site /tmp/site  (phải PASS 9/9); python3 scripts/seo/check-price-consistency.py; python3 scripts/seo/build-price-notices.py --check; python3 scripts/seo/build-topic-links.py --check",
+  "Sửa nội dung bài PUBLISHED chỉ qua scripts/factory/revise-published.py (evidence nguyên vẹn) hoặc reattest-legacy-qa.py (cần --approval-ref của chủ); không sửa tay _posts/data/qa",
+  "Chỉ chạm hạng mục OPEN/BLOCKED khi có quyết định của chủ; không làm lại hạng mục DONE; ghi mọi đợt vào fix-log.csv (CRLF)",
+  "Xác minh live: Nimble nimble_extract với output_format=simplified_html, driver=vx6 (đọc được <head>); Firecrawl hết tín dụng",
+  "Sổ chủ lực nhóm trùng khóa: scripts/seo/cannibalization-leads.json; sau khi sửa chạy scripts/seo/build-matrix.py --graph <graph>, build-leads.py, enrich-inventory.py, build-topic-links.py, build-cannibalization-classification.py",
+  "Sửa pháp lý bài intact: scripts/factory/revise-published.py (đã dùng cho lô legal-01/02/03/04); đối chiếu văn bản: legal-verification.json (120 văn bản, có nguồn + câu trích)",
+  "Từ 01/3/2027: rà BLG-05609, BLG-05175, BLG-05973 (ghi chú Thông tư 117/2026/TT-BTC hết hạn 28/02/2027) và gỡ/cập nhật qua revise-published",
+  "Hoàn cọc: chỉ dùng văn bản chủ duyệt \"theo điều khoản hợp đồng sau khi bàn giao xe và hoàn thành các nghĩa vụ liên quan\"; không viết \"hoàn trả đầy đủ\", không gắn cọc với thời gian thuê"
+ ],
+ "do_not": [
+  "đổi URL/slug/canonical hàng loạt (không có 301)",
+  "sửa tay _posts, matrix, data/qa, checkpoint nhà máy (chỉ revise-published.py hoặc reattest-legacy-qa.py có chủ duyệt)",
+  "chạy reattest-legacy-qa.py apply khi chưa có --approval-ref của chủ (AGENTS.md)",
+  "sửa workflow publisher/writer; chiếm lease của writer khác",
+  "đổi H1/title/meta/hero trang chủ đã duyệt",
+  "đổi NAP/giá/cọc/giờ hoặc thêm phí trễ/bảo hiểm/hoàn cọc khi chưa có trong data/business-facts.json"
+ ],
+ "ci": {
+  "pages_run": "5494 success (build 5m51s, deploy 19s)",
+  "quality_gate_run": "1276: job gate success 10m43s; job engine-tests failure = 2 suite đỏ sẵn trên main (giống hệt run 1275 ở 4f61156e)",
+  "engine_commit_checked": "ba59ea27",
+  "pages_run_94d2cb49": "5495 success (build 9m59s, deploy 19s)",
+  "quality_gate_run_94d2cb49": "1277: job gate success 13m16s; job engine-tests failure (904s) = cùng 2 suite/3 test đỏ như 1275 và 1276 (đã đọc log)",
+  "build_time_note": "Runner GitHub dao động: Pages build 5m51s, 9m59s, 5m56s cho cùng nội dung site (trước sửa 18m05s). Theo dõi biên 20 phút của job gate (mẫu cao nhất 13m16s toàn job).",
+  "pages_run_316f01e0": "5497 success (build 5m56s, deploy 23s)",
+  "quality_gate_run_316f01e0": "1278: job gate success 8m25s (19 bước); job engine-tests failure (1072s trong suite, job 17m52s) = cùng 2 suite/3 test đỏ như 1275/1276/1277 (đã đọc log)",
+  "live_verification": "2026-10-23: trang chủ khớp frozen-homepage.json (title/meta/og/canonical/H1/hero), phân trang sâu 45 liên kết, bài mẫu 1 canonical + 1 H1, robots.txt, sitemap 6842 URL trùng bản build",
+  "pages_run_709fa118": "5499 success (02:28:56 -> 02:37:16Z, 8m20s)"
+ },
+ "enrichment_commit": "316f01e0e7d61170c768997cca118869d0b330f4",
+ "origin_main_before_wave2": "4f61156e5331be4559b947a56e59b2bcd8b9f355 → b96f69f73 (người vận hành sửa test) → wave 2 bên dưới",
+ "head_before_records_commit": "d794f64b01db07ab79ba04374534030a4c6487ca",
+ "wave2": {
+  "date": "2026-10-23",
+  "authority": "MASTER WORK — NGUYỄN TÚ BLOG SEO FULL REPAIR A–Z (chủ phê duyệt AI sửa lỗi phù hợp, tạo PR, kiểm thử, merge khi đạt điều kiện an toàn; sửa bài PUBLISHED qua bảo trì + re-attestation + QA hợp lệ)",
+  "merged_prs": {
+   "43": {
+    "merge_commit": "b322c800",
+    "title": "seo(slug): audit 1.410 URL thiếu chữ đ, bản đồ OLD→NEW, BLOCKED_INFRA_301, test chặn tái diễn",
+    "gate": {
+     "run": 1281,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 548,
+      "Engine": 738
+     }
+    },
+    "pages": {
+     "run_number": 5502,
+     "run_id": 39912269142,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 554
+    }
+   },
+   "44": {
+    "merge_commit": "a89dd8c9",
+    "title": "fix(pricing): đồng bộ giá tuần/tháng với bảng giá chủ cửa hàng và website chính",
+    "gate": {
+     "run": 1282,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 804,
+      "Engine": 660
+     }
+    },
+    "pages": {
+     "run_number": 5504,
+     "run_id": 39914279397,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 451
+    }
+   },
+   "45": {
+    "merge_commit": "002ac9c9",
+    "title": "seo(content): đồng bộ giá tuần/tháng trong 23 bài legacy, rút gọn 4 meta, sửa H1 lạc",
+    "gate": {
+     "run": 1284,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 34,
+      "Engine": 0
+     }
+    },
+    "pages": {
+     "run_number": 5503,
+     "run_id": 39913239237,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 607
+    }
+   },
+   "46": {
+    "merge_commit": "3fbc0e45",
+    "title": "feat(factory): revise-published.py — đường bảo trì chính thức sửa nội dung bài PUBLISHED có evidence",
+    "gate": {
+     "run": 1289,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 793,
+      "Engine": 889
+     }
+    },
+    "pages": {
+     "run_number": 5507,
+     "run_id": 39920905645,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 531
+    }
+   },
+   "47": {
+    "merge_commit": "205be933",
+    "title": "fix(pricing): sửa nốt giá tháng Air Blade 1.400.000đ còn sót trong bang-gia-xe-ga",
+    "gate": {
+     "run": null,
+     "conclusion": null,
+     "jobs_seconds": {}
+    },
+    "pages": {
+     "run_number": 5505,
+     "run_id": 39917966213,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 672
+    }
+   },
+   "48": {
+    "merge_commit": "a11be2e2",
+    "title": "fix(content): Wave có giá tuần/tháng theo bảng giá chủ xe (2 bài legacy) và dẫn đúng TT 108/2026 (BLG-00314)",
+    "gate": {
+     "run": 1290,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 30,
+      "Engine": -1
+     }
+    },
+    "pages": {
+     "run_number": 5506,
+     "run_id": 39919225331,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 596
+    }
+   },
+   "49": {
+    "merge_commit": "9a6460d7",
+    "title": "feat(content): lớp \"Lưu ý cập nhật pháp lý\" có nguồn chính thức cho 22 bài chưa sửa được nội dung gốc",
+    "gate": {
+     "run": 1292,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 858,
+      "Engine": 1093
+     }
+    },
+    "pages": {
+     "run_number": 5508,
+     "run_id": 39924066456,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 474
+    }
+   },
+   "50": {
+    "merge_commit": "ea45d355",
+    "title": "feat(seo): liên kết ngữ cảnh \"Cùng chủ đề\" cho 49 nhóm bài trùng từ khóa chính (107 bài)",
+    "gate": {
+     "run": 1296,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 569,
+      "Engine": 1130
+     }
+    },
+    "pages": {
+     "run_number": 5510,
+     "run_id": 39926152151,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 608
+    }
+   },
+   "51": {
+    "merge_commit": "aa8b6d82",
+    "title": "fix(content): đính chính pháp lý 3 bài PUBLISHED qua revise-published (lô revise-20261023-legal-01)",
+    "gate": {
+     "run": 1295,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 796,
+      "Engine": 1138
+     }
+    },
+    "pages": {
+     "run_number": 5509,
+     "run_id": 39924967708,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 631
+    }
+   },
+   "53": {
+    "merge_commit": "d794f64b",
+    "title": "feat(content): khối \"Giá thuê tham khảo hiện hành\" cho 68 bài còn giá cũ mà chưa sửa được nội dung gốc",
+    "gate": {
+     "run": 1307,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 767,
+      "Engine": 1139
+     }
+    },
+    "pages": {
+     "run_number": 5516,
+     "run_id": 39948121733,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 542
+    }
+   },
+   "54": {
+    "merge_commit": "51be40d8",
+    "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 5/5 (21 bài, revise-published)",
+    "gate": {
+     "run": 1300,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 549,
+      "Engine": 1099
+     }
+    },
+    "pages": {
+     "run_number": 5511,
+     "run_id": 39928808328,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 317
+    }
+   },
+   "55": {
+    "merge_commit": "b2374a12",
+    "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 1/5 (50 bài, revise-published)",
+    "gate": {
+     "run": 1301,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 600,
+      "Engine": 1143
+     }
+    },
+    "pages": {
+     "run_number": 5513,
+     "run_id": 39929436641,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 98
+    }
+   },
+   "56": {
+    "merge_commit": "799afb54",
+    "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 4/5 (42 bài, revise-published)",
+    "gate": {
+     "run": 1302,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 725,
+      "Engine": 961
+     }
+    },
+    "pages": {
+     "run_number": 5512,
+     "run_id": 39929332666,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 54
+    }
+   },
+   "57": {
+    "merge_commit": "29189f71",
+    "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 2/5 (50 bài, revise-published)",
+    "gate": {
+     "run": 1303,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 1004,
+      "Engine": 773
+     }
+    },
+    "pages": {
+     "run_number": 5514,
+     "run_id": 39929584531,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 650
+    }
+   },
+   "58": {
+    "merge_commit": "a44a1885",
+    "title": "fix(content): đồng bộ giá tuần/tháng theo bảng giá chủ xe — lô 3/5 (50 bài, revise-published)",
+    "gate": {
+     "run": 1304,
+     "conclusion": "success",
+     "jobs_seconds": {
+      "Qualit": 994,
+      "Engine": 1138
+     }
+    },
+    "pages": {
+     "run_number": 5515,
+     "run_id": 39948101489,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 93
+    }
+   }
+  },
+  "counts": {
+   "posts_fixed_at_source_legacy": 26,
+   "posts_fixed_at_source_factory": 216,
+   "static_pages_fixed": 6,
+   "posts_with_legal_notice": 22,
+   "posts_with_price_notice": 68,
+   "posts_with_topic_links": 107,
+   "cannibalization_groups": 49,
+   "legal_instruments_verified": 44
+  },
+  "live_verification": "Pages #5516 (d794f64b) SUCCESS; trang chủ khớp từng ký tự bản duyệt (H1, SEO title, meta description, hero, canonical); robots.txt đúng; sitemap live 6.842 URL = bản build (0 lệch); 3 bài sửa giá + 1 bài pháp lý + 2 trang khối hiển thị kiểm đúng",
+  "not_done": [
+   "SEO-101 (1.410 slug) BLOCKED",
+   "SEO-115 (91 bài) BLOCKED_OWNER_APPROVAL",
+   "SEO-114 phí trễ BLOCKED_OWNER_INPUT",
+   "SEO-109 Search Console của blog: UNKNOWN"
+  ]
+ },
+ "wave3": {
+  "date": "2026-10-23",
+  "authority": "MASTER WORK — CONTINUE SEO /BLOG NGUYỄN TÚ (chủ phê duyệt sửa lỗi SEO an toàn, tạo PR, merge khi CI/QA/quy tắc repository đạt; không cần hỏi lại từng bài/PR thông thường)",
+  "merged_prs": {
+   "59": {
+    "merge_commit": "c7a96fd5",
+    "title": "docs(seo-master): hồ sơ đợt 2 (23/10/2026) — kiểm kê lại, fix-log, checkpoint, xác minh live",
+    "gate": null,
+    "gate_run": null,
+    "pages": {
+     "run_number": 5517,
+     "run_id": 39952653303,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 674
+    },
+    "gate_on_push_to_main": "— (không kích hoạt: PR chỉ đổi báo cáo/`.md` gốc ngoài bộ lọc path)"
+   },
+   "60": {
+    "merge_commit": "04871898",
+    "title": "fix(content): đính chính pháp lý 10 bài PUBLISHED qua revise-published (lô legal-02)",
+    "gate": "success",
+    "gate_run": 1314,
+    "pages": {
+     "run_number": 5519,
+     "run_id": 39955494295,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 508
+    },
+    "gate_on_push_to_main": "#1320 success"
+   },
+   "61": {
+    "merge_commit": "926b4287",
+    "title": "fix(content): đính chính BLG-05045 (lô legal-03) và phân biệt intent 5 cặp bài legacy REVIEW",
+    "gate": "success",
+    "gate_run": 1315,
+    "pages": {
+     "run_number": 5520,
+     "run_id": 39956394341,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 658
+    },
+    "gate_on_push_to_main": "#1321 success"
+   },
+   "62": {
+    "merge_commit": "2b749fcd",
+    "title": "fix(content): tiền cọc hoàn trả theo điều khoản hợp đồng — đúng văn bản chủ cửa hàng đã duyệt",
+    "gate": "success",
+    "gate_run": 1318,
+    "pages": {
+     "run_number": 5518,
+     "run_id": 39955065718,
+     "conclusion": "cancelled",
+     "status": "completed",
+     "seconds": 243
+    },
+    "gate_on_push_to_main": "#1319 success"
+   },
+   "63": {
+    "merge_commit": "e5e4c542",
+    "title": "seo(cannibalization): sổ URL chủ lực rà theo intent thay cho \"bài dài nhất\" (49 nhóm, 107 bài)",
+    "gate": "success",
+    "gate_run": 1317,
+    "pages": {
+     "run_number": 5521,
+     "run_id": 39959368743,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 538
+    },
+    "gate_on_push_to_main": "#1322 success"
+   },
+   "64": {
+    "merge_commit": "829c484f",
+    "title": "fix(content): ghi chính sách miễn/giảm lệ phí có thời hạn (TT 117/2026/TT-BTC) vào 3 bài lệ phí",
+    "gate": "success",
+    "gate_run": 1323,
+    "pages": {
+     "run_number": 5522,
+     "run_id": 39963355315,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 717
+    },
+    "gate_on_push_to_main": "#1326 success"
+   },
+   "65": {
+    "merge_commit": "067bbdd2",
+    "title": "fix(content): bỏ cam kết hoàn cọc đầy đủ/ngay và mức cọc theo thời gian thuê (trang giá xe số, 7 bài legacy, 3 bài factory)",
+    "gate": "success",
+    "gate_run": 1325,
+    "pages": {
+     "run_number": 5523,
+     "run_id": 39968701458,
+     "conclusion": "success",
+     "status": "completed",
+     "seconds": 422
+    },
+    "gate_on_push_to_main": "#1327 success"
+   }
+  },
+  "counts": {
+   "legal_instruments_verified": 120,
+   "posts_freshness_note_legal_04": 3,
+   "revise_lots_total": 10,
+   "revise_posts_total": 233,
+   "deposit_02_files": 12,
+   "legal_instruments_with_claim_issues": 16,
+   "posts_with_legal_claim_issues": 33,
+   "posts_fixed_at_source_legal_wave3": 11,
+   "legacy_pair_posts_edited": 10,
+   "legacy_deposit_wording_posts": 4,
+   "static_pages_deposit_wording": 6,
+   "cannibalization_groups_reviewed": 49,
+   "cannibalization_same_intent": 30,
+   "cannibalization_distinct_angle": 19,
+   "cannibalization_lead_changed": 16,
+   "content_fix_blocked_rows": 97
+  },
+  "live_verification": "Pages #5523 (067bbdd2, HEAD main cuối đợt 3) SUCCESS 14:19:53 → 14:26:55Z (7 phút 02 giây); trang chủ khớp từng ký tự bản duyệt (H1, SEO title, meta description, hero, canonical); robots.txt đúng; sitemap live 6.842 URL trùng hoàn toàn bản build (0 thừa, 0 thiếu); các bài sửa đợt 3 hiển thị đúng như dự kiến (bảng bên dưới); thứ hạng/lập chỉ mục của blog = UNKNOWN (chưa có Search Console)",
+  "not_done": [
+   "SEO-101 (1.410 slug) BLOCKED_INFRA_301",
+   "SEO-115 (91+ bài) BLOCKED_OWNER_APPROVAL",
+   "SEO-116 (21 bài pháp lý lệch hash) BLOCKED_OWNER_APPROVAL",
+   "SEO-114 phí trễ BLOCKED_OWNER_INPUT",
+   "SEO-109 Search Console của blog: UNKNOWN",
+   "giá cũ còn trên website chính (ngoài repo): /thue-xe-may-o-pho-co/ Wave 600–700k/tuần, Air Blade 1.400.000/tháng"
+  ],
+  "origin_main_before_wave3": "c7a96fd575ff42c056d7a24b3358c4a78b15f7c0",
+  "head_before_records_commit": "067bbdd2c68437f10aa99b41be3c03754efc0e41",
+  "impact_since_homepage_approval": {
+   "base": "4f61156e5331be4559b947a56e59b2bcd8b9f355",
+   "posts_source_changed": 275,
+   "pages_source_changed": 70,
+   "display_layer_urls_union": 195,
+   "urls_touched_union_posts_and_display": 466,
+   "note": "FACT từ git diff + _data; chưa kể mẫu dùng chung đổi trên toàn 6.844 trang; bài mới do writer xuất bản không tính"
+  },
+  "wave3_only": {
+   "posts_modified": 36,
+   "static_pages_modified": 6,
+   "sibling_blocks_reordered": 11,
+   "note": "so với c7a96fd5 (hồ sơ đợt 2): 36 bài trong _posts + 6 trang tĩnh; 11 bài đổi thứ tự liên kết cùng chủ đề do sổ chủ lực"
+  }
+ },
+ "wave4": {
+  "date": "2026-10-31",
+  "authority": "SEO MASTER COMMAND 2026 — FULL AUTONOMOUS SEO A–Z (chủ website ủy quyền thực thi trực tiếp sửa an toàn, kiểm chứng được)",
+  "report": "reports/factory/seo-master/wave4-2026-10-31.md",
+  "audit_findings": "reports/factory/seo-master/wave4-audit-findings.json",
+  "changes": "reports/factory/seo-master/wave4-changes.json",
+  "matrix_xlsx": "reports/factory/seo-master/Master-SEO-Matrix.xlsx",
+  "research": "reports/factory/seo-master/keyword-serp-2026-10-31.json",
+  "engine_commit": "4948afae",
+  "deploy": {
+   "pages_run": 5834,
+   "pages_conclusion": "success",
+   "quality_gate_run": 1735,
+   "gate_job": "success (14m39s)",
+   "engine_tests_job": "success",
+   "quality_gate_conclusion": "success (cả 2 job)"
+  },
+  "note": "Đợt 1, 5, 6 wave 4 đã live và xác minh; còn SEO-210/211/213 (chờ chủ), SEO-215 (theo dõi)",
+  "batch5": {
+   "date": "2026-11-01",
+   "commit": "2ea6120b",
+   "deploy": {
+    "quality_gate": "run #1736 SUCCESS — job gate 14m11s (đợt 1: 14m39s), job engine tests 20m40s",
+    "pages": "run #5837 SUCCESS (04:58→05:10 UTC)"
+   },
+   "live": "live 01/11 (TinyFish ttl=0): 3 hub thuê có H2 \"Giá thuê xe máy tham khảo\" + bảng xe số/xe ga đúng _data/pricing.yml; /gioi-thieu/ có dòng giá 50cc; assistant.js có khối ưu tiên 50cc; tokens.css --color-success #007f33",
+   "verdicts": {
+    "KW-06": "IMPLEMENT_WITH_CHANGES",
+    "KW-08": "IMPLEMENT_WITH_CHANGES",
+    "POSTHOC-5": "IMPLEMENT_WITH_CHANGES",
+    "KW-02": "REJECT",
+    "KW-05": "REJECT",
+    "KW-09": "REJECT",
+    "PERF-02": "REJECT",
+    "PERF-03B": "REJECT",
+    "LCRO-09": "REJECT"
+   }
+  },
+  "batch6": {
+   "date": "2026-11-01",
+   "commit": "41b4b193",
+   "deploy": {
+    "quality_gate": "run #1742 SUCCESS cả 2 job — job gate 7m34s (bước build Jekyll 4m05s; đợt 5: 14m11s / 10m16s); engine tests 20m34s",
+    "pages": "run #5854 SUCCESS — bước Build with Jekyll 3m18s (đợt 5: 10m57s), deploy 17s"
+   },
+   "live": "live 01/11 (TinyFish/Firecrawl ttl=0): sitemap.xml HTTP 200, 1.286.546 byte = bản build, 7.117 URL, 254/254 bài đã sửa có <lastmod> mới (vd BLG-01903 10/10 -> 23/10), 0/7.117 lệch bản build; /lien-he/ chữ link Maps mới; aria-current đúng ở /thue-xe/, /lien-he/; khối 'Bài viết liên quan' BLG-01591 (nhánh dự phòng) và BLG-01903 khớp bản build",
+   "ci": "46/46 PASS (bản cuối trên a3a675b8; test_multiwriter_sim 1.424,6 s)"
+  }
+ },
+ "wave6": {
+  "date": "2026-11-29",
+  "authority": "MASTER COMMAND — BLOG TOTAL CLEANUP & PRODUCTION SYNC (chủ website, 28/11/2026; thực thi tự chủ trong khuôn khổ AGENTS.md: không sửa tay _posts/ PUBLISHED, không đổi URL/canonical, không hạ quality gate, một publisher, chunk_size=2).",
+  "report": "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md",
+  "changes": "reports/factory/seo-master/fix-log.csv (TC-*) + wave6-changes.json",
+  "engine_commit": "1c1c0b38",
+  "deploy": {
+   "pages_run": "46248509393 (#5882) SUCCESS",
+   "quality_gate_runs": "46243836439, 46246134653 (PR, cả 2 job); 46246051549 (push 487b21f1)",
+   "live_audit_run": "46249429339 SUCCESS"
+  },
+  "note": "Điểm vào cho phiên mới vẫn là SEO_CHECKPOINT.json; tệp này giữ làm lịch sử đợt 1–4 và là nguồn của sheet PRIORITY BACKLOG",
+  "closure": {
+   "date": "2026-11-29",
+   "authority": "BLOG — FINAL CHECKPOINT CLOSURE (chủ website, 29/11/2026)",
+   "status": "COMPLETE",
+   "report": "reports/factory/seo-master/total-cleanup-2026-11-29/FINAL-CHECKPOINT-CLOSURE.md",
+   "engine_commit": "18617b10",
+   "refill_commit": "e628bd2b",
+   "deploy": {
+    "pages_run": "run 46277001056 (#5885) SUCCESS 15:18:36 UTC cho e628bd2b (chứa toàn bộ nội dung của 18617b10; run #5884 của 18617b10 bị lượt deploy sau thay thế, cancelled)",
+    "quality_gate_runs": "PR #228: run 46274227155 (Quality gate + Engine tests) success trên head 01f7d170; push main: run 46276948063 success trên 18617b10",
+    "refill_run": "46276948041"
+   }
+  }
+ }
 }

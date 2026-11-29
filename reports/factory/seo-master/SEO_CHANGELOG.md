@@ -6,6 +6,17 @@ Lịch sử đợt 1–4: `fix-log.csv`, `deployment-verification.md`, `checkpoi
 
 ## 2026-11-29
 
+### chốt sổ — BLOG FINAL CHECKPOINT CLOSURE (PR #228 → `18617b10`; refill `e628bd2b`)
+- `revise-published.py --owner-rewrite` (danh sách đóng `data/factory/owner-rewrite-approved.json`); lô `revise-20261129-owner-rewrite`:
+  BLG-00484, 00485, 00493, 01478, 01479 viết lại có chủ duyệt, 100/100 PASS, giữ title/permalink/liên kết/heading. `_data/price-notices.json` 13 → 9.
+- `refill-2026-11-29-INFO`: 10 chủ đề thông tin → BLG-06414…06423 PLANNED (run `46276948041`).
+- `docs/SLUG-URL-POLICY.md`: BLG-00485, BLG-00576 giữ nguyên URL (ngoại lệ đã duyệt).
+- `functional_qa.cjs --engine`; Firefox 155 và WebKit 26.6 133/133; gitleaks toàn lịch sử 0 phát hiện.
+- Quality gate: PR run `46274227155`, push run `46276948063` xanh; Pages run `46277001056` SUCCESS; production 5/5 URL khớp bản build.
+- Master Matrix, Excel, SEO_CHECKPOINT, SEO_ISSUES (ISS-14/15/20 DONE, ISS-19 BLOCKED_EXTERNAL, ISS-21), fix-log TC-16…TC-19, batch-log TC-REWRITE.
+  Báo cáo: `total-cleanup-2026-11-29/FINAL-CHECKPOINT-CLOSURE.md`.
+
+
 Đợt 6 — BLOG TOTAL CLEANUP & PRODUCTION SYNC. Báo cáo: `total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md`. Bảng thay đổi từng mục: `fix-log.csv` (TC-01…TC-15).
 
 ### hồ sơ — tái tạo Master Matrix và đồng bộ sổ sách (PR sau #226)

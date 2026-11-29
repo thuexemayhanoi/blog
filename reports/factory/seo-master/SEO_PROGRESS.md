@@ -3,6 +3,20 @@
 Cập nhật: 29/11/2026 (mục 0). Các mục 1–6 là ảnh chụp 18/11/2026, giữ làm lịch sử. Nguồn số liệu: `SEO_CHECKPOINT.json`, `MASTER_SEO_MATRIX.csv`, `autopilot/batch-log.csv`, `gsc/`.
 Nhãn: **ĐÃ THỰC HIỆN** (có commit), **ĐÃ XÁC MINH** (có kiểm tra chạy được), **MỚI ĐỀ XUẤT**, **CHỜ DUYỆT**, **KHÔNG THỂ THỰC HIỆN**.
 
+## 0a. Chốt sổ — 29/11/2026 (BLOG — FINAL CHECKPOINT CLOSURE): COMPLETE
+
+Báo cáo nghiệm thu: `total-cleanup-2026-11-29/FINAL-CHECKPOINT-CLOSURE.md`. Production đang chạy `e628bd2b` (refill của bot, chứa PR #228 = `18617b10`).
+
+| Hạng mục | Kết quả |
+|---|---|
+| 5 bài evidence lệch hash (ISS-14) | ĐÃ THỰC HIỆN, ĐÃ XÁC MINH: viết lại có chủ duyệt, 5/5 bài 100/100 PASS; `validate.py --scope full` 0 lỗi; production 5/5 khớp bản build |
+| Hàng đợi (ISS-15) | ĐÃ THỰC HIỆN: 10 chủ đề thông tin, PLANNED 92 → 102 (BLG-06414…06423) |
+| Hai URL chưa di trú | Ngoại lệ đã duyệt, giữ nguyên URL (ISS-21) |
+| Firefox, WebKit, quét secret (ISS-20) | ĐÃ XÁC MINH: 133/133 mỗi engine; gitleaks toàn lịch sử 0 phát hiện |
+| Search Console mới (ISS-19) | KHÔNG THỂ THỰC HIỆN: BLOCKED_EXTERNAL, chưa connector nào đọc được property blog |
+
+Phân loại sau chốt: KEEP 8030 · OPTIMIZE 169 · DUPLICATE_REVIEW 127 · LEGAL_REVIEW 111 · QA_PASS 64 · BLOCKED 18 · CONTENT_UPGRADE 8.
+
 ## 0. Trạng thái hiện hành — 29/11/2026 (đợt 6: BLOG TOTAL CLEANUP & PRODUCTION SYNC)
 
 Báo cáo đầy đủ: `total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md`. Production đang chạy `main` `1c1c0b38`.
