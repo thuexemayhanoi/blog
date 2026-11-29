@@ -141,6 +141,18 @@ Trên 5.664 bài PUBLISHED, đúng **50 hàng** ghi `expected_url`/`canonical_ur
   Không gộp hai bước trong một PR/push: bước sau ghi lại evidence mà sao lưu reattest đã ghi nhận, nên bước gate `reattest-legacy-qa.py verify` của PR gộp sẽ đỏ (`evidence khac ban da ghi`).
   Chỉ ghi 2 cột matrix + evidence (khối `revision` kind `matrix-url-sync`, history giữ khối cũ) + sao lưu `reports/qa-audit/matrix-sync/<batch>.json` (Quality gate verify lại); bài/redirects/registry không đổi byte.
 
+## Ngoại lệ vĩnh viễn: 2 URL baseline không di trú (chủ website duyệt 2026-11-29)
+
+Hai hàng cuối của `slug-d-baseline.csv` **giữ nguyên URL hiện tại**, không chạy `migrate-slug-urls.py` cho chúng:
+
+| ID | URL đang sống (giữ nguyên) | Lý do không di trú |
+|---|---|---|
+| BLG-00485 | `/thue-xe/2026/09/27/nhung-yeu-to-lam-gia-thue-xe-may-thay-oi/` | Di trú đ→d bắt buộc đổi permalink; chỉ thị chốt 2026-11-29 cấm đổi permalink. Bài vừa được viết lại có chủ duyệt (`revise-20261129-owner-rewrite`), evidence mới buộc đúng URL này. |
+| BLG-00576 | `/xe-may/2026/09/27/thue-xe-may-ien-o-ha-noi-can-biet-gi/` | Slug đúng (`thue-xe-may-dien-o-ha-noi-can-biet-gi`) trùng slug bài legacy BLG-00045; URL hiện tại đã có hiển thị trên Google (Search Console 2026-10-08..11-15: 1 lần hiển thị, vị trí 8). |
+
+Căn cứ chung: bài học 2026-11-21 (Google vẫn xếp hạng URL cũ trong khi URL mới phần lớn "Discovered – currently not indexed") nên mỗi lần đổi URL đều có rủi ro mất thứ hạng; lợi ích của việc sửa một chữ trong slug không bù được rủi ro đó.
+Hệ quả: `validate.py` mục `slug_policy` tiếp tục chấp nhận hai hàng này qua baseline đóng băng; canonical, permalink, sitemap và liên kết nội bộ của hai bài không đổi. Chỉ chủ website mới mở lại việc di trú hai URL này bằng một quyết định mới.
+
 ## Rollback
 
 - Lô ĐÃ commit/merge: **revert commit của lô** (GitHub Pages deploy lại trạng thái cũ; mọi tệp phái sinh — `refresh-data`, ratchet — quay lại cùng lúc). URL cũ trả 200 với nội dung bài đầy đủ ngay khi rollback.
