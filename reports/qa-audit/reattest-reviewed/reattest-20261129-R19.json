@@ -1,0 +1,27 @@
+{
+ "schema": "reattest-reviewed/1",
+ "approval_note": "Chủ website MASTER COMMAND 28/11/2026 — BLOG TOTAL CLEANUP & PRODUCTION SYNC (mục 3: xử lý hàng/evidence khắc phục được an toàn, không sửa tay evidence). Chuỗi commit sửa sau xuất bản được rà từng dòng diff trong phiên total-cleanup (session_011a4uftqtonFbxWyeFFj36W).",
+ "entries": {
+  "BLG-01741": {
+   "bound_commit": "18534d42f7ee09c450cddb1857b48c8f0331590a",
+   "reviewed_commits": [
+    "2c162d7b615160c045d9fc39e683217f3dab171d"
+   ],
+   "review": "2c162d7b (writer W1 tự sửa): thay DUY NHẤT một đoạn chứa mẩu ghi chú soạn thảo ('… vào attr — sửa: … Viết lại: \"…\"') bằng đúng câu hoàn chỉnh đã nằm trong ghi chú đó; không có số liệu, liên kết, heading mới; URL không đổi."
+  },
+  "BLG-02668": {
+   "bound_commit": "1bb31319b6e2d76055785d4bc7a6f71d8e5ad88a",
+   "reviewed_commits": [
+    "21a3d590071c1dc985a3ee7fcb4f2e5fd6a3eef0"
+   ],
+   "review": "21a3d590 (writer W1 tự sửa): sửa dấu 'bám sat' -> 'bám sát' (3 chỗ, 2 dòng) và viết lại một vế câu cuối bài, giữ nguyên đích liên kết /du-lich/; không có số liệu, liên kết, heading mới; slug/URL không đổi."
+  },
+  "BLG-02670": {
+   "bound_commit": "f068b5af8fa0597acb6c337fbc63366521563129",
+   "reviewed_commits": [
+    "557f5c076a3e30cd68e48fd4c937975cb2b48fea"
+   ],
+   "review": "557f5c07 (writer W1 tự sửa): chuẩn hóa DUY NHẤT một dấu 'Hoà Đức' -> 'Hòa Đức' trong thân bài; không đổi số liệu, liên kết, heading; slug/URL không đổi."
+  }
+ }
+}
