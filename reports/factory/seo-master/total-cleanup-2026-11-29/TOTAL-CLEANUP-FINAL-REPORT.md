@@ -6,7 +6,7 @@ Thực hiện: 28–29/11/2026. `main` trước chiến dịch: `2c179803`. `mai
 **Trạng thái: PARTIAL COMPLETE.**
 Kiểm toán, sửa lỗi, merge, deploy, xác minh production và đồng bộ Master Matrix đã xong cho mọi việc nằm trong quyền thực thi.
 Chưa thể ghi "hoàn tất toàn bộ" vì còn các việc ở mục 10, trong đó ba việc cần chủ website quyết định (5 bài evidence lệch hash, quyền
-Search Console cho snapshot mới, chủ đề mới cho hàng đợi) và ba hạng mục kiểm thử chưa chạy được (Firefox, WebKit, Core Web Vitals thực địa).
+Search Console cho snapshot mới, chủ đề mới cho hàng đợi) và ba hạng mục kiểm thử chưa chạy được (Firefox, WebKit, quét secret toàn lịch sử).
 
 Mọi con số dưới đây lấy từ lệnh hoặc công cụ đã chạy trong chiến dịch; tệp bằng chứng nằm cùng thư mục này.
 
@@ -93,7 +93,8 @@ Tiêu đề, mô tả và URL của bài đã xuất bản bị khóa theo quy t
 | Production: live URL audit | PASS | run 46249429339 (mục 8) |
 | Production: đối chiếu trang với bản build | PASS 46/46 | 7 pillar, 15 hub, 24 bài (mục 8) |
 | Firefox, WebKit | BLOCKED | trình duyệt không có trong môi trường |
-| Core Web Vitals thực địa; quét secret toàn lịch sử | NOT_RUN | |
+| Core Web Vitals thực địa (trang chủ, dữ liệu cấp origin) | PASS | PageSpeed 29/11 12:45 UTC: Lighthouse 100/100 desktop và mobile; người dùng thật LCP 1,3 s desktop / 1,91 s mobile, CLS 0; INP chưa đủ dữ liệu. Chưa đo riêng trang bài |
+| Quét secret toàn lịch sử | NOT_RUN | |
 | `factory-soak.yml`, `factory-publish-verify.yml` trên CI | NOT_RUN | sẽ đỏ vì 5 ID ở mục 10.1; không chạy để tránh run đỏ đã biết trước |
 
 ## 6. Issues và Pull Requests
@@ -207,7 +208,7 @@ Việc nội dung cho các lô sau (không cần quyết định mới):
 
 Kiểm thử chưa chạy:
 
-13. Firefox, WebKit (BLOCKED); Core Web Vitals thực địa và quét secret toàn lịch sử (NOT_RUN); `factory-soak.yml`, `factory-publish-verify.yml` (NOT_RUN, phụ thuộc mục 1).
+13. Firefox, WebKit (BLOCKED); quét secret toàn lịch sử (NOT_RUN); Core Web Vitals thực địa mới đo ở trang chủ, chưa đo riêng trang bài và chưa có INP; `factory-soak.yml`, `factory-publish-verify.yml` (NOT_RUN, phụ thuộc mục 1).
 
 ## 11. Search Console (làm cuối theo chỉ đạo)
 
@@ -223,7 +224,7 @@ Kiểm thử chưa chạy:
   - Connector Console GSC đang bật 4 property khác, không có blog.
   - OpenRush chưa kết nối gì; OpenSEO chưa liên kết tài khoản Google.
   - zaDojo: tài khoản Google đã liên kết thấy property `https://blog.thuexemaynguyentu.com/` (quyền siteOwner), nhưng muốn đọc phải tạo một project riêng cho blog, tính vào giới hạn số website của gói. Không tự tạo vì có thể ảnh hưởng project đang dùng.
-- **Hệ quả:** chưa đo được tác động của việc khôi phục 1.408 trang chuyển hướng (21/11) và của các sửa đổi hôm nay; chưa có báo cáo lập chỉ mục và Core Web Vitals thực địa. Không có số liệu nào trong báo cáo này được suy diễn thay cho dữ liệu thiếu.
+- **Hệ quả:** chưa đo được tác động của việc khôi phục 1.408 trang chuyển hướng (21/11) và của các sửa đổi hôm nay; chưa có báo cáo lập chỉ mục từ Search Console. Không có số liệu nào trong báo cáo này được suy diễn thay cho dữ liệu thiếu.
 
 ## 12. Backup và điểm hoàn tác
 

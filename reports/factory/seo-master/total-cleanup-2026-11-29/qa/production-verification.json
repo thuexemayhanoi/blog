@@ -927,6 +927,48 @@
  },
  "limits": [
   "Đối chiếu trang dùng HTML do dịch vụ cào trả về (DOM đã render); liên kết tương đối được tuyệt đối hóa nên so sánh sau khi chuẩn hóa.",
-  "Không đo Core Web Vitals thực địa; không kiểm bằng Firefox/WebKit."
- ]
+  "Không kiểm bằng Firefox/WebKit."
+ ],
+ "speed_scan_home": {
+  "checked": "2026-11-29T12:45:37Z",
+  "url": "/",
+  "engine": "PageSpeed Insights (Lighthouse 13.6.0)",
+  "lighthouse": {
+   "desktop": 100,
+   "mobile": 100
+  },
+  "lab": {
+   "desktop": {
+    "lcp_ms": 279,
+    "cls": 0,
+    "tbt_ms": 0
+   },
+   "mobile": {
+    "lcp_ms": 1096,
+    "cls": 0,
+    "tbt_ms": 0
+   }
+  },
+  "field_origin": {
+   "desktop": {
+    "lcp_ms": 1300,
+    "cls": 0,
+    "inp_ms": null,
+    "category": "FAST"
+   },
+   "mobile": {
+    "lcp_ms": 1910,
+    "cls": 0,
+    "inp_ms": null,
+    "category": "AVERAGE"
+   }
+  },
+  "ttfb_ms": 45,
+  "failed_audits": [
+   "cache policy ngắn cho ảnh tĩnh (mặc định của GitHub Pages)",
+   "CSS chặn hiển thị (5 tệp, ~100–250 ms)",
+   "components.css chưa minify"
+  ],
+  "limits": "Chỉ đo trang chủ; dữ liệu người dùng thật ở cấp origin, không có INP."
+ }
 }
