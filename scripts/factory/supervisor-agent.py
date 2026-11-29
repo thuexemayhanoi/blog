@@ -108,8 +108,9 @@ def verify_state(root, now=None, skip_tests=False):
 
     # 3. writer staging state: writer-lock không bị giữ, không sentinel
     wl = _load(root, WL, {})
-    chk('writer-lock-unlocked', not wl.get('locked'),
-        'locked=%s holder=%s' % (wl.get('locked'), wl.get('holder')))
+    sentinel = os.path.exists(p(root, 'data/state/writer-lock.active'))
+    chk('writer-lock-unlocked', not wl.get('locked') and not sentinel,
+        'locked=%s holder=%s sentinel=%s' % (wl.get('locked'), wl.get('holder'), sentinel))
 
     # 4. publisher/integration state: transaction không active
     txn = _load(root, TXN, {})

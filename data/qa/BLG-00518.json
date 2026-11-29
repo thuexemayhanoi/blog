@@ -47,51 +47,90 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-09-27-thue-xe-may-theo-tuan-phu-hop-nhu-cau-nao.md",
-  "content_sha256": "f2c55f32a89348876825e8ca27499377bfecbfbf3722c2e99b26b6c78d551a67",
+  "content_sha256": "2580c2f160e672b1bdc01173dfec1b2e1d227fc904588587c6eaa1982601f4ad",
   "matrix_row_sha256": "ea074908fc3a338e17ebdf621993a2963877b0fe099050c984511863c3b7365b",
   "result": "PASS",
   "grade": "EXCELLENT",
   "published_at": "2026-09-27T17:49:01+00:00",
   "revision": {
     "schema": "revision/1",
-    "kind": "content-revision",
-    "purpose": "price-sync",
-    "reason": "Đồng bộ giá thuê tuần/tháng với _data/pricing.yml (bảng giá chủ xe duyệt); đã người duyệt từng sửa",
-    "approval_ref": "Chủ website (Tổng Thống) duyệt 2026-11-21 (+07) trong phiên Claude: 'Duyệt sửa 15 bài' — đồng bộ giá tuần/tháng với _data/pricing.yml",
-    "batch_id": "revise-20261121-price-01",
-    "revised_at": "2026-11-21T11:52:07+00:00",
-    "previous_evidence_sha256": "4db67b994acfc1964ac06f5f32c5a8c9a82c53c10aba332af7135a79483ab493",
-    "previous_content_sha256": "d47c7ac30f479bc3cee4eb844fc70e8bfb5c88d42e02ac40a14777990bbe593b",
-    "previous_matrix_row_sha256": "f114c238fc5a05cd49e3cc049c4abcfbb64e202f9626d73983f0c60dd01718de",
-    "new_content_sha256": "f2c55f32a89348876825e8ca27499377bfecbfbf3722c2e99b26b6c78d551a67",
-    "edit_count": 2,
-    "edits_sha256": "77c45d8d4bc6f2b96fbc073667047ff76433a4965c6def739ef135f35c463f1e",
-    "chars_changed": 302,
+    "kind": "link-retarget",
+    "purpose": "internal-link-retarget",
+    "reason": "Tro lien ket noi bo thang toi URL moi (sau di tru slug d -> d, hoac them dau / cuoi) thay vi qua trang chuyen huong/301 cua may chu. Issue #77.",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "links-20261129-p48",
+    "revised_at": "2026-11-29T07:52:12+00:00",
+    "previous_evidence_sha256": "535749cc2e4a4fb516077782b73687506f7f9c752d08179b0f888503fc2339a2",
+    "previous_content_sha256": "f2c55f32a89348876825e8ca27499377bfecbfbf3722c2e99b26b6c78d551a67",
+    "previous_matrix_row_sha256": "ea074908fc3a338e17ebdf621993a2963877b0fe099050c984511863c3b7365b",
+    "new_content_sha256": "2580c2f160e672b1bdc01173dfec1b2e1d227fc904588587c6eaa1982601f4ad",
+    "mapping_sha256": "8a57185f2dcf61a6ee7c846d0de2e06b00cc985803b9b0ea5601148ed7122377",
+    "links_retargeted": 1,
+    "targets": {
+      "/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-au/": 1
+    },
     "previous_scores": {
       "quality": 100,
       "seo": 100,
-      "grade": null
+      "grade": "EXCELLENT"
     },
-    "base": "DOMAIN_ONLY_PROVEN",
     "scorer": "operator-qa-deterministic-v1",
     "thresholds": {
       "quality_min": 75,
       "seo_min": 70
     },
-    "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "aafb5c326c8b5544f55cbb8fc9ce58d08787b7d7",
-    "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+    "tool": "scripts/factory/migrate-slug-urls.py links-apply",
+    "tool_commit": "ab11e4197ea4a9fb8253b8854c60700e077a29a4",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
-    "business_facts_sha256": "7725c6795ff9b6e9e2988f2d298f660e6d97ba11eee84f43473468c1ecd05b04",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
-    "domain_only_proof": {
-      "classification": "DOMAIN_ONLY_PROVEN",
-      "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
-      "baseline_content_sha256": "d47c7ac30f479bc3cee4eb844fc70e8bfb5c88d42e02ac40a14777990bbe593b",
-      "baseline_matrix_sha256": "f114c238fc5a05cd49e3cc049c4abcfbb64e202f9626d73983f0c60dd01718de",
-      "pre_edit_content_sha256": "a04b950b6fb1a3d411d8f01ffe0b7f1a7a2d542c06df7379cbb287375502118a",
-      "pre_edit_matrix_row_sha256": "ea074908fc3a338e17ebdf621993a2963877b0fe099050c984511863c3b7365b"
-    }
+    "migrate_tool_sha256": "3f71f56666ffb259a2c81a30c9f8dbd0ccb65e54c7d05a04f107a7857246b69f",
+    "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
+    "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
+    "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "price-sync",
+        "reason": "Đồng bộ giá thuê tuần/tháng với _data/pricing.yml (bảng giá chủ xe duyệt); đã người duyệt từng sửa",
+        "approval_ref": "Chủ website (Tổng Thống) duyệt 2026-11-21 (+07) trong phiên Claude: 'Duyệt sửa 15 bài' — đồng bộ giá tuần/tháng với _data/pricing.yml",
+        "batch_id": "revise-20261121-price-01",
+        "revised_at": "2026-11-21T11:52:07+00:00",
+        "previous_evidence_sha256": "4db67b994acfc1964ac06f5f32c5a8c9a82c53c10aba332af7135a79483ab493",
+        "previous_content_sha256": "d47c7ac30f479bc3cee4eb844fc70e8bfb5c88d42e02ac40a14777990bbe593b",
+        "previous_matrix_row_sha256": "f114c238fc5a05cd49e3cc049c4abcfbb64e202f9626d73983f0c60dd01718de",
+        "new_content_sha256": "f2c55f32a89348876825e8ca27499377bfecbfbf3722c2e99b26b6c78d551a67",
+        "edit_count": 2,
+        "edits_sha256": "77c45d8d4bc6f2b96fbc073667047ff76433a4965c6def739ef135f35c463f1e",
+        "chars_changed": 302,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": null
+        },
+        "base": "DOMAIN_ONLY_PROVEN",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "aafb5c326c8b5544f55cbb8fc9ce58d08787b7d7",
+        "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "7725c6795ff9b6e9e2988f2d298f660e6d97ba11eee84f43473468c1ecd05b04",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+        "domain_only_proof": {
+          "classification": "DOMAIN_ONLY_PROVEN",
+          "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
+          "baseline_content_sha256": "d47c7ac30f479bc3cee4eb844fc70e8bfb5c88d42e02ac40a14777990bbe593b",
+          "baseline_matrix_sha256": "f114c238fc5a05cd49e3cc049c4abcfbb64e202f9626d73983f0c60dd01718de",
+          "pre_edit_content_sha256": "a04b950b6fb1a3d411d8f01ffe0b7f1a7a2d542c06df7379cbb287375502118a",
+          "pre_edit_matrix_row_sha256": "ea074908fc3a338e17ebdf621993a2963877b0fe099050c984511863c3b7365b"
+        }
+      }
+    ]
   }
 }

@@ -1,5 +1,19 @@
 # THEME UPGRADE MATRIX — Premium GitHub Publishing Theme
 
+> **Trạng thái 2026-11-29 (total-cleanup) — tài liệu bên dưới là ảnh chụp lịch sử ngày 2026-10-14; đọc bảng này trước.**
+>
+> | Mục | Trạng thái hiện tại trên `main` | Bằng chứng |
+> |---|---|---|
+> | TH-P0-01 dropdown semantics | ĐÃ TRIỂN KHAI (#28). 2026-11-29 sửa thêm: chạm mở được menu trên thiết bị cảm ứng ≥1200px (trước đây mouseenter+click làm menu mở rồi đóng ngay) | Playwright: `tap opens desktop dropdown on touch device` PASS |
+> | TH-P0-02 mobile focus | ĐÃ TRIỂN KHAI (#28) nhưng focus KHÔNG thực sự vào panel vì `visibility` còn đang transition; sửa 2026-11-29 (CSS `visibility 0s` khi mở + thử lại focus theo khung hình) | Playwright 390/820px: focus vào nút Đóng, bẫy focus, Escape trả focus — PASS |
+> | TH-P0-03 keyboard focus | ĐÃ SỬA 2026-11-29: port 2 hunk focus của PR #35 + quy tắc cho ô nhập trợ lý | đo 452 mẫu: 0 điều khiển thiếu chỉ báo focus |
+> | TH-P0-04 404 tokens | ĐÃ TRIỂN KHAI (#29) | — |
+> | TH-P1-02 tìm kiếm | ĐÃ CÓ: `/tim-kiem/` tìm trên toàn bộ bài qua `assets/data/webmcp-index.json` (không còn giới hạn 300 bài) | kiểm thử chức năng: 4 truy vấn + chuỗi HTML (không XSS) PASS |
+> | Tương phản chữ mờ (PR #35) | ĐÃ CÓ trên `main` từ commit `4948afae6` (#6b6b6b / #9a9a9a, ≥ 4,89:1); phần token của PR #35 thừa | axe-core 308 lượt: 0 vi phạm color-contrast sau khi sửa số trang hiện tại ở giao diện tối |
+> | PR #35, #36, #38 | ĐÓNG 2026-11-29 (phần còn giá trị đã vào `main` qua #39 và total-cleanup) | xem từng PR |
+>
+> Kiểm chứng đợt 2026-11-29: batch trình duyệt 7.120 trang × 390/820/1440px không tràn ngang, không lỗi console; axe-core 0 vi phạm; chi tiết ở `reports/factory/seo-master/total-cleanup-2026-11-29/`. Firefox/WebKit chưa chạy (không có trong môi trường kiểm thử).
+
 Project: `thuexemayhanoi/blog`; production https://blog.thuexemaynguyentu.com/; production branch `main`.
 Created: 2026-10-14 (Asia/Ho_Chi_Minh).
 Audit base: `d3a6b13e528f4738e88c9df36efa6445517c09f9` (active Writer main; always refresh).

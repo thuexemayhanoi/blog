@@ -42,8 +42,8 @@ sitemap: false
       <ul id="site-search-results" class="site-search-results" aria-label="Các bài viết phù hợp"></ul>
     </section>
 
-    <aside class="site-search-explore">
-      <h2>Khám phá theo chủ đề</h2>
+    <section class="site-search-explore" aria-labelledby="site-search-explore-title">
+      <h2 id="site-search-explore-title">Khám phá theo chủ đề</h2>
       <p>Hoặc bắt đầu từ các nhóm chủ đề đã có trên blog.</p>
       <div class="site-search-topics">
         <a href="{{ '/thue-xe/' | relative_url }}">Thuê xe</a>
@@ -52,7 +52,7 @@ sitemap: false
         <a href="{{ '/du-lich/' | relative_url }}">Du lịch</a>
         <a href="{{ '/chu-de/' | relative_url }}">Tất cả chủ đề</a>
       </div>
-    </aside>
+    </section>
   </div>
 </section>
 <style>
@@ -63,6 +63,8 @@ sitemap: false
   .site-search-form label { display: block; font-weight: var(--font-weight-semibold); margin-bottom: var(--spacing-sm); }
   .site-search-control { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); }
   .site-search-control input { flex: 1 1 260px; min-width: 0; padding: var(--spacing-sm) var(--spacing-md); min-height: 46px; border: 1px solid var(--color-border-dark); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); }
+  /* WCAG 1.4.3: placeholder mặc định của trình duyệt chỉ đạt 3,12:1 trên nền tối; dùng token chữ mờ (>= 4,89:1 cả hai giao diện). */
+  .site-search-control input::placeholder { color: var(--color-text-muted); opacity: 1; }
   .site-search-control button { min-height: 46px; }
   .site-search-samples { max-width: 900px; margin: 0 auto var(--spacing-lg); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   .site-search-samples span { font-weight: 600; color: var(--color-text-secondary); }

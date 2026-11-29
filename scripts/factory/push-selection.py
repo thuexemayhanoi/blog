@@ -151,7 +151,8 @@ ELIGIBLE = ('PLANNED',) + INFLIGHT + ('FAIL',)
 # `categories`/`title` — draft thiếu vẫn PASS QA rồi bị gate từ chối)
 GATE_FRONT_FIELDS = ('title:', 'date:', 'categories:', 'description:')
 # path writer được phép chạm trong một push draft (chỉ để CẢNH BÁO)
-WRITER_PATH_PREFIXES = ('_drafts/', 'data/factory/refill-batches/')
+WRITER_PATH_PREFIXES = ('_drafts/', 'data/factory/refill-batches/',
+                        'data/factory/extract-request-W')
 WRITER_PATH_FILES = (REGISTRY_REL, 'data/factory/refill-request.json',
                      'data/factory/extract-request.json')
 

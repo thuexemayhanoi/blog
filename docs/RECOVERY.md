@@ -21,7 +21,7 @@ Liveness watchdog phân loại MỌI lock đang giữ quá ngưỡng là `STALE_
 coi lock đang giữ là held và chặn mọi mutation. Watchdog READ-ONLY: không
 tự xoá, không force-unlock; mọi dọn dẹp phải qua operator chuẩn bên dưới.
 
-- Nếu có chủ lock rõ ràng (holder, token, started_at): liên hệ chủ lock trước; chỉ can thiệp khi `expires_at` đã quá hạn, chủ không còn commit/hoạt động, và có bằng chứng.
+- Nếu có chủ lock rõ ràng (holder, token, started_at): liên hệ chủ lock trước; chỉ can thiệp khi lock đã quá hạn, chủ không còn commit/hoạt động, và có bằng chứng. Lock chuẩn của `publish-gate.py`/`refill-queue.py` LUÔN ghi `expires_at: null` và giữ sentinel `data/state/writer-lock.active`: "quá hạn" được tính theo tuổi `acquired_at` so với ngưỡng `STALE_LOCK` 2 giờ của `watchdog.py`, không theo `expires_at`. Agent #4 (`repair-agent.py release-stale-writer-lock`) chỉ nhả METADATA mồ côi khi sentinel không còn; sentinel còn thì từ chối (`refused-fresh-lock` / `refused-stale-sentinel`) và chuyển operator chạy `factory-operator.py recover`.
 - Ghi đè lock chỉ khi sentinel không tồn tại nhưng `writer-lock.json` còn `locked: true` mồ côi (crash giữa acquire): đặt metadata về unlocked nhất quán, ghi rõ lý do + thời điểm vào `note`.
 - Không xóa sentinel còn sống của writer khác; không gọi release với token không phải của mình (release là no-op an toàn khi token lệch).
 

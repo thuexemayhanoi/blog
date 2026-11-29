@@ -176,8 +176,32 @@ def make_plan(root, ids=None):
             'excluded': {a: {'decision': d, 'reason': why} for a, (d, why) in sorted(dec.items()) if d != ELIGIBLE}}
 
 
+POLICY_REL = 'data/factory/slug-stub-policy.json'
+
+
+def retire_policy(root):
+    """Khoa quyet dinh chu website (2026-11-21: khoi phuc toan bo trang chuyen huong, KHONG go lai).
+    File chinh sach hien dien va retire_apply != 'ENABLED' => apply bi tu choi (fail-closed khi file hong).
+    Thieu file (repo tam cua test, ban cu) => khong khoa, giong ngu nghia production-control.json."""
+    path = pathlib.Path(root) / POLICY_REL
+    if not path.exists():
+        return {'retire_apply': 'ENABLED', 'source': 'no-policy-file'}
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+        state = str(data.get('retire_apply', '')).upper()
+    except (ValueError, OSError, AttributeError):
+        return {'retire_apply': 'DISABLED', 'source': POLICY_REL, 'decision': 'policy file khong doc duoc (fail-closed)'}
+    return {'retire_apply': 'ENABLED' if state == 'ENABLED' else 'DISABLED', 'source': POLICY_REL,
+            'decision': data.get('decision', '')}
+
+
 def apply_batch(root, ids, approval_ref, live_ref, batch_id=None, dry_run=False):
     root = pathlib.Path(root)
+    pol = retire_policy(root)
+    if pol['retire_apply'] != 'ENABLED':
+        raise Refuse('RETIRE_DISABLED_BY_OWNER',
+                     'go trang chuyen huong dang bi KHOA boi quyet dinh chu website (%s): %s — chi chu website mo lai '
+                     'bang cach doi retire_apply thanh ENABLED kem quyet dinh moi' % (pol['source'], pol.get('decision', '')))
     if len((approval_ref or '').strip()) < 10:
         raise Refuse('NO_APPROVAL', '--approval-ref (chu duyet) bat buoc')
     if len((live_ref or '').strip()) < 10:
