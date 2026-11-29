@@ -3,6 +3,8 @@
 Chiến dịch: MASTER COMMAND — BLOG TOTAL CLEANUP & PRODUCTION SYNC (chủ website, 28/11/2026).
 Thực hiện: 28–29/11/2026. `main` trước chiến dịch: `2c179803`. `main` đang chạy trên production: `1c1c0b38`.
 
+> Cập nhật 29/11/2026: các việc còn mở ở mục 10 đã được đóng trong đợt chốt; trạng thái hiện hành là **COMPLETE** — xem `FINAL-CHECKPOINT-CLOSURE.md`.
+
 **Trạng thái: PARTIAL COMPLETE.**
 Kiểm toán, sửa lỗi, merge, deploy, xác minh production và đồng bộ Master Matrix đã xong cho mọi việc nằm trong quyền thực thi.
 Chưa thể ghi "hoàn tất toàn bộ" vì còn các việc ở mục 10, trong đó ba việc cần chủ website quyết định (5 bài evidence lệch hash, quyền
