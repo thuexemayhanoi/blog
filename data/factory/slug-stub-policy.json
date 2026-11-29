@@ -1,0 +1,7 @@
+{
+ "schema": "slug-stub-policy/1",
+ "retire_apply": "DISABLED",
+ "decision": "Quyết định chủ website 2026-11-21 (đảo lại quyết định 2026-10-27): toàn bộ URL cũ đã di trú giữ trang chuyển hướng HTTP 200 + meta refresh 0s + canonical; KHÔNG chạy retire-slug-stubs.py apply lại khi chưa có quyết định mới của chủ website.",
+ "evidence": "reports/factory/seo-master/restore-slug-stubs-20261121.md",
+ "how_to_reenable": "Chỉ chủ website: đổi retire_apply thành ENABLED trong một PR riêng có ghi quyết định mới; rollback (khôi phục trang chuyển hướng) không bị khóa."
+}

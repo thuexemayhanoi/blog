@@ -194,6 +194,33 @@ class RetireTest(unittest.TestCase):
         self.assertEqual(SR.source_errors(self.root), [])
         self.assertTrue(self.apply([self.a['article_id']])['ok'])           # chạy lại cùng batch-id được
 
+    def test_owner_decision_lock_blocks_apply_but_not_rollback(self):
+        """Quyết định chủ 2026-11-21: không gỡ lại trang chuyển hướng. File chính sách DISABLED => apply từ chối, KHÔNG ghi gì;
+        rollback (khôi phục) vẫn chạy. File hỏng => fail-closed. Repo thật phải mang file DISABLED."""
+        pol = os.path.join(self.root, T.POLICY_REL)
+        os.makedirs(os.path.dirname(pol), exist_ok=True)
+        reg0 = read(self.root, SR.REGISTRY_REL)
+        self.assertTrue(self.apply([self.a['article_id']], batch='retire-lock0')['ok'])   # chưa có file: không khóa (repo tạm)
+        reg1 = read(self.root, SR.REGISTRY_REL)
+        for body in (json.dumps({'schema': 'slug-stub-policy/1', 'retire_apply': 'DISABLED', 'decision': 'test'}),
+                     '{khong phai json'):
+            with open(pol, 'w', encoding='utf-8') as f:
+                f.write(body)
+            with self.assertRaises(T.Refuse) as cm:
+                self.apply([self.b['article_id']], batch='retire-lock1')
+            self.assertEqual(cm.exception.code, 'RETIRE_DISABLED_BY_OWNER')
+            self.assertTrue(os.path.exists(self.stub(self.b)))                              # không ghi gì
+            self.assertEqual(read(self.root, SR.REGISTRY_REL), reg1)
+            self.assertFalse(os.path.exists(os.path.join(self.root, 'reports/qa-audit/retire/retire-lock1.json')))
+        backup = json.loads(read(self.root, 'reports/qa-audit/retire/retire-lock0.json'))
+        rb = T.rollback_backup(self.root, backup)                                           # khôi phục KHÔNG bị khóa
+        self.assertEqual(rb['restored'], [self.a['article_id']])
+        self.assertEqual(read(self.root, SR.REGISTRY_REL), reg0)
+        with open(pol, 'w', encoding='utf-8') as f:
+            json.dump({'schema': 'slug-stub-policy/1', 'retire_apply': 'ENABLED', 'decision': 'quyet dinh moi (test)'}, f)
+        self.assertTrue(self.apply([self.b['article_id']], batch='retire-lock2')['ok'])   # chủ mở lại => chạy được
+        self.assertEqual(T.retire_policy(ROOT)['retire_apply'], 'DISABLED')                 # repo thật: đang khóa
+
     def test_refusals(self):
         for kw, code in (({'approval': ''}, 'NO_APPROVAL'), ({'live': ' '}, 'NO_LIVE_EVIDENCE'),
                          ({'batch': '../x'}, 'BAD_BATCH_ID')):
