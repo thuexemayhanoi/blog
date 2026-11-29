@@ -206,6 +206,8 @@ class ReviseBase(FxTestCase):
             if (ev.get('content_sha256') != sha(raw) or ev.get('matrix_row_sha256') != A.fingerprint(row)
                     or ev.get('source_path') != row['output_path'] or ev.get('result') != 'PASS'):
                 continue
+            if not ev.get('published_at'):      # evidence đời đầu không có mốc này: không kiểm được "giữ mốc lịch sử"
+                continue
             edits = safe_edit(raw.decode('utf-8'))
             if not edits or (accept is not None and not accept(raw.decode('utf-8'))):
                 continue
