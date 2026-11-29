@@ -15,11 +15,11 @@ article_id: BLG-00615
 
 Bạn dự định thi bằng lái A1 trong năm nay và muốn nắm rõ quy trình hiện hành từ đầu đến cuối. Bài viết này đi qua từng bước: điều kiện dự thi, giấy tờ cần chuẩn bị, nội dung sát hạch và những điểm người mới dễ bỏ sót, để bạn đăng ký đúng lần đầu và không mất thời gian quay lại.
 
-Từ ngày 01 tháng 01 năm 2025, Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, chính thức có hiệu lực và thay thế nhiều quy định cũ về giấy phép lái xe. Theo đó, giấy phép lái xe hạng A1 được cấp cho người đủ 18 tuổi trở lên, đáp ứng điều kiện sức khỏe, để điều khiển xe mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc xe dùng động cơ điện có công suất đến 11 kW. Việc đào tạo, sát hạch và cấp bằng được hướng dẫn chi tiết trong Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải, ban hành cuối năm 2024.
+Từ ngày 01 tháng 01 năm 2025, Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, chính thức có hiệu lực và thay thế nhiều quy định cũ về giấy phép lái xe. Theo đó, giấy phép lái xe hạng A1 được cấp cho người đủ 16 tuổi trở lên, đáp ứng điều kiện sức khỏe, để điều khiển xe mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc xe dùng động cơ điện có công suất đến 11 kW. Việc đào tạo, sát hạch và cấp bằng được hướng dẫn chi tiết trong Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải, ban hành cuối năm 2024.
 
 ## Điều kiện để dự thi bằng lái A1
 
-Ba điều kiện chính bạn cần đáp ứng trước khi nộp hồ sơ. Thứ nhất, độ tuổi: người dự thi lấy bằng A1 phải đủ 18 tuổi tính đến ngày sát hạch. Thứ hai, sức khỏe: bạn phải có giấy khám sức khỏe do cơ sở y tế có thẩm quyền cấp, xác nhận đủ điều kiện sức khỏe để điều khiển xe cơ giới theo quy định hiện hành. Thứ ba, giấy tờ tùy thân: thẻ căn cước công dân hoặc hộ chiếu còn hiệu lực để lập hồ sơ.
+Ba điều kiện chính bạn cần đáp ứng trước khi nộp hồ sơ. Thứ nhất, độ tuổi: người dự thi lấy bằng A1 phải đủ 16 tuổi tính đến ngày sát hạch. Thứ hai, sức khỏe: bạn phải có giấy khám sức khỏe do cơ sở y tế có thẩm quyền cấp, xác nhận đủ điều kiện sức khỏe để điều khiển xe cơ giới theo quy định hiện hành. Thứ ba, giấy tờ tùy thân: thẻ căn cước công dân hoặc hộ chiếu còn hiệu lực để lập hồ sơ.
 
 Với người dưới 18 tuổi, hồ sơ thường cần thêm sự đồng ý của người đại diện theo pháp luật theo yêu cầu của đơn vị tổ chức thi. Người đã có bằng A1 muốn nâng lên hạng A phải đủ 18 tuổi và làm thủ tục học, sát hạch lại theo quy trình của hạng mới, không phải tự nâng hạng giữa chừng.
 

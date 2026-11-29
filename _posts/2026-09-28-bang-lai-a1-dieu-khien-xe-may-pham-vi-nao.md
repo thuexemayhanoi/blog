@@ -15,7 +15,7 @@ article_id: BLG-00621
 
 Bằng A1 lái được xe nào là câu hỏi tưởng đơn giản nhưng rất dễ trả lời sai, nhất là khi dòng xe điện ngày càng phổ biến và các dòng xe phân khối lớn xuất hiện nhiều hơn trong các cửa hàng cho thuê. Bài viết này vạch rõ phạm vi của bằng A1 theo quy định hiện hành, so sánh với hạng A và giúp bạn chọn đúng loại xe khi thuê ở Hà Nội.
 
-Phạm vi các hạng bằng lái xe máy hiện hành được quy định trong Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, cùng hướng dẫn chi tiết trong Thông tư 35/2024/TT-BGTVT. Theo đó, giấy phép lái xe hạng A1 được cấp cho người lái xe mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc công suất động cơ điện đến 11 kW, và người được cấp phải đủ 18 tuổi trở lên.
+Phạm vi các hạng bằng lái xe máy hiện hành được quy định trong Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, cùng hướng dẫn chi tiết trong Thông tư 35/2024/TT-BGTVT. Theo đó, giấy phép lái xe hạng A1 được cấp cho người lái xe mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc công suất động cơ điện đến 11 kW, và người được cấp phải đủ 16 tuổi trở lên.
 
 ## Phạm vi cụ thể của bằng A1
 
@@ -33,7 +33,7 @@ Vì ranh giới này từng thay đổi giữa các giai đoạn pháp lý, lờ
 
 Hạng A được cấp cho người đủ 18 tuổi, cho phép điều khiển mọi xe mô tô hai bánh, bao gồm cả phạm vi hạng A1. Khác biệt then chốt nằm ở ba điểm: tuổi cấp bằng là 16 với A1 và 18 với A; phạm vi xe là dưới 125 cm3 với A1 và không giới hạn dung tích với A; và việc nâng hạng từ A1 lên A đòi hỏi học và sát hạch lại theo quy trình của hạng A chứ không phải tự nâng. Nếu bạn định thuê các dòng xe ga 150 cc hoặc xe thể thao phân khối lớn, hãy kiểm tra trước mình đã có hạng A hay chưa.
 
-Ngoài ra, giấy phép hạng B1 cấp cho xe mô tô ba bánh và cả các loại xe của hạng A1, nên người có B1 cũng được điều khiển mô tô hai bánh thuộc phạm vi hạng A1.
+Ngoài ra, giấy phép hạng B1 dành cho xe mô tô ba bánh, không liên quan tới phạm vi của A1, nên người chỉ có B1 không được điều khiển mô tô hai bánh.
 
 ## A1 chạy xe bao nhiêu cc: cách kiểm tra khi thuê xe
 
@@ -51,6 +51,6 @@ Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, L
 
 ## Kết luận về bằng a1 lái được xe nào
 
-Bằng a1 lái được xe nào có đáp án gọn: mọi xe mô tô hai bánh đến 125 cm3 hoặc xe điện đến 11 kW, với người từ đủ 18 tuổi. Xe lớn hơn đòi hỏi hạng A, và xe ba bánh thuộc hạng B1 riêng. Trước khi thuê, kiểm tra dung tích hoặc công suất của xe và đối chiếu với hạng bằng của bạn là cách chắc chắn nhất để không rơi vào lỗi điều khiển xe không đúng hạng. Để hiểu rộng hơn về các chủ đề an toàn khi lưu thông trong nội đô, xem thêm trang chủ đề [an toàn và pháp lý](/an-toan-phap-ly/).
+Bằng a1 lái được xe nào có đáp án gọn: mọi xe mô tô hai bánh đến 125 cm3 hoặc xe điện đến 11 kW, với người từ đủ 16 tuổi. Xe lớn hơn đòi hỏi hạng A, và xe ba bánh thuộc hạng B1 riêng. Trước khi thuê, kiểm tra dung tích hoặc công suất của xe và đối chiếu với hạng bằng của bạn là cách chắc chắn nhất để không rơi vào lỗi điều khiển xe không đúng hạng. Để hiểu rộng hơn về các chủ đề an toàn khi lưu thông trong nội đô, xem thêm trang chủ đề [an toàn và pháp lý](/an-toan-phap-ly/).
 
 Thông tin về phân hạng giấy phép lái xe có thể thay đổi theo từng văn bản pháp luật; trước khi nhận xe, bạn nên đối chiếu quy định mới nhất trên cổng thông tin của Cục Cảnh sát giao thông tại https://www.csgt.vn.
