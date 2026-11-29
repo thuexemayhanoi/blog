@@ -224,6 +224,53 @@ class RepairAgentContractTest(unittest.TestCase):
         inc = rj(self.root, 'data/state/incidents/INC-20261003-lock.json')
         self.assertEqual(inc['agent4']['attempts'], 1)
 
+    # ---------------------------------- 2b. lock CHUẨN (expires_at null + sentinel)
+
+    def _canonical_lock(self, acquired_at, sentinel=True, holder='publisher-live-run'):
+        """Lock đúng dạng publish-gate.py / refill-queue.py ghi: expires_at LUÔN null, kèm sentinel O_EXCL."""
+        wj(self.root, 'data/state/writer-lock.json', {
+            'locked': True, 'holder': holder, 'token': 'tok-live', 'acquired_at': acquired_at,
+            'expires_at': None, 'updated_at': acquired_at, 'note': ''})
+        sp = os.path.join(self.root, 'data/state/writer-lock.active')
+        if sentinel:
+            with open(sp, 'w', encoding='utf-8') as f:
+                f.write('tok-live')
+        elif os.path.exists(sp):
+            os.remove(sp)
+        return sp
+
+    def test_canonical_fresh_lock_with_sentinel_is_refused_untouched(self):
+        """Lỗi cũ (Issue #4): lock thật có expires_at=null bị coi là stale -> ghi đè metadata lock TƯƠI, báo SUCCESS."""
+        sp = self._canonical_lock('2026-10-03T11:30:00+00:00')          # 30 phút tuổi
+        before = rj(self.root, 'data/state/writer-lock.json')
+        start_ok(self.root, 'INC-20261003-canon1')
+        r = repair(self.root, 'INC-20261003-canon1', 'release-stale-writer-lock')
+        self.assertNotIn('AGENT4_RESULT: SUCCESS', r.stdout)
+        self.assertEqual(rj(self.root, 'data/state/writer-lock.json'), before)   # metadata chủ lock nguyên vẹn
+        self.assertTrue(os.path.exists(sp))                                       # sentinel không bị đụng
+        inc = rj(self.root, 'data/state/incidents/INC-20261003-canon1.json')
+        self.assertEqual(inc['agent4']['actions'][0]['details'], 'refused-fresh-lock')
+
+    def test_canonical_stale_lock_with_sentinel_escalates_without_touching(self):
+        sp = self._canonical_lock('2026-10-03T06:00:00+00:00')          # 6 giờ tuổi, sentinel còn
+        before = rj(self.root, 'data/state/writer-lock.json')
+        start_ok(self.root, 'INC-20261003-canon2')
+        r = repair(self.root, 'INC-20261003-canon2', 'release-stale-writer-lock')
+        self.assertNotIn('AGENT4_RESULT: SUCCESS', r.stdout)
+        self.assertEqual(rj(self.root, 'data/state/writer-lock.json'), before)
+        self.assertTrue(os.path.exists(sp))                               # Agent #4 KHÔNG gỡ sentinel
+        inc = rj(self.root, 'data/state/incidents/INC-20261003-canon2.json')
+        self.assertEqual(inc['agent4']['actions'][0]['details'], 'refused-stale-sentinel')
+
+    def test_canonical_orphan_metadata_without_sentinel_is_released(self):
+        self._canonical_lock('2026-10-03T11:30:00+00:00', sentinel=False)  # sentinel mất, metadata còn locked
+        start_ok(self.root, 'INC-20261003-canon3')
+        r = repair(self.root, 'INC-20261003-canon3', 'release-stale-writer-lock')
+        self.assertEqual(r.returncode, 0)
+        self.assertIn('AGENT4_RESULT: SUCCESS', r.stdout)
+        self.assertFalse(rj(self.root, 'data/state/writer-lock.json')['locked'])
+        self.assertEqual(digests(self.root), self.before)
+
     # ------------------------------------------------ 3. content immutable
 
     def test_success_cycle_and_audit_record(self):

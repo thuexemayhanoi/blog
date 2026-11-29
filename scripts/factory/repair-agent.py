@@ -90,23 +90,58 @@ def _matrix_rows(root):
 
 # ------------------------------------------------------------------ actions
 
+WL_SENTINEL = 'data/state/writer-lock.active'   # sentinel O_EXCL của publish-gate/refill-queue = lock THẬT
+LOCK_FRESH_H = 2.0                              # cùng ngưỡng STALE_LOCK của watchdog.py
+
+
+def _lock_ts(s):
+    """Lock chuẩn ghi acquired_at dạng +00:00; fixture cũ dùng hậu tố Z."""
+    return datetime.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
+
+
 def act_release_stale_writer_lock(root, now):
-    """writer-lock locked=true nhưng hết hạn (expires_at đã qua) hoặc
-    thiếu holder/token → nhả về unlocked. Lock còn tươi = KHÔNG đụng
-    (đó là ownership đang hoạt động, không phải hỏng hạ tầng)."""
+    """Nhả METADATA writer-lock mồ côi. KHÔNG bao giờ ghi đè lock đang sống và KHÔNG gỡ sentinel.
+
+    Lock chuẩn (publish-gate.py / refill-queue.py) LUÔN ghi `expires_at: null` và giữ sentinel
+    `writer-lock.active`; vì vậy "thiếu expires_at" KHÔNG có nghĩa là hỏng (lỗi cũ: mọi lock thật,
+    kể cả vừa acquire, đều bị coi là stale và bị ghi đè metadata rồi báo SUCCESS). Quy tắc (docs/RECOVERY.md):
+      - sentinel còn + lock trẻ hơn ngưỡng  -> TỪ CHỐI (ownership đang hoạt động);
+      - sentinel còn + lock quá ngưỡng     -> TỪ CHỐI, chuyển operator (`factory-operator.py recover`);
+      - sentinel không còn + metadata locked -> metadata mồ côi: nhả metadata;
+      - lock kiểu cũ có `expires_at`: hết hạn và không còn sentinel -> nhả; còn hạn -> từ chối."""
     lk = _load(root, WL, None)
+    sentinel = os.path.exists(os.path.join(root, WL_SENTINEL))
     if not lk or not lk.get('locked'):
+        if sentinel:
+            return {'ok': False,
+                    'diagnosis': 'metadata unlocked nhưng sentinel %s còn — Agent #4 không gỡ sentinel; '
+                                 'operator chạy factory-operator.py recover theo docs/RECOVERY.md' % WL_SENTINEL,
+                    'files': [], 'details': 'refused-sentinel-present'}
         return {'ok': True, 'diagnosis': 'writer-lock không bị giữ — không có gì để sửa',
                 'files': [], 'details': 'locked=false hoặc thiếu file'}
     exp = lk.get('expires_at')
-    broken = (not exp or not lk.get('holder') or
-              M.parse_iso(exp) <= M.parse_iso(now))
-    if not broken:
+    if exp:
+        fresh = M.parse_iso(exp) > M.parse_iso(now)
+    else:
+        ts = lk.get('acquired_at') or lk.get('updated_at')
+        try:
+            age_h = (_lock_ts(now) - _lock_ts(ts)).total_seconds() / 3600.0 if ts else None
+        except ValueError:
+            age_h = None
+        # không đo được tuổi mà sentinel còn => coi là đang sống (fail-closed)
+        fresh = sentinel and (age_h is None or age_h < LOCK_FRESH_H)
+    if fresh:
         return {'ok': False,
-                'diagnosis': 'writer-lock còn TƯƠI (holder=%s, hết hạn %s) — '
+                'diagnosis': 'writer-lock còn TƯƠI (holder=%s, hết hạn %s, sentinel=%s) — '
                              'không phải hỏng hạ tầng, không force-unlock '
-                             'ownership đang hoạt động' % (lk.get('holder'), exp),
+                             'ownership đang hoạt động' % (lk.get('holder'), exp, sentinel),
                 'files': [], 'details': 'refused-fresh-lock'}
+    if sentinel:
+        return {'ok': False,
+                'diagnosis': 'writer-lock quá ngưỡng %.0fh nhưng sentinel %s còn (holder=%s) — Agent #4 không gỡ '
+                             'sentinel của chủ khác; operator chạy factory-operator.py recover theo docs/RECOVERY.md'
+                             % (LOCK_FRESH_H, WL_SENTINEL, lk.get('holder')),
+                'files': [], 'details': 'refused-stale-sentinel'}
     before = dict(lk)
     lk['locked'] = False
     lk['holder'] = None
@@ -115,7 +150,7 @@ def act_release_stale_writer_lock(root, now):
     lk['expires_at'] = None
     lk['updated_at'] = now
     lk['note'] = ('nhả bởi Agent #4 repair (release-stale-writer-lock): '
-                  'lock hết hạn/thiếu metadata; trước: %s'
+                  'metadata mồ côi (không còn sentinel) hoặc lock kiểu cũ hết hạn; trước: %s'
                   % json.dumps({k: before.get(k) for k in
                                 ('holder', 'acquired_at', 'expires_at')},
                                ensure_ascii=False))
