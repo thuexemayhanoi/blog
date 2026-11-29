@@ -36,7 +36,7 @@ def classify(p):
         return 'home'
     if u == '/404.html':
         return '404'
-    if re.search(r'/\d{4}/\d{2}/\d{2}/[^/]+/$', u) or re.search(r'/\d{4}-\d{2}-\d{2}-[^/]+/$', u):
+    if re.search(r'/\d{4}/\d{2}/\d{2}/[^/]+/$', u) or re.search(r'/\d{4}-\d{2}-\d{2}[-/][^/]+/$', u):
         return 'article'
     seg = [s for s in u.strip('/').split('/') if s]
     if re.search(r'/page/?\d+/$', u) or re.search(r'/trang-\d+/$', u) or (seg and re.fullmatch(r'(page)?\d+', seg[-1])):
