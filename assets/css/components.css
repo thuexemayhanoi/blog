@@ -376,6 +376,7 @@
 .breadcrumb a {
   display: inline-flex;
   align-items: center;
+  min-height: 24px; /* WCAG 2.2 — 2.5.8 Target Size (Minimum): chữ cỡ nhỏ trên mobile chỉ cao ~19,5px */
   gap: var(--spacing-xs);
   color: var(--color-text-secondary);
   text-decoration: none;
@@ -2211,6 +2212,11 @@
   font-weight: var(--font-weight-semibold);
 }
 
+/* WCAG 1.4.3: ở giao diện tối --color-primary là #4d99ff, chữ trắng chỉ đạt 2,87:1; dùng chữ tối (~6:1). */
+[data-theme="dark"] .pagination span[aria-current="page"] {
+  color: #0a1a33;
+}
+
 /* ============ HOMEPAGE CARDS (bảng giá + bài mới) — mobile-first ============ */
 
 .section-description {
@@ -2335,13 +2341,22 @@
   line-height: 1.55;
 }
 
+/* WCAG 1.4.1: mọi liên kết "Đọc tiếp" trong thẻ bài (trang chủ, danh sách, chủ đề) có gạch chân,
+   không chỉ khác chữ xung quanh bằng màu. */
+.post-card .read-more {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .posts-section .post-card .read-more {
   order: 4;
   margin-top: auto;
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-medium);
   color: var(--color-primary);
-  text-decoration: none;
+  /* WCAG 1.4.1: liên kết "Đọc tiếp" chỉ khác chữ xung quanh bằng màu (2,92:1) -> thêm gạch chân. */
+  text-decoration: underline;
+  text-underline-offset: 3px;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
