@@ -17,7 +17,7 @@ Camera giao thông ngày càng phủ dày các tuyến đường, và xe máy l�
 
 ## Vượt đèn đỏ xe máy bị phạt thế nào
 
-Không chấp hành đèn tín hiệu giao thông là lỗi bị camera ghi rõ nhất, vì thiết đặt ngay tại ngã tư và ghi được cả biển số lẫn khoảnh khắc xe lao qua vạch khi đèn đã đỏ. Với xe máy, lỗi vượt đèn đỏ bị xử phạt theo Nghị định 168/2024/NĐ-CP ở khung cao hơn hẳn mức cũ; con số hiện hành nêu trong phần lưu ý cập nhật pháp lý của bài. Với hồ sơ phạt nguội, bạn sẽ nhận thông báo kèm ảnh chụp phương tiện, nên gần như không thể phản đối nếu ảnh rõ biển số.
+Không chấp hành đèn tín hiệu giao thông là lỗi bị camera ghi rõ nhất, vì thiết đặt ngay tại ngã tư và ghi được cả biển số lẫn khoảnh khắc xe lao qua vạch khi đèn đã đỏ. Với xe máy, lỗi vượt đèn đỏ bị xử phạt từ 600.000 đến 800.000 đồng theo Nghị định 168/2024/NĐ-CP, cao hơn hẳn mức cũ. Với hồ sơ phạt nguội, bạn sẽ nhận thông báo kèm ảnh chụp phương tiện, nên gần như không thể phản đối nếu ảnh rõ biển số.
 
 Lưu ý ở ngã tư lớn: vạch dừng cho xe máy thường thu hẹp khi có ô tô rẽ, nhiều người để bánh trước vượt nhẹ vạch khi đèn còn vàng rồi bị ghi. Cách phòng tránh là canh đèn vàng từ xa và dừng hẳn sau vạch, chấp nhận chờ một chu kỳ đèn.
 
