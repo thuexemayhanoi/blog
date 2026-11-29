@@ -1,7 +1,7 @@
 {
  "_meta": {
   "schema": "price-notices/1",
-  "posts": 13,
+  "posts": 9,
   "source": "scripts/seo/price_phrases.find_residual trên bài PUBLISHED có evidence; bảng giá lấy từ _data/pricing.yml lúc build",
   "note": "Sinh bởi scripts/seo/build-price-notices.py — KHÔNG sửa tay. Gỡ bài khỏi danh sách khi nội dung gốc đã được sửa qua revise-published.py."
  },
@@ -13,27 +13,6 @@
     "MISMATCH",
     "UNBOUND_STALE",
     "WAVE_ABSENT"
-   ]
-  },
-  "/thue-xe/2026/09/27/bang-gia-thue-xe-may-tai-ha-noi-theo-loai-xe/": {
-   "id": "BLG-00484",
-   "kinds": [
-    "MISMATCH",
-    "REVIEW"
-   ]
-  },
-  "/thue-xe/2026/09/27/cach-so-sanh-bao-gia-thue-xe-giua-cac-cua-hang/": {
-   "id": "BLG-00493",
-   "kinds": [
-    "MISMATCH",
-    "UNBOUND_STALE"
-   ]
-  },
-  "/thue-xe/2026/09/27/nhung-yeu-to-lam-gia-thue-xe-may-thay-oi/": {
-   "id": "BLG-00485",
-   "kinds": [
-    "MISMATCH",
-    "REVIEW"
    ]
   },
   "/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/": {
@@ -63,12 +42,6 @@
    "kinds": [
     "MISMATCH",
     "UNBOUND_STALE"
-   ]
-  },
-  "/xe-may/2026/10/07/honda-click-thue-cho-hai-nguoi-co-em-khong/": {
-   "id": "BLG-01478",
-   "kinds": [
-    "MISMATCH"
    ]
   },
   "/xe-may/2026/10/11/thue-air-blade-ngay-200000d-tuan-800000d-hay-thang-1400000d-chon-goi-nao/": {

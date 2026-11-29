@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 824,
+  "word_count": 1013,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,64 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-07-honda-click-thue-cho-hai-nguoi-co-em-khong.md",
-  "content_sha256": "b88678b32e61489f57a91f038186dc8c502eeebf68606f6468db851e7485d045",
-  "matrix_row_sha256": "3a2e04fb3bcff8953d00d93c8cce832aa679aeb22696a7fd3fff36a0c481f1c0",
+  "content_sha256": "891b7531e172eb45d6f01e7362b41f2b4f69bc02704c668d91b564a665b9a44a",
+  "matrix_row_sha256": "d7e30c81bb68311cc8b06690d11a36fc00bd66274fd962b6e3f8a7721da3e15e",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-07T05:31:50+00:00"
+  "published_at": "2026-10-07T05:31:50+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "owner-approved-rewrite-hash-drift",
+    "reason": "Quyết định chủ website 29/11/2026 (FINAL CHECKPOINT CLOSURE mục 1): viết lại có kiểm soát 5 bài evidence lệch hash; giá theo _data/pricing.yml, câu mở khớp từ khóa chính, bổ sung liên kết nội bộ; giữ title, permalink, liên kết và heading đã có.",
+    "approval_ref": "chu-website:BLOG-FINAL-CHECKPOINT-CLOSURE-2026-11-29 muc 1 (viet lai co kiem soat 5 bai lech hash; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "revise-20261129-owner-rewrite",
+    "revised_at": "2026-11-29T13:53:01+00:00",
+    "previous_evidence_sha256": "b75d1114771dcbcc91c92f6958b7336d205f6eaa9369a88daa4bfd4285b77210",
+    "previous_content_sha256": "b88678b32e61489f57a91f038186dc8c502eeebf68606f6468db851e7485d045",
+    "previous_matrix_row_sha256": "3a2e04fb3bcff8953d00d93c8cce832aa679aeb22696a7fd3fff36a0c481f1c0",
+    "new_content_sha256": "891b7531e172eb45d6f01e7362b41f2b4f69bc02704c668d91b564a665b9a44a",
+    "edit_count": 3,
+    "edits_sha256": "30ab3dd40aba7792439c7c21e4c07187f4e940fb7097e34c6f624da17c20e5b5",
+    "chars_changed": 326,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "OWNER_APPROVED_REWRITE",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "94a021b5889495aaadbc17fe483da11218ed306e",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "owner_rewrite_proof": {
+      "classification": "OWNER_APPROVED_REWRITE",
+      "policy": "data/factory/owner-rewrite-approved.json",
+      "pre_edit_content_sha256": "ab0448f68dcd5fdc9a48dc66f5bbf668609554000dd3811ae89866ffba336183",
+      "pre_edit_matrix_row_sha256": "d7e30c81bb68311cc8b06690d11a36fc00bd66274fd962b6e3f8a7721da3e15e",
+      "old_evidence_bound_content": false,
+      "old_evidence_bound_row": false,
+      "old_evidence_result": "PASS"
+    },
+    "qa_before_rewrite": {
+      "result": "REPAIR",
+      "quality": 80,
+      "seo": 100,
+      "business_fact": "FAIL",
+      "legal": "NOT_REQUIRED",
+      "critical_failure": true,
+      "failed_checks": [
+        "business_amounts",
+        "word_count"
+      ]
+    }
+  }
 }

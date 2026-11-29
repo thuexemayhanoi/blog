@@ -13,7 +13,7 @@ child_id: C-THUE-GIA
 article_id: BLG-00485
 ---
 
-Hai cửa hàng cách nhau vài trăm mét có thể ra hai mức giá khác nhau cho cùng một dòng xe. Muốn hiểu vì sao giá thuê xe máy lại chênh nhau như vậy, cần nhìn vào các yếu tố tạo nên con số trên bảng giá. Bài này phân tích từng nhóm yếu tố ảnh hưởng đến giá thuê xe máy ở Hà Nội để bạn đoán trước được mức chi phí của mình thay vì chỉ so từng con số rời rạc.
+Hai cửa hàng cách nhau vài trăm mét có thể ra hai mức giá khác nhau cho cùng một dòng xe. Muốn hiểu vì sao, cần nhìn vào các yếu tố ảnh hưởng giá thuê xe máy, tức những thứ tạo nên con số trên bảng giá. Bài này phân tích từng nhóm yếu tố ảnh hưởng đến giá thuê xe máy ở Hà Nội để bạn đoán trước được mức chi phí của mình thay vì chỉ so từng con số rời rạc.
 
 ## Loại xe là yếu tố lớn nhất
 
@@ -21,7 +21,7 @@ Giá thuê phân hóa trước hết theo dòng xe. Theo bảng giá đã duyệ
 
 ## Thời gian thuê đổi đơn giá
 
-Cùng một chiếc xe, thuê ngày, thuê tuần và thuê tháng có ba đơn giá khác nhau. Với Honda Vision, giá tuần dao động 800.000 – 1.000.000 và giá tháng 1.800.000 – 2.000.000, thấp hơn hẳn nếu quy lại từng ngày lẻ. Honda Click / Yamaha Mio có tuần 600.000 – 700.000 và tháng 1.000.000 – 1.200.000. Cửa hàng muốn giữ xe chạy ổn định lâu ngày nên ưu đãi theo gói dài. Nếu lịch trình cho phép gom thành một lần thuê tuần, chi phí thường gọn hơn nhiều lần thuê ngày rời rạc.
+Cùng một chiếc xe, thuê ngày, thuê tuần và thuê tháng có ba đơn giá khác nhau. Với Honda Vision, giá tuần là 1.000.000 và giá tháng 1.800.000 – 2.000.000, thấp hơn hẳn nếu quy lại từng ngày lẻ. Honda Click / Yamaha Mio có tuần 700.000 và tháng 900.000 – 1.200.000. Cửa hàng muốn giữ xe chạy ổn định lâu ngày nên ưu đãi theo gói dài. Nếu lịch trình cho phép gom thành một lần thuê tuần, chi phí thường gọn hơn nhiều lần thuê ngày rời rạc.
 
 ## Thời điểm thuê và mùa vụ
 
@@ -39,10 +39,16 @@ Nhận xe tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên là cách giữ c
 
 Ngoài bốn nhóm trên, phần chênh lệch thực tế thường nằm ở các khoản chưa niêm yết:
 
-- Tiền đặt cọc: mức cụ thể cần xác nhận trực tiếp với cửa hàng vì từng hợp đồng có thể khác nhau.
+- Tiền đặt cọc: là khoản riêng, không cộng vào giá thuê, từ 2.000.000 đến 5.000.000 đồng tùy dòng xe; mức cụ thể xác nhận trước khi ký hợp đồng.
 - Quá giờ: hỏi trước cách tính nếu trả xe muộn.
 - Nhiên liệu: xe nhận ở mức xăng nào, trả ở mức nào.
 - Phụ phí khác: mũ bảo hiểm, áo mưa, khóa xe có tính riêng hay kèm sẵn.
+
+## Yếu tố ảnh hưởng giá thuê xe máy mà bạn chủ động được
+
+Trong các yếu tố trên, có ba thứ nằm trong tay người thuê. Thứ nhất là kỳ hạn: cùng một chiếc Honda Vision, gói tuần 1.000.000 rẻ hơn bảy ngày lẻ cộng lại, nên nếu lịch đã chắc thì gom thành gói [thuê theo tuần](/thue-xe/thue-tuan/) hoặc [thuê theo tháng](/thue-xe/thue-thang/). Thứ hai là dòng xe: chọn đúng nhu cầu thay vì chọn mẫu cao hơn mức cần dùng. Thứ ba là nơi nhận xe: tự đến lấy xe ở Long Biên giúp tránh khoản giao nhận phải xác nhận riêng.
+
+Những yếu tố còn lại như mùa vụ hay tình trạng xe thì bạn không đổi được, chỉ có thể hỏi rõ trước. Mức giá hiện hành của từng dòng nằm ở trang [bảng giá](/bang-gia/), còn các bài giải thích cách đọc giá nằm trong chuyên mục [giá thuê xe máy](/thue-xe/gia-thue/).
 
 ## Cách dùng hiểu biết này khi thuê
 
