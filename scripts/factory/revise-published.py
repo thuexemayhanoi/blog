@@ -122,6 +122,11 @@ SKIPPABLE = ('NOT_PUBLISHED', 'POST_CHANGED_SINCE_PLAN', 'EVIDENCE_CHANGED_SINCE
 # Nền của bài trước khi sửa: evidence nguyên vẹn, hoặc (chỉ với --domain-drift) lệch hash đã chứng minh
 # chỉ do đổi domain v3 (cùng phép kiểm với reattest-legacy-qa.py).
 BASE_INTACT, BASE_DOMAIN = 'INTACT', 'DOMAIN_ONLY_PROVEN'
+# --owner-rewrite: VIẾT LẠI CÓ KIỂM SOÁT bài mà evidence không còn buộc byte/hàng hiện tại và không đường nào ở trên
+# chứng minh được. Chỉ chạy cho ID chủ website đã duyệt đích danh trong OWNER_REWRITE_POLICY; mọi ID khác bị từ chối.
+BASE_OWNER = 'OWNER_APPROVED_REWRITE'
+OWNER_REWRITE_POLICY = 'data/factory/owner-rewrite-approved.json'
+PROOF_KEY = {BASE_DOMAIN: 'domain_only_proof', BASE_OWNER: 'owner_rewrite_proof'}
 
 
 class Refuse(Exception):
@@ -204,11 +209,12 @@ class Ctx:
 
     def __init__(self, root, op, biz, tax, approval_ref='', batch_id=None, head=None,
                  tool_commit=None, purpose='', reason='', domain_drift=False, history=None,
-                 baseline=None):
+                 baseline=None, owner_rewrite=False):
         self.root = pathlib.Path(root)
         # --domain-drift: nhận evidence lệch hash do đổi domain (chứng minh lại từ baseline ghim).
         # history/baseline: blob của commit baseline (nạp lười từ git; test tiêm dict).
         self.domain_drift = bool(domain_drift)
+        self.owner_rewrite = bool(owner_rewrite)
         self.history, self.baseline = history, baseline
         self._old_rows = None
         self.op, self.biz, self.tax = op, biz, tax
@@ -226,7 +232,7 @@ class Ctx:
 
 
 def make_ctx(root, approval_ref='', batch_id=None, purpose='', reason='', domain_drift=False,
-             history=None):
+             history=None, owner_rewrite=False):
     root = pathlib.Path(root)
     os.chdir(root)               # scorer đọc đường dẫn tương đối từ gốc repo
     op = _load('operator_for_revise', str(root / 'scripts/factory/factory-operator.py'))
@@ -241,7 +247,7 @@ def make_ctx(root, approval_ref='', batch_id=None, purpose='', reason='', domain
     head = git_out(root, 'rev-parse', 'HEAD')
     return Ctx(root, op, biz, tax, approval_ref, batch_id, head=head, tool_commit=head,
                purpose=purpose, reason=reason, domain_drift=domain_drift, history=history,
-               baseline='fixture-baseline' if history is not None else None)
+               baseline='fixture-baseline' if history is not None else None, owner_rewrite=owner_rewrite)
 
 
 def baseline_view(ctx):
@@ -286,6 +292,32 @@ def domain_drift_proof(ctx, row, current, evidence):
             'baseline_matrix_sha256': cl['baseline_matrix_sha256'],
             'pre_edit_content_sha256': cl['current_content_sha256'],
             'pre_edit_matrix_row_sha256': cl['current_matrix_sha256']}
+
+
+def owner_rewrite_ids(root):
+    """ID chủ website đã duyệt viết lại (tệp chính sách trong repo). Thiếu/hỏng tệp = không ID nào (fail-closed)."""
+    try:
+        pol = json.loads((pathlib.Path(root) / OWNER_REWRITE_POLICY).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return frozenset()
+    if not isinstance(pol, dict) or not (pol.get('approval_ref') or '').strip():
+        return frozenset()
+    return frozenset(i for i in (pol.get('ids') or []) if isinstance(i, str) and AID_RE.match(i))
+
+
+def owner_rewrite_proof(ctx, row, old_post, old_ev):
+    """Ghi lại ĐÚNG trạng thái trước khi viết lại (không chứng minh gì về evidence cũ): byte bài, vân tay hàng,
+    và evidence cũ còn buộc phần nào. Refuse nếu ID không nằm trong danh sách chủ website đã duyệt."""
+    aid = row['id']
+    if aid not in owner_rewrite_ids(ctx.root):
+        raise Refuse('NOT_OWNER_APPROVED', '%s khong nam trong %s — --owner-rewrite chi cho ID chu website da duyet'
+                     % (aid, OWNER_REWRITE_POLICY))
+    return {'classification': BASE_OWNER, 'policy': OWNER_REWRITE_POLICY,
+            'pre_edit_content_sha256': sha(old_post),
+            'pre_edit_matrix_row_sha256': A.fingerprint(row),
+            'old_evidence_bound_content': sha(old_post) == old_ev.get('content_sha256'),
+            'old_evidence_bound_row': A.fingerprint(row) == old_ev.get('matrix_row_sha256'),
+            'old_evidence_result': old_ev.get('result')}
 
 
 # ------------------------------------------------------------------ sửa văn bản
@@ -333,9 +365,11 @@ def apply_edits(text, edits):
     return ''.join(out), changed
 
 
-def check_invariants(old_text, new_text, changed):
+def check_invariants(old_text, new_text, changed, rewrite=False):
     """Sửa nhẹ trong biên: front matter chỉ đổi được `description:`, thân giữ nguyên tập liên kết
-    và số heading theo cấp, tổng ký tự đổi trong ngưỡng."""
+    và số heading theo cấp, tổng ký tự đổi trong ngưỡng.
+    rewrite=True (nền OWNER_APPROVED_REWRITE): front matter vẫn bất biến như trên (title/permalink/id giữ nguyên);
+    mọi liên kết và mọi dòng heading CŨ phải còn nguyên, được THÊM liên kết/heading mới; không giới hạn tỷ lệ đổi."""
     old_front, old_body = split_front(old_text)
     new_front, new_body = split_front(new_text)
     ol, nl = old_front.split('\n'), new_front.split('\n')
@@ -348,6 +382,13 @@ def check_invariants(old_text, new_text, changed):
             continue
         raise Refuse('FRONT_MATTER_CHANGED',
                      'chi duoc doi dong description (title/permalink/id/tags... bat bien): %r' % a[:60])
+    if rewrite:
+        if collections.Counter(LINKISH_RE.findall(old_body)) - collections.Counter(LINKISH_RE.findall(new_body)):
+            raise Refuse('LINKS_REMOVED', 'viet lai lam mat lien ket/Liquid/URL da co trong than bai')
+        heads = lambda body: collections.Counter(ln.rstrip() for ln in body.split('\n') if HEAD_RE.match(ln))
+        if heads(old_body) - heads(new_body):
+            raise Refuse('HEADINGS_REMOVED', 'viet lai lam mat hoac doi heading da co')
+        return
     if collections.Counter(LINKISH_RE.findall(old_body)) != collections.Counter(LINKISH_RE.findall(new_body)):
         raise Refuse('LINKS_CHANGED', 'tap lien ket/Liquid/URL trong than bai bi doi')
     if collections.Counter(len(h) for h in HEAD_RE.findall(old_body)) \
@@ -481,14 +522,22 @@ def derive(ctx, aid, edits):
     old_post = post_path.read_bytes()
     hashes_match = (sha(old_post) == old_ev.get('content_sha256')
                     and A.fingerprint(row) == old_ev.get('matrix_row_sha256'))
-    if not (old_ev.get('article_id') == aid and old_ev.get('source_path') == path
-            and old_ev.get('result') == 'PASS') or (not hashes_match and not ctx.domain_drift):
+    meta_ok = (old_ev.get('article_id') == aid and old_ev.get('source_path') == path
+               and old_ev.get('result') == 'PASS')
+    base, proof = BASE_INTACT, None
+    if ctx.owner_rewrite:
+        if meta_ok and hashes_match:
+            raise Refuse('OWNER_REWRITE_NOT_NEEDED', '%s: evidence con nguyen ven — dung che do thuong, khong --owner-rewrite' % aid)
+        if not isinstance(old_ev.get('content_sha256'), str) or not isinstance(old_ev.get('matrix_row_sha256'), str):
+            raise Refuse('NO_EVIDENCE', '%s: evidence cu khong co hash de ghi provenance' % aid)
+        proof = owner_rewrite_proof(ctx, row, old_post, old_ev)
+        base = BASE_OWNER
+    elif not meta_ok or (not hashes_match and not ctx.domain_drift):
         raise Refuse('EVIDENCE_NOT_INTACT',
                      '%s: evidence khong khop byte bai/hang matrix hien tai (hash lech, source_path, '
                      'result) — xu ly bang reattest-legacy-qa.py truoc (lech do doi domain: --domain-drift), '
                      'khong sua noi dung' % aid)
-    base, proof = BASE_INTACT, None
-    if not hashes_match:
+    elif not hashes_match:
         proof = domain_drift_proof(ctx, row, old_post, old_ev)
         base = BASE_DOMAIN
     try:
@@ -496,7 +545,7 @@ def derive(ctx, aid, edits):
     except UnicodeDecodeError:
         raise Refuse('NOT_UTF8', '%s: bai khong phai UTF-8' % aid)
     new_text, changed = apply_edits(old_text, edits)
-    check_invariants(old_text, new_text, changed)
+    check_invariants(old_text, new_text, changed, rewrite=base == BASE_OWNER)
     new_post = new_text.encode('utf-8')
     before = score_candidate(ctx, row, old_post)
     after = score_candidate(ctx, row, new_post)
@@ -567,8 +616,13 @@ def build_new_evidence(ctx, d, old_evidence_sha256):
                  'doc lap luc revised_at'),
     }
     if d.proof:
-        # evidence cu lech hash do doi domain: bang chung DOMAIN_ONLY_PROVEN (verify chung minh lai tu git)
-        new['revision']['domain_only_proof'] = d.proof
+        # nen DOMAIN_ONLY_PROVEN: bang chung doi domain (verify chung minh lai tu git);
+        # nen OWNER_APPROVED_REWRITE: trang thai truoc khi viet lai (verify dung lai tu sao luu + chinh sach)
+        new['revision'][PROOF_KEY[d.base]] = d.proof
+    if d.base == BASE_OWNER:
+        # QA TRUOC khi viet lai: diem cham doc lap cua byte cu (evidence cu khong con buoc byte/hang nen khong dung duoc)
+        new['revision']['qa_before_rewrite'] = dict(
+            summary(d.before), failed_checks=sorted(k for k, v in d.before.get('checks', {}).items() if not v))
     if history:
         new['revision']['history'] = history
     return new
@@ -616,7 +670,7 @@ def make_plan(ctx, patches, head_bound=True):
             'base': d.base,
         }
         if d.proof:
-            entries[aid]['domain_only_proof'] = d.proof
+            entries[aid][PROOF_KEY[d.base]] = d.proof
     eligible = sorted(i for i, e in entries.items() if e['decision'] == ELIGIBLE)
     return {
         'schema': MANIFEST_SCHEMA,
@@ -626,6 +680,7 @@ def make_plan(ctx, patches, head_bound=True):
         # True chi khi cay lam viec == HEAD luc plan (plan --allow-dirty => False; apply tu choi)
         'head_bound': bool(head_bound),
         'domain_drift': ctx.domain_drift,
+        'owner_rewrite': ctx.owner_rewrite,
         'matrix_sha256': sha((ctx.root / 'data/content-matrix.csv').read_bytes()),
         'thresholds': {'quality_min': ctx.op.QUALITY_MIN, 'seo_min': ctx.op.SEO_MIN},
         **ctx.code_sha,
@@ -662,6 +717,8 @@ def check_manifest_current(ctx, manifest):
                          '%s khac manifest (scorer/facts/taxonomy da doi) — chay lai plan' % k)
     if manifest.get('thresholds') != {'quality_min': ctx.op.QUALITY_MIN, 'seo_min': ctx.op.SEO_MIN}:
         raise Refuse('SCORER_CHANGED_SINCE_PLAN', 'nguong QA khac manifest — chay lai plan')
+    if bool(manifest.get('owner_rewrite')) != ctx.owner_rewrite:
+        raise Refuse('OWNER_REWRITE_MISMATCH', 'manifest va apply khac che do --owner-rewrite — goi cung che do')
     if bool(manifest.get('domain_drift')) != ctx.domain_drift:
         raise Refuse('DOMAIN_DRIFT_MISMATCH', 'manifest lap %s --domain-drift ma apply %s — goi cung che do'
                      % ('CO' if manifest.get('domain_drift') else 'KHONG',
@@ -704,8 +761,8 @@ def prepare(ctx, manifest, aid):
         rev = evidence.get('revision') or {}
         # byte bai TRUOC khi sua: nen INTACT = hash evidence cu; nen DOMAIN_ONLY_PROVEN = hash ghi trong bang chung
         # (hash evidence cu la cua baseline truoc migrate, khac byte bai luc plan)
-        pre = ((rev.get('domain_only_proof') or {}).get('pre_edit_content_sha256')
-               if rev.get('base') == BASE_DOMAIN else rev.get('previous_content_sha256'))
+        pre = ((rev.get(PROOF_KEY[rev['base']]) or {}).get('pre_edit_content_sha256')
+               if rev.get('base') in PROOF_KEY else rev.get('previous_content_sha256'))
         if (rev.get('edits_sha256') == e['edits_sha256'] and pre == e['base_post_sha256']
                 and rev.get('base', BASE_INTACT) == e.get('base', BASE_INTACT)
                 and rev.get('previous_evidence_sha256') == e['old_evidence_sha256']):
@@ -728,7 +785,7 @@ def prepare(ctx, manifest, aid):
     d = derive(ctx, aid, e['edits'])
     if sha(d.old_post) != e['base_post_sha256'] or sha(d.new_post) != e['new_post_sha256'] \
             or sha(d.old_ev_bytes) != e['old_evidence_sha256'] \
-            or e.get('base', BASE_INTACT) != d.base or e.get('domain_only_proof') != d.proof:
+            or e.get('base', BASE_INTACT) != d.base or e.get(PROOF_KEY.get(d.base, 'domain_only_proof')) != d.proof:
         raise Refuse('INPUT_CHANGED_SINCE_PLAN', '%s: byte ung vien/evidence/nen chung minh khac manifest' % aid)
     return 'ready', d, build_new_evidence(ctx, d, e['old_evidence_sha256'])
 
@@ -901,9 +958,10 @@ def verify_backup(ctx, backup, rescore=True):
         if sha(old_text.encode('utf-8')) != b['old_post_sha256']:
             problems.append('%s: sao luu bai cu hong (sha khong khop)' % aid)
             continue
+        rev = ev.get('revision') or {}
         try:
             replay, changed = apply_edits(old_text, b['edits'])
-            check_invariants(old_text, replay, changed)
+            check_invariants(old_text, replay, changed, rewrite=rev.get('base') == BASE_OWNER)
         except Refuse as e:
             problems.append('%s: danh sach sua khong hop le (%s)' % (aid, e.code))
             continue
@@ -911,7 +969,6 @@ def verify_backup(ctx, backup, rescore=True):
             problems.append('%s: bai hien tai != bai cu + danh sach sua' % aid)
         if edits_digest(b['edits']) != b['edits_sha256']:
             problems.append('%s: edits_sha256 khong khop danh sach sua' % aid)
-        rev = ev.get('revision') or {}
         old_ev_sha = sha(b['old_evidence_text'].encode('utf-8'))
         old_ev = json.loads(b['old_evidence_text'])
         old_post = old_text.encode('utf-8')
@@ -924,6 +981,17 @@ def verify_backup(ctx, backup, rescore=True):
             else:
                 if rev.get('domain_only_proof') != proof:
                     problems.append('%s: domain_only_proof trong evidence khac chung minh lai tu git' % aid)
+        elif rev.get('base') == BASE_OWNER:
+            # viet lai co chu duyet: ID phai con trong chinh sach; trang thai truoc khi sua dung lai tu sao luu
+            try:
+                proof = owner_rewrite_proof(ctx, row, old_post, old_ev)
+            except Refuse as e:
+                problems.append('%s: nen OWNER_APPROVED_REWRITE khong hop le (%s)' % (aid, e.msg))
+            else:
+                if rev.get('owner_rewrite_proof') != proof:
+                    problems.append('%s: owner_rewrite_proof trong evidence khac trang thai dung lai tu sao luu' % aid)
+                if not isinstance(rev.get('qa_before_rewrite'), dict):
+                    problems.append('%s: thieu qa_before_rewrite (QA truoc khi viet lai)' % aid)
         elif rev.get('base', BASE_INTACT) != BASE_INTACT:
             problems.append('%s: revision.base la %r' % (aid, rev.get('base')))
         elif (sha(old_post) != old_ev.get('content_sha256')
@@ -1007,6 +1075,9 @@ def main(argv=None):
     p.add_argument('--out')
     p.add_argument('--allow-dirty', action='store_true',
                    help='plan tren cay khac HEAD (manifest ghi head_bound: false, apply se tu choi)')
+    p.add_argument('--owner-rewrite', action='store_true',
+                   help='VIET LAI co chu duyet: chi ID trong %s; evidence khong can nguyen ven; '
+                        'duoc them lien ket/heading, giu nguyen cai da co' % OWNER_REWRITE_POLICY)
     p.add_argument('--domain-drift', action='store_true',
                    help='nhan evidence lech hash CHI KHI chung minh duoc DOMAIN_ONLY_PROVEN (baseline ghim)')
     a_ = sub.add_parser('apply')
@@ -1019,6 +1090,7 @@ def main(argv=None):
     a_.add_argument('--dry-run', action='store_true')
     a_.add_argument('--skip-ineligible', action='store_true',
                     help='ID khong con du dieu kien luc apply bi BO QUA (bao cao) thay vi dung ca lo')
+    a_.add_argument('--owner-rewrite', action='store_true', help='cung che do voi plan --owner-rewrite')
     a_.add_argument('--domain-drift', action='store_true',
                     help='bat buoc khi manifest lap bang plan --domain-drift')
     v = sub.add_parser('verify')
@@ -1038,7 +1110,9 @@ def main(argv=None):
             if dirty and not a.allow_dirty:
                 require_clean_tree(ROOT)
             patches = json.loads(pathlib.Path(patches_path).read_text(encoding='utf-8'))
-            ctx = make_ctx(ROOT, domain_drift=a.domain_drift)
+            if a.owner_rewrite and a.domain_drift:
+                raise Refuse('BAD_MODE', '--owner-rewrite va --domain-drift khong dung cung nhau')
+            ctx = make_ctx(ROOT, domain_drift=a.domain_drift, owner_rewrite=a.owner_rewrite)
             manifest = make_plan(ctx, patches, head_bound=not dirty)
             text = doc_text(manifest)
             if out_path:
@@ -1059,7 +1133,10 @@ def main(argv=None):
                 if a.limit <= 0:
                     raise Refuse('NO_IDS', 'can --ids hoac --limit N [--offset K]')
                 ids = elig[a.offset:a.offset + a.limit]
-            ctx = make_ctx(ROOT, a.approval_ref, a.batch_id, domain_drift=a.domain_drift)
+            if a.owner_rewrite and a.domain_drift:
+                raise Refuse('BAD_MODE', '--owner-rewrite va --domain-drift khong dung cung nhau')
+            ctx = make_ctx(ROOT, a.approval_ref, a.batch_id, domain_drift=a.domain_drift,
+                           owner_rewrite=a.owner_rewrite)
             ctx.guard = lambda: require_clean_tree(ROOT)
             print(json.dumps(apply_batch(ctx, manifest, ids, a.dry_run, a.skip_ineligible),
                              ensure_ascii=False, indent=2))

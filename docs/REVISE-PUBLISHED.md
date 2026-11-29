@@ -63,6 +63,26 @@ giá hiện hành). `reattest-legacy-qa.py` từ chối (`FRESH_QA_FAILED`: ch�
   trước sửa). `verify` **chứng minh lại từ lịch sử git** (không tin sao lưu); bài nền `INTACT` thì verify kiểm bài cũ khớp evidence cũ.
 - Như `reattest apply`, chỉ chạy khi chủ website đã duyệt (writer/Routine không tự `apply`).
 
+## Viết lại có chủ duyệt cho bài không còn đường công cụ (`--owner-rewrite`)
+
+Một số ít bài có evidence không còn buộc byte bài hoặc hàng matrix mà cả `reattest-legacy-qa.py` lẫn `--domain-drift` đều từ chối
+(evidence buộc bản nháp chưa từng commit; bài pilot chấm lại không đạt vì giá cũ và thiếu liên kết). Với các bài này chủ website có thể
+duyệt **viết lại có kiểm soát**. Cờ `--owner-rewrite` ở cả `plan` và `apply` (manifest ghi `owner_rewrite: true`, lệch chế độ →
+`OWNER_REWRITE_MISMATCH`; không dùng cùng `--domain-drift`):
+
+- **Chỉ chạy cho ID nằm trong `data/factory/owner-rewrite-approved.json`** (danh sách đóng, có `approval_ref` của chủ website). ID khác →
+  `NOT_OWNER_APPROVED`; thiếu/hỏng tệp = không ID nào. Bài có evidence còn nguyên vẹn → `OWNER_REWRITE_NOT_NEEDED` (đi đường thường).
+- Giữ nguyên: toàn bộ front matter trừ `description` (title, permalink, `article_id`, ngày… bất biến), **mọi liên kết và mọi heading đã có**.
+  Được thêm liên kết, heading và nội dung mới; không áp trần 20% ký tự.
+- Vẫn bắt buộc: chấm lại độc lập bản mới đạt ngưỡng 75/70, `business_fact` PASS, `legal` PASS/NOT_REQUIRED, không critical; không tiêu chí
+  nào đang đạt bị tụt; `--approval-ref`; sao lưu byte-exact; `verify`; `rollback`.
+- Evidence mới ghi `revision.base: OWNER_APPROVED_REWRITE`, `owner_rewrite_proof` (hash bài và vân tay hàng **trước** khi sửa, evidence cũ còn
+  buộc phần nào) và `qa_before_rewrite` (điểm chấm độc lập của bản cũ cùng danh sách tiêu chí rớt) — tức QA trước và sau đều nằm trong hồ sơ.
+  `verify` dựng lại `owner_rewrite_proof` từ sao lưu và kiểm ID còn trong danh sách đã duyệt.
+
+Đã dùng: lô `revise-20261129-owner-rewrite` (BLG-00484, 00485, 00493, 01478, 01479 — quyết định chủ website 29/11/2026).
+Writer/Routine không tự thêm ID vào danh sách đã duyệt.
+
 ## Kết quả ghi
 
 - `_posts/<file>.md`: đúng byte sau các sửa trong manifest.
