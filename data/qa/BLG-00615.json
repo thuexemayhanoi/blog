@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-09-28-thi-bang-lai-a1-quy-trinh-hien-hanh.md",
-  "content_sha256": "320cc2c4fe06463744f54dc3c736479526adeff8e816b54bd123491aea4d6914",
+  "content_sha256": "fda827222391cabb78caab8d882e5e65d349cef03cdd59e27ddc196a3fa0f20f",
   "matrix_row_sha256": "9e616795f92d6fa0e01a44ab00320fb37b4a2ca51d5562ca8e39e6cf6b467e9d",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -79,5 +79,39 @@
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
     "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); chat diem doc lap xay ra luc rescored_at"
+  },
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Sửa nhẹ lỗi pháp lý về tuổi cấp GPLX hạng A1 (đủ 18 tuổi), phạm vi hạng B1 và ranh giới xe gắn máy 50 cm³ theo Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15 (55/VBHN-VPQH): Điều 34.1.g, 56, 57.1.c, 59.1",
+    "reason": "Bốn bài còn nêu A1 cấp từ 16 tuổi / B1 không lái được mô tô hai bánh / xe đúng 50 cm³ cần GPLX — sai so với luật hiện hành; hiện chỉ được che bằng lớp đính chính A1_AGE. Chủ website MASTER COMMAND 28/11/2026 (total cleanup) duyệt sửa lỗi qua công cụ chuẩn.",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "revise-20261129-legal-a1-50cc",
+    "revised_at": "2026-11-29T07:49:51+00:00",
+    "previous_evidence_sha256": "0dfe019e0857c2b770a7b7f92730ab6622d77f285685da2e583e4dde7271e6f4",
+    "previous_content_sha256": "320cc2c4fe06463744f54dc3c736479526adeff8e816b54bd123491aea4d6914",
+    "previous_matrix_row_sha256": "9e616795f92d6fa0e01a44ab00320fb37b4a2ca51d5562ca8e39e6cf6b467e9d",
+    "new_content_sha256": "fda827222391cabb78caab8d882e5e65d349cef03cdd59e27ddc196a3fa0f20f",
+    "edit_count": 2,
+    "edits_sha256": "cdacf21da5474b7347ac2f64cedad17572019968e75cf96a8d3c41613232b901",
+    "chars_changed": 268,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "e0c54776bdfcbb9265e86c376de195dc9d96ef3d",
+    "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
   }
 }
