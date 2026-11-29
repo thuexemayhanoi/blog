@@ -23,7 +23,7 @@ Vì vậy, nhóm ba người đi trên một chiếc xe hai bánh, gồm ngườ
 
 ## Chở 2 người có phạt không: mức xử phạt hiện hành
 
-Theo Nghị định 168/2024/NĐ-CP, hành vi chở quá số người cho phép trên xe mô tô hai bánh bị phạt tiền với mức tối đa tới 800.000 đồng cho người điều khiển. Nếu hành vi này trực tiếp gây tai nạn, mức độ xử lý còn nặng hơn, kèm theo trách nhiệm dân sự và khả năng bị tạm giữ xe theo tình tiết cụ thể. Người ngồi sau dù không cầm tay ga vẫn cần ý thức rằng mình đang tham gia một hành vi vi phạm.
+Theo Nghị định 168/2024/NĐ-CP, hành vi chở quá số người cho phép trên xe mô tô hai bánh bị phạt tiền theo các khung tại Điều 7 của Nghị định, mức phạt tăng theo số người chở vượt quy định. Nếu hành vi này trực tiếp gây tai nạn, mức độ xử lý còn nặng hơn, kèm theo trách nhiệm dân sự và khả năng bị tạm giữ xe theo tình tiết cụ thể. Người ngồi sau dù không cầm tay ga vẫn cần ý thức rằng mình đang tham gia một hành vi vi phạm.
 
 Mức phạt nêu trên áp dụng cho mỗi lần bị phát hiện, không gộp theo ngày hay theo chuyến. Với khách thuê xe, biên bản xử phạt phát sinh trong thời gian giữ xe sẽ ảnh hưởng đến hợp đồng thuê, nên thay vì chở thêm người, giải pháp gọn hơn là thuê thêm một chiếc xe nữa, chi phí thuê xe số phổ thông chỉ quanh 150.000 đồng mỗi ngày.
 
