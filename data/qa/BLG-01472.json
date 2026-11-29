@@ -47,9 +47,35 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-07-xe-thue-mat-chia-khoa-du-phong-phai-lam-sao.md",
-  "content_sha256": "4646e3f8eb883139b2cc147f50c47e2c21d3f2e30973b8ba4d0c6a3b1fbe3f76",
-  "matrix_row_sha256": "04114e15567286763b0c352f796be9abf6a968db1615aad44733ceb51184158b",
+  "content_sha256": "a7d6d68fc1251bb7182a36755cdfa59377fe0d7b71f4ca608053e2861f07f834",
+  "matrix_row_sha256": "2727d8df25dc25d27a0a03658afacf62d6c51f9a5a1de276662762e986b78641",
   "result": "PASS",
   "grade": "PASS",
-  "published_at": "2026-10-07T00:33:59+00:00"
+  "published_at": "2026-10-07T00:33:59+00:00",
+  "reattestation": {
+    "schema": "reattestation/1",
+    "kind": "domain-migration-v3",
+    "classification": "DOMAIN_ONLY_PROVEN",
+    "proof": "hash cu trong evidence buoc dung byte bai + hang matrix cua baseline bat bien; exact-transform v3 (doi domain + bo /blog/) cua baseline == byte/truong hien tai",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "reattest-20261129-R18",
+    "rescored_at": "2026-11-29T07:43:22+00:00",
+    "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
+    "previous_evidence_path": "data/qa/BLG-01472.json",
+    "previous_evidence_sha256": "5053cc70961c29a3f84ad89e3ead11ec7b86099d7459e313ae0d2ee19473bbff",
+    "previous_content_sha256": "4646e3f8eb883139b2cc147f50c47e2c21d3f2e30973b8ba4d0c6a3b1fbe3f76",
+    "previous_matrix_row_sha256": "04114e15567286763b0c352f796be9abf6a968db1615aad44733ceb51184158b",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/reattest-legacy-qa.py",
+    "tool_commit": "87eb3e82f544e8cc43f874f68850f398b071497b",
+    "tool_sha256": "b220c3d462ecd504d2be645d4d2c39b668fdd8cad5a98145e066132cd5fb3dc4",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); chat diem doc lap xay ra luc rescored_at"
+  }
 }
