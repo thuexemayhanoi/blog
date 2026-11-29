@@ -186,7 +186,10 @@ Sửa NỘI DUNG bài PUBLISHED (giá/câu lỗi thời — không phải lệch
 nào tụt; `--approval-ref` bắt buộc; lô ≤ 50; backup `reports/qa-audit/revise/<batch>.json` (Quality gate verify lại backup trong PR).
 Bài PUBLISHED có evidence đã lệch hash đi qua `reattest-legacy-qa.py` trước; nếu lệch CHỈ do đổi domain mà nội dung còn sai (reattest
 từ chối vì chấm lại rớt) thì dùng `revise-published.py --domain-drift` (tool tự chứng minh DOMAIN_ONLY_PROVEN, sửa + chấm lại độc lập
-trong một giao dịch; chủ duyệt, writer/Routine không tự `apply`). Không sửa tay `_posts/` của bài PUBLISHED. Bài legacy
+trong một giao dịch; chủ duyệt, writer/Routine không tự `apply`). Bài không còn đường nào ở trên (evidence không buộc byte/hàng, chấm lại
+rớt) chỉ được viết lại bằng `revise-published.py --owner-rewrite` cho ĐÚNG các ID chủ website duyệt trong
+`data/factory/owner-rewrite-approved.json` (danh sách đóng; giữ title/permalink/liên kết/heading đã có; QA trước và sau nằm trong evidence).
+Không sửa tay `_posts/` của bài PUBLISHED. Bài legacy
 (không có evidence) sửa trực tiếp được.
 Bài PUBLISHED còn lỗi thời mà CHƯA sửa được gốc (evidence lệch hash, tiêu đề/luận điểm gắn với số cũ) có LỚP ĐÍNH CHÍNH hiển thị, không đổi byte bài:
 `_data/legal-notices.json` (pháp lý, nguồn văn bản chính thức; `docs/LEGAL-NOTICES.md`) và `_data/price-notices.json` (bảng giá hiện hành lấy từ

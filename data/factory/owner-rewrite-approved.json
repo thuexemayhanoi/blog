@@ -1,0 +1,7 @@
+{
+ "schema": "owner-rewrite-approved/1",
+ "approval_ref": "chu-website:BLOG-FINAL-CHECKPOINT-CLOSURE-2026-11-29 muc 1 (5 bai lech hash: cho phep viet lai co kiem soat; giu URL, search intent, du lieu SEO va internal link; QA truoc va sau; cap nhat evidence va hash)",
+ "decided_on": "2026-11-29",
+ "note": "Danh sach DONG. scripts/factory/revise-published.py --owner-rewrite chi chay cho cac ID duoi day; them ID moi can quyet dinh moi cua chu website. Go mot ID khoi danh sach sau khi da viet lai se lam `verify` cua lo tuong ung bao loi, nen giu nguyen.",
+ "ids": ["BLG-00484", "BLG-00485", "BLG-00493", "BLG-01478", "BLG-01479"]
+}

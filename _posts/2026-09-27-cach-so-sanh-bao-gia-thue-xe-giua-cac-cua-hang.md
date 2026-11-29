@@ -13,11 +13,11 @@ child_id: C-THUE-GIA
 article_id: BLG-00493
 ---
 
-Một báo giá rẻ chưa chắc là báo giá rẻ nhất, vì con số ghi trên bảng hiệu chỉ là một phần chi phí của bạn. Bài này trình bày cách so sánh báo giá thuê xe máy giữa các cửa hàng ở Hà Nội theo đúng chuẩn so sánh, để bạn chọn được nơi đáng tin chứ không chỉ là nơi ghi giá thấp.
+Một báo giá rẻ chưa chắc là báo giá rẻ nhất, vì con số ghi trên bảng hiệu chỉ là một phần chi phí của bạn. Bài này trình bày cách so sánh giá thuê xe máy giữa các cửa hàng ở Hà Nội theo cùng một chuẩn, để bạn chọn được nơi đáng tin chứ không chỉ là nơi ghi giá thấp.
 
 ## Nguyên tắc một: so cùng loại xe, cùng thời gian
 
-Hai báo giá chỉ đáng so khi cùng dòng xe, cùng kỳ hạn. So giá ngày của Honda Vision với giá tuần của Honda Wave là so lệch chuẩn. Cách làm đúng là liệt kê trước: dòng xe mình định đi, số ngày chắc chắn, ngày nhận xe dự kiến; rồi mới hỏi từng cửa hàng cùng một bộ thông tin đó. Theo bảng giá đã duyệt của Nguyễn Tú, để có mốc đối chiếu: Honda Wave 150.000/ngày, Honda Vision và Honda Air Blade 200.000/ngày, Honda Click / Yamaha Mio 150.000/ngày; theo tuần, Vision dao động 800.000 – 1.000.000, Air Blade 800.000, Click / Mio 600.000 – 700.000. Xe điện không niêm yết mức cố định nên phải hỏi riêng từng nơi.
+Hai báo giá chỉ đáng so khi cùng dòng xe, cùng kỳ hạn. So giá ngày của Honda Vision với giá tuần của Honda Wave là so lệch chuẩn. Cách làm đúng là liệt kê trước: dòng xe mình định đi, số ngày chắc chắn, ngày nhận xe dự kiến; rồi mới hỏi từng cửa hàng cùng một bộ thông tin đó. Theo bảng giá đã duyệt của Nguyễn Tú, để có mốc đối chiếu: Honda Wave 150.000/ngày, Honda Vision và Honda Air Blade 200.000/ngày, Honda Click / Yamaha Mio 150.000/ngày; theo tuần, Vision và Air Blade 1.000.000, Wave và Click / Mio 700.000. Xe điện không niêm yết mức cố định nên phải hỏi riêng từng nơi.
 
 ## Nguyên tắc hai: hỏi giá trọn gói, không hỏi giá niêm yết
 
@@ -43,6 +43,19 @@ Giá chỉ là một phía của hợp đồng. Cùng mức giá, chiếc xe m�
 - Khuyến mãi chỉ áp cho kỳ dài ngày, không dùng được cho lịch trình thực tế của bạn.
 
 Với các khoản như tiền cọc hay phí trả muộn, đừng lấy con số nghe được bên này áp cho bên kia: từng cửa hàng có điều khoản riêng, và mọi con số cần được xác nhận trực tiếp trước khi đặt.
+
+## Bảng mẫu để so sánh giá thuê xe máy giữa các nơi
+
+Ghi câu trả lời của từng cửa hàng vào cùng một bảng để nhìn ra chênh lệch thật. Cột Nguyễn Tú dưới đây lấy theo bảng giá đã duyệt cho Honda Vision thuê một tuần; cột còn lại bạn điền theo nơi mình hỏi.
+
+| Hạng mục | Nguyễn Tú | Cửa hàng khác |
+|---|---|---|
+| Dòng xe, kỳ hạn | Honda Vision, một tuần | cùng dòng, cùng kỳ hạn |
+| Giá thuê | 1.000.000 | tự điền |
+| Tiền đặt cọc | 4.000.000 – 5.000.000, hoàn trả theo hợp đồng | tự điền |
+| Giao nhận xe, quá giờ | xác nhận trước khi đặt | tự điền |
+
+Tiền đặt cọc là khoản riêng, không cộng vào giá thuê, nên đừng cộng hai con số này khi so. Mức của các dòng khác có ở trang [bảng giá](/bang-gia/); quy định về cọc xem ở trang [đặt cọc khi thuê xe](/thue-xe/dat-coc/); các bài cùng chủ đề nằm trong chuyên mục [giá thuê xe máy](/thue-xe/gia-thue/); thông tin về cửa hàng ở trang [giới thiệu](/gioi-thieu/).
 
 ## So sánh xong thì quyết định
 

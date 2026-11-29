@@ -14,7 +14,7 @@ article_id: BLG-01479
 writer: W1
 ---
 
-Đang chạy xe thuê trong phố thì mỗi lần bóp phanh lại nghe tiếng kêu lạ: rít nhẹ, lạch cạch hoặc leng keng. Câu hỏi xe thuê có tiếng kêu khi phanh nên báo chủ xe không đặt ra cho mọi người thuê xe, vì phanh là bộ phận liên quan trực tiếp đến an toàn. Câu trả lời rõ ràng: nên báo ngay, càng sớm càng tốt, dù tiếng kêu chỉ xuất hiện lúc ẩm hay lúc phanh gấp. Báo sớm bảo vệ cả bạn lẫn chiếc xe thuê.
+Xe thuê kêu khi phanh là tình huống dễ gặp: đang chạy trong phố thì mỗi lần bóp phanh lại nghe tiếng kêu lạ như rít nhẹ, lạch cạch hoặc leng keng. Câu hỏi xe thuê có tiếng kêu khi phanh nên báo chủ xe không đặt ra cho mọi người thuê xe, vì phanh là bộ phận liên quan trực tiếp đến an toàn. Câu trả lời rõ ràng: nên báo ngay, càng sớm càng tốt, dù tiếng kêu chỉ xuất hiện lúc ẩm hay lúc phanh gấp. Báo sớm bảo vệ cả bạn lẫn chiếc xe thuê.
 
 ## Vì sao nên báo chủ xe ngay khi nghe tiếng kêu phanh
 

@@ -206,6 +206,8 @@ class ReviseBase(FxTestCase):
             if (ev.get('content_sha256') != sha(raw) or ev.get('matrix_row_sha256') != A.fingerprint(row)
                     or ev.get('source_path') != row['output_path'] or ev.get('result') != 'PASS'):
                 continue
+            if not ev.get('published_at'):      # evidence đời đầu không có mốc này: không kiểm được "giữ mốc lịch sử"
+                continue
             edits = safe_edit(raw.decode('utf-8'))
             if not edits or (accept is not None and not accept(raw.decode('utf-8'))):
                 continue
@@ -846,6 +848,127 @@ class TestDomainDrift(ReviseBase):
         with self.assertRaises(R.Refuse) as ex:
             R.apply_batch(self.ctx(batch='revise-test-mode2'), forged, [a])
         self.assertEqual(ex.exception.code, 'INPUT_CHANGED_SINCE_PLAN')
+
+
+class TestOwnerRewrite(ReviseBase):
+    """--owner-rewrite: viết lại có kiểm soát bài mà evidence không còn buộc byte/hàng, CHỈ cho ID chủ website đã duyệt."""
+
+    ADDED = '\n\n## Mục bổ sung của bản viết lại\n\nXem thêm [bảng giá](/bang-gia/) trước khi đặt xe.\n'
+
+    def ctx(self, approval='owner authorization (test)', batch=None, owner=True):
+        c = R.make_ctx(self.root, approval, batch, PURPOSE, REASON, owner_rewrite=owner)
+        c.rows = [r for r in c.rows[:250]] + [r for r in c.rows[250:] if r['id'] in self.focus]
+        return c
+
+    def approve(self, ids, approval_ref='chu website duyet (test)'):
+        (self.root / R.OWNER_REWRITE_POLICY).write_text(
+            json.dumps({'schema': 'owner-rewrite-approved/1', 'approval_ref': approval_ref, 'ids': list(ids)}),
+            encoding='utf-8')
+
+    def unbind(self, aid):
+        """Evidence không còn buộc hàng matrix và không có result PASS (như evidence pilot cũ)."""
+        ev = self.evidence(aid)
+        ev['matrix_row_sha256'] = '0' * 64
+        ev['result'] = None
+        self.evidence_path(aid).write_text(json.dumps(ev, ensure_ascii=False, indent=1), encoding='utf-8')
+
+    def rewrite_edits(self, aid, extra=''):
+        text = self.post_text(aid)
+        tail = text[-60:]
+        self.assertEqual(text.count(tail), 1)
+        return [{'old': tail, 'new': tail.rstrip('\n') + self.ADDED + extra}]
+
+    def candidate(self):
+        """Một bài mà bản viết lại (thêm heading + liên kết) chấm đạt và không làm tụt tiêu chí nào."""
+        normal = super().ctx
+        saved, self.ctx = self.ctx, lambda *a, **k: normal(*a, **k)   # good_ids chọn bằng chế độ thường
+        try:
+            ids = self.good_ids(4)
+        finally:
+            self.ctx = saved
+        for aid in ids:
+            self.unbind(aid)
+            self.approve([aid])
+            m = R.make_plan(self.ctx(), self.patches([aid], {aid: self.rewrite_edits(aid)}))
+            if m['eligible'] == [aid]:
+                return aid, m
+        self.skipTest('fixture khong co bai phu hop kich ban viet lai')
+
+    def test_01_only_owner_approved_ids_and_only_when_evidence_is_not_intact(self):
+        aid, _ = self.candidate()
+        edits = {aid: self.rewrite_edits(aid)}
+        # không cờ: evidence không nguyên vẹn vẫn bị từ chối như trước
+        m = R.make_plan(self.ctx(owner=False), self.patches([aid], edits))
+        self.assertEqual(m['entries'][aid]['decision'], 'EVIDENCE_NOT_INTACT')
+        # có cờ nhưng ID không nằm trong chính sách (hoặc chính sách thiếu approval_ref): từ chối
+        for ids, ref in (([], 'x'), ([aid], '  ')):
+            self.approve(ids, ref)
+            m = R.make_plan(self.ctx(), self.patches([aid], edits))
+            self.assertEqual(m['entries'][aid]['decision'], 'NOT_OWNER_APPROVED')
+        (self.root / R.OWNER_REWRITE_POLICY).unlink()
+        m = R.make_plan(self.ctx(), self.patches([aid], edits))
+        self.assertEqual(m['entries'][aid]['decision'], 'NOT_OWNER_APPROVED')
+        # evidence nguyên vẹn: chế độ này không dùng được (phải đi đường thường có giới hạn sửa nhẹ)
+        normal = super().ctx
+        saved, self.ctx = self.ctx, lambda *a, **k: normal(*a, **k)
+        try:
+            other = next(i for i in self.good_ids(6) if i != aid)
+        finally:
+            self.ctx = saved
+        self.approve([aid, other])
+        m = R.make_plan(self.ctx(), self.patches([other]))
+        self.assertEqual(m['entries'][other]['decision'], 'OWNER_REWRITE_NOT_NEEDED')
+
+    def test_02_rewrite_keeps_title_url_links_headings_and_writes_bound_evidence(self):
+        aid, m = self.candidate()
+        before_post = (self.root / self.row(aid)['output_path']).read_bytes()
+        before_ev = self.evidence_path(aid).read_bytes()
+        guard = tree_hashes(self.root, GUARD)
+        ctx = self.ctx(batch='revise-test-owner')
+        rep = R.apply_batch(ctx, m, [aid])
+        self.assertEqual(rep['written'], [aid])
+        self.assertEqual(tree_hashes(self.root, GUARD), guard)           # matrix/state/draft không đổi
+        post = (self.root / self.row(aid)['output_path']).read_bytes()
+        ev = self.evidence(aid)
+        self.assertIn(self.ADDED.strip().encode('utf-8'), post)
+        self.assertEqual(R.split_front(post.decode('utf-8'))[0], R.split_front(before_post.decode('utf-8'))[0])
+        self.assertEqual((ev['result'], ev['content_sha256'], ev['matrix_row_sha256']),
+                         ('PASS', sha(post), A.fingerprint(self.row(aid))))
+        rev = ev['revision']
+        self.assertEqual(rev['base'], R.BASE_OWNER)
+        self.assertFalse(rev['owner_rewrite_proof']['old_evidence_bound_row'])
+        self.assertEqual(rev['owner_rewrite_proof']['pre_edit_content_sha256'], sha(before_post))
+        self.assertIn('failed_checks', rev['qa_before_rewrite'])
+        backup = json.loads((self.root / rep['backup']).read_text(encoding='utf-8'))
+        self.assertEqual(R.verify_backup(self.ctx(), backup), [])
+        self.assertEqual(R.apply_batch(self.ctx(batch='revise-test-owner'), m, [aid])['already_current'], [aid])
+        # rút ID khỏi chính sách sau khi sửa: verify báo lỗi (nền viết lại phải còn được chủ duyệt)
+        self.approve([])
+        self.assertTrue(any('OWNER_APPROVED_REWRITE' in p for p in R.verify_backup(self.ctx(), backup)))
+        self.approve([aid])
+        R.rollback_backup(self.root, backup)
+        self.assertEqual((self.root / self.row(aid)['output_path']).read_bytes(), before_post)
+        self.assertEqual(self.evidence_path(aid).read_bytes(), before_ev)
+
+    def test_03_existing_links_headings_and_front_matter_cannot_be_dropped_and_modes_must_match(self):
+        aid, m = self.candidate()
+        text = self.post_text(aid)
+        body = R.split_front(text)[1]
+        head = next(ln for ln in body.split('\n') if ln.startswith('## '))
+        link = re.search(r'\]\((/[^)]+)\)', body)
+        cases = [({'old': head, 'new': head + ' (đổi)'}, 'HEADINGS_REMOVED')]
+        if link and text.count(link.group(0)) == 1:
+            cases.append(({'old': link.group(0), 'new': '](/bang-gia/)'}, 'LINKS_REMOVED'))
+        title = re.search(r'^title: .*$', text, re.M).group(0)
+        cases.append(({'old': title, 'new': title[:-1] + ' mới"'}, 'FRONT_MATTER_CHANGED'))
+        for edit, code in cases:
+            if text.count(edit['old']) != 1:
+                continue
+            p = R.make_plan(self.ctx(), self.patches([aid], {aid: [edit]}))
+            self.assertEqual(p['entries'][aid]['decision'], code, edit)
+        with self.assertRaises(R.Refuse) as ex:
+            R.apply_batch(self.ctx(batch='revise-test-owner-mode', owner=False), m, [aid])
+        self.assertEqual(ex.exception.code, 'OWNER_REWRITE_MISMATCH')
 
 
 if __name__ == '__main__':

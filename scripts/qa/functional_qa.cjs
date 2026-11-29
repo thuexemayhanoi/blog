@@ -1,16 +1,17 @@
 #!/usr/bin/env node
-/* Functional QA of site features in Chromium at 390 / 820 / 1440 px.
- * Usage: node functional_qa.cjs <out.json> [--base http://127.0.0.1:4100] [--shots dir]
+/* Functional QA of site features at 390 / 820 / 1440 px (Chromium by default; --engine firefox|webkit).
+ * Usage: node functional_qa.cjs <out.json> [--base http://127.0.0.1:4100] [--shots dir] [--engine chromium]
  * Each check is recorded PASS/FAIL with detail; nothing is skipped silently.
  */
 const fs = require('fs');
 const path = require('path');
-const { chromium } = require('playwright');
+const playwright = require('playwright');
 
 const args = process.argv.slice(2);
 const OUT = args[0];
 const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
 const BASE = opt('--base', 'http://127.0.0.1:4100');
+const ENGINE = opt('--engine', 'chromium');
 const SHOTS = opt('--shots', path.join(path.dirname(OUT), 'shots'));
 const PROD = 'https://blog.thuexemaynguyentu.com';
 fs.mkdirSync(SHOTS, { recursive: true });
@@ -273,7 +274,7 @@ async function run(browser, vp) {
 }
 
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await playwright[ENGINE].launch();
   for (const vp of VIEWPORTS) await run(browser, vp);
   // Touch device at desktop width (iPad landscape): a tap must open the dropdown (mouseenter fires right before click)
   {
@@ -299,7 +300,7 @@ async function run(browser, vp) {
   await ctx.close();
   await browser.close();
   const sum = { PASS: results.filter((r) => r.result === 'PASS').length, FAIL: results.filter((r) => r.result === 'FAIL').length };
-  fs.writeFileSync(OUT, JSON.stringify({ base: BASE, engine: 'chromium', summary: sum, results }, null, 1));
+  fs.writeFileSync(OUT, JSON.stringify({ base: BASE, engine: ENGINE, summary: sum, results }, null, 1));
   console.log(JSON.stringify(sum));
   for (const r of results.filter((x) => x.result === 'FAIL')) console.log('FAIL', r.viewport, '|', r.test, '|', r.detail);
 })();

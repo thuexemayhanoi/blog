@@ -1,0 +1,808 @@
+{
+ "base": "http://127.0.0.1:4100",
+ "engine": "firefox",
+ "summary": {
+  "PASS": 133,
+  "FAIL": 0
+ },
+ "results": [
+  {
+   "viewport": "mobile-390",
+   "test": "home: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "home: one h1 + main landmark",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "skip link is first focus stop",
+   "result": "PASS",
+   "detail": "{\"tag\":\"a.skip-link\",\"outline\":true,\"shadow\":true,\"text\":\"Chuyển đến nội dung chính\"}"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "theme toggle switches theme",
+   "result": "PASS",
+   "detail": "light -> dark"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "theme persists after reload",
+   "result": "PASS",
+   "detail": "dark"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "theme applied by inline head script (no flash)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "dark theme: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "mobile menu opens (body class + aria-expanded)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "mobile menu moves focus inside panel",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "mobile submenu accordion expands",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "mobile menu traps focus",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "mobile menu closes on Escape and restores focus",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "footer: 26 internal links all return 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "quick call launcher opens with tel/Zalo/WhatsApp/Maps",
+   "result": "PASS",
+   "detail": "tel:+84942467674 | https://zalo.me/0942467674 | https://wa.me/84942467674 | https://maps.app.goo.gl/rQBfa43FA2WNnuSy9?g_st=ic"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "assistant opens",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "assistant quick question appends an answer",
+   "result": "PASS",
+   "detail": "1 -> 3"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "assistant panel fits viewport",
+   "result": "PASS",
+   "detail": "covers 72% of viewport"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "assistant closes on Escape and returns focus to its toggle",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "pricing: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "calculator: 35 vehicle×duration cases + 5 invalid inputs never show NaN/undefined",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "calculator: 1-day price equals data-day-min for 5 priced vehicles",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "calculator day button shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.day-btn\",\"outline\":true,\"shadow\":false,\"text\":\"1\"}"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: ?q= prefill returns results",
+   "result": "PASS",
+   "detail": "24 results"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: first results resolve 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: query \"vision\" returns results",
+   "result": "PASS",
+   "detail": "Tìm thấy 156 bài phù hợp trong 6320 bài công khai; hiển thị tối đa 24 kết quả."
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: query \"giá thuê\" returns results",
+   "result": "PASS",
+   "detail": "Tìm thấy 344 bài phù hợp trong 6320 bài công khai; hiển thị tối đa 24 kết quả."
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: no-result query shows empty state",
+   "result": "PASS",
+   "detail": "Chưa tìm thấy bài phù hợp trong 6320 bài công khai. Thử ít từ khóa hơn hoặc tìm trên Google."
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: HTML in query is not executed/injected (no XSS)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search button shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.btn\",\"outline\":true,\"shadow\":false,\"text\":\"Tìm bài\"}"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "search: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "article: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "article: h1, breadcrumb, CTA, post navigation present",
+   "result": "PASS",
+   "detail": "{\"h1\":1,\"breadcrumb\":true,\"cta\":true,\"nav\":true}"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "article: related block has >=2 unique cards, no self-link (4)",
+   "result": "PASS",
+   "detail": "/hoi-dap/2026/10/05/thue-xe-may-co-can-nguoi-bao-lanh-khong/ | /hoi-dap/2026/09/29/xe-may-thue-bi-phat-nguoi-ai-nop-phat/ | /hoi-dap/2026/09/29/xe-thue-khong-co-dang-ky-xe-co-bi-giu-khong/ | /hoi-dap/2026/09/30/di-xe-may-thue-khong-co-gplx-bi-xu-ly-ra-sao/"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "article: related card links return 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "article: TOC links (5) all target existing headings",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "article: reading progress bar advances on scroll",
+   "result": "PASS",
+   "detail": "100% width at bottom"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "hub pagination: next page link resolves 200",
+   "result": "PASS",
+   "detail": "/thue-xe/thue-thang/trang/2/"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "hub pagination: all 7 pagination links resolve",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "hub: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "404: renders with h1 and link to topics",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "404: robots noindex",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "no console/page errors across tested pages",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "mobile-390",
+   "test": "first visit respects prefers-color-scheme: dark",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "home: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "home: one h1 + main landmark",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "skip link is first focus stop",
+   "result": "PASS",
+   "detail": "{\"tag\":\"a.skip-link\",\"outline\":true,\"shadow\":true,\"text\":\"Chuyển đến nội dung chính\"}"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "theme toggle switches theme",
+   "result": "PASS",
+   "detail": "light -> dark"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "theme persists after reload",
+   "result": "PASS",
+   "detail": "dark"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "theme applied by inline head script (no flash)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "dark theme: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "mobile menu opens (body class + aria-expanded)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "mobile menu moves focus inside panel",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "mobile submenu accordion expands",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "mobile menu traps focus",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "mobile menu closes on Escape and restores focus",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "footer: 26 internal links all return 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "quick call launcher is mobile-only by design; home shows tel + Zalo buttons at this width",
+   "result": "PASS",
+   "detail": "tel:+84942467674 | https://zalo.me/0942467674 | tel:+84942467674 | https://zalo.me/0942467674"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "assistant opens",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "assistant quick question appends an answer",
+   "result": "PASS",
+   "detail": "1 -> 3"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "assistant panel fits viewport",
+   "result": "PASS",
+   "detail": "covers 40% of viewport"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "assistant closes on Escape and returns focus to its toggle",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "pricing: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "calculator: 35 vehicle×duration cases + 5 invalid inputs never show NaN/undefined",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "calculator: 1-day price equals data-day-min for 5 priced vehicles",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "calculator day button shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.day-btn\",\"outline\":true,\"shadow\":false,\"text\":\"1\"}"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: ?q= prefill returns results",
+   "result": "PASS",
+   "detail": "24 results"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: first results resolve 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: query \"vision\" returns results",
+   "result": "PASS",
+   "detail": "Tìm thấy 156 bài phù hợp trong 6320 bài công khai; hiển thị tối đa 24 kết quả."
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: query \"giá thuê\" returns results",
+   "result": "PASS",
+   "detail": "Tìm thấy 344 bài phù hợp trong 6320 bài công khai; hiển thị tối đa 24 kết quả."
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: no-result query shows empty state",
+   "result": "PASS",
+   "detail": "Chưa tìm thấy bài phù hợp trong 6320 bài công khai. Thử ít từ khóa hơn hoặc tìm trên Google."
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: HTML in query is not executed/injected (no XSS)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search button shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.btn\",\"outline\":true,\"shadow\":false,\"text\":\"Tìm bài\"}"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "search: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "article: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "article: h1, breadcrumb, CTA, post navigation present",
+   "result": "PASS",
+   "detail": "{\"h1\":1,\"breadcrumb\":true,\"cta\":true,\"nav\":true}"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "article: related block has >=2 unique cards, no self-link (4)",
+   "result": "PASS",
+   "detail": "/hoi-dap/2026/10/05/thue-xe-may-co-can-nguoi-bao-lanh-khong/ | /hoi-dap/2026/09/29/xe-may-thue-bi-phat-nguoi-ai-nop-phat/ | /hoi-dap/2026/09/29/xe-thue-khong-co-dang-ky-xe-co-bi-giu-khong/ | /hoi-dap/2026/09/30/di-xe-may-thue-khong-co-gplx-bi-xu-ly-ra-sao/"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "article: related card links return 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "article: TOC links (5) all target existing headings",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "article: reading progress bar advances on scroll",
+   "result": "PASS",
+   "detail": "100% width at bottom"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "hub pagination: next page link resolves 200",
+   "result": "PASS",
+   "detail": "/thue-xe/thue-thang/trang/2/"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "hub pagination: all 7 pagination links resolve",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "hub: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "404: renders with h1 and link to topics",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "404: robots noindex",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "no console/page errors across tested pages",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "tablet-820",
+   "test": "first visit respects prefers-color-scheme: dark",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "home: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "home: one h1 + main landmark",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "skip link is first focus stop",
+   "result": "PASS",
+   "detail": "{\"tag\":\"a.skip-link\",\"outline\":true,\"shadow\":true,\"text\":\"Chuyển đến nội dung chính\"}"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "theme toggle switches theme",
+   "result": "PASS",
+   "detail": "light -> dark"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "theme persists after reload",
+   "result": "PASS",
+   "detail": "dark"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "theme applied by inline head script (no flash)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "dark theme: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "desktop dropdown stays open after hover+click (aria-expanded)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "desktop dropdown menu visible",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "desktop dropdown closes on second click",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "desktop dropdown closes on Escape",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "desktop dropdown toggle shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.dropdown-toggle\",\"outline\":true,\"shadow\":false,\"text\":\"Cẩm nang\"}"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "footer: 26 internal links all return 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "quick call launcher is mobile-only by design; home shows tel + Zalo buttons at this width",
+   "result": "PASS",
+   "detail": "tel:+84942467674 | https://zalo.me/0942467674 | tel:+84942467674 | https://zalo.me/0942467674"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "assistant opens",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "assistant quick question appends an answer",
+   "result": "PASS",
+   "detail": "1 -> 3"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "assistant panel fits viewport",
+   "result": "PASS",
+   "detail": "covers 22% of viewport"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "assistant closes on Escape and returns focus to its toggle",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "pricing: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "calculator: 35 vehicle×duration cases + 5 invalid inputs never show NaN/undefined",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "calculator: 1-day price equals data-day-min for 5 priced vehicles",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "calculator day button shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.day-btn\",\"outline\":true,\"shadow\":false,\"text\":\"1\"}"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: ?q= prefill returns results",
+   "result": "PASS",
+   "detail": "24 results"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: first results resolve 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: query \"vision\" returns results",
+   "result": "PASS",
+   "detail": "Tìm thấy 156 bài phù hợp trong 6320 bài công khai; hiển thị tối đa 24 kết quả."
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: query \"giá thuê\" returns results",
+   "result": "PASS",
+   "detail": "Tìm thấy 344 bài phù hợp trong 6320 bài công khai; hiển thị tối đa 24 kết quả."
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: no-result query shows empty state",
+   "result": "PASS",
+   "detail": "Chưa tìm thấy bài phù hợp trong 6320 bài công khai. Thử ít từ khóa hơn hoặc tìm trên Google."
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: HTML in query is not executed/injected (no XSS)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search button shows keyboard focus ring",
+   "result": "PASS",
+   "detail": "{\"tag\":\"button.btn\",\"outline\":true,\"shadow\":false,\"text\":\"Tìm bài\"}"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "search: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "article: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "article: h1, breadcrumb, CTA, post navigation present",
+   "result": "PASS",
+   "detail": "{\"h1\":1,\"breadcrumb\":true,\"cta\":true,\"nav\":true}"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "article: related block has >=2 unique cards, no self-link (4)",
+   "result": "PASS",
+   "detail": "/hoi-dap/2026/10/05/thue-xe-may-co-can-nguoi-bao-lanh-khong/ | /hoi-dap/2026/09/29/xe-may-thue-bi-phat-nguoi-ai-nop-phat/ | /hoi-dap/2026/09/29/xe-thue-khong-co-dang-ky-xe-co-bi-giu-khong/ | /hoi-dap/2026/09/30/di-xe-may-thue-khong-co-gplx-bi-xu-ly-ra-sao/"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "article: related card links return 200",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "article: TOC links (5) all target existing headings",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "article: reading progress bar advances on scroll",
+   "result": "PASS",
+   "detail": "100% width at bottom"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "hub pagination: next page link resolves 200",
+   "result": "PASS",
+   "detail": "/thue-xe/thue-thang/trang/2/"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "hub pagination: all 7 pagination links resolve",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "hub: no horizontal overflow",
+   "result": "PASS",
+   "detail": "0"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "404: renders with h1 and link to topics",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "404: robots noindex",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "no console/page errors across tested pages",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "first visit respects prefers-color-scheme: dark",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "touch-1366",
+   "test": "tap opens desktop dropdown on touch device",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "touch-1366",
+   "test": "second tap closes desktop dropdown",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "WebMCP: registers ask_site tool when navigator.modelContext exists",
+   "result": "PASS",
+   "detail": "[\"ask_site\"]"
+  },
+  {
+   "viewport": "desktop-1440",
+   "test": "WebMCP: no errors with mock modelContext",
+   "result": "PASS",
+   "detail": ""
+  }
+ ]
+}
