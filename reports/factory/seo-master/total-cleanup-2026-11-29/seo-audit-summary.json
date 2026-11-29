@@ -1,0 +1,233 @@
+{
+ "site": "<scratchpad>/site-final",
+ "pages_html_total": 8528,
+ "real_pages": 7120,
+ "redirect_stubs": 1408,
+ "page_types": {
+  "404": 1,
+  "article": 6285,
+  "stub": 1408,
+  "hub": 56,
+  "listing": 756,
+  "pillar": 7,
+  "static": 14,
+  "home": 1
+ },
+ "sitemap_urls": 7118,
+ "registry_rows": 1408,
+ "issue_rows_by_priority": {
+  "P3": 5485,
+  "P2": 2472
+ },
+ "urls_with_issue_by_priority": {
+  "P3": 5274,
+  "P2": 1265
+ },
+ "click_depth_distribution": {
+  "0": 1,
+  "1": 85,
+  "2": 1890,
+  "3": 4910,
+  "4": 188,
+  "5": 45
+ },
+ "article_word_count": {
+  "n": 6285,
+  "min": 589,
+  "median": 1255,
+  "max": 2188
+ },
+ "external_hosts_top": [
+  [
+   "zalo.me",
+   34879
+  ],
+  [
+   "wa.me",
+   28487
+  ],
+  [
+   "maps.app.goo.gl",
+   28482
+  ],
+  [
+   "www.facebook.com",
+   7120
+  ],
+  [
+   "www.tripadvisor.com.vn",
+   7120
+  ],
+  [
+   "about.me",
+   7120
+  ],
+  [
+   "www.pinterest.com",
+   7120
+  ],
+  [
+   "vanban.chinhphu.vn",
+   2461
+  ],
+  [
+   "luatvietnam.vn",
+   91
+  ],
+  [
+   "www.csgt.vn",
+   67
+  ],
+  [
+   "datafiles.chinhphu.vn",
+   48
+  ],
+  [
+   "congbao.chinhphu.vn",
+   45
+  ],
+  [
+   "vietnamtourism.gov.vn",
+   45
+  ],
+  [
+   "cdn.honda.com.vn",
+   45
+  ],
+  [
+   "dichvucong.gov.vn",
+   44
+  ]
+ ],
+ "issues": [
+  {
+   "area": "duplicate",
+   "issue": "H1_DUPLICATE",
+   "priority": "P2",
+   "rows": 780,
+   "urls": 780
+  },
+  {
+   "area": "links",
+   "issue": "NO_EDITORIAL_INBOUND_LINK",
+   "priority": "P2",
+   "rows": 722,
+   "urls": 722
+  },
+  {
+   "area": "canonical",
+   "issue": "CANONICAL_NON_ASCII_PATH",
+   "priority": "P2",
+   "rows": 483,
+   "urls": 483
+  },
+  {
+   "area": "url",
+   "issue": "URL_NON_ASCII_OR_SPACE",
+   "priority": "P2",
+   "rows": 483,
+   "urls": 483
+  },
+  {
+   "area": "content",
+   "issue": "ARTICLE_NO_INTERNAL_LINK_IN_BODY",
+   "priority": "P2",
+   "rows": 3,
+   "urls": 3
+  },
+  {
+   "area": "links",
+   "issue": "LINK_TO_REDIRECT_STUB",
+   "priority": "P2",
+   "rows": 1,
+   "urls": 1
+  },
+  {
+   "area": "meta",
+   "issue": "TITLE_TOO_LONG",
+   "priority": "P3",
+   "rows": 4457,
+   "urls": 4457
+  },
+  {
+   "area": "meta",
+   "issue": "DESC_TOO_SHORT",
+   "priority": "P3",
+   "rows": 721,
+   "urls": 721
+  },
+  {
+   "area": "meta",
+   "issue": "DESC_TOO_LONG",
+   "priority": "P3",
+   "rows": 174,
+   "urls": 174
+  },
+  {
+   "area": "schema",
+   "issue": "ARTICLE_HEADLINE_GT_110",
+   "priority": "P3",
+   "rows": 114,
+   "urls": 114
+  },
+  {
+   "area": "links",
+   "issue": "EXTERNAL_HTTP_LINK",
+   "priority": "P3",
+   "rows": 12,
+   "urls": 5
+  },
+  {
+   "area": "images",
+   "issue": "IMG_NO_DIMENSIONS",
+   "priority": "P3",
+   "rows": 5,
+   "urls": 1
+  },
+  {
+   "area": "index",
+   "issue": "NOINDEX_PAGE",
+   "priority": "P3",
+   "rows": 1,
+   "urls": 1
+  },
+  {
+   "area": "content",
+   "issue": "SHORT_CONTENT_300_600",
+   "priority": "P3",
+   "rows": 1,
+   "urls": 1
+  }
+ ],
+ "jsonld_types_by_page_type": {
+  "404|BreadcrumbList": 1,
+  "404|LocalBusiness": 1,
+  "404|Organization": 1,
+  "404|WebSite": 1,
+  "article|BlogPosting": 6285,
+  "article|BreadcrumbList": 6285,
+  "article|LocalBusiness": 6285,
+  "article|Organization": 6285,
+  "article|WebSite": 6285,
+  "home|LocalBusiness": 1,
+  "home|Organization": 1,
+  "home|WebSite": 1,
+  "hub|BreadcrumbList": 56,
+  "hub|LocalBusiness": 56,
+  "hub|Organization": 56,
+  "hub|WebSite": 56,
+  "listing|BlogPosting": 35,
+  "listing|BreadcrumbList": 756,
+  "listing|LocalBusiness": 756,
+  "listing|Organization": 756,
+  "listing|WebSite": 756,
+  "pillar|BreadcrumbList": 7,
+  "pillar|LocalBusiness": 7,
+  "pillar|Organization": 7,
+  "pillar|WebSite": 7,
+  "static|BreadcrumbList": 14,
+  "static|LocalBusiness": 14,
+  "static|Organization": 14,
+  "static|WebSite": 14
+ }
+}

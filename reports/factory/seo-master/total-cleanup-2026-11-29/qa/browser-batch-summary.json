@@ -1,0 +1,26 @@
+{
+ "pages_tested": 7120,
+ "navigation_errors": 0,
+ "http_status": {
+  "200": 7120
+ },
+ "overflow_pages": {
+  "1440": 0,
+  "820": 0,
+  "390": 0
+ },
+ "h1_not_exactly_one": 0,
+ "pages_with_broken_images": 0,
+ "pages_cls_gt_0_1": 0,
+ "max_cls": 0.012,
+ "pages_with_console_errors": 0,
+ "pages_with_js_exceptions": 0,
+ "pages_with_failed_same_origin_requests": 0,
+ "mobile_pages_text_lt_12px": 0,
+ "mobile_pages_overflowing_tables": 0,
+ "mobile_pages_wide_images": 0,
+ "load_ms_median": 80,
+ "load_ms_p95": 154,
+ "dom_nodes_median": 893,
+ "dom_nodes_max": 1490
+}

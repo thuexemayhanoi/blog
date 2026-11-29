@@ -1,0 +1,23 @@
+PASS  H1   trang chủ khớp bản đã duyệt
+PASS  H2   canonical sai/thiếu: 0 []; H1 != 1: 0 []
+PASS  H3   trang có >1 <link rel=icon>: 0 []
+PASS  H4   phân trang > 60 liên kết: 0 []
+PASS  H8   & trần trong head: 0 []
+PASS  H7a  bài thiếu breadcrumb: 0 []
+PASS  H5   hub/pillar mỏng (< 60 từ giới thiệu): 0 []
+PASS  H6   hub có dữ liệu lead nhưng không in khối: 0 []
+PASS  H7b  sitemap chứa noindex/404: []; tổng URL 7118
+PASS  H7c  lastmod != dateModified: 0 []; đã so 6320 URL
+
+KẾT QUẢ: PASS (10/10 bất biến)
+regressions rc=0
+
+
+PASS: mọi liên kết nội bộ trên site đã build đều resolve.
+built-links rc=0
+registry=1408 đã_gỡ=0 liên_kết_tới_trang_chuyển_hướng=1 (từ 1 trang) ngưỡng=1 liên_kết_tới_URL_đã_gỡ=0 lỗi=0
+OK: di trú slug — mọi trang cũ = HTTP 200 + meta refresh 0s + canonical mới; trang mới hợp lệ (KHÔNG phải 301)
+slug-redirects rc=0
+permalink(nguồn)=8045 sitemap=7118 không-ASCII đóng băng=483 (đã rời sitemap: 0) lỗi=0
+OK: URL sạch — permalink không trùng, ASCII; sitemap không trùng, canonical tự trỏ, không chuyển hướng/noindex
+site-urls rc=0
