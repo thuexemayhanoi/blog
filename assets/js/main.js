@@ -223,8 +223,21 @@
       document.body.style.overflow = 'hidden';
       this._setToggleState(true);
       this._hideContactUI();
-      var closeButton = this.panel.querySelector('[data-mobile-menu-close]');
-      if (closeButton) closeButton.focus();
+      this._focusWhenVisible(this.panel.querySelector('[data-mobile-menu-close]'));
+    },
+    // Lớp phủ menu chuyển visibility bằng transition: ngay lúc mở, nút Đóng có thể vẫn `visibility: hidden`
+    // nên focus() không ăn và focus nằm lại ở nút hamburger phía sau lớp phủ. Thử lại theo từng khung hình
+    // cho tới khi focus vào được (tối đa ~40 khung), và dừng nếu menu đã đóng.
+    _focusWhenVisible: function(el) {
+      if (!el) return;
+      var tries = 0;
+      (function attempt() {
+        if (!document.body.classList.contains('mobile-menu-open')) return;
+        el.focus();
+        if (document.activeElement !== el && tries++ < 40) {
+          (window.requestAnimationFrame || window.setTimeout)(attempt, 16);
+        }
+      })();
     },
     close: function() {
       if (!this.panel || !document.body.classList.contains('mobile-menu-open')) return;
@@ -285,6 +298,13 @@
         toggle.addEventListener('click', function(e) {
           e.preventDefault();
           var open = toggle.getAttribute('aria-expanded') !== 'true';
+          // Thiết bị cảm ứng ở bề rộng desktop phát mouseenter NGAY TRƯỚC click: menu vừa mở bằng hover
+          // thì cú click đầu tiên phải GIỮ menu mở (trước đây nó đóng lại ngay, không mở được bằng chạm).
+          if (!open && item._openedByHover) {
+            item._openedByHover = false;
+            return;
+          }
+          item._openedByHover = false;
           closeOthers(item);
           setOpen(item, open);
         });
@@ -298,10 +318,12 @@
           }
         });
         item.addEventListener('mouseenter', function() {
+          if (toggle.getAttribute('aria-expanded') !== 'true') item._openedByHover = true;
           closeOthers(item);
           setOpen(item, true);
         });
         item.addEventListener('mouseleave', function() {
+          item._openedByHover = false;
           if (!item.contains(document.activeElement)) setOpen(item, false);
         });
         item.addEventListener('focusin', function(e) {

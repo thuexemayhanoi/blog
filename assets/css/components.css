@@ -485,6 +485,9 @@
 .mobile-menu-open .mobile-menu {
   opacity: 1;
   visibility: visible;
+  /* Khi MỞ, visibility phải có hiệu lực ngay (0s) để main.js chuyển focus vào nút Đóng được;
+     với `transition: all` nút còn `visibility: hidden` ở thời điểm gọi focus() nên focus nằm lại sau lớp phủ (WCAG 2.4.3). */
+  transition: opacity var(--transition-normal), visibility 0s;
 }
 
 .mobile-menu-inner {
