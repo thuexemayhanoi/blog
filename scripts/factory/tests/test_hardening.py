@@ -627,6 +627,10 @@ class StaticContract(unittest.TestCase):
                 self.assertIn('contents: write', y)
                 self.assertIn("'data/factory/extract-request.json'", y)
                 self.assertIn("'data/factory/extract-request-W*.json'", y)
+                # slot đọc từ writer-pool.json (W1..W<max_slots>), KHÔNG
+                # hard-code W1..W3: request của W4+ từng bị bỏ qua im lặng
+                self.assertIn('data/factory/writer-pool.json', y)
+                self.assertNotIn('W[1-3]', y)
                 self.assertIn(
                     "git add -- 'reports/factory/extracted-rows*.json'", y)
                 self.assertNotIn('git add -A', y)
