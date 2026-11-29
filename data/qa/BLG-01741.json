@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1111,
+  "word_count": 1077,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,46 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-09-giu-khoang-cach-voi-xe-container-khi-chay-pho.md",
-  "content_sha256": "15731523219b4c4c27736633a13c009bc978c184b688579e0c663729e83c5bc5",
+  "content_sha256": "3df704fa50f576f1fe8bc5e8990357ac19402a478836573a585575e249bb7005",
   "matrix_row_sha256": "52f7643c73ddd82b5ed61a36136fe4c59da8a54e9eb2583a4ff608ffc05d41a3",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-09T15:30:05+00:00"
+  "published_at": "2026-10-09T15:30:05+00:00",
+  "reattestation": {
+    "schema": "reattestation/1",
+    "kind": "reviewed-post-publish-chain",
+    "classification": "REVIEWED_CHAIN_PROVEN",
+    "proof": "hash cu trong evidence buoc dung byte bai + hang matrix tai commit xuat ban; evidence khong doi tu do; moi commit cham vao bai sau do thuoc danh sach nguoi duyet ky (+ migration v3); cham lai doc lap byte hien tai",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "reattest-20261129-R19",
+    "rescored_at": "2026-11-29T07:45:54+00:00",
+    "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
+    "previous_evidence_path": "data/qa/BLG-01741.json",
+    "previous_evidence_sha256": "ed83096a3a49216c4926a51d0c952d77396ae9aff5273c7167fb4fa4c2029037",
+    "previous_content_sha256": "15731523219b4c4c27736633a13c009bc978c184b688579e0c663729e83c5bc5",
+    "previous_matrix_row_sha256": "52f7643c73ddd82b5ed61a36136fe4c59da8a54e9eb2583a4ff608ffc05d41a3",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/reattest-legacy-qa.py",
+    "tool_commit": "90978a9bfe126d07200c8f0a1e73f2e6dbaacdc8",
+    "tool_sha256": "b220c3d462ecd504d2be645d4d2c39b668fdd8cad5a98145e066132cd5fb3dc4",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); chat diem doc lap xay ra luc rescored_at",
+    "chain": {
+      "bound_commit": "18534d42f7ee09c450cddb1857b48c8f0331590a",
+      "bound_content_sha256": "15731523219b4c4c27736633a13c009bc978c184b688579e0c663729e83c5bc5",
+      "bound_matrix_sha256": "52f7643c73ddd82b5ed61a36136fe4c59da8a54e9eb2583a4ff608ffc05d41a3",
+      "current_content_sha256": "3df704fa50f576f1fe8bc5e8990357ac19402a478836573a585575e249bb7005",
+      "migration_commit": null,
+      "review": "2c162d7b (writer W1 tự sửa): thay DUY NHẤT một đoạn chứa mẩu ghi chú soạn thảo ('… vào attr — sửa: … Viết lại: \"…\"') bằng đúng câu hoàn chỉnh đã nằm trong ghi chú đó; không có số liệu, liên kết, heading mới; URL không đổi.",
+      "reviewed_commits": [
+        "2c162d7b615160c045d9fc39e683217f3dab171d"
+      ]
+    }
+  }
 }

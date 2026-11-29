@@ -47,9 +47,46 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-13-tu-chuong-my-sang-son-tay-bang-xe-may-noi-hai-diem-ma-khong-quay-ve-pho.md",
-  "content_sha256": "cc14b48038522710c8e835758fed72e726a6ad54fb7bb0b87081f8724687a0d9",
+  "content_sha256": "189059e4d1036a53917f95ed33343c105c10a93e46fba0e12070c00efd8d20a4",
   "matrix_row_sha256": "248c13eda4795b8a48294cc1969f3c418de4188666de233e42847086b82e1a76",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-13T13:36:19+00:00"
+  "published_at": "2026-10-13T13:36:19+00:00",
+  "reattestation": {
+    "schema": "reattestation/1",
+    "kind": "reviewed-post-publish-chain",
+    "classification": "REVIEWED_CHAIN_PROVEN",
+    "proof": "hash cu trong evidence buoc dung byte bai + hang matrix tai commit xuat ban; evidence khong doi tu do; moi commit cham vao bai sau do thuoc danh sach nguoi duyet ky (+ migration v3); cham lai doc lap byte hien tai",
+    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+    "batch_id": "reattest-20261129-R19",
+    "rescored_at": "2026-11-29T07:45:55+00:00",
+    "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
+    "previous_evidence_path": "data/qa/BLG-02670.json",
+    "previous_evidence_sha256": "a9ea668612524dc7f4e92b5ca04b6aabb6f5af56bdf81ef71590a0e762a67a2a",
+    "previous_content_sha256": "cc14b48038522710c8e835758fed72e726a6ad54fb7bb0b87081f8724687a0d9",
+    "previous_matrix_row_sha256": "248c13eda4795b8a48294cc1969f3c418de4188666de233e42847086b82e1a76",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/reattest-legacy-qa.py",
+    "tool_commit": "90978a9bfe126d07200c8f0a1e73f2e6dbaacdc8",
+    "tool_sha256": "b220c3d462ecd504d2be645d4d2c39b668fdd8cad5a98145e066132cd5fb3dc4",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); chat diem doc lap xay ra luc rescored_at",
+    "chain": {
+      "bound_commit": "f068b5af8fa0597acb6c337fbc63366521563129",
+      "bound_content_sha256": "cc14b48038522710c8e835758fed72e726a6ad54fb7bb0b87081f8724687a0d9",
+      "bound_matrix_sha256": "248c13eda4795b8a48294cc1969f3c418de4188666de233e42847086b82e1a76",
+      "current_content_sha256": "189059e4d1036a53917f95ed33343c105c10a93e46fba0e12070c00efd8d20a4",
+      "migration_commit": null,
+      "review": "557f5c07 (writer W1 tự sửa): chuẩn hóa DUY NHẤT một dấu 'Hoà Đức' -> 'Hòa Đức' trong thân bài; không đổi số liệu, liên kết, heading; slug/URL không đổi.",
+      "reviewed_commits": [
+        "557f5c076a3e30cd68e48fd4c937975cb2b48fea"
+      ]
+    }
+  }
 }
