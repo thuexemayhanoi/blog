@@ -1,0 +1,92 @@
+{
+ "schema": "draft-archive/1",
+ "created": "2026-11-29",
+ "approval_ref": "owner MASTER COMMAND 28/11/2026 — BLOG TOTAL CLEANUP & PRODUCTION SYNC (mục 2 dọn tồn đọng, mục 3 draft tồn): giải quyết an toàn, không xóa nội dung, không ghi đè bài đã publish",
+ "reason": "Draft tồn của ID đã PUBLISHED: publisher bỏ qua (hàng PUBLISHED = no-op) nên chúng không bao giờ được xuất bản, nhưng chặn công cụ chính thức (revise-published / migrate-slug-urls / sync-matrix-urls trả HAS_DRAFT). Lưu trữ NGUYÊN BYTE ngoài _drafts/ (reports/ bị loại khỏi build Jekyll); bài đã publish KHÔNG đổi. Khôi phục: git mv ngược lại archived_path -> original_path. Tiền lệ: reports/factory/draft-archive/20261027/ (PR #190).",
+ "notes": {
+  "identical": "body_identical_to_published=true: draft trùng bài đã publish (writer push lại), không mất nội dung.",
+  "alternate": "body_similarity thấp: bản viết khác cho cùng ID sau khi ID đã publish; giữ nguyên ở đây để chủ xem nếu muốn dùng làm bài mới (cần ID/slug riêng)."
+ },
+ "entries": {
+  "BLG-01294": {
+   "article_id": "BLG-01294",
+   "group": "total-cleanup-20261128-WP-03",
+   "original_path": "_drafts/2026-10-04-nguoi-bo-hanh-cheo-ngang-khong-vach-cach-xu-ly.md",
+   "archived_path": "reports/factory/draft-archive/20261129/2026-10-04-nguoi-bo-hanh-cheo-ngang-khong-vach-cach-xu-ly.md",
+   "draft_sha256": "d41c46fbc0ad24e6c34c50e9369b46f250ab90623e758b871057f76828c9028d",
+   "draft_writer": "W1",
+   "draft_writer_session": null,
+   "draft_last_commit": "ae351e1f1cd7069eccf5521f41f34f0642faeb98 2026-10-04 W1 pair BLG-01294+BLG-01295: draft người bộ hành chéo ngang không vạch + chạy xe trong sương mù buổi sớm (lease W1 2 ID, giữ W2)",
+   "published_path": "_posts/2026-10-04-nguoi-bo-hanh-cheo-ngang-khong-vach-cach-xu-ly.md",
+   "published_sha256": "1ef4ff0af76b2a8c0b1e4e5d1a4cb70ac4996238f43e5c0351250920ff598ecd",
+   "published_added_in": "141c1183dd8369e9fb90cd3f04676f3f52e1c264 2026-10-04 factory: new publish (BLG-01294,BLG-01295) [automated txn]",
+   "matrix_status": "PUBLISHED",
+   "body_identical_to_published": false,
+   "body_similarity_to_published": 0.09
+  },
+  "BLG-01295": {
+   "article_id": "BLG-01295",
+   "group": "total-cleanup-20261128-WP-03",
+   "original_path": "_drafts/2026-10-04-chay-xe-may-trong-suong-mu-buoi-som-o-ha-noi.md",
+   "archived_path": "reports/factory/draft-archive/20261129/2026-10-04-chay-xe-may-trong-suong-mu-buoi-som-o-ha-noi.md",
+   "draft_sha256": "94293f3491fc15e3bb2abf9b2b96b33b1b89e8d79542f8e788edf2ecb9f080d0",
+   "draft_writer": "W1",
+   "draft_writer_session": null,
+   "draft_last_commit": "ae351e1f1cd7069eccf5521f41f34f0642faeb98 2026-10-04 W1 pair BLG-01294+BLG-01295: draft người bộ hành chéo ngang không vạch + chạy xe trong sương mù buổi sớm (lease W1 2 ID, giữ W2)",
+   "published_path": "_posts/2026-10-04-chay-xe-may-trong-suong-mu-buoi-som-o-ha-noi.md",
+   "published_sha256": "5ac6aa6037a26329a36026bdfae734f64ba44fadccd284dce2e6bfb2bf6ae4da",
+   "published_added_in": "141c1183dd8369e9fb90cd3f04676f3f52e1c264 2026-10-04 factory: new publish (BLG-01294,BLG-01295) [automated txn]",
+   "matrix_status": "PUBLISHED",
+   "body_identical_to_published": false,
+   "body_similarity_to_published": 0.066
+  },
+  "BLG-01464": {
+   "article_id": "BLG-01464",
+   "group": "total-cleanup-20261128-WP-03",
+   "original_path": "_drafts/2026-10-06-thue-xe-may-cho-hai-nguoi-cho-nhau-gia-co-khac-khong.md",
+   "archived_path": "reports/factory/draft-archive/20261129/2026-10-06-thue-xe-may-cho-hai-nguoi-cho-nhau-gia-co-khac-khong.md",
+   "draft_sha256": "ea15085ef718a3421c7385ee5fb0e0b2187110fe04b32ae7f586dcf38e21f75c",
+   "draft_writer": "W1",
+   "draft_writer_session": null,
+   "draft_last_commit": "563992d921eb5799535ca5d3bc002b885a349ede 2026-10-07 factory: writer W1 drafts BLG-01464 BLG-01465",
+   "published_path": "_posts/2026-10-05-thue-xe-may-cho-hai-nguoi-cho-nhau-gia-co-khac-khong.md",
+   "published_sha256": "d14468105ae96883c9353d4bb9922e1777ae80c60ea4215175eff705735af274",
+   "published_added_in": "77439ae433578ccc123d9e60cc7be764d71fb54e 2026-10-06 factory: new publish (BLG-01464,BLG-01465) [automated txn]",
+   "matrix_status": "PUBLISHED",
+   "body_identical_to_published": false,
+   "body_similarity_to_published": 0.103
+  },
+  "BLG-02059": {
+   "article_id": "BLG-02059",
+   "group": "total-cleanup-20261128-WP-03",
+   "original_path": "_drafts/2026-10-11-nhan-biet-xe-so-sap-het-xang-au-hieu-va-xu-ly.md",
+   "archived_path": "reports/factory/draft-archive/20261129/2026-10-11-nhan-biet-xe-so-sap-het-xang-au-hieu-va-xu-ly.md",
+   "draft_sha256": "6234f42d669722c717614b7586e2aef91fad50c2162ae2eab6fef014b84a9b0e",
+   "draft_writer": "W1",
+   "draft_writer_session": null,
+   "draft_last_commit": "547e152a8e53c36fb456bbe466c1aa7a2313b757 2026-10-11 writer(W1): push drafts BLG-02059..BLG-02062 (batch 7 part 2)",
+   "published_path": "_posts/2026-10-11-nhan-biet-xe-so-sap-het-xang-dau-hieu-va-xu-ly.md",
+   "published_sha256": "add199f2c15d8a0515370e2a5397c3c2c9375045aa94551886916656ee095d46",
+   "published_added_in": "b9e8b8d95da8b821f28eb78f6cc57c76d6617fcd 2026-10-11 factory: new publish (BLG-02059,BLG-02060,BLG-02061,BLG-02062) [automated txn]",
+   "matrix_status": "PUBLISHED",
+   "body_identical_to_published": false,
+   "body_similarity_to_published": 1.0
+  },
+  "BLG-02348": {
+   "article_id": "BLG-02348",
+   "group": "total-cleanup-20261128-WP-03",
+   "original_path": "_drafts/2026-10-11-ung-chan-chong-giua-xe-may-cach-lam-cho-nguoi-nho-con-khong-can-gong-suc.md",
+   "archived_path": "reports/factory/draft-archive/20261129/2026-10-11-ung-chan-chong-giua-xe-may-cach-lam-cho-nguoi-nho-con-khong-can-gong-suc.md",
+   "draft_sha256": "122db27f51f76f3647c25462406f17d521f036f3cf681a0215bdfb3091b7d4dd",
+   "draft_writer": "W1",
+   "draft_writer_session": null,
+   "draft_last_commit": "bc93a78daa08997c1c5084cec4d340f9d879e793 2026-10-12 draft(BLG-02345..BLG-02349): push batch 5 draft cho factory publish (writer W1)",
+   "published_path": "_posts/2026-10-11-dung-chan-chong-giua-xe-may-cach-lam-cho-nguoi-nho-con-khong-can-gong-suc.md",
+   "published_sha256": "220a485f4b5c0a24a31e31e03a99e549a7377adb645d3adba2c2294332909ea0",
+   "published_added_in": "2cd3e30a36555cd03925d855ebfd1687719f7eca 2026-10-11 factory: new publish (BLG-02348,BLG-02349) [automated txn]",
+   "matrix_status": "PUBLISHED",
+   "body_identical_to_published": false,
+   "body_similarity_to_published": 0.989
+  }
+ }
+}

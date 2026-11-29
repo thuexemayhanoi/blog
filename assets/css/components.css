@@ -977,6 +977,12 @@
   outline: none;
 }
 
+/* WCAG 2.4.7: ô nhập trợ lý có outline:none ở trên — trả lại viền focus bàn phím. */
+.assistant-input-field:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
 .assistant-input-field::placeholder {
   color: var(--color-text-muted);
 }
@@ -1075,6 +1081,12 @@
   outline: none;
   border-color: var(--color-primary);
   box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+/* WCAG 2.2 AA: the subtle shadow alone is not sufficient keyboard focus. */
+.form-select:focus-visible,
+.form-input:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
 }
 
 .form-select {
