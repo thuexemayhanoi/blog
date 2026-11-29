@@ -213,8 +213,12 @@ Kiểm thử chưa chạy:
 
 - **Dữ liệu đang dùng:** snapshot thật của property `https://blog.thuexemaynguyentu.com/` lấy ngày 17/11/2026, kỳ 08/10–15/11/2026: 1.967 lượt nhấp, 105.973 lượt hiển thị, CTR 1,86%, vị trí trung bình 7,8
   (28 ngày gần nhất của kỳ: 1.791 lượt nhấp, 97.432 lượt hiển thị). Trong Master Matrix: 3.272 URL thật và 756 URL cũ có dữ liệu; 3.847 URL thật ghi `NO_GSC_DATA`.
-- **Điều đã dùng từ dữ liệu này:** chọn 18 bài lô B01; sửa gốc BLG-00870, trang chủ lực của cụm "xe 50cc có cần bằng lái không" (cụm khoảng 1.000 lượt hiển thị ở vị trí 20–27 trong snapshot);
-  nhóm truy vấn thương mại có chữ "thuê" chỉ chiếm 459 lượt hiển thị và 35 lượt nhấp trong kỳ, tức blog đang được tìm thấy chủ yếu qua truy vấn thông tin.
+- **Điều đã dùng từ dữ liệu này:** chọn 18 bài lô B01; sửa gốc hai bài nhiều lượt hiển thị nhất mà trước đó bị khóa sửa:
+  BLG-00614 (1.153 lượt hiển thị, vị trí trung bình 16,7, 2 lượt nhấp trong kỳ) và BLG-00870, trang chủ lực của cụm "xe 50cc có cần bằng lái không"
+  (1.074 lượt hiển thị, vị trí trung bình 21,9, 0 lượt nhấp).
+- **Truy vấn thương mại:** trong 2.178 truy vấn mà Search Console cho xem (13.321 lượt hiển thị, 101 lượt nhấp; Google ẩn các truy vấn hiếm nên nhỏ hơn tổng),
+  có 71 truy vấn chứa chữ "thuê" (tính cả gõ không dấu): 459 lượt hiển thị và 35 lượt nhấp. Tức nhóm này chỉ chiếm 3,4% lượt hiển thị nhìn thấy được
+  nhưng mang về 35/101 lượt nhấp nhìn thấy được (CTR 7,6%): blog được tìm thấy chủ yếu qua truy vấn thông tin, còn truy vấn thuê xe ít nhưng nhấp nhiều.
 - **Snapshot mới sau 15/11: BLOCKED.** Kiểm tra ngày 29/11:
   - Connector Console GSC đang bật 4 property khác, không có blog.
   - OpenRush chưa kết nối gì; OpenSEO chưa liên kết tài khoản Google.
