@@ -71,9 +71,7 @@
   "/an-toan-phap-ly/2026/09/27/cac-hang-bang-lai-xe-may-tai-viet-nam/": {
    "id": "BLG-00614",
    "codes": [
-    "A1_AGE",
-    "TT_SAT_HACH",
-    "CLASS_B1_TERM"
+    "TT_SAT_HACH"
    ]
   },
   "/an-toan-phap-ly/2026/09/28/bang-lai-a1-dieu-khien-xe-may-pham-vi-nao/": {
@@ -216,6 +214,24 @@
    "id": "BLG-00869",
    "codes": [
     "MOPED_50_AGE"
+   ]
+  },
+  "/an-toan-phap-ly/2026/10/07/giay-phep-lai-sap-het-han-co-thue-duoc-xe-may-khong/": {
+   "id": "BLG-01561",
+   "codes": [
+    "CLASS_B1_TERM"
+   ]
+  },
+  "/an-toan-phap-ly/2026/10/09/doi-giay-phep-lai-xe-het-han-trong-luc-thue-xe-may/": {
+   "id": "BLG-01687",
+   "codes": [
+    "CLASS_B1_TERM"
+   ]
+  },
+  "/an-toan-phap-ly/2026/10/05/bang-a1-moi-cap-co-du-dieu-kien-thue-xe-may-khong/": {
+   "id": "BLG-01427",
+   "codes": [
+    "CLASS_B1_TERM"
    ]
   }
  }
