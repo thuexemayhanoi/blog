@@ -3,10 +3,10 @@
 Sinh bởi `scripts/factory/generate-reports.py`. Mốc dữ liệu: 2026-11-27.
 
 - Matrix: PRESENT_CREATED_NEW
-- Matrix: TẠO MỚI theo phê duyệt chủ xe 2026-09-27 (không phải khôi phục) — 6413 hàng tổng, phân tích chống trùng: `reports/factory/matrix-report.md`
+- Matrix: TẠO MỚI theo phê duyệt chủ xe 2026-09-27 (không phải khôi phục) — 6423 hàng tổng, phân tích chống trùng: `reports/factory/matrix-report.md`
 - Taxonomy: 7 parent hub, 56 child hub (khôi phục từ seed)
 - Inventory: 483 bài legacy, 100% ánh xạ, URL giữ nguyên
-- Trạng thái matrix: {'EXISTING': 473, 'REVIEW': 10, 'PUBLISHED': 5837, 'BLOCKED': 1, 'PLANNED': 92}
+- Trạng thái matrix: {'EXISTING': 473, 'REVIEW': 10, 'PUBLISHED': 5837, 'BLOCKED': 1, 'PLANNED': 102}
 - Tiến độ (bảo toàn, không reset): last_completed_article_id=BLG-06413, in_progress_chunk=None
 - Bài xuất bản qua factory: 5837
 - REVIEW legacy chờ xử lý: 10

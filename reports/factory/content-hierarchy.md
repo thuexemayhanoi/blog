@@ -19,21 +19,21 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-THUE-XE | Sự cố khi thuê xe (C-THUE-SU-CO) | 31 | 164 | 180 | /thue-xe/su-co/ |
 | P-XE-MAY | Xe số (C-XE-SO) | 3 | 158 | 160 | /xe-may/xe-so/ |
 | P-XE-MAY | Xe tay ga (C-XE-GA) | 6 | 161 | 160 | /xe-may/xe-ga/ |
-| P-XE-MAY | Xe 50cc (C-XE-50CC) | 3 | 131 | 140 | /xe-may/xe-50cc/ |
-| P-XE-MAY | Xe máy điện (C-XE-DIEN) | 11 | 165 | 160 | /xe-may/xe-dien/ |
+| P-XE-MAY | Xe 50cc (C-XE-50CC) | 3 | 132 | 140 | /xe-may/xe-50cc/ |
+| P-XE-MAY | Xe máy điện (C-XE-DIEN) | 11 | 167 | 160 | /xe-may/xe-dien/ |
 | P-XE-MAY | Xe đạp điện (C-XE-DAP-DIEN) | 3 | 73 | 100 | /xe-may/xe-dap-dien/ |
 | P-XE-MAY | Honda Wave (C-HONDA-WAVE) | 1 | 105 | 120 | /xe-may/honda-wave/ |
-| P-XE-MAY | Honda Vision (C-HONDA-VISION) | 1 | 101 | 120 | /xe-may/honda-vision/ |
+| P-XE-MAY | Honda Vision (C-HONDA-VISION) | 1 | 102 | 120 | /xe-may/honda-vision/ |
 | P-XE-MAY | Honda Air Blade (C-HONDA-AIR-BLADE) | 1 | 103 | 110 | /xe-may/honda-air-blade/ |
-| P-XE-MAY | Honda Click (C-HONDA-CLICK) | 1 | 87 | 100 | /xe-may/honda-click/ |
-| P-XE-MAY | Yamaha Sirius (C-YAMAHA-SIRIUS) | 0 | 78 | 100 | /xe-may/yamaha-sirius/ |
-| P-XE-MAY | Bảo dưỡng xe máy (C-BAO-DUONG) | 13 | 138 | 140 | /xe-may/bao-duong-xe/ |
+| P-XE-MAY | Honda Click (C-HONDA-CLICK) | 1 | 88 | 100 | /xe-may/honda-click/ |
+| P-XE-MAY | Yamaha Sirius (C-YAMAHA-SIRIUS) | 0 | 80 | 100 | /xe-may/yamaha-sirius/ |
+| P-XE-MAY | Bảo dưỡng xe máy (C-BAO-DUONG) | 13 | 139 | 140 | /xe-may/bao-duong-xe/ |
 | P-PHAP-LY | Giấy phép lái xe (C-GPLX) | 2 | 120 | 150 | /an-toan-phap-ly/giay-phep-lai-xe/ |
-| P-PHAP-LY | Bảo hiểm xe máy (C-BAO-HIEM) | 10 | 98 | 130 | /an-toan-phap-ly/bao-hiem/ |
+| P-PHAP-LY | Bảo hiểm xe máy (C-BAO-HIEM) | 10 | 99 | 130 | /an-toan-phap-ly/bao-hiem/ |
 | P-PHAP-LY | Nồng độ cồn (C-NOI-DO-CONG) | 2 | 90 | 120 | /an-toan-phap-ly/noi-do-cong/ |
 | P-PHAP-LY | Phạt nguội (C-PHAT-NGUOI) | 2 | 97 | 120 | /an-toan-phap-ly/phat-nguoi/ |
 | P-PHAP-LY | Biển báo giao thông (C-BIEN-BAO) | 1 | 95 | 100 | /an-toan-phap-ly/bien-bao/ |
-| P-PHAP-LY | Giấy tờ xe & cá nhân (C-GIAY-TO) | 8 | 95 | 110 | /an-toan-phap-ly/giay-to/ |
+| P-PHAP-LY | Giấy tờ xe & cá nhân (C-GIAY-TO) | 8 | 96 | 110 | /an-toan-phap-ly/giay-to/ |
 | P-PHAP-LY | Quy định giao thông (C-QUY-DINH) | 13 | 116 | 150 | /an-toan-phap-ly/quy-dinh-giao-thong/ |
 | P-DU-LICH | Điểm đến Hà Nội (C-DIEM-DEN) | 11 | 188 | 170 | /du-lich/diem-den/ |
 | P-DU-LICH | Bảo tàng (C-BAO-TANG) | 0 | 96 | 90 | /du-lich/bao-tang/ |
@@ -68,4 +68,4 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 ## Cảnh báo
 
 - REVIEW (cặp cannibalization legacy, cần đọc nội dung để xử lý): BLG-00005, BLG-00017, BLG-00018, BLG-00053, BLG-00227, BLG-00228, BLG-00410, BLG-00411, BLG-00423, BLG-00424
-- Matrix TẠO MỚI có 5930 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
+- Matrix TẠO MỚI có 5940 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.

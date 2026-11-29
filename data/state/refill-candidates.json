@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-11-27T20:47:16+00:00",
-    "staged_at": "2026-11-27T20:47:11+00:00"
+    "materialized_at": "2026-11-29T15:11:20+00:00",
+    "staged_at": "2026-11-29T15:11:14+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -114541,6 +114541,226 @@
       "word_target": 1200,
       "materialized_at": "2026-11-27T20:47:16+00:00",
       "materialized_head": "76b12b68ed5242b5d2ed933ab091c20d35984307"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-001",
+      "child_id": "C-XE-DIEN",
+      "title": "Các nút điều khiển trên tay lái xe máy điện: công tắc đèn, xi nhan, còi, nút P và nút chọn chế độ lái nằm ở đâu",
+      "intent": "Người lần đầu ngồi lên xe máy điện muốn biết từng nút, công tắc trên hai bên tay lái và quanh ổ khóa dùng để làm gì trước khi ra phố. Trình bày theo vị trí: cụm bên trái (đèn pha cốt, xi nhan, còi), cụm bên phải (nút P hoặc nút sẵn sàng, nút chọn chế độ lái, công tắc đèn), tay phanh có công tắc ngắt động cơ, khu vực ổ khóa và nút mở cốp. Nêu rõ bố trí khác nhau theo mẫu xe nên phải đối chiếu sách hướng dẫn của hãng và hỏi người giao xe; không khẳng định một bố trí chung cho mọi xe. Khác BLG-03227 chỉ nói cách dùng nút P, chế độ lùi và chân chống khi quay đầu; khác BLG-05006 giải thích công tắc ngắt động cơ ở tay phanh; khác BLG-03844 dành cho xe đạp điện và BLG-04994 dành cho xe 50cc chạy xăng.",
+      "kw": "các nút điều khiển trên xe máy điện",
+      "kw2": [
+        "nút trên tay lái xe máy điện",
+        "công tắc xe máy điện",
+        "làm quen xe máy điện lần đầu"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/hoi-dap/hoi-dap-nguoi-moi/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người lần đầu đi xe máy điện",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-002",
+      "child_id": "C-XE-DIEN",
+      "title": "Xe máy điện bị bó bánh sau, dắt nặng hoặc chạy ì: phân biệt phanh bó, vòng bi và động cơ trong bánh trước khi đi tiếp",
+      "intent": "Người đi xe máy điện thấy bánh sau quay nặng, dắt xe khó hoặc xe ì và hao pin bất thường. Hướng dẫn kiểm tra an toàn tại chỗ: dựng chân chống giữa quay thử bánh, kiểm độ nóng ở cụm phanh sau một quãng ngắn, nghe tiếng rít hay lạo xạo, xem tay phanh và dây phanh có trả về hết không. Phân biệt ba nhóm nguyên nhân thường gặp là phanh sau bị bó, vòng bi bánh và trở lực của động cơ đặt trong bánh; nói rõ người dùng không tự tháo động cơ hay cụm điện. Nêu lúc nào phải dừng hẳn, gọi cứu hộ hoặc báo chủ xe. Khác BLG-02928 nói dấu hiệu bó phanh trên xe xăng, BLG-05658 dành cho xe tay ga dắt nặng do nồi sau và BLG-03230 chỉ phân biệt tiếng kêu ở bánh sau xe máy điện.",
+      "kw": "xe máy điện bị bó bánh sau",
+      "kw2": [
+        "xe điện dắt nặng bánh sau",
+        "bánh sau xe máy điện quay không trơn",
+        "xe máy điện chạy ì hao pin"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/xu-ly-su-co-xe/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người đi xe máy điện thấy bánh sau quay nặng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-003",
+      "child_id": "C-YAMAHA-SIRIUS",
+      "title": "Số khung, số máy xe Yamaha Sirius nằm ở đâu: tìm đúng chỗ để đối chiếu với giấy đăng ký khi nhận xe hoặc mua xe cũ",
+      "intent": "Người đang cầm giấy đăng ký xe Yamaha Sirius muốn tự tìm số khung và số máy đóng trên xe để đối chiếu. Chỉ vị trí theo sách hướng dẫn sử dụng của Yamaha cho từng đời xe (chế hòa khí, FI, RC), cách lau bụi và soi đèn để đọc, cách so từng ký tự với giấy chứng nhận đăng ký và những điểm lệch cần hỏi lại chủ xe. Người viết phải kiểm chứng vị trí bằng tài liệu của hãng, không suy đoán. Khác BLG-05165 hướng dẫn đọc các mục trên giấy đăng ký, BLG-05166 nói số bị mờ khi nào được đóng lại và BLG-05158 nói cách nhận biết giấy đăng ký giả khi mua xe cũ.",
+      "kw": "số máy xe sirius nằm ở đâu",
+      "kw2": [
+        "số khung xe sirius ở đâu",
+        "vị trí số máy sirius rc",
+        "đối chiếu số khung số máy với đăng ký xe"
+      ],
+      "links": [
+        "/xe-may/yamaha-sirius/",
+        "/an-toan-phap-ly/giay-to/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người cần đối chiếu số khung, số máy xe Sirius với giấy đăng ký",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-004",
+      "child_id": "C-GIAY-TO",
+      "title": "Xe máy điện chưa đăng ký, không biển số có được chạy ngoài đường không: nghĩa vụ đăng ký, cách xử lý và chỗ hay nhầm với xe đạp điện",
+      "intent": "Người mới mua hoặc mượn xe máy điện hỏi xe có bắt buộc đăng ký, gắn biển số không và chạy xe chưa có biển thì bị xử lý ra sao. Trả lời theo Luật Trật tự, an toàn giao thông đường bộ 2024 và thông tư đăng ký xe hiện hành của Bộ Công an, dẫn điều khoản; mức xử phạt chỉ nêu khi đối chiếu được nghị định xử phạt đang có hiệu lực. Phân biệt xe máy điện với xe đạp điện theo định nghĩa trong luật vì đây là chỗ người đọc hay nhầm. Khác BLG-05168 hướng dẫn từng bước hồ sơ đăng ký xe máy điện mua mới, BLG-04597 trả lời cho xe đạp điện và BLG-05850 nói các lỗi vi phạm khi điều khiển xe máy điện.",
+      "kw": "xe máy điện có phải đăng ký biển số không",
+      "kw2": [
+        "xe máy điện không có biển số có sao không",
+        "đi xe máy điện có cần biển số không",
+        "quy định biển số xe máy điện"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/xe-may/xe-dien/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người mới mua hoặc đang đi xe máy điện chưa có biển số",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-005",
+      "child_id": "C-XE-50CC",
+      "title": "Mua xe 50cc cần giấy tờ gì: giấy tờ người mua, chứng từ cửa hàng phải giao, hồ sơ đăng ký biển số và ai đứng tên khi con chưa đủ 18 tuổi",
+      "intent": "Phụ huynh hoặc học sinh sắp mua xe gắn máy 50cc muốn biết phải chuẩn bị giấy tờ gì lúc mua và lúc đi đăng ký. Liệt kê giấy tờ của người mua, chứng từ cửa hàng phải giao (hóa đơn, phiếu kiểm tra chất lượng xuất xưởng), hồ sơ và nơi đăng ký theo thông tư đăng ký xe hiện hành, lệ phí dẫn theo văn bản đang áp dụng tại Hà Nội, và ai đứng tên khi người đi xe chưa đủ 18 tuổi. Khác BLG-05581 nói những giấy tờ phải mang theo khi đang đi xe 50cc, BLG-05172 phân tích riêng điều kiện để người 15 đến 17 tuổi đứng tên đăng ký và BLG-04998 khuyên thuê thử trước khi mua.",
+      "kw": "mua xe 50cc cần giấy tờ gì",
+      "kw2": [
+        "giấy tờ xe 50cc gồm những gì",
+        "thủ tục đăng ký xe máy 50cc tại hà nội",
+        "xe 50cc có cần đăng ký không"
+      ],
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/an-toan-phap-ly/giay-to/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "phụ huynh và học sinh sắp mua xe gắn máy 50cc",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-006",
+      "child_id": "C-BAO-HIEM",
+      "title": "Bảo hiểm bắt buộc xe máy ghi tên ai khi xe mượn, xe chưa sang tên hoặc người mua bảo hiểm không phải chủ xe",
+      "intent": "Người mua bảo hiểm trách nhiệm dân sự bắt buộc cho chiếc xe không đứng tên mình (xe mượn của người nhà, xe mua lại chưa sang tên) hỏi phải ghi tên ai trên giấy chứng nhận. Giải thích theo Nghị định 67/2023/NĐ-CP: thông tin bắt buộc trên giấy chứng nhận, bảo hiểm gắn với xe và chủ xe cơ giới như thế nào, hệ quả khi ghi khác giấy đăng ký và cách đề nghị doanh nghiệp bảo hiểm ghi cho đúng. Khác BLG-04403 hướng dẫn sửa khi giấy chứng nhận đã ghi sai biển số hoặc tên, BLG-04401 nói xe cũ còn hạn bảo hiểm sau sang tên và BLG-04433 dành cho người nước ngoài tự mua xe.",
+      "kw": "bảo hiểm xe máy ghi tên ai",
+      "kw2": [
+        "mua bảo hiểm xe máy không chính chủ",
+        "bảo hiểm xe máy xe chưa sang tên",
+        "tên chủ xe trên giấy chứng nhận bảo hiểm"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/giay-to/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người mua bảo hiểm cho xe không đứng tên mình",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-007",
+      "child_id": "C-HONDA-CLICK",
+      "title": "Honda Click có hao xăng không: mức tiêu thụ nhà sản xuất công bố, cách tự đo qua hai lần đổ đầy và thói quen chạy phố đỡ tốn",
+      "intent": "Người sắp đi Honda Click hỏi xe có tốn xăng không. Dẫn mức tiêu thụ nhiên liệu do nhà sản xuất công bố cho đúng phiên bản (ghi rõ nguồn và điều kiện thử), hướng dẫn tự đo bằng cách đổ đầy bình, ghi số km rồi đổ đầy lại, và những thói quen làm xe tay ga tốn xăng trong phố Hà Nội như thốc ga, lốp non, chở nặng, nổ máy chờ lâu. Không tự đặt con số nếu không có tài liệu hãng. Khác BLG-05704 tính tổng chi phí một ngày đi Click, BLG-05638 hướng dẫn thao tác đổ xăng và BLG-03951 giải thích đèn ECO trên đồng hồ Click.",
+      "kw": "honda click có hao xăng không",
+      "kw2": [
+        "mức tiêu hao xăng honda click",
+        "click 125 đi bao nhiêu km một lít",
+        "chạy xe ga tiết kiệm xăng trong phố"
+      ],
+      "links": [
+        "/xe-may/honda-click/",
+        "/xe-may/bao-duong-xe/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người sắp đi Honda Click muốn ước lượng tiền xăng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-008",
+      "child_id": "C-BAO-DUONG",
+      "title": "Xe 50cc chạy bao nhiêu km thì thay nhớt: mốc trong sổ hướng dẫn, vì sao máy nhỏ nên thay sớm và cách ghi lại từng lần thay",
+      "intent": "Người đi xe 50cc lâu ngày hỏi sau bao nhiêu km phải thay nhớt máy. Lấy mốc theo sổ hướng dẫn sử dụng của đúng mẫu xe, giải thích vì sao máy dung tích nhỏ chứa ít nhớt nên chạy phố tắc, quãng ngắn làm nhớt xuống cấp nhanh, nêu dấu hiệu cần thay sớm, loại nhớt theo khuyến cáo của hãng và cách ghi số km mỗi lần thay. Không nêu một con số chung cho mọi xe nếu sổ hướng dẫn không ghi. Khác BLG-05003 nói việc theo dõi que thăm nhớt khi thuê xe 50cc cả tháng, BLG-00609 trả lời chung cho xe máy, còn BLG-04971 và BLG-03136 nói bảo dưỡng xe số, xe ga thuê dài ngày.",
+      "kw": "xe 50cc chạy bao nhiêu km thì thay nhớt",
+      "kw2": [
+        "thay nhớt xe 50cc",
+        "xe 50cc thay nhớt loại nào",
+        "lịch bảo dưỡng xe 50cc"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/xe-50cc/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người đi xe 50cc hằng ngày tự theo dõi bảo dưỡng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-009",
+      "child_id": "C-YAMAHA-SIRIUS",
+      "title": "Khóa cổ xe Yamaha Sirius đúng cách: thao tác với ổ khóa, thử tay lái để chắc cổ đã khóa và làm gì khi chìa không xoay được",
+      "intent": "Người mới đi Yamaha Sirius chưa biết khóa cổ xe khi gửi ở chợ, phố cổ. Hướng dẫn thao tác theo sách hướng dẫn sử dụng của Yamaha, cách thử tay lái để chắc cổ đã khóa, đóng nắp che ổ khóa nếu xe có, và việc cần làm khi chìa không xoay được hoặc cổ không vào khóa. Khác BLG-03243 dành cho Honda Wave, BLG-03112 nói chung cho xe số có nắp che ổ khóa và BLG-02335 xử lý riêng tình huống khóa cổ bị kẹt.",
+      "kw": "khóa cổ xe sirius",
+      "kw2": [
+        "cách khóa cổ xe sirius",
+        "sirius không khóa được cổ",
+        "ổ khóa xe yamaha sirius"
+      ],
+      "links": [
+        "/xe-may/yamaha-sirius/",
+        "/hoi-dap/hoi-dap-nguoi-moi/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người mới đi Yamaha Sirius",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "CAND-2026-11-29-INFO-010",
+      "child_id": "C-HONDA-VISION",
+      "title": "Kiểm tra nhớt máy Honda Vision: que thăm nằm ở đâu, dựng xe thế nào và đọc mức nhớt giữa hai vạch trước chuyến đi xa",
+      "intent": "Người đi Honda Vision muốn tự xem mức nhớt máy trước chuyến dài. Chỉ vị trí que thăm theo sách hướng dẫn sử dụng của Honda cho Vision, cách dựng xe bằng chân chống giữa trên nền phẳng, chờ máy nguội bớt, lau que, cắm lại theo đúng hướng dẫn rồi đọc mức giữa hai vạch, và việc cần làm khi nhớt dưới vạch thấp hoặc có màu lạ. Phân biệt nhớt máy với nhớt hộp số của xe tay ga. Khác BLG-03872 dành cho Honda Wave, BLG-01233 so sánh chung nhớt xe ga và xe số, còn BLG-03136 nói dấu hiệu đến lúc thay nhớt khi thuê xe ga dài ngày.",
+      "kw": "kiểm tra nhớt honda vision",
+      "kw2": [
+        "que thăm nhớt xe vision ở đâu",
+        "cách kiểm tra nhớt xe tay ga",
+        "vision thiếu nhớt có dấu hiệu gì"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/bao-duong-xe/"
+      ],
+      "subtopic": "refill-2026-11-29-INFO",
+      "audience": "người đi Honda Vision muốn tự xem mức nhớt",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-11-29T15:11:20+00:00",
+      "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
     }
   ]
 }
