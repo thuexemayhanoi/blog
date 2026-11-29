@@ -39,7 +39,7 @@ Người đi xe dài hạn ở Hà Nội còn có một thói quen: để mũ �
 
 ## Với mũ mượn của cửa hàng thuê xe
 
-Khi thuê xe, nhiều khách dùng mũ của cửa hàng kèm theo xe. Trước khi rời cửa hàng, nên kiểm tra nhanh tình trạng kính: có vết xước chằng chịt ngang tầm mắt hay không, kính còn đóng mở trơn tru hay không. Kính xước nhiều không chỉ gây chói khi gặp đèn pha ngược chiều mà còn làm hiện tượng mờ sương nặng lên, bởi các vệt xước là nơi hơi nước bám nhanh nhất. Nếu kính quá xước, hãy hỏi cửa hàng xem có mũ khác sạch hơn không; đây là yêu cầu hoàn toàn chính đáng ngay lúc nhận xe. Trong ca ngày dài, mang theo một chiếc khăn nhỏ mềm để lau kính là một trong những món đồ đáng bỏ túi nhất.
+Khi thuê xe, nhiều khách [dùng mũ của cửa hàng kèm theo xe](/thue-xe/2026/10/03/mu-bao-hiem-khi-nhan-xe-thue-kiem-tra-gi/). Trước khi rời cửa hàng, nên kiểm tra nhanh tình trạng kính: có vết xước chằng chịt ngang tầm mắt hay không, kính còn đóng mở trơn tru hay không. Kính xước nhiều không chỉ gây chói khi gặp đèn pha ngược chiều mà còn làm hiện tượng mờ sương nặng lên, bởi các vệt xước là nơi hơi nước bám nhanh nhất. Nếu kính quá xước, hãy hỏi cửa hàng xem có mũ khác sạch hơn không; đây là yêu cầu hoàn toàn chính đáng ngay lúc nhận xe. Trong ca ngày dài, mang theo một chiếc khăn nhỏ mềm để lau kính là một trong những món đồ đáng bỏ túi nhất.
 
 ## Những cách dân gian cần cân nhắc kỹ
 
@@ -51,7 +51,7 @@ Cần phân biệt hai tình huống. Kính mờ từ bên trong do hơi thở c
 
 ## Kính mờ trong mùa mưa: thêm một lớp phức tạp
 
-Mùa mưa đem đến một biến thể khó hơn của tình trạng mờ kính: kính vừa bị hơi thở làm mờ từ trong, vừa bị gió nước mưa phủ từ ngoài. Khi trời mưa to, nhiều người buộc phải đóng kính kín để nước không tạt vào mặt, và ngay lập tức hơi thở bắt đầu ngưng tụ. Lúc này, chiến lược tối ưu là đi thật chậm và thở bằng mũi nhẹ nhàng, tránh hắt hơi hoặc thở mạnh bằng miệng lên phía trên. Nếu kính mờ dày giữa chặng mưa, đừng lau kính bằng tay ướt khi đang ngồi trên xe; hãy tiến vào mái hiên gần nhất, dừng, lau cả hai mặt kính rồi mới tiếp tục.
+Mùa mưa đem đến một [biến thể khó hơn của tình trạng mờ kính](/ky-nang/2026/10/15/kinh-mu-bao-hiem-mo-hoi-khi-troi-mua-lanh-giu-tam-nhin-ma-van-lai-an-toan/): kính vừa bị hơi thở làm mờ từ trong, vừa bị gió nước mưa phủ từ ngoài. Khi trời mưa to, nhiều người buộc phải đóng kính kín để nước không tạt vào mặt, và ngay lập tức hơi thở bắt đầu ngưng tụ. Lúc này, chiến lược tối ưu là đi thật chậm và thở bằng mũi nhẹ nhàng, tránh hắt hơi hoặc thở mạnh bằng miệng lên phía trên. Nếu kính mờ dày giữa chặng mưa, đừng lau kính bằng tay ướt khi đang ngồi trên xe; hãy tiến vào mái hiên gần nhất, dừng, lau cả hai mặt kính rồi mới tiếp tục.
 
 Một chi tiết nhỏ mà nhiều người bỏ qua: găng tay ướt lau kính sẽ làm kính loang vệt bẩn khô thành mảng mờ cứng đầu, khó lau sạch hơn cả lớp sương. Vì vậy trong mùa mưa, khăn lau kính nên được cất trong túi ni lông kín hoặc ngăn khô của balo, đảm bảo lúc cần là còn khô. Nếu bạn thường xuyên đi xe trong mưa lâu giờ, hãy dành một phút trước khi ra đường để mở kính lên xuống vài lần, kiểm tra cơ chế đóng mở có bị kẹt vì nước hay không, vì một cái kính kẹt dở dang giữa trời mưa là tình huống khó xử nhất trong mọi tình huống kính mờ.
 

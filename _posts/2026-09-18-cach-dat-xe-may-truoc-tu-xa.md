@@ -39,11 +39,11 @@ Khi nhận phản hồi, hãy xác nhận lại bằng một tin nhắn tóm t�
 
 Gọi điện phù hợp khi bạn cần trao đổi nhanh, nhiều câu hỏi hoặc không quen dùng Zalo. Chuẩn bị trước khi gọi: viết sẵn loại xe, ngày giờ nhận, thời gian thuê và những câu hỏi về giá, cọc. Khi gọi trong giờ làm việc 09:00 đến 21:00, bạn thường được giải đáp ngay tình trạng xe sẵn có.
 
-Sau cuộc gọi, nên gửi thêm một tin nhắn Zalo tóm tắt nội dung đã thống nhất. Cuộc thoại không để lại bản ghi như tin nhắn, nên một tin nhắn xác nhận giúp cả hai bên cùng nhớ chính xác những gì đã thỏa thuận.
+Sau cuộc gọi, nên gửi thêm một [tin nhắn Zalo tóm tắt nội dung](/thue-xe/2026/10/15/chot-coc-thue-xe-qua-dien-thoai-nhan-tom-tat-thoa-thuan-ngay-sau-cuoc-goi-de-hai/) đã thống nhất. Cuộc thoại không để lại bản ghi như tin nhắn, nên một tin nhắn xác nhận giúp cả hai bên cùng nhớ chính xác những gì đã thỏa thuận.
 
 ## Những điều nên hỏi rõ trước khi chốt
 
-Danh sách kiểm tra ngắn trước khi đồng ý đặt: giá thuê theo đúng thời gian mình chọn, mức đặt cọc và hình thức hoàn cọc, giấy tờ bắt buộc mang theo, chính sách về xăng khi nhận và khi trả, quy định về giờ trả xe trễ, và nếu cần giao xe đến địa chỉ thì khu vực nào được nhận, thời gian nhận trong giờ mở cửa cùng chi phí phát sinh nếu có. Những câu hỏi này đều được giải đáp trước khi bạn đưa ra bất kỳ khoản tiền nào.
+Danh sách kiểm tra ngắn trước khi đồng ý đặt: giá thuê theo đúng thời gian mình chọn, [mức đặt cọc và hình thức hoàn cọc](/thue-xe/dat-coc/), giấy tờ bắt buộc mang theo, chính sách về xăng khi nhận và khi trả, quy định về giờ trả xe trễ, và nếu cần giao xe đến địa chỉ thì khu vực nào được nhận, thời gian nhận trong giờ mở cửa cùng chi phí phát sinh nếu có. Những câu hỏi này đều được giải đáp trước khi bạn đưa ra bất kỳ khoản tiền nào.
 
 Đặc biệt lưu ý hai điểm về giờ. Thứ nhất, cửa hàng hoạt động từ 09:00 đến 21:00 hằng ngày, nên hãy xác nhận trước giờ nhận và trả xe trong khung này; nếu chuyến bay hạ cánh trước 09:00, hãy tính phương án di chuyển trước khi đến cửa hàng. Thứ hai, nếu có nguy cơ trả xe muộn, hãy báo sớm để thống nhất thời gian gia hạn và khoản phát sinh (nếu có) theo hợp đồng hoặc thỏa thuận, thay vì mặc định một mức phí theo giờ hay theo ngày.
 

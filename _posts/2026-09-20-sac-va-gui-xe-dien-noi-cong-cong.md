@@ -15,7 +15,7 @@ Thuê xe máy điện đi lại hằng ngày ở Hà Nội có một nét riêng
 
 ## Sạc ở nhà trọ: hỏi trước, nói rõ, trả gọn
 
-Việc đầu tiên khi định sạc xe điện thuê ở nhà trọ là hỏi chủ nhà hoặc quản lý trước khi cắm sạc lần đầu. Nói rõ loại xe, thời gian sạc dự kiến và tần suất, ví dụ mỗi hai đến ba ngày một lần. Việc hỏi trước tránh được tình huống khó xử sau này khi tiền điện tăng hoặc chủ nhà lo ngại an toàn cháy nổ mà không biết trình tự sạc của bạn ra sao.
+Việc đầu tiên khi định [sạc xe điện thuê ở nhà trọ](/xe-may/2026/10/15/sac-xe-may-dien-thue-o-chung-cu-hoac-nha-tro-chon-cho-cam-gio-sac-va-dau-hieu-pi/) là hỏi chủ nhà hoặc quản lý trước khi cắm sạc lần đầu. Nói rõ loại xe, thời gian sạc dự kiến và tần suất, ví dụ mỗi hai đến ba ngày một lần. Việc hỏi trước tránh được tình huống khó xử sau này khi tiền điện tăng hoặc chủ nhà lo ngại an toàn cháy nổ mà không biết trình tự sạc của bạn ra sao.
 
 Khi sạc, chọn vị trí không chắn lối đi, dây sạc chạy sát tường hoặc được bọc gọn, không vắt qua hành lang chung. Sạc trong khung giờ tối và rút sáng sớm là cách gọn nhất với pin tháo rời mang lên phòng. Nếu sạc qua đêm, đặt pin hoặc bộ sạc trên bề mặt không cháy như gạch, sàn gạch, tránh đặt trên giường, thảm hoặc cạnh vật dễ bắt lửa. Đây là quy tắc an toàn cơ bản với mọi loại pin, thuê xe hay xe riêng thì như nhau.
 
@@ -39,7 +39,7 @@ Với các mẫu xe có pin tháo rời, nhiều người chọn tháo pin mang 
 
 ## Mưa, nắng và việc để xe điện ngoài trời
 
-Xe máy điện được thiết kế để đi trong mưa, nhưng gửi xe ngoài trời cả ngày dưới nắng gắt hoặc mưa dầm là chuyện khác với việc đi qua một cơn mưa. Nếu bãi gửi gần nơi ở của bạn chỉ có mái che một phần, hãy chọn vị trí trong cùng, khuất hướng nắng chiều, và che thêm bạt nếu bãi cho phép. Với các mẫu xe có cổng sạc mở phía ngoài, kiểm tra nắp cổng đã đóng kín trước khi gửi xe ngoài trời, vì nước đọng ở cổng sạc là nguyên nhân gây tiếp xúc kém sau này.
+Xe máy điện được thiết kế để đi trong mưa, nhưng gửi xe ngoài trời cả ngày dưới nắng gắt hoặc mưa dầm là chuyện khác với việc đi qua một cơn mưa. Nếu bãi gửi gần nơi ở của bạn chỉ có mái che một phần, hãy chọn vị trí trong cùng, khuất hướng nắng chiều, và che thêm bạt nếu bãi cho phép. Với các mẫu xe có cổng sạc mở phía ngoài, [kiểm tra nắp cổng đã đóng kín](/xe-may/2026/10/15/xe-may-dien-thue-do-ngoai-troi-mua-ca-dem-che-cong-sac-man-hinh-va-kiem-tra-gi-t/) trước khi gửi xe ngoài trời, vì nước đọng ở cổng sạc là nguyên nhân gây tiếp xúc kém sau này.
 
 Nắng nóng kéo dài cũng không tốt cho pin: cốp xe và yên nung lên trong giờ trưa, và pin đặt trong cốp nhận nhiệt trực tiếp. Nếu gửi xe cả ngày dưới trời nắng, khi lấy xe, để xe nguội vài phút ở chỗ râm trước khi sạc, vì sạc pin khi còn nóng làm pin suy giảm nhanh hơn. Đây là thói quen nhỏ nhưng giữ pin khỏe suốt kỳ thuê dài, và cũng là điều bạn dễ làm được chỉ bằng cách sạc vào buổi tối thay vì ngay lúc chiều nắng.
 

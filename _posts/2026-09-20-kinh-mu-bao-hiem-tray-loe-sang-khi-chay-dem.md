@@ -19,7 +19,7 @@ Kính mũ bằng vật liệu polycarbonate, bề mặt nhẵn trong suốt. Qua
 
 ## Xử lý khi đang chạy đêm
 
-Nếu phát hiện kính loe sáng giữa buổi tối đang đi, vài biện pháp giảm ngay. Nhìn lệch tâm mắt khỏi nguồn sáng, quan sát đường phía phải điểm sáng thay vì nhìn thẳng vào đèn, vì phần kính gần mép thường xước ít hơn vùng giữa hay bị nhìn xuyên qua. Nới rộng khoảng cách với xe ngược chiều, đứng lệch làn thêm một chút. Giảm tốc trong đoạn nhiều xe ngược chiều, vì mỗi giây chói là một giây mù. Nếu kính mũ của loại bật được, hé kính một khe nhỏ để nhìn qua khe, nhớ chỉ áp dụng khi tốc độ thấp và không mưa. Biện pháp cuối cho quãng còn dài: dừng, tháo kính hoàn toàn nếu thiết kế cho phép, và đi chậm phần còn lại với mũ trống, gió lạnh vào mắt khó chịu hơn nhưng nhìn rõ hơn hẳn kính loe.
+Nếu phát hiện kính loe sáng giữa buổi tối đang đi, vài biện pháp giảm ngay. [Nhìn lệch tâm mắt khỏi nguồn sáng](/ky-nang/2026/10/11/den-pha-xe-nguoc-chieu-choi-mat-tren-duong-toi-nhin-dau-va-giu-lan-the-nao/), quan sát đường phía phải điểm sáng thay vì nhìn thẳng vào đèn, vì phần kính gần mép thường xước ít hơn vùng giữa hay bị nhìn xuyên qua. Nới rộng khoảng cách với xe ngược chiều, đứng lệch làn thêm một chút. Giảm tốc trong đoạn nhiều xe ngược chiều, vì mỗi giây chói là một giây mù. Nếu kính mũ của loại bật được, hé kính một khe nhỏ để nhìn qua khe, nhớ chỉ áp dụng khi tốc độ thấp và không mưa. Biện pháp cuối cho quãng còn dài: dừng, tháo kính hoàn toàn nếu thiết kế cho phép, và đi chậm phần còn lại với mũ trống, gió lạnh vào mắt khó chịu hơn nhưng nhìn rõ hơn hẳn kính loe.
 
 ## Vì sao kính mũ mau trầy
 
@@ -47,11 +47,11 @@ Chạy đêm, mọi thứ đều giảm: tầm nhìn, độ bám mắt, phản x
 
 ## Mưa đêm: kính trầy cộng thêm hơi nước
 
-Chạy đêm gặp mưa là bài kiểm tra tệ nhất cho kính mũ trầy: nước mưa trên kính làm tán xạ thêm ánh đèn, hơi thở phía trong làm kính mờ hai lớp, và vết xước ở giữa biến mỗi đèn xe thành một vệt sáng loang dài. Trong điều kiện này, nếu mũ có kính trong lồng bên trong, hạ kính trong che hơi thở còn kính ngoài gánh nước mưa, cách chia việc này giúp giảm hẳn độ mù. Tốc độ hạ xuống thấp hơn nữa, và nếu mưa to kèm kính xước nặng, đó là lúc dừng hẳn dưới mái hiên chờ, không phải kiên trì. Nhiều người có thói quen xấu là tháo kính lên khi mưa cho đỡ mù, cách này chỉ dùng được khi mưa phùn nhẹ và tốc độ chậm, mưa to mà tháo kính thì nước đánh trực tiếp vào mắt, tệ hơn mọi lớp kính mờ.
+Chạy đêm gặp mưa là bài kiểm tra tệ nhất cho kính mũ trầy: nước mưa trên kính làm tán xạ thêm ánh đèn, [hơi thở phía trong làm kính mờ](/ky-nang/2026/10/15/kinh-mu-bao-hiem-mo-hoi-khi-troi-mua-lanh-giu-tam-nhin-ma-van-lai-an-toan/) hai lớp, và vết xước ở giữa biến mỗi đèn xe thành một vệt sáng loang dài. Trong điều kiện này, nếu mũ có kính trong lồng bên trong, hạ kính trong che hơi thở còn kính ngoài gánh nước mưa, cách chia việc này giúp giảm hẳn độ mù. Tốc độ hạ xuống thấp hơn nữa, và nếu mưa to kèm kính xước nặng, đó là lúc dừng hẳn dưới mái hiên chờ, không phải kiên trì. Nhiều người có thói quen xấu là tháo kính lên khi mưa cho đỡ mù, cách này chỉ dùng được khi mưa phùn nhẹ và tốc độ chậm, mưa to mà tháo kính thì nước đánh trực tiếp vào mắt, tệ hơn mọi lớp kính mờ.
 
 ## Mũ thuê và phần kính
 
-Người thuê xe thường dùng mũ của cửa hàng cho kèm, và chất lượng kính mũ đó không giống nhau giữa các xe. Khi nhận xe, thử kính mũ dưới đèn: nhìn thẳng vào một bóng đèn, nếu thấy quầng sáng loe rõ thì nhờ đổi mũ khác, việc này mất ba mươi giây và tiết kiệm cả buổi tối chạy đêm. Kính mũ cửa hàng dùng qua nhiều khách có xu hướng xước nhanh hơn mũ riêng, vì mỗi người lau một kiểu. Ai hay đi đêm và đi thuê thường xuyên nên cân nhắc mang theo mũ riêng của mình, vừa sạch vừa quen độ ôm đầu, mũ của mình là một trong vài món đồ cá nhân không nên vay mượn.
+Người thuê xe thường dùng mũ của cửa hàng cho kèm, và chất lượng kính mũ đó không giống nhau giữa các xe. [Khi nhận xe, thử kính mũ dưới đèn](/thue-xe/2026/10/03/mu-bao-hiem-khi-nhan-xe-thue-kiem-tra-gi/): nhìn thẳng vào một bóng đèn, nếu thấy quầng sáng loe rõ thì nhờ đổi mũ khác, việc này mất ba mươi giây và tiết kiệm cả buổi tối chạy đêm. Kính mũ cửa hàng dùng qua nhiều khách có xu hướng xước nhanh hơn mũ riêng, vì mỗi người lau một kiểu. Ai hay đi đêm và đi thuê thường xuyên nên cân nhắc mang theo mũ riêng của mình, vừa sạch vừa quen độ ôm đầu, mũ của mình là một trong vài món đồ cá nhân không nên vay mượn.
 
 ## Tóm lại về lớp kính loe sáng
 

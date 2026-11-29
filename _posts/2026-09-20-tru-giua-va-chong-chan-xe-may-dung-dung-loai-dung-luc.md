@@ -29,11 +29,11 @@ Với ai lần đầu dựng trụ giữa một chiếc xe tay ga nặng, hãy t
 
 Chống chân bên phù hợp khi bạn dừng trong vài phút trên nền bê tông hoặc nhựa phẳng, khi cần lên xuống xe nhanh, hoặc khi bãi gửi quá kín không đủ không gian kéo xe lên trụ giữa mà không chạm xe hai bên. Nhiều bãi gửi nội thành còn yêu cầu khách để xe nghiêng theo hàng bằng chống chân để tiết kiệm chỗ, và nếp ấy là hợp lý trong ngữ cảnh ấy. Khi để xe nghiêng trong bãi, nhớ ghì cứng tay lái và để xe theo đúng hướng hàng, mũi xe thẳng hàng với các xe khác, tránh phần sau nhô ra lối đi.
 
-Điều cần tránh là dựng chống chân trên nền mềm hoặc dốc. Nền mềm làm chân chống lún; nền dốc làm xe nghiêng quá mức trọng tâm, chỉ cần một cú gió hoặc người va nhẹ là đổ. Ở hai tình huống này, hãy đổi sang trụ giữa, hoặc nếu không thể, xoay mũi xe vuông góc với hướng dốc và chèn một vật cứng dưới chống chân.
+Điều cần tránh là dựng chống chân trên nền mềm hoặc dốc. [Nền mềm làm chân chống lún](/ky-nang/2026/10/11/chan-chong-bi-lun-tren-nhua-nong-dat-am-va-gach-lat-de-xe-khoi-do/); nền dốc làm xe nghiêng quá mức trọng tâm, chỉ cần một cú gió hoặc người va nhẹ là đổ. Ở hai tình huống này, hãy đổi sang trụ giữa, hoặc nếu không thể, xoay mũi xe vuông góc với hướng dốc và chèn một vật cứng dưới chống chân.
 
 ## Gửi xe trên dốc: thêm một lớp cẩn trọng
 
-Dốc là kẻ thù của xe đỗ. Trên dốc, trụ giữa vẫn an toàn hơn hẳn vì xe đứng cân bằng, nhưng hãy xoay mũi xe hơi chếch theo chiều ngang dốc để giảm áp lực lên một đầu trụ. Với chống chân trên dốc, nguyên tắc là phần nghiêng của xe phải hướng về phía dốc đi lên: tức nếu dốc nâng về bên trái, dựng chống chân sao cho xe nghiêng về trái, trọng lượng đè lên chân chống thay vì treo trên nó. Dựng ngược lại là để xe tự trượt dần theo trọng lực, và nhiều buổi sáng người ta tìm thấy xe mình đã nằm cạnh vị trí để hôm qua.
+Dốc là kẻ thù của xe đỗ. Trên dốc, trụ giữa vẫn an toàn hơn hẳn vì xe đứng cân bằng, nhưng hãy xoay mũi xe hơi chếch theo chiều ngang dốc để giảm áp lực lên một đầu trụ. Với [chống chân trên dốc](/ky-nang/2026/10/05/chong-xe-may-tren-doc-dung-cach-khong-bi-tuot-chan-chong/), nguyên tắc là phần nghiêng của xe phải hướng về phía dốc đi lên: tức nếu dốc nâng về bên trái, dựng chống chân sao cho xe nghiêng về trái, trọng lượng đè lên chân chống thay vì treo trên nó. Dựng ngược lại là để xe tự trượt dần theo trọng lực, và nhiều buổi sáng người ta tìm thấy xe mình đã nằm cạnh vị trí để hôm qua.
 
 Một thói quen đáng có với khách thuê dài hạn: quan sát mặt đất trước khi rời xe mười giây. Vết dầu loang, cát tích nước, gạch dựng nghiêng chờ người dẫm, tất cả là tín hiệu nên đổi chỗ hoặc dựng trụ giữa. Mười giây ấy rẻ hơn một cú ngã xe giữa đêm.
 

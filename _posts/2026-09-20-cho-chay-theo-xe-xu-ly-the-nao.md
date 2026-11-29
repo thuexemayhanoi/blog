@@ -31,7 +31,7 @@ Các khu ngõ dân cư, đường liên thôn, khu công trình và ven chợ l�
 
 ## Chó nhà có chủ và chó lạ
 
-Phân biệt hai loại giúp chọn cách xử lý. Chó nhà có chủ đang theo xe thường dừng ở ranh giới lãnh thổ quen thuộc của nó, đi qua đoạn đó là thoát. Chó thả rông không rõ nguồn gốc, đặc biệt các con lạ mặt, gầy và đi lang thang, có thể mang bệnh, nên tuyệt đối tránh để nó cào trầy người khi va nhẹ, và nếu bị cắn hoặc trầy xước do chó, rửa ngay vết thương bằng xà phòng và nước sạch nhiều lần rồi đi tiêm phòng dại, bệnh dại là căn bệnh gần như chắc chắn tử vong khi phát bệnh nhưng hoàn toàn phòng được khi xử lý đúng và sớm. Đây là lý do việc giữ khoảng cách với mọi con chó lạ trên đường không phải sự sợ hãi, nó là y tế dự phòng.
+Phân biệt hai loại giúp chọn cách xử lý. Chó nhà có chủ đang theo xe thường dừng ở ranh giới lãnh thổ quen thuộc của nó, đi qua đoạn đó là thoát. Chó thả rông không rõ nguồn gốc, đặc biệt các con lạ mặt, gầy và đi lang thang, có thể mang bệnh, nên tuyệt đối tránh để nó cào trầy người khi va nhẹ, và nếu bị cắn hoặc trầy xước do chó, rửa ngay vết thương bằng xà phòng và nước sạch nhiều lần rồi [đi tiêm phòng dại](/ky-nang/2026/11/01/bi-cho-can-khi-di-xe-may-qua-duong-lang-ven-ha-noi-rua-vet-thuong-ngay-di-tiem-p/), bệnh dại là căn bệnh gần như chắc chắn tử vong khi phát bệnh nhưng hoàn toàn phòng được khi xử lý đúng và sớm. Đây là lý do việc giữ khoảng cách với mọi con chó lạ trên đường không phải sự sợ hãi, nó là y tế dự phòng.
 
 ## Chó nằm giữa đường và đường đêm
 
@@ -39,7 +39,7 @@ Chó hay nằm giữa mặt đường, nhất là đoạn đường lát nóng v
 
 ## Trẻ nhỏ và người ngồi sau khi gặp chó
 
-Với chó đuổi theo, người ngồi sau, đặc biệt trẻ nhỏ, hay phản ứng bằng cách co giật hoặc hét lên, và các cử chỉ đó làm cả xe mất ổn định. Dặn trước người ngồi sau của bạn về quy tắc gặp chó: không hét, không nhúc nhích, bám chắc và nhắm mắt nếu sợ, mọi việc còn lại là của người lái. Nếu trẻ nhỏ đi sau hay hoảng sợ với chó, cân nhắc đổi tạm tuyến đi trong giai đoạn đó, hoặc dừng cho đàn chó đi qua trước khi tiếp tục, một phút chờ luôn đáng giá so với một cú giật mình của trẻ trên xe đang chạy.
+Với chó đuổi theo, người ngồi sau, đặc biệt trẻ nhỏ, hay phản ứng bằng cách co giật hoặc hét lên, và các cử chỉ đó làm cả xe mất ổn định. [Dặn trước người ngồi sau](/ky-nang/2026/10/11/cho-nguoi-ngoi-sau-lan-dau-thong-nhat-tin-hieu-truoc-khi-len-xe/) của bạn về quy tắc gặp chó: không hét, không nhúc nhích, bám chắc và nhắm mắt nếu sợ, mọi việc còn lại là của người lái. Nếu trẻ nhỏ đi sau hay hoảng sợ với chó, cân nhắc đổi tạm tuyến đi trong giai đoạn đó, hoặc dừng cho đàn chó đi qua trước khi tiếp tục, một phút chờ luôn đáng giá so với một cú giật mình của trẻ trên xe đang chạy.
 
 ## Báo với chủ nhà và chính quyền khu dân cư
 

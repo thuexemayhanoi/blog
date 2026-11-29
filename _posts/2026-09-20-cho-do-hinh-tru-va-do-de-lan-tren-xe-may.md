@@ -23,7 +23,7 @@ Cách đơn giản nhất để chở vật tròn là đặt nó nằm ngang và
 
 ## Dây buộc và các nút chặn
 
-Loại dây quyết định thành bại của việc chở đồ tròn. Dây thun trơn trượt là lựa chọn tệ nhất cho vật tròn, vì mặt tiếp xúc giữa dây và vật cong chỉ là một điểm nhỏ, dây dễ trượt dọc thân vật. Dây buộc hàng có khóa căng là lựa chọn tốt, cùng với lưới chùm hàng cho các vật nhiều chiếc. Kỹ thuật buộc vật tròn luôn là chéo chữ X qua thân vật và cố định vào hai điểm khác phía trên và dưới, biến lực căng thành lực ép vật vào mặt phẳng đỡ. Luôn kiểm tra lại độ căng sau hai trăm mét đầu tiên đi thử, vì vật tròn có xu hướng tự chỉnh vị trí trong lần rung đầu tiên và sau đó dây liền tỏa ra. Mang theo vài sợi dây dự phòng, vì một sợi bị tuột rơi giữa đường là chuyện thường.
+Loại dây quyết định thành bại của việc chở đồ tròn. Dây thun trơn trượt là lựa chọn tệ nhất cho vật tròn, vì mặt tiếp xúc giữa dây và vật cong chỉ là một điểm nhỏ, dây dễ trượt dọc thân vật. [Dây buộc hàng có khóa căng](/ky-nang/2026/10/15/chon-day-buoc-do-cho-xe-may-day-chun-moc-luoi-rang-day-du-hay-day-dai-khoa-cam-c/) là lựa chọn tốt, cùng với lưới chùm hàng cho các vật nhiều chiếc. Kỹ thuật buộc vật tròn luôn là chéo chữ X qua thân vật và cố định vào hai điểm khác phía trên và dưới, biến lực căng thành lực ép vật vào mặt phẳng đỡ. Luôn kiểm tra lại độ căng sau hai trăm mét đầu tiên đi thử, vì vật tròn có xu hướng tự chỉnh vị trí trong lần rung đầu tiên và sau đó dây liền tỏa ra. Mang theo vài sợi dây dự phòng, vì một sợi bị tuột rơi giữa đường là chuyện thường.
 
 ## Bình nước, phuy nhựa và các vật chứa chất lỏng
 

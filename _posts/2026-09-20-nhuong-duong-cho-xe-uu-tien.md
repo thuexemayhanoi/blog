@@ -23,7 +23,7 @@ Nhiều người hiểu nhường đường là phanh lại, và đó chính là
 
 ## Giao lộ là nơi dễ sai nhất
 
-Tại nút giao, phản xạ sai phổ biến là tăng tốc băng qua để khỏi dính vào tình huống, và đây là lựa chọn nguy hiểm nhất. Khi đang ở gần vạch dừng và có tín hiệu ưu tiên, hãy dừng lại sát vạch thay vì cố qua, kể cả đèn đang xanh. Trường hợp đã vào giữa giao lộ, đi thẳng và thoát ra phía trước rồi mới né lề, không quay đầu và không phanh gấp giữa ngã tư. Đặc biệt lưu ý hướng của xe ưu tiên: xe cứu thương có thể đi ngược chiều trên đường một chiều, xe công an ứng sự cố có thể đi ngược làn, nên đừng mặc định mọi xe đều theo quy tắc thông thường. Khi đèn đỏ mà nghe tín hiệu gần, dừng hẳn và chờ, vì vượt đèn đỏ để nhường là tự đưa mình vào điểm giao cắt với chính xe đang cần đường.
+Tại nút giao, phản xạ sai phổ biến là tăng tốc băng qua để khỏi dính vào tình huống, và đây là lựa chọn nguy hiểm nhất. Khi đang ở gần vạch dừng và có tín hiệu ưu tiên, hãy dừng lại sát vạch thay vì cố qua, kể cả đèn đang xanh. Trường hợp đã vào giữa giao lộ, đi thẳng và thoát ra phía trước rồi mới né lề, không quay đầu và không phanh gấp giữa ngã tư. Đặc biệt lưu ý hướng của xe ưu tiên: xe cứu thương có thể đi ngược chiều trên đường một chiều, xe công an ứng sự cố có thể đi ngược làn, nên đừng mặc định mọi xe đều theo quy tắc thông thường. Khi đèn đỏ mà nghe tín hiệu gần, dừng hẳn và chờ, vì [vượt đèn đỏ để nhường](/an-toan-phap-ly/2026/10/16/lo-vuot-vach-dung-khi-nhuong-xe-cuu-thuong-cuu-hoa-tinh-the-cap-thiet-va-giai-tr/) là tự đưa mình vào điểm giao cắt với chính xe đang cần đường.
 
 ## Đường sắt qua Long Biên, Giáp Bát, Văn Điển
 
@@ -31,11 +31,11 @@ Hà Nội có nhiều điểm giao cắt đường bộ với đường sắt kh
 
 ## Nhường cho xe cứu thương trong kẹt xe
 
-Trong tắc đường, xe cứu thương phụ thuộc hoàn toàn vào việc từng chiếc xe máy nhích vào khe hở nào đó. Nếu đang kẹt đặc giữa các ô tô, hãy nghiêng xe vào khoảng trống bên phải, gập gương nếu cần, và tránh việc với nhau cùng lúc: nhiều khi hai xe cùng nhường sang một bên lại khiến cả hai kẹt cứng. Khi xe ưu tiên đã đi qua, không lao ra ngay để chiếm lại chỗ, vì thường có xe ưu tiên thứ hai đi theo sau, đặc biệt với các đoàn xe hộ tống. Thói quen nhỏ mà hiệu quả: khi nghe tín hiệu trong tắc xe, nhích xe về sát lề từ từ trong suốt quá trình nhích từng mét của dòng xe, thay vì chờ đến sát mới vội vàng dồn hàng.
+Trong tắc đường, xe cứu thương phụ thuộc hoàn toàn vào việc từng chiếc xe máy nhích vào khe hở nào đó. Nếu đang kẹt đặc giữa các ô tô, hãy nghiêng xe vào khoảng trống bên phải, gập gương nếu cần, và tránh việc với nhau cùng lúc: nhiều khi hai xe cùng nhường sang một bên lại khiến cả hai kẹt cứng. Khi xe ưu tiên đã đi qua, không lao ra ngay để chiếm lại chỗ, vì thường có xe ưu tiên thứ hai đi theo sau, đặc biệt với [các đoàn xe hộ tống](/an-toan-phap-ly/2026/10/10/nhuong-duong-cho-doan-xe-uu-tien-khi-di-xe-may/). Thói quen nhỏ mà hiệu quả: khi nghe tín hiệu trong tắc xe, nhích xe về sát lề từ từ trong suốt quá trình nhích từng mét của dòng xe, thay vì chờ đến sát mới vội vàng dồn hàng.
 
 ## Tai nghe và kính chắn tối màu
 
-Đeo tai nghe khi lái xe khiến bạn mất kênh cảnh báo quan trọng nhất với xe ưu tiên, và kính râm quá tối vào buổi chiều muộn khiến đèn nhấp nháy xanh đỏ trở nên khó nhận ra ở khoảng cách xa. Không cần trang bị gì đặc biệt, chỉ cần giữ một bên tai thoáng nếu buộc phải nghe hướng dẫn dẫn đường, và chọn kính có độ phù hợp với thời điểm trong ngày. Người mới thuê xe đi Hà Nội vài ngày thường hay đeo tai nghe để nghe bản đồ chỉ đường, và đó là lý do bài viết này nhắc riêng: trong môi trường nhiều xe ưu tiên như Hà Nội, nghe được môi trường xung quanh quan trọng hơn nghe được lượt rẽ tiếp theo.
+Đeo tai nghe khi lái xe khiến bạn mất kênh cảnh báo quan trọng nhất với xe ưu tiên, và kính râm quá tối vào buổi chiều muộn khiến [đèn nhấp nháy xanh đỏ](/an-toan-phap-ly/2026/10/30/mau-den-nhap-nhay-cua-xe-uu-tien-tu-ngay-0172026-do-xanh-do-hay-xanh-bao-xe-nao/) trở nên khó nhận ra ở khoảng cách xa. Không cần trang bị gì đặc biệt, chỉ cần giữ một bên tai thoáng nếu buộc phải nghe hướng dẫn dẫn đường, và chọn kính có độ phù hợp với thời điểm trong ngày. Người mới thuê xe đi Hà Nội vài ngày thường hay đeo tai nghe để nghe bản đồ chỉ đường, và đó là lý do bài viết này nhắc riêng: trong môi trường nhiều xe ưu tiên như Hà Nội, nghe được môi trường xung quanh quan trọng hơn nghe được lượt rẽ tiếp theo.
 
 ## Khi bạn đang kéo xe khác hoặc chở đồ cồng kềnh
 

@@ -35,11 +35,11 @@ Xe cũng chịu ảnh hưởng của nắng gắt. Lốp non hơi do trời nón
 
 ## Các cung đường và thời điểm nắng phản chiếu
 
-Nắng xiên buổi chiều cuối ngày gây chói mạnh khi bạn đi hướng tây, và đây là loại chói nguy hiểm hơn nắng giữa trưa vì nó xuất hiện đúng lúc dòng xe giờ tan tầm đông đúc. Nếu tuyến đi làm của bạn hướng về phía tây, cân nhắc đổi giờ ra về sớm hoặc muộn hơn hai mươi phút để tránh khung nắng chói nhất. Các đoạn đường cua hướng nắng cũng cần giảm tốc trước khi vào cua, vì bạn sẽ mất tầm nhìn phía mặt trời trong vài giây. Kính tối giúp được một phần, nhưng không thay thế việc giảm tốc và tăng khoảng cách với xe phía trước trong các đoạn bị chói.
+Nắng xiên buổi chiều cuối ngày gây [chói mạnh khi bạn đi hướng tây](/ky-nang/2026/10/11/nang-chieu-choi-mat-huong-tay-giu-tam-nhin-khi-lai/), và đây là loại chói nguy hiểm hơn nắng giữa trưa vì nó xuất hiện đúng lúc dòng xe giờ tan tầm đông đúc. Nếu tuyến đi làm của bạn hướng về phía tây, cân nhắc đổi giờ ra về sớm hoặc muộn hơn hai mươi phút để tránh khung nắng chói nhất. Các đoạn đường cua hướng nắng cũng cần giảm tốc trước khi vào cua, vì bạn sẽ mất tầm nhìn phía mặt trời trong vài giây. Kính tối giúp được một phần, nhưng không thay thế việc giảm tốc và tăng khoảng cách với xe phía trước trong các đoạn bị chói.
 
 ## Đi lại bằng xe thuê trong đợt nóng
 
-Với người thuê xe theo ngày trong mùa hè, đợt nóng cũng là lúc nên trao đổi rõ hơn với nơi cho thuê về tình trạng xe trước khi nhận. Hỏi xem lốp còn đủ hơi không, nước làm mát đầy chưa nếu là xe có bình chứa, và phanh còn chắc không, vì cả ba điểm này đều bị nhiệt độ cao làm giảm hiệu năng. Khi nhận xe giữa trưa, kiểm tra ở bóng râm để vừa đỡ nóng vừa soi xe rõ hơn. Nếu trong kỳ thuê có đợt nóng đỉnh điểm và bạn định giảm tần suất đi, trao đổi trước về việc đổi giờ nhận trả xe, vì nhiều nơi linh hoạt khi được thông báo sớm thay vì bất ngờ.
+Với người [thuê xe theo ngày](/thue-xe/thue-ngay/) trong mùa hè, đợt nóng cũng là lúc nên trao đổi rõ hơn với nơi cho thuê về tình trạng xe trước khi nhận. Hỏi xem lốp còn đủ hơi không, nước làm mát đầy chưa nếu là xe có bình chứa, và phanh còn chắc không, vì cả ba điểm này đều bị nhiệt độ cao làm giảm hiệu năng. Khi nhận xe giữa trưa, kiểm tra ở bóng râm để vừa đỡ nóng vừa soi xe rõ hơn. Nếu trong kỳ thuê có đợt nóng đỉnh điểm và bạn định giảm tần suất đi, trao đổi trước về việc đổi giờ nhận trả xe, vì nhiều nơi linh hoạt khi được thông báo sớm thay vì bất ngờ.
 
 ## Chăm sóc da và mắt sau những ngày đi nắng
 

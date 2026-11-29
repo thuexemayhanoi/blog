@@ -25,7 +25,7 @@ Cách đo chuẩn không cần công cụ: ngày đầu tháng, chụp đồng h
 
 ## Ước mức tiêu hao hợp lý để đối chiếu
 
-Để biết con số mình đo ra có hợp lý không, đối chiếu với vài mốc tham khảo: xe tay ga phổ thông thường hao hơn xe số cùng phân khối, xe 50 đến 110 phân khối thường tiết kiệm hơn các xe lớn, và xe chở nặng hoặc chở hai người hao hơn đi một. Nếu con số bạn đo đột ngột tăng mà quãng đường và kiểu đi không đổi, đó là tín hiệu xe cần bảo dưỡng: lọc gió bẩn, lốp non hơi hoặc bộ chế hòa khí cần chỉnh. Cách tính chi phí vì thế còn là công cụ theo dõi sức khỏe xe không tốn kém.
+Để biết con số mình đo ra có hợp lý không, đối chiếu với vài mốc tham khảo: xe tay ga phổ thông thường hao hơn xe số cùng phân khối, xe 50 đến 110 phân khối thường tiết kiệm hơn các xe lớn, và xe chở nặng hoặc chở hai người hao hơn đi một. Nếu con số bạn đo đột ngột tăng mà quãng đường và kiểu đi không đổi, đó là tín hiệu xe cần bảo dưỡng: [lọc gió bẩn, lốp non hơi](/thue-xe/2026/10/15/tien-xang-thang-nay-tang-bat-thuong-tren-xe-thue-tu-kiem-lop-non-phanh-bo-loc-gi/) hoặc bộ chế hòa khí cần chỉnh. Cách tính chi phí vì thế còn là công cụ theo dõi sức khỏe xe không tốn kém.
 
 ## Biến chi phí xăng thành khoản ngân sách
 
@@ -33,7 +33,7 @@ Có con số tháng, bạn biến nó thành ngân sách: lấy trung bình ba t
 
 ## Cách giảm chi phí nhiên liệu không cần đổi xe
 
-Ba việc giảm xang hiệu quả nhất đều không tốn kém: thứ nhất, đi đều ga thay vì tăng giảm liên tục, vì mỗi cú vặn ga mạnh đều đổ thêm xăng vào một quãng ngắn; thứ hai, giữ lốp đủ hơi, lốp non tăng lực lăn một cách âm thầm; thứ ba, gộp chuyến, ba chuyến ngắn hao hơn một chuyến gộp cùng quãng đường vì mỗi lần khởi động máy lạnh đều tiêu tốn thêm. Thêm vào đó, giảm đồ đạc không cần thiết trong cốp và tránh để xe nổ máy chờ lâu cũng góp phần nhỏ.
+Ba việc giảm xang hiệu quả nhất đều không tốn kém: thứ nhất, [đi đều ga thay vì tăng giảm liên tục](/thue-xe/2026/10/11/chay-xe-ga-tiet-kiem-xang-khi-di-lam-hang-ngay-thoi-quen-nho-khac-biet-lon/), vì mỗi cú vặn ga mạnh đều đổ thêm xăng vào một quãng ngắn; thứ hai, giữ lốp đủ hơi, lốp non tăng lực lăn một cách âm thầm; thứ ba, gộp chuyến, ba chuyến ngắn hao hơn một chuyến gộp cùng quãng đường vì mỗi lần khởi động máy lạnh đều tiêu tốn thêm. Thêm vào đó, giảm đồ đạc không cần thiết trong cốp và tránh để xe nổ máy chờ lâu cũng góp phần nhỏ.
 
 ## Chi phí xăng của xe điện tính thế nào
 
@@ -41,7 +41,7 @@ Với xe máy điện, khoản nhiên liệu trở thành khoản điện sạc,
 
 ## So sánh với phương án thuê xe
 
-Khi cân nhắc thuê xe thay vì dùng xe cá nhân, chi phí xăng tháng là một cạnh của bài toán: hãy cộng thêm bảo dưỡng, phí gửi và khấu hao để có tổng chi sở hữu xe nhà, rồi so với phí thuê cùng khoản xang hoặc sạc phát sinh. Với người đi lại ít, quãng tháng ngắn, thuê theo tuần hoặc theo tháng thường cạnh tranh hơn vẻ ngoài, vì mọi chi phí bảo dưỡng đã nằm trong phí thuê. Với người đi nhiều, xe riêng cộng đủ các khoản vẫn thường thấp hơn. Bài toán này mỗi người một đáp án, và chỉ con số tự đo của bạn mới cho câu trả lời đúng cho bạn.
+Khi cân nhắc thuê xe thay vì dùng xe cá nhân, chi phí xăng tháng là một cạnh của bài toán: hãy cộng thêm bảo dưỡng, phí gửi và khấu hao để có tổng chi sở hữu xe nhà, rồi so với phí thuê cùng khoản xang hoặc sạc phát sinh. Với người đi lại ít, quãng tháng ngắn, [thuê theo tuần hoặc theo tháng](/thue-xe/thue-thang/) thường cạnh tranh hơn vẻ ngoài, vì mọi chi phí bảo dưỡng đã nằm trong phí thuê. Với người đi nhiều, xe riêng cộng đủ các khoản vẫn thường thấp hơn. Bài toán này mỗi người một đáp án, và chỉ con số tự đo của bạn mới cho câu trả lời đúng cho bạn.
 
 ## Ghi chép bằng công cụ nào
 

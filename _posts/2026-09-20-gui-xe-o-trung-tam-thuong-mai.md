@@ -24,7 +24,7 @@ Cách ghi nhớ vị trí xe hiệu quả nhất là dùng ba mốc theo thứ t
 
 ## Giờ đóng cửa của bãi và của trung tâm
 
-Bãi xe trung tâm đóng theo giờ đóng của tòa nhà, thường muộn hơn giờ đóng cửa các gian hàng một chút. Nếu bạn có ý định ở đến gần giờ đóng, nên xem bảng giờ ở lối vào và dặn lòng không đi quá sát, vì việc dọn dẹp cuối ngày ở các tầng bãi đôi khi chặn lối đi. Với người đi xe thuê, có một chi tiết khác cũng cần chú ý: một số bãi lớn có nhiều cổng ra vào khác nhau, và cổng bạn vào không nhất thiết là cổng thuận đường về. Xem qua bản đồ hướng dẫn ở cầu thang máy để chọn cổng ra sát hướng đi của mình, thay vì mò ra rồi phải vòng quanh cả tòa nhà.
+Bãi xe trung tâm đóng theo giờ đóng của tòa nhà, thường muộn hơn giờ đóng cửa các gian hàng một chút. Nếu bạn có ý định ở đến gần giờ đóng, nên [xem bảng giờ ở lối vào](/ky-nang/2026/10/15/hoi-gio-dong-cong-bai-gui-xe-truoc-khi-de-xe-ghi-vao-dien-thoai-luu-so-lien-he-v/) và dặn lòng không đi quá sát, vì việc dọn dẹp cuối ngày ở các tầng bãi đôi khi chặn lối đi. Với người đi xe thuê, có một chi tiết khác cũng cần chú ý: một số bãi lớn có nhiều cổng ra vào khác nhau, và cổng bạn vào không nhất thiết là cổng thuận đường về. Xem qua bản đồ hướng dẫn ở cầu thang máy để chọn cổng ra sát hướng đi của mình, thay vì mò ra rồi phải vòng quanh cả tòa nhà.
 
 ## An toàn cho đồ đạc khi gửi lâu
 
@@ -41,7 +41,7 @@ Mất vé ở bãi lớn thường yêu cầu bạn xuất trình giấy tờ t�
 
 ## Gửi xe máy điện tại trung tâm
 
-Nếu bạn đi xe máy điện hoặc xe đạp điện thuê, một số trung tâm có khu cắm sạc riêng, nhưng tình trạng sẵn có của khu này cần xác nhận trực tiếp với từng nơi, và với xe thuê thì nên hỏi nơi cho thuê trước việc cắm sạc ở bãi có ảnh hưởng gì đến pin hay không. Thói quen an toàn với mọi loại xe điện khi gửi lâu là khóa ngắt nguồn, không để đồ đạc nặng đè lên bộ pin, và tránh gửi ở vị trí ẩm thấp gần lối thoát nước. Nếu dự định ở trong trung tâm nhiều tiếng, chọn chỗ gửi có mái che chắc và không bị nước nhỏ từ trần xuống, vì các tầng hầm vào mùa mưa đôi khi có chỗ thấm.
+Nếu bạn đi xe máy điện hoặc xe đạp điện thuê, [một số trung tâm có khu cắm sạc riêng](/xe-may/2026/10/14/gui-xe-may-dien-o-trung-tam-thuong-mai-benh-vien-ha-noi-khu-de-rieng-quy-dinh-sa/), nhưng tình trạng sẵn có của khu này cần xác nhận trực tiếp với từng nơi, và với xe thuê thì nên hỏi nơi cho thuê trước việc cắm sạc ở bãi có ảnh hưởng gì đến pin hay không. Thói quen an toàn với mọi loại xe điện khi gửi lâu là khóa ngắt nguồn, không để đồ đạc nặng đè lên bộ pin, và tránh gửi ở vị trí ẩm thấp gần lối thoát nước. Nếu dự định ở trong trung tâm nhiều tiếng, chọn chỗ gửi có mái che chắc và không bị nước nhỏ từ trần xuống, vì các tầng hầm vào mùa mưa đôi khi có chỗ thấm.
 
 ## Trung tâm thương mại vào cuối tuần và dịp lễ
 
@@ -50,7 +50,7 @@ Cuối tuần, bãi xe trung tâm đầy từ giữa sáng, và các khu gửi x
 ## Với người đi xe thuê lần đầu đến bãi lớn
 
 Người đi xe thuê khi vào bãi lớn nên làm thêm một việc mà chủ xe riêng không cần: chụp ảnh hiện trạng xe trước k
-hi gửi và sau khi lấy, ở cùng các góc. Lý do là trách nhiệm về vết trầy trên xe thuê thuộc về kỳ thuê của bạn, và hai bộ ảnh đó giúp bạn tự bảo vệ mình trong mọi tình huống trao đổi sau này. Lưu vé gửi cùng điện thoại trong túi kín, vì vé cũng là một loại giấy tờ của chuyến đi. Cuối cùng, khi có thắc mắc về phí gửi hay quy định bãi, hỏi trực tiếp nhân viên ở quầy thay vì quan sát phỏng đoán theo người khác, vì mỗi trung tâm có cách tính khác nhau.
+hi gửi và sau khi lấy, ở cùng các góc. Lý do là [trách nhiệm về vết trầy trên xe thuê](/thue-xe/su-co/) thuộc về kỳ thuê của bạn, và hai bộ ảnh đó giúp bạn tự bảo vệ mình trong mọi tình huống trao đổi sau này. Lưu vé gửi cùng điện thoại trong túi kín, vì vé cũng là một loại giấy tờ của chuyến đi. Cuối cùng, khi có thắc mắc về phí gửi hay quy định bãi, hỏi trực tiếp nhân viên ở quầy thay vì quan sát phỏng đoán theo người khác, vì mỗi trung tâm có cách tính khác nhau.
 
 ## Kết lại
 

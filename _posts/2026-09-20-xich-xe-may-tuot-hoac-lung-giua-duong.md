@@ -27,7 +27,7 @@ Kiểm tra độ chùng xích là việc một phút, làm khi xe đứng chốn
 
 ## Xử lý khi xích kêu hoặc nhảy răng giữa đường
 
-Nếu đang đi và nghe tiếng lạch cạch mới xuất hiện: giảm tốc, đi ga đều nhẹ nhàng, tránh tăng ga gắt, và tìm tiệm sửa gần nhất. Đi tiếp với xích lỏng ở tốc độ thấp và ga nhẹ chấp nhận được trong quãng ngắn. Nếu xích nhảy răng khi tăng ga, đó là cảnh báo cuối, dừng hẳn và gọi hỗ trợ hoặc dắt xe. Tuyệt đối không tiếp tục tăng ga mạnh hy vọng xích tự vào lại răng, mỗi lần nhảy răng là một lần răng đĩa bị mài thêm. Nếu xích tuột hẳn khỏi đĩa phía sau, xe mất truyền lực hoàn toàn: vào số không, dắt bộ hoặc gọi. Với xe thuê, gọi cửa hàng ngay, mô tả triệu chứng, họ sẽ chỉ điểm sửa gần hoặc đến xử lý.
+Nếu đang đi và nghe tiếng lạch cạch mới xuất hiện: giảm tốc, đi ga đều nhẹ nhàng, tránh tăng ga gắt, và tìm tiệm sửa gần nhất. Đi tiếp với xích lỏng ở tốc độ thấp và ga nhẹ chấp nhận được trong quãng ngắn. Nếu xích nhảy răng khi tăng ga, đó là cảnh báo cuối, dừng hẳn và gọi hỗ trợ hoặc dắt xe. Tuyệt đối không tiếp tục tăng ga mạnh hy vọng xích tự vào lại răng, mỗi lần nhảy răng là một lần răng đĩa bị mài thêm. Nếu xích tuột hẳn khỏi đĩa phía sau, xe mất truyền lực hoàn toàn: vào số không, dắt bộ hoặc gọi. Với xe thuê, [gọi cửa hàng ngay, mô tả triệu chứng](/thue-xe/su-co/), họ sẽ chỉ điểm sửa gần hoặc đến xử lý.
 
 ## Chỉnh và bôi trơn xích
 
@@ -35,11 +35,11 @@ Chỉnh xích là công việc của tiệm với người không có đồ ngh�
 
 ## Xích và đĩa: bộ ba mòn cùng nhau
 
-Xích không mòn một mình, nó làm việc cùng đĩa sau và bánh răng trước, và cả ba mòn theo cùng nhịp. Thay xích mới mà giữ đĩa mòn cũ là lỗi quen thuộc: xích mới ăn vào đĩa cũ không khớp, kêu và mòn nhanh trở lại. Người có kinh nghiệm nhìn răng đĩa: răng mòn nhọn ra như hình móc câu là đĩa tới hạn. Khi tới phiên thay, thay cả bộ xích đĩa nếu số cây số đã đủ dài. Đồ chính hãng hoặc các thương hiệu phổ biến cho dòng xe đó là lựa chọn an toàn, xích trôi nổi giá rẻ đứt giữa đường là chuyện được kể nhiều. Chi phí một bộ xích đĩa tốt luôn nhỏ hơn chi phí của một lần xích kẹp bánh giữa phố.
+Xích không mòn một mình, nó làm việc cùng đĩa sau và bánh răng trước, và cả ba mòn theo cùng nhịp. Thay xích mới mà giữ đĩa mòn cũ là lỗi quen thuộc: xích mới ăn vào đĩa cũ không khớp, kêu và mòn nhanh trở lại. Người có kinh nghiệm nhìn răng đĩa: răng mòn nhọn ra như hình móc câu là đĩa tới hạn. Khi tới phiên thay, [thay cả bộ xích đĩa](/xe-may/2026/10/11/nhong-xich-dia-xe-so-khi-nao-phai-thay-ca-bo-thay-vi-chi-cang-xich/) nếu số cây số đã đủ dài. Đồ chính hãng hoặc các thương hiệu phổ biến cho dòng xe đó là lựa chọn an toàn, xích trôi nổi giá rẻ đứt giữa đường là chuyện được kể nhiều. Chi phí một bộ xích đĩa tốt luôn nhỏ hơn chi phí của một lần xích kẹp bánh giữa phố.
 
 ## Phòng tránh trong kỳ thuê dài
 
-Người thuê xe theo tuần hoặc theo tháng nên để ý xích như để ý lốp. Ba việc: nghe, nhìn, và báo. Nghe tiếng kêu mới xuất hiện từ phía dưới. Nhìn độ chùng khi xe đứng chống. Báo ngay cho cửa hàng các dấu hiệu thay vì chờ tới hạn, một câu nhắn kèm ảnh xích chùng giúp cửa hàng mời bạn ghé chỉnh trong vòng vài phút. Tránh chạy nước ngập sâu vì rửa trôi dầu xích, nếu buộc phải qua thì phun lại dầu xích sớm nhất có thể. Không chở quá tải kéo dài, hai người cộng hàng nặng là tải tối đa hợp lý của đa số xe số phổ thông.
+Người thuê xe theo tuần hoặc theo tháng nên [để ý xích như để ý lốp](/xe-may/2026/10/15/thue-xe-so-dai-ngay-dau-hieu-den-luc-thay-nhot-cang-xich-chinh-phanh-va-cach-hen/). Ba việc: nghe, nhìn, và báo. Nghe tiếng kêu mới xuất hiện từ phía dưới. Nhìn độ chùng khi xe đứng chống. Báo ngay cho cửa hàng các dấu hiệu thay vì chờ tới hạn, một câu nhắn kèm ảnh xích chùng giúp cửa hàng mời bạn ghé chỉnh trong vòng vài phút. Tránh chạy nước ngập sâu vì rửa trôi dầu xích, nếu buộc phải qua thì phun lại dầu xích sớm nhất có thể. Không chở quá tải kéo dài, hai người cộng hàng nặng là tải tối đa hợp lý của đa số xe số phổ thông.
 
 ## Nguyên nhân sâu xa khiến xích nhanh mòn
 

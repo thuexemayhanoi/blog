@@ -27,7 +27,7 @@ Cái còi vô nghĩa là còi để thúc giục. Còi sau lưng xe phía trư�
 
 Xi nhan có một thời điểm duy nhất đúng: bật trước khi thay đổi quỹ đạo, đủ sớm để người xung quanh phản ứng, và tắt sau khi hoàn thành. Cụ thể, khoảng cách hợp lý trong phố thường là hai ba nhà trước điểm rẽ, trên đường lớn dài hơn nữa. Xi nhan bật cùng lúc với thao tác rẽ là vô nghĩa, vì người sau cần thời gian phanh lại, tín hiệu mà không cho thời gian phản ứng thì chỉ là nghi thức.
 
-Lỗi phổ biến thứ nhất là quên tắt xi nhan sau khi đã rẽ xong. Một chiếc xe đi thẳng hàng cây số với xi nhan trái vẫn bật khiến mọi ngã tư phía sau phải đoán mò, và chính người đó nhiều khi đã quên mất vì tiếng tạch tạch quen thuộc thành nền. Lỗi thứ hai là xi nhan muộn khi rẽ từ làn trong, cắt mặt xe máy đang đi thẳng ở làn ngoài, đây là một trong những nguyên nhân va chạm kinh điển của phố đông. Lỗi thứ ba là xi nhan một bên rồi rẽ bên kia, thường do luồng tay vội vàng, và người theo tín hiệu đó sẽ trả giá.
+Lỗi phổ biến thứ nhất là [quên tắt xi nhan sau khi đã rẽ xong](/ky-nang/2026/10/16/quen-tat-xi-nhan-sau-khi-re-xe-may-xe-khac-hieu-sai-the-nao-va-tap-thoi-quen-bam/). Một chiếc xe đi thẳng hàng cây số với xi nhan trái vẫn bật khiến mọi ngã tư phía sau phải đoán mò, và chính người đó nhiều khi đã quên mất vì tiếng tạch tạch quen thuộc thành nền. Lỗi thứ hai là xi nhan muộn khi rẽ từ làn trong, cắt mặt xe máy đang đi thẳng ở làn ngoài, đây là một trong những nguyên nhân va chạm kinh điển của phố đông. Lỗi thứ ba là xi nhan một bên rồi rẽ bên kia, thường do luồng tay vội vàng, và người theo tín hiệu đó sẽ trả giá.
 
 Với người đi xe máy, còn một thói quen đáng tập: xi nhan ngay cả khi không có ai phía sau. Ít nhất một nửa các va chạm nghiêm trọng xảy ra với xe mà người lái tin chắc là không ai theo sau. Tín hiệu đều đặn không phụ thuộc vào việc có người nhìn hay không mới là kỹ năng, còn tín hiệu chỉ bấm khi thấy có người là hành vi trình diễn.
 
@@ -47,7 +47,7 @@ Có một quan niệm sai cần bỏ: nghĩ rằng báo hiệu là tỏ ra yếu
 
 ## Những tín hiệu không lời khác cũng đáng chú ý
 
-Ngoài còi và xi nhan, ngôn ngữ cơ thể của xe cũng truyền tin: hướng đầu xe nghiêng về bên nào báo ý rẽ của người không xi nhan, người ngồi sau xoay người chuẩn bị xuống, đèn phanh sau nhấp nháy của xe phía trước báo phanh gấp. Người lái kinh nghiệm đọc cả cụm tín hiệu này liên tục, và phần lớn các phán đoán né tránh của họ không xuất phát từ tín hiệu chính thức nào cả, mà từ các dấu hiệu phụ trợ vụn vặt ấy.
+Ngoài còi và xi nhan, [ngôn ngữ cơ thể của xe](/ky-nang/2026/10/11/doc-y-dinh-nguoi-di-xe-xung-quanh-dau-hieu-sap-re-sap-tat-dau-hay-sap-phanh/) cũng truyền tin: hướng đầu xe nghiêng về bên nào báo ý rẽ của người không xi nhan, người ngồi sau xoay người chuẩn bị xuống, đèn phanh sau nhấp nháy của xe phía trước báo phanh gấp. Người lái kinh nghiệm đọc cả cụm tín hiệu này liên tục, và phần lớn các phán đoán né tránh của họ không xuất phát từ tín hiệu chính thức nào cả, mà từ các dấu hiệu phụ trợ vụn vặt ấy.
 
 Phía mình cũng nên phát các tín hiệu không lời có chủ đích: nghiêng xe nhẹ về phía phải từ sớm để báo nhường, đưa tay trái vẫy nhẹ cảm ơn khi được nhường, và tuyệt đối tránh tín hiệu mơ hồ như đi giữa hai làn không rõ rành. Dòng xe đông đọc nhau qua các dấu nhỏ, và người phát tín hiệu rõ là người được dòng xe đối xử tử tế nhất.
 

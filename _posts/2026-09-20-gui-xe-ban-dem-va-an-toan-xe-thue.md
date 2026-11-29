@@ -47,7 +47,7 @@ Nếu bạn biết trước sẽ về khuya thường xuyên, ví dụ ca làm v
 
 ## Trách nhiệm khi xe có sự cố qua đêm
 
-Nếu sáng ra phát hiện xe bị xước, gãy gương hoặc mất một bộ phận trong bãi gửi, bốn việc cần làm ngay: chụp ảnh hiện trường và xe, báo cho người trông bãi, lưu vé gửi xe làm chứng cứ, và thông báo cho cửa hàng thuê trong ngày. Thứ tự này bảo vệ quyền lợi của bạn ở cả hai phía: với bãi gửi về mặt tài sản, và với cửa hàng về mặt trung thực.
+Nếu sáng ra phát hiện xe bị xước, gãy gương hoặc mất một bộ phận trong bãi gửi, bốn việc cần làm ngay: chụp ảnh hiện trường và xe, báo cho người trông bãi, lưu vé gửi xe làm chứng cứ, và [thông báo cho cửa hàng thuê trong ngày](/thue-xe/su-co/). Thứ tự này bảo vệ quyền lợi của bạn ở cả hai phía: với bãi gửi về mặt tài sản, và với cửa hàng về mặt trung thực.
 
 Với xe thuê, sự khác biệt giữa báo sớm và báo muộn lớn hơn nhiều so với xe nhà. Báo sớm với hình ảnh rõ ràng, câu chuyện của bạn nhất quán và có chứng cứ; báo muộn lúc trả xe, mọi chi tiết đều phải dựa vào trí nhớ và thiện chí hai bên. Người có kinh nghiệm thuê dài hạn luôn coi việc báo sớm là bảo hiểm rẻ nhất của chính mình.
 

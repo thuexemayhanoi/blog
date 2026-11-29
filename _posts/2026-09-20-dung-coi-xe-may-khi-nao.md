@@ -20,7 +20,7 @@ Còi phát huy tác dụng trong ba loại tình huống. Thứ nhất, cảnh b
 ## Những kiểu bấm còi vô nghĩa
 
 Kiểu phổ biến nhất: bấm còi dài vào người đã đi tiếp và không thể làm gì khác, ví dụ bấm sau lưng dòng xe đang dừng ở đèn đỏ. Loại còi này không thay đổi tình huống nào, chỉ gó
-p phần làm các đầu óc xung quanh thêm căng thẳng. Kiểu thứ hai: bấm liên tục khi phía trước có người luồn lách, trong khi bản thân hoàn toàn có thể giảm tốc và theo sau an toàn. Kiểu thứ ba: bấm chào hỏi bạn trên đường, bấm giục người quen trước cổng nhà. Toàn bộ các kiểu này dùng còi như phương tiện thể hiện cảm xúc cá nhân, và vấn đề không chỉ là ồn: mỗi tiếng còi vô nghĩa làm môi trường giao thông kém dễ đọc đi một chút, vì người ta dần học cách bỏ qua mọi tiếng còi, kể cả các tiếng còi cảnh báo thật.
+p phần làm các đầu óc xung quanh thêm căng thẳng. Kiểu thứ hai: bấm liên tục khi phía trước có người luồn lách, trong khi bản thân hoàn toàn có thể giảm tốc và theo sau an toàn. Kiểu thứ ba: [bấm chào hỏi bạn trên đường](/an-toan-phap-ly/2026/10/15/bam-coi-chao-ban-giuc-xe-phia-truoc-khi-den-vua-xanh-luat-chi-cho-dung-coi-xe-ma/), bấm giục người quen trước cổng nhà. Toàn bộ các kiểu này dùng còi như phương tiện thể hiện cảm xúc cá nhân, và vấn đề không chỉ là ồn: mỗi tiếng còi vô nghĩa làm môi trường giao thông kém dễ đọc đi một chút, vì người ta dần học cách bỏ qua mọi tiếng còi, kể cả các tiếng còi cảnh báo thật.
 
 ## Còi ngắn, còi sớm, thay vì còi dài, còi muộn
 
@@ -37,7 +37,7 @@ e ngay trước mặt: quan sát dải hai mươi ba mươi mét phía trước,
 
 ## Còi trong các tình huống đặc biệt
 
-Gặp xe ưu tiên: còi của bạn không có vai trò, việc cần là nhường. Trong sương mù dày: còi định kỳ ngắn khi đi qua các đoạn không nhìn thấy xe đối diện có tác dụng thật, vì tín hiệu âm thanh là kênh duy nhất còn lại. Qua hầm hoặc đoạn đường có vòm khuất tiếng: một tiếng còi trước khi vào khúc khuất là thói quen tốt. Khi bị xe khác bấm còi: phản xạ đúng là kiểm tra tình trạng của mình trước, có đang chiếm làn sai, đi chậm bất thường không có lý do, hoặc có vấn đề ở xe như cốp mở. Trả lời bằng còi tương tự chỉ tạo cuộc đối thoại không ai hiểu gì.
+Gặp xe ưu tiên: còi của bạn không có vai trò, việc cần là nhường. Trong sương mù dày: còi định kỳ ngắn khi đi qua các đoạn không nhìn thấy xe đối diện có tác dụng thật, vì tín hiệu âm thanh là kênh duy nhất còn lại. Qua hầm hoặc đoạn đường có vòm khuất tiếng: một tiếng còi trước khi vào khúc khuất là thói quen tốt. [Khi bị xe khác bấm còi](/ky-nang/2026/10/11/bi-bam-coi-lien-tuc-tu-phia-sau-hieu-tieng-coi-o-ha-noi-va-phan-ung-binh-tinh/): phản xạ đúng là kiểm tra tình trạng của mình trước, có đang chiếm làn sai, đi chậm bất thường không có lý do, hoặc có vấn đề ở xe như cốp mở. Trả lời bằng còi tương tự chỉ tạo cuộc đối thoại không ai hiểu gì.
 
 ## Còi và người ngồi sau
 
@@ -45,7 +45,7 @@ Người ngồi sau thường có góc nhìn mà người lái không có: phía
 
 ## Còi với xe thuê
 
-Với xe thuê, kiểm tra còi là một mục trong buổi nhận xe: bấm thử cả hai mức nếu xe có, nghe xem tiếng còi có đủ to và rõ không. Còi yếu trên xe máy đi trong dòng giao thông dày là một bất lợi thật sự, vì phần lớn tín hiệu phòng ngừa của xe máy là âm thanh chứ không phải kích thước. Nếu còi hỏng giữa kỳ thuê, báo nơi cho thuê để được hướng dẫn, không tự tháo lắp hệ thống điện trên xe thuê
+Với xe thuê, kiểm tra còi là một mục trong [buổi nhận xe](/thue-xe/nhan-tra-xe/): bấm thử cả hai mức nếu xe có, nghe xem tiếng còi có đủ to và rõ không. Còi yếu trên xe máy đi trong dòng giao thông dày là một bất lợi thật sự, vì phần lớn tín hiệu phòng ngừa của xe máy là âm thanh chứ không phải kích thước. Nếu còi hỏng giữa kỳ thuê, báo nơi cho thuê để được hướng dẫn, không tự tháo lắp hệ thống điện trên xe thuê
 . Trước khi nhận, cũng nên biết vị trí nút còi của loại xe mình thuê, vì xe ga và xe số đặt nút còi khác nhau, và trong tình huống cần cảnh báo gấp, nửa giây lúng túng tìm nút là thời gian không có.
 
 ## Thói quen còi của từng loại người đi đường
