@@ -1,0 +1,748 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "blog10k-20261129-0037",
+      "child_id": "C-BAO-DUONG",
+      "title": "Bảo dưỡng theo thời gian hay số km: đọc bảng sổ xe",
+      "kw": "sổ bảo dưỡng xe máy mốc thời gian kilomet",
+      "kw2": [
+        "lịch bảo dưỡng theo tháng",
+        "mốc bảo dưỡng xe máy theo km"
+      ],
+      "intent": "Ví dụ hai xe đi ít và đi nhiều, cách theo dõi ô kiểm tra, thay thế và mốc đến trước theo từng sổ hướng dẫn.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/thue-xe/2026/10/11/thue-xe-may-theo-thang-khi-nao-can-bao-duong-va-bao-cua-hang-the-nao/"
+      ],
+      "subtopic": "tech-bao-duong-theo-thoi-gian-hay-so-km-doc-bang-so-xe",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0039",
+      "child_id": "C-BAO-DUONG",
+      "title": "Coolant premix trên xe máy: đọc nhãn và sổ xe",
+      "kw": "nước làm mát coolant premix xe máy",
+      "kw2": [
+        "nước làm mát pha sẵn",
+        "đọc nhãn coolant xe tay ga"
+      ],
+      "intent": "Giải nghĩa dung dịch pha sẵn và cô đặc, so sánh yêu cầu sổ xe, dấu hiệu đi kiểm tra hệ thống làm mát.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/03/kiem-tra-nuoc-lam-mat-xe-tay-ga-thue/"
+      ],
+      "subtopic": "tech-coolant-premix-tren-xe-may-doc-nhan-va-so-xe",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0040",
+      "child_id": "C-BAO-DUONG",
+      "title": "Mục kiểm tra khe hở xupap trong sổ bảo dưỡng nghĩa gì?",
+      "kw": "khe hở xupap trên lịch bảo dưỡng xe máy",
+      "kw2": [
+        "kiểm tra khe hở van xe máy",
+        "bảo dưỡng xupap"
+      ],
+      "intent": "Giải thích vì sao mục này khác thay dầu, chỉ dấu cần thợ kiểm tra và cách đối chiếu mã động cơ đúng sổ.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/bao-duong-lan-dau-cho-xe-may-moi-thuong-kiem-tra-nhung-gi-va-nguoi-thue-dai-han/"
+      ],
+      "subtopic": "tech-muc-kiem-tra-khe-ho-xupap-trong-so-bao-duong-nghia-gi",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0043",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đèn ABS sáng sau thay lốp: ghi nhận gì trước khi đi kiểm tra?",
+      "kw": "vòng răng ABS xe máy lỗi sau thay lốp",
+      "kw2": [
+        "vòng tín hiệu ABS",
+        "đèn ABS báo sau thay bánh"
+      ],
+      "intent": "Mô tả các thành phần có thể bị ảnh hưởng và kiểm tra quan sát được, lợi ích của ghi thời điểm xảy ra lỗi cho thợ.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/den-abs-tren-dong-ho-xe-may-sang-khi-dang-chay-phanh-con-dung-duoc-khong-va-can/"
+      ],
+      "subtopic": "tech-den-abs-sang-sau-thay-lop-ghi-nhan-gi-truoc-khi-di-kiem-tra",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0044",
+      "child_id": "C-XE-GA",
+      "title": "YECVT điều khiển tỷ số truyền ra sao trên Yamaha NVX?",
+      "kw": "bộ truyền YECVT khác CVT xe tay ga",
+      "kw2": [
+        "YECVT là gì",
+        "NVX YECVT và CVT"
+      ],
+      "intent": "Sơ đồ so cơ chế điều khiển và ý nghĩa chế độ lái cụ thể, giới hạn phiên bản có YECVT theo công bố Yamaha.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-yecvt-dieu-khien-ty-so-truyen-ra-sao-tren-yamaha-nvx",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0045",
+      "child_id": "C-XE-GA",
+      "title": "Yamaha Grande Hybrid trợ lực điện ở giai đoạn nào?",
+      "kw": "Yamaha Grande hybrid trợ lực điện là gì",
+      "kw2": [
+        "Blue Core Hybrid Grande",
+        "Grande trợ lực điện"
+      ],
+      "intent": "Bảng chức năng hệ trợ lực và điều kiện hoạt động theo hãng; tách vai trò khi đề, khởi hành và đóng mở ga.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-yamaha-grande-hybrid-tro-luc-dien-o-giai-doan-nao",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0046",
+      "child_id": "C-XE-GA",
+      "title": "HSTC trên xe Honda: đọc đèn và nhận biết lúc can thiệp",
+      "kw": "Honda HSTC hoạt động trên xe tay ga",
+      "kw2": [
+        "Honda Selectable Torque Control",
+        "đèn HSTC xe máy"
+      ],
+      "intent": "Mô tả chức năng kiểm soát lực kéo theo từng mẫu và điều kiện, tách đèn can thiệp với đèn báo lỗi trong sổ tay.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-hstc-tren-xe-honda-doc-den-va-nhan-biet-luc-can-thiep",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0048",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ADV350 chở hành lý: đọc giới hạn cốp, giá sau và tổng tải",
+      "kw": "Honda ADV350 tải cốp và tổng tải",
+      "kw2": [
+        "tải trọng cốp ADV350",
+        "giới hạn giá sau ADV350"
+      ],
+      "intent": "Bảng tra mục tải của sổ đúng đời, ví dụ tính người và đồ trong giới hạn hãng, chú ý kích thước cốp khác tải của cốp.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/cop-xe-tay-ga-chua-duoc-nhung-gi-xep-do-chuan-tung-dong/"
+      ],
+      "subtopic": "tech-adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0049",
+      "child_id": "C-XE-SO",
+      "title": "Yamaha PG-1: làm quen bộ số bằng tài liệu đúng phiên bản",
+      "kw": "sang số Yamaha PG 1 hiển thị số",
+      "kw2": [
+        "hộp số Yamaha PG-1",
+        "PG-1 số vòng"
+      ],
+      "intent": "Giải thích kiểu thao tác và hiển thị trên xe, trình bày chi tiết có điều kiện theo trang hãng và sổ tay.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/cach-vao-so-yamaha-sirius-cho-nguoi-moi-so-tron-so-n-va-thu-tu-len-xuong-so/"
+      ],
+      "subtopic": "tech-yamaha-pg1-lam-quen-bo-so-bang-tai-lieu-dung-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0050",
+      "child_id": "C-XE-SO-SANH",
+      "title": "PG-1 ABS và bản thường: đối chiếu đúng phiên bản",
+      "kw": "Yamaha PG 1 ABS và bản thường trang bị",
+      "kw2": [
+        "PG-1 phanh ABS",
+        "so sánh các phiên bản PG-1"
+      ],
+      "intent": "Bảng đối chiếu phanh, trang bị, mã xe, khối lượng và phiên bản hãng có dữ liệu; tránh kết luận từ ảnh đại lý.",
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0052",
+      "child_id": "C-XE-SO",
+      "title": "Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng",
+      "kw": "nhận biết Honda Future 125 FI theo số loại",
+      "kw2": [
+        "mã kiểu loại Future FI",
+        "sách hướng dẫn Honda Future"
+      ],
+      "intent": "Bảng trường nhận dạng số loại, tên thương mại, phiên bản và nguồn sổ hãng. Dùng cho nhận diện, tránh tự suy năm xuất xưởng.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-honda-future-125-fi-tra-so-loai-de-chon-so-tay-va-phu-tung",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0054",
+      "child_id": "C-XE-GA",
+      "title": "Janus và FreeGo: so vị trí tiếp nhiên liệu và tiện ích",
+      "kw": "Janus và FreeGo khác bố trí nắp bình xăng",
+      "kw2": [
+        "nắp bình xăng FreeGo",
+        "bình xăng Yamaha Janus"
+      ],
+      "intent": "So các thao tác mở nắp, để hành lý, sạc điện thoại theo đời có nguồn, từ góc dùng xe hằng ngày.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-janus-va-freego-so-vi-tri-tiep-nhien-lieu-va-tien-ich",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0056",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Tem tiêu thụ nhiên liệu xe máy: so số công bố đúng cách",
+      "kw": "đọc nhãn tiêu thụ nhiên liệu xe máy",
+      "kw2": [
+        "nhãn năng lượng mô tô",
+        "mức tiêu hao nhiên liệu công bố"
+      ],
+      "intent": "Bảng đối chiếu mã kiểu loại và điều kiện thử, ví dụ chuyển lít/100 km sang chi phí thực theo dữ liệu người đọc nhập.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/honda-wave-tieu-hao-xang-bao-nhieu-tren-100km/"
+      ],
+      "subtopic": "tech-tem-tieu-thu-nhien-lieu-xe-may-so-so-cong-bo-dung-cach",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0057",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Tra số khung xe máy để kiểm tra diện triệu hồi",
+      "kw": "xe máy thuộc diện triệu hồi kiểm tra số vin",
+      "kw2": [
+        "tra cứu triệu hồi xe máy",
+        "dải số khung triệu hồi"
+      ],
+      "intent": "Cách tìm nguồn Cục Đăng kiểm và hãng, đối chiếu kiểu loại, khoảng số khung, mã chương trình và tình trạng xử lý.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/thue-xe/2026/10/29/dang-thue-xe-thang-thi-hang-thong-bao-trieu-hoi-dung-dong-xe-kiem-tra-so-khung-b/"
+      ],
+      "subtopic": "tech-tra-so-khung-xe-may-de-kiem-tra-dien-trieu-hoi",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0058",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Kymco Like 50 và SYM Elite 50: so kích thước và chỗ chứa đồ",
+      "kw": "Kymco Like 50 và SYM Elite 50 thông số",
+      "kw2": [
+        "SYM Elite 50 cốp",
+        "Kymco Like 50 chiều cao yên"
+      ],
+      "intent": "Đối chiếu kích thước, chiều cao yên và các thông số hãng công bố, ghi rõ mục nào cần đo trên xe thật.",
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0059",
+      "child_id": "C-XE-50CC",
+      "title": "SYM Elegant 50 và Galaxy 50: đọc khác biệt từ bảng thông số",
+      "kw": "SYM Elegant 50 và Galaxy 50 kiểu dáng thông số",
+      "kw2": [
+        "SYM Galaxy 50 thông số",
+        "so sánh SYM 50cc"
+      ],
+      "intent": "Bảng khung gầm, thông số bánh, phanh và cấu hình xe số theo phiên bản nhà sản xuất, dẫn đường tra tài liệu.",
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-sym-elegant-50-va-galaxy-50-doc-khac-biet-tu-bang-thong-so",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0062",
+      "child_id": "C-XE-SO",
+      "title": "XSR155 và Exciter 155: cùng dung tích, tra tỷ số truyền ở đâu?",
+      "kw": "XSR155 và Exciter 155 hệ truyền động",
+      "kw2": [
+        "hộp số XSR155",
+        "so sánh Exciter 155 VVA XSR155"
+      ],
+      "intent": "So sách hướng dẫn và tài liệu kỹ thuật đúng thị trường, nêu thông số thực sự có nguồn và khác biệt về tư thế, cấu hình.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-xsr155-va-exciter-155-cung-dung-tich-tra-ty-so-truyen-o-dau",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0075",
+      "child_id": "C-KY-NANG-GUI-XE",
+      "title": "Vé gửi xe điện tử: đối chiếu lượt vào, lượt ra và giao dịch",
+      "kw": "vé gửi xe máy QR Hà Nội xử lý trùng giao dịch",
+      "kw2": [
+        "vé gửi xe QR bị lỗi",
+        "biên nhận gửi xe máy điện tử"
+      ],
+      "intent": "Đưa mẫu lưu mã, thời điểm và chứng từ; trình bày kịch bản mất mạng hoặc thanh toán trùng để hỏi bãi xe.",
+      "links": [
+        "/ky-nang/gui-xe-va-giu-xe/",
+        "/ky-nang/"
+      ],
+      "subtopic": "local-ve-gui-xe-dien-tu-doi-chieu-luot-vao-luot-ra-va-giao-dich",
+      "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0078",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Phú Vinh và Chàng Sơn: lập tuyến tham quan làng nghề một ngày",
+      "kw": "kết nối làng nghề Phú Vinh với Chàng Sơn xe máy",
+      "kw2": [
+        "cung đường làng nghề Chương Mỹ Thạch Thất",
+        "xe máy Phú Vinh Chàng Sơn"
+      ],
+      "intent": "Đối chiếu tuyến kết nối, thời gian dành cho xưởng và cửa ra vào theo nguồn địa phương; xác minh trải nghiệm đặt trước.",
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/11/di-lang-nghe-quat-chang-son-bang-xe-may-tu-ha-noi/",
+        "/du-lich/2026/10/13/lang-may-tre-dan-phu-vinh-o-chuong-my-bang-xe-may-di-xem-tho-dan-the-nao/"
+      ],
+      "subtopic": "local-phu-vinh-va-chang-son-lap-tuyen-tham-quan-lang-nghe-mot-ngay",
+      "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0087",
+      "child_id": "C-KY-NANG-CHO-DO",
+      "title": "Đọc tải cho phép khi thêm thùng và mang hành lý xe máy",
+      "kw": "chở hành lý theo tải trục xe máy",
+      "kw2": [
+        "tải tối đa xe máy",
+        "tải trọng thùng sau"
+      ],
+      "intent": "Mẫu tính tổng tải và giới hạn phụ kiện theo sổ hãng, đưa ví dụ từ xe có tài liệu xác nhận.",
+      "links": [
+        "/ky-nang/cho-do-va-hanh-ly/",
+        "/ky-nang/",
+        "/thue-xe/2026/10/15/thue-xe-may-co-san-baga-hoac-thung-cho-hang-hoi-cua-hang-gia-co-khac-va-lap-them/"
+      ],
+      "subtopic": "ride-doc-tai-cho-phep-khi-them-thung-va-mang-hanh-ly-xe-may",
+      "audience": "Người sử dụng xe máy cần hướng dẫn thao tác",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0091",
+      "child_id": "C-KY-NANG-CHO-DO",
+      "title": "Số lít cốp và tải trọng cốp xe máy khác nhau thế nào?",
+      "kw": "đọc tải cốp xe máy và sức chứa lít",
+      "kw2": [
+        "cốp xe máy bao nhiêu kg",
+        "cốp xe ga tính lít"
+      ],
+      "intent": "Bảng phép đo sức chứa, tải tối đa, hình dáng mũ và hướng đối chiếu sổ tay xe thực tế.",
+      "links": [
+        "/ky-nang/cho-do-va-hanh-ly/",
+        "/ky-nang/",
+        "/xe-may/2026/10/11/cop-xe-tay-ga-chua-duoc-nhung-gi-xep-do-chuan-tung-dong/"
+      ],
+      "subtopic": "ride-so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao",
+      "audience": "Người sử dụng xe máy cần hướng dẫn thao tác",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0110",
+      "child_id": "C-XE-GA",
+      "title": "Honda Lead ABS: đọc bảng khác biệt theo phiên bản",
+      "kw": "Lead ABS thông số khoang nắp xăng và động cơ",
+      "kw2": [
+        "Lead ABS và CBS khác nhau",
+        "Honda Lead bản ABS"
+      ],
+      "intent": "Đối chiếu hỗ trợ phanh, dung tích chứa đồ và mã đời từ hãng, bổ sung danh sách thông tin khi kiểm tra xe thực tế.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-honda-lead-abs-doc-bang-khac-biet-theo-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0111",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Đọc mức tiêu hao Honda Future theo số loại và đời xe",
+      "kw": "Honda Future nhãn nhiên liệu và chạy thực tế đọc sao",
+      "kw2": [
+        "Honda Future lít 100 km",
+        "số loại Honda Future"
+      ],
+      "intent": "Dùng hồ sơ hãng làm mốc và lập nhật ký thực tế để người đọc tự kiểm, tránh gắn số tiêu hao của đời khác.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0114",
+      "child_id": "C-XE-GA",
+      "title": "Đèn TCS Yamaha NVX: phân biệt đang hoạt động và báo lỗi",
+      "kw": "cách đọc đèn TCS Yamaha NVX",
+      "kw2": [
+        "TCS Yamaha NVX hoạt động",
+        "đèn TCS xe ga"
+      ],
+      "intent": "Bảng trạng thái từ sổ đúng bản, ảnh minh họa theo catalogue và câu hỏi cần gửi kỹ thuật viên khi đèn sáng kéo dài.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/den-abs-tren-dong-ho-xe-may-sang-khi-dang-chay-phanh-con-dung-duoc-khong-va-can/"
+      ],
+      "subtopic": "tech-den-tcs-yamaha-nvx-phan-biet-dang-hoat-dong-va-bao-loi",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0115",
+      "child_id": "C-XE-SO",
+      "title": "Exciter 155: so trang bị TCS và ABS theo mã phiên bản",
+      "kw": "Exciter 155 TCS ABS chọn phiên bản",
+      "kw2": [
+        "Exciter 155 có ABS không",
+        "Exciter 155 TCS phiên bản"
+      ],
+      "intent": "Bảng tra mã, cảm biến và khi nào tính năng được trang bị; dẫn tài liệu từng bản để tránh lấy thông số từ màu sơn.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-exciter-155-so-trang-bi-tcs-va-abs-theo-ma-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0116",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "PG-1 đi phố: tra tư thế ngồi và thao tác dắt thử",
+      "kw": "Yamaha PG 1 tư thế ngồi chân chống dùng phố",
+      "kw2": [
+        "PG-1 chiều cao yên",
+        "Yamaha PG-1 đi phố có tiện"
+      ],
+      "intent": "Mẫu thử chiều cao, khoảng xoay tay lái và vị trí chân chống theo thông số thực. Dùng tiêu chí phù hợp người lái.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0117",
+      "child_id": "C-XE-SO",
+      "title": "Yamaha PG-1: tra loại vành và săm trước khi đặt lốp",
+      "kw": "bộ vành Yamaha PG 1 có săm hay không",
+      "kw2": [
+        "PG-1 dùng lốp có săm",
+        "vành PG-1 lốp thay thế"
+      ],
+      "intent": "Đối chiếu phiên bản, dấu trên vành và loại lốp chính hãng. Nêu điều phải kiểm thực tế khi xe đã thay bánh.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-yamaha-pg1-tra-loai-vanh-va-sam-truoc-khi-dat-lop",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0118",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Janus, Grande và FreeGo: chọn xe theo thao tác chống chân",
+      "kw": "Yamaha Janus Grande FreeGo chiều cao yên",
+      "kw2": [
+        "xe ga Yamaha cho người thấp",
+        "chiều cao yên Yamaha"
+      ],
+      "intent": "Bảng mẫu đúng đời, vị trí yên và quy trình thử chống chân, quay xe trong chỗ hẹp. Chiều cao ghế là đầu vào tham khảo.",
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-janus-grande-va-freego-chon-xe-theo-thao-tac-chong-chan",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1500
+    },
+    {
+      "candidate_id": "blog10k-20261129-0121",
+      "child_id": "C-BAO-DUONG",
+      "title": "Xe máy chạy toàn quãng ngắn: đọc điều kiện bảo dưỡng khắc nghiệt",
+      "kw": "xe máy chạy đường ngắn lịch kiểm tra dầu hãng",
+      "kw2": [
+        "bảo dưỡng xe chạy quãng ngắn",
+        "lịch dầu xe máy đi ít"
+      ],
+      "intent": "Rà chú thích trong sổ đúng mẫu, tách đường bụi và quãng ngắn, lập lịch theo tình huống hãng thực sự đề cập.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/bao-duong-lan-dau-cho-xe-may-moi-thuong-kiem-tra-nhung-gi-va-nguoi-thue-dai-han/"
+      ],
+      "subtopic": "tech-xe-may-chay-toan-quang-ngan-doc-dieu-kien-bao-duong-khac-nghiet",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0126",
+      "child_id": "C-BAO-DUONG",
+      "title": "Lọc gió giấy và lọc tẩm dầu: nhận biết mục thay hay vệ sinh",
+      "kw": "lọc gió giấy tẩm dầu xe máy rửa được không",
+      "kw2": [
+        "lọc gió tẩm dầu xe tay ga",
+        "lọc giấy có rửa được không"
+      ],
+      "intent": "Bảng loại lọc từ sổ từng mẫu và cách đọc hướng dẫn. Đưa phương pháp xác nhận linh kiện đúng mã.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/loc-gio-xe-may-ban-dau-hieu-khi-di-xe-va-luc-nao-can-ve-sinh-hay-thay/"
+      ],
+      "subtopic": "tech-loc-gio-giay-va-loc-tam-dau-nhan-biet-muc-thay-hay-ve-sinh",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0127",
+      "child_id": "C-BAO-DUONG",
+      "title": "Mô-men siết trong sổ xe: đọc N·m và xác định đúng vị trí",
+      "kw": "đọc mô men siết trong sách xe máy Nm",
+      "kw2": [
+        "mô men siết Nm xe máy",
+        "tra torque sách xe máy"
+      ],
+      "intent": "Giải nghĩa đơn vị, ví dụ đọc một bảng hãng và chỉ ra những mục nên giao thợ theo sổ dịch vụ.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/hoi-dap/2026/10/11/thay-oc-hoac-bu-long-long-mat-tren-xe-thue-tu-siet-hay-bao-cua-hang/"
+      ],
+      "subtopic": "tech-momen-siet-trong-so-xe-doc-nm-va-xac-dinh-dung-vi-tri",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0128",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Xe máy nhập khẩu: nối mẫu bán với hồ sơ số loại",
+      "kw": "xe nhập đọc số loại từ bản công khai nhiên liệu",
+      "kw2": [
+        "tra số loại xe máy nhập",
+        "hồ sơ công khai xe máy nhập"
+      ],
+      "intent": "Ví dụ kiểm tra tên thương mại, số loại, cấu hình và nguồn của lô nhập khẩu trước khi so thông số xe.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/an-toan-phap-ly/2026/10/15/mua-mo-to-phan-khoi-lon-nhap-khau-o-ha-noi-to-khai-hai-quan-giay-kiem-tra-chat-l/"
+      ],
+      "subtopic": "tech-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0135",
+      "child_id": "C-DIEM-DEN",
+      "title": "Dùng Hà Nội Go để xác minh điểm đến và lối vào làng nghề",
+      "kw": "Hà Nội Go tra địa chỉ bãi xe làng nghề",
+      "kw2": [
+        "Hà Nội Go làng nghề",
+        "bản đồ làng nghề xe máy"
+      ],
+      "intent": "Từng bước từ hồ sơ địa điểm tới địa chỉ và đầu mối. Ghi bằng chứng khi giờ đón khách và chỗ đỗ thiếu nguồn chính thức.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/lang-may-tre-dan-phu-vinh-o-chuong-my-bang-xe-may-di-xem-tho-dan-the-nao/"
+      ],
+      "subtopic": "local-dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe",
+      "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0149",
+      "child_id": "C-KY-NANG-THOI-TIET",
+      "title": "Đến điểm sạc sau mưa: đối chiếu điều kiện sạc theo tài liệu xe",
+      "kw": "chỗ sạc xe điện sau mưa dấu hiệu kiểm tra",
+      "kw2": [
+        "sạc xe điện sau mưa",
+        "kiểm tra cổng sạc xe máy điện"
+      ],
+      "intent": "Checklist quan sát, vị trí đỗ, cổng kết nối và điều kiện ngừng sạc theo tài liệu. Đưa mẫu báo hỗ trợ khi chỗ sạc chưa đạt.",
+      "links": [
+        "/ky-nang/thoi-tiet-va-duong-sa/",
+        "/ky-nang/",
+        "/xe-may/2026/10/04/xe-dien-khong-nhan-sac-cac-buoc-kiem-tra-ban-dau/"
+      ],
+      "subtopic": "ride-den-diem-sac-sau-mua-doi-chieu-dieu-kien-sac-theo-tai-lieu-xe",
+      "audience": "Người sử dụng xe máy cần hướng dẫn thao tác",
+      "location_scope": "Việt Nam",
+      "word_target": 1500
+    },
+    {
+      "candidate_id": "blog10k-20261129-0150",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ABS khi vào cua: đọc khác biệt với ABS thông thường",
+      "kw": "cornering abs và abs xe máy khác gì",
+      "kw2": [
+        "cornering ABS là gì",
+        "Bosch MSC xe máy"
+      ],
+      "intent": "Tách chức năng theo hệ thống, dữ liệu tư thế xe và cách xác nhận mẫu được trang bị. Tránh coi là hướng dẫn phanh gấp khi nghiêng.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/xe-tay-ga-co-abs-va-khong-co-abs-khac-biet-khi-phanh-gap-tren-mat-duong-uot-o-ha/"
+      ],
+      "subtopic": "tech-abs-khi-vao-cua-doc-khac-biet-voi-abs-thong-thuong",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0151",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ABS một kênh và hai kênh: tra thông số trước khi chọn xe",
+      "kw": "ABS một kênh và hai kênh nhận biết",
+      "kw2": [
+        "ABS 1 kênh 2 kênh xe máy",
+        "ABS bánh sau"
+      ],
+      "intent": "Bảng kênh ABS, bánh được hỗ trợ và số liệu hãng theo phiên bản, phân biệt cảm biến điều khiển và dấu hiệu quan sát.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/air-blade-160-co-abs-banh-truoc-van-phai-dung-phanh-sau-va-cam-giac-rung-tay-pha/"
+      ],
+      "subtopic": "tech-abs-mot-kenh-va-hai-kenh-tra-thong-so-truoc-khi-chon-xe",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1500
+    },
+    {
+      "candidate_id": "blog10k-20261129-0157",
+      "child_id": "C-XE-DIEN",
+      "title": "Nhãn năng lượng xe máy điện: đọc Wh/km và kiểu loại",
+      "kw": "đọc nhãn năng lượng xe máy điện Cục đăng kiểm Wh km",
+      "kw2": [
+        "Wh trên km xe máy điện",
+        "tem năng lượng xe máy điện"
+      ],
+      "intent": "Tách năng lượng/số km theo điều kiện công bố, so với kWh tại ổ sạc và yêu cầu khớp số loại khi so xe.",
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/doc-thong-so-xe-may-dien-dien-ap-ah-va-cong-suat-noi-gi-ve-quang-duong/"
+      ],
+      "subtopic": "tech-nhan-nang-luong-xe-may-dien-doc-whkm-va-kieu-loai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1500
+    },
+    {
+      "candidate_id": "blog10k-20261129-0162",
+      "child_id": "C-KY-NANG-GUI-XE",
+      "title": "Bãi trông xe số ở Hà Nội: tra thông tin trước khi thanh toán",
+      "kw": "hà nội tra dịch vụ công trông giữ xe số quét QR",
+      "kw2": [
+        "trông giữ xe số Hà Nội",
+        "bãi giữ xe số hóa Hà Nội"
+      ],
+      "intent": "Chỉ ra nguồn quản lý và đầu mối công bố, kiểm chứng định danh bãi; phân biệt nguồn chủ bãi với mã thanh toán không rõ.",
+      "links": [
+        "/ky-nang/gui-xe-va-giu-xe/",
+        "/ky-nang/"
+      ],
+      "subtopic": "local-bai-trong-xe-so-o-ha-noi-tra-thong-tin-truoc-khi-thanh-toan",
+      "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    }
+  ]
+}

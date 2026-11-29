@@ -1,0 +1,46 @@
+{
+  "date_vn": "2026-11-29",
+  "baseline_head": "1c1c0b388668662c22a5ecd0598e05a541754475",
+  "matrix_sha256": "3e1ca3ca3c7ad2ab46e31732d057954ca3184a8554c6ffdc323a9241a87fe3c6",
+  "existing_articles": 6320,
+  "sitemap_urls": 7118,
+  "queue": {
+    "planned": 92,
+    "review_live": 10,
+    "blocked": 1,
+    "ledger": {
+      "candidates": 0,
+      "rejected": 6,
+      "materialized": 5471
+    }
+  },
+  "keywords": 7875,
+  "keyword_sources": {
+    "GSC": 2178,
+    "Google Autocomplete": 5464,
+    "Gợi ý câu hỏi miễn phí": 173,
+    "Heading nguồn": 404,
+    "Biên tập có nguồn": 164
+  },
+  "draft_topics_reviewed": 164,
+  "topics_ready": 88,
+  "hold": 36,
+  "rejected_this_round": 40,
+  "target_gap_live": 3680,
+  "gap_after_planned_and_ready": 3500,
+  "batch_sizes": {
+    "B10K-01": 50,
+    "B10K-02": 38
+  },
+  "gsc_snapshot": "08/10–15/11/2026",
+  "qa": {
+    "stage": "PASS",
+    "stage_note": "Stage hai lô 50 và 38 trong worktree tách riêng. CLI verify xác nhận 88 ứng viên và 0 vi phạm G1–G9. 232 liên kết đích có trong sitemap.",
+    "writers": "PASS",
+    "writers_note": "Bộ mô phỏng nhiều writer chạy 13 ca: 12 đạt, 1 skip. Bộ kiểm hợp đồng pool đạt 6/6. Cấu hình repo: 12 slot, tối đa 10 ID/slot, 30 ID/run và publisher chia cặp 2.",
+    "markup": "HTML trang chủ có 1 khối JSON-LD parse được, gồm Organization, LocalBusiness, PostalAddress, OpeningHoursSpecification và WebSite. Không thấy Microdata hoặc RDFa trong HTML nguồn. Chưa dùng validator ngoài hoặc DOM render."
+  },
+  "status": "PARTIAL_RESEARCH_READY",
+  "resume": "So Matrix tại HEAD mới, rà lại các nhóm thiếu bằng chứng. Stage các lô đã chấp nhận qua quy trình Factory khi có chỉ thị sản xuất.",
+  "article_id_policy": "Factory chỉ cấp BLG-ID khi materialize. Candidate ID ổn định cho nghiên cứu."
+}
