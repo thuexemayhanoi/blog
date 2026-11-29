@@ -14,7 +14,9 @@ article_id: BLG-02878
 writer: W2
 ---
 
-Nắm cách đọc địa chỉ ngõ ngách Hà Nội là việc nên làm ngay tuần đầu. Chủ nhà trọ nhắn: "Số 9, hẻm 120/25/8, phố X", bạn chạy tới đầu phố và thấy hàng chục lối nhỏ hai bên mà không biết bắt đầu từ đâu. Bài này giải thích logic của chuỗi số đó, để bạn tìm nhà trong ngõ bằng xe máy gọn gàng hơn.
+Cách đọc địa chỉ ngõ ngách Hà Nội đi từ ngoài vào trong: phố, ngõ, ngách, hẻm, rồi tới số nhà. Với chuỗi gạch chéo như 120/25/8, số đầu là ngõ 120, số giữa là ngách 25, số cuối là hẻm 8.
+
+Chủ nhà trọ nhắn: "Số 9, hẻm 120/25/8, phố X", bạn chạy tới đầu phố và thấy hàng chục lối nhỏ hai bên mà không biết bắt đầu từ đâu. Hiểu logic của chuỗi số đó, bạn tìm nhà trong ngõ bằng xe máy gọn gàng hơn.
 
 ## Cách đọc địa chỉ ngõ ngách Hà Nội: ba tầng lối đi
 
@@ -82,7 +84,7 @@ Thêm một lưu ý: sau đợt sắp xếp lại đơn vị hành chính, có �
 
 Nếu bạn ở trọ trong ngõ suốt chuyến đi, chụp lại ảnh biển ngõ, biển ngách và cổng nhà ngay ngày đầu. Lần sau quay về muộn, chỉ cần so ảnh là biết mình đã rẽ đúng.
 
-Hỏi chủ nhà chỗ để xe qua đêm và giờ đóng cổng ngõ, vì một số ngõ có cổng chung. Khi nhận xe ở Nguyễn Tú, 112 Nguyễn Văn Cừ, Long Biên, bạn có thể nhắn trước địa chỉ nơi ở để hỏi lối đi thuận từ cửa hàng về.
+Hỏi chủ nhà chỗ để xe qua đêm và giờ đóng cổng ngõ, vì một số ngõ có cổng chung. Khi nhận xe ở Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên (mở cửa 09:00–21:00), bạn có thể nhắn trước địa chỉ nơi ở để hỏi lối đi thuận từ cửa hàng về.
 
 Muốn đọc thêm các thắc mắc hay gặp của người mới, bạn xem chuyên mục [hỏi đáp cho người mới](/hoi-dap/hoi-dap-nguoi-moi/) hoặc toàn bộ mục [hỏi đáp](/hoi-dap/) của blog.
 

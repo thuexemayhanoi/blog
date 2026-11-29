@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Không ít người lái ô tô đã nhiều năm nhưng chưa từng thi bằng xe máy, rồi một hôm cần chạy xe máy quanh Hà Nội và tự hỏi: có bằng ô tô lái được xe máy không? Câu hỏi càng rối vì luật mới có hạng B1 khác hẳn B1 cũ. Bài này đọc thẳng điều khoản để trả lời.
+Có bằng ô tô lái được xe máy không? Không: hạng B mới, cũng như B2 hay B1 cấp trước năm 2025, đều không gồm xe mô tô hai bánh; muốn lái xe máy số hay xe ga cần thêm bằng A1 hoặc A. Riêng B1 cấp theo luật mới là bằng mô tô ba bánh, gồm cả xe hạng A1.
+
+Không ít người lái ô tô đã nhiều năm nhưng chưa từng thi bằng xe máy, rồi một hôm cần chạy xe máy quanh Hà Nội và gặp đúng thắc mắc này. Câu hỏi càng rối vì luật mới có hạng B1 khác hẳn B1 cũ. Bài này đọc thẳng điều khoản để trả lời.
 
 ## Bằng ô tô lái được xe máy không: câu trả lời ngắn
 
@@ -27,7 +29,7 @@ Nguyên tắc nằm ở khoản 1 Điều 56: người lái xe phải có giấy
 
 Điểm d khoản 1 Điều 57 liệt kê phạm vi hạng B gồm: xe ô tô chở người đến 08 chỗ (không kể chỗ của người lái xe); xe ô tô tải và ô tô chuyên dùng có khối lượng toàn bộ theo thiết kế đến ba nghìn năm trăm kilôgam; và các loại ô tô đó khi kéo rơ moóc nhỏ theo giới hạn ghi trong luật.
 
-Không có chữ nào về mô tô. Các hạng ô tô cao hơn như C1, C, D1, D2, D chỉ "kéo theo" các loại xe của hạng B và những hạng ô tô thấp hơn. Xe mô tô hai bánh thuộc hạng A1 (đến 125 cm3 hoặc động cơ điện đến 11 kW) và hạng A (trên mức đó), theo điểm a và b cùng khoản.
+Không có chữ nào về mô tô. Các hạng ô tô cao hơn như C1, C, D1, D2, D chỉ "kéo theo" các loại xe của hạng B và những hạng ô tô thấp hơn. Xe mô tô hai bánh thuộc hạng A1 (đến 125 cm3 hoặc động cơ điện đến 11 kW) và hạng A (trên mức đó), theo điểm a và b cùng khoản. Vậy có bằng B có được lái xe máy không? Không, phải thi thêm hạng A1 hoặc A.
 
 ## Bằng B2 có đi xe máy được không
 

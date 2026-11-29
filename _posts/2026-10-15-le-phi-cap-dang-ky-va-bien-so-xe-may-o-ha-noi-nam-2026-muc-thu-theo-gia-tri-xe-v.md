@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Phí biển số xe máy Hà Nội là khoản người mua xe mới thường hỏi sau cùng nhưng nên hỏi trước tiên: nộp bao nhiêu, có tính theo giá trị xe không, ai được miễn. Về số tiền, bài không nêu con số nào, vì các nguồn tra được ghi không giống nhau; phần còn lại giải thích cách mức thu được sắp xếp để bạn tự đối chiếu với bảng chính thức.
+Phí biển số xe máy Hà Nội năm 2026 (lệ phí đăng ký, cấp biển, hay tiền biển) thu theo Thông tư 155/2025/TT-BTC: Hà Nội thuộc khu vực I, xe máy cấp mới chia ba bậc theo giá trị xe. Bài không nêu số tiền, vì các nguồn tra được ghi không giống nhau; phần còn lại giải thích cách mức thu được sắp xếp để bạn tự đối chiếu với bảng chính thức.
 
 Điều luật trích nguyên văn từ Luật số 36/2024/QH15, đối chiếu qua văn bản hợp nhất số 55/VBHN-VPQH. Văn bản về lệ phí chỉ theo tóm tắt của các trang pháp luật và báo, chưa đối chiếu Công báo, và có thể đã đổi.
 
@@ -27,7 +27,7 @@ Theo tóm tắt, các nguồn nhắc nhiều nhất Thông tư 155/2025/TT-BTC c
 
 ## Mức thu theo giá trị xe: cấu trúc các nguồn mô tả
 
-Theo các tóm tắt, mức thu chia theo khu vực. Hà Nội cùng Thành phố Hồ Chí Minh thuộc khu vực I, tính trên toàn thành phố, không phân biệt nội thành hay ngoại thành; nơi còn lại thuộc khu vực II. Ở khu vực I, xe máy chia ba bậc theo giá trị xe, bậc cao hơn nộp nhiều hơn.
+Theo các tóm tắt, mức phí đăng ký xe máy chia theo khu vực. Hà Nội cùng Thành phố Hồ Chí Minh thuộc khu vực I, tính trên toàn thành phố, không phân biệt nội thành hay ngoại thành; nơi còn lại thuộc khu vực II. Ở khu vực I, xe máy chia ba bậc theo giá trị xe, bậc cao hơn nộp nhiều hơn.
 
 Xe của bạn rơi vào bậc nào và mức bao nhiêu thì bài không nêu, vì ba lý do:
 

@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Sau mổ khi nào đi xe máy là câu hỏi của người vừa xuất viện sau một ca phẫu thuật nhỏ, thấy sức khỏe khá lên từng ngày và muốn tự chạy xe đi làm, đi chợ hay đón con như trước. Xe máy khác nhiều so với ngồi trên xe công nghệ: bạn phải giữ thăng bằng, dắt và dựng xe, bóp phanh, quay cổ nhìn gương và phản ứng nhanh. Bài nói vì sao quyết định thuộc về bác sĩ điều trị, gây mê, thuốc giảm đau và cơn đau ảnh hưởng thế nào đến việc lái, điều luật về sức khỏe của người lái, cách nhờ người chở những ngày đầu, cách tập lại khi bác sĩ cho phép và những dấu hiệu nên dừng. Đây không phải bài y tế: bài không chẩn đoán, không nêu thuốc và không thay lời bác sĩ.
+Sau mổ khi nào đi xe máy? Không có mốc ngày chung: bác sĩ điều trị của bạn quyết định, và chỉ nên tự lái lại khi đã phanh gấp, quay cổ nhìn gương mà không đau và thuốc đang dùng không gây buồn ngủ.
+
+Đó là câu hỏi của người vừa xuất viện sau một ca phẫu thuật nhỏ, thấy sức khỏe khá lên từng ngày và muốn tự chạy xe đi làm, đi chợ hay đón con như trước. Xe máy khác nhiều so với ngồi trên xe công nghệ: bạn phải giữ thăng bằng, dắt và dựng xe, bóp phanh, quay cổ nhìn gương và phản ứng nhanh. Bài đi từ lời bác sĩ, thuốc giảm đau, điều luật đến cách tập lại và dấu hiệu nên dừng. Đây không phải bài y tế: bài không chẩn đoán, không nêu thuốc và không thay lời bác sĩ.
 
 Bài không biết loại phẫu thuật của bạn, không nêu mốc ngày cụ thể và không có dữ kiện về chính sách của tiệm. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -29,7 +31,7 @@ Các hướng dẫn sau mổ mà bài đọc được từ bệnh viện nước
 
 Lái xe máy cần cả thân người: tay bóp phanh và vặn ga, chân đạp phanh hoặc gác chân, thân giữ thăng bằng, cổ quay để nhìn gương và nhìn điểm mù. Khi xe phanh gấp, bạn có thể phải dùng sức bụng, vai và tay để giữ xe. Dắt xe lùi hay dựng xe lên chân chống cũng cần lực.
 
-Nếu vết mổ ở bụng, vai, tay hay chân, những động tác ấy có thể gây đau hoặc làm bạn chậm đi một nhịp. Một hướng dẫn mà bài đọc được nêu rõ: người đã mổ ở tay hoặc chân chỉ nên lái khi kiểm soát hoàn toàn xe và có thể phanh khẩn cấp. Bài chuyển ý ấy sang xe máy như một cách tự kiểm tra, không phải quy định.
+Đau vết mổ khi lái xe máy là điều cần tính trước nếu vết mổ ở bụng, vai, tay hay chân: những động tác ấy có thể gây đau hoặc làm bạn chậm đi một nhịp. Một hướng dẫn mà bài đọc được nêu rõ: người đã mổ ở tay hoặc chân chỉ nên lái khi kiểm soát hoàn toàn xe và có thể phanh khẩn cấp. Bài chuyển ý ấy sang xe máy như một cách tự kiểm tra, không phải quy định.
 
 ## Gây mê, thuốc giảm đau và cơn đau làm chậm phản xạ
 
@@ -45,7 +47,7 @@ Bài không nêu tiêu chuẩn cụ thể và không kết luận người mới
 
 ## Những ngày đầu: nhờ người chở, đi xe công nghệ hoặc đi bộ đoạn ngắn
 
-Trong những ngày đầu sau xuất viện, hãy nhờ người nhà chở, gọi xe công nghệ, đi taxi hoặc đi bộ những quãng ngắn. Nếu cần đi xa, hãy chia nhỏ chuyến đi và nghỉ nhiều. Đừng ép bản thân tự lái chỉ vì thấy tiện.
+Mới xuất viện có tự chạy xe máy được không? Khi bác sĩ chưa cho phép thì chưa nên: trong những ngày đầu, hãy nhờ người nhà chở, gọi xe công nghệ, đi taxi hoặc đi bộ những quãng ngắn. Nếu cần đi xa, hãy chia nhỏ chuyến đi và nghỉ nhiều. Đừng ép bản thân tự lái chỉ vì thấy tiện.
 
 Nếu bạn đang thuê xe ở Hà Nội và vừa mổ, hãy cân nhắc trả xe sớm hoặc gia hạn khi bạn đã được phép lái, thay vì tự lái khi chưa chắc. Chính sách gia hạn hay trả sớm thuộc về tiệm; bài không có dữ kiện, nên hãy hỏi và xác nhận trực tiếp.
 

@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Quay đầu ở ngã tư có đèn là thao tác nhiều người đi xe máy ở Hà Nội làm mà không rõ bản thân có được phép: đèn xanh bật, phía trước không có chỗ quay, bạn nhìn vòng sang bên trái và tự hỏi có quay ngay tại ngã tư được không. Luật và quy chuẩn có vài điều liên quan, nhưng không phải điều nào cũng nói đúng tình huống này. Bài đọc Điều 11 và Điều 15 của Luật Trật tự, an toàn giao thông đường bộ cùng phần đèn mũi tên của QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý cách quay đầu an toàn. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Quay đầu ở ngã tư có đèn được QCVN 41:2024/BGTVT cho phép theo đèn mũi tên xanh rẽ trái, nếu không có báo hiệu cấm quay đầu; Điều 15 khoản 4 Luật Trật tự, an toàn giao thông đường bộ còn cấm quay đầu trên phần đường dành cho người đi bộ qua đường. Ngã tư đèn xanh có được quay đầu không khi chỉ có đèn xanh tròn, không mũi tên? Bài không kết luận, vì điều quyết định thường là biển báo và vạch kẻ ở từng ngã tư.
+
+Đây là thao tác nhiều người đi xe máy ở Hà Nội làm mà không rõ bản thân có được phép: đèn xanh bật, phía trước không có chỗ quay, bạn nhìn vòng sang bên trái và tự hỏi có quay ngay tại ngã tư được không. Luật và quy chuẩn có vài điều liên quan, nhưng không phải điều nào cũng nói đúng tình huống này. Bài đọc Điều 11 và Điều 15 của Luật Trật tự, an toàn giao thông đường bộ cùng phần đèn mũi tên của QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý cách quay đầu an toàn. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu mức xử phạt, không biết ngã tư cụ thể của bạn có biển, vạch hay đèn nào và không đánh giá hành vi của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -63,7 +65,7 @@ Nếu bạn quyết định quay đầu theo đèn mũi tên, hãy bật xi nhan
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Tiệm có hướng dẫn riêng cho khách về những nút giao dễ quay đầu nhầm, và xử lý thế nào nếu thông báo vi phạm gửi về biển số xe thuê: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Tiệm có hướng dẫn riêng cho khách về những nút giao dễ quay đầu nhầm hay không, và xử lý thế nào nếu thông báo vi phạm gửi về biển số xe thuê: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
 
 Đây là thông tin chung, có thể thay đổi, không thay tư vấn pháp lý riêng. Xem thêm các bài khác trong chuyên mục [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/) và trang [an toàn và pháp lý](/an-toan-phap-ly/).
 

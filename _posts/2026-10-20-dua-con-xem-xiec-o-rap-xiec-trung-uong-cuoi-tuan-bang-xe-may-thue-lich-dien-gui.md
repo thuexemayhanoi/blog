@@ -14,7 +14,9 @@ article_id: BLG-05682
 writer: W2
 writer_session: s-claudeb-w2
 ---
-Cuối tuần nào cũng có phụ huynh gọi cho tôi hỏi thuê xe để đưa con đi xem xiếc ở Rạp xiếc Trung ương. Không ít nhà đến nơi mới biết suất đã kín vé hoặc tuần đó rạp không diễn. Buổi đi chơi với trẻ nhỏ chỉ trọn vẹn khi lịch diễn, giờ nhận xe, chỗ gửi xe và cách chở bé được tính trước.
+Đưa con đi xem xiếc ở Rạp xiếc Trung ương (67-69 Trần Nhân Tông, cạnh công viên Thống Nhất) bằng xe máy thuê, hãy làm bốn việc: xem lịch diễn trên kênh chính thức của Liên đoàn Xiếc Việt Nam, xếp giờ nhận xe theo suất diễn, đến sớm để gửi xe, và cho bé đội mũ bảo hiểm vừa đầu.
+
+Cuối tuần nào cũng có phụ huynh gọi cho tôi hỏi thuê xe cho chuyến đi như thế. Không ít nhà đến nơi mới biết suất đã kín vé hoặc tuần đó rạp không diễn. Buổi đi chơi với trẻ nhỏ chỉ trọn vẹn khi lịch diễn, giờ nhận xe, chỗ gửi xe và cách chở bé được tính trước.
 
 ## Kiểm tra lịch diễn trước khi đưa con đi xem xiếc
 
@@ -37,13 +39,13 @@ Cửa hàng của tôi mở cửa từ 09:00 đến 21:00 và không giao nhận
 
 1. Suất buổi sáng: nếu suất bắt đầu gần giờ cửa hàng mở, nhận xe từ chiều hôm trước để sáng hôm sau dắt xe ra là đi.
 2. Suất buổi chiều: nhận xe buổi sáng, đổ xăng, chạy thử quanh Bồ Đề cho quen tay trước khi chở bé.
-3. Suất buổi tối: xem xong khó kịp trả xe trước giờ đóng cửa, nên thuê qua đêm, trả sáng hôm sau; cách tính ngày hỏi cửa hàng lúc đặt xe.
+3. Suất buổi tối: xem xong khó kịp trả xe trước giờ đóng cửa, nên thuê qua đêm, trả sáng hôm sau; một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe.
 
-Về giá, Honda Wave là 150.000 đ/ngày, Honda Vision và Honda Air Blade là 200.000 đ/ngày; giá theo tuần, theo tháng có ở trang [bảng giá thuê xe](/bang-gia/). Chở bé, tôi hay gợi ý xe tay ga như Vision: yên rộng, có cốp để túi đồ. Giấy tờ và các bước nhận xe có ở mục [thuê xe máy theo ngày](/thue-xe/thue-ngay/); đặt cọc được xác nhận trực tiếp khi đặt xe.
+Về giá, Honda Wave là 150.000 đ/ngày, Honda Vision và Honda Air Blade là 200.000 đ/ngày; giá theo tuần, theo tháng có ở trang [bảng giá thuê xe](/bang-gia/). Chở bé, tôi hay gợi ý xe tay ga như Vision: yên rộng, có cốp để túi đồ. Giấy tờ và các bước nhận xe có ở mục [thuê xe máy theo ngày](/thue-xe/thue-ngay/); tiền đặt cọc từ 2.000.000 đ đến 5.000.000 đ tùy dòng xe, được xác nhận trực tiếp khi đặt xe.
 
 ## Chở bé an toàn trên xe máy thuê
 
-- Mũ bảo hiểm vừa đầu bé; mũ người lớn sẽ lỏng, xoay lệch khi phanh. Nhà có mũ trẻ em thì mang theo; cửa hàng có kèm mũ cỡ nhỏ hay không thì hỏi khi đặt xe.
+- Mũ bảo hiểm vừa đầu bé; mũ người lớn sẽ lỏng, xoay lệch khi phanh. Nhà có mũ trẻ em thì mang theo; xe thuê có kèm mũ bảo hiểm khi nhận, còn mũ cỡ nhỏ cho bé có hay không thì hỏi khi đặt xe.
 - Bé ngồi sau ôm eo người lái, không đứng ở sàn để chân phía trước xe tay ga.
 - Mở gác chân sau cho bé đặt chắc, để ý chân bé không gần ống xả nóng.
 - Cho bé đi giày có quai hậu, không đi dép lê dễ tuột.

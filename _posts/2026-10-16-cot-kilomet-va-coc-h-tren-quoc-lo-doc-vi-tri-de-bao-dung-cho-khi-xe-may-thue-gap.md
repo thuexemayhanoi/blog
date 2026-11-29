@@ -19,7 +19,7 @@ Cuộc gọi khó xử lý nhất với tiệm tôi là khách báo "xe chết m
 
 ## Cách đọc cột kilômét quốc lộ: ba thông tin cần lấy
 
-Cột kilômét hiện thực hiện theo QCVN 41:2024/BGTVT về báo hiệu đường bộ, ban hành kèm Thông tư 51/2024/TT-BGTVT, áp dụng từ 01/01/2025. Đứng trước một cột, bạn cần lấy đủ ba thứ:
+Cột kilômét, gọi tắt là cột km, là cột mốc bên lề đường ghi tuyến, lý trình và địa danh phía trước; quy cách hiện thực hiện theo QCVN 41:2024/BGTVT về báo hiệu đường bộ, ban hành kèm Thông tư 51/2024/TT-BGTVT, áp dụng từ 01/01/2025. Đứng trước một cột, bạn cần lấy đủ ba thứ:
 
 1. **Ký hiệu tuyến:** QL.1, QL.5, QL.6… cho biết bạn đang ở quốc lộ nào.
 2. **Số km lý trình:** con số đi kèm chữ Km, là khoảng cách tính từ điểm gốc của tuyến.
@@ -39,7 +39,7 @@ Mỗi mặt cột có thể ghi nội dung khác nhau, nên đừng đoán qua m
 
 ## Cọc H trên quốc lộ: chia nhỏ từng 100 m
 
-Giữa hai cột kilômét liền nhau là các cọc H, còn gọi là cọc 100 m. Mỗi km có chín cọc, cách nhau 100 m, đánh số lần lượt H1, H2 đến H9. Có đoạn cọc được gắn dạng tấm lên dải phân cách hoặc hộ lan.
+Cọc H trên quốc lộ là cọc mốc giao thông đặt giữa hai cột kilômét liền nhau, còn gọi là cọc 100 m. Mỗi km có chín cọc, cách nhau 100 m, đánh số lần lượt H1, H2 đến H9. Có đoạn cọc được gắn dạng tấm lên dải phân cách hoặc hộ lan.
 
 Ghép cột km với cọc H, bạn có lý trình đầy đủ. Đứng ở cọc H4 sau cột Km 23 nghĩa là bạn ở Km23+400, tức 400 m sau cột Km 23 theo chiều tăng của lý trình.
 

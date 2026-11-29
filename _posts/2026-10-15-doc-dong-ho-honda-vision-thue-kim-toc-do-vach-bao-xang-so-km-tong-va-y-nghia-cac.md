@@ -15,9 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Đồng hồ Honda Vision gồm ba vùng: tốc độ tính theo km/h, mức xăng cùng số km tổng, và các đèn báo như xi nhan, đèn pha, đèn lỗi phun xăng FI. Đèn FI sáng liên tục hoặc nhấp nháy khi đang chạy là lúc tấp vào lề và gọi tiệm.
+
 Lần đầu ngồi lên chiếc Honda Vision vừa nhận ở tiệm, nhiều người chỉ kịp thấy một mặt đồng hồ tròn với vài con số và mấy biểu tượng nhỏ, rồi cứ thế chạy ra phố. Đồng hồ honda vision không khó đọc, nhưng nếu không biết chỗ nào báo tốc độ, chỗ nào báo xăng và đèn nào là cảnh báo thật, bạn sẽ bỏ lỡ đúng những tín hiệu cần chú ý nhất. Bài này dành cho người mới lái xe ga và khách du lịch thuê Vision ở Hà Nội.
 
-Lưu ý trước: Vision đã qua nhiều đời, nên mặt đồng hồ không giống hệt nhau giữa các xe. Có xe báo tốc độ bằng kim, có xe hiển thị bằng số; vị trí và số lượng đèn báo cũng tùy đời. Bài viết mô tả theo chức năng, còn chiếc xe cụ thể bạn thuê thì nhờ nhân viên chỉ tận tay lúc giao xe.
+Lưu ý trước: Vision đã qua nhiều đời, nên mặt đồng hồ không giống hệt nhau giữa các xe. Có xe báo tốc độ bằng kim, có xe hiển thị bằng số; vị trí và số lượng đèn báo cũng tùy đời. Bài viết mô tả theo chức năng, còn chiếc xe cụ thể bạn thuê thì nhờ nhân viên chỉ tận tay lúc giao xe. Xe Vision có đồng hồ xem giờ không? Trang sản phẩm Vision hiện hành của Honda Việt Nam chỉ nêu màn hình LCD hiển thị số quãng đường và mức nhiên liệu, không nhắc chức năng xem giờ; chiếc bạn thuê có hiển thị giờ hay không thì hỏi nhân viên lúc nhận xe.
 
 ## Bố cục đồng hồ Honda Vision: ba vùng cần biết
 
@@ -37,7 +39,7 @@ Trong phố, phần lớn thời gian bạn chạy chậm theo dòng xe. Đồng
 
 ## Vạch báo xăng: đọc thế nào cho khỏi hụt
 
-Mức xăng được báo bằng kim hoặc bằng các vạch trên màn hình, tùy đời xe. Càng nhiều vạch sáng là càng nhiều xăng; kiểu kim thì gần chữ F là đầy, gần chữ E là sắp hết.
+Cách xem vạch xăng xe Vision: mức xăng được báo bằng kim hoặc bằng các vạch trên màn hình, tùy đời xe. Càng nhiều vạch sáng là càng nhiều xăng; kiểu kim thì gần chữ F là đầy, gần chữ E là sắp hết.
 
 Ba điều người thuê xe hay hiểu nhầm:
 
@@ -49,7 +51,7 @@ Cách canh xăng theo từng kiểu lộ trình có trong bài [canh kim xăng H
 
 ## Xem số km Honda Vision: số tổng và số chuyến
 
-Số km tổng, hay ODO, cho biết xe đã chạy tổng cộng bao nhiêu km. Trên Vision, số này nằm trong ô hiển thị nhỏ, thường cùng chỗ với báo xăng. Một số đời có thêm chế độ đếm km theo chuyến, bấm nút trên đồng hồ để chuyển; xe không có nút này thì chỉ có số tổng.
+Số km tổng, hay ODO, cho biết xe đã chạy tổng cộng bao nhiêu km. Cách xem số km trên xe máy Vision: số này nằm trong ô hiển thị nhỏ, thường cùng chỗ với báo xăng. Một số đời có thêm chế độ đếm km theo chuyến, bấm nút trên đồng hồ để chuyển; xe không có nút này thì chỉ có số tổng.
 
 Với người thuê, số km tổng có hai công dụng:
 

@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Đèn đỏ ở đầu cầu Chương Dương còn hơn nửa phút, bạn dừng chiếc Yamaha Sirius thuê và máy bỗng im bặt. Sirius chết máy khi dừng đèn là chuyện người mới đi xe số gặp khá thường, và phần lớn không phải do xe hỏng mà do thao tác lúc giảm tốc. Bài này dành cho khách thuê chạy trong nội thành Hà Nội: vì sao Sirius hay tắt đúng lúc dừng, cách đề lại trong khoảng thời gian đèn đỏ mà không cản dòng xe phía sau, và khi nào nên báo cửa hàng.
+Sirius chết máy khi dừng đèn đỏ thường vì xe dừng hẳn khi còn ở số 3, số 4, phanh gấp lúc còn ga, máy chưa ấm hoặc bình xăng sắp cạn. Khi máy tắt lúc chờ đèn, bật xi nhan phải, bóp phanh giữ xe, về số N rồi bấm đề, không vặn ga.
+
+Đèn đỏ ở đầu cầu Chương Dương còn hơn nửa phút, bạn dừng chiếc Yamaha Sirius thuê và máy bỗng im bặt. Đây là chuyện người mới đi xe số gặp khá thường, và phần lớn không phải do xe hỏng mà do thao tác lúc giảm tốc. Bài này dành cho khách thuê chạy trong nội thành Hà Nội: vì sao Sirius hay tắt đúng lúc dừng, cách đề lại trong khoảng thời gian đèn đỏ mà không cản dòng xe phía sau, và khi nào nên báo cửa hàng.
 
 ## Sirius chết máy khi dừng đèn: thường là thao tác, ít khi là hỏng
 
@@ -57,7 +59,7 @@ Nếu đèn đã xanh mà máy vẫn chưa nổ, đừng cố bấm đề giữa
 
 ## Thói quen để Sirius không tắt máy ở ngã tư
 
-Phòng bệnh luôn nhẹ hơn chữa. Vài thói quen dưới đây gần như loại bỏ được lỗi do thao tác:
+Hai nguyên nhân đầu, dừng ở số cao và phanh gấp khi còn ga, đều sửa được bằng thói quen lái:
 
 - **Nhìn đèn từ xa, trả ga sớm.** Thấy đèn đỏ hay đồng hồ đếm ngược sắp hết, nhả ga và để xe chậm dần thay vì giữ ga tới sát vạch.
 - **Về số theo nhịp giảm tốc.** Mỗi lần xe chậm thêm một mức, về một số. Đến khi xe dừng, bạn đã ở số 1 hoặc N.

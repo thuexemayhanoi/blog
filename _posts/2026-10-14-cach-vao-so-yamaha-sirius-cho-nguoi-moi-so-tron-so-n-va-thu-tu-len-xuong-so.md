@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Cách vào số xe Sirius: khi xe đã nổ máy và đứng yên ở số N, bóp phanh rồi dùng mũi chân ấn đầu trước cần số để vào số 1; muốn lên số thì trả ga rồi ấn đầu trước, muốn về số thì ấn gót vào đầu sau. Đèn N sáng trên đồng hồ là xe đang ở số không.
+
 Bạn vừa nhận một chiếc Yamaha Sirius, quen đi xe ga hoặc mới tập lái, và chưa rõ cách vào số xe Sirius ra sao: đạp đầu nào để lên số, làm sao biết xe đang ở số N, và vì sao có lúc ấn một cái xe lại nhảy từ số cao về số không. Bài này không bàn chọn số nào cho từng loại đường, mà đi vào đúng thao tác trên chiếc Sirius: cấu tạo cần số, cách tìm số N, thứ tự lên xuống từng số và chuyện số tròn, để buổi đầu cầm lái ở Hà Nội bớt lúng túng.
 
 ## Cách vào số xe Sirius: nhìn cần số và đèn báo trước khi nổ máy

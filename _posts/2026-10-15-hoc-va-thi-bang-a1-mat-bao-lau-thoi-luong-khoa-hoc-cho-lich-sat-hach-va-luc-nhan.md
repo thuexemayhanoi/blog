@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn cần có bằng xe máy trước một mốc cụ thể: ngày đi thực tập, ngày nhận việc mới hay chuyến về quê dịp nghỉ lễ. Câu hỏi đầu tiên là học bằng a1 mất bao lâu, từ lúc nộp hồ sơ đến khi cầm giấy phép. Bài này không đưa một con số chung, vì phần lớn thời gian phụ thuộc lịch của cơ sở đào tạo và kỳ sát hạch. Bài chia quá trình thành từng chặng và chỉ cách lên lịch ngược từ mốc của bạn.
+Học bằng a1 mất bao lâu không có một con số chung: tổng thời gian gồm khóa học, khoảng chờ kỳ sát hạch và thời gian chờ cấp giấy phép sau khi thi đạt, phần lớn phụ thuộc lịch của cơ sở đào tạo và kỳ sát hạch.
+
+Bạn cần có bằng xe máy trước một mốc cụ thể: ngày đi thực tập, ngày nhận việc mới hay chuyến về quê dịp nghỉ lễ. Để tính học bằng lái xe A1 mất bao lâu trong trường hợp của mình, bài chia quá trình từ lúc nộp hồ sơ đến khi cầm giấy phép thành từng chặng và chỉ cách lên lịch ngược từ mốc của bạn.
 
 ## Học bằng a1 mất bao lâu: năm chặng nối tiếp nhau
 
@@ -33,7 +35,7 @@ Trước hết, kiểm tra điều kiện tuổi. Điểm b khoản 1 Điều 59
 
 Khoản 1 Điều 60 của Luật yêu cầu người muốn có giấy phép phải được đào tạo nội dung lý thuyết và thực hành theo chương trình quy định cho từng hạng. Theo khoản 8 Điều 60 (văn bản hợp nhất số 55/VBHN-VPQH), Bộ trưởng Bộ Xây dựng quy định chương trình đào tạo lái xe.
 
-Luật không ghi số giờ học cho hạng A1; con số đó nằm trong văn bản về chương trình đào tạo. Chúng tôi chưa đối chiếu được nguyên văn chương trình hiện hành, nên không nêu số giờ.
+Luật không ghi số giờ học cho hạng A1; con số đó nằm trong Thông tư 14/2025/TT-BXD về đào tạo lái xe, sửa đổi bởi Thông tư 17/2026/TT-BXD từ ngày 01/7/2026. Chúng tôi chưa đối chiếu được nguyên văn chương trình hiện hành, nên không nêu số giờ.
 
 Hãy hỏi cơ sở đào tạo cụ thể:
 

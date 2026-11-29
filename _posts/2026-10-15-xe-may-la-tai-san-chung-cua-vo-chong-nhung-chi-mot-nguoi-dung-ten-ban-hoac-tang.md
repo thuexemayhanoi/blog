@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bán xe tài sản chung vợ chồng thường bắt đầu từ một chi tiết nhỏ: giấy đăng ký chỉ ghi tên chồng hoặc vợ, người đứng tên định ký bán, còn người mua hay người được tặng lo sang tên có bị vướng. Bài nói luật nêu gì, ai nên ký, ký những gì và người nhận cần soát gì.
+Bán xe tài sản chung vợ chồng khi chỉ một người đứng tên: cách an toàn là cả hai cùng ký hợp đồng bán hoặc tặng cho, hoặc người không đứng tên ký văn bản đồng ý. Theo tóm tắt Luật Hôn nhân và gia đình 2014, định đoạt động sản phải đăng ký quyền sở hữu cần thỏa thuận bằng văn bản của vợ chồng, và xe máy thường được xếp vào nhóm này.
+
+Chuyện thường bắt đầu từ một chi tiết nhỏ: giấy đăng ký chỉ ghi tên chồng hoặc vợ, người đứng tên định ký bán, còn người mua hay người được tặng lo sang tên có bị vướng. Bài nói luật nêu gì, ai nên ký, ký những gì và người nhận cần soát gì.
 
 Điều luật về xe cơ giới trích nguyên văn từ văn bản hợp nhất số 55/VBHN-VPQH của Luật số 36/2024/QH15. Luật Hôn nhân và gia đình 2014 chỉ theo tóm tắt các trang tư vấn pháp luật, chưa đối chiếu Công báo. Bài không nêu lệ phí, thuế, số ngày hay mức phạt.
 
@@ -27,7 +29,7 @@ Xe máy có thuộc nhóm hai không? Điểm a khoản 1 Điều 35 Luật 36/2
 
 ## Xe đứng tên vợ hoặc chồng: tên trên giấy có quyết định xe của ai
 
-Theo tóm tắt, Điều 33 coi tài sản tạo ra trong thời kỳ hôn nhân là tài sản chung; khoản 3 nói tranh chấp mà không có chứng cứ là tài sản riêng thì được coi là tài sản chung. Nhiều nguồn rút ra: xe mua trong hôn nhân bằng thu nhập chung thường vẫn là tài sản chung dù một người đứng tên; xe có trước hôn nhân hoặc mua bằng tiền riêng thường là tài sản riêng, nhưng cần chứng cứ.
+Tên trên giấy đăng ký, theo nhiều nguồn, không tự quyết định xe là của riêng ai. Theo tóm tắt, Điều 33 coi tài sản tạo ra trong thời kỳ hôn nhân là tài sản chung; khoản 3 nói tranh chấp mà không có chứng cứ là tài sản riêng thì được coi là tài sản chung. Nhiều nguồn rút ra: xe mua trong hôn nhân bằng thu nhập chung thường vẫn là tài sản chung dù một người đứng tên; xe có trước hôn nhân hoặc mua bằng tiền riêng thường là tài sản riêng, nhưng cần chứng cứ.
 
 Điều 34, theo tóm tắt, viết tài sản chung mà pháp luật buộc đăng ký thì giấy chứng nhận phải ghi tên cả hai, trừ khi vợ chồng thỏa thuận khác. Giấy đăng ký xe ngoài đời vẫn hay chỉ ghi một tên; bài không thấy nguồn nói cơ quan đăng ký xe xử lý ra sao; hãy hỏi trực tiếp trước khi bán.
 

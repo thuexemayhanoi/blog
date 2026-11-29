@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn vừa thổi vào máy đo ở chân cầu Chương Dương hay một chốt trên đường Nguyễn Văn Cừ, cán bộ đưa ra tờ giấy kèm cây bút. Lúc này nhiều người chỉ muốn ký cho xong. Bài này nói về cách ký biên bản vi phạm nồng độ cồn một cách bình tĩnh: đọc kỹ mục nào, ghi ý kiến ra sao, nhận lại bản nào. Bài không nêu mức phạt, không khuyên cách đối phó; thông điệp gốc là đã uống thì không lái. Đây là thông tin tham khảo, không thay tư vấn pháp lý riêng, và quy định có thể thay đổi.
+Biên bản phạt nồng độ cồn, tức biên bản vi phạm hành chính, chỉ ghi nhận sự việc lúc kiểm tra, chưa phải quyết định xử phạt. Trước khi ký biên bản vi phạm nồng độ cồn, đọc kỹ thông tin cá nhân, kết quả đo, phần tạm giữ, ghi đúng ý kiến và nhận lại một bản.
+
+Bạn đang đi xe máy, vừa thổi vào máy đo ở chân cầu Chương Dương hay một chốt trên đường Nguyễn Văn Cừ, cán bộ đưa ra tờ giấy kèm cây bút. Lúc này nhiều người chỉ muốn ký cho xong. Bài không nêu mức phạt, không khuyên cách đối phó; thông điệp gốc là đã uống thì không lái. Đây là thông tin tham khảo, không thay tư vấn pháp lý riêng, và quy định có thể thay đổi.
 
 ## Biên bản vi phạm hành chính và vì sao phải đọc trước khi ký
 
@@ -63,7 +65,7 @@ Khi có người từ chối ký, nhiều nguồn nêu người lập phải ghi
 
 ## Khi xe hoặc giấy tờ bị tạm giữ
 
-Mục này dễ bị bỏ sót. Đọc kỹ giấy tờ nào, số lượng bao nhiêu, xe nào; hỏi cách và nơi nhận lại; chụp ảnh biên bản và xe trước khi bàn giao. Số điều về tạm giữ trong Luật Xử lý vi phạm hành chính được các nguồn tóm tắt ghi không thống nhất, nên bài không nêu số. Căn cứ để dừng xe đo nồng độ cồn nằm ở bài [cảnh sát giao thông được dừng xe máy để kiểm tra nồng độ cồn](/an-toan-phap-ly/2026/10/15/canh-sat-giao-thong-duoc-dung-xe-may-de-kiem-tra-nong-do-con-trong-nhung-truong/).
+Đọc kỹ giấy tờ nào, số lượng bao nhiêu, xe nào; hỏi cách và nơi nhận lại; chụp ảnh biên bản và xe trước khi bàn giao. Số điều về tạm giữ trong Luật Xử lý vi phạm hành chính được các nguồn tóm tắt ghi không thống nhất, nên bài không nêu số. Căn cứ để dừng xe đo nồng độ cồn nằm ở bài [cảnh sát giao thông được dừng xe máy để kiểm tra nồng độ cồn](/an-toan-phap-ly/2026/10/15/canh-sat-giao-thong-duoc-dung-xe-may-de-kiem-tra-nong-do-con-trong-nhung-truong/).
 
 ## Điều không nên làm khi đang cầm bút
 

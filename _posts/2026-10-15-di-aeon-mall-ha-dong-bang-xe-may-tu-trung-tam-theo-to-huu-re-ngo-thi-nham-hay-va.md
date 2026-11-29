@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Đi AEON Mall Hà Đông bằng xe máy từ trung tâm, hướng dễ nhớ nhất là theo Lê Văn Lương sang Tố Hữu rồi rẽ vào khu đô thị Dương Nội; gần tới nơi có thể rẽ theo Ngô Thì Nhậm kéo dài. Từ Hà Đông hoặc phía tây, xem bản đồ gợi ý lối vào từ Lê Trọng Tấn.
+
 Cuối tuần, nhiều gia đình ở nội thành muốn đi AEON Mall Hà Đông bằng xe máy: chở con đi chơi, ăn tối rồi về. Trung tâm này không nằm sát một trục lớn quen thuộc như Nguyễn Trãi, mà ở sâu trong khu Dương Nội. Vì vậy câu hỏi hay gặp là nên theo Tố Hữu rồi vào khu đô thị, rẽ sang Ngô Thì Nhậm, hay đi vào từ phía Lê Trọng Tấn. Bài này giúp bạn chọn hướng theo điểm xuất phát, rồi tính luôn lối gửi xe và đường về.
 
 ## Đi AEON Mall Hà Đông: nằm ở đâu và nên nhớ mốc nào
@@ -53,7 +55,7 @@ Dù đi hướng nào, ghim điểm đến trước khi xuất phát, đừng v�
 
 ## Nhận lối vào khu gửi xe máy và cách giữ xe
 
-Các bài hướng dẫn mô tả bãi xe của trung tâm rất rộng, nhưng lối vào dành cho xe máy cụ thể ở cổng nào thì tôi không ghi, vì chưa đủ nguồn mới đối chiếu. Cách chắc nhất là chạy chậm khi tới gần, theo biển chữ P có hình xe máy và nghe bảo vệ hướng dẫn.
+Các bài hướng dẫn mô tả bãi xe của trung tâm rất rộng, nhưng lối vào dành cho xe máy cụ thể ở cổng nào thì tôi không ghi, vì chưa đủ nguồn mới đối chiếu. Muốn gửi xe máy ở AEON Mall Hà Đông, cách chắc nhất là chạy chậm khi tới gần, theo biển chữ P có hình xe máy và nghe bảo vệ hướng dẫn.
 
 1. **Giảm tốc khi vào bãi.** Người và xe qua lại nhiều, nhất là chiều cuối tuần.
 2. **Nhận vé hoặc thẻ và cất ngay.** Chụp ảnh khu để xe, số cột hoặc biển ghi khu.

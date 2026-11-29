@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách đến tiệm ở Long Biên hay hỏi tôi: tờ đăng ký xe này bao giờ hết hạn, có phải đổi định kỳ như giấy bảo hiểm không? Về thời hạn đăng ký xe máy, câu trả lời ngắn là giấy thông thường của chủ xe cá nhân không ghi ngày hết hạn, nhưng có thể mất giá trị khi bị thu hồi. Dưới đây là từng trường hợp theo luật hiện hành và cách tự kiểm tra giấy khi nhận xe ở Hà Nội.
+Khách đến tiệm ở Long Biên hay hỏi tôi: tờ đăng ký xe này bao giờ hết hạn, có phải đổi định kỳ như giấy bảo hiểm không? Về thời hạn đăng ký xe máy, câu trả lời ngắn là giấy đăng ký thông thường của chủ xe cá nhân không ghi ngày hết hạn, nhưng có thể mất giá trị khi bị thu hồi. Dưới đây là từng trường hợp theo luật hiện hành và cách tự kiểm tra giấy khi nhận xe ở Hà Nội.
 
 ## Thời hạn đăng ký xe máy: giấy thông thường có ghi ngày hết hạn không
 
@@ -85,7 +85,7 @@ Hồ sơ, nơi nộp và lệ phí xem trên cổng dịch vụ công hoặc h�
 ## Văn bản để đối chiếu
 
 - [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): khoản 2, 3, 5, 6, 7 Điều 39; điểm c khoản 2 Điều 43.
-- Thông tư 79/2024/TT-BCA về cấp, thu hồi chứng nhận đăng ký xe, biển số xe: tra theo số hiệu trên [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/) hoặc [Cổng Dịch vụ công quốc gia](https://dichvucong.gov.vn/).
+- Thông tư 79/2024/TT-BCA về cấp, thu hồi chứng nhận đăng ký xe, biển số xe, đã được sửa đổi, bổ sung nhiều lần: tra bản mới nhất theo số hiệu trên [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/) hoặc [Cổng Dịch vụ công quốc gia](https://dichvucong.gov.vn/).
 - [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm giao thông, có hành vi liên quan đến đăng ký xe; bài không nêu mức phạt.
 
 Quy định về đăng ký xe và mức xử phạt có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi làm thủ tục hoặc mua bán.

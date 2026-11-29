@@ -14,19 +14,21 @@ article_id: BLG-01301
 writer: W1
 ---
 
-Gửi xe máy qua đêm ở Hà Nội là nhu cầu thật của người đi muộn: về quê chuyến sớm hôm sau, đi tàu về khuya, ở lại nhà bạn qua đêm — và câu hỏi đặt ra luôn giống nhau: gửi đâu cho yên tâm, và để lại trên xe được những gì. Hỏi cách chọn bãi gửi xe máy qua đêm ở Hà Nội không có đáp án duy nhất, nhưng có một bộ dấu hiệu đáng tin và một bộ lưu ý trước — sau khi gửi. Bài này nói cả hai, theo đúng trình tự một lần gửi xe qua đêm.
+Gửi xe máy qua đêm ở Hà Nội nên chọn bãi có người trực đêm, đèn sáng đều các dãy xe, cổng có kiểm soát và có vé hoặc biên nhận, ưu tiên bãi gần nơi bạn về như ga, bến hay nhà người quen.
+
+Đây là nhu cầu thật của người đi muộn: về quê chuyến sớm hôm sau, đi tàu về khuya, ở lại nhà bạn qua đêm — và câu hỏi đặt ra luôn giống nhau: gửi đâu cho yên tâm, và để lại trên xe được những gì. Hỏi cách chọn bãi gửi xe máy qua đêm ở Hà Nội không có đáp án duy nhất, nhưng có một bộ dấu hiệu đáng tin và một bộ lưu ý trước — sau khi gửi. Bài này nói cả hai, theo đúng trình tự một lần gửi xe qua đêm.
 
 ## Chọn bãi gửi xe qua đêm: bộ dấu hiệu đáng tin
 
-Bãi gửi xe qua đêm tốt nhất thường không phải bãi to nhất, mà là bãi có người trông xuyên suốt: bãi có bảo vệ trực đêm, đèn sáng cả khoảng gửi, và cổng ra vào đóng kiểm soát sau giờ khuya. Ba dấu hiệu đó nhìn được ngay khi tới: đèn chiếu đều từng dãy xe (chỉ sáng cổng là khoảng giữa tối), người trông có mặt và xin lại biên nhận khi nhận xe — hai chi tiết nhỏ nói lên bãi có quy trình hay chỉ có barriers.
+Gửi xe máy ở đâu uy tín khi phải để qua đêm? Bãi gửi xe qua đêm tốt nhất thường không phải bãi to nhất, mà là bãi có người trông xuyên suốt: bãi có bảo vệ trực đêm, đèn sáng cả khoảng gửi, và cổng ra vào đóng kiểm soát sau giờ khuya. Ba dấu hiệu đó nhìn được ngay khi tới: đèn chiếu đều từng dãy xe (chỉ sáng cổng là khoảng giữa tối), người trông có mặt và xin lại biên nhận khi nhận xe — hai chi tiết nhỏ nói lên bãi có quy trình hay chỉ có thanh chắn.
 
 Bãi có camera là dấu hiệu cộng thêm đáng giá: camera hướng vào dãy xe chứ không chỉ cổng. Một bãi camera trục cổng nhưng dãy xe tối om thì camera đó chỉ biết ai ra vào, không biết chuyện gì xảy ra giữa dãy. Ghé thăm bãi lần đầu nên đi một vòng dãy xe: xe gửi có xếp ngay ngắn, có mảng che mưa (bãi trần trời), lối đi giữa các dãy thoáng — bãi được chăm thì xe của bạn cũng được chăm.
 
-Vị trí bãi gần chỗ bạn về (ga, bến, nhà người quen) quan trọng hơn bãi "quen ai mách": qua đêm là mười tiếng đồng hồ, và sáng hôm sau bạn muốn nhận xe trong vài phút chứ không phải đi thêm một quãng tìm bãi. Bãi gần nơi về có khi đắt hơn chút, phần chênh đó là tiền mua sự tiện của sáng sớm vội.
+Vị trí bãi gần chỗ bạn về (ga, bến, nhà người quen) quan trọng hơn bãi "quen ai mách": qua đêm là mười tiếng đồng hồ, và sáng hôm sau bạn muốn nhận xe trong vài phút chứ không phải đi thêm một quãng tìm bãi. Bãi gần nơi về có khi đắt hơn chút, phần chênh đó là tiền mua sự tiện của sáng sớm vội. Tìm chỗ gửi xe máy qua đêm gần đây thì gọi hỏi trước bãi có giữ xe qua đêm không, rồi tới xem tận nơi.
 
 ## Thủ tục gửi: những gì nên làm ngay khi trao xe
 
-Chụp xe một vòng trước khi trao: ảnh hai bên, biển số, và đặc biệt là đồng hồ công-tơ-mét. Ảnh chụp lúc gửi là bằng chứng nhanh nhất cho mọi câu hỏi lúc nhận — tay lái hay xước có sẵn, mô tây mốc số nào. Bãi có hoá đơn gửi thì lấy hoá đơn và giữ; bãi không có, chụp cả biển giá niêm yết cùng xe trong một khung hình.
+Chụp xe một vòng trước khi trao: ảnh hai bên, biển số, và đặc biệt là đồng hồ công-tơ-mét. Ảnh chụp lúc gửi là bằng chứng nhanh nhất cho mọi câu hỏi lúc nhận — tay lái hay vết xước có sẵn, đồng hồ đang ở mốc số km nào. Bãi có hoá đơn gửi thì lấy hoá đơn và giữ; bãi không có, chụp cả biển giá niêm yết cùng xe trong một khung hình.
 
 Đồ trên xe: lấy hết. Nón, áo mưa, găng, đồ trong cốp mang theo người nếu được — cốp xe máy không phải tủ khoá an toàn, kể cả trong bãi trông xe. Phần bắt buộc mang theo: giấy tờ xe gốc (chỉ để bản photo không cần thiết trên xe), chìa khóa dự phòng, và mọi thiết bị có thể tháo nhanh (kính, giá điện thoại).
 
@@ -36,7 +38,7 @@ Khoá xe đúng cách: khoá cổ + khoá cổ điện tử nếu có; xe để 
 
 Mưa đêm và sương: bãi trần trời để xe ướt yên và công-tơ-mét ẩm mốc nhẹ sau vài đêm — không hại lớn nhưng với xe hay để lâu, chọn bãi có mái che hoặc tự mang áo che xe gấp gọn theo là món đáng đầu tư. Chuột cắn dây: hiếm nhưng có thật ở các bãi ven, để xe tránh góc bãi sát bụi rậm, và nếu bãi có dấu hiệu (dấu cắn trên xe gửi cũ), chọn bãi khác.
 
-Xe bị xê dịch, cạy cốp: đây là lý do của mọi việc ở phần thủ tục — ảnh chụp trước, đồ mang hết, hoá đơn giữ. Một lưu ý nhỏ: không gửi xe kèm chìa khóa trong chóa cốp (kiểu bãi giữ nguyên xe, chủ đi vắng) — chìa thứ hai đó là phần rủi ro không đáng mang, chỉ nên trao bãi đúng một bộ chìa.
+Xe bị xê dịch, cạy cốp: đây là lý do của mọi việc ở phần thủ tục — ảnh chụp trước, đồ mang hết, hoá đơn giữ. Một lưu ý nhỏ: không gửi xe kèm chìa khóa dự phòng trong cốp (kiểu bãi giữ nguyên xe, chủ đi vắng) — chìa thứ hai đó là phần rủi ro không đáng mang, chỉ nên trao bãi đúng một bộ chìa.
 
 Đêm về nhận sớm: gọi trước bãi nếu nhận ngoài khung giờ thường (có bãi trực đêm nhưng cổng phụ), và chuẩn bị sẵn hoá đơn/ảnh để nhận nhanh. Nếu để xe dài hơn dự kiến (hôm qua thành hai đêm), nhắn bãi một tin — bãi nào có quy trình đều lưu, bãi nào không thì ít ra họ không coi xe bạn là "xe lạ đỗ lâu".
 

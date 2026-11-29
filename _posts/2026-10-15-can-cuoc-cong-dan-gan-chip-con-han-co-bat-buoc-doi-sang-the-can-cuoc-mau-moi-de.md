@@ -15,9 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-CCCD gắn chip có phải đổi sang thẻ căn cước mẫu mới hay không là câu hỏi của nhiều người đang ở Hà Nội và định thuê xe máy, làm thủ tục sang tên xe hay đi công tác. Thẻ vẫn còn hạn, ảnh vẫn nhận ra mặt, nhưng nghe tin có thẻ căn cước mới nên họ lo thẻ cũ không còn dùng được ở tiệm, ở chốt kiểm tra hay khi đăng ký xe. Bài đọc Điều 46 của Luật Căn cước cùng Điều 56 của Luật Trật tự, an toàn giao thông đường bộ, nói điều bài không kết luận và gợi ý cách xử lý. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+CCCD gắn chip có phải đổi sang thẻ căn cước mẫu mới không? Nếu thẻ căn cước công dân gắn chip của bạn còn hạn sử dụng thì không bắt buộc đổi: theo Điều 46 khoản 1 Luật Căn cước, thẻ vẫn dùng bình thường đến hết hạn in trên thẻ, chỉ đổi khi có nhu cầu.
 
-Bài không nêu lệ phí, không nêu mức xử phạt, không biết thẻ của bạn hết hạn khi nào và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
+Đây là câu hỏi của nhiều người đang ở Hà Nội và định thuê xe máy, làm thủ tục sang tên xe hay đi công tác. Thẻ vẫn còn hạn, ảnh vẫn nhận ra mặt, nhưng nghe tin có thẻ căn cước mới nên họ lo thẻ cũ không còn dùng được ở tiệm, ở chốt kiểm tra hay khi đăng ký xe. Bài đọc Điều 46 của Luật Căn cước cùng Điều 56 của Luật Trật tự, an toàn giao thông đường bộ, nói điều bài không kết luận và gợi ý cách xử lý. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+
+Bài không nêu lệ phí, mức xử phạt và không xét trường hợp riêng.
 
 ## CCCD gắn chip có phải đổi: Điều 46 khoản 1 Luật Căn cước
 
@@ -59,7 +61,7 @@ Bài không kết luận việc một tiệm thuê xe lưu bản sao hay giữ g
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Việc tiệm có chấp nhận thẻ căn cước gắn chip còn hạn hay không, cần xem bản gốc hay bản trên VNeID, và xử lý thế nào nếu thông báo vi phạm gửi về biển số xe thuê: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Tiệm không giữ giấy tờ tùy thân gốc; giấy tờ chỉ được xem và chụp lại để đối chiếu khi nhận xe. Việc tiệm có chấp nhận thẻ căn cước gắn chip còn hạn hay không, cần xem bản gốc hay bản trên VNeID, và xử lý thế nào nếu thông báo vi phạm gửi về biển số xe thuê: hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
 
 Đây là thông tin chung, có thể thay đổi, không thay tư vấn pháp lý riêng. Xem thêm các bài khác trong chuyên mục [giấy tờ pháp lý](/an-toan-phap-ly/giay-to/) và trang [an toàn và pháp lý](/an-toan-phap-ly/).
 

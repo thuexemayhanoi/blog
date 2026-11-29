@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Cuối tuần, nhiều gia đình ở nội thành hỏi tôi đi công viên Thiên văn học Hà Đông bằng xe máy có xa không, nên đi đường nào cho đỡ tắc. Công viên nằm trong khu đô thị Dương Nội, gần Aeon Mall Hà Đông; trước thuộc quận Hà Đông, sau đợt sắp xếp đơn vị hành chính năm 2025 khu này thuộc phường Dương Nội. Từ Hồ Gươm đi khoảng mười lăm cây số, mất chừng bốn mươi phút đến một tiếng tùy giờ. Dưới đây là cách chọn đường, gửi xe, các khu nên dạo và cách cho trẻ nhỏ đi chơi an toàn.
+Công viên Thiên văn học Hà Đông cách Hồ Gươm khoảng mười lăm cây số, đi xe máy theo trục Lê Văn Lương – Tố Hữu mất chừng bốn mươi phút đến một tiếng tùy giờ. Công viên nằm trong khu đô thị Dương Nội, gần Aeon Mall Hà Đông; trước thuộc quận Hà Đông, sau đợt sắp xếp đơn vị hành chính năm 2025 khu này thuộc phường Dương Nội. Dưới đây là cách chọn đường, gửi xe, các khu nên dạo và cách cho trẻ nhỏ đi chơi an toàn.
 
 ## Công viên Thiên văn Dương Nội có gì
 
@@ -81,10 +81,10 @@ Với học sinh, mô hình hệ Mặt Trời là chỗ hay để đố thứ t�
 - **Chiều muộn:** nắng dịu, nhiều gia đình nhất, cuối tuần khá đông.
 - **Buổi tối:** ven hồ có thể nhiều muỗi; đường về trên Tố Hữu lúc chập tối vẫn đông xe.
 
-Giờ mở cửa, khu nào đang sửa chữa và quy định ra vào có thể thay đổi, nên xem thông báo của phường hoặc hỏi tại cổng. Công viên ngoài trời, ít chỗ trú rộng. Hôm mưa thì đổi sang [những điểm đến trong nhà dễ đi bằng xe máy](/du-lich/2026/10/11/ngay-mua-o-ha-noi-nhung-diem-den-trong-nha-de-di-bang-xe-may/); hôm nắng gắt thì tham khảo cách [chia giờ đi khi Hà Nội nắng nóng](/du-lich/2026/10/11/ha-noi-nang-nong-di-xe-may-diem-den-nhieu-bong-mat-va-cach-chia-gio-trong-ngay/). Muốn ghép thêm điểm học tập trong ngày, bạn có thể ghé [Bảo tàng Hà Nội ở Nam Từ Liêm](/du-lich/2026/10/10/den-bao-tang-ha-noi-o-nam-tu-liem-bang-xe-may/) trên đường từ phía Mỹ Đình.
+Về câu hỏi công viên Thiên văn học mở cửa đến mấy giờ, chúng tôi chưa thấy thông báo chính thức của phường Dương Nội về giờ mở, đóng cửa. Giờ giấc, khu nào đang sửa chữa và quy định ra vào có thể thay đổi, nên xem thông báo của phường hoặc hỏi tại cổng. Công viên ngoài trời, ít chỗ trú rộng. Hôm mưa thì đổi sang [những điểm đến trong nhà dễ đi bằng xe máy](/du-lich/2026/10/11/ngay-mua-o-ha-noi-nhung-diem-den-trong-nha-de-di-bang-xe-may/); hôm nắng gắt thì tham khảo cách [chia giờ đi khi Hà Nội nắng nóng](/du-lich/2026/10/11/ha-noi-nang-nong-di-xe-may-diem-den-nhieu-bong-mat-va-cach-chia-gio-trong-ngay/). Muốn ghép thêm điểm học tập trong ngày, bạn có thể ghé [Bảo tàng Hà Nội ở Nam Từ Liêm](/du-lich/2026/10/10/den-bao-tang-ha-noi-o-nam-tu-liem-bang-xe-may/) trên đường từ phía Mỹ Đình.
 
 ## Thuê xe cho buổi đi chơi cả nhà
 
-Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674. Đi cùng trẻ con thì xe ga có cốp tiện hơn: Honda Vision và Honda Air Blade đều 200.000 đ/ngày. Từ Long Biên sang Dương Nội phải cắt ngang nội thành, quãng khá dài, nên nhận xe sớm và đổ xăng trước khi đi. Tiền cọc, giấy tờ, việc có mũ bảo hiểm cỡ trẻ em hay không, bạn hỏi cửa hàng khi đặt xe.
+Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674. Đi cùng trẻ con thì xe ga có cốp tiện hơn: Honda Vision và Honda Air Blade đều 200.000 đ/ngày. Từ Long Biên sang Dương Nội phải cắt ngang nội thành, quãng khá dài, nên nhận xe sớm và đổ xăng trước khi đi. Mũ bảo hiểm đi kèm xe khi nhận; tiền cọc Honda Vision từ 4.000.000 đến 5.000.000 đ, Honda Air Blade 3.000.000 đ. Giấy tờ và việc có mũ cỡ trẻ em hay không, bạn hỏi cửa hàng khi đặt xe.
 
 Các điểm vui chơi khác trong thành phố được gom ở mục [điểm đến Hà Nội](/du-lich/diem-den/), còn cung đường xa hơn nằm trong chuyên mục [du lịch](/du-lich/).

@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Tìm chỗ học bằng xe máy, bạn sẽ gặp rất nhiều quảng cáo hứa "học nhanh, thi gần nhà". Muốn chọn nơi học bằng A1 Hà Nội cho đúng, việc quan trọng nhất là kiểm tra trước khi chuyển khoản: nơi đó có được phép đào tạo không, sân tập ở đâu, hợp đồng ghi gì và tiền của bạn đi vào tài khoản của ai. Bài này đưa ra từng bước kiểm tra, không giới thiệu trung tâm cụ thể nào.
+Muốn chọn nơi học bằng A1 Hà Nội cho đúng, đừng chọn theo quảng cáo "học nhanh, thi gần nhà" mà kiểm tra bốn việc trước khi chuyển khoản: nơi đó có văn bản cho thấy được đào tạo hạng A1 không, sân tập ở đâu, hợp đồng ghi gì và tiền của bạn đi vào tài khoản của ai. Bài này đưa ra từng bước kiểm tra, không giới thiệu trung tâm cụ thể nào.
 
 ## Chọn nơi học bằng A1 Hà Nội: luật yêu cầu gì
 
@@ -47,6 +47,8 @@ Người tư vấn chỉ gửi ảnh chụp một tờ giấy mờ, không cho x
 - **Xe tập:** có đủ xe cho học viên không, xe còn phanh và còi tốt không.
 - **Sân có kẻ hình như lúc thi không:** khoản 3 Điều 61 nói sát hạch mô tô diễn ra tại trung tâm sát hạch hoặc sân tập lái đủ điều kiện. Hỏi rõ bạn sẽ sát hạch ở đâu để tính đường đi trong ngày thi.
 - **Phòng học lý thuyết:** học tập trung hay một phần tự học. Bài [tự học lý thuyết bằng A1 tại nhà](/an-toan-phap-ly/2026/10/15/tu-hoc-ly-thuyet-bang-a1-tai-nha-co-duoc-khong-phan-nao-duoc-tu-hoc-phan-nao-pha/) giải thích phần nào được tự học.
+
+Nếu chỉ tìm chỗ cho thuê sân tập lái xe máy để tập thêm, cũng hỏi như trên: sân của ai, ở đâu, có kẻ hình như lúc thi không.
 
 ## Bước 3: đọc kỹ hợp đồng trước khi ký
 

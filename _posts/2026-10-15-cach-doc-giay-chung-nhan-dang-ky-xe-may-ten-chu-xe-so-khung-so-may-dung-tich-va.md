@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Cách đọc giấy đăng ký xe máy bắt đầu từ một việc nhỏ: cầm tờ giấy lên và biết dòng nào nói về người đứng tên, dòng nào nói về chiếc xe. Bài dành cho người mới đi xe máy ở Hà Nội hoặc vừa nhận xe thuê, chỉ ra dòng nào phải khớp với xe.
+Cách đọc giấy đăng ký xe máy là tìm từng nhãn in trên giấy: tên chủ xe, biển số, số khung, số máy, nhãn hiệu, số loại, dung tích, màu sơn và ngày đăng ký. Bài dành cho người mới đi xe máy ở Hà Nội hoặc vừa nhận xe thuê, chỉ ra dòng nào phải khớp với xe.
 
 Điều luật trích nguyên văn từ Luật số 36/2024/QH15, đối chiếu qua văn bản hợp nhất số 55/VBHN-VPQH. Phần mô tả mẫu giấy chỉ theo tóm tắt từ các trang pháp luật tham khảo, chưa đối chiếu Công báo. Bài không nêu mức phạt, lệ phí hay số ngày xử lý.
 

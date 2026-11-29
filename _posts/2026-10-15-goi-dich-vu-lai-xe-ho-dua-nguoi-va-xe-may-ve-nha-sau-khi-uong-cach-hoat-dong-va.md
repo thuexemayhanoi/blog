@@ -19,14 +19,14 @@ Bạn đi xe máy đến buổi liên hoan ở Cầu Giấy, nhà lại ở Gia 
 
 ## Dịch vụ lái xe máy hộ thường hoạt động thế nào
 
-Mô hình thường gặp gồm vài bước, chi tiết khác nhau tùy đơn vị:
+Một chuyến lái xe máy hộ thường gồm vài bước, chi tiết khác nhau tùy đơn vị:
 
 1. **Liên hệ đặt chuyến** qua điện thoại, tin nhắn hoặc ứng dụng; báo điểm đón, điểm đến và loại xe.
 2. **Tài xế đến quán** bằng phương tiện khác, kiểm tra xe cùng bạn.
 3. **Tài xế lái xe của bạn, bạn ngồi sau** suốt quãng đường về.
 4. **Tài xế tự rời đi** sau khi bàn giao xe tại nhà.
 
-Cách tính tiền mỗi nơi một khác. Bài này không nêu tên đơn vị hay giá nào; hãy hỏi và chốt chi phí trước khi tài xế nổ máy.
+Khi thuê lái xe máy hộ ở Hà Nội, cách tính tiền mỗi đơn vị một khác. Bài này không nêu tên đơn vị hay giá nào; hãy hỏi và chốt chi phí trước khi tài xế nổ máy.
 
 Điểm khác với taxi hay xe ôm: bạn không chỉ giao bản thân mà còn giao cả chiếc xe cho người khác điều khiển. Vì vậy trách nhiệm của bạn không dừng ở việc trả tiền.
 
@@ -93,4 +93,4 @@ Với xe thuê tại cửa hàng Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đ�
 
 Đây là thông tin tham khảo, quy định có thể thay đổi. Mức xử phạt cụ thể thuộc Nghị định 168/2024/NĐ-CP, bài này không nêu.
 
-Tóm lại, người lái hộ giúp bạn về nhà mà không phải tự cầm lái, nhưng bạn vẫn cần kiểm tra danh tính, giấy phép lái xe và chốt các thỏa thuận trước khi giao xe. Các bài khác ở mục [nồng độ cồn](/an-toan-phap-ly/noi-do-cong/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Tóm lại, dịch vụ lái xe hộ về nhà giúp bạn không phải tự cầm lái sau khi uống, nhưng bạn vẫn cần kiểm tra danh tính, giấy phép lái xe và chốt các thỏa thuận trước khi giao xe. Các bài khác ở mục [nồng độ cồn](/an-toan-phap-ly/noi-do-cong/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

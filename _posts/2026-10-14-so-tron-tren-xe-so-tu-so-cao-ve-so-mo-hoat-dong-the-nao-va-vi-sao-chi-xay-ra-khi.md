@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Số tròn xe số là kiểu vòng số khép kín: đang ở số cao nhất mà ấn thêm một nấc thì xe về số mo (N), và trên nhiều mẫu, một cơ cấu khóa chỉ cho phép điều này khi xe đứng yên.
+
 Bạn dừng đèn đỏ ở ngã tư, chân trái quen tay ấn thêm một nấc vì nghĩ mình đang ở số 3, rồi đèn báo trên đồng hồ nhảy sang chữ N. Nhiều người thuê xe lần đầu giật mình, tưởng xe hỏng hộp số. Thực ra đó là cơ chế số tròn xe số, có trên nhiều mẫu xe số phổ thông. Hiểu nó hoạt động thế nào, vì sao thường chỉ xảy ra khi xe đứng yên, và khi nào thì không nên trông vào nó, bạn sẽ đổi số bình tĩnh hơn hẳn trong phố đông Hà Nội.
 
 ## Số tròn xe số là gì: một vòng số khép kín
@@ -84,7 +86,7 @@ Số tròn bình thường thì ấn nhẹ, đều, về N rõ ràng. Báo cửa
 - Cần số phải ấn rất mạnh mới đổi, hoặc đèn báo số nhảy lung tung không khớp với cảm giác.
 - Xe đứng yên mà ấn mãi vẫn không về được N theo cả hai chiều.
 
-Đừng tự chỉnh cần số trên đường. Với xe thuê ở tiệm tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, hãy hỏi ngay lúc nhận xe chiếc đó có số tròn không và nhờ thử cho xem; gặp vấn đề giữa chừng thì liên hệ trong giờ 09:00–21:00.
+Đừng tự chỉnh cần số trên đường. Với xe thuê ở tiệm Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, hãy hỏi ngay lúc nhận xe chiếc đó có số tròn không và nhờ thử cho xem; gặp vấn đề giữa chừng thì liên hệ trong giờ 09:00–21:00.
 
 ## Tóm lại
 

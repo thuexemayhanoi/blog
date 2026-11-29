@@ -13,7 +13,9 @@ child_id: C-DIEM-DEN
 article_id: BLG-01005
 ---
 
-Lưu ý chạy xe gần Nhà thờ Lớn Hà Nội chủ yếu xoay quanh một thực tế: đây là khu vực người ta đến để chậm lại, không phải để đi nhanh. Xe máy vẫn luồn qua được hầu hết các ngõ quanh khu, nhưng vỉa hè chật, lòng đường hẹp, và người đi bộ thường tràn ra ngoài phần đường của họ, nhất là lúc mọi người đứng chụp ảnh và vào dịp cuối tuần. Biết trước những đoạn cần né và khung giờ nên dời, chuyến đi sẽ nhẹ nhàng hơn nhiều.
+Lưu ý chạy xe gần Nhà thờ Lớn Hà Nội gói trong bốn việc: đi chậm ở mặt tiền phía Hồ Gươm và phố Nhà Chung, tránh khung tan tầm khoảng bốn giờ rưỡi đến sáu giờ rưỡi chiều, đi đúng chiều các đường một chiều quanh Hồ Gươm, và gửi xe ở rìa khu phố đi bộ rồi đi bộ vào.
+
+Lý do chung: đây là khu vực người ta đến để chậm lại, không phải để đi nhanh. Xe máy vẫn luồn qua được hầu hết các ngõ quanh khu, nhưng vỉa hè chật, lòng đường hẹp, và người đi bộ thường tràn ra ngoài phần đường của họ, nhất là lúc mọi người đứng chụp ảnh và vào dịp cuối tuần.
 
 ## Lưu ý chạy xe gần Nhà thờ Lớn Hà Nội: đoạn nào cần chậm nhất
 
