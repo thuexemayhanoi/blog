@@ -40,6 +40,49 @@ SITE = "https://blog.thuexemaynguyentu.com"
 NA_GSC = "N/A — Search Console của blog chưa kết nối (OpenRush/OpenSEO: không có property)"
 NA_VOL = "N/A — chưa có dữ liệu volume cho từ khóa này"
 
+
+def gsc_view(d: Path) -> dict | None:
+    """Số tổng của snapshot Search Console (reports/factory/seo-master/gsc/gsc-snapshot.json do import-gsc-snapshot.py ghi).
+
+    Chỉ ĐỌC số đã lưu (không suy diễn, không điền số thiếu). Trả None khi chưa có snapshot hoặc snapshot không phải của blog.
+    """
+    snap = read_json(d / "gsc" / "gsc-snapshot.json", {}) or {}
+    if snap.get("property", "").rstrip("/") != SITE:
+        return None
+    by_page = [f for f in snap.get("files", []) if f.get("dimensions") == ["page"] and f.get("totals")]
+    if not by_page:
+        return None
+    full = max((f for f in by_page if not f.get("compare")), key=lambda f: f["period"]["days"], default=None)
+    w28 = next((f for f in by_page if f["period"]["days"] == 28 and not f.get("compare")), None)
+    # kỳ so sánh: tệp theo trang có khối compare với cửa sổ NGẮN nhất (cùng lựa chọn với build-seo-master-matrix.py)
+    with_cmp = [f for f in by_page if isinstance(f.get("compare"), dict) and isinstance(f["compare"].get("period"), dict)]
+    cmp_ = min(with_cmp, key=lambda f: f["period"]["days"], default=None)
+    if not full:
+        return None
+
+    def distinct_urls(f):
+        """Số URL phân biệt trong tệp CSV theo trang (hàng có #đoạn của cùng URL chỉ tính một lần); None nếu thiếu tệp."""
+        if not f or not f.get("file"):
+            return None
+        rows = read_csv(d / "gsc" / f["file"])
+        return len({r.get("url") for r in rows if r.get("url")}) if rows else None
+
+    return {"fetched_on": snap.get("fetched_on", ""), "connector": (snap.get("connector") or "").split(" (")[0],
+            "full": full, "w28": w28, "cmp": cmp_,
+            "urls": {"full": distinct_urls(full), "w28": distinct_urls(w28), "cmp": distinct_urls(cmp_)}}
+
+
+def gsc_total(f: dict | None, key: str):
+    """Số tổng đã lưu của một kỳ; "N/A" khi kỳ hoặc khóa không có (không điền số thiếu)."""
+    t = (f or {}).get("totals")
+    v = t.get(key) if isinstance(t, dict) else None
+    return "N/A" if v is None else v
+
+
+def gsc_span(f: dict) -> str:
+    p = f["period"]
+    return f"{p['start']}..{p['end']} ({p['days']} ngày)"
+
 FONT = "Arial"
 F_BASE = Font(name=FONT, size=10)
 F_HEAD = Font(name=FONT, size=10, bold=True, color="FFFFFF")
@@ -141,6 +184,10 @@ def main() -> int:
     tech = read_csv(d / "technical-issues.csv")
     fixlog = read_csv(d / "fix-log.csv")
     ckpt = read_json(d / "checkpoint.json", {}) or {}
+    gsc = gsc_view(d)
+    # Chú thích cho các ô vẫn N/A: có snapshot Hiệu suất thì nói đúng phần còn thiếu, không ghi "chưa kết nối".
+    na_gsc = (f"N/A — snapshot Search Console {gsc['fetched_on']} chỉ có báo cáo Hiệu suất; chưa có báo cáo Lập chỉ mục / Core Web Vitals"
+              if gsc else NA_GSC)
     kw_path = latest(d, "keyword-serp-*.json")
     kw = read_json(kw_path, {}) if kw_path else {}
     aud_path = latest(d, "wave*-audit-findings.json")
@@ -223,7 +270,8 @@ def main() -> int:
     ws_inv = b.sheet("URL INVENTORY", inv_headers, inv_rows,
                      widths={1: 60, 3: 11, 5: 14, 6: 22, 7: 18, 8: 20, 10: 28, 19: 50, 21: 50, 23: 40, 24: 40, 28: 22},
                      note=f"Nguồn: build Jekyll cục bộ của HEAD + reports/factory/seo-master/url-inventory.csv; QA từ data/qa/<ID>.json. "
-                          f"Impressions/Clicks/CTR/Position: {NA_GSC}.")
+                          + ("Impressions/Clicks/CTR/Position theo URL: xem MASTER_SEO_MATRIX.csv (cột gsc_*) và sheet GSC PERFORMANCE."
+                             if gsc else f"Impressions/Clicks/CTR/Position: {NA_GSC}."))
     inv_last = 2 + len(inv_rows)
     priority_fill(ws_inv, "AC", 3, inv_last)
     ws_inv.cell(row=2, column=13).comment = Comment("Chỉ có volume cho các từ khóa đã tra (Ubersuggest, Việt Nam, " + as_of + "). Không ước đoán.", "SEO")
@@ -387,7 +435,7 @@ def main() -> int:
         idx_counter[r["type"], sitemap_labels.get(r.get("in_sitemap"), "UNKNOWN"), robots_status] += 1
     idx_rows = [[t, s, i, n_] for (t, s, i), n_ in sorted(idx_counter.items())]
     ws_idx = b.sheet("INDEX & SITEMAP", ["Loại trang", "Sitemap", "Robots", "Số URL"], idx_rows, widths={1: 18, 2: 16, 3: 12},
-                     note="FACT từ build cục bộ. Trạng thái lập chỉ mục thật trên Google: UNKNOWN (" + NA_GSC + ").")
+                     note="FACT từ build cục bộ. Trạng thái lập chỉ mục thật trên Google: UNKNOWN (" + na_gsc + ").")
     n = len(idx_rows) + 2
     ws_idx.cell(row=n + 2, column=1, value="Tổng URL kiểm kê").font = F_BOLD
     ws_idx.cell(row=n + 2, column=4, value=f"=SUM(D3:D{n})").font = F_BOLD
@@ -450,10 +498,44 @@ def main() -> int:
             widths={1: 28, 2: 55, 3: 55, 4: 50})
 
     # ---------------- 20. GSC PERFORMANCE ----------------
-    b.sheet("GSC PERFORMANCE", ["Chỉ số", "28 ngày", "3 tháng", "Kỳ so sánh", "Ghi chú"],
-            [[m, "N/A", "N/A", "N/A", NA_GSC] for m in ["Clicks", "Impressions", "CTR", "Average position", "Trang được index", "Core Web Vitals (field)", "Sitemap coverage"]],
-            widths={1: 26, 5: 80},
-            note="Baseline KPI sẽ điền khi chủ website thêm property blog.thuexemaynguyentu.com vào công cụ có quyền đọc (OpenRush/OpenSEO/Windsor). Không dùng số của website khác.")
+    if gsc:
+        full, w28, cmp_ = gsc["full"], gsc["w28"], gsc["cmp"]
+
+        tot = gsc_total
+        cmp_days = cmp_["period"]["days"] if cmp_ else None
+
+        def cmp_cell(key):
+            if not cmp_:
+                return "N/A"
+            return f"{gsc_total(cmp_, key)} ({cmp_days} ngày trước đó: {gsc_total(cmp_['compare'], key)})"
+
+        def url_count(k):
+            v = gsc["urls"].get(k)
+            return "N/A" if v is None else v
+
+        src = f"FACT: Search Console Performance, lấy {gsc['fetched_on']} qua {gsc['connector']}; tệp gsc/{full['file']}"
+        gsc_rows = [
+            ["Clicks", tot(w28, "clicks"), tot(full, "clicks"), cmp_cell("clicks"), src],
+            ["Impressions", tot(w28, "impressions"), tot(full, "impressions"), cmp_cell("impressions"), src],
+            ["CTR", tot(w28, "ctr"), tot(full, "ctr"), cmp_cell("ctr"), src + " (tỷ lệ 0–1)"],
+            ["Average position", tot(w28, "position"), tot(full, "position"), cmp_cell("position"), src],
+            ["URL có lượt hiển thị", url_count("w28"), url_count("full"), url_count("cmp"),
+             "FACT: số URL phân biệt trong tệp theo trang của snapshot (gồm URL cũ đã di trú); URL không có hàng = Search Console "
+             "không ghi nhận lượt hiển thị trong kỳ"],
+        ]
+        gsc_rows += [[m, "N/A", "N/A", "N/A", na_gsc] for m in ["Trang được index", "Core Web Vitals (field)", "Sitemap coverage"]]
+        b.sheet("GSC PERFORMANCE",
+                ["Chỉ số", "28 ngày " + (gsc_span(w28) if w28 else "(N/A)"), "Toàn kỳ có dữ liệu " + gsc_span(full),
+                 "Kỳ so sánh " + (gsc_span(cmp_) if cmp_ else "(N/A)"), "Ghi chú"],
+                gsc_rows, widths={1: 26, 2: 30, 3: 34, 4: 46, 5: 80},
+                note="Bản chụp có ngày của property blog.thuexemaynguyentu.com (không dùng số của website khác). "
+                     + ("Kỳ dài nhất có dữ liệu ngắn hơn 3 tháng. " if full["period"]["days"] < 90 else "")
+                     + "Số theo URL/truy vấn nằm ở reports/factory/seo-master/gsc/*.csv và MASTER_SEO_MATRIX.csv.")
+    else:
+        b.sheet("GSC PERFORMANCE", ["Chỉ số", "28 ngày", "3 tháng", "Kỳ so sánh", "Ghi chú"],
+                [[m, "N/A", "N/A", "N/A", NA_GSC] for m in ["Clicks", "Impressions", "CTR", "Average position", "Trang được index", "Core Web Vitals (field)", "Sitemap coverage"]],
+                widths={1: 26, 5: 80},
+                note="Baseline KPI sẽ điền khi chủ website thêm property blog.thuexemaynguyentu.com vào công cụ có quyền đọc (OpenRush/OpenSEO/Windsor). Không dùng số của website khác.")
 
     # ---------------- 21. PRIORITY BACKLOG ----------------
     bl_rows = []
@@ -464,7 +546,7 @@ def main() -> int:
     for it in ckpt.get("items", []):
         st = it.get("status", "")
         pr = "P1" if st.startswith("BLOCKED") else "P2" if st in ("OPEN", "PARTIAL", "DEFERRED") else "P3"
-        bl_rows.append([it.get("id", ""), "checkpoint wave1-3", it.get("what") or it.get("why", ""), pr if st != "DONE" else "-", "seo-master",
+        bl_rows.append([it.get("id", ""), "checkpoint.json", it.get("what") or it.get("why", ""), pr if st != "DONE" else "-", "seo-master",
                         "", "", st, it.get("next", "")])
     ws_bl = b.sheet("PRIORITY BACKLOG", ["ID", "Nguồn", "Việc", "Priority", "Nhóm", "Loại sửa", "Số URL", "Trạng thái", "Bước tiếp theo"],
                     bl_rows, widths={1: 16, 2: 22, 3: 70, 5: 18, 6: 18, 8: 26, 9: 70})
@@ -515,7 +597,7 @@ def main() -> int:
         ("URL indexable (trong sitemap)", f"=COUNTIF({U}!F3:F{inv_last},\"INDEXABLE (200*\")", "Kỹ thuật cho phép index; index thật trên Google = UNKNOWN"),
         ("URL noindex (chủ đích)", f"=COUNTIF({U}!F3:F{inv_last},\"NOINDEX*\")", "/tim-kiem/"),
         ("URL chuyển hướng (stub di trú slug)", f"=COUNTIF({U}!F3:F{inv_last},\"REDIRECT*\")", "HTTP 200 + meta refresh 0s, không phải 301"),
-        ("URL index trên Google (xác nhận GSC)", "N/A", NA_GSC),
+        ("URL index trên Google (xác nhận GSC)", "N/A", na_gsc),
         ("Bài viết (Post)", f"=COUNTIF({U}!C3:C{inv_last},\"Post\")", ""),
         ("Pillar", f"=COUNTIF({U}!C3:C{inv_last},\"Pillar\")", ""),
         ("Hub", f"=COUNTIF({U}!C3:C{inv_last},\"Hub\")", ""),
@@ -531,7 +613,9 @@ def main() -> int:
         ("Bài factory có evidence QA", f"=COUNTIF({U}!AF3:AF{inv_last},\">=0\")", "data/qa/<ID>.json"),
         ("Bài factory QA ≥ 90 (EXCELLENT)", f"=COUNTIF({U}!AF3:AF{inv_last},\">=90\")", ""),
         ("Bài factory QA 75–89", f"=COUNTIFS({U}!AF3:AF{inv_last},\">=75\",{U}!AF3:AF{inv_last},\"<90\")", ""),
-        ("Clicks / Impressions / CTR / Position (blog)", "N/A", NA_GSC),
+        ("Clicks / Impressions / CTR / Position (blog)",
+         (" / ".join(str(gsc_total(gsc["full"], k)) for k in ("clicks", "impressions", "ctr", "position")) if gsc else "N/A"),
+         (f"Search Console {gsc_span(gsc['full'])}, lấy {gsc['fetched_on']}; xem sheet GSC PERFORMANCE" if gsc else NA_GSC)),
     ]
     ws.cell(row=4, column=1, value="Chỉ số").font = F_HEAD
     ws.cell(row=4, column=2, value="Giá trị").font = F_HEAD

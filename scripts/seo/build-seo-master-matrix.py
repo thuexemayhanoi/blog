@@ -8,7 +8,8 @@ Nguồn (không nguồn nào bị suy đoán thay):
   url-inventory.csv           kiểm kê sẵn có (build-inventory.py + enrich-inventory.py): loại trang, intent, từ khóa, số từ, heading, liên kết
   --site <_site>              HTML đã build: <title>, meta description, canonical, robots, H1, JSON-LD (kiểm parse), ảnh/ALT, liên kết nội bộ hỏng
   data/content-matrix.csv     hàng factory (secondary_keywords, legal_risk)
-  data/qa/<ID>.json           evidence QA: result, quality/seo, nguyên vẹn hash hay lệch (INTACT / HASH_DRIFT / LEGACY)
+  data/qa/<ID>.json           evidence QA: result, quality/seo, nguyên vẹn hash hay lệch (INTACT / HASH_DRIFT / ROW_HASH_DRIFT / LEGACY);
+                              bài PUBLISHED được đối chiếu cả content_sha256 lẫn matrix_row_sha256, đúng hai phép kiểm của validate.py
   gsc/gsc-snapshot.json + CSV dữ liệu Google Search Console thật (import-gsc-snapshot.py); URL không có hàng -> NO_GSC_DATA
   slug-redirect-registry.csv  URL cũ (đ->d) của bài; số liệu GSC của URL cũ ghi ở cột riêng, KHÔNG cộng lẫn vào URL mới
   content-fix-blocked.csv, legal-verification.csv, _data/legal-notices.json, _data/price-notices.json, _data/post-modified.json
@@ -18,7 +19,9 @@ Nguồn (không nguồn nào bị suy đoán thay):
 Quy tắc phân loại (cột classification, ưu tiên từ trên xuống; nhãn INFERRED trừ khi ghi FACT):
   TECHNICAL_FIX   lỗi kỹ thuật đo được trên HTML build: noindex ngoài ý muốn, canonical không tự trỏ, H1 != 1, JSON-LD không parse,
                   liên kết nội bộ hỏng, thiếu meta description, URL nội dung không có trong sitemap (FACT)
-  BLOCKED         bài nằm trong content-fix-blocked.csv, hoặc cần sửa nội dung nhưng evidence lệch hash (chỉ sửa qua reattest có chủ duyệt)
+  BLOCKED         bài nằm trong content-fix-blocked.csv, hoặc cần sửa nội dung nhưng evidence lệch hash (chỉ sửa qua reattest có chủ duyệt).
+                  Hàng content-fix-blocked.csv có lý do EVIDENCE_NOT_INTACT mà evidence nay đã nguyên vẹn (đã re-attest) KHÔNG còn bị
+                  chặn: ghi phát hiện CONTENT_FIX_UNBLOCKED và phân loại tiếp theo các quy tắc bên dưới
   LEGAL_REVIEW    legal_risk=high + nội dung có cả số tiền và từ ngữ pháp lý (staleness HIGH) + chưa có trong legal-verification.csv
                   và chưa có lớp đính chính
   OPTIMIZE        GSC: vị trí trung bình 5-20 và >= 100 lượt hiển thị (cộng URL cũ + URL mới của cùng bài) — "striking distance"
@@ -30,6 +33,7 @@ Quy tắc phân loại (cột classification, ưu tiên từ trên xuống; nhã
 import argparse
 import csv
 import glob
+import hashlib
 import io
 import json
 import os
@@ -168,6 +172,12 @@ def parse_html(site, url, paths):
     return r
 
 
+def row_fp(m):
+    """Vân tay hàng matrix: cùng định nghĩa với publish-gate.py matrix_row_sha256 và validate.py _row_fp."""
+    basis = {k: m[k] for k in ('title', 'intent', 'primary_keyword', 'expected_url', 'output_path', 'canonical_url')}
+    return hashlib.sha256(json.dumps(basis, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()
+
+
 def num(s):
     try:
         return float(s)
@@ -294,11 +304,13 @@ def main():
             if os.path.isfile(evp):
                 with open(evp, encoding='utf-8') as f:
                     ev = json.load(f)
-                import hashlib
                 src_path = os.path.join(ROOT, r['source_file'])
                 with open(src_path, 'rb') as f:
                     sha = hashlib.sha256(f.read()).hexdigest()
-                ev_state = 'INTACT' if sha == ev.get('content_sha256') and ev.get('source_path') == r['source_file'] else 'HASH_DRIFT'
+                content_ok = sha == ev.get('content_sha256') and ev.get('source_path') == r['source_file']
+                # validate.py chỉ đối chiếu vân tay hàng matrix cho bài PUBLISHED
+                row_ok = m.get('status') != 'PUBLISHED' or row_fp(m) == ev.get('matrix_row_sha256')
+                ev_state = 'INTACT' if content_ok and row_ok else ('HASH_DRIFT' if not content_ok else 'ROW_HASH_DRIFT')
                 qa = '%s q%s/s%s %s' % (ev.get('result'), ev.get('quality'), ev.get('seo'), ev_state)
             else:
                 ev_state = 'LEGACY'
@@ -358,8 +370,18 @@ def main():
         if len(ov) >= 3:
             issues.append('GSC_QUERY_OVERLAP')
         if go and go[1] > 0:
-            issues.append('OLD_URL_404_STILL_IN_GOOGLE')
+            # Nhãn theo trạng thái registry: URL cũ đã GỠ (RETIRED) trả 404; URL cũ MIGRATED là trang chuyển hướng
+            # HTTP 200 + meta refresh + canonical (không phải 301) nên Google còn hiện URL cũ chỉ là việc theo dõi hợp nhất.
+            issues.append('OLD_URL_404_STILL_IN_GOOGLE' if rr.get('status') == 'RETIRED' else 'OLD_URL_STUB_STILL_IN_GOOGLE')
         # --- phân loại
+        locked = ev_state in ('HASH_DRIFT', 'ROW_HASH_DRIFT')
+        if locked:
+            issues.append('EVIDENCE_HASH_DRIFT')
+        blk = blocked.get(aid)
+        blk_reason = blk['blocked_reason'].split(' ')[0] if blk else ''
+        if blk and blk_reason == 'EVIDENCE_NOT_INTACT' and typ == 'Post' and not locked:
+            findings.append('CONTENT_FIX_UNBLOCKED(evidence đã nguyên vẹn: rà lại phần cần sửa trong content-fix-blocked.csv)')
+            blk = None
         cls = 'KEEP'
         striking = tot_pos is not None and 5 <= tot_pos <= 20 and tot_i >= 100
         weak = tot_pos is not None and tot_pos > 20 and tot_i >= 100
@@ -371,10 +393,10 @@ def main():
         elif technical:
             cls = 'TECHNICAL_FIX'
         elif typ == 'Post':
-            if aid in blocked:
+            if blk:
                 cls = 'BLOCKED'
-                issues.append('CONTENT_FIX_BLOCKED:' + blocked[aid]['blocked_reason'].split(' ')[0])
-            elif (striking or weak) and ev_state == 'HASH_DRIFT':
+                issues.append('CONTENT_FIX_BLOCKED:' + blk_reason)
+            elif (striking or weak) and locked:
                 cls = 'BLOCKED'
                 issues.append('EVIDENCE_HASH_DRIFT_EDIT_LOCKED')
             elif (m.get('legal_risk') == 'high' and r['staleness_risk'] == 'HIGH' and aid not in legal_ver
@@ -408,7 +430,8 @@ def main():
         # ưu tiên
         if 'NOINDEX_UNEXPECTED' in issues or 'CANONICAL_NOT_SELF' in issues or 'NOT_IN_SITEMAP' in issues or 'NOT_BUILT' in issues:
             pri = 'P0'
-        elif technical or striking or (go and go[1] >= 100):
+        elif technical or striking or (go and go[1] >= 100 and rr.get('status') == 'RETIRED'):
+            # URL cũ còn >= 100 lượt hiển thị chỉ đẩy P1 khi URL đó đang trả 404 (RETIRED); trang chuyển hướng đang sống là việc theo dõi
             pri = 'P1'
         elif cls in ('LEGAL_REVIEW', 'BLOCKED') or tot_i >= 30:
             pri = 'P2'

@@ -1,42 +1,46 @@
 {
  "schema": "seo-autopilot-checkpoint/1",
- "program": "SUPER SEO AUTOPILOT 2026-11-17 (wave 5) — tiếp nối reports/factory/seo-master/checkpoint.json (wave 1-4, giữ nguyên làm lịch sử)",
- "updated_at": "2026-11-18T12:00:00+07:00",
- "branch": "claude/seo-autopilot-7000-articles-a4kjcy",
- "base_main_sha": "150966be (main đã gộp vào nhánh ở 91bd5082)",
- "last_commit_sha": "068599c5 (B01) — xem git log nhánh cho commit báo cáo sau đó",
+ "program": "SUPER SEO AUTOPILOT 2026-11-17 (wave 5) + BLOG TOTAL CLEANUP & PRODUCTION SYNC 2026-11-29 (wave 6) — tiếp nối reports/factory/seo-master/checkpoint.json (wave 1-4, giữ nguyên làm lịch sử)",
+ "updated_at": "2026-11-29T17:00:00+07:00",
+ "branch": "main (PR #225 và #226 đã merge; nhánh claude/seo-autopilot-7000-articles-a4kjcy đã vào main qua #225, không dùng tiếp)",
+ "base_main_sha": "2c179803 (main trước chiến dịch 29/11 — điểm hoàn tác toàn cục)",
+ "last_commit_sha": "1c1c0b38 (PR #226) là commit nội dung/engine cuối; commit hồ sơ này đi sau — xem git log -- reports/factory/seo-master",
  "read_first": [
   "reports/factory/seo-master/SEO_CHECKPOINT.json (tệp này)",
   "reports/factory/seo-master/SEO_PROGRESS.md",
   "reports/factory/seo-master/SEO_ISSUES.csv",
+  "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md",
   "reports/factory/seo-master/autopilot/batch-log.csv",
   "reports/factory/seo-master/checkpoint.json (wave 1-4: hạng mục DONE/BLOCKED, không làm lại)"
  ],
  "inventory": {
-  "urls_inventoried": 7121,
+  "urls_inventoried": 8527,
   "by_type": {
-   "Post": 6319,
-   "Listing": 721,
+   "Home": 1,
    "Hub": 56,
+   "Listing": 721,
    "Page": 14,
    "Pillar": 7,
-   "RedirectStub": 3,
-   "Home": 1
+   "Post": 6320,
+   "RedirectStub": 1408
   },
-  "sitemap_urls": 7117,
-  "drafts_in__drafts": 5,
+  "html_pages": 8528,
+  "sitemap_urls": 7118,
+  "drafts_in__drafts": 0,
   "matrix_status": {
-   "PUBLISHED": 5836,
+   "PUBLISHED": 5837,
    "EXISTING": 473,
    "REVIEW": 10,
    "PLANNED": 92,
    "BLOCKED": 1
   },
   "published_evidence": {
-   "INTACT": 5509,
-   "HASH_DRIFT": 327
+   "INTACT": 5832,
+   "HASH_DRIFT": 2,
+   "ROW_HASH_DRIFT": 3,
+   "note": "5 ID: BLG-01478, BLG-01479 (lệch content + hàng); BLG-00484, BLG-00485, BLG-00493 (lệch vân tay hàng matrix). Khớp 7 lỗi của validate.py --scope full"
   },
-  "source": "build Jekyll 3.10.0 cục bộ 17/11 trên main e3bf094c + data/content-matrix.csv + data/qa"
+  "source": "build Jekyll 3.10.0 cục bộ 29/11 trên nội dung của main 1c1c0b38 + data/content-matrix.csv + data/qa"
  },
  "gsc": {
   "property": "https://blog.thuexemaynguyentu.com/ (URL-prefix, quyền siteOwner)",
@@ -49,82 +53,130 @@
    "ctr": 0.0186,
    "position": 7.8
   },
-  "urls_with_rows": 3273,
-  "urls_no_gsc_data": 3848,
-  "files": "reports/factory/seo-master/gsc/ (import-gsc-snapshot.py)"
+  "urls_with_rows": 4028,
+  "urls_no_gsc_data": 4499,
+  "files": "reports/factory/seo-master/gsc/ (import-gsc-snapshot.py)",
+  "note": "Snapshot giữ nguyên bản 17/11 (kỳ 08/10–15/11). 4.028 hàng có dữ liệu = 3.272 URL thật + 756 URL cũ (trang chuyển hướng). Chưa lấy được snapshot mới: xem ISS-19"
  },
  "audit_coverage": {
-  "auto_audited_urls": 7121,
-  "auto_audit_method": "build-seo-master-matrix.py: HTML build (title/meta/canonical/robots/H1/JSON-LD/ảnh/liên kết hỏng) + kiểm kê + evidence + GSC",
-  "deep_audited_urls": 50,
-  "deep_audit_method": "đọc toàn bài + kiểm chứng nguồn web + phản biện độc lập (workflow) — lô 1 đang chạy",
-  "deep_audited_note": "B01 20 bài (audit + phản biện), L1 30 bài (liên kết, phản biện); B02 30 bài đã audit, phản biện đang chạy"
+  "auto_audited_urls": 8527,
+  "auto_audit_method": "build-seo-master-matrix.py (HTML build + kiểm kê + evidence + GSC) và scripts/qa/seo_audit.py trên toàn bộ 8.528 HTML",
+  "browser_qa": "scripts/qa/batch_qa.cjs: 7.120 trang thật x 3 bề rộng (Chromium); functional 133 kiểm; axe-core 308 lượt",
+  "deep_audited_urls": 58,
+  "deep_audit_method": "đọc toàn bài + đối chiếu nguồn: B01 20 bài, L1 30 bài (đợt 5); 8 bài pháp lý đợt 6",
+  "deep_audited_note": "B02 (30 bài) của đợt 5 chỉ có kết quả trong phiên cũ, không lưu trong repo: làm lại từ MASTER_SEO_MATRIX khi cần"
  },
  "classification_counts": {
-  "BLOCKED": 104,
-  "CONTENT_UPGRADE": 7,
-  "DUPLICATE_REVIEW": 123,
-  "KEEP": 6568,
+  "BLOCKED": 22,
+  "CONTENT_UPGRADE": 8,
+  "DUPLICATE_REVIEW": 127,
+  "KEEP": 8031,
   "LEGAL_REVIEW": 111,
-  "OPTIMIZE": 161,
-  "QA_PASS": 48
+  "OPTIMIZE": 169,
+  "QA_PASS": 59
  },
  "counters": {
-  "urls_fixed": 48,
-  "urls_qa_pass": 48,
-  "urls_deployed": 0,
+  "urls_fixed": 59,
+  "urls_qa_pass": 59,
+  "urls_deployed": 59,
   "urls_keep_deep": 0,
-  "urls_blocked_in_batches": 2,
-  "note": "fixed = 18 bài nội dung (B01) + 30 bài liên kết (L1); deployed = 0 vì nhánh chưa vào main"
+  "urls_blocked_in_batches": 0,
+  "note": "59 = 18 bài nội dung (B01) + 30 bài liên kết (L1) + 8 bài pháp lý (TC-LEGAL) + 3 bài sửa liên kết (TC-LINKS); tất cả đã vào main và deploy 29/11/2026"
  },
  "batches": [
   {
    "id": "L1",
-   "status": "QA_PASS",
-   "commit": "b689bb61",
-   "scope": "30 bài legacy chưa có liên kết trong thân bài, 76/90 liên kết giữ sau phản biện"
+   "status": "DEPLOYED",
+   "commit": "b689bb61 -> main 487b21f1",
+   "scope": "30 bài legacy, 75 liên kết nội bộ mới (git diff)"
   },
   {
    "id": "B01",
-   "status": "QA_PASS",
-   "commit": "068599c5",
-   "scope": "18 bài sửa nội dung (92/115 edit), 2 bài BLOCKED (BLG-00614, BLG-00870) có bản vá chuẩn bị sẵn",
+   "status": "DEPLOYED",
+   "commit": "068599c5 -> main 487b21f1",
+   "scope": "18 bài sửa nội dung",
    "backup": "reports/qa-audit/revise/revise-20261118-seo-b01.json",
    "findings": "reports/factory/seo-master/autopilot/B01-findings.json"
   },
   {
+   "id": "TC-LEGAL",
+   "status": "DEPLOYED",
+   "commit": "1c1c0b38",
+   "scope": "8 bài: BLG-00614, 00615, 00621, 01480, 01548, 00870, 00639, 00872",
+   "backup": "reports/qa-audit/revise/revise-20261129-legal-*.json"
+  },
+  {
+   "id": "TC-LINKS",
+   "status": "DEPLOYED",
+   "commit": "487b21f1",
+   "scope": "3 bài: BLG-00518, 00522, 02846",
+   "backup": "reports/qa-audit/links/links-20261129-p48.json"
+  },
+  {
+   "id": "REATTEST-R18-R19",
+   "status": "DONE",
+   "commit": "487b21f1",
+   "scope": "294 ID evidence",
+   "backup": "reports/qa-audit/reattest/reattest-20261129-R18.json, reattest-20261129-R19.json"
+  },
+  {
    "id": "B02",
-   "status": "IN_PROGRESS",
-   "scope": "30 bài OPTIMIZE kế tiếp + cụm 50cc; audit xong 30, phản biện 8/29 (workflow wf_55684ef0-463, resume được)",
-   "batch_file": "scratchpad work/batch2.json (dựng lại từ MASTER_SEO_MATRIX: OPTIMIZE theo lượt hiển thị + BLG-05581, 03784, 02065, 01656)"
+   "status": "NOT_RESUMED",
+   "scope": "30 bài OPTIMIZE + cụm 50cc của đợt 5; kết quả audit/phản biện không có trong repo"
   },
   {
    "id": "L2",
    "status": "TODO",
-   "scope": "30 bài legacy kế tiếp chưa có liên kết trong thân bài (còn 423 sau L2)"
+   "scope": "30 bài legacy kế tiếp chưa có liên kết trong thân bài (còn 466)"
   }
  ],
- "next_batch": "Hoàn tất B02 (phản biện còn lại) -> áp dụng; sau đó L2; rồi B03 = OPTIMIZE còn lại theo GSC (161) và LEGAL_REVIEW có lượt hiển thị (95)",
+ "next_batch": "NEXT_CURSOR: (1) chủ quyết định ISS-14, ISS-17, ISS-19; (2) có snapshot GSC mới thì đo hợp nhất URL cũ và chọn lô OPTIMIZE (169) theo lượt hiển thị; (3) 74 bài CONTENT_FIX_UNBLOCKED trong MASTER_SEO_MATRIX: evidence đã nguyên vẹn, rà lại phần cần sửa ghi ở content-fix-blocked.csv; (4) L2; (5) lô pháp lý: 9 bài mã TT_SAT_HACH còn trích Thông tư 35/2024/TT-BGTVT trong thân bài",
  "owner_gates": [
-  "ISS-01 URL cũ RETIRED 404 vs URL mới chưa index (chủ đã tự khôi phục riêng BLG-00944 ở #210)",
-  "ISS-02 reattest 28 bài ELIGIBLE — bản vá BLG-00614, BLG-00870 đã chuẩn bị ở autopilot/prepared-patches/",
-  "Đưa nhánh claude/seo-autopilot-7000-articles-a4kjcy vào main (PR + Quality gate) để deploy",
-  "ISS-07 seo_title ngắn (đề xuất trong B01-findings.json)",
-  "ISS-08 công cụ thêm liên kết cho bài có evidence",
-  "ISS-11 ảnh thật"
+  "ISS-14: 5 bài evidence lệch hash không có đường công cụ chuẩn",
+  "ISS-17: 3 hub lệch đầu ra build-leads.py",
+  "ISS-19: quyền Search Console cho snapshot mới",
+  "ISS-16: giám sát Pages theo kịp main, paths của quality-gate",
+  "ISS-18: xóa 227 nhánh hết vai trò",
+  "ISS-07 seo_title ngắn",
+  "ISS-11 ảnh thật cho 5.034 bài còn lại",
+  "BLG-00485, BLG-00576: 2 URL baseline đ->d chưa di trú (Issue #77)"
  ],
  "do_not": [
   "đổi title/meta description/trang chủ (quy tắc chủ)",
-  "đổi URL/permalink/canonical, tái mở URL RETIRED, gộp/xóa/redirect bài",
-  "sửa tay _posts, data/qa, matrix, checkpoint nhà máy — chỉ revise-published.py",
-  "chạy reattest-legacy-qa.py apply hoặc retire rollback khi chưa có quyết định của chủ",
-  "bịa giá, cọc, chính sách, trải nghiệm; số liệu kinh doanh chỉ từ data/business-facts.json"
+  "đổi URL/permalink/canonical, gộp/xóa/redirect bài",
+  "chạy retire-slug-stubs.py apply: đã khóa bằng data/factory/slug-stub-policy.json (quyết định chủ 21/11/2026); không merge lại nhánh feat/slug-retire-r01..r03",
+  "sửa tay _posts, data/qa, matrix, checkpoint nhà máy — chỉ revise-published.py / reattest-legacy-qa.py",
+  "gọi trang chuyển hướng meta refresh là HTTP 301",
+  "bịa giá, cọc, chính sách, trải nghiệm; số liệu kinh doanh chỉ từ data/business-facts.json",
+  "tự sinh số liệu Search Console; URL không có hàng ghi NO_GSC_DATA"
  ],
  "resume": [
-  "git fetch origin main && so sánh với base_main_sha; đọc batch-log.csv để biết bài đã xử lý",
-  "jekyll build --destination <site> (Jekyll 3.10.0 + minima 2.5.1 + jekyll-sitemap + jekyll-feed + jekyll-include-cache + kramdown-parser-gfm; ~5 phút)",
-  "GSC mới: lưu JSON thô của Seo_key search_performance (page, query, page+query, date+page, page last_7d compare) vào một thư mục rồi python3 scripts/seo/import-gsc-snapshot.py --raw-dir <dir> --fetched-on <YYYY-MM-DD>",
-  "python3 scripts/seo/build-seo-master-matrix.py --site <site> [--xlsx]",
-  "chọn lô kế từ MASTER_SEO_MATRIX.csv (priority, classification, gsc_impressions), bỏ ID đã có trong batch-log.csv với trạng thái QA_PASS/KEEP"
- ]
+  "git fetch origin main; đọc SEO_ISSUES.csv và autopilot/batch-log.csv để biết bài đã xử lý",
+  "jekyll build --destination <site> (Jekyll 3.10.0 + minima 2.5.1 + jekyll-sitemap + jekyll-feed + jekyll-include-cache + kramdown-parser-gfm; ~5–7 phút)",
+  "python3 scripts/seo/build-inventory.py --site <site> --graph-out <graph.json> && python3 scripts/seo/build-matrix.py --graph <graph.json> && python3 scripts/seo/enrich-inventory.py (KHÔNG chạy build-leads.py khi chưa có quyết định ISS-17)",
+  "python3 scripts/seo/build-cannibalization-classification.py && python3 scripts/seo/build-seo-master-matrix.py --site <site> && python3 scripts/seo/build-master-xlsx.py --as-of <YYYY-MM-DD>",
+  "kiểm toán: python3 scripts/qa/site_index.py <site> <jsonl> && python3 scripts/qa/seo_audit.py; python3 scripts/seo/check-regressions.py --site <site>",
+  "GSC mới: lưu JSON thô của connector vào một thư mục rồi python3 scripts/seo/import-gsc-snapshot.py --raw-dir <dir> --fetched-on <YYYY-MM-DD>",
+  "production: dispatch factory-liveness.yml với live_audit=true, stub_check=all (chỉ đọc); container agent không gọi thẳng được production"
+ ],
+ "production": {
+  "head_deployed": "1c1c0b388668662c22a5ecd0598e05a541754475",
+  "pages_run": "46248509393 (#5882) SUCCESS 2026-11-29T09:44:47Z",
+  "live_audit_run": "46249429339 (factory-liveness.yml, live_audit=true, stub_check=all) SUCCESS 2026-11-29T09:53Z",
+  "live_audit_result": {
+   "sitemap_urls": 7118,
+   "http_200": 7118,
+   "failing_link_targets": 0,
+   "canonical_problem_pages": 0,
+   "soft_404_pages": 0,
+   "noindex_in_sitemap": 0,
+   "stub_pages_in_sitemap": 0,
+   "links_to_redirect_pages": 1,
+   "asset_failing": 0,
+   "non_ascii_path_info": 483,
+   "redirect_stubs_ok": "1408/1408 (HTTP 200 + meta refresh 0s + canonical, không phải 301)",
+   "retired": 0
+  },
+  "report": "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md"
+ }
 }

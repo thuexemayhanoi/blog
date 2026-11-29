@@ -1,44 +1,45 @@
 {
  "counts": {
   "classification": {
-   "BLOCKED": 104,
-   "CONTENT_UPGRADE": 7,
-   "DUPLICATE_REVIEW": 123,
-   "KEEP": 6568,
+   "BLOCKED": 22,
+   "CONTENT_UPGRADE": 8,
+   "DUPLICATE_REVIEW": 127,
+   "KEEP": 8031,
    "LEGAL_REVIEW": 111,
-   "OPTIMIZE": 161,
-   "QA_PASS": 48
+   "OPTIMIZE": 169,
+   "QA_PASS": 59
   },
   "execution_status": {
-   "BLOCKED": 104,
-   "MONITORING": 6568,
-   "QA_PASS": 48,
-   "TODO": 402
+   "BLOCKED": 22,
+   "MONITORING": 8031,
+   "QA_PASS": 59,
+   "TODO": 415
   },
   "findings": {
    "CANNIBALIZATION_LEAD": 50,
    "CANNIBALIZATION_NEAR_TITLE": 64,
    "CANNIBALIZATION_SUPPORT": 59,
-   "FRESHNESS_REVIEW_HIGH": 454,
+   "CONTENT_FIX_UNBLOCKED": 74,
+   "FRESHNESS_REVIEW_HIGH": 455,
    "FROZEN_HOMEPAGE": 1,
-   "HAS_LEGAL_NOTICE_LAYER": 24,
-   "HAS_PRICE_NOTICE_LAYER": 45,
+   "HAS_LEGAL_NOTICE_LAYER": 25,
+   "HAS_PRICE_NOTICE_LAYER": 13,
    "META_GT_170_CHARS": 132,
    "NO_BODY_INTERNAL_LINK": 466,
-   "NO_CONTENT_IMAGE": 6319,
+   "NO_CONTENT_IMAGE": 5034,
    "THIN_LT_800_WORDS": 3,
    "TITLE_GT_70_CHARS": 3843
   },
   "issues": {
-   "CANNIBALIZATION_NEAR_TITLE": 58,
-   "CANNIBALIZATION_SUPPORT": 55,
-   "CONTENT_FIX_BLOCKED": 97,
-   "EVIDENCE_HASH_DRIFT_EDIT_LOCKED": 7,
-   "GSC_IMPRESSIONS_POS_GT_20": 8,
+   "CANNIBALIZATION_NEAR_TITLE": 61,
+   "CANNIBALIZATION_SUPPORT": 56,
+   "CONTENT_FIX_BLOCKED": 23,
+   "EVIDENCE_HASH_DRIFT": 5,
+   "GSC_IMPRESSIONS_POS_GT_20": 10,
    "GSC_QUERY_OVERLAP": 39,
-   "GSC_STRIKING_DISTANCE_5_20": 179,
-   "LEGAL_CLAIMS_UNVERIFIED": 112,
-   "OLD_URL_404_STILL_IN_GOOGLE": 756
+   "GSC_STRIKING_DISTANCE_5_20": 189,
+   "LEGAL_CLAIMS_UNVERIFIED": 113,
+   "OLD_URL_STUB_STILL_IN_GOOGLE": 756
   },
   "page_type": {
    "Home": 1,
@@ -46,20 +47,20 @@
    "Listing": 721,
    "Page": 14,
    "Pillar": 7,
-   "Post": 6319,
-   "RedirectStub": 4
+   "Post": 6320,
+   "RedirectStub": 1408
   },
   "priority": {
-   "P1": 214,
-   "P2": 830,
-   "P3": 617,
-   "P4": 5461
+   "P1": 248,
+   "P2": 941,
+   "P3": 638,
+   "P4": 6700
   }
  },
  "gsc_window": "GSC 2026-10-08..2026-11-15 (lấy 2026-11-17)",
- "posts": 6319,
+ "posts": 6320,
  "schema": "seo-master-matrix-summary/1",
- "urls": 7122,
- "urls_no_gsc_data": 3848,
- "urls_with_gsc_rows": 3274
+ "urls": 8527,
+ "urls_no_gsc_data": 4499,
+ "urls_with_gsc_rows": 4028
 }

@@ -1,9 +1,40 @@
-# SEO PROGRESS — SEO Autopilot (đợt 5)
+# SEO PROGRESS — SEO Autopilot (đợt 5, 6)
 
-Cập nhật: 18/11/2026. Nguồn số liệu: `SEO_CHECKPOINT.json`, `MASTER_SEO_MATRIX.csv`, `autopilot/batch-log.csv`, `gsc/`.
+Cập nhật: 29/11/2026 (mục 0). Các mục 1–6 là ảnh chụp 18/11/2026, giữ làm lịch sử. Nguồn số liệu: `SEO_CHECKPOINT.json`, `MASTER_SEO_MATRIX.csv`, `autopilot/batch-log.csv`, `gsc/`.
 Nhãn: **ĐÃ THỰC HIỆN** (có commit), **ĐÃ XÁC MINH** (có kiểm tra chạy được), **MỚI ĐỀ XUẤT**, **CHỜ DUYỆT**, **KHÔNG THỂ THỰC HIỆN**.
 
-## 1. Kiểm kê (ĐÃ XÁC MINH trên build 17/11, main e3bf094c)
+## 0. Trạng thái hiện hành — 29/11/2026 (đợt 6: BLOG TOTAL CLEANUP & PRODUCTION SYNC)
+
+Báo cáo đầy đủ: `total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md`. Production đang chạy `main` `1c1c0b38`.
+
+| Hạng mục | Số liệu 29/11 | Nguồn |
+|---|---|---|
+| Tệp HTML của bản build | 8.528 = 7.120 trang thật + 1.408 trang chuyển hướng (meta refresh, không phải 301) | `inventory-summary.json` |
+| Loại trang | 6.320 bài · 721 trang danh sách · 56 hub · 7 pillar · 14 trang · 1 trang chủ · 1 trang 404 | `MASTER_SEO_MATRIX.csv` |
+| Sitemap | 7.118 URL; production trả 200 cho 7.118/7.118 | run `46249429339` |
+| Hàng matrix | PUBLISHED 5.837 · EXISTING 473 · REVIEW 10 · PLANNED 92 · BLOCKED 1 | `data/content-matrix.csv` |
+| Evidence bài PUBLISHED | nguyên vẹn 5.832 · lệch 5 (ISS-14) | `validate.py --scope full`: 7 lỗi của 5 ID |
+| Lỗi kỹ thuật P0/P1 trên bản build | 0 | `total-cleanup-2026-11-29/seo-audit-summary.json` |
+| Phân loại | KEEP 8031 · OPTIMIZE 169 · DUPLICATE_REVIEW 127 · LEGAL_REVIEW 111 · QA_PASS 59 · BLOCKED 22 · CONTENT_UPGRADE 8 | `autopilot/matrix-summary.json` |
+| Search Console | vẫn là snapshot 08/10–15/11 (1.967 click · 105.973 lượt hiển thị); chưa có snapshot mới (ISS-19) | `gsc/gsc-snapshot.json` |
+
+Đã vào `main` và deploy trong đợt 6 (ĐÃ XÁC MINH trên production):
+
+- PR #225 → `487b21f1`: toàn bộ đợt 5 (lô B01 18 bài, lô L1 30 bài với 75 liên kết mới, 404 gợi ý tìm bài, snapshot GSC), re-attest 294 evidence
+  (R18, R19), sửa a11y và giao diện, khóa `retire-slug-stubs.py apply`, sửa công cụ phục hồi, công cụ `scripts/qa/`.
+- PR #226 → `1c1c0b38`: sửa gốc 7 bài pháp lý và lành evidence BLG-00872 qua `revise-published.py`.
+- 59 bài đã sửa qua công cụ chuẩn đều ở trạng thái QA_PASS và đã deploy (`autopilot/batch-log.csv`).
+
+Việc mở, theo thứ tự (chi tiết và cổng chủ ở `SEO_ISSUES.csv`):
+
+1. ISS-14 — 5 bài evidence lệch hash không có đường công cụ chuẩn (chờ chủ).
+2. ISS-19 — quyền Search Console để lấy snapshot mới; sau đó đo hợp nhất 756 URL cũ còn lượt hiển thị (ISS-01).
+3. 74 bài `CONTENT_FIX_UNBLOCKED`: từng bị chặn sửa vì evidence lệch, nay evidence nguyên vẹn — rà lại phần cần sửa ghi trong `content-fix-blocked.csv`.
+4. ISS-15 — hàng đợi 92 < 100, cần chủ đề mới thật ngoài vùng thương mại.
+5. ISS-09 — 9 bài mã `TT_SAT_HACH` còn trích Thông tư 35/2024/TT-BGTVT trong thân bài (đang có lớp đính chính hiển thị).
+6. ISS-17, ISS-16, ISS-18, ISS-20.
+
+## 1. Kiểm kê (lịch sử: ĐÃ XÁC MINH trên build 17/11, main e3bf094c)
 
 | Hạng mục | Số lượng |
 |---|---|
@@ -43,7 +74,7 @@ Nhãn: **ĐÃ THỰC HIỆN** (có commit), **ĐÃ XÁC MINH** (có kiểm tra c
 | B02 | 30 bài OPTIMIZE kế tiếp + cụm 50cc | ĐANG CHẠY: audit 30/30, phản biện 8/29 | — |
 | L2 | 30 bài legacy kế tiếp | TODO | — |
 
-## 5. Đã thực hiện (nhánh `claude/seo-autopilot-7000-articles-a4kjcy`, CHƯA vào main, CHƯA deploy)
+## 5. Đã thực hiện ở đợt 5 (lịch sử 18/11; từ 29/11 đã vào main qua `487b21f1` và đã deploy)
 
 - 068599c5 — B01: 18 bài sửa nội dung qua revise-published (chấm lại độc lập).
 - b689bb61 — L1: 76 liên kết nội bộ cho 30 bài legacy.
@@ -52,7 +83,7 @@ Nhãn: **ĐÃ THỰC HIỆN** (có commit), **ĐÃ XÁC MINH** (có kiểm tra c
 - a5e5c241 — kiểm kê + GSC + MASTER_SEO_MATRIX + SEO_ISSUES + checkpoint.
 - Tổng: 48 URL đã sửa và QA_PASS; 0 URL deploy.
 
-## 6. Chờ chủ quyết định (BLOCKED_OWNER_DECISION)
+## 6. Chờ chủ quyết định tại 18/11 (lịch sử; ISS-01 và ISS-02 đã xong, danh sách hiện hành ở mục 0)
 
 1. ISS-01 — khôi phục trang chuyển hướng HTTP 200 + meta refresh + canonical cho URL cũ đã gỡ (dry-run rollback OK).
 2. ISS-02 — duyệt reattest 28 bài ELIGIBLE (có BLG-00614, BLG-00870 — hai bài nhiều lượt hiển thị nhất, vị trí 16,7 và 21,9).
