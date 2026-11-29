@@ -49,4 +49,4 @@ Thuê ngày phù hợp nhu cầu ngắn, thuê tháng phù hợp người sống
 
 Thuê xe máy theo tuần hợp với người cần xe ổn định liên tục trong khoảng năm đến bảy ngày: khách công tác, khách du lịch dài ngày, người mới đến chưa mua xe. Không hợp với nhu cầu rời rạc vài ngày hoặc tập trung cuối tuần. Khi đã chọn thuê tuần, hãy chốt cách tính tuần, trách nhiệm bảo dưỡng, và kiểm tra xe kỹ ngay từ đầu.
 
-Tổng quan về hình thức này nằm ở trang [thuê xe theo tuần](/thue-xe/thue-tuan/), trong bối cảnh cẩm nang [thuê xe máy](/thue-xe/) của dịch vụ cho thuê tại Hà Nội. Trước khi nhận xe, bạn cũng nên đọc trước bài [thủ tục thuê xe máy ở Hà Nội](/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-au/) để chuẩn bị đầy đủ giấy tờ.
+Tổng quan về hình thức này nằm ở trang [thuê xe theo tuần](/thue-xe/thue-tuan/), trong bối cảnh cẩm nang [thuê xe máy](/thue-xe/) của dịch vụ cho thuê tại Hà Nội. Trước khi nhận xe, bạn cũng nên đọc trước bài [thủ tục thuê xe máy ở Hà Nội](/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-dau/) để chuẩn bị đầy đủ giấy tờ.

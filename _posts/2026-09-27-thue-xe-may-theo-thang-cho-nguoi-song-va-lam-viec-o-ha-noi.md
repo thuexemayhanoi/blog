@@ -51,4 +51,4 @@ Nếu chẳng may có va quệt nhẹ trên đường đi làm, chụp ảnh hi�
 
 Thuê xe máy theo tháng hợp người sống và làm việc ở Hà Nội với hoàn cảnh linh hoạt: giai đoạn đầu của công việc mới, thời hạn ở lại chưa rõ, hoặc đơn giản là không muốn gánh trách nhiệm sở hữu. Giá gói tháng theo bảng giá hiện hành rẻ hơn nhiều so với thuê ngày lẻ, và trao đổi được cho bạn một phương tiện ổn định mỗi sáng.
 
-Tổng quan hình thức này nằm ở trang [thuê xe theo tháng](/thue-xe/thue-thang/) trong cẩm nang [thuê xe máy](/thue-xe/). Nếu còn băn khoăn thủ tục ban đầu, xem bài [thủ tục thuê xe máy ở Hà Nội](/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-au/) trước ngày nhận xe.
+Tổng quan hình thức này nằm ở trang [thuê xe theo tháng](/thue-xe/thue-thang/) trong cẩm nang [thuê xe máy](/thue-xe/). Nếu còn băn khoăn thủ tục ban đầu, xem bài [thủ tục thuê xe máy ở Hà Nội](/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-dau/) trước ngày nhận xe.
