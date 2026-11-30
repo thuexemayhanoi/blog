@@ -25,7 +25,7 @@ Quan trọng hơn: thời hạn này áp dụng cho tiền phạt, còn nghĩa v
 
 Nếu quá thời hạn mà chưa nộp tiền phạt, mỗi ngày chậm nộp, người vi phạm phải nộp thêm mức tiền chậm nộp bằng 0,05% trên tổng số tiền phạt chưa nộp, theo quy định hướng dẫn thi hành Luật Xử lý vi phạm hành chính. Số ngày chậm nộp được tính kể từ ngày tiếp sau ngày cuối cùng của thời hạn nộp, bao gồm cả ngày nghỉ và ngày lễ.
 
-Ví dụ dễ hình dung: một quyết định phạt 400 nghìn đồng để quá hạn 30 ngày sẽ phát sinh thêm 60 nghìn đồng tiền chậm nộp. Khoản này không lớn, nhưng nếu tiền phạt gốc thuộc nhóm lỗi nặng hơn hoặc để trễ nhiều tháng, con số cộng thêm sẽ đáng kể, chưa kể phiền phức khi hồ sơ chuyển sang diện cưỡng chế.
+Ví dụ dễ hình dung: một quyết định phạt 400 nghìn đồng để quá hạn 30 ngày sẽ phát sinh thêm 6 nghìn đồng tiền chậm nộp, vì 400 nghìn đồng × 0,05% × 30 ngày = 6 nghìn đồng. Khoản này không lớn, nhưng nếu tiền phạt gốc thuộc nhóm lỗi nặng hơn hoặc để trễ nhiều tháng, con số cộng thêm sẽ đáng kể, chưa kể phiền phức khi hồ sơ chuyển sang diện cưỡng chế.
 
 ## Cách nộp phạt nhanh để không trễ hạn
 

@@ -13,7 +13,9 @@ child_id: C-HD-THU-TUC
 article_id: BLG-00866
 ---
 
-Trả lời thuê xe khi không bằng lái cho nhóm khách đặc thù: bạn vừa làm mất bằng, bằng đang chờ đổi, hoặc bạn định thuê xe để người thân đủ điều kiện điều khiển. Câu hỏi không bằng lái thuê xe được không vì thế có hai tầng cần tách rõ, gồm chuyện cửa hàng có nhận hợp đồng hay không, và chuyện ai được phép cầm lái trên đường.
+Không bằng lái thuê xe được không? Có thể, nếu người cầm lái có giấy phép lái xe phù hợp: bạn đứng tên hợp đồng, còn người có bằng điều khiển xe. Với câu hỏi thuê xe máy có cần bằng lái không, điều quyết định là ai cầm lái chứ không phải ai ký hợp đồng.
+
+Tình huống này hay gặp ở nhóm khách đặc thù: bạn vừa làm mất bằng, bằng đang chờ đổi, hoặc bạn định thuê xe để người thân đủ điều kiện điều khiển. Câu hỏi này vì thế có hai tầng cần tách rõ, gồm chuyện cửa hàng có nhận hợp đồng hay không, và chuyện ai được phép cầm lái trên đường.
 
 ## Không có bằng lái có thuê được xe máy không
 
@@ -31,7 +33,7 @@ Khi hợp đồng được duyệt, bạn vẫn nên hỏi kỹ về mức đặ
 
 Một ví dụ dễ gặp: bạn ở tỉnh lên Hà Nội công tác hai tuần, bằng lái để quên ở quê, trong khi anh em cùng nhóm thì có bằng và sẵn sàng điều khiển. Nhóm này hoàn toàn có thể thuê xe được, với điều kiện người có bằng được ghi nhận rõ trong hợp đồng và là người cầm lái chính.
 
-Ngoài ra, hãy hỏi luôn cả giá thuê theo ngày và theo tuần để so sánh, ví dụ dòng xe số phổ thông thường rẻ hơn xe tay ga một khoảng rõ rệt, tùy thời điểm. So sánh trước giúp bạn chọn gói hợp lý cho chuyến đi dài.
+Ngoài ra, hãy hỏi luôn cả giá thuê theo ngày và theo tuần để so sánh, ví dụ dòng xe số phổ thông thường rẻ hơn xe tay ga một khoảng rõ rệt: tại Nguyễn Tú, Honda Wave giá 150.000 đồng/ngày hoặc 700.000 đồng/tuần, Honda Vision giá 200.000 đồng/ngày hoặc 1.000.000 đồng/tuần. So sánh trước giúp bạn chọn gói hợp lý cho chuyến đi dài.
 
 ## Thuê xe không cần bằng và ranh giới pháp lý
 
@@ -45,7 +47,7 @@ Cuối cùng, đừng để người quen mượn chiếc xe thuê của bạn n
 
 ## Chuẩn bị hồ sơ khi đến cửa hàng ở Long Biên
 
-Bộ hồ sơ tối thiểu gồm CCCD bản gốc của người thuê, giấy phép lái xe của người sẽ điều khiển, và số điện thoại liên hệ thật. Các bước nhận xe được tóm tắt trong bài [thủ tục thuê xe](/thue-xe/thu-tuc/). Khi chưa rõ ai sẽ lái, bạn nên trình bày thẳng thắn ngay từ đầu để cửa hàng tư vấn dòng xe và hình thức hợp đồng phù hợp, thay vì giấu thông tin rồi để rắc rối phát sinh sau.
+Bộ hồ sơ tối thiểu gồm CCCD bản gốc của người thuê, giấy phép lái xe của người sẽ điều khiển, và số điện thoại liên hệ thật; người thuê cần đủ 18 tuổi trở lên, và cửa hàng chỉ xem, chụp lại giấy tờ gốc để đối chiếu chứ không giữ. Các bước nhận xe được tóm tắt trong bài [thủ tục thuê xe](/thue-xe/thu-tuc/). Khi chưa rõ ai sẽ lái, bạn nên trình bày thẳng thắn ngay từ đầu để cửa hàng tư vấn dòng xe và hình thức hợp đồng phù hợp, thay vì giấu thông tin rồi để rắc rối phát sinh sau.
 
 Khi thuê xe cho người khác đi, bạn nên chuẩn bị thêm vài việc nhỏ: chụp lại giấy phép lái của người lái, ghi rõ trong hợp đồng ai là người điều khiển chính, và báo trước cho cửa hàng nếu người đó thay đổi giữa chừng. Các bước này giữ mọi thứ rõ ràng nếu có sự cố.
 

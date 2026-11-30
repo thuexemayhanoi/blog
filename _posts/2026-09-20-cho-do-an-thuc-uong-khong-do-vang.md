@@ -45,9 +45,9 @@ Bụi đường cũng là lý do để có lớp bọc ngoài, nhất là khi đ
 
 ## Nếu đồ đã đổ: xử lý trên xe thuê
 
-Khi không may đồ ăn đổ trong cốp hoặc trên yên xe thuê, việc đầu tiên là dừng xe ở nơi an toàn và lau ngay bằng khăn ướt mang theo. Nước canh, nước mía để lâu sẽ thấm vào các khe ghế, tạo mùi và ẩm mốc khó xử lý trong các kỳ thuê dài hạn. Với các vụ đổ dầu mỡ, dùng khăn giấy thấm trước, tránh chà mạnh làm loang vết. Về đến nơi, lau lại toàn bộ bằng khăn ẩm và báo cho cửa hàng tình trạng nếu vết bẩn lớn, để hai bên cùng biết và xử lý sớm.
+Khi không may [đồ ăn đổ trong cốp](/thue-xe/2026/10/15/cop-xe-thue-bi-do-nuoc-dinh-do-an-hoac-am-mui-sau-ky-thue-lau-sach-va-bao-gi-tru/) hoặc trên yên xe thuê, việc đầu tiên là dừng xe ở nơi an toàn và lau ngay bằng khăn ướt mang theo. Nước canh, nước mía để lâu sẽ thấm vào các khe ghế, tạo mùi và ẩm mốc khó xử lý trong các kỳ thuê dài hạn. Với các vụ đổ dầu mỡ, dùng khăn giấy thấm trước, tránh chà mạnh làm loang vết. Về đến nơi, lau lại toàn bộ bằng khăn ẩm và báo cho cửa hàng tình trạng nếu vết bẩn lớn, để hai bên cùng biết và xử lý sớm.
 
-Sự trung thực trong các tình huống kiểu này luôn đơn giản hơn bạn nghĩ: một tin nhắn kèm ảnh ngay khi sự cố xảy ra là cách trao đổi rõ ràng nhất, và hầu hết các vết bẩn thức ăn xử lý được nếu được lau sớm. Chủ đề giữ xe thuê sạch trong kỳ dài đã có bài riêng, và phần thức ăn là một mảnh ghép quan trọng của nó.
+Sự trung thực trong các tình huống kiểu này luôn đơn giản hơn bạn nghĩ: một tin nhắn kèm ảnh ngay khi sự cố xảy ra là cách trao đổi rõ ràng nhất, và hầu hết các vết bẩn thức ăn xử lý được nếu được lau sớm. Chủ đề [giữ xe thuê sạch trong kỳ dài](/ky-nang/2026/10/14/don-xe-sau-khi-cho-do-ban-do-uot-hay-do-nang-mui-yen-cop-va-san-de-chan/) đã có bài riêng, và phần thức ăn là một mảnh ghép quan trọng của nó.
 
 ## Lên kế hoạch điểm mua theo chặng đường
 

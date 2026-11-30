@@ -23,7 +23,7 @@ Ba điểm đó dẫn tới một nguyên tắc tổ chức mà các đoàn ho�
 
 Hàng quyên góp có tính chất khó chở hơn hàng mua: đồ cũ đóng gói lộn xộn trong các túi nilon kích thước khác nhau, sách vở nặng bất ngờ, quần áo có túi lẫn vật cứng lạ. Trước ngày giao, buổi phân loại chính là buổi chuẩn bị chở: gom hàng lại theo từng túi cân đối, mỗi túi không quá nặng để một tay nhấc được, số lượng túi chẵn để chia đều hai bên giá xe, và các túi buộc thêm quai xách bằng dây chắc. Túi gạo, thùng nước, các loại nặng nhất phân cho các xe chở được nhiều nhất và người lái có kinh nghiệm, không phải chia đều mọi xe để công bằng, vì công bằng của chuyến đi là hàng về đủ và không xe nào quá tải ngã giữa đường.
 
-Với các chuyến giao hàng ra xa, đoàn nên có một xe dẫn không chở hàng hoặc chở ít, xe này đảm nhận việc đi trước quan sát đường, chốt chỗ dừng nghỉ, và quay lại hỗ trợ nếu xe sau gặp sự cố. Hàng trên mỗi xe phải buộc chặt qua khung bằng dây, không dựa vào chân người ngồi sau kẹp, vì quãng xa các tư thế kẹp giữ đều tụt sau nửa giờ đầu.
+Với các chuyến giao hàng ra xa, đoàn nên có một xe dẫn không chở hàng hoặc chở ít, xe này đảm nhận việc đi trước quan sát đường, chốt chỗ dừng nghỉ, và quay lại hỗ trợ nếu xe sau gặp sự cố. Hàng trên mỗi xe phải [buộc chặt qua khung bằng dây](/ky-nang/cho-do-va-hanh-ly/), không dựa vào chân người ngồi sau kẹp, vì quãng xa các tư thế kẹp giữ đều tụt sau nửa giờ đầu.
 
 ## Lịch dồn dập nhiều điểm: cách sắp cho trụ được
 
@@ -33,7 +33,7 @@ Một điều ít ai nói: điều kiện thời tiết xấu luôn có phương
 
 ## Đi đoàn xe thiện nguyện an toàn
 
-Đoàn xe tình nguyện thường đông, nhiều xe, nhiều người chưa từng đi đoàn với nhau, nên vài quy tắc cần nói rõ trước khi xuất phát. Xe nào đi theo thứ tự đã chia suốt cả ngày, không vượt lên thay đổi vị trí tùy hứng, vì người dẫn đầu quen dò đường cho đoàn theo một thứ tự cố định. Xe hỏng hoặc chậm thì cả nhóm nhỏ của xe đó dừng cùng nhau, không để một xe bị tụt lại tự bò về sau một mình, và có số điện thoại của người điều phối gọi ngay khi có việc. Trên đường trường, đoàn đi hàng một hoặc hàng đôi so le, giữ khoảng cách xa hơn đoàn chơi vì hàng nặng phanh không gấp được. Người ngồi sau không chỉ ôm hàng mà còn là người canh xe sau mình, và mọi người trong đoàn mặc áo phản quang màu nổi nếu có, vì đoàn xe chở hàng trên đường trường lúc chập tối là đối tượng khó thấy.
+Đoàn xe tình nguyện thường đông, nhiều xe, nhiều người chưa từng đi đoàn với nhau, nên vài quy tắc cần nói rõ trước khi xuất phát. Xe nào đi theo thứ tự đã chia suốt cả ngày, không vượt lên thay đổi vị trí tùy hứng, vì người dẫn đầu quen dò đường cho đoàn theo một thứ tự cố định. Xe hỏng hoặc chậm thì cả nhóm nhỏ của xe đó dừng cùng nhau, không để một xe bị tụt lại tự bò về sau một mình, và có số điện thoại của người điều phối gọi ngay khi có việc. Trên đường trường, [đoàn đi hàng một hoặc hàng đôi so le](/kinh%20nghi%E1%BB%87m/2026/09/19/di-xe-may-theo-nhom-ban-be-ky-nang-phoi-hop/), giữ khoảng cách xa hơn đoàn chơi vì hàng nặng phanh không gấp được. Người ngồi sau không chỉ ôm hàng mà còn là người canh xe sau mình, và mọi người trong đoàn mặc áo phản quang màu nổi nếu có, vì đoàn xe chở hàng trên đường trường lúc chập tối là đối tượng khó thấy.
 
 Trẻ em và người mới đi xe lần đầu không tham gia điều khiển xe trong đoàn đi xa, kể cả khi nhiệt huyết cao, thay vào đó ngồi sau với người lái kinh nghiệm. Thiện nguyện không cộng thêm kỹ năng lái.
 
@@ -45,7 +45,7 @@ Một phần thưởng ít được nói tới của việc tổ chức tốt kh
 
 ## Chi phí đi lại: chuyện tế nhị nhưng thật
 
-Xăng xe, gửi xe, bảo dưỡng phát sinh là chi phí thật của hoạt động tình nguyện mà người tham gia thường tự âm thầm gánh. Các đoàn minh bạch sẽ công khai quỹ xăng hoặc công nhận khoản này trong quỹ chung, và người tham gia nên hỏi thoải mái thay vì tự bao hết rồi nản. Với người dùng xe thuê, các đợt hoạt động dài cần tính trước chi phí thuê theo tuần hoặc theo tháng thay vì theo ngày rời rạc, và báo trước với nơi cho thuê tính chất chở hàng của chuyến đi để được tư vấn loại xe phù hợp và các điều khoản rõ ràng.
+Xăng xe, gửi xe, bảo dưỡng phát sinh là chi phí thật của hoạt động tình nguyện mà người tham gia thường tự âm thầm gánh. Các đoàn minh bạch sẽ công khai quỹ xăng hoặc công nhận khoản này trong quỹ chung, và người tham gia nên hỏi thoải mái thay vì tự bao hết rồi nản. Với người dùng xe thuê, các đợt hoạt động dài cần tính trước [chi phí thuê theo tuần](/thue-xe/thue-tuan/) hoặc theo tháng thay vì theo ngày rời rạc, và báo trước với nơi cho thuê tính chất chở hàng của chuyến đi để được tư vấn loại xe phù hợp và các điều khoản rõ ràng.
 
 ## Ghi lại cho người sắp tham gia
 

@@ -29,7 +29,7 @@ Thử thô ở nhà: bật khóa điện mà chưa đề máy, bật đèn pha r
 
 ## Hệ thống sạc lỗi: nguy hiểm thật sự nằm đây
 
-Nguy nhất trong ba thủ phạm là cuộn sạc hoặc chỉnh lưu gặp trục trặc, vì nó vừa làm đèn yếu vừa âm thầm làm cạn ắc quy trên đường. Biểu hiện đặc trưng: xe chạy một quãng dài thì đèn yếu dần rõ rệt kèm còi nhỏ dần, để xe nghỉ lúc thì đề không nổ do ắc quy cạn, sạc lại hoặc đẩy nổ được rồi lại lặp lại. Người đi đêm xa với lỗi sạc có thể dừng nghỉ một lúc rồi không đề nổi máy giữa đường, tình huống không ai muốn.
+Nguy nhất trong ba thủ phạm là [cuộn sạc hoặc chỉnh lưu gặp trục trặc](/xe-may/2026/10/15/ac-quy-moi-thay-van-nhanh-yeu-hoac-bong-den-hay-chay-nghi-he-thong-sac-va-cach-m/), vì nó vừa làm đèn yếu vừa âm thầm làm cạn ắc quy trên đường. Biểu hiện đặc trưng: xe chạy một quãng dài thì đèn yếu dần rõ rệt kèm còi nhỏ dần, để xe nghỉ lúc thì đề không nổ do ắc quy cạn, sạc lại hoặc đẩy nổ được rồi lại lặp lại. Người đi đêm xa với lỗi sạc có thể dừng nghỉ một lúc rồi không đề nổi máy giữa đường, tình huống không ai muốn.
 
 Với xe số đời cũ, một phần đèn chạy trực tiếp từ nguồn máy nên triệu chứng kém rõ, nhưng ắc quy cạn vẫn khiến đề khó và hệ thống điện rung. Với xe ga, gần như mọi thứ phụ thuộc ắc quy, nên lỗi sạc biểu hiện mạnh và nhanh hơn. Cả hai trường hợp đều cần thợ điện xe kiểm tra, đây không phải khu vực cho người không chuyên tháo dò, vì sai một chấu đấu còn gây chập cháy tốn kém hơn nguyên nhân gốc.
 
@@ -41,7 +41,7 @@ Chấu đèn mờ là chuyện bảo dưỡng thường lệ: sắp lịch thay 
 
 ## Với xe thuê: báo ngay, đừng chịu
 
-Đèn yếu dần trên xe thuê là điều nên báo ngay khi phát hiện, kèm mô tả triệu chứng cho cửa hàng phán đoán: yếu theo tuần hay yếu theo giờ chạy, có kèm còi nhỏ hay đề yếu không. Thông tin cụ thể giúp cửa hàng quyết định xe cần vào tiệm hay chỉ thay bóng. Người thuê chịu đựng đi tiếp đến hết hạn rồi trả xe với lỗi sạc lớn hơn nhiều khi bị coi là đã nhận thấy mà không báo, ngược lại người báo sớm luôn được ghi nhận là giữ xe tử tế.
+[Đèn yếu dần trên xe thuê](/xe-may/2026/10/04/den-pha-yeu-dan-tren-xe-thue-kiem-tra-gi-truoc/) là điều nên báo ngay khi phát hiện, kèm mô tả triệu chứng cho cửa hàng phán đoán: yếu theo tuần hay yếu theo giờ chạy, có kèm còi nhỏ hay đề yếu không. Thông tin cụ thể giúp cửa hàng quyết định xe cần vào tiệm hay chỉ thay bóng. Người thuê chịu đựng đi tiếp đến hết hạn rồi trả xe với lỗi sạc lớn hơn nhiều khi bị coi là đã nhận thấy mà không báo, ngược lại người báo sớm luôn được ghi nhận là giữ xe tử tế.
 
 Đừng tự ý tháo lắp hệ thống điện của xe thuê dù quen việc, vì tranh cãi về hư hỏng phát sinh sau khi tự sửa luôn khó lý giải hơn nhiều so với một cuộc điện thoại sớm.
 

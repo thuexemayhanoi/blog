@@ -12,7 +12,9 @@ parent_id: P-DU-LICH
 child_id: C-HO-TAY
 article_id: BLG-00732
 ---
-Gửi xe Hồ Tây dễ hơn nhiều khu nội đô khác vì các đoạn bờ có lối đỗ rộng, nhưng khách vẫn cần biết chọn bãi theo từng đoạn nếu định dạo dài quanh hồ. Bài này xếp cách chọn chỗ gửi theo hướng bờ, thói quen an toàn sau khi đưa xe vào bãi, và cách tính chuyện lấy xe khi buổi dạo kéo tới khung tối.
+Gửi xe Hồ Tây khi đi dạo bờ hồ, bạn nên chọn bãi có người trông gần đoạn bờ định dạo, bãi của khu di tích chùa nếu định vào trong, hoặc quán nước có chỗ đỗ riêng, và không đỗ tạm trên lề đường vòng hồ. Gửi ở đầu hướng dạo và hỏi giờ đóng bãi ngay khi gửi để không lỡ giờ lấy xe.
+
+Các đoạn bờ có lối đỗ rộng nên gửi xe máy ở Hồ Tây dễ hơn nhiều khu nội đô khác, nhưng khách vẫn cần biết chọn bãi theo từng đoạn nếu định dạo dài quanh hồ. Bài này xếp cách chọn chỗ gửi theo hướng bờ, thói quen an toàn sau khi đưa xe vào bãi, và cách tính chuyện lấy xe khi buổi dạo kéo tới khung tối.
 
 ## Gửi xe Hồ Tây theo từng đoạn bờ đông người
 
@@ -24,7 +26,7 @@ Khách dạo quanh bờ thường đi vòng hơn dự kiến, nên chọn bãi �
 
 ## Thói quen an toàn sau khi đưa xe vào bãi
 
-Sau khi gửi, khách chốt cổng, khóa từ, kéo dây cốp và chụp lại vị trí xe kèm biển số: bãi quanh hồ cuối tuần đông, nhiều xe cùng màu cùng kiểu, tấm ảnh vị trí tiết kiệm chục phút tìm xe lúc lấy. Mũ bảo hiểm khách mang theo hoặc khóa vào cốp nếu bãi không có giá mũ sạch, và tư trang giấy tờ luôn theo người trong suốt buổi dạo bờ.
+Sau khi gửi, khách chốt cổ, khóa từ, kéo dây cốp và chụp lại vị trí xe kèm biển số: bãi quanh hồ cuối tuần đông, nhiều xe cùng màu cùng kiểu, tấm ảnh vị trí tiết kiệm chục phút tìm xe lúc lấy. Mũ bảo hiểm khách mang theo hoặc khóa vào cốp nếu bãi không có giá mũ sạch, và tư trang giấy tờ luôn theo người trong suốt buổi dạo bờ.
 
 Trời nắng gắt khách che yên hoặc chọn chỗ bóng cây nếu bãi cho phép, trời nhiều giông khách để áo mưa trong cốp lấy sẵn vì dạo quanh bờ hay gặp mưa rào một phía. Vòng kiểm tra đèn, còi, phanh trước khi rời bãi để phần chạy về an toàn hơn khi tối xuống. Mẹo giữ xe và hành lý kể kỹ hơn tại trang [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
 
@@ -38,7 +40,7 @@ Khách mới chạy nội đô nên đọc trước bài [gợi ý khám phá H�
 
 Khách định dạo bờ vào mùa đông nên tính khung kết thúc sớm hơn hẳn: sương xuống nhanh trên mặt hồ, tầm nhìn giảm và đường ẩm, buổi dạo đáng kết thúc trước khi sương dày để phần chạy về nhẹ nhàng. Mùa hè ngược lại, khung muộn mát mới dễ chịu, khách có thể tính dạo tới tối nếu bãi còn mở.
 
-Khách nên có sẵn trong đầu hai bãi dự phòng quanh khu định dạo: bãi quen đôi khi kín vào đúng khung đẹp nhất, và thay vì chạy lòng vòng tìm chỗ, khách chuyển sang bãi dự phòng đã nhắm trước, mất thêm vài phút bộ hành mà vẫn giữ nguyên buổi. Khách tới bãi kín giữa khung nắng gắt cần nhớ che yên cho tới lúc lấy xe, vì yên nóng phỏng là chuyện nhỏ nhưng làm phần chạy về khó chịu. Cuối cùng, khách giữ xe quanh bờ nên ưu tiên bãi có người trông thường trực hơn bãi tự phục vắng người, kể cả khi phí nhỉnh hơn chút: bờ hồ cuối tuần dòng người phức tạp hơn hẳn các khu nội đô thông thường.
+Khách nên có sẵn trong đầu hai bãi dự phòng quanh khu định dạo: bãi quen đôi khi kín vào đúng khung đẹp nhất, và thay vì chạy lòng vòng tìm chỗ, khách chuyển sang bãi dự phòng đã nhắm trước, mất thêm vài phút bộ hành mà vẫn giữ nguyên buổi. Khách tới bãi kín giữa khung nắng gắt cần nhớ che yên cho tới lúc lấy xe, vì yên nóng phỏng là chuyện nhỏ nhưng làm phần chạy về khó chịu. Cuối cùng, khách giữ xe quanh bờ nên ưu tiên bãi có người trông thường trực hơn bãi tự phục vụ vắng người, kể cả khi phí nhỉnh hơn chút: bờ hồ cuối tuần dòng người phức tạp hơn hẳn các khu nội đô thông thường.
 
 Khách nên chụp lại phiếu hoặc biển số xe ngay khi nhận từ người trông bãi: quanh bờ cuối tuần dòng khách gửi dày, các xe màu loại giống nhau xếp sát nhau dễ nhầm khi lấy buổi về; tấm ảnh trên điện thoại giúp khách đối chiếu vị trí hàng và kể lại chỗ đỗ cho người trông bãi khi cần.
 

@@ -14,7 +14,9 @@ article_id: BLG-01435
 writer: W1
 ---
 
-Văn Miếu Quốc Tử Giám là điểm đến không thể bỏ của khách đến Hà Nội lần đầu, và câu hỏi gửi xe máy khi thăm Văn Miếu thường phát sinh ngay khi bạn hoạch định lộ trình, vì khu di tích nằm giữa các tuyến phố đông của quận Đống Đa, nơi chỗ đỗ xe quanh giờ tham quan luôn cạnh tranh. Khác với các điểm ở phố cổ, quanh Văn Miếu có không gian rộng hơn và các bãi gửi xe hoạt động theo khung giờ tham quan, nên nếu biết cách chọn điểm và khung giờ, việc đỗ xe máy thuê ở đây là bài toán dễ hơn vẻ ngoài.
+Gửi xe máy khi thăm Văn Miếu, bạn có ba lựa chọn: điểm gửi xe quanh cổng chính và mặt tiền phía đường Quốc Tử Giám, bãi trên các phố vuông góc với trục chính cách vài phút đi bộ, hoặc điểm giữ xe của tòa nhà và nhà riêng xa hơn một chút. Điểm sát cổng dễ kín vào giữa sáng, nên với xe máy thuê, gửi ở bãi thoáng trong bán kính đi bộ thường nhàn hơn.
+
+Văn Miếu Quốc Tử Giám là điểm đến không thể bỏ của khách đến Hà Nội lần đầu, và câu hỏi chỗ gửi xe thường phát sinh ngay khi bạn hoạch định lộ trình, vì khu di tích nằm giữa các tuyến phố đông của quận Đống Đa, nơi chỗ đỗ xe quanh giờ tham quan luôn cạnh tranh. Khác với các điểm ở phố cổ, quanh Văn Miếu có không gian rộng hơn và các bãi gửi xe hoạt động theo khung giờ tham quan, nên nếu biết cách chọn điểm và khung giờ, việc đỗ xe máy thuê ở đây là bài toán dễ hơn vẻ ngoài.
 
 Tổng quan nhóm chủ đề nằm ở trang [du lịch Hà Nội](/du-lich/), các điểm tham quan dạng bảo tàng và di tích khác trong phần [bảo tàng](/du-lich/bao-tang/), còn thủ tục thuê xe nằm trong trang [thuê xe máy](/thue-xe/).
 
@@ -26,7 +28,7 @@ So sánh nhanh: điểm gần cổng tiện đi bộ nhưng chật vào giữa b
 
 ## Khung giờ thăm Văn Miếu và ảnh hưởng tới chỗ đỗ
 
-Khu di tích mở cửa theo giờ hành chính, và dòng khách tham quan có nhịp rõ: sáng sớm thưa, giữa sáng và đầu chiều dày lên, cuối chiều vơi đi. Chỗ đỗ xe cũng theo nhịp đó. Đến trước giữa sáng, bạn gần như tùy chọn điểm gửi. Đến giữa sáng hoặc đầu chiều mùa cao điểm du lịch, điểm sát cổng dễ kín, và vòng thêm một hai vòng phố lân cận là chuyện thường.
+Khu di tích đón khách vào ban ngày, cả ngày thường lẫn cuối tuần, và dòng khách tham quan có nhịp rõ: sáng sớm thưa, giữa sáng và đầu chiều dày lên, cuối chiều vơi đi. Chỗ đỗ xe cũng theo nhịp đó. Đến trước giữa sáng, bạn gần như tùy chọn điểm gửi. Đến giữa sáng hoặc đầu chiều mùa cao điểm du lịch, điểm sát cổng dễ kín, và vòng thêm một hai vòng phố lân cận là chuyện thường.
 
 Cuối tuần và các dịp lễ, lượng khách gia tăng rõ rệt, gồm cả nhóm học sinh vào tham quan và các đoàn khách du lịch. Khách thuê xe đi vào những ngày này nên đặt mục tiêu là điểm gửi trong bán kính đi bộ, không nhất thiết sát cổng, và tính giờ xuất phát sao cho đến nơi trước đỉnh khách giữa sáng. Thói quen này không chỉ giúp chỗ đỗ, mà còn giúp bạn ngắm giếng Khuê Văn và sân bia đá khi dòng người chưa dày.
 

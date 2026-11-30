@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Biển báo cầu vồng là cách nhiều người gọi tấm biển đặt trước những cây cầu nhỏ bắc qua kênh mương ở ngoại thành Hà Nội, nơi mặt cầu cong lồi như một cánh cung và người lái chỉ thấy bầu trời phía trước khi lên đỉnh. Xe máy hay vào cầu quá nhanh vì đường trước cầu thẳng, rồi gặp xe ngược chiều ngay trên đỉnh. Bài đọc Điều 12, Điều 14 và Điều 18 của Luật Trật tự, an toàn giao thông đường bộ cùng các biển liên quan đến cầu trong quy chuẩn QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý cách qua cầu. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Biển báo cầu vồng, hay biển cầu vồng (có người viết là cầu vòng), là tên gọi dân gian, không phải tên chính thức trong quy chuẩn QCVN 41:2024/BGTVT. Các biển liên quan bài đọc được là Cầu hẹp W.212, Cầu tạm W.213 và Đường lồi lõm W.221a.
+
+Người ta dùng tên này cho tấm biển đặt trước những cây cầu nhỏ bắc qua kênh mương ở ngoại thành Hà Nội, nơi mặt cầu cong lồi như một cánh cung và người lái chỉ thấy bầu trời phía trước khi lên đỉnh. Xe máy hay vào cầu quá nhanh vì đường trước cầu thẳng, rồi gặp xe ngược chiều ngay trên đỉnh. Bài đọc Điều 12, Điều 14 và Điều 18 của Luật Trật tự, an toàn giao thông đường bộ cùng các biển liên quan đến cầu trong quy chuẩn QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý cách qua cầu. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu mức xử phạt, không biết cây cầu cụ thể bạn gặp có biển nào và không đánh giá hành vi của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

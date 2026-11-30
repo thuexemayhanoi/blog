@@ -15,11 +15,11 @@ Mùa cưới ở Hà Nội, các đám cưới dồn vào các khung giờ đẹ
 
 ## Gửi xe ở nơi tổ chức tiệc
 
-Các nhà hàng tổ chức tiệc cưới thường có bãi gửi riêng, và giờ tan tiệc là giờ bãi đông nhất: hàng trăm xe cùng ra trong mười lăm phút. Vị trí gửi đáng chú ý hơn lúc gửi nhiều hơn lúc lấy: ghi nhớ vùng bãi, hàng xe, và một mốc gần như cột đèn hoặc khung cửa, vì sau ba tiếng tiệc và một chút bia, trí nhớ vị trí của mọi người đều kém đi. Khi lấy xe trong dòng người chen chúc, kiên nhẫn đẩy xe ra khỏi hàng trước khi nổ máy, vì nổ máy giữa bãi lúc đông khiến người bộ hành quanh xe luống cuống, và phần lớn các cú va gương ở bãi tiệc xảy ra đúng khoảnh này. Kiểm tra nhanh cốp và chìa trước khi rời bãi, đồ để trên xe qua suốt buổi tiệc nên được mang theo người hoặc cất vào cốp khóa từ đầu.
+Các nhà hàng tổ chức tiệc cưới thường có bãi gửi riêng, và [giờ tan tiệc là giờ bãi đông nhất](/ky-nang/2026/10/10/gui-xe-o-nha-hang-tiec-cuoi-bai-xe-dong-va-lay-xe-khuya/): hàng trăm xe cùng ra trong mười lăm phút. Vị trí gửi đáng chú ý hơn lúc gửi nhiều hơn lúc lấy: ghi nhớ vùng bãi, hàng xe, và một mốc gần như cột đèn hoặc khung cửa, vì sau ba tiếng tiệc và một chút bia, trí nhớ vị trí của mọi người đều kém đi. Khi lấy xe trong dòng người chen chúc, kiên nhẫn đẩy xe ra khỏi hàng trước khi nổ máy, vì nổ máy giữa bãi lúc đông khiến người bộ hành quanh xe luống cuống, và phần lớn các cú va gương ở bãi tiệc xảy ra đúng khoảnh này. Kiểm tra nhanh cốp và chìa trước khi rời bãi, đồ để trên xe qua suốt buổi tiệc nên được mang theo người hoặc cất vào cốp khóa từ đầu.
 
 ## Quyết định uống hay lái phải đưa ra trước
 
-Quyết định quan trọng nhất của buổi tiệc không nằm ở bàn ăn, nó nằm ở lúc đầu giờ tối: hôm nay bạn là người lái hay không. Nếu lái, không uống, không phải một ly, không phải nửa ly, vì ranh giới an toàn của người lái xe máy là không và vì cảm nhận chủ quan về mức độ ảnh hưởng của rượu bia gần như luôn lạc quan so với thực tế. Nếu dự định uống, để xe lại: gọi xe về, và quay lại lấy xe vào sáng hôm sau, hỏi trước nơi cho thuê về việc lấy xe trễ như vậy có được không và cần báo tin gì. Nhiều nơi cho thuê sắp xếp được các phương án này khi được báo trước, và một đêm đi taxi về luôn rẻ hơn mọi kịch bản còn lại.
+Quyết định quan trọng nhất của buổi tiệc không nằm ở bàn ăn, nó nằm ở lúc đầu giờ tối: hôm nay bạn là người lái hay không. Nếu lái, không uống, không phải một ly, không phải nửa ly, vì ranh giới an toàn của người lái xe máy là không và vì cảm nhận chủ quan về mức độ ảnh hưởng của rượu bia gần như luôn lạc quan so với thực tế. Nếu dự định uống, để xe lại: gọi xe về, và [quay lại lấy xe vào sáng hôm sau](/ky-nang/2026/10/11/lo-uong-ruou-bia-buoi-toi-de-xe-lai-qua-dem-va-lay-xe-sang-hom-sau/), hỏi trước nơi cho thuê về việc lấy xe trễ như vậy có được không và cần báo tin gì. Nhiều nơi cho thuê sắp xếp được các phương án này khi được báo trước, và một đêm đi taxi về luôn rẻ hơn mọi kịch bản còn lại.
 
 ## Đồ đạc khi đi tiệc
 
@@ -43,7 +43,7 @@ Nếu bạn chở một người đã uống ở tiệc, mọi nguyên tắc c�
 
 ## Sáng hôm sau lấy lại xe
 
-Nếu để xe qua đêm, lấy xe vào khung giờ hoạt động của nơi cho thuê nếu xe là xe thuê, và mang theo đầy đủ thông tin đã trao đổi. Kiểm tra xe một vòng trước khi đi, vì xe để qua đêm ở bãi tiệc có thể có thêm các dấu vặt như vết cạ của xe khác. Với xe thuê, đây cũng là lúc xắn tay áo kiểm tra tình trạng tổng thể, và nếu có gì bất thường, báo ngay cho nơi cho thuê với mô tả trung thực về hoàn cảnh. Nếu xe để ở bãi nhà hàng, hỏi giữ xe qua đêm ra sao, phần lớn các bãi nhà hàng lớn có người trông qua đêm với mức phí riêng, và biết trước điều này giúp bạn không phải quyết định vội lúc nửa đêm.
+Nếu để xe qua đêm, lấy xe vào [khung giờ hoạt động của nơi cho thuê](/thue-xe/nhan-tra-xe/) nếu xe là xe thuê, và mang theo đầy đủ thông tin đã trao đổi. Kiểm tra xe một vòng trước khi đi, vì xe để qua đêm ở bãi tiệc có thể có thêm các dấu vặt như vết cạ của xe khác. Với xe thuê, đây cũng là lúc xắn tay áo kiểm tra tình trạng tổng thể, và nếu có gì bất thường, báo ngay cho nơi cho thuê với mô tả trung thực về hoàn cảnh. Nếu xe để ở bãi nhà hàng, hỏi giữ xe qua đêm ra sao, phần lớn các bãi nhà hàng lớn có người trông qua đêm với mức phí riêng, và biết trước điều này giúp bạn không phải quyết định vội lúc nửa đêm.
 
 ## Về nhà với trang phục và quà cửa
 

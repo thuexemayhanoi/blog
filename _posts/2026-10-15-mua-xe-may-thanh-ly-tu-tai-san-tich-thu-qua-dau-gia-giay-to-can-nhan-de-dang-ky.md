@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đăng ký xe máy thanh lý là việc người mua xe qua đấu giá hay thanh lý tài sản ở Hà Nội phải lo sau khi trúng giá: xe không có giấy đăng ký quen thuộc, thay vào đó là các giấy của cơ quan bán. Họ hỏi cần nhận những giấy gì từ đơn vị bán, cơ quan đăng ký xe sẽ xem giấy nào và xe có số khung, số máy lạ thì sao. Bài đọc Điều 3, 8, 11, 12, 31 và 33 của Thông tư 79/2024/TT-BCA và Điều 39 của Luật Trật tự, an toàn giao thông đường bộ, nói điều bài không kết luận và gợi ý cách chuẩn bị. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Đăng ký xe máy thanh lý từ tài sản tịch thu cần hai giấy chính từ đơn vị bán: quyết định tịch thu bản chính cấp riêng cho xe, ghi đủ đặc điểm như số máy, số khung, và hóa đơn bán tài sản. Hồ sơ còn cần chứng từ lệ phí trước bạ, theo Điều 11 và 13 Thông tư 79/2024/TT-BCA.
+
+Xe mua qua đấu giá hay thanh lý tài sản ở Hà Nội không có giấy đăng ký quen thuộc, nên người mua thường hỏi cần nhận những giấy gì, cơ quan đăng ký xe sẽ xem giấy nào và xe có số khung, số máy lạ thì sao. Bài đọc Điều 3, 8, 11, 12, 31 và 33 của Thông tư 79/2024/TT-BCA và Điều 39 của Luật Trật tự, an toàn giao thông đường bộ, nói điều bài không kết luận và gợi ý cách chuẩn bị. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu lệ phí, không nêu giá xe và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

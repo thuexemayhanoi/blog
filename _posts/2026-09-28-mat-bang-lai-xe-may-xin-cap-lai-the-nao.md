@@ -15,7 +15,7 @@ article_id: BLG-00620
 
 Mất bằng lái xin lại là tình huống không ai muốn nhưng rất dễ gặp: để quên trong quán, rơi khỏi ví, hoặc nhà bị mất đồ kèm giấy tờ. Tin tốt là theo quy định hiện hành, bạn không phải thi lại mà chỉ cần làm thủ tục cấp lại theo đúng trình tự. Bài viết này đi qua từng bước, từ hồ sơ đến cách đi lại trong lúc chờ bằng mới, đặc biệt dành cho người thường xuyên thuê xe máy ở Hà Nội.
 
-Nền pháp lý hiện hành gồm Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, và Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải về cấp, quản lý giấy phép lái xe. Theo hướng dẫn hiện hành, giấy phép lái xe bị mất được xét cấp lại mà không bắt buộc chờ thời gian xác minh như trước, giúp người mất bằng sớm có lại giấy tờ hợp pháp để lưu thông và thuê xe.
+Nền pháp lý hiện hành gồm Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, và Thông tư 108/2026/TT-BCA của Bộ Công an quy định về sát hạch, cấp giấy phép lái xe, hiệu lực từ 01/7/2026, thay Thông tư 12/2025/TT-BCA. Thông tư 35/2024/TT-BGTVT không còn hiệu lực. Thủ tục cấp lại bằng lái xe máy bị mất do Thông tư 108/2026/TT-BCA quy định; hồ sơ, thời gian xử lý và hình thức nhận bằng cụ thể nên kiểm tra tại cơ quan cấp giấy phép lái xe trước khi nộp.
 
 ## Có phải thi lại khi mất bằng không
 

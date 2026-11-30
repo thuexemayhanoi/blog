@@ -13,7 +13,9 @@ article_id: BLG-01401
 writer: W1
 ---
 
-Tan làm ở Hà Nội, xe nối đuôi trước cổng ra bãi gửi, và đến lượt bạn thì quẹt thẻ gửi xe lỗi cổng không mở. Hàng xe sau bắt đầu bóp còi, bạn càng cuống thì càng dễ quẹt sai. Tình huống cổng từ bãi xe trục trặc nghe hiếm nhưng gặp vào đúng giờ tan tầm thì mát mẻ biến thành vội vàng. Xử lý khi quẹt thẻ gửi xe tự động bị lỗi không mở có trình tự rõ ràng, và phần lớn trường hợp giải quyết được ngay tại chỗ trong chưa đầy một phút nếu bạn giữ bình tĩnh.
+Khi quẹt thẻ gửi xe lỗi cổng không mở, hãy quẹt lại chậm và đúng mặt thẻ; nếu cổng vẫn đứng yên, dắt xe sang một bên, bấm nút hỗ trợ trên trụ cổng hoặc gọi số in trên vé, rồi đưa vé cho nhân viên mở cổng bằng tay.
+
+Tan làm ở Hà Nội, xe nối đuôi trước cổng ra bãi gửi, và đến lượt bạn thì quẹt thẻ gửi xe lỗi cổng không mở. Hàng xe sau bắt đầu bóp còi, bạn càng cuống thì càng dễ quẹt sai. Tình huống cổng từ bãi xe trục trặc nghe hiếm, nhưng gặp đúng giờ tan tầm thì vài giây chờ cũng thành áp lực. Xử lý khi quẹt thẻ gửi xe tự động bị lỗi không mở có trình tự rõ ràng, và phần lớn trường hợp giải quyết được ngay tại chỗ trong chưa đầy một phút nếu bạn giữ bình tĩnh.
 
 ## Kiểm tra trình tự quẹt trước khi kết luận thẻ lỗi
 
@@ -24,7 +26,7 @@ Trước khi cho là lỗi hệ thống, hãy rà lại bốn điểm thường 
 - Thẻ không dán chồng lên vật kim loại hoặc thẻ ngân hàng khác trong ví.
 - Cổng đã hoàn tất chu kỳ đóng mở cho xe phía trước thì mới quẹt tiếp.
 
-Ước tính gần như nửa số trường hợp gọi là quẹt lỗi thực ra chỉ là quẹt quá nhanh hoặc nhầm mặt thẻ, vì vậy hai mươi giây đầu tiên nên dành cho việc quẹt lại chậm rãi và đúng cách.
+Không ít trường hợp gọi là quẹt lỗi thực ra chỉ là quẹt quá nhanh hoặc nhầm mặt thẻ, vì vậy hai mươi giây đầu tiên nên dành cho việc quẹt lại chậm rãi và đúng cách.
 
 ## Khi cổng từ bãi xe trục trặc thật sự
 
@@ -35,7 +37,7 @@ Nếu đã quẹt lại nhiều lần mà đèn thiết bị báo lỗi liên t�
 3. Đưa vé và thẻ cho nhân viên, trình bày ngắn gọn thời điểm vào bãi và lỗi gặp phải.
 4. Nếu nhân viên xác nhận lỗi thiết bị, cổng sẽ được mở bằng tay hoặc điều khiển từ xa.
 
-Giữ vé gửi xe nguyên vẹn cho đến khi ra khỏi bãi thành công, vì vé là căn cứ duy nhất xác nhận thời gian và biển số của bạn. Trong lúc chờ nhân viên, hãy đứng lệch hẳn về một bên, không đứng ngay sau cổng để xe hậu phương không phải phanh gấp bất ngờ. Với những bãi không có nút hỗ trợ, số điện thoại của nhân viên thường dán ngay trên trụ cổng hoặc tại biển quy định bãi ở lối vào; chụp lại biển đó ngay lần đầu bạn vào bãi là thói quen đáng hình thành.
+Giữ vé gửi xe nguyên vẹn cho đến khi ra khỏi bãi thành công, vì vé là căn cứ duy nhất xác nhận thời gian và biển số của bạn. Trong lúc chờ nhân viên, hãy đứng lệch hẳn về một bên, không đứng ngay sau cổng để xe phía sau không phải phanh gấp bất ngờ. Với những bãi không có nút hỗ trợ, số điện thoại của nhân viên thường dán ngay trên trụ cổng hoặc tại biển quy định bãi ở lối vào; chụp lại biển đó ngay lần đầu bạn vào bãi là thói quen đáng hình thành.
 
 ## Lỗi thanh toán đi kèm cần lưu ý
 
@@ -47,7 +49,7 @@ Một số bãi gửi xe tự động thu phí qua quẹt thẻ ngân hàng kèm
 
 Thêm một mẹo liên quan tới xe máy thuê: khi vào bãi, hãy để ý khoảng cách hai bên xe với trụ cổng và các xe đã đỗ, vì phần lớn va trầy ở bãi xảy ra ngay đoạn cổng ra vào chật chội này. Nếu bãi bắt đầu đông vào giờ tan tầm, cứ để xe chậm, không cố lách nhanh hai xe đang chờ quẹt thẻ, bởi một cọ gương giữa lúc cuống còn mất thời gian hơn cả chờ đợi.
 
-Vài thói quen nhỏ giảm hẳn xác suất gặp sự cố. Khi nhận vé lúc vào bãi, kiểm tra vé in rõ ràng biển số và giờ vào, cất vé ngay vào một cốp dễ lấy. Tránh gập vé nhiều lần hoặc làm vé cong vì vết gãy làm mã vạch khó đọc. Với thẻ gửi định kỳ của khu chung cư, giữ thẻ trong một ngăn riêng của ví, không để kèm chìa khóa làm xước bề mặt.
+Vài thói quen nhỏ giảm hẳn xác suất gặp sự cố. Khi nhận vé lúc vào bãi, kiểm tra vé in rõ ràng biển số và giờ vào, cất vé ngay vào một ngăn dễ lấy. Tránh gập vé nhiều lần hoặc làm vé cong vì vết gãy làm mã vạch khó đọc. Với thẻ gửi định kỳ của khu chung cư, giữ thẻ trong một ngăn riêng của ví, không để kèm chìa khóa làm xước bề mặt.
 
 Cẩm nang đầy đủ về gửi xe, giữ xe và các tình huống tại bãi nằm ở chuyên mục [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/), còn các kỹ năng lái tổng quát tại mục [kỹ năng lái xe máy](/ky-nang/). Câu hỏi về quy định từng bãi có thể tra thêm ở [hỏi đáp](/hoi-dap/).
 
@@ -61,4 +63,4 @@ Cổng không mở có được trèo qua không? Không nên, cổng tự độ
 
 Bị trừ tiền hai lần thì làm sao? Yêu cầu nhân viên ghi nhận ngay và giữ vé cũng như hóa đơn để đối chiếu với ngân hàng sau.
 
-Một phút bình tĩnh tại cổng bãi giờ tan tầm đáng giá hơn nhiều lần bấm loa hỗ trợ.
+Một phút bình tĩnh tại cổng bãi giờ tan tầm đáng giá hơn nhiều lần quẹt thẻ vội vàng.

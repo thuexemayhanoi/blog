@@ -31,7 +31,7 @@ Tình huống thường gặp: đỗ xe trên dốc để ai đó lên xuống m
 
 ## Khởi động lại trên dốc
 
-Đỗ xong rồi đi tiếp mới là phần khó với người mới: xe trên dốc, chân chống còn hạ, và tay phải phải đồng thời ga phanh. Trình tự an toàn: ngồi lên, bóp phanh sau bằng tay phải giữ chắc, gập chân chống bằng chân trái, nhìn gương kiểm tra phía sau, rồi mới nhả phanh và ga đi tiếp, cả quy trình hướng mũi xe về phía lên dốc nếu có thể chọn. Lỗi kinh điển: gập chân chống trước rồi mới lóng ngóng tìm phanh, xe trôi về sau đúng lúc có xe đi ngược chiều. Với xe số, kết hợp côn và phanh tay sau khi khởi động lại trên dốc dốc giữa chừng, vì phản xạ côn nhanh phanh chậm là lý do xe ì về sau rồi chết máy giữa dốc.
+Đỗ xong rồi đi tiếp mới là phần khó với người mới: xe trên dốc, chân chống còn hạ, và tay phải phải đồng thời ga phanh. Trình tự an toàn: ngồi lên, [bóp phanh sau bằng tay phải giữ chắc](/ky-nang/2026/10/24/len-xuong-xe-may-cho-nguoi-moi-bop-phanh-giu-xe-buoc-chan-qua-yen-gat-chan-chong/), gập chân chống bằng chân trái, nhìn gương kiểm tra phía sau, rồi mới nhả phanh và ga đi tiếp, cả quy trình hướng mũi xe về phía lên dốc nếu có thể chọn. Lỗi kinh điển: gập chân chống trước rồi mới lóng ngóng tìm phanh, xe trôi về sau đúng lúc có xe đi ngược chiều. Với xe số, kết hợp côn và phanh tay sau khi khởi động lại trên dốc dốc giữa chừng, vì phản xạ côn nhanh phanh chậm là lý do xe ì về sau rồi chết máy giữa dốc.
 
 ## Gửi xe qua đêm trên đường dốc
 
@@ -39,11 +39,11 @@ Gửi qua đêm là bài kiểm tra thật sự của tư thế đỗ, vì khôn
 
 ## Dốc của bãi gửi tầng hầm và lối lên tòa nhà
 
-Một dạng dốc riêng trong phố: các đường dốc xuống tầng hầm chung cư và tòa nhà. Đặc thù: dốc ngắn nhưng gắt, mặt bóng bê tông, và hai mép có tường khiến không thể nghiêng xe thoải mái. Xuống các dốc này với tốc độ bước chân, chân sẵn sàng chống, và chú ý các mép gờ chống nước ở giữa dốc, bánh xe nhỏ đi lệch qua gờ dễ gây mất thăng bằng. Lên dốc ra khỏi hầm, tăng ga đều và nghiêng người về trước thay vì ngồi thẳng, vì trọng lượng dồn về sau làm bánh trước nhẹ, giảm khả năng bám lái ở đoạn cong đầu dốc. Nhớ bật đèn xe ngay từ trong hầm, vì các lối ra hầm thường có khoảng chênh sáng lớn với đường bên ngoài, vài giây đầu ra khỏi dốc là lúc mắt chưa kịp thích nghi.
+Một dạng dốc riêng trong phố: [các đường dốc xuống tầng hầm chung cư](/kinh%20nghi%E1%BB%87m/2026/09/19/gui-xe-trong-ham-toa-nha-doc-ham-va-cua-hep-can-luu-y/) và tòa nhà. Đặc thù: dốc ngắn nhưng gắt, mặt bóng bê tông, và hai mép có tường khiến không thể nghiêng xe thoải mái. Xuống các dốc này với tốc độ bước chân, chân sẵn sàng chống, và chú ý các mép gờ chống nước ở giữa dốc, bánh xe nhỏ đi lệch qua gờ dễ gây mất thăng bằng. Lên dốc ra khỏi hầm, tăng ga đều và nghiêng người về trước thay vì ngồi thẳng, vì trọng lượng dồn về sau làm bánh trước nhẹ, giảm khả năng bám lái ở đoạn cong đầu dốc. Nhớ bật đèn xe ngay từ trong hầm, vì các lối ra hầm thường có khoảng chênh sáng lớn với đường bên ngoài, vài giây đầu ra khỏi dốc là lúc mắt chưa kịp thích nghi.
 
 ## Trả xe thuê sau các ngày đỗ dốc
 
-Nếu kỳ thuê của bạn có nhiều ngày đỗ trên dốc, lúc trả xe nên nói rõ với nơi cho thuê về điều kiện đỗ đã trải qua. Lý do thực tế: các tư thế đỗ dốc khiến chân chống và lưng xe làm việc nhiều hơn, và nếu có bất kỳ tiếng kêu hoặc dấu hiệu khác thường ở chân chống khi gập mở, đó là thông tin nơi cho thuê cần biết. Việc chủ động mô tả điều kiện sử dụng luôn giúp hai bên xử lý các vấn đề nhỏ trước khi chúng thành vấn đề lớn, và đó cũng là cách người thuê giữ được sự hợp tác lâu dài cho các kỳ thuê sau.
+Nếu kỳ thuê của bạn có nhiều ngày đỗ trên dốc, [lúc trả xe](/thue-xe/nhan-tra-xe/) nên nói rõ với nơi cho thuê về điều kiện đỗ đã trải qua. Lý do thực tế: các tư thế đỗ dốc khiến chân chống và lưng xe làm việc nhiều hơn, và nếu có bất kỳ tiếng kêu hoặc dấu hiệu khác thường ở chân chống khi gập mở, đó là thông tin nơi cho thuê cần biết. Việc chủ động mô tả điều kiện sử dụng luôn giúp hai bên xử lý các vấn đề nhỏ trước khi chúng thành vấn đề lớn, và đó cũng là cách người thuê giữ được sự hợp tác lâu dài cho các kỳ thuê sau.
 
 ## Dốc ướt và dốc có sơn vạch mới
 

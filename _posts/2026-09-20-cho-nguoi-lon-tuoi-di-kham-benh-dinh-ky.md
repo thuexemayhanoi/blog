@@ -19,7 +19,7 @@ Trước hết là một nguyên tắc đường đến trước khi bàn kỹ t
 
 Chuẩn bị giấy tờ từ tối hôm trước: thẻ khám bệnh hoặc hồ sơ bệnh án cũ, danh sách thuốc đang uống, các kết quả xét nghiệm gần nhất, và sổ khám định kỳ nếu bệnh viện có. Người lớn tuổi hay quên mang đúng tập hồ sơ, và chuyến đi thiếu hồ sơ là chuyến đi phải quay về lấy. Gom tất cả vào một túi riêng, đựng nơi người ngồi sau có thể tự cầm hoặc đặt vào cốp xe theo thói quen cố định.
 
-Hỏi kỹ lịch hẹn và khu khám trước khi đi: bệnh viện lớn ở Hà Nội có nhiều khu, và đi nhánh sai có khi mất cả tiếng hỏi han. Ghi sẵn vào giấy nhỏ tên khu, tầng, và giờ hẹn, đưa ông bà cầm, vì việc hỏi lại đường trong bệnh viện đông người dễ làm người già mệt và hoang mang. Điện thoại của người chở nên bật sẵn số của người nhà để liên lạc nếu đi lạc nhau trong khu khám.
+Hỏi kỹ lịch hẹn và khu khám trước khi đi: [bệnh viện lớn ở Hà Nội có nhiều khu](/kinh%20nghi%E1%BB%87m/2026/09/19/di-xe-may-den-benh-vien-o-ha-noi/), và đi nhánh sai có khi mất cả tiếng hỏi han. Ghi sẵn vào giấy nhỏ tên khu, tầng, và giờ hẹn, đưa ông bà cầm, vì việc hỏi lại đường trong bệnh viện đông người dễ làm người già mệt và hoang mang. Điện thoại của người chở nên bật sẵn số của người nhà để liên lạc nếu đi lạc nhau trong khu khám.
 
 Về vật lý: cho ông bà mặc quần dài thoải mái dễ bước qua yên xe, mang giày bệt có quai hậu chứ không mang dép lê. Mùa đông thì găng tay và khăn quang cho người ngồi sau quan trọng hơn cho người lái, vì người ngồi không vận động sinh nhiệt. Mùa hè thì mang theo nước lọc và một chiếc mũ rộng vành đội bên trong mũ bảo hiểm không được, nên chọn giờ sáng sớm hoặc chiều mát.
 
@@ -33,7 +33,7 @@ Người bị đau khớp gối thì lên xuống kiểu bước qua sau (ngồi
 
 ## Cách đi đường cho người ngồi sau là người già
 
-Tốc độ đi chậm vừa phải và đều, tránh tăng giảm ga liên tục vì mỗi cú giật làm người ngồi sau bị dồn về trước, và người già phản xạ giữ mình kém hơn. Giữ khoảng cách lớn với xe phía trước để phanh sớm và nhẹ thay vì phanh gấp. Qua ổ gà, giảm tốc sâu hơn mức mình thấy cần, và báo trước bằng câu nói: sắp qua ổ gà ông bà nhé, để người ngồi chủ động nâng người.
+Tốc độ đi chậm vừa phải và đều, tránh tăng giảm ga liên tục vì mỗi cú giật làm người ngồi sau bị dồn về trước, và [người già phản xạ giữ mình kém hơn](/chia%20s%E1%BA%BB/2026/09/19/cho-nguoi-lon-tuoi-ngoi-sau-xe-may/). Giữ khoảng cách lớn với xe phía trước để phanh sớm và nhẹ thay vì phanh gấp. Qua ổ gà, giảm tốc sâu hơn mức mình thấy cần, và báo trước bằng câu nói: sắp qua ổ gà ông bà nhé, để người ngồi chủ động nâng người.
 
 Chọn tuyến đường cũng là một phần chăm sóc: tránh đoạn đang thi công xóc, tránh đường nhiều xe tải, và đặc biệt tránh các khúc rẽ gắt liên tục. Đi vòng thêm vài phút qua đường thẳng, ít đèn đỏ, có bóng cây mùa hè, là lựa chọn đáng giá. Người ngồi sau lớn tuổi không tự xuống được giữa chừng để nghỉ, nên nếu đường xa trên năm cây số, chủ động dừng nghỉ một lần ở chỗ có ghế.
 

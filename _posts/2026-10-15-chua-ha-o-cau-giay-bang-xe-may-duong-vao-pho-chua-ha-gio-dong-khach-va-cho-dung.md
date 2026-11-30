@@ -15,7 +15,9 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
-Chùa Hà, tên chữ là Thánh Đức tự, là một trong những ngôi chùa quen thuộc nhất phía tây Hà Nội, nổi tiếng với tiếng gọi chùa cầu duyên của người trẻ. Đi chùa Hà Cầu Giấy bằng xe máy rất tiện vì chùa nằm ngay trong khu phố đông dân, gần trục Cầu Giấy – Xuân Thủy, nhưng phố Chùa Hà nhỏ, ngày rằm và mùng một người đi lễ đông, chỗ dừng xe không nhiều. Bài này giúp bạn tìm đường vào, chọn giờ đi và gửi xe sao cho không chắn lối đi trong phố.
+Đi chùa Hà Cầu Giấy bằng xe máy, bạn rẽ vào phố Chùa Hà từ trục Cầu Giấy – Xuân Thủy; chùa ở số 86 phố Chùa Hà, phường Cầu Giấy. Chùa đông nhất ngày rằm, mùng một âm lịch; khi đó nên đi sớm, gửi xe trong khuôn viên chùa hoặc ở điểm trông giữ có vé gần đó, không dừng dưới lòng phố hẹp.
+
+Chùa Hà, tên chữ là Thánh Đức tự, là một trong những ngôi chùa quen thuộc nhất phía tây Hà Nội, nổi tiếng với tiếng gọi chùa cầu duyên của người trẻ. Đi xe máy tới đây rất tiện vì chùa nằm ngay trong khu phố đông dân, nhưng phố Chùa Hà nhỏ, ngày rằm và mùng một người đi lễ đông, chỗ dừng xe không nhiều. Bài này giúp bạn tìm đường vào, chọn giờ đi và gửi xe sao cho không chắn lối đi trong phố.
 
 ## Chùa Hà nằm ở đâu
 
@@ -77,6 +79,6 @@ Từ chùa Hà, bạn có thể đi tiếp một vòng quanh Cầu Giấy: Bảo
 
 ## Thuê xe máy để đi lễ
 
-Nếu bạn ở Hà Nội ngắn ngày và muốn đi lễ vài nơi trong một ngày, một chiếc xe ga gọn giúp bạn chủ động hơn. Trên bảng giá của Nguyễn Tú, Honda Vision có giá ngày 200.000 đồng, Honda Click và Yamaha Mio có giá ngày 150.000 đồng; tiền cọc xác nhận trực tiếp. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00, số điện thoại 0942 467 674.
+Nếu bạn ở Hà Nội ngắn ngày và muốn đi lễ vài nơi trong một ngày, một chiếc xe ga gọn giúp bạn chủ động hơn. Trên bảng giá của Nguyễn Tú, Honda Vision có giá ngày 200.000 đồng, Honda Click và Yamaha Mio có giá ngày 150.000 đồng; tiền cọc từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe, là khoản riêng không cộng vào giá thuê và được xác nhận trước khi ký hợp đồng. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00, số điện thoại 0942 467 674.
 
 Các điểm tham quan khác có ở trang [điểm đến Hà Nội](/du-lich/diem-den/ "Điểm đến Hà Nội"), còn các gợi ý đi chơi bằng xe máy ở mục [du lịch](/du-lich/ "Du lịch Hà Nội bằng xe máy").

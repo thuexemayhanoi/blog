@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Vừa dựng xe trước khách sạn sau một buổi kẹt xe giữa trưa, bạn nghe phía đầu xe vẫn rì rì như quạt đang quay, phía ống xả thì tách tách từng tiếng. Tắt máy xe ga vẫn có tiếng quạt hay tiếng tách tách phần lớn là chuyện bình thường của xe đang nóng, không phải xe thuê vừa hỏng. Nhưng có vài dấu hiệu đi kèm thì nên dừng lại và báo cửa hàng.
+Tắt máy xe ga vẫn có tiếng quạt thường không phải xe hỏng mà do khóa điện còn mở hoặc máy còn nóng: trên xe làm mát bằng dung dịch như Air Blade, quạt két nước tự chạy cho tới khi nhiệt độ hạ. Tiếng tách tách là ống xả và thân máy co lại khi nguội.
+
+Vừa dựng xe trước khách sạn sau một buổi kẹt xe giữa trưa, bạn nghe phía đầu xe vẫn rì rì như quạt đang quay, phía ống xả thì tách tách từng tiếng. Cả hai tiếng này phần lớn là chuyện bình thường của xe đang nóng. Nên dừng xe và báo cửa hàng khi có dấu hiệu đi kèm như quạt chạy mãi dù máy đã nguội, đèn báo nhiệt độ sáng, mùi khét, khói hoặc vệt dung dịch dưới gầm.
 
 ## Vì sao tắt máy xe ga vẫn có tiếng quạt chạy
 

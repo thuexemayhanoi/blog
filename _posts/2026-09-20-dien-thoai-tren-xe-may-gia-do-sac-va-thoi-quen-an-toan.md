@@ -15,7 +15,7 @@ campaign: hanoi-seo-480
 
 ## Giá đỡ điện thoại: chọn và lắp
 
-Giá đỡ là món phụ kiện nhỏ nhưng ảnh hưởng lớn đến trải nghiệm. Có ba loại phổ biến: kẹp cốp hay tay lái bằng lực siết, loại nam châm dán, và loại bao kín có khóa. Với xe thuê, bạn không nên khoan hay dán vĩnh viễn gì lên xe; chọn loại kẹp cơ học tháo lắp được và hỏi cửa hàng trước khi lắp, vì việc gắn phụ kiện nên được chủ xe biết và đồng ý. Khi trả xe, tháo sạch và trả lại trạng thái ban đầu giúp buổi giao nhận thuận lợi.
+Giá đỡ là món phụ kiện nhỏ nhưng ảnh hưởng lớn đến trải nghiệm. Có ba loại phổ biến: kẹp cốp hay tay lái bằng lực siết, loại nam châm dán, và loại bao kín có khóa. Với xe thuê, bạn không nên khoan hay dán vĩnh viễn gì lên xe; [chọn loại kẹp cơ học tháo lắp được](/thue-xe/2026/10/14/lap-gia-do-dien-thoai-va-cong-sac-len-xe-thue-thang-loai-kep-khong-khoan-va-luu/) và hỏi cửa hàng trước khi lắp, vì việc gắn phụ kiện nên được chủ xe biết và đồng ý. Khi trả xe, tháo sạch và trả lại trạng thái ban đầu giúp buổi giao nhận thuận lợi.
 
 Vị trí tốt cho giá đỡ là gần giữa tay lái, cao ngang tầm mắt hạ xuống được, không che tầm nhìn đồng hồ hay gương. Tránh lắp quá cao như kiểu đặt trên ống kính trước mặt, vì mỗi lần nhìn xuống bạn mất vài giây quan sát đường. Chất lượng kẹp quan trọng hơn giá tiền: một chiếc giá rẻ lỏng sau hai tuần sẽ để điện thoại rơi khi xe chạy qua ổ gà, và màn hình vỡ giữa kỳ thuê là mất mát đáng tiếc hoàn toàn tránh được. Trước khi dùng, thử lắc mạnh giá đỡ bằng tay; nếu có độ rơ, siết lại hoặc thay.
 
@@ -23,7 +23,7 @@ Một lưu ý riêng cho mùa mưa: giá đỡ mở để điện thoại trần
 
 ## Sạc trên xe và nguồn dự phòng
 
-Nhu cầu sạc giữa ngày rất thực tế khi bạn dùng bản đồ liên tục, vì màn hình bật dài khiến pin tụt nhanh. Một số xe tay ga có ổ cắm sạc hoặc cổng USB, nhưng không phải xe thuê nào cũng có; hãy hỏi cửa hàng khi nhận xe. Nếu xe không có, phương án phổ biến là pin dự phòng nhỏ để trong cốp, kèm dây ngắn vừa đủ. Chọn pin dự phòng có dung lượng vừa phải để đỡ nặng, và nhớ mang theo khi rời xe, vì cốp xe đậu ngoài đường không phải nơi cất giữ đồ giá trị.
+Nhu cầu sạc giữa ngày rất thực tế khi bạn dùng bản đồ liên tục, vì màn hình bật dài khiến pin tụt nhanh. Một số xe tay ga có [ổ cắm sạc hoặc cổng USB](/hoi-dap/2026/10/15/can-mo-ban-do-tren-dien-thoai-suot-ngay-chon-xe-thue-theo-cong-sac-hoc-de-may-va/), nhưng không phải xe thuê nào cũng có; hãy hỏi cửa hàng khi nhận xe. Nếu xe không có, phương án phổ biến là pin dự phòng nhỏ để trong cốp, kèm dây ngắn vừa đủ. Chọn pin dự phòng có dung lượng vừa phải để đỡ nặng, và nhớ mang theo khi rời xe, vì cốp xe đậu ngoài đường không phải nơi cất giữ đồ giá trị.
 
 Thói quen tốt là sạc điện thoại vào các lúc xe đỗ lâu: lúc làm việc, lúc ăn trưa, lúc về nhà. Không sạc điện thoại khi xe đang chạy: dây sạc nối từ người sang xe dễ vướng tay lái khi quay đầu, và việc cắm rút dây khi di chuyển bản thân đã là một thao tác phân tán chú ý. Cần thêm pin cho chặng chiều, hãy cắm máy vào pin dự phòng trong lúc nghỉ trưa, hoặc trong lúc chờ ở một điểm dừng, khi xe đã dựng hẳn.
 
@@ -39,7 +39,7 @@ Nếu bạn đi với người ngồi sau, có thể nhờ họ thao tác bản 
 
 Một lớp chuẩn bị nữa diễn ra trước khi lên xe. Khởi động bản đồ và nhập điểm đến khi còn đứng ở nhà hoặc chỗ gửi xe, để khi xe chạy là chỉ việc theo lộ trình đã cài sẵn mà không cần chạm vào máy. Tắt thông báo của các ứng dụng không cần thiết trong giờ đi lại, hoặc bật chế độ tập trung của điện thoại. Lưu ý riêng về âm thanh: người điều khiển xe mô tô, xe gắn máy không được sử dụng thiết bị âm thanh, trừ thiết bị trợ thính, theo Luật Trật tự, an toàn giao thông đường bộ năm 2024 và Nghị định 168/2024, nên không đeo tai nghe khi chạy xe. Vì thế, mọi thiết lập cần thiết cho chuyến đi nên hoàn tất từ trước: lộ trình, điểm đến, các lựa chọn dừng chân, để trên đường bạn không có lý do gì phải nhìn xuống màn hình hay tháo một bên tai nghe để nghe chỉ đường.
 
-Nên lưu sẵn một vài điểm đến thường dùng: chỗ làm, nhà, địa chỉ cửa hàng cho thuê xe. Khi cần gọi lại lộ trình quen, chỉ hai thao tác thay vì gõ địa chỉ giữa đường. Với người thuê dài hạn, địa chỉ cửa hàng nên nằm trong danh bạ gọi nhanh cùng số điện thoại hỗ trợ để khi xe có sự cố bạn gọi được ngay mà không phải tìm.
+Nên lưu sẵn một vài điểm đến thường dùng: chỗ làm, nhà, địa chỉ cửa hàng cho thuê xe. Khi cần gọi lại lộ trình quen, chỉ hai thao tác thay vì gõ địa chỉ giữa đường. Với người thuê dài hạn, địa chỉ cửa hàng nên nằm trong danh bạ gọi nhanh cùng số điện thoại hỗ trợ để [khi xe có sự cố](/thue-xe/su-co/) bạn gọi được ngay mà không phải tìm.
 
 ## Khi điện thoại là phương án dự phòng của chuyến đi
 

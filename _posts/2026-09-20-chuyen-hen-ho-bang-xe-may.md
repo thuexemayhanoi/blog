@@ -17,13 +17,13 @@ Hẹn hò bằng xe máy là một trong những hình ảnh đặc trưng nhấ
 
 Buổi hẹn đầu, buổi dạo phố nhẹ nhàng, và buổi kỷ niệm cần những chiếc xe khác nhau. Buổi đầu thường hợp với xe số hoặc xe ga nhỏ gọn, dễ lái, tạo cảm giác gần gũi chứ không phô trương. Chiếc xe khiêm tốn chạy êm còn nói được điều mà lời nói khó nói: tôi lo cho sự thoải mái của bạn nhiều hơn hình ảnh của tôi.
 
-Buổi kỷ niệm hoặc dịp muốn tạo bất ngờ, chiếc xe ga rộng yên, có chỗ để chân thoáng, mang được hai chiếc ô gấp và một túi quà nhỏ, lại hợp không khí hơn. Người ngồi sau không phải bó gối, không phải ôm chặt balo trên lòng, và có chỗ tựa tay tự nhiên. Kinh nghiệm của nhiều cặp đi lâu năm: chiều cao yên và khoảng cách hai người trên xe quyết định cảm giác của cả buổi, nhiều hơn cả địa điểm đến.
+Buổi kỷ niệm hoặc dịp muốn tạo bất ngờ, [chiếc xe ga rộng yên](/xe-may/xe-ga/), có chỗ để chân thoáng, mang được hai chiếc ô gấp và một túi quà nhỏ, lại hợp không khí hơn. Người ngồi sau không phải bó gối, không phải ôm chặt balo trên lòng, và có chỗ tựa tay tự nhiên. Kinh nghiệm của nhiều cặp đi lâu năm: chiều cao yên và khoảng cách hai người trên xe quyết định cảm giác của cả buổi, nhiều hơn cả địa điểm đến.
 
 Với người thuê xe cho buổi hẹn, chọn xe đã được kiểm tra kỹ hai thứ: phanh và đèn. Buổi hẹn thường kéo dài tới tối, và phanh nhạy cho những pha dừng bất ngờ giữa phố đông. Chạy thử một vòng quanh phố trước khi đón người ấy, cảm nhận phản ứng ga và phanh khi có thêm một người ngồi sau, vì trọng lượng tăng thay đổi cảm giác lái nhiều hơn tưởng tượng.
 
 ## Chọn tuyến theo câu chuyện buổi hẹn
 
-Tuyến phố cổ buổi tối là lựa chọn an toàn và đẹp cho hầu hết các buổi hẹn. Vỉa hè Hồ Gươm, đèn vàng, tiếng rao xa xa, nhịp đi chậm tự nhiên của dòng xe cuối ngày, tất cả tạo không gian nói chuyện dễ chịu. Chạy chậm quanh hồ vài vòng trước khi chọn chỗ dừng là nghi thức của nhiều cặp; quãng chậm đó cho cả hai thời gian vượt qua sự ngượng ban đầu.
+[Tuyến phố cổ buổi tối](/du-lich/pho-co/) là lựa chọn an toàn và đẹp cho hầu hết các buổi hẹn. Vỉa hè Hồ Gươm, đèn vàng, tiếng rao xa xa, nhịp đi chậm tự nhiên của dòng xe cuối ngày, tất cả tạo không gian nói chuyện dễ chịu. Chạy chậm quanh hồ vài vòng trước khi chọn chỗ dừng là nghi thức của nhiều cặp; quãng chậm đó cho cả hai thời gian vượt qua sự ngượng ban đầu.
 
 Tuyến ven sông hoặc đường đê cho những buổi chiều muộn. Gió sông, chiều nắng nghiêng, và đường thẳng ít đèn đỏ giúp cuộc trò chuyện liền mạch. Tuyến này hợp buổi hẹn thứ ba trở đi, khi cả hai đã quen ngồi gần nhau và muốn một không gian rộng hơn phố.
 
@@ -43,7 +43,7 @@ Chi tiết thứ tư là chỗ để đồ. Túi hoặc mũ bảo hiểm dự ph
 
 ## Nếu buổi hẹn bằng xe thuê
 
-Thuê xe cho buổi hẹn có ưu điểm riêng: chọn được chiếc xe hợp không khí, không lo xe hỏng giữa chừng vì có chỗ đổi, và giữ chiếc xe riêng của mình khỏi những phiền phức gửi xe nơi đông người. Chọn thuê theo giờ hoặc theo buổi, nhận xe sớm để chạy thử, và kiểm tra cốp đủ rộng cho hai mũ, hai áo, và quà nếu có.
+Thuê xe cho buổi hẹn có ưu điểm riêng: chọn được chiếc xe hợp không khí, không lo xe hỏng giữa chừng vì có chỗ đổi, và giữ chiếc xe riêng của mình khỏi những phiền phức gửi xe nơi đông người. Chọn thuê theo giờ hoặc theo buổi, [nhận xe sớm để chạy thử](/thue-xe/nhan-tra-xe/), và kiểm tra cốp đủ rộng cho hai mũ, hai áo, và quà nếu có.
 
 Một điều nên làm khi thuê cho buổi hẹn: hỏi cửa hàng về tình trạng lốp và phanh một cách rõ ràng, kèm chạy thử. Buổi hẹn là một trong những dịp ít ai chấp nhận trục trặc; mười phút kiểm tra đầu giờ đổi lấy cả buổi an tâm.
 

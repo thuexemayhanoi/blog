@@ -19,13 +19,13 @@ Các bộ phận chịu tác động rõ nhất: yên và các chi tiết nhựa
 
 ## Chọn chỗ đỗ: quyết định lớn nhất nằm ở đây
 
-Trong các biện pháp bảo vệ, chọn chỗ đỗ chiếm tám phần mười hiệu quả. Thứ tự ưu tiên khi chọn chỗ vào buổi sáng: có mái che cố định (sảnh tòa nhà, mái bạt bãi xe) tốt nhất; bóng mát cây to ổn, nhưng cần lưu ý nhựa cây và chim; sát bức tường phía tây hoặc nam che được nắng buổi chiều, tạm được; giữa sân lộ thiên là lựa chọn cuối. Khi bãi xe đông, cái giá của việc đến muộn là mất chỗ mát, và nhiều người đi làm lâu năm chấp nhận đến sớm mười lăm phút chỉ để giữ được vị trí có mái che cho cả mùa hè: mười lăm phút mỗi sáng đổi lấy xe đỡ hư và yên không rát, một giao dịch đáng giá.
+Trong các biện pháp bảo vệ, [chọn chỗ đỗ](/ky-nang/gui-xe-va-giu-xe/) chiếm tám phần mười hiệu quả. Thứ tự ưu tiên khi chọn chỗ vào buổi sáng: có mái che cố định (sảnh tòa nhà, mái bạt bãi xe) tốt nhất; bóng mát cây to ổn, nhưng cần lưu ý nhựa cây và chim; sát bức tường phía tây hoặc nam che được nắng buổi chiều, tạm được; giữa sân lộ thiên là lựa chọn cuối. Khi bãi xe đông, cái giá của việc đến muộn là mất chỗ mát, và nhiều người đi làm lâu năm chấp nhận đến sớm mười lăm phút chỉ để giữ được vị trí có mái che cho cả mùa hè: mười lăm phút mỗi sáng đổi lấy xe đỡ hư và yên không rát, một giao dịch đáng giá.
 
 Chỗ mát cây to cần một lưu ý: nhựa cây nhỏ rơi xuống phủ lớp bóng dính trên xe, lâu ngày khó tẩy; chim đậu trên cành để lại phân ăn mòn sơn nếu không rửa sớm. Gần cây tóm lại vẫn tốt hơn giữa trời, nhưng đáng rửa xe định kỳ thường hơn.
 
 ## Che xe: chiếc bạt nhỏ đáng tiền
 
-Với chỗ đỗ không có gì che, một tấm bạt che xe mỏng hoặc áo trùm xe là món đầu tư xứng đáng: che được yên, táp lô và hộc để đồ khỏi nắng trực tiếp, đồng thời giảm bụi và nước mưa. Chọn loại vải phản chiếu sáng màu, có lỗ thoáng để không giữ nhiệt bên trong, và buộc chắc ở phần dưới để gió không cuốn mất giữa ngày. Trước khi trùm, lưu ý một nguyên tắc an toàn: không trùm kín phần quanh ống xả ngay sau khi tắt máy đang nóng, và không trùm xe khi đang nổ máy. Với các chuyến đỗ ngắn, một chiếc khăn phủ lên yên và tay lái là phiên bản tối giản của tấm bạt, giải quyết được vấn đề rát tay và rát yên buổi trưa.
+Với chỗ đỗ không có gì che, một tấm bạt che xe mỏng hoặc [áo trùm xe](/thue-xe/2026/10/15/xe-thue-thang-phai-do-ngoai-troi-ca-thang-ao-trum-che-yen-va-giu-dan-nhua-dong-h/) là món đầu tư xứng đáng: che được yên, táp lô và hộc để đồ khỏi nắng trực tiếp, đồng thời giảm bụi và nước mưa. Chọn loại vải phản chiếu sáng màu, có lỗ thoáng để không giữ nhiệt bên trong, và buộc chắc ở phần dưới để gió không cuốn mất giữa ngày. Trước khi trùm, lưu ý một nguyên tắc an toàn: không trùm kín phần quanh ống xả ngay sau khi tắt máy đang nóng, và không trùm xe khi đang nổ máy. Với các chuyến đỗ ngắn, một chiếc khăn phủ lên yên và tay lái là phiên bản tối giản của tấm bạt, giải quyết được vấn đề rát tay và rát yên buổi trưa.
 
 ## Bảo vệ các chi tiết và đồ đạc bên trong cốp
 
@@ -35,7 +35,7 @@ Buổi trưa, nhiệt độ trong cốp xe có thể lên rất cao, đủ làm 
 
 Nắng làm xăng trong bình bốc hơi nhanh hơn, nên hai thói quen đáng có: đổ xăng vào buổi sáng sớm khi bình xe và không khí mát, và tránh đổ thật đầy bình vào giữa trưa nắng gắt. Trạm xăng buổi trưa cũng là nơi dễ gặp sự cố nhiệt: mặt đường quanh trạm nóng hẳn, và các xe xếp hàng tắt máy khởi động liên tục. Không có mức tiêu hao cụ thể nào đáng nêu ở đây vì nó thay đổi theo xe, thời tiết và cách dùng, nhưng nguyên tắc chung là xe để ngoài nắng cả ngày buổi chiều đi được ít hơn buổi sáng là chuyện bình thường, không phải dấu hiệu hỏng hóc gì.
 
-Với một số xe, việc đỗ nắng cả ngày còn kéo theo hiện tượng hơi xăng trong khoang kín gây khó nổ máy buổi chiều. Nếu gặp, chờ một hai phút cho khoang nguội rồi đề lại; nếu hiện tượng lặp lại thường xuyên, đó là điều đáng báo cửa hàng để kiểm tra.
+Với một số xe, việc đỗ nắng cả ngày còn kéo theo hiện tượng hơi xăng trong khoang kín gây khó nổ máy buổi chiều. Nếu gặp, chờ một hai phút cho khoang nguội rồi đề lại; nếu hiện tượng lặp lại thường xuyên, đó là điều đáng [báo cửa hàng để kiểm tra](/thue-xe/su-co/).
 
 ## Chiều về: ba phút chăm xe sau ngày nắng
 

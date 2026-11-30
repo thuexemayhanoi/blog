@@ -14,7 +14,9 @@ article_id: BLG-01258
 writer: W3
 ---
 
-Đến phố Tạ Hiện buổi tối bằng xe máy là một trải nghiệm khá đặc trưng của Hà Nội: con phố bia hơi nổi tiếng nhất phố cổ chỉ thực sự thức dậy khi đèn đường lên ngôi. Khu vực này tập trung quanh ngã ba Tạ Hiện, Lương Ngọc Quyến, Đinh Liệt, nơi người ta vẫn đùa gọi là ngã tư quốc tế. Bài viết dưới đây tóm tắt khung giờ phố đông nhất, các lựa chọn để xe phố Tạ Hiện và những lưu ý để buổi tối dạo khu bia hơi được trọn vẹn.
+Đi phố Tạ Hiện buổi tối bằng xe máy, cách để xe gọn nhất là gửi ở các bãi dọc tuyến phố lớn gần bờ hồ Hoàn Kiếm hoặc hướng chợ Đồng Xuân rồi đi bộ vào, vì tối cuối tuần đoạn phố nhiều hôm không cho xe chạy vào.
+
+Buổi tối ở Tạ Hiện là một trải nghiệm khá đặc trưng của Hà Nội: con phố bia hơi nổi tiếng nhất phố cổ chỉ thực sự thức dậy khi đèn đường lên ngôi. Khu vực này tập trung quanh ngã ba Tạ Hiện, Lương Ngọc Quyến, Đinh Liệt, nơi người ta vẫn đùa gọi là ngã tư quốc tế. Bài viết dưới đây tóm tắt khung giờ phố đông nhất, các lựa chọn để xe phố Tạ Hiện và những lưu ý để buổi tối dạo khu bia hơi được trọn vẹn.
 
 ## Khu bia hơi Tạ Hiện có gì
 
@@ -34,7 +36,7 @@ Nếu đi từ xa hơn như các trục Giải Phóng, Tây Sơn, đường ng�
 
 Tạ Hiện nhộn nhịp nhất vào buổi tối từ khoảng sau sáu giờ, khi các quán dựng bàn ra đường và đèn hiệu lên dần. Ngày cuối tuần, dòng người dày hơn hẳn, nhiều hôm đoạn phố không cho xe chạy vào khung tối để chuyển thành không gian đi bộ, vì vậy nếu đi bằng xe máy bạn gần như luôn phải để xe ở ngoài rồi bước vào.
 
-Nếu lần đầu đến, nên đi sớm một chút để chọn được chỗ ngồi ưng ý và ngắm phố từ lúc đèn lên. Ai ngại đông thì khung ngày thường vãn hơn hẳn, dễ tìm chỗ ngồi hơn, tuy nhiên cũng thiếu phần nhộn nhịp đặc trưng của tối thứ Sáu, Chủ Nhật.
+Nếu lần đầu đến, nên đi sớm một chút để chọn được chỗ ngồi ưng ý và ngắm phố từ lúc đèn lên. Ai ngại đông thì khung ngày thường vãn hơn hẳn, dễ tìm chỗ ngồi hơn, tuy nhiên cũng thiếu phần nhộn nhịp đặc trưng của các tối cuối tuần.
 
 Với người đi xe máy, kế hoạch hợp lý là đến trước giờ cao điểm, gửi xe ở bãi gần đó, rồi thong thả đi bộ vào trong. Cách này giúp bạn không bị kẹt giữa dòng người khi chiều muộn, đồng thời xe cũng nằm ở vị trí dễ lấy khi về khuya.
 
@@ -52,7 +54,7 @@ Phí gửi xe do từng bãi niêm yết, khung cuối tuần và buổi đêm t
 
 Giữ đồ đạc sát người vì khu vực rất đông, điện thoại và máy ảnh nên đeo quai tay khi ngồi bàn ngoài đường. Đi nhóm nên hẹn sẵn điểm đón rõ ràng, vì giữa dòng người rất dễ lạc nhau và gọi điện cũng khó nghe khi nhạc chơi lớn.
 
-Nếu có uống bia, bạn không nên lên xe ngay sau đó. Cách an toàn là nghỉ đủ lâu ở quán, nhường xe cho người không uống điều khiển, hoặc dùng xe ôm công nghệ về nơi lưu trú rồi hôm sau quay lại lấy xe nếu bãi còn mở.
+Nếu có uống bia, đừng tự lái xe về. Cách an toàn là nhường xe cho người không uống điều khiển, hoặc dùng xe ôm công nghệ về nơi lưu trú rồi hôm sau quay lại lấy xe, với điều kiện bãi nhận giữ xe qua đêm.
 
 Trang phục cứ thoải mái, giày êm là đủ, còn khí hậu về đêm quanh năm đều dễ chịu hơn ban ngày. Mùa đông phố cổ hơi lạnh về khuya, mang theo một lớp mỏng sẽ đỡ phải bỏ cuộc sớm.
 

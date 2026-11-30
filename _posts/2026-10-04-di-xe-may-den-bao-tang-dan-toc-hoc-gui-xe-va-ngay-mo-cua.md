@@ -14,17 +14,19 @@ article_id: BLG-01323
 writer: W2
 ---
 
+Bảo tàng Dân tộc học gửi xe ngay tại bãi trong khuôn viên bảo tàng trên đường Nguyễn Văn Huyên, nhận cả xe máy lẫn ô tô; bảo tàng mở cửa 8h30–17h30, nghỉ thứ Hai và dịp Tết Nguyên đán.
+
 Nơi lưu giữ hàng chục nghìn hiện vật về đời sống của các dân tộc Việt Nam, Bảo tàng Dân tộc học Việt Nam là điểm tham quan được nhiều du khách yêu thích mỗi dịp đến Hà Nội. Trước khi xuất phát, chuyện bảo tàng Dân tộc học gửi xe ở đâu, ngày nào mở cửa và đường đi thế nào là những thông tin nên nắm rõ. Đi xe máy bảo tàng Dân tộc học khá tiện, nhưng vì bảo tàng nằm hơi xa trung tâm, ở phía đường Nguyễn Văn Huyên, việc chuẩn bị trước giúp chuyến đi không bị trượt. Bài viết này tóm tắt các thông tin thực tế cần biết.
 
 ## Vị trí và đường đi xe máy tới bảo tàng
 
-Bảo tàng Dân tộc học nằm trên đường Nguyễn Văn Huyên, phường Cầu Giấy, cách hồ Gươm khoảng bốn năm km về phía tây bắc. Từ trung tâm, tuyến quen thuộc là theo đường Kim Mã lên đến khu vực Láng, sau đó nối vào đường Hoàng Quốc Việt rồi rẽ vào Nguyễn Văn Huyên; hoặc từ đường Bà Triệu lên Giải Phóng theo hướng đường Bưởi. Đoạn gần bảo tàng là khu dân cư đường rộng, dễ chạy, ít chật chội như các khu phố cổ.
+Bảo tàng Dân tộc học nằm trên đường Nguyễn Văn Huyên, phường Cầu Giấy, cách hồ Gươm khoảng bốn năm km về phía tây bắc. Từ trung tâm, tuyến quen thuộc là theo đường Kim Mã lên đến khu vực Láng, sau đó nối vào đường Hoàng Quốc Việt rồi rẽ vào Nguyễn Văn Huyên. Đoạn gần bảo tàng là khu dân cư đường rộng, dễ chạy, ít chật chội như các khu phố cổ.
 
 Cũng vì chặng đi qua nhiều nút giao lớn như khu Láng Hạ, chỗ rẽ vào phố Duy Tân, người mới lái nên chọn giờ vắng, giữa buổi sáng hoặc sau giờ tan tầm, để chạy thoải mái. Đi theo ứng dụng bản đồ giúp bạn chọn tuyến ngắn nhất theo thời điểm thực tế của từng khung giờ.
 
 ## Ngày mở cửa cần biết trước
 
-Điều đầu tiên ai cũng nên kiểm tra là lịch mở cửa của bảo tàng trước khi xuất phát. Nhìn chung, các bảo tàng lớn ở Hà Nội mở cửa hầu hết các ngày trong tuần và đóng cửa vào một số ngày cố định, Bảo tàng Dân tộc học cũng theo mô hình đóng cửa định kỳ hàng tuần. Vì lịch trình thỉnh thoảng điều chỉnh theo dịp lễ, bảo trì hoặc sự kiện đặc biệt, cách chắc chắn nhất là xem thông báo chính thức trên trang của bảo tàng hoặc gọi hỏi trước khi đi, tránh trường hợp chạy tới nơi mới biết đóng cửa.
+Điều đầu tiên ai cũng nên kiểm tra là lịch mở cửa của bảo tàng trước khi xuất phát. Nhìn chung, các bảo tàng lớn ở Hà Nội mở cửa hầu hết các ngày trong tuần và đóng cửa vào một số ngày cố định. Riêng Bảo tàng Dân tộc học Việt Nam, theo trang chính thức, mở cửa hằng ngày từ 8h30 đến 17h30 và đóng cửa các ngày thứ Hai cùng Tết Nguyên đán. Vì lịch trình thỉnh thoảng điều chỉnh theo dịp lễ, bảo trì hoặc sự kiện đặc biệt, cách chắc chắn nhất là xem thông báo chính thức trên trang của bảo tàng hoặc gọi hỏi trước khi đi, tránh trường hợp chạy tới nơi mới biết đóng cửa.
 
 Về khung giờ trong ngày, các bảo tàng thường mở từ buổi sáng tới cuối buổi chiều, giữa trưa vẫn mở cửa bình thường. Nếu muốn tham quan kỹ cả khu trưng bày trong nhà và khu vườn ngoài trời với những ngôi nhà truyền thống của các dân tộc, nên dành ít nhất nửa ngày, và đến vào buổi sáng để có đủ thời gian trước giờ đóng cửa.
 
@@ -50,4 +52,4 @@ Ngoài ra, cuối tuần dọc đường về trung tâm có nhiều điểm d�
 
 Trước khi đi, kiểm tra xe như mỗi chuyến dài: xăng, phanh, lốp, đèn. Mùa hè nên mang theo nước, mũ nón che nắng cho đoạn vườn ngoài trời. Khi đỗ xe ở bãi gửi, khóa cổ, rút chìa, không để đồ đạc giá trị trong cốp, và nhớ vị trí xe trong bãi rộng. Giữ vé vào cửa cẩn thận tới cuối buổi vì một số khu vực soát lại vé khi ra vào giữa các khu trưng bày.
 
-Nếu bạn đang thuê xe máy để thăm bảo tàng và các điểm quanh Hà Nội, hãy hỏi trước chủ cho thuê về quãng đường dự kiến, xe có phù hợp chạy cả ngày không, và cách liên hệ khi cần hỗ trợ. Bạn có thể xem thêm các điểm tham quan khác trong mục [bảo tàng](/du-lich/bao-tang/), tham khảo tổng hợp [du lịch](/du-lich/), hoặc đọc các bài [kinh nghiệm](/kinh-nghiem/) để chuyến đi thêm suôn sẻ.
+Nếu bạn đang thuê xe máy để thăm bảo tàng và các điểm quanh Hà Nội, hãy hỏi trước chủ cho thuê về quãng đường dự kiến, xe có phù hợp chạy cả ngày không, và cách liên hệ khi cần hỗ trợ. Ở Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00), Honda Wave giá 150.000 đồng/ngày, Honda Vision 200.000 đồng/ngày, mũ bảo hiểm đi kèm xe khi nhận. Bạn có thể xem thêm các điểm tham quan khác trong mục [bảo tàng](/du-lich/bao-tang/), tham khảo tổng hợp [du lịch](/du-lich/), hoặc đọc các bài [kinh nghiệm](/kinh-nghiem/) để chuyến đi thêm suôn sẻ.

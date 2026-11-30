@@ -16,7 +16,9 @@ writer_session: s-claude-w3
 ---
 
 
-Bạn chuẩn bị đăng ký học bằng xe máy lần đầu ở Hà Nội và muốn biết trước chi phí thi bằng lái a1 gồm những gì, để không bất ngờ khi nơi nhận hồ sơ đưa ra một con số tổng. Bài này không nêu con số, vì mức thu thay đổi theo văn bản và theo từng cơ sở. Thay vào đó, bài tách từng khoản: khoản nào nhà nước quy định, khoản nào cơ sở tự đặt, và nên hỏi gì.
+Tổng chi phí thi bằng lái a1 gồm phí sát hạch lý thuyết, thực hành và lệ phí cấp bằng theo biểu mức thu chung của nhà nước, cộng học phí, tiền khám sức khỏe và ảnh do từng cơ sở tự thu.
+
+Bạn chuẩn bị đăng ký học bằng xe máy lần đầu ở Hà Nội và muốn biết trước chi phí thi bằng lái a1 gồm những gì, để không bất ngờ khi nơi nhận hồ sơ đưa ra một con số tổng. Bài này không nêu con số, vì mức thu thay đổi theo văn bản và theo từng cơ sở.
 
 ## Chi phí thi bằng lái a1 chia làm hai nhóm
 

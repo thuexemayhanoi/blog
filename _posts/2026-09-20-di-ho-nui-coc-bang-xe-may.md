@@ -15,7 +15,7 @@ Hồ Núi Cốc là điểm đến phía bắc quen thuộc của người Hà N
 
 ## Tính chất riêng của hướng bắc
 
-Hướng bắc từ Hà Nội đi qua vùng đồi thấp nối tiếp, đường có đoạn dốc thoải ngắn và cua nhiều hơn các trục đồng bằng. Điều này làm chuyến đi đỡ buồn ngủ nhưng cũng đòi hỏi sự tập trung đều, không phải loại đường để thả hồn theo dòng xe. Vùng này còn nổi tiếng với đồi chè và khí hậu sớm se, mùa đông trời tải xám nhanh và sương xuống sớm, mọi tính toán giờ giấc phải dư thêm. Bù lại, cuối tuần dòng xe hướng bắc thường đỡ kẹt hơn hướng tây, và phong cảnh thay đổi liên tục khiến tám mươi cây số không hề dài.
+Hướng bắc từ Hà Nội đi qua vùng đồi thấp nối tiếp, đường có đoạn dốc thoải ngắn và cua nhiều hơn các trục đồng bằng. Điều này làm chuyến đi đỡ buồn ngủ nhưng cũng đòi hỏi sự tập trung đều, không phải loại đường để thả hồn theo dòng xe. Vùng này còn [nổi tiếng với đồi chè](/cung-duong/2026/10/13/doi-che-tan-cuong-thai-nguyen-bang-xe-may-di-ve-trong-ngay-tu-ha-noi/) và khí hậu sớm se, mùa đông trời tải xám nhanh và sương xuống sớm, mọi tính toán giờ giấc phải dư thêm. Bù lại, cuối tuần dòng xe hướng bắc thường đỡ kẹt hơn hướng tây, và phong cảnh thay đổi liên tục khiến tám mươi cây số không hề dài.
 
 Về thời gian, đi một ngày nghĩa là khoảng sáu đến bảy tiếng trên yên tổng cộng. Người quen đường trường không ngại, người mới nên chọn phương án hai ngày, nghỉ đêm ở khu vực gần hồ, và thưởng thức buổi tối tỉnh Thái Nguyên trước khi về sáng hôm sau.
 
@@ -29,7 +29,7 @@ Mang theo bộ đồ nghề mini, và đổ xăng đầy ở khu vực gần ch�
 
 Xuất phát sớm, khỏi thành phố trước bảy giờ để tránh giờ cao điểm phía bắc. Chặng đầu qua vùng đồng bằng, sau đó đường bắt đầu uốn theo đồi, đây là lúc giảm tốc độ một nửa và tận hưởng. Dừng nghỉ lần một ở khoảng một phần ba chặng, lần hai gần giữa cho bữa sáng muộn hoặc cà phê. Đến khu vực hồ, việc đầu tiên như mọi điểm đến: tìm chỗ gửi xe có người trông, chụp ảnh mốc quanh đó, rồi đi bộ hoặc chạy vòng nhẹ quanh các điểm ven hồ theo mùa và sở thích.
 
-Chiều về nếu đi trong ngày, rời khu vực hồ trước ba giờ mùa đông. Trục phía bắc về Hà Nội buổi chiều vẫn đông xe tải chợ vùng, đi đúng làn. Đoạn vào nội thành qua các nút cầu phía bắc hay đông giờ cao điểm tối, kiên nhẫn. Trả xe: cửa hàng làm việc tới hai mươi mốt giờ, nhưng tuyến Núi Cốc dài, đừng để việc trả xe dồn vào phút chót với người đã mỏi.
+Chiều về nếu đi trong ngày, rời khu vực hồ trước ba giờ mùa đông. Trục phía bắc về Hà Nội buổi chiều vẫn đông xe tải chợ vùng, đi đúng làn. Đoạn vào nội thành qua các nút cầu phía bắc hay đông giờ cao điểm tối, kiên nhẫn. Trả xe: cửa hàng làm việc tới hai mươi mốt giờ, nhưng tuyến Núi Cốc dài, đừng để [việc trả xe dồn vào phút chót](/thue-xe/nhan-tra-xe/) với người đã mỏi.
 
 ## Một ngày ở hồ nên làm gì
 
@@ -51,7 +51,7 @@ Chia xăng và nước đều cho các xe, đừng để một xe mang chung cho
 
 Nghỉ lại một đêm biến chuyến đi từ gấp gáp thành thư thả: chiều thứ bảy tới nơi, ăn tối tỉnh lẻ, sáng chủ nhật dậy sớm ngắm sương hồ rồi về trước dòng xe trưa. Chỗ nghỉ quanh khu vực hồ nên đặt trước vào cao điểm, chọn nơi có chỗ gửi xe trong đêm. Buổi sáng lên xe, lau sương đọng trên yên và gương, kiểm tra phanh trước khi xuất phát, vì độ ẩm đêm làm mặt phanh và đĩa ẩm, vài phanh đầu ăn khác thường.
 
-Với xe máy điện, hỏi kỹ cửa hàng về tầm đi thực tế của xe cho tuyến tám mươi cây số đồi, và phương án sạc ở điểm đến nếu chọn xe điện. Tình trạng xe điện từng thời điểm khác nhau, bạn nên liên hệ để xác nhận trước khi quyết định.
+Với xe máy điện, hỏi kỹ cửa hàng về [tầm đi thực tế của xe](/xe-may/2026/09/30/thue-xe-may-dien-chay-xa-duoc-bao-nhieu-km/) cho tuyến tám mươi cây số đồi, và phương án sạc ở điểm đến nếu chọn xe điện. Tình trạng xe điện từng thời điểm khác nhau, bạn nên liên hệ để xác nhận trước khi quyết định.
 
 ## Ghi chú nhỏ cho người chụp ảnh
 

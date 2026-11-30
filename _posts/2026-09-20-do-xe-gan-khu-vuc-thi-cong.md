@@ -23,7 +23,7 @@ Nguyên tắc chọn chỗ đỗ gần khu thi công: xa hơn một chút, cao h
 
 ## Quan sát dòng xe tải ra vào
 
-Các khu thi công thường có lối ra vào riêng cho xe ben và máy móc, và đó là chỗ không nên chọn đỗ dù rất tiện trông xe. Xe tải rẽ vào với điểm mù lớn, tài xế đang quan sát cổng và người chỉ huy công trường, và chiếc xe máy đỗ sát mép lối vào dễ bị quẹt. Khi nhận lại xe vào giờ tan tầm, cũng chú ý hướng xe tải sẽ rời công trường: bụi mù và đất đá rơi từ thùng xe đang chạy là chuyện thường. Chờ cho xe tải đi qua hẳn rồi mới kéo xe ra, và lau nhanh mặt lốp nếu thấy đất cát bám, vì lớp cát này làm giảm độ bám của lốp ở ngay vạch xuất phát.
+Các khu thi công thường có [lối ra vào riêng cho xe ben](/ky-nang/2026/10/15/quanh-cong-cong-truong-lon-xe-ben-ra-vao-bun-dat-keo-ra-mat-duong-va-bui-mu-khi/) và máy móc, và đó là chỗ không nên chọn đỗ dù rất tiện trông xe. Xe tải rẽ vào với điểm mù lớn, tài xế đang quan sát cổng và người chỉ huy công trường, và chiếc xe máy đỗ sát mép lối vào dễ bị quẹt. Khi nhận lại xe vào giờ tan tầm, cũng chú ý hướng xe tải sẽ rời công trường: bụi mù và đất đá rơi từ thùng xe đang chạy là chuyện thường. Chờ cho xe tải đi qua hẳn rồi mới kéo xe ra, và lau nhanh mặt lốp nếu thấy đất cát bám, vì lớp cát này làm giảm độ bám của lốp ở ngay vạch xuất phát.
 
 ## Bụi thi công và chiếc xe máy
 
@@ -43,7 +43,7 @@ Vì bài này nói về đỗ xe, nhưng không thể không nhắc tới đoạ
 
 ## Khi xe có dấu hiệu hư hỏng từ khu thi công
 
-Nếu sau thời gian đỗ gần công trường mà xe có dấu hiệu bất thường, ví dụ phanh bị kêu do bụi bám, lốp dằm vụn sắt, hoặc thân xe có vết trầy từ vật rơi, xử lý theo trình tự: chụp ảnh hiện trạng, ghi lại thời gian và vị trí, rồi báo nơi cho thuê xe kèm mô tả. Không tự mang xe đi xử lý ở tiệm ngoài. Việc ghi nhận sớm với bằng chứng giúp cuộc trao đổi về trách nhiệm rõ ràng và dễ chịu hơn nhiều, đặc biệt khi nguyên nhân đến từ môi trường bên ngoài chứ không phải cách bạn sử dụng xe.
+Nếu sau thời gian đỗ gần công trường mà xe có dấu hiệu bất thường, ví dụ phanh bị kêu do bụi bám, lốp dằm vụn sắt, hoặc thân xe có vết trầy từ vật rơi, xử lý theo trình tự: chụp ảnh hiện trạng, ghi lại thời gian và vị trí, rồi [báo nơi cho thuê xe kèm mô tả](/thue-xe/su-co/). Không tự mang xe đi xử lý ở tiệm ngoài. Việc ghi nhận sớm với bằng chứng giúp cuộc trao đổi về trách nhiệm rõ ràng và dễ chịu hơn nhiều, đặc biệt khi nguyên nhân đến từ môi trường bên ngoài chứ không phải cách bạn sử dụng xe.
 
 
 

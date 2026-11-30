@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Sirius phun xăng hay chế hòa khí khác nhau rõ nhất lúc đề máy và vặn ga. Bản phun xăng điện tử, có chữ FI trên thân xe, để bộ điều khiển tự bù xăng nên bấm đề là nổ và ga nhỏ mượt; bản chế hòa khí, quen gọi là xăng cơ, phải kéo le gió khi máy lạnh và vặn ga từ từ lúc máy nguội, bù lại dễ sửa hơn.
+
 Cùng mang tên Sirius, chiếc xe bạn thuê hôm nay có thể là bản phun xăng điện tử đời mới hoặc bản chế hoà khí đã chạy nhiều năm. Câu hỏi Sirius phun xăng hay chế hòa khí không phải để so xe nào tốt hơn, mà để biết sáng mai đề máy thế nào, vặn ga ra sao khi máy còn nguội, và dừng đèn đỏ lâu có lo tắt máy không. Nhận ra loại xe trong một phút, rồi chỉnh thói quen theo nó, là cách đi Sirius thuê nhàn nhất ở Hà Nội.
 
 ## Sirius phun xăng hay chế hòa khí: ba dấu hiệu nhận ra trong một phút

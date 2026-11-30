@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Học xong, đã có lịch thi, tối hôm trước bạn mới bắt đầu lo: đi thi bằng A1 cần mang gì, mặc gì cho tiện, mấy giờ phải có mặt và vào sân rồi thì phải làm theo những gì. Bài này dành cho người lần đầu dự sát hạch A1 ở các sân sát hạch tại Hà Nội, tách rõ phần Luật đã quy định với phần bạn phải xem trong thông báo của nơi tổ chức thi.
+Đi thi bằng A1 cần mang gì? Trước hết là giấy tờ tùy thân có ảnh, thường là thẻ căn cước còn hạn, và các giấy tờ ghi trong thông báo thi của cơ sở đào tạo; kèm mũ bảo hiểm đạt chuẩn, nước uống, áo mưa gọn, và nhớ đi giày kín mũi. Giờ có mặt là giờ ghi trong thông báo của nơi tổ chức sát hạch.
+
+Học xong, đã có lịch thi, tối hôm trước bạn mới bắt đầu lo: mang gì, mặc gì cho tiện, mấy giờ phải có mặt và vào sân rồi thì phải làm theo những gì. Bài này dành cho người lần đầu dự sát hạch A1 ở các sân sát hạch tại Hà Nội, tách rõ phần Luật đã quy định với phần bạn phải xem trong thông báo của nơi tổ chức thi.
 
 ## Kỳ sát hạch A1 do ai tổ chức
 

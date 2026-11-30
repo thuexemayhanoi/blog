@@ -27,7 +27,7 @@ Người cầm lái giữa đêm sau khi giật mình thức dậy đang ở tr�
 
 ## Tư thế chở người đang có cơn co bụng
 
-Chở sản phụ trên xe máy có những điều cần chú ý riêng. Tốc độ giữ vừa phải, tránh các đoạn đường gập ghềnh và ổ gà dù phải đi vòng thêm, vì mỗi cú xóc mạnh là một cơn đau cộng thêm. Người ngồi sau bám vào người lái bằng cả hai tay thay vì giữ bụng, và ngồi hơi nghiêng về phía trước khi cơn đau tới để đỡ phần áp lực. Trước mỗi cú phanh, báo trước bằng lời để người sau kịp chuẩn bị tư thế. Nếu cơn co dày tới mức ngồi sau khó chịu rõ rệt, dừng ở điểm có ánh sáng, cho nghỉ vài phút rồi mới đi tiếp, hoặc gọi điện đổi phương án. Tuyệt đối không tăng tốc vì cuống, vì sự êm ái đều đều của chuyến đi quan trọng hơn vài phút chênh lệch.
+[Chở sản phụ trên xe máy](/chia%20s%E1%BA%BB/2026/09/19/phu-nu-mang-thai-va-viec-di-xe-may-o-ha-noi-nhung-dieu-can-can-nho/) có những điều cần chú ý riêng. Tốc độ giữ vừa phải, tránh các đoạn đường gập ghềnh và ổ gà dù phải đi vòng thêm, vì mỗi cú xóc mạnh là một cơn đau cộng thêm. Người ngồi sau bám vào người lái bằng cả hai tay thay vì giữ bụng, và ngồi hơi nghiêng về phía trước khi cơn đau tới để đỡ phần áp lực. Trước mỗi cú phanh, báo trước bằng lời để người sau kịp chuẩn bị tư thế. Nếu cơn co dày tới mức ngồi sau khó chịu rõ rệt, dừng ở điểm có ánh sáng, cho nghỉ vài phút rồi mới đi tiếp, hoặc gọi điện đổi phương án. Tuyệt đối không tăng tốc vì cuống, vì sự êm ái đều đều của chuyến đi quan trọng hơn vài phút chênh lệch.
 
 ## Gửi xe ở viện giữa đêm
 
@@ -35,7 +35,7 @@ Bãi gửi xe bệnh viện lúc khuya thường vắng người trông và đè
 
 ## Sau khi đưa được người nhà vào viện
 
-Vai trò chiếc xe chưa kết thúc sau khi sản phụ đã vào khu sản. Người nhà thường phải qua lại: lấy đồ đạc bổ sung, mua đồ dùng, về nhà nấu cháo, và các chuyến về giữa đêm hoặc sáng sớm cần người lái tỉnh táo. Nếu bản thân đã thức suốt đêm, cân nhắc nhờ người khác thay cho các chuyến về, hoặc nghỉ vài tiếng ở khu chờ của viện trước khi lái. Với các gia đình thuê xe máy cho giai đoạn này, chọn kiểu thuê linh hoạt theo ngày và trao đổi trước về việc gia hạn đột xuất, vì ngày mẹ và bé xuất viện hiếm khi biết trước chính xác, và ngày đó lại cần một chuyến chở mẹ và bé về nhà thật êm ái.
+Vai trò chiếc xe chưa kết thúc sau khi sản phụ đã vào khu sản. Người nhà thường phải qua lại: lấy đồ đạc bổ sung, mua đồ dùng, về nhà nấu cháo, và các chuyến về giữa đêm hoặc sáng sớm cần người lái tỉnh táo. Nếu bản thân đã thức suốt đêm, cân nhắc nhờ người khác thay cho các chuyến về, hoặc nghỉ vài tiếng ở khu chờ của viện trước khi lái. Với các gia đình thuê xe máy cho giai đoạn này, chọn [kiểu thuê linh hoạt theo ngày](/thue-xe/thue-ngay/) và trao đổi trước về việc gia hạn đột xuất, vì ngày mẹ và bé xuất viện hiếm khi biết trước chính xác, và ngày đó lại cần một chuyến chở mẹ và bé về nhà thật êm ái.
 
 ## Chuyến chở mẹ và bé về nhà
 

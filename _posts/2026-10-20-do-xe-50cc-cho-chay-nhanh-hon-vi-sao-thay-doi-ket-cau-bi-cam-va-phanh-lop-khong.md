@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Tuần nào tôi cũng nghe vài bạn học sinh hỏi nhỏ: có cách nào độ xe 50cc chạy nhanh hơn một chút không, vì đi cùng bạn bè cứ bị bỏ lại phía sau. Câu trả lời của người làm xe là không nên, và không chỉ vì luật. Chiếc xe 50cc được thiết kế trọn bộ cho tốc độ thấp: máy, phanh, lốp, khung và giảm xóc đi cùng nhau.
+Tuần nào tôi cũng nghe vài bạn học sinh hỏi nhỏ: có cách nào độ xe 50cc chạy nhanh hơn một chút không, vì đi cùng bạn bè cứ bị bỏ lại phía sau. Câu trả lời của người làm xe là không nên, và không chỉ vì luật. Xe gắn máy như xe 50cc chỉ được chạy tối đa 40 km/h, nên độ máy không mở thêm tốc độ được phép nào. Chiếc xe 50cc lại được thiết kế trọn bộ cho tốc độ thấp: máy, phanh, lốp, khung và giảm xóc đi cùng nhau, nên độ riêng máy thì phanh, lốp phải gánh quá sức.
 
 Bài là thông tin tham khảo, không hướng dẫn cách độ xe. Quy định có thể thay đổi, nên hãy đối chiếu văn bản mới nhất khi cần áp dụng cho trường hợp cụ thể.
 
@@ -81,6 +81,6 @@ Phụ huynh nên nói thẳng với con: đến muộn vài phút không sao, c�
 
 Xe thuê là tài sản của cửa hàng. Đừng tự thay pô, chỉnh chế hòa khí hay mang ra tiệm ngoài "làm cho bốc". Nếu thấy xe yếu bất thường, ì khi lên dốc cầu hay tăng tốc chậm hơn hôm nhận, hãy báo cửa hàng để kiểm tra.
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674. Những khoản như đặt cọc hay chi phí khi xe hư hỏng, bạn xác nhận trực tiếp với cửa hàng lúc nhận xe.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674. Tiền cọc từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe; chi phí khi xe hư hỏng, bạn xác nhận trực tiếp với cửa hàng lúc nhận xe.
 
 Các bài khác cho người đi xe nhỏ nằm trong chuyên mục [xe 50cc](/xe-may/xe-50cc/); kiến thức chung về chọn và đi xe máy ở Hà Nội có ở trang [xe máy](/xe-may/).

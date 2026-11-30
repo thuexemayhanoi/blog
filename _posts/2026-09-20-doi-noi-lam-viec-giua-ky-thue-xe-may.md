@@ -23,7 +23,7 @@ Nếu kỳ thuê còn dài và lộ trình mới làm thay đổi đáng kể c�
 
 ## Đổi xe giữa kỳ: điều nên hỏi
 
-Trường hợp muốn đổi sang dòng xe khác giữa kỳ, các câu hỏi nên đặt ra gồm: dòng xe dự kiến có sẵn ở thời điểm đó không, phần thời gian đã thuê được tính thế nào khi chuyển sang giá mới, và xe mới được giao theo hình thức nào. Với những nơi cho thuê ở xa, việc giao xe cũng cần tính đến thời gian và chi phí, thứ phải xác nhận trực tiếp với nơi cho thuê chứ không nên mặc nhiên áp theo kỳ trước. Ghi lại các trao đổi quan trọng bằng tin nhắn để có căn cứ đối chiếu, thói quen nhỏ đã được nói kỹ trong bài về lưu trữ lịch sử trao đổi với nơi cho thuê xe máy.
+Trường hợp muốn đổi sang dòng xe khác giữa kỳ, các câu hỏi nên đặt ra gồm: dòng xe dự kiến có sẵn ở thời điểm đó không, phần thời gian đã thuê được tính thế nào khi chuyển sang giá mới, và xe mới được giao theo hình thức nào. Với những nơi cho thuê ở xa, việc giao xe cũng cần tính đến thời gian và chi phí, thứ phải xác nhận trực tiếp với nơi cho thuê chứ không nên mặc nhiên áp theo kỳ trước. Ghi lại các trao đổi quan trọng bằng tin nhắn để có căn cứ đối chiếu, thói quen nhỏ đã được nói kỹ trong bài về [lưu trữ lịch sử trao đổi](/chia%20s%E1%BA%BB/2026/09/19/lich-su-trao-doi-voi-noi-cho-thue-xe-may/) với nơi cho thuê xe máy.
 
 ## Giai đoạn chuyển tiếp và hai địa điểm song song
 
@@ -35,7 +35,7 @@ Một khía cạnh hay bị bỏ quên khi đổi chỗ làm là chỗ để xe:
 
 ## Tổng chi phí đi lại sau khi đổi
 
-Lộ trình mới kéo theo các khoản mới: phí gửi xe khác, nhiên liệu nhiều hơn hoặc ít hơn, và có khi thêm phí cầu đường nếu phải đi tuyến có trạm. Hãy tính lại tổng chi phí đi lại hằng tuần trong tháng đầu sau khi đổi, để biết mình đang ở mức nào và có cần điều chỉnh gì không. Với người thuê xe theo tháng, việc biết rõ mức chi này còn giúp so sánh giữa việc giữ xe máy, đổi sang xe buýt kết hợp xe máy, hoặc các phương án lai khác. Không có phương án đúng cho mọi người, chỉ có phương án đúng cho lộ trình cụ thể của mỗi người.
+Lộ trình mới kéo theo các khoản mới: phí gửi xe khác, nhiên liệu nhiều hơn hoặc ít hơn, và có khi thêm phí cầu đường nếu phải đi tuyến có trạm. Hãy tính lại tổng chi phí đi lại hằng tuần trong tháng đầu sau khi đổi, để biết mình đang ở mức nào và có cần điều chỉnh gì không. Với người [thuê xe theo tháng](/thue-xe/thue-thang/), việc biết rõ mức chi này còn giúp so sánh giữa việc giữ xe máy, đổi sang xe buýt kết hợp xe máy, hoặc các phương án lai khác. Không có phương án đúng cho mọi người, chỉ có phương án đúng cho lộ trình cụ thể của mỗi người.
 
 ## Sức khỏe lái và các chặng dài hơn
 
@@ -47,7 +47,7 @@ Có những lần đổi nơi làm việc đưa bạn ra khỏi phạm vi mà m�
 
 ## Kết thúc kỳ thuê đúng nhịp với thay đổi
 
-Nếu cột mốc đổi nơi làm việc rơi vào cuối kỳ thuê xe, hãy tận dụng nó như mốc tự nhiên để rà soát lại toàn bộ: lộ trình mới có ổn định chưa, xe hiện tại có vừa sức chưa, và kỳ tiếp theo nên thuê theo tuần hay theo tháng. Cách làm là một buổi tổng kết nhỏ vào tuần cuối, ghi lại số km ước tính, mức nhiên liệu trung bình và các sự cố nếu có. Bài viết về tổng kết kỳ thuê trước khi quyết định gia hạn đã hướng dẫn chi tiết phần này. Đổi việc là lúc tốt để đổi luôn thói quen quản lý kỳ thuê của mình.
+Nếu cột mốc đổi nơi làm việc rơi vào cuối kỳ thuê xe, hãy tận dụng nó như mốc tự nhiên để rà soát lại toàn bộ: lộ trình mới có ổn định chưa, xe hiện tại có vừa sức chưa, và kỳ tiếp theo nên thuê theo tuần hay theo tháng. Cách làm là một buổi tổng kết nhỏ vào tuần cuối, ghi lại số km ước tính, mức nhiên liệu trung bình và các sự cố nếu có. Bài viết về [tổng kết kỳ thuê](/chia%20s%E1%BA%BB/2026/09/19/tong-kiem-ky-thue-truoc-khi-quyet-dinh-gia-han/) trước khi quyết định gia hạn đã hướng dẫn chi tiết phần này. Đổi việc là lúc tốt để đổi luôn thói quen quản lý kỳ thuê của mình.
 
 ## Kết lại
 

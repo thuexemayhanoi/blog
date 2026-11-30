@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Thẻ bằng lái bong ảnh, hoặc đánh rơi ví trên đường đi làm, việc đầu tiên nhiều người hỏi là lệ phí đổi bằng lái xe máy bao nhiêu, trả ở bước nào và có phải chi thêm gì không. Bài này không chép con số, vì mức thu đi theo văn bản và có thể được điều chỉnh. Thay vào đó, mình chỉ ra văn bản đang áp dụng, cách xem đúng mức thu, cách nộp khi làm trên mạng và những khoản bạn không phải trả.
+Lệ phí đổi bằng lái xe máy và phí cấp lại bằng lái xe máy nằm chung một dòng thu, tính theo lần, theo Thông tư 154/2025/TT-BTC; từ 15/8/2026 đến hết 28/02/2027, công dân đủ điều kiện có thể được miễn.
+
+Thẻ bong ảnh hay đánh rơi ví, nhiều người còn hỏi đổi bằng lái hết bao nhiêu tiền. Phần dưới chỉ ra văn bản đang áp dụng, cách xem đúng mức thu, cách nộp trên mạng và những khoản không phải trả.
 
 ## Lệ phí đổi bằng lái xe máy do văn bản nào quy định
 
@@ -35,9 +37,9 @@ Mình chưa đối chiếu được toàn văn thông tư, nên không chép bi�
 
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 liệt kê ở khoản 2 Điều 62 các trường hợp được đổi, cấp lại giấy phép, trong đó có: bị mất, bị hỏng không còn dùng được, thay đổi thông tin ghi trên giấy phép.
 
-Với người đi xe máy, điểm a khoản 5 Điều 57 quy định bằng A1, A không có thời hạn. Vì vậy hầu hết mọi người đổi bằng vì thẻ mờ, gãy, bằng bìa giấy cũ, hoặc vì sai thông tin, chứ không phải vì hết hạn. Mất thẻ là thủ tục cấp lại, khi chọn trên cổng đừng nhầm với đổi.
+Với người đi xe máy, điểm a khoản 5 Điều 57 quy định bằng A1, A không có thời hạn. Vì vậy hầu hết mọi người đổi bằng vì thẻ mờ, gãy, bằng bìa giấy cũ, hoặc vì sai thông tin, chứ không phải vì hết hạn. Mất thẻ là thủ tục cấp lại, đừng chọn nhầm sang đổi. Làm lại bằng lái xe máy bị mất mà hồ sơ cũ xác minh được thì không phải thi lại.
 
-Hồ sơ nộp sai loại sẽ bị trả lại và bạn mất thêm thời gian. Nếu đã mất thẻ nhưng giấy phép vẫn hiện trên ứng dụng định danh, đọc bài [mất thẻ bằng lái nhưng vẫn có giấy phép trên VNeID](/an-toan-phap-ly/2026/10/15/mat-the-bang-lai-nhung-van-co-giay-phep-tren-vneid-co-can-lam-thu-tuc-cap-lai-th/) trước khi quyết định làm lại thẻ cứng.
+Hồ sơ sai loại sẽ bị trả lại. Nếu đã mất thẻ nhưng giấy phép vẫn hiện trên ứng dụng định danh, đọc bài [mất thẻ bằng lái nhưng vẫn có giấy phép trên VNeID](/an-toan-phap-ly/2026/10/15/mat-the-bang-lai-nhung-van-co-giay-phep-tren-vneid-co-can-lam-thu-tuc-cap-lai-th/) trước khi quyết định làm lại thẻ cứng.
 
 ## Cách nộp lệ phí khi làm thủ tục trực tuyến
 

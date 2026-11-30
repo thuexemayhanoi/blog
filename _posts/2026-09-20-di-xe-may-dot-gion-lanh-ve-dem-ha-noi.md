@@ -27,7 +27,7 @@ Khi cơn lạnh đã đánh thật, ưu tiên theo thứ tự. Một, giảm t�
 
 ## Trang phục ứng cứu từ những thứ sẵn có
 
-Trên xe và trong cốp thường có nhiều hơn mình nghĩ. Áo mưa: khoác như một lớp vỏ chắn gió, cài kín hết cúc và buộc dây mũ. Khăn lau xe sạch, thắt thành khăn quấn cổ. Túi nilon đựng đồ, rạch đáy đội lên đầu dưới mũ bảo hiểm, lớp nilon chắn gió xuyên qua lớp lưới mũ đáng kể. Túi nilon khác bọc vào bên ngoài găng tay hoặc kẹp giữa hai lớp tất. Các giải pháp này trông không đẹp, nhưng đêm rét giữa đường không phải nơi đánh giá thẩm mỹ, và độ ấm thật sự của một lớp nilon chắn gió đúng chỗ phải trải mới tin được.
+Trên xe và trong cốp thường có nhiều hơn mình nghĩ. Áo mưa: khoác như một lớp vỏ chắn gió, cài kín hết cúc và buộc dây mũ. Khăn lau xe sạch, thắt thành khăn quấn cổ. Túi nilon đựng đồ, rạch đáy [đội lên đầu dưới mũ bảo hiểm](/ky-nang/2026/10/16/mu-len-khan-ong-va-khau-trang-day-duoi-mu-bao-hiem-ngay-ret-khi-nao-lam-mu-long/), lớp nilon chắn gió xuyên qua lớp lưới mũ đáng kể. Túi nilon khác bọc vào bên ngoài găng tay hoặc kẹp giữa hai lớp tất. Các giải pháp này trông không đẹp, nhưng đêm rét giữa đường không phải nơi đánh giá thẩm mỹ, và độ ấm thật sự của một lớp nilon chắn gió đúng chỗ phải trải mới tin được.
 
 Nếu có thể dừng ở cửa hàng tiện lợi mở khuya, các món đáng mua: một cặp găng tay rẻ, một chiếc khẩu trang, một ly nước nóng, và nếu có, một chiếc khăn choàng. Chi phí vài chục nghìn đổi lấy việc về tới nhà còn nguyên ngón tay biết cầm nắm là một khoản đáng đồng tiền bát gạo.
 
@@ -43,11 +43,11 @@ Có những đêm mà quyết định khôn ngoan là không về. Nếu rét k�
 
 ## Phòng cho lần sau
 
-Sau đêm đột ngột lạnh, vài việc đáng làm ngay hôm sau. Kiểm tra cốp và lắp lại bộ ứng cứu chuẩn: áo mưa dày, găng giữ ấm, khẩu trang, khăn, và một túi nilon vài cái. Đặt một chiếc áo khoác dự phòng tại chỗ làm việc hoặc trong cốp lớn. Đặt ứng dụng dự báo bật thông báo đợt gió mùa. Và với ai thuê xe máy để đi hằng ngày trong mùa giao mùa, đáng hỏi nơi cho thuê về việc đổi sang xe có chắn gió trước cho mùa lạnh, nhiều nơi có sẵn các loại xe trang bị sẵn cho mùa đông.
+Sau đêm đột ngột lạnh, vài việc đáng làm ngay hôm sau. Kiểm tra cốp và lắp lại bộ ứng cứu chuẩn: áo mưa dày, găng giữ ấm, khẩu trang, khăn, và một túi nilon vài cái. Đặt một chiếc áo khoác dự phòng tại chỗ làm việc hoặc trong cốp lớn. Đặt ứng dụng dự báo bật thông báo đợt gió mùa. Và với ai [thuê xe máy để đi hằng ngày](/thue-xe/thue-thang/) trong mùa giao mùa, đáng hỏi nơi cho thuê về việc đổi sang xe có chắn gió trước cho mùa lạnh, nhiều nơi có sẵn các loại xe trang bị sẵn cho mùa đông.
 
 ## Những đoạn đường hay có gió khe để biết trước
 
-Gió đột ngột ở Hà Nội không xuất hiện ngẫu nhiên mà có địa chỉ. Các đầu cầu lớn như cầu Chương Dương, cầu Long Biên luôn có gió sông thổi ngang mạnh hơn mặt đường thường, và lúc giữa đêm vắng xe, người đi qua đầu cầu gần như luôn bị đẩy nhẹ một nhịp khi ra khỏi vùng chắn. Các khe hẹp giữa hai dãy nhà cao ở khu mới như Mỹ Đình, Hà Đông, Keangnam đều tạo hiệu ứng ống thổi: gió vốn chỉ mức hai ba cấp bỗng lao qua khe thành từng cơn mạnh hơn hẳn. Biết trước những điểm này thì ta không bị bất ngờ, và người đã chuẩn bị tâm lý sẽ không phanh gấp hay lệch tay khi cơn gió tới.
+Gió đột ngột ở Hà Nội không xuất hiện ngẫu nhiên mà có địa chỉ. Các đầu cầu lớn như cầu Chương Dương, cầu Long Biên luôn có gió sông thổi ngang mạnh hơn mặt đường thường, và lúc giữa đêm vắng xe, người đi qua đầu cầu gần như luôn bị đẩy nhẹ một nhịp khi ra khỏi vùng chắn. Các [khe hẹp giữa hai dãy nhà cao](/ky-nang/2026/10/16/gio-hut-manh-giua-cac-toa-chung-cu-cao-tang-luong-gio-ngang-bat-ngo-o-loi-ra-khu/) ở khu mới như Mỹ Đình, Hà Đông, Keangnam đều tạo hiệu ứng ống thổi: gió vốn chỉ mức hai ba cấp bỗng lao qua khe thành từng cơn mạnh hơn hẳn. Biết trước những điểm này thì ta không bị bất ngờ, và người đã chuẩn bị tâm lý sẽ không phanh gấp hay lệch tay khi cơn gió tới.
 
 Đoạn đường ven đê, ven hồ sau mười giờ đêm cũng là vùng gió riêng. Đê sông Hồng về đêm vắng và thoáng, gió không bị che nên liên tục chứ không từng cơn, kiểu gió đều đều rát mặt. Người hay đi tuyến này nên che kín hơn bình thường, vì gió đều kéo nhiệt khỏi cơ thể nhanh hơn gió giật. Nếu có thể, tránh chọn tuyến ven đê cho khung giờ quá khuya trong những đêm rét đậm, lấy tuyến phố có nhà hai bên dù dài hơn vài cây số, cái chênh lệch thời gian đó đổi lấy việc người không bị luộc bởi gió liên tục.
 

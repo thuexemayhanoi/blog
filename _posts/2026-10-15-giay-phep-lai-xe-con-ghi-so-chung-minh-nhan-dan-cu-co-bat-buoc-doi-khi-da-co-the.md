@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Rất nhiều người ở Hà Nội thi bằng xe máy từ hồi còn dùng chứng minh nhân dân 9 số. Nay trong ví là thẻ căn cước 12 số, còn hồ sơ của tấm bằng lái ghi số CMND cũ vẫn gắn với dãy số trước đây. Tấm bằng đó còn giá trị không, có bắt buộc đi đổi không? Bài này đọc lại hai luật liên quan và tách rõ lúc nào nên chủ động đổi.
+Bằng lái ghi số CMND cũ không bắt buộc phải đổi chỉ vì bạn đã có thẻ căn cước. Điều 46 Luật Căn cước 2023 giữ nguyên giá trị của giấy tờ đã cấp có dùng thông tin chứng minh nhân dân, nên tấm bằng còn hiệu lực, còn điểm, đúng hạng xe vẫn dùng được khi lái.
+
+Nhiều người ở Hà Nội thi bằng xe máy từ hồi còn dùng chứng minh nhân dân 9 số. Nay trong ví là thẻ căn cước 12 số, còn hồ sơ của tấm bằng lái vẫn gắn với dãy số trước đây. Bài này đọc lại hai luật liên quan và tách rõ lúc nào nên chủ động đổi.
 
 Đây là thông tin tham khảo, quy định có thể thay đổi; hãy xác nhận tại cơ quan cấp giấy phép lái xe khi làm thủ tục. Bài không nêu mức phạt hay lệ phí.
 
@@ -50,7 +52,7 @@ Nói gọn: bằng lái ghi số CMND cũ, còn hiệu lực, còn điểm, đú
 
 ## Có phải đổi bằng lái khi có căn cước: những trường hợp nên chủ động
 
-Không bắt buộc, nhưng có lúc nên làm. Khoản 2 Điều 62 Luật 36/2024 liệt kê các trường hợp người có giấy phép **được** đổi, cấp lại. Chữ "được" cho thấy đây là quyền, không phải nghĩa vụ. Theo hướng chung, các tình huống sau đáng cân nhắc:
+Đổi bằng lái khi đã có căn cước không bắt buộc, nhưng có lúc nên làm. Khoản 2 Điều 62 Luật 36/2024 liệt kê các trường hợp người có giấy phép **được** đổi, cấp lại. Chữ "được" cho thấy đây là quyền, không phải nghĩa vụ. Theo hướng chung, các tình huống sau đáng cân nhắc:
 
 ### Thẻ bằng hỏng, mờ hoặc thông tin sai
 

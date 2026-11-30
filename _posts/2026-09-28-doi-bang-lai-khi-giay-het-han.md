@@ -13,9 +13,9 @@ child_id: C-GPLX
 article_id: BLG-00616
 ---
 
-Giấy phép lái xe sắp đến hạn và bạn cần làm thủ tục đổi bằng lái hết hạn đúng cách, tránh rơi vào trường hợp phải thi lại. Bài viết này phân biệt các hạng bằng có thời hạn và không thời hạn, liệt kê hồ sơ cần chuẩn bị và nêu những lỗi khiến người lái xe máy bị trễ thủ tục.
+Bằng lái xe máy có hết hạn không? Giấy phép hạng A1 và A dùng cho xe máy không có thời hạn, nên thủ tục đổi bằng lái hết hạn chủ yếu dành cho các hạng ô tô như B, C1. Nếu giấy phép của bạn có thời hạn và sắp đến hạn, hãy làm thủ tục đổi đúng cách, tránh rơi vào trường hợp phải thi lại. Bài viết này phân biệt các hạng bằng có thời hạn và không thời hạn, liệt kê hồ sơ cần chuẩn bị và nêu những lỗi khiến người lái xe máy bị trễ thủ tục.
 
-Đầu tiên cần nắm đúng khung pháp lý hiện hành. Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, quy định rõ thời hạn của từng hạng giấy phép lái xe. Theo đó, giấy phép lái xe các hạng A1, A và B1 không có thời hạn, còn các hạng phục vụ ô tô như B hoặc C1 có thời hạn 10 năm kể từ ngày cấp, các hạng nặng hơn có thời hạn 5 năm. Hướng dẫn chi tiết về cấp, đổi giấy phép lái xe nằm trong Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải.
+Đầu tiên cần nắm đúng khung pháp lý hiện hành. Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, quy định rõ thời hạn của từng hạng giấy phép lái xe. Theo đó, giấy phép lái xe các hạng A1, A và B1 không có thời hạn, còn các hạng phục vụ ô tô như B hoặc C1 có thời hạn 10 năm kể từ ngày cấp, các hạng nặng hơn có thời hạn 5 năm. Hướng dẫn chi tiết về cấp, đổi giấy phép lái xe nằm trong Thông tư 108/2026/TT-BCA của Bộ Công an (hiệu lực từ 01/7/2026, thay Thông tư 12/2025/TT-BCA); Thông tư 35/2024/TT-BGTVT không còn hiệu lực.
 
 ## Hạng nào không phải lo hết hạn
 
@@ -25,7 +25,7 @@ Một lưu ý chuyển tiếp: người có bằng A1 cấp trước thời đi�
 
 ## Hạng có thời hạn: đổi trước khi hết hạn
 
-Người có bằng hạng B, C1 hoặc các hạng nặng hơn của ô tô cần theo dõi hạn ghi trên mặt bằng. Làm thủ tục đổi trước ngày hết hạn giúp bạn không bị gián đoạn quyền lái xe và tránh các hệ quả pháp lý khi điều khiển xe bằng giấy phép đã quá hạn. Nếu để quá hạn, tùy khoảng thời gian quá hạn, bạn có thể phải sát hạch lại lý thuyết hoặc cả lý thuyết lẫn thực hành theo quy định hiện hành trước khi được cấp bằng mới. Mức độ chính xác của các mốc này thay đổi theo văn bản, nên cách an toàn duy nhất là đối chiếu quy định mới nhất trước khi lên lịch làm thủ tục.
+Người có bằng hạng B, C1 hoặc các hạng nặng hơn của ô tô cần theo dõi hạn ghi trên mặt bằng. Làm thủ tục đổi trước ngày hết hạn giúp bạn không bị gián đoạn quyền lái xe và tránh các hệ quả pháp lý khi điều khiển xe bằng giấy phép đã quá hạn. Nếu để quá hạn, tùy khoảng thời gian quá hạn, bạn có thể phải sát hạch lại lý thuyết hoặc cả lý thuyết lẫn thực hành theo quy định hiện hành trước khi được cấp bằng mới. Việc sát hạch lại do Thông tư 108/2026/TT-BCA quy định, nên hãy kiểm tra tại cơ quan cấp giấy phép lái xe trước khi lên lịch làm thủ tục.
 
 ## Hồ sơ đổi bằng lái hết hạn
 

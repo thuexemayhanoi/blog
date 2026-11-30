@@ -13,11 +13,11 @@ child_id: C-BIEN-BAO
 article_id: BLG-00643
 ---
 
-Đường phố có hai nhóm biển không ra lệnh cũng không cấm: biển chỉ dẫn và biển phụ. Một nhóm cho bạn biết thông tin, một nhóm giúp bạn đọc đúng biển chính. Biển chỉ dẫn và biển phụ hiểu thế nào để không bỏ sót thông tin quan trọng? Bài này phân biệt hai nhóm theo QCVN 41:2019/BGTVT, chỉ ra các biển hay gặp nhất và tác động thực tế của việc đọc sai chúng.
+Đường phố có hai nhóm biển không ra lệnh cũng không cấm: biển chỉ dẫn và biển phụ. Một nhóm cho bạn biết thông tin, một nhóm giúp bạn đọc đúng biển chính. Biển chỉ dẫn và biển phụ hiểu thế nào để không bỏ sót thông tin quan trọng? Nói ngắn gọn, biển chỉ dẫn là biển vuông hoặc chữ nhật nền xanh lam dùng để chỉ hướng và báo thông tin, còn biển phụ là bảng nền trắng viền đen đặt dưới biển chính để giải thích thêm. Bài này phân biệt hai nhóm theo QCVN 41:2024/BGTVT hiện hành, chỉ ra các biển hay gặp nhất và tác động thực tế của việc đọc sai chúng.
 
 ## Biển chỉ dẫn là gì và có hình dạng ra sao
 
-Theo QCVN 41:2019/BGTVT, biển chỉ dẫn là nhóm biển hình vuông hoặc hình chữ nhật, nền xanh lam, ký hiệu màu trắng, dùng để chỉ dẫn hướng đi hoặc đưa ra thông tin cần thiết cho người tham gia giao thông. Khác với biển hiệu lệnh cùng màu xanh, biển chỉ dẫn không bắt buộc mà định hướng: biển chỉ hướng đi đến địa danh, biển tên đường, biển chỉ lối vào khu vực cụ thể. Vì thế, không tuân theo biển chỉ dẫn thường khiến bạn đi vòng xa hơn chứ không nhất thiết bị phạt.
+Theo QCVN 41:2024/BGTVT, biển chỉ dẫn là nhóm biển hình vuông hoặc hình chữ nhật, nền xanh lam, ký hiệu màu trắng, dùng để chỉ dẫn hướng đi hoặc đưa ra thông tin cần thiết cho người tham gia giao thông. Khác với biển hiệu lệnh cùng màu xanh, biển chỉ dẫn không bắt buộc mà định hướng: biển chỉ hướng đi đến địa danh, biển tên đường, biển chỉ lối vào khu vực cụ thể. Vì thế, không tuân theo biển chỉ dẫn thường khiến bạn đi vòng xa hơn chứ không nhất thiết bị phạt.
 
 Điểm cần nắm: ranh giới giữa chỉ dẫn và hiệu lệnh nằm ở hình dạng. Nền xanh tròn là lệnh, nền xanh vuông hoặc chữ nhật là chỉ dẫn. Nhầm hai nhóm này dẫn đến hai thái cực: hoặc đi sai hướng vì tưởng chỉ dẫn là bắt buộc, hoặc vi phạm vì tưởng lệnh chỉ là gợi ý.
 
@@ -45,10 +45,10 @@ Camera không phân biệt ý định: nếu bạn đi vào đường cấm mô 
 
 ## Kết luận về biển chỉ dẫn và biển phụ
 
-Biển chỉ dẫn là biển vuông hoặc chữ nhật nền xanh lam đưa thông tin, còn biển phụ là bảng nhỏ nền trắng viền đen giải thích thêm cho biển chính, cả hai cùng quy định trong QCVN 41:2019/BGTVT. Đọc biển chính kèm biển phụ như một khối giúp bạn vào đúng đường và tránh hồ sơ phạt nguội. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Biển chỉ dẫn là biển vuông hoặc chữ nhật nền xanh lam đưa thông tin, còn biển phụ là bảng nhỏ nền trắng viền đen giải thích thêm cho biển chính, cả hai cùng quy định trong QCVN 41:2024/BGTVT hiện hành. Đọc biển chính kèm biển phụ như một khối giúp bạn vào đúng đường và tránh hồ sơ phạt nguội. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
 
 ## Nguồn tham khảo
 
-Văn bản chính thức: [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT.
+Văn bản chính thức hiện hành: QCVN 41:2024/BGTVT (ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025), thay [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

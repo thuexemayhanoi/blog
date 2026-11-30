@@ -78,6 +78,6 @@ Khi quen đường thoáng, bạn sẽ gặp ba tình huống ở Hà Nội mà 
 
 ## Trước khi nhận xe số thuê
 
-Nếu bạn thuê xe số ở Nguyễn Tú, tại 112 Nguyễn Văn Cừ, Long Biên, mở cửa từ 09:00 đến 21:00, hãy nhờ người giao xe chỉ cách sắp xếp các nấc số của chính chiếc xe bạn nhận rồi thử vài lần ngay trước cửa.
+Nếu bạn thuê xe số Honda Wave ở Nguyễn Tú (150.000 đồng/ngày, 700.000 đồng/tuần), tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00, hãy nhờ người giao xe chỉ cách sắp xếp các nấc số của chính chiếc xe bạn nhận rồi thử vài lần ngay trước cửa.
 
 Lần đầu đi, bạn không cần thuộc lòng mọi thứ. Chỉ cần nhớ ba điểm tựa: đèn N là mốc, tiếng máy là lời nhắc, kim tốc độ là phép đối chiếu. Sau vài chuyến, chân bạn sẽ tự biết số. Muốn đi tiếp, hãy ghé [chuyên mục xe số](/xe-may/xe-so/) để đọc thêm các bài hướng dẫn, hoặc xem [toàn bộ kinh nghiệm xe máy](/xe-may/) để chuẩn bị cho chuyến đi đầu tiên.

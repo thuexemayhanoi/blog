@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Mấy giờ phải bật đèn xe máy là câu hỏi nghe đơn giản, nhưng người thuê xe chạy buổi tối hay ra đường lúc tờ mờ sáng thường trả lời theo cảm giác: trời tối thì bật, phố sáng thì thôi. Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 ghi một khung giờ cụ thể, thêm các điều kiện thời tiết, và tách riêng bốn tình huống buộc phải hạ xuống đèn chiếu gần.
+Mấy giờ phải bật đèn xe máy? Người đi xe máy phải bật đèn chiếu sáng phía trước từ 18 giờ hôm trước đến 06 giờ hôm sau, theo khoản 1 Điều 20 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Ngoài khung giờ này, khi sương mù, khói, bụi, trời mưa làm hạn chế tầm nhìn thì ban ngày cũng phải bật.
+
+Câu hỏi nghe đơn giản, nhưng người thuê xe chạy buổi tối hay ra đường lúc tờ mờ sáng thường trả lời theo cảm giác: trời tối thì bật, phố sáng thì thôi. Cùng điều luật còn tách riêng bốn tình huống buộc phải hạ xuống đèn chiếu gần.
 
 ## Mấy giờ phải bật đèn xe máy theo Luật 36/2024
 

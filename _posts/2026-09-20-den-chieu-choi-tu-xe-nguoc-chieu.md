@@ -15,7 +15,7 @@ Giờ chạng vạng, khoảng năm rưỡi đến bảy giờ tối, là khung 
 
 ## Bật đèn sớm, kể cả khi còn sáng
 
-Bật đèn từ lúc trời chỉ mới nhá nhem, vì mục đích chính của đèn lúc này không phải để bạn thấy đường, mà để người khác thấy bạn. Các xe máy cùng chiều nhìn thấy một chấm sáng từ xa hơn hẳn một khối màu tối, và người chuẩn bị băng đường nhận ra xe đang tới sớm hơn vài giây quý giá. Đèn chiếu xa chỉ dùng ở đoạn vắng, và về đèn gần khi có xe ngược chiều để không làm chói mắt người đối diện. Kiểm tra cả đèn vị trí và đèn phanh trước giờ này, vì buổi chiều là lúc hai thứ đèn đó phát huy tác dụng rõ nhất trong ngày. Với xe thuê, đây là điểm nên thử ngay lúc nhận xe: bật tắt cả ba loại đèn và xem đèn phanh sáng rõ từ phía sau hay không.
+[Bật đèn từ lúc trời chỉ mới nhá nhem](/an-toan-phap-ly/2026/10/15/tu-may-gio-phai-bat-den-xe-may-va-khi-nao-phai-ha-xuong-den-chieu-gan-quy-dinh-c/), vì mục đích chính của đèn lúc này không phải để bạn thấy đường, mà để người khác thấy bạn. Các xe máy cùng chiều nhìn thấy một chấm sáng từ xa hơn hẳn một khối màu tối, và người chuẩn bị băng đường nhận ra xe đang tới sớm hơn vài giây quý giá. Đèn chiếu xa chỉ dùng ở đoạn vắng, và về đèn gần khi có xe ngược chiều để không làm chói mắt người đối diện. Kiểm tra cả đèn vị trí và đèn phanh trước giờ này, vì buổi chiều là lúc hai thứ đèn đó phát huy tác dụng rõ nhất trong ngày. Với xe thuê, đây là điểm nên thử ngay lúc nhận xe: bật tắt cả ba loại đèn và xem đèn phanh sáng rõ từ phía sau hay không.
 
 ## Tầm nhìn suy giảm theo cách khó nhận ra
 

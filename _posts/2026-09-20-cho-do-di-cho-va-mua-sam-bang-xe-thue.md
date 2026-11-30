@@ -17,13 +17,13 @@ campaign: hanoi-seo-480
 
 Người đi xe máy thường chia việc mua sắm thành hai loại: mua nhẹ và mua nặng. Mua nhẹ gồm rau, thịt, gia vị cho một hai bữa, khối lượng vài ký, xoay xở được với bất kỳ loại xe nào. Mua nặng gồm gạo túi lớn, nước đóng thùng, đồ dùng gia đình, và với loại này, xe máy nói chung không phải phương tiện hợp lý, dù là xe thuê hay xe nhà.
 
-Nếu bạn thuê xe theo tháng để nấu ăn hằng ngày, hãy lên khuôn mẫu mua sắm: mua nhẹ mỗi ngày hoặc hai ngày một lần chợ gần nhà, và dành việc mua nặng cho cuối tuần khi có thể đi cùng người thân, chia nhau chở hoặc đặt hàng được giao tận nhà. Khuôn mẫu này giữ khối lượng mỗi chuyến ở mức mà xe máy xử lý an toàn, và đồng thời giúp thực phẩm luôn tươi.
+Nếu bạn [thuê xe theo tháng](/thue-xe/thue-thang/) để nấu ăn hằng ngày, hãy lên khuôn mẫu mua sắm: mua nhẹ mỗi ngày hoặc hai ngày một lần chợ gần nhà, và dành việc mua nặng cho cuối tuần khi có thể đi cùng người thân, chia nhau chở hoặc đặt hàng được giao tận nhà. Khuôn mẫu này giữ khối lượng mỗi chuyến ở mức mà xe máy xử lý an toàn, và đồng thời giúp thực phẩm luôn tươi.
 
 Vị trí chợ cũng đáng tính. Chợ truyền thống thường có bãi gửi xe nhỏ, chật, lối ra vào hẹp; siêu thị có hầm gửi rộng nhưng đông giờ cao điểm. Với xe ga có cốp, việc vào siêu thị dễ hơn vì đồ được đóng gói gọn trong túi nilon, xếp thẳng vào cốp. Với xe số, ưu tiên chợ truyền thống nơi bạn mua ít mỗi lần và treo túi cân đối hai bên.
 
 ## Cách xếp túi đồ cân bằng trên xe
 
-Nguyên tắc nền tảng của việc chở đồ trên xe máy là cân bằng. Hai túi nặng bằng nhau treo hai bên ghi đông hoặc hai bên giá sau luôn an toàn hơn một túi nặng lệch một bên. Đồ lệch một bên khiến xe nghiêng khi chạy thẳng, và khi bạn phanh hoặc vào cua, trọng lượng lệch đó làm tăng thêm xu hướng nghiêng, dễ dẫn đến ngã ở tốc độ thấp, vốn là loại tai nạn phổ biến nhất khi chở hàng.
+Nguyên tắc nền tảng của [việc chở đồ trên xe máy](/ky-nang/cho-do-va-hanh-ly/) là cân bằng. Hai túi nặng bằng nhau treo hai bên ghi đông hoặc hai bên giá sau luôn an toàn hơn một túi nặng lệch một bên. Đồ lệch một bên khiến xe nghiêng khi chạy thẳng, và khi bạn phanh hoặc vào cua, trọng lượng lệch đó làm tăng thêm xu hướng nghiêng, dễ dẫn đến ngã ở tốc độ thấp, vốn là loại tai nạn phổ biến nhất khi chở hàng.
 
 Nếu số túi là số lẻ, hãy chia lại đồ để cân khối lượng, hoặc gộp túi nhẹ vào túi nặng cùng bên rồi buộc chặt. Các túi nilon mỏng trượt dễ dàng trên nhau; nút buộc bằng dây thun hoặc dây nhỏ quanh ghi đông giúp túi không đung đưa vào bánh trước khi qua ổ gà. Túi đung đưa không chỉ làm rơi đồ mà còn có thể vướng vào cần phanh hoặc khuỷu tay.
 
@@ -37,7 +37,7 @@ Người thuê xe theo tháng thường mang theo một túi vải nhỏ gấp g
 
 ## Những loại đồ không nên chở bằng xe máy
 
-Dù khéo mấy, một số món vẫn vượt quá khả năng an toàn của xe máy hai bánh. Kính tủ lạnh, tấm gỗ lớn, bình gas, cồng kềnh quá khổ: những thứ này che tầm nhìn, vướng người ngồi sau hoặc người cùng đường, và một cú gió ngang đủ làm mất lái. Đối với xe thuê, chở hàng cồng kềnh còn tiềm ẩn rủi ro cào xước xe khi siết dây hoặc khi đồ dịch chuyển, và đó là thiệt hại bạn phải chịu trách nhiệm.
+Dù khéo mấy, một số món vẫn vượt quá khả năng an toàn của xe máy hai bánh. Kính tủ lạnh, tấm gỗ lớn, bình gas, [cồng kềnh quá khổ](/an-toan-phap-ly/2026/09/30/quy-dinh-cho-hang-cong-kenh-tren-xe-may/): những thứ này che tầm nhìn, vướng người ngồi sau hoặc người cùng đường, và một cú gió ngang đủ làm mất lái. Đối với xe thuê, chở hàng cồng kềnh còn tiềm ẩn rủi ro cào xước xe khi siết dây hoặc khi đồ dịch chuyển, và đó là thiệt hại bạn phải chịu trách nhiệm.
 
 Thùng xốp to và các kiện hàng chuyển nhà cũng thuộc nhóm này. Nếu bạn đang chuyển đồ trong khu phố ngắn, cân nhắc xe ôm công nghệ chở đồ hoặc thuê xe ba gác, vốn sinh ra cho mục đích đó. Xe máy thuê phục vụ di chuyển người kèm đồ cá nhân vừa phải, không phải vận chuyển hàng hóa.
 

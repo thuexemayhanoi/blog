@@ -31,7 +31,7 @@ Tuần đầu cũng là lúc lưu những số điện thoại cần thiết: c�
 
 ## Quyết định tuần hai: tiếp tục thuê, thuê dài hạn, hay mua xe
 
-Đầu tuần thứ hai là thời điểm đẹp để ra quyết định về đi lại dài hạn, với dữ liệu của tuần đầu trong tay. Phương án một, tiếp tục thuê dài hạn theo tháng: phù hợp khi bạn chưa chắc thời gian ở Hà Nội, muốn thử loại xe khác, hoặc chưa đủ ngân sách mua. Phương án hai, mua xe cũ hoặc mới: phù hợp khi đã chắc chắn ở dài, đã biết chính xác loại xe mình cần từ tuần trải nghiệm, và chấp nhận trách nhiệm bảo dưỡng trọn đời xe.
+Đầu tuần thứ hai là thời điểm đẹp để ra quyết định về đi lại dài hạn, với dữ liệu của tuần đầu trong tay. Phương án một, [tiếp tục thuê dài hạn theo tháng](/thue-xe/thue-thang/): phù hợp khi bạn chưa chắc thời gian ở Hà Nội, muốn thử loại xe khác, hoặc chưa đủ ngân sách mua. Phương án hai, mua xe cũ hoặc mới: phù hợp khi đã chắc chắn ở dài, đã biết chính xác loại xe mình cần từ tuần trải nghiệm, và chấp nhận trách nhiệm bảo dưỡng trọn đời xe.
 
 Nhiều người mới đến đánh giá thấp phương án thuê dài hạn vì quen tư duy sở hữu. Nhưng thuê theo tháng ở Hà Nội là hình thức phổ biến của cả người đi làm lẫn người nước ngoài dài hạn, với ưu điểm thật: không lo xe hỏng lớn, đổi xe khi nhu cầu đổi, không lo tái bán lúc rời thành phố. Chi phí thuê tháng của các dòng phổ thông, mức tham khảo có trên bảng giá, cộng chi phí xăng, thường ở khoảng hợp lý so với tổng chi phí sở hữu một chiếc xe cũ gồm mua, sửa và khấu hao.
 
@@ -47,9 +47,9 @@ Một điều nữa đáng nói với người mới: khả năng bị lạc là
 
 ## Người nước ngoài mới đến: thêm hai lưu ý
 
-Với người nước ngoài mới chuyển đến Hà Nội, hai việc nên xử lý tuần đầu. Việc một: giấy phép lái xe. Việc điều khiển xe máy ở Việt Nam đòi hỏi giấy phép lái xe hợp lệ cho loại xe tương ứng, và quy định về việc đổi hoặc xin giấy phép cho người nước ngoài có những điều kiện cụ thể theo giấy tờ cư trú hiện có. Hãy tìm hiểu từ nguồn chính thống hoặc hỏi trực tiếp cơ quan chức năng trước khi quyết định tự lái, và đọc kỹ các bài về yêu cầu giấy phép trước khi thuê xe.
+Với người nước ngoài mới chuyển đến Hà Nội, hai việc nên xử lý tuần đầu. Việc một: giấy phép lái xe. Việc điều khiển xe máy ở Việt Nam đòi hỏi [giấy phép lái xe hợp lệ](/an-toan-phap-ly/giay-phep-lai-xe/) cho loại xe tương ứng, và quy định về việc đổi hoặc xin giấy phép cho người nước ngoài có những điều kiện cụ thể theo giấy tờ cư trú hiện có. Hãy tìm hiểu từ nguồn chính thống hoặc hỏi trực tiếp cơ quan chức năng trước khi quyết định tự lái, và đọc kỹ các bài về yêu cầu giấy phép trước khi thuê xe.
 
-Việc hai: chọn cửa hàng thuê có thể giao tiếp rõ ràng với bạn về điều khoản hợp đồng, tiền đặt cọc và quy trình khi có sự cố. Sự rõ ràng trong giao tiếp đáng giá hơn mọi lời quảng cáo, vì kỳ thuê dài hạn là một mối quan hệ nhiều tháng. Với người mới, việc có một cửa hàng quen cũng đồng nghĩa có một địa chỉ để hỏi về những chuyện đi lại lặt vặt quanh thành phố mới.
+Việc hai: [chọn cửa hàng thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/chon-cua-hang-gan-nha-hay-gan-noi-lam-viec/) có thể giao tiếp rõ ràng với bạn về điều khoản hợp đồng, tiền đặt cọc và quy trình khi có sự cố. Sự rõ ràng trong giao tiếp đáng giá hơn mọi lời quảng cáo, vì kỳ thuê dài hạn là một mối quan hệ nhiều tháng. Với người mới, việc có một cửa hàng quen cũng đồng nghĩa có một địa chỉ để hỏi về những chuyện đi lại lặt vặt quanh thành phố mới.
 
 ## Bắt đầu ngay hôm nay
 

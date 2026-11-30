@@ -17,7 +17,7 @@ campaign: hanoi-seo-480
 
 Nhiều người nghĩ biển là phải đi xa, nhưng với hai ngày cuối tuần, biển quá xa lại thành gánh nặng: mất gần một ngày chạy đường, tới nơi chỉ còn thời gian tắm một bận rồi vội vã trở về. Đồ Sơn nằm đúng trong khoảng vàng: chạy xe ba tiếng trở xuống mỗi chiều, tức là sáng bảy giờ rời Hà Nội, mười một giờ trước đó đã có chân trên cát. Quãng đường còn có nhịp thay đổi rõ: đoạn cao tốc giờ tan, đoạn đê ruộng đồng Thái Bình, rồi đoạn cuối xuống biển có rừng phi lao chắn gió, người lái không bị buồn chán vì một loại cảnh kéo dài.
 
-Điểm thứ hai là chi phí cấu trúc của chuyến. Biển gần cho phép tiết kiệm phần lớn ngân sách vào chỗ đáng giá nhất là ăn hải sản và nghỉ đêm gần biển, thay vì đốt tiền xăng và phí đường của các tuyến xa. Với người đi bằng xe thuê, hai ngày một đêm cũng là khung thời gian thuê gọn: nhận xe sáng thứ bảy, trả chiều chủ nhật, không phát sinh ngày thuê thừa.
+Điểm thứ hai là chi phí cấu trúc của chuyến. Biển gần cho phép tiết kiệm phần lớn ngân sách vào chỗ đáng giá nhất là ăn hải sản và nghỉ đêm gần biển, thay vì đốt tiền xăng và phí đường của các tuyến xa. Với người đi bằng xe thuê, hai ngày một đêm cũng là [khung thời gian thuê gọn](/thue-xe/thue-ngay/): nhận xe sáng thứ bảy, trả chiều chủ nhật, không phát sinh ngày thuê thừa.
 
 ## Chọn xe cho tuyến biển
 
@@ -47,12 +47,12 @@ Chỗ nghỉ nên chọn trong bán kính đi bộ tới bãi, để không ph�
 
 Chiều chủ nhật, rời khu biển trước ba giờ. Lỗi phổ biến nhất của chuyến hai ngày là kéo dài bữa trưa cuối, ra về bốn năm giờ, và dính đoạn quốc lộ chiều chủ nhật với dòng người trở thành phố, thêm trời tối và mắt mệt sau hai ngày nắng biển. Về sớm, dừng giải lao một lần ở khu đê, về tới Hà Nội trước khi trời tối hẳn, trả xe trong giờ cửa hàng vẫn mở tới hai mươi mốt giờ nhưng đừng để sát giờ.
 
-Lỗi thứ hai là chở cát về phố trong cốp. Rũ sạch cát khỏi túi và giày trước khi xếp đồ lên xe, cát kết với muối sẽ mài mòn dây curoa và các chi tiết nhỏ nếu để lâu ngày trên xe. Trả xe sạch cũng giữ cho lần thuê sau dễ dàng hơn với cửa hàng.
+Lỗi thứ hai là chở cát về phố trong cốp. Rũ sạch cát khỏi túi và giày trước khi xếp đồ lên xe, cát kết với muối sẽ mài mòn dây curoa và các chi tiết nhỏ nếu để lâu ngày trên xe. [Trả xe sạch](/thue-xe/2026/10/15/xe-thue-dinh-cat-va-hoi-muoi-sau-chuyen-bien-do-son-ha-long-lam-sach-the-nao-tru/) cũng giữ cho lần thuê sau dễ dàng hơn với cửa hàng.
 
 
 ## Vali cho hai ngày trên yên xe
 
-Hai ngày một đêm với xe máy nghĩa là toàn bộ hành trang phải gói trong một ba lô lớn và một cốp. Nguyên tắc chọn đồ: hai bộ đồ biển, một bộ đi tối, một áo khoác gió mỏng cho buổi sáng sớm đứng biển, và một túi riêng để đồ ướt không lây sang đồ khô. Đồ ướt chiều về cuộn trong túi nilon riêng, nếu kịp phơi nơi nghỉ qua đêm thì buổi sáng gói lại đã ráo bớt, đỡ mùi mặn trên đường trường.
+Hai ngày một đêm với xe máy nghĩa là toàn bộ hành trang phải gói trong [một ba lô lớn và một cốp](/xe-may/2026/10/14/cop-xe-ga-hay-xe-so-cho-balo-va-do-dac-khi-di-ca-ngay/). Nguyên tắc chọn đồ: hai bộ đồ biển, một bộ đi tối, một áo khoác gió mỏng cho buổi sáng sớm đứng biển, và một túi riêng để đồ ướt không lây sang đồ khô. Đồ ướt chiều về cuộn trong túi nilon riêng, nếu kịp phơi nơi nghỉ qua đêm thì buổi sáng gói lại đã ráo bớt, đỡ mùi mặn trên đường trường.
 
 Giày đi biển nên là đôi sandal quai hậu, giày vải trắng đẹp trên ảnh nhưng ướt muối thì coi như bỏ. Mũ rộng vành quan trọng hơn vẻ ngoài: nắng biển hai ngày chiếu thẳng vào cổ gáy người lái, say nắng biển dễ hơn say nắng phố vì ít khi được bóng che. Kem chống nắng bôi trước khi lên đường và sau mỗi lần tắm, da cháy nắng chiều về mới nhận ra thì đã muộn.
 

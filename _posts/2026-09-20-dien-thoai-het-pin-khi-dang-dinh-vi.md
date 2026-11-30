@@ -31,11 +31,11 @@ Khi không còn bản đồ, ước lượng trở thành công cụ chính. M�
 
 ## Hết pin nhưng vẫn cần liên lạc gấp
 
-Nếu tình huống của bạn không chỉ là lạc đường mà cần gọi người, có vài phương án. Nhiều cửa hàng tiện lợi và quán cà phê có ổ sạc hoặc cho mượn sạc nhanh, một ly nước đổi mười phút sạc là giao dịch hợp lý. Điện thoại công cộng giờ hiếm, nhưng bạn có thể nhờ người xung quanh gọi giúp nếu thực sự khẩn cấp, và hầu hết mọi người đều sẵn lòng giúp một cuộc gọi ngắn. Với người đang thuê xe, lưu ý quan trọng là số của nơi cho thuê nên được ghi ở dạng giấy trong ví hoặc nhớ được số, không chỉ nằm trong danh bạ điện thoại, vì điện thoại hết pin thì danh bạ cũng tắt theo.
+Nếu tình huống của bạn không chỉ là lạc đường mà cần gọi người, có vài phương án. Nhiều cửa hàng tiện lợi và quán cà phê có ổ sạc hoặc cho mượn sạc nhanh, một ly nước đổi mười phút sạc là giao dịch hợp lý. Điện thoại công cộng giờ hiếm, nhưng bạn có thể nhờ người xung quanh gọi giúp nếu thực sự khẩn cấp, và hầu hết mọi người đều sẵn lòng giúp một cuộc gọi ngắn. Với người đang thuê xe, lưu ý quan trọng là [số của nơi cho thuê](/thue-xe/2026/10/15/luu-gi-vao-dien-thoai-ngay-sau-khi-ky-thue-xe-may-bien-so-anh-hop-dong-so-cua-ha/) nên được ghi ở dạng giấy trong ví hoặc nhớ được số, không chỉ nằm trong danh bạ điện thoại, vì điện thoại hết pin thì danh bạ cũng tắt theo.
 
 ## Thói quen giữ pin cho người hay dùng bản đồ
 
-Người hay đi đường lạ nên có vài thói quen giữ pin. Tắt các ứng dụng nền không cần trước chuyến đi, hạ độ sáng màn hình vừa đủ nhìn ngoài trời, và tải bản đồ khu vực sẽ đi về offline trước khi xuất phát, vì tính năng dẫn đường offline thường tốn pin ít hơn nhiều so với tải bản đồ trực tiếp. Không mở định vị liên tục suốt chuyến khi lộ trình đơn giản: bật để xem bước rẽ chính rồi tắt màn hình, mở lại ở các điểm rẽ. Trước các chuyến dài, khởi hành với pin trên một nửa là quy tắc đơn giản mà nhiều người bỏ qua. Pin dự phòng nhỏ nếu có thì nhớ sạc nó, vì một cây sạc dự phòng hết pin cũng vô dụng như điện thoại hết pin.
+Người hay đi đường lạ nên có vài thói quen giữ pin. Tắt các ứng dụng nền không cần trước chuyến đi, hạ độ sáng màn hình vừa đủ nhìn ngoài trời, và [tải bản đồ khu vực sẽ đi về offline](/kinh%20nghi%E1%BB%87m/2026/09/19/ban-do-offline-vung-ven-song-yeu/) trước khi xuất phát, vì tính năng dẫn đường offline thường tốn pin ít hơn nhiều so với tải bản đồ trực tiếp. Không mở định vị liên tục suốt chuyến khi lộ trình đơn giản: bật để xem bước rẽ chính rồi tắt màn hình, mở lại ở các điểm rẽ. Trước các chuyến dài, khởi hành với pin trên một nửa là quy tắc đơn giản mà nhiều người bỏ qua. Pin dự phòng nhỏ nếu có thì nhớ sạc nó, vì một cây sạc dự phòng hết pin cũng vô dụng như điện thoại hết pin.
 
 ## Định hướng bằng mốc và bằng giác quan
 
@@ -47,7 +47,7 @@ Nếu trên xe có người ngồi sau, đặc biệt là trẻ em, việc màn 
 
 ## Ghi lại lộ trình quan trọng ra giấy
 
-Với người thường xuyên đi tuyến lạ vì công việc, thói quen cũ nhưng cực hiệu quả là ghi lộ trình chính ra một mảnh giấy nhỏ: tên các đường theo thứ tự, các rẽ quan trọng, và mốc đích. Mảnh giấy cầm được trong mưa, không cần pin, và nhìn một giây là đủ nhớ cả chuỗi. Nhiều tài xế giao hàng chuyên nghiệp vẫn giữ thói quen này dù xe có đầy đủ thiết bị. Giấy ghi lộ trình còn có thể đưa cho người khác xem khi hỏi đường, giúp họ hiểu ngay bạn muốn tới đâu mà không phải nghe bạn đọc một địa chỉ dài.
+Với người thường xuyên đi tuyến lạ vì công việc, thói quen cũ nhưng cực hiệu quả là [ghi lộ trình chính ra một mảnh giấy nhỏ](/thue-xe/2026/10/20/khong-quen-ban-do-dien-thoai-van-thue-xe-may-mot-ngay-ghi-lo-trinh-ra-giay-nho-m/): tên các đường theo thứ tự, các rẽ quan trọng, và mốc đích. Mảnh giấy cầm được trong mưa, không cần pin, và nhìn một giây là đủ nhớ cả chuỗi. Nhiều tài xế giao hàng chuyên nghiệp vẫn giữ thói quen này dù xe có đầy đủ thiết bị. Giấy ghi lộ trình còn có thể đưa cho người khác xem khi hỏi đường, giúp họ hiểu ngay bạn muốn tới đâu mà không phải nghe bạn đọc một địa chỉ dài.
 
 ## Kết lại
 

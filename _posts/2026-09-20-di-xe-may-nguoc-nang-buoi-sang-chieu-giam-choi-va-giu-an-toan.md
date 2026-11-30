@@ -19,7 +19,7 @@ Khi ánh nắng chiếu thẳng vào mắt, đồng tử co lại, mọi thứ n
 
 ## Chọn kính mũ phù hợp: không phải kính nào cũng tốt
 
-Đối với nắng chói ngược, kính mũ tối màu giảm được cường độ sáng nhưng không loại bỏ được vệt chói ngang tầm mắt; kính lọc polarization hiệu quả hơn nhưng giá thành cao và chất lượng hàng bán trôi nổi rất không đều. Với người thuê xe đi trong mùa nắng gắt, phương án thực tế nhất là mũ có kính visor tối hoặc dùng kính râm chất lượng tốt dưới mũ có kính trong, với điều kiện kính râm ôm mặt, không rơi khi cúi đầu. Tránh dùng kính quá tối vào buổi chiều muộn: kính tối giúp buổi trưa nhưng làm bạn gần như mù vào lúc hoàng hôn, khi ánh sáng môi trường đã yếu.
+Đối với nắng chói ngược, kính mũ tối màu giảm được cường độ sáng nhưng không loại bỏ được vệt chói ngang tầm mắt; kính lọc polarization hiệu quả hơn nhưng giá thành cao và chất lượng hàng bán trôi nổi rất không đều. Với người thuê xe đi trong mùa nắng gắt, phương án thực tế nhất là mũ có kính visor tối hoặc dùng [kính râm chất lượng tốt](/ky-nang/2026/10/15/deo-kinh-ram-khi-di-xe-may-chon-trong-the-nao-va-khi-nao-phai-thao-ra-truoc-ham/) dưới mũ có kính trong, với điều kiện kính râm ôm mặt, không rơi khi cúi đầu. Tránh dùng kính quá tối vào buổi chiều muộn: kính tối giúp buổi trưa nhưng làm bạn gần như mù vào lúc hoàng hôn, khi ánh sáng môi trường đã yếu.
 
 Một thói quen đáng hình thành là mang theo hai lựa chọn: kính tối cho đoạn chói và tháo ra khi trời chạng vạng. Câu chuyện thay kính chỉ nên diễn ra khi xe đã dừng hẳn, không phải khi đang giảm tốc trong dòng xe về.
 
@@ -29,7 +29,7 @@ Nếu lịch của bạn linh hoạt, cách đơn giản nhất là né giờ ch
 
 ## Giữ khoảng cách và tốc độ khi bị chói
 
-Khi buộc phải đi trong điều kiện chói, mọi khoảng cách an toàn nên nhân lên. Đèn xe trước nhòe trong vùng sáng khiến bạn khó phán đoán nó đang phanh dần hay đang chạy đều, nên khoảng cách với xe trước cần rộng hơn ngày thường. Tại các giao lộ hướng thẳng vào mặt trời, đèn tín hiệu có thể chìm trong quầng sáng; trong trường hợp đó, hãy quan sát đèn của các hướng phụ và dòng xe đang dừng để suy ra pha đèn, và luôn chủ động giảm tốc khi vào ngã tư, kể cả khi bạn nghĩ đèn đang xanh. Quy tắc vàng trong tầm nhìn bị giảm: giảm tốc trước, phán đoán sau.
+Khi buộc phải đi trong điều kiện chói, mọi khoảng cách an toàn nên nhân lên. Đèn xe trước nhòe trong vùng sáng khiến bạn khó phán đoán nó đang phanh dần hay đang chạy đều, nên khoảng cách với xe trước cần rộng hơn ngày thường. Tại các giao lộ hướng thẳng vào mặt trời, [đèn tín hiệu có thể chìm trong quầng sáng](/ky-nang/2026/10/16/den-tin-hieu-bi-nang-chieu-thang-vao-kho-nhin-mau-doc-den-o-nga-tu-khi-mat-troi/); trong trường hợp đó, hãy quan sát đèn của các hướng phụ và dòng xe đang dừng để suy ra pha đèn, và luôn chủ động giảm tốc khi vào ngã tư, kể cả khi bạn nghĩ đèn đang xanh. Quy tắc vàng trong tầm nhìn bị giảm: giảm tốc trước, phán đoán sau.
 
 ## Nắng chiếu vào gương và lên mặt kính mũ
 
@@ -47,7 +47,7 @@ Một chi tiết thực tế nữa: nắng gắt làm cốp xe và yên xe nóng
 
 ## Hoàng hôn: khoảng giờ khó lường nhất trong ngày
 
-Nếu nắng chiều chói là khó chịu thì hoàng hôn, khoảng thời gian ánh sáng mờ dần mà đèn đường chưa sáng rõ, mới là khoảng giờ lường khó nhất. Mọi thứ đều chìm trong một màu xám nhạt, đèn hậu xe trước mờ nhạt, người đi bộ mặc tối gần như tàng hình. Vào khoảng này, hãy bật đèn xe sớm hơn mức bạn nghĩ cần, mặc màu sáng nếu có thể, và giảm một chút tốc độ ở các đoạn dân cư. Người đi xe nhiều năm coi hoàng hôn là giờ cần cảnh giác cao độ, chứ không phải giờ về nhà thảnh thơi, và cách nhìn đó đã cứu họ khỏi nhiều tình huống bất ngờ.
+Nếu nắng chiều chói là khó chịu thì hoàng hôn, khoảng thời gian ánh sáng mờ dần mà đèn đường chưa sáng rõ, mới là khoảng giờ lường khó nhất. Mọi thứ đều chìm trong một màu xám nhạt, đèn hậu xe trước mờ nhạt, người đi bộ mặc tối gần như tàng hình. Vào khoảng này, hãy bật đèn xe sớm hơn mức bạn nghĩ cần, mặc màu sáng nếu có thể, và giảm một chút tốc độ ở các đoạn dân cư. Người đi xe nhiều năm coi [hoàng hôn là giờ cần cảnh giác cao độ](/kinh%20nghi%E1%BB%87m/2026/09/19/gio-chang-vang-tam-nhin-kho-khi-di-xe-may/), chứ không phải giờ về nhà thảnh thơi, và cách nhìn đó đã cứu họ khỏi nhiều tình huống bất ngờ.
 
 ## Cái nheo mắt cũng là kỹ năng
 

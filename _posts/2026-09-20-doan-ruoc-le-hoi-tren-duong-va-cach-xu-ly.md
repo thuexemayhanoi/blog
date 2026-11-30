@@ -19,7 +19,7 @@ Các dấu hiệu báo trước một đoàn rước thường đến trước c
 
 ## Đi song song với đoàn rước an toàn
 
-Nếu đoàn rước chiếm một phần đường và vẫn còn lối cho xe, hãy đi qua với tốc độ rất chậm, thấp hơn cả tốc độ người đi bộ một chút, và giữ khoảng cách rộng với mép đoàn. Tuyệt đối không bấm còi giục, vì tiếng còi trong không gian lễ hội vừa mất lịch sự với cộng đồng đang hành lễ, vừa không có tác dụng: đoàn rước không thể nhường như một làn xe thông thường. Né hẳn các em nhỏ chạy qua lại quanh đoàn, thứ thường xuất hiện bất ngờ từ góc nhìn bị che bởi cờ và lọng. Nếu chỉ cần đi thêm vài trăm mét là có đường vòng, cân nhắc vòng luôn, phần đông thời gian vòng vẫn nhanh hơn phần chờ.
+Nếu đoàn rước chiếm một phần đường và vẫn còn lối cho xe, hãy đi qua với tốc độ rất chậm, thấp hơn cả tốc độ người đi bộ một chút, và giữ khoảng cách rộng với mép đoàn. Tuyệt đối [không bấm còi giục](/ky-nang/2026/10/15/doan-khach-hay-hoc-sinh-di-bo-xep-hang-bang-qua-duong-dung-cho-het-doan-khong-ch/), vì tiếng còi trong không gian lễ hội vừa mất lịch sự với cộng đồng đang hành lễ, vừa không có tác dụng: đoàn rước không thể nhường như một làn xe thông thường. Né hẳn các em nhỏ chạy qua lại quanh đoàn, thứ thường xuất hiện bất ngờ từ góc nhìn bị che bởi cờ và lọng. Nếu chỉ cần đi thêm vài trăm mét là có đường vòng, cân nhắc vòng luôn, phần đông thời gian vòng vẫn nhanh hơn phần chờ.
 
 ## Chờ đợi ở đâu và thế nào
 
@@ -39,7 +39,7 @@ Một số lễ hội rước vào buổi tối với đèn, nến và các già
 
 ## Với xe thuê: một vài lưu ý thêm
 
-Đi trong khu vực lễ hội với xe thuê đặt ra một rủi ro riêng: các khu đông người là nơi các cú quẹt nhẹ và vết xước nhỏ dễ xảy ra nhất, từ người chen qua, cờ phướn vắt ngang, hoặc xe khác lách trong khoảng chật. Nếu phải dừng chờ lâu, hãy dựng xe sát vào trong nhất có thể, khóa cổ, và đứng gần xe. Cẩn thận với các vũng sáp, dầu trầm hoặc hoa rơi trên đường quanh khu lễ, các thứ này trơn không kém dầu máy. Khi rời khu lễ, kiểm tra nhanh xe một vòng như sau các lần dừng đông đúc: gương, ốp, khóa và cốp.
+Đi trong khu vực lễ hội với xe thuê đặt ra một rủi ro riêng: các khu đông người là nơi [các cú quẹt nhẹ và vết xước nhỏ](/thue-xe/su-co/) dễ xảy ra nhất, từ người chen qua, cờ phướn vắt ngang, hoặc xe khác lách trong khoảng chật. Nếu phải dừng chờ lâu, hãy dựng xe sát vào trong nhất có thể, khóa cổ, và đứng gần xe. Cẩn thận với các vũng sáp, dầu trầm hoặc hoa rơi trên đường quanh khu lễ, các thứ này trơn không kém dầu máy. Khi rời khu lễ, kiểm tra nhanh xe một vòng như sau các lần dừng đông đúc: gương, ốp, khóa và cốp.
 
 ## Tôn trọng không gian lễ của cộng đồng
 
@@ -51,7 +51,7 @@ Nếu bạn sống ở Hà Nội đủ lâu, sẽ nhận ra các mùa lễ có n
 
 ## Báo cho người cùng hành trình
 
-Nếu bạn đi cùng người sau hoặc theo nhóm, các tình huống đoàn rước càng cần trao đổi nhanh và rõ: báo trước ý định dừng chờ hay vòng đường, thống nhất điểm gặp lại nếu lỡ tách dòng, và nhắc người ngồi sau nhìn chung với mình để cùng phát hiện các em nhỏ hay người bước lệch khỏi đoàn. Với nhóm nhiều xe, xe đầu thấy đoàn rước nên báo ngược lại cho cả nhóm qua điện thoại hoặc tín hiệu đã thống nhất, vì chính các xe phía sau, bị che tầm nhìn, là những người dễ lao vào tình huống nhất. Một nhóm có kỷ luật trao đổi sẽ qua các khu vực lễ hội an toàn hơn hẳn một nhóm mỗi xe một ý, và kỷ luật ấy chỉ cần vài câu chốt trước khi xuất phát.
+Nếu bạn đi cùng người sau hoặc theo nhóm, các tình huống đoàn rước càng cần trao đổi nhanh và rõ: báo trước ý định dừng chờ hay vòng đường, thống nhất điểm gặp lại nếu lỡ tách dòng, và nhắc người ngồi sau nhìn chung với mình để cùng phát hiện các em nhỏ hay người bước lệch khỏi đoàn. Với [nhóm nhiều xe](/du%20l%E1%BB%8Bch/2026/09/19/di-nhom-nhieu-xe-may-giu-lien-lac/), xe đầu thấy đoàn rước nên báo ngược lại cho cả nhóm qua điện thoại hoặc tín hiệu đã thống nhất, vì chính các xe phía sau, bị che tầm nhìn, là những người dễ lao vào tình huống nhất. Một nhóm có kỷ luật trao đổi sẽ qua các khu vực lễ hội an toàn hơn hẳn một nhóm mỗi xe một ý, và kỷ luật ấy chỉ cần vài câu chốt trước khi xuất phát.
 
 ## Kết lại
 

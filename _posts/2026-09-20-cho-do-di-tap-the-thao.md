@@ -31,7 +31,7 @@ Mùa mưa, đồ tập ướt giữa đường là mất cả buổi tập: sân
 
 ## Đi tập về khuya
 
-Buổi tập tối thường kết thúc chín mười giờ, và chặng về mệt mỏi với balo sau lưng là lúc cần cẩn thận nhất. Đèn xe phải sáng rõ, và áo có dải phản quang đáng mua hơn tưởng tượng. Chạy chậm hơn bình thường một nấc vì phản xạ sau khi vận động mạnh thường chậm đi, và cơ đùi mệt làm các pha chống chân tại đèn đỏ kém vững. Chọn tuyến đường lớn có đèn dù dài hơn thay vì ngõ tắt, và nếu balo nặng, tháo ra buộc sau yên với đồ trong cốp để giảm mỏi vai và giữ người thoải mái trên xe. Người quen đi tập về khuya đều biết: phần đông các pha suýt va về đêm không do đường vắng, mà do người lái đang mệt và nghĩ đến chuyện khác.
+Buổi tập tối thường kết thúc chín mười giờ, và chặng về mệt mỏi với balo sau lưng là lúc cần cẩn thận nhất. Đèn xe phải sáng rõ, và áo có dải phản quang đáng mua hơn tưởng tượng. Chạy chậm hơn bình thường một nấc vì phản xạ sau khi vận động mạnh thường chậm đi, và cơ đùi mệt làm các pha chống chân tại đèn đỏ kém vững. [Chọn tuyến đường lớn có đèn](/kinh%20nghi%E1%BB%87m/2026/09/19/di-xe-may-ban-dem-muon-o-ha-noi/) dù dài hơn thay vì ngõ tắt, và nếu balo nặng, tháo ra buộc sau yên với đồ trong cốp để giảm mỏi vai và giữ người thoải mái trên xe. Người quen đi tập về khuya đều biết: phần đông các pha suýt va về đêm không do đường vắng, mà do người lái đang mệt và nghĩ đến chuyện khác.
 
 ## Đồ để lại trên xe trong lúc tập
 

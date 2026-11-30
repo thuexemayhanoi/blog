@@ -21,13 +21,13 @@ Trong tuần đầu tiên đi lại, hãy để ý bốn đặc điểm của m�
 
 Xe tay ga có bánh nhỏ, giảm xóc thiết kế cho mặt đường phố tương đối phẳng, nên các ổ gà sâu ảnh hưởng đến xe ga nặng hơn nhiều so với xe số có bánh to. Qua ổ gà với xe ga, cách xử lý là giảm tốc trước, nhấn nhẹ nhàng giữ cân bằng, không đứng yên trên yên cứng nhác mà hơi nhấc người dậy cho giảm xóc làm việc. Điều quan trọng là nhìn xa để thấy ổ gà từ khoảng cách đủ giảm tốc; nhìn sát đầu xe là thói quen khiến mọi ổ gà đều trở thành bất ngờ.
 
-Với các vệt lún dài theo vết bánh xe tải, thường gặp ở đoạn đường xe tải nặng đi lại nhiều, cách đi an toàn là chọn vị trí bánh xe của bạn nằm giữa hai vệt lún hoặc bám mép ngoài vệt, tránh để một bánh trong vệt một bánh ngoài vệt trong thời gian dài, vì sự chênh cao làm xe nghiêng liên tục và mỏi tay lái.
+Với các [vệt lún dài theo vết bánh xe tải](/ky-nang/2026/10/15/mat-duong-han-lun-vet-banh-xe-tai-tren-quoc-lo-ra-ha-noi-xe-may-di-trong-ranh-ha/), thường gặp ở đoạn đường xe tải nặng đi lại nhiều, cách đi an toàn là chọn vị trí bánh xe của bạn nằm giữa hai vệt lún hoặc bám mép ngoài vệt, tránh để một bánh trong vệt một bánh ngoài vệt trong thời gian dài, vì sự chênh cao làm xe nghiêng liên tục và mỏi tay lái.
 
 ## Đường mới trải và đường đá dăm: hai tính cách khác nhau
 
 Đường mới trải nhựa êm và nhanh, nhưng có hai điểm cần lưu ý. Đường nhựa mới trong những ngày đầu có thể còn mềm, dính theo các mảnh vụn, và đặc biệt trơn hơn hẳn khi trời mưa đầu mùa, vì lớp dầu nhựa chưa bị mưa rửa bớt. Các vạch kẻ đường sơn mới cũng là điểm trơn trượt kinh điển khi ướt, nhất là khi vào cua; hãy tránh đi đè trực tiếp lên vạch sơn mới trong mưa.
 
-Ngược lại, đường đá dăm hoặc đường bê tông mòn nhẵn có độ bám tốt khi khô nhưng lởm chởm. Đá dăm văng lên là rủi ro cho người đi phía sau, và mặt đường này làm mòn lốp nhanh. Nếu tuyến của bạn bắt buộc qua đoạn đá dăm dài, giảm áp suất cảm nhận bằng cách đi chậm và giữ khoảng cách xa với xe trước, tránh ăn theo đá văng.
+Ngược lại, [đường đá dăm](/ky-nang/2026-09-29/duong-da-dam-va-duong-vung-nui/) hoặc đường bê tông mòn nhẵn có độ bám tốt khi khô nhưng lởm chởm. Đá dăm văng lên là rủi ro cho người đi phía sau, và mặt đường này làm mòn lốp nhanh. Nếu tuyến của bạn bắt buộc qua đoạn đá dăm dài, giảm áp suất cảm nhận bằng cách đi chậm và giữ khoảng cách xa với xe trước, tránh ăn theo đá văng.
 
 ## Chọn tuyến theo thời tiết và thời điểm
 

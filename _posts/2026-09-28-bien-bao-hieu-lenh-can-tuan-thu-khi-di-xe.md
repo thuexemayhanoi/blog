@@ -13,11 +13,11 @@ child_id: C-BIEN-BAO
 article_id: BLG-00642
 ---
 
-Nếu biển cấm nói với bạn điều không được làm, thì biển báo hiệu lệnh nói ngược lại: điều bắt buộc phải làm. Đây là nhóm biển dễ bị coi nhẹ nhất, vì nhiều người đi xe máy quen đọc biển cấm mà lơ là biển tròn màu xanh. Biển báo hiệu lệnh cần tuân thủ khi đi xe gồm những biển nào, hiệu lực ra sao và vi phạm bị xử thế nào? Bài này giải thích theo QCVN 41:2019/BGTVT kèm ví dụ thực tế trên đường Hà Nội.
+Nếu biển cấm nói với bạn điều không được làm, thì biển báo hiệu lệnh nói ngược lại: điều bắt buộc phải làm. Đây là nhóm biển dễ bị coi nhẹ nhất, vì nhiều người đi xe máy quen đọc biển cấm mà lơ là biển tròn màu xanh. Biển báo hiệu lệnh cần tuân thủ khi đi xe gồm những biển nào, hiệu lực ra sao và vi phạm bị xử thế nào? Phần dưới giải thích theo QCVN 41:2024/BGTVT, quy chuẩn báo hiệu đường bộ hiện hành, kèm ví dụ thực tế trên đường Hà Nội.
 
 ## Nhận diện nhóm biển báo hiệu lệnh
 
-Theo QCVN 41:2019/BGTVT, biển hiệu lệnh là nhóm biển tròn, nền xanh lam, hình vẽ màu trắng, dùng để ra lệnh phải thực hiện. Nói cách khác, đây là nhóm biển chỉ thị mang tính bắt buộc, không phải lời khuyên. Ba dấu hiệu để nhận nhanh: hình tròn, nền xanh, mũi tên hoặc biểu tượng trắng ở giữa. Nếu thấy một biển tròn nền xanh lam ven đường, nó luôn là lệnh chứ không phải chỉ dẫn tùy nghi.
+Theo QCVN 41:2024/BGTVT, biển hiệu lệnh là nhóm biển tròn, nền xanh lam, hình vẽ màu trắng, dùng để ra lệnh phải thực hiện. Nói cách khác, đây là nhóm biển chỉ thị mang tính bắt buộc, không phải lời khuyên. Ba dấu hiệu để nhận nhanh: hình tròn, nền xanh, mũi tên hoặc biểu tượng trắng ở giữa. Nếu thấy một biển tròn nền xanh lam ven đường, nó luôn là lệnh chứ không phải chỉ dẫn tùy nghi.
 
 Vì màu sắc ngược hoàn toàn với biển cấm, mẹo phân biệt rất đơn giản: viền đỏ là cấm, nền xanh là lệnh. Trên thực tế, người hay nhầm nhất là nhóm biển lệnh rẽ, vì đặt gần biển cấm rẽ tại các ngã tư phức tạp, và nhìn lướt qua dễ tưởng cả hai cùng cấm hoặc cùng cho phép.
 
@@ -47,10 +47,10 @@ Người mới lái hoặc người lạ đường nên luyện thói quen quét
 
 ## Kết luận về biển hiệu lệnh
 
-Biển hiệu lệnh là biển tròn nền xanh lam theo QCVN 41:2019/BGTVT, ra lệnh bắt buộc về hướng đi, tốc độ tối thiểu, hạn chế trọng tải và quyền nhường đường. Hiệu lực bắt đầu tại vị trí biển và vi phạm có thể bị ghi qua camera thành phạt nguội. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Biển hiệu lệnh là biển tròn nền xanh lam theo QCVN 41:2024/BGTVT hiện hành, ra lệnh bắt buộc về hướng đi, tốc độ tối thiểu, hạn chế trọng tải và quyền nhường đường. Hiệu lực bắt đầu tại vị trí biển và vi phạm có thể bị ghi qua camera thành phạt nguội. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
 
 ## Nguồn tham khảo
 
-Văn bản chính thức: [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT.
+Văn bản chính thức hiện hành: QCVN 41:2024/BGTVT về báo hiệu đường bộ (ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025), thay [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) ban hành kèm Thông tư 54/2019/TT-BGTVT.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

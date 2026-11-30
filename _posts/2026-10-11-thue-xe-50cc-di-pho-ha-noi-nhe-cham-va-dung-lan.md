@@ -18,7 +18,7 @@ Giữa dòng xe cộ dày đặc của phố phường Hà Nội, một chiếc 
 
 ## Thuê xe 50cc Hà Nội hợp với chuyến nào
 
-Xe 50cc hợp nhất với quãng ngắn dưới mười cây số mỗi chặng, lộ trình trong phố, đoạn đông nhưng tốc độ thấp. Lên xe nhẹ, dắt xe nhẹ, né khe được, đỗ dễ tìm chỗ: đây là ưu điểm thật của dòng xe, không phải lời quảng cáo. Với khách ở trọ, đi làm ca hoặc đi chợ hằng ngày trong bán kính vài cây số, chiếc xe này đỡ mệt hơn hẳn so với một xe cỡ lớn cùng chặng.
+Xe 50cc hợp nhất với quãng ngắn dưới mười cây số mỗi chặng, lộ trình trong phố, đoạn đông nhưng tốc độ thấp. Lên xe nhẹ, dắt xe nhẹ, né khe được, đỗ dễ tìm chỗ: đây là ưu điểm thật của dòng xe, không phải lời quảng cáo. Với khách ở trọ, đi làm ca hoặc đi chợ hằng ngày trong bán kính vài cây số, chiếc xe này đỡ mệt hơn hẳn so với một xe cỡ lớn cùng chặng. Tại Nguyễn Tú, xe tay ga 50cc giá 200.000 đồng/ngày, tiền cọc 4.000.000 đồng.
 
 Ngược lại, nếu kế hoạch của bạn là chạy ra tỉnh lân cận, đi đường trường hoặc chở thêm người cùng đồ cồng kềnh, xe 50cc không phải lựa chọn nên có. Sức tải và tốc độ tối đa của nó không thiết kế cho các tác vụ đó, và cố dùng sai mục đích chỉ khiến xe hao mòn nhanh trong kỳ thuê.
 
@@ -36,9 +36,9 @@ Về làn đường, xe 50cc tuân theo làn của xe hai bánh, không phải l
 
 ## Quy định cần biết khi đi xe 50cc
 
-Theo quy định hiện hành, xe gắn máy dưới 50 phân khối không bắt buộc có giấy phép lái xe, nhưng người điều khiển vẫn phải đủ mười sáu tuổi, đội mũ bảo hiểm đạt chuẩn và tuân thủ tốc độ tối đa cho phép trong đô thị. Nghĩa là xe nhẹ không đồng nghĩa nhẹ nghĩa vụ: đèn đỏ, chiều đường, làn đường và nồng độ cồn ràng buộc như mọi xe hai bánh khác.
+Theo quy định hiện hành, xe gắn máy dùng động cơ nhiệt có dung tích không lớn hơn 50 cm³, tức gồm cả xe đúng 50 cm³, và vận tốc thiết kế không lớn hơn 50 km/h (điểm g khoản 1 Điều 34 Luật Trật tự, an toàn giao thông đường bộ); Điều 59 của luật này cho phép người đủ 16 tuổi trở lên điều khiển xe gắn máy khi đáp ứng các điều kiện luật định. Người điều khiển vẫn phải đội mũ bảo hiểm đạt chuẩn và tuân thủ tốc độ tối đa cho phép trong đô thị. Nghĩa là xe nhẹ không đồng nghĩa nhẹ nghĩa vụ: đèn đỏ, chiều đường, làn đường và nồng độ cồn ràng buộc như mọi xe hai bánh khác.
 
-Điểm hay bị khách thuê bỏ qua nhất là mũ đạt chuẩn và chiều đường một chiều. Với xe nhỏ dễ tắt tách, thói quen đi ngược chiều vài chục mét để tới điểm gần hơn khá phổ biến, nhưng đây cũng là lỗi dễ gây va chạm chính diện trong phố hẹp. Trong kỳ thuê, bạn chịu trách nhiệm với vi phạm phát sinh từ mình, nên giữ đúng quy định ngay từ đầu chặng.
+Điểm hay bị khách thuê bỏ qua nhất là mũ đạt chuẩn và chiều đường một chiều. Với xe nhỏ dễ tắt tách, thói quen đi ngược chiều vài chục mét để tới điểm gần hơn khá phổ biến, nhưng đây cũng là lỗi dễ gây va chạm chính diện trong phố hẹp. Trong kỳ thuê, bạn chịu trách nhiệm với vi phạm phát sinh từ mình, nên giữ đúng quy định ngay từ đầu chặng. Quyền điều khiển xe và điều kiện đứng tên hợp đồng thuê là hai chuyện khác nhau: tại Nguyễn Tú, người thuê cần đủ 18 tuổi trở lên.
 
 ## Thuê xe 50cc đi trong nội thành: nhận xe kiểm tra gì
 

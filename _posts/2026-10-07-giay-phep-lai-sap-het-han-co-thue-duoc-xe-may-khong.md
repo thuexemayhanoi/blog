@@ -14,7 +14,7 @@ article_id: BLG-01561
 writer: W1
 ---
 
-Câu hỏi giấy phép lái sắp hết hạn thuê xe máy có bị từ chối không xuất hiện thường xuyên ở các đầu mối cho thuê ở Hà Nội, nhất là vào giai đoạn nhiều người đang chờ đổi bằng theo chu kỳ. Trả lời ngắn gọn: bằng còn hiệu lực tại thời điểm nhận xe là bạn đủ điều kiện thuê, và chữ sắp hết hạn không tự động khiến hợp đồng thuê vô hiệu. Nhưng phần sắp hết hạn tiềm ẩn vài rủi ro thực tế mà bài này phân tích rõ để bạn chủ động xử lý.
+Câu hỏi giấy phép lái sắp hết hạn thuê xe máy có bị từ chối không xuất hiện thường xuyên ở các đầu mối cho thuê ở Hà Nội. Trả lời ngắn gọn: bằng còn hiệu lực tại thời điểm nhận xe là bạn đủ điều kiện thuê, và chữ sắp hết hạn không tự động khiến hợp đồng thuê vô hiệu. Cũng cần biết giấy phép lái xe các hạng A1, A, B1 không thời hạn (điểm a khoản 5 Điều 57 Luật số 36/2024/QH15), nên câu hỏi này chỉ đặt ra với giấy phép có ghi ngày hết hạn; giấy phép cấp trước 01/01/2025 tiếp tục được sử dụng theo thời hạn ghi trên giấy phép. Nhưng phần sắp hết hạn tiềm ẩn vài rủi ro thực tế mà bài này phân tích rõ để bạn chủ động xử lý.
 
 Cơ sở pháp lý tổng hợp tại trang thông tin của cơ quan quản lý ([moda.gov.vn](https://moda.gov.vn)), chuyên đề giấy phép lái nằm ở [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/), nhóm chuyên đề an toàn pháp lý ở [an toàn pháp lý](/an-toan-phap-ly/), và bộ giấy tờ khi đi thuê ở bài [giấy tờ](/an-toan-phap-ly/giay-to/).
 
@@ -36,9 +36,9 @@ Rủi ro thứ ba nằm ở phần bảo hiểm và sự cố. Khi có va chạm
 
 ## Thủ tục đổi giấy phép nên làm lúc nào
 
-Đổi giấy phép lái xe khi sắp hết hạn là thủ tục định kỳ, hồ sơ gồm đơn đề nghị theo mẫu, giấy tờ tùy thân, ảnh, và bằng cũ còn hiệu lực. Nộp sớm trước thời hạn giúp bạn nhận bằng mới mà không có khoảng trống hiệu lực, và theo thông tin công bố, người đủ điều kiện còn được giảm trừ phần trắc nghiệm nếu nộp đúng quy trình định kỳ. Đối chiếu mẫu đơn và thời hạn xử lý cụ thể trên trang chính thức của cơ quan quản lý, vì quy định thủ tục có thể thay đổi theo từng đợt điều chỉnh.
+Đổi giấy phép lái xe khi sắp hết hạn là việc của người có giấy phép ghi ngày hết hạn, hồ sơ thường gồm đơn đề nghị theo mẫu, giấy tờ tùy thân, ảnh, và bằng cũ còn hiệu lực. Nộp sớm trước thời hạn giúp bạn nhận bằng mới mà không có khoảng trống hiệu lực. Đối chiếu mẫu đơn và thời hạn xử lý cụ thể trên trang chính thức của cơ quan quản lý, vì quy định thủ tục có thể thay đổi theo từng đợt điều chỉnh.
 
-Với người đang thuê xe dài ngày, timing đổi bằng nên đặt trước thời điểm thuê mới, hoặc gắn vào khoảng nghỉ giữa hai hợp đồng. Bạn đổi bằng vào ngày không cần đi xa, nhận bằng mới, rồi bắt đầu hợp đồng thuê tiếp theo với giấy tờ còn hiệu lực đủ dài cho cả chu kỳ.
+Với người đang thuê xe dài ngày, lịch đổi bằng nên đặt trước thời điểm thuê mới, hoặc gắn vào khoảng nghỉ giữa hai hợp đồng. Bạn đổi bằng vào ngày không cần đi xa, nhận bằng mới, rồi bắt đầu hợp đồng thuê tiếp theo với giấy tờ còn hiệu lực đủ dài cho cả chu kỳ.
 
 Nếu bắt buộc phải thuê ngay trong lúc bằng sắp hết hạn, chọn hợp đồng ngắn không vượt ngày hết hạn ghi trên bằng. Thuê từng đợt ngắn tới khi bằng mới về tay vẫn tiện hơn là chốt một hợp đồng dài mà bạn biết trước sẽ vượt hạn.
 

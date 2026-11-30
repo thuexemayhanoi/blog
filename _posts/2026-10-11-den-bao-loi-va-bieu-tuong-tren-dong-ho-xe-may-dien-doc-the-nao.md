@@ -14,7 +14,9 @@ article_id: BLG-02249
 writer: W1
 ---
 
-Đèn báo lỗi đồng hồ xe máy điện sáng lên giữa dòng xe giờ tan tầm, trong khi tay ga vẫn ăn, là lúc nhiều người thuê xe thấy lo. Việc đầu tiên không phải là nhớ tên biểu tượng, mà là tự hỏi: đây chỉ là xe báo cho bạn biết, hay là xe đang xin dừng lại? Bài này giúp bạn đọc nhanh các biểu tượng hay gặp, nhận ra cái nào chỉ là thông báo và cái nào cần dừng xe rồi gọi chủ xe.
+Đèn báo lỗi đồng hồ xe máy điện thường đọc theo màu kèm cảm giác lái: xanh hoặc trắng là thông báo, vàng hoặc cam là điều cần kiểm tra khi dừng được, còn đèn đỏ hay bất kỳ đèn nào đi kèm mất lực, giật cục, mùi khét là tín hiệu phải dừng xe và gọi chủ xe.
+
+Một đèn lạ sáng lên giữa dòng xe giờ tan tầm, trong khi tay ga vẫn ăn, là lúc nhiều người thuê xe thấy lo. Việc đầu tiên không phải là nhớ tên biểu tượng, mà là tự hỏi: đây chỉ là xe báo cho bạn biết, hay là xe đang xin dừng lại?
 
 ## Đèn báo lỗi đồng hồ xe máy điện: đọc theo ba tầng
 

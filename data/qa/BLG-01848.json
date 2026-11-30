@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1045,
+  "word_count": 1117,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-10-cho-man-hinh-tv-tren-xe-may-sao-cho-khong-vo.md",
-  "content_sha256": "d9001777c4727141f157ea1d04be7a1daa99920c073fe745ade6fdee12859307",
+  "content_sha256": "334dcd88819be6221190596d0f85e5bab31fff27849683eeaa76b5d002bd3863",
   "matrix_row_sha256": "f598b618acaea749ef48b17641f74756197344405b6e4e9c714e7eb155dd937e",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-10T12:53:08+00:00"
+  "published_at": "2026-10-10T12:53:08+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O3",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o3a",
+    "revised_at": "2026-11-30T08:37:37+00:00",
+    "previous_evidence_sha256": "c7f3f71910a30d7fd11a3180408450eb7aadd3a63ef87b7c3ddd0ee16dd1b014",
+    "previous_content_sha256": "d9001777c4727141f157ea1d04be7a1daa99920c073fe745ade6fdee12859307",
+    "previous_matrix_row_sha256": "f598b618acaea749ef48b17641f74756197344405b6e4e9c714e7eb155dd937e",
+    "new_content_sha256": "334dcd88819be6221190596d0f85e5bab31fff27849683eeaa76b5d002bd3863",
+    "edit_count": 3,
+    "edits_sha256": "08a808083d793703223382e736fbcb8c002bb04985b50494479d77a4984f94b6",
+    "chars_changed": 608,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "9151015dd463020a9f9adf736c1f7bde1c953529",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

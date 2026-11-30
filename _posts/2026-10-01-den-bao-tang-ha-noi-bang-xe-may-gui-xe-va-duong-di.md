@@ -13,7 +13,9 @@ child_id: C-BAO-TANG
 article_id: BLG-01042
 ---
 
-Bảo tàng Hà Nội với dáng kim tự tháp ngược cạnh Trung tâm Hội nghị Quốc gia là điểm đến đáng một buổi của người yêu thủ đô, và nếu đi bằng xe máy thì hai câu hỏi cần trả lời trước khi khởi hành là gửi xe bảo tàng Hà Nội ở đâu và đường đi theo hướng nào cho thuận. Bảo tàng nằm ngay mặt phố Phạm Hùng, phường Mễ Trì, khu Nam Từ Liêm, cách phố cổ chừng bảy cây số, nên cung đường ngắn mà dễ, nhưng khu vực quanh Trung tâm Hội nghị Quốc gia có nhiều nút giao lớn nên chọn hướng đi đúng sẽ đỡ mất thời gian. Bài này đi lần lượt: cung đường theo từng điểm xuất phát, cách gửi xe tại khuôn viên bảo tàng, và những lưu ý để buổi tham quan không bị phá nhịp bởi chuyện xe cộ.
+Muốn gửi xe bảo tàng Hà Nội khi đi xe máy, bạn chạy thẳng vào bãi xe trong khuôn viên bảo tàng, cạnh lối vào chính: bãi có người trông trong giờ mở cửa, phát vé khi gửi và thu phí theo bảng giá niêm yết tại bãi.
+
+Bảo tàng Hà Nội với dáng kim tự tháp ngược cạnh Trung tâm Hội nghị Quốc gia là điểm đến đáng một buổi của người yêu thủ đô, và ngoài chuyện gửi xe, câu hỏi còn lại trước khi khởi hành là đường đi theo hướng nào cho thuận. Bảo tàng nằm ngay mặt phố Phạm Hùng, phường Mễ Trì, khu Nam Từ Liêm, cách phố cổ chừng bảy cây số, nên cung đường ngắn mà dễ, nhưng khu vực quanh Trung tâm Hội nghị Quốc gia có nhiều nút giao lớn nên chọn hướng đi đúng sẽ đỡ mất thời gian. Bài này đi lần lượt: cung đường theo từng điểm xuất phát, cách gửi xe tại khuôn viên bảo tàng, và những lưu ý để buổi tham quan không bị phá nhịp bởi chuyện xe cộ.
 
 ## Đường đến bảo tàng Hà Nội theo từng hướng xuất phát
 
@@ -29,7 +31,7 @@ Một lưu ý chung cho mọi cung: trước khi khởi hành nên tra bản đ�
 
 Bảo tàng có bãi gửi xe ngay trong khuôn viên, cạnh lối vào chính của tòa nhà, nên khách đi xe máy đa số không phải lòng vòng tìm chỗ đỗ như khi đi các bảo tàng trong phố cổ. Bãi xe có người trông coi trong giờ mở cửa; khi gửi xe bạn nhận vé và nên giữ cẩn thận tới lúc lấy xe lại, vì vé là căn cứ để nhận xe khi ra về. Phí gửi xe niêm yết tại bãi theo bảng giá của bảo tàng, ở mức rất nhỏ so với một buổi tham quan.
 
-Vì tòa nhà nằm trên đất cao thoáng, quảng trường quanh bảo tàng rộng, nên mùa nắng chỗ đỗ có thể bị nắng chiếu thẳng vào yên xe: nếu đi buổi trưa, mang theo tấm che yên hoặc chọn chỗ có bóng râm trong bãi. Mùa mưa thì nên đi sớm, vì đoạn quảng trường từ bãi xe tới cổng trượt khi ướt, giày bám tốt hơn hẳn dép lêo trong ngày mưa.
+Vì tòa nhà nằm trên đất cao thoáng, quảng trường quanh bảo tàng rộng, nên mùa nắng chỗ đỗ có thể bị nắng chiếu thẳng vào yên xe: nếu đi buổi trưa, mang theo tấm che yên hoặc chọn chỗ có bóng râm trong bãi. Mùa mưa thì nên đi sớm, vì đoạn quảng trường từ bãi xe tới cổng trượt khi ướt, giày bám tốt hơn hẳn dép lê trong ngày mưa.
 
 Ba thói quen nhỏ giúp buổi đi bằng xe máy thuê thêm yên tâm: khóa cổ xe mỗi lần hạ xe, mang theo đồ giá trị thay vì để trong cốp, và chụp lại vị trí đỗ xe trong bãi để đỡ tìm khi ra về. Cách giữ xe và chống mất cướp khi di chuyển nhiều chặng được gom trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/), trong đó có cả các lưu ý cho xe thuê.
 
@@ -41,6 +43,6 @@ Nếu bạn đang xếp một chuỗi các buổi bảo tàng quanh Hà Nội, b
 
 ## Vài lưu ý trước khi lên đường
 
-Kiểm tra kỹ xe trước khi đi xa khỏi khu Long Biên: lốp, thắng, đèn và gương, vì các cung Trường Chinh, Lê Văn Lương có xe tải và xe container nhiều hơn hẳn trong phố nhỏ. Người chưa quen đường một chiều quanh khu Cầu Giấy nên tránh khung bảy rưỡi tới tám rưỡi sáng và năm giờ chiều, lúc dòng xe giờ cao điểm dồn cục bộ ở các nút giao lớn. Nếu thuê xe máy tại Hà Nội cho buổi đi này, việc chuẩn bị xe và giấy tờ trước khi nhận xe nằm trong trang [cho thuê xe máy](/thue-xe/).
+Kiểm tra kỹ xe trước khi đi xa khỏi khu Long Biên: lốp, thắng, đèn và gương, vì các cung Trường Chinh, Lê Văn Lương có xe tải và xe container nhiều hơn hẳn trong phố nhỏ. Người chưa quen đường một chiều quanh khu Cầu Giấy nên tránh khung bảy rưỡi tới tám rưỡi sáng và năm giờ chiều, lúc dòng xe giờ cao điểm dồn cục bộ ở các nút giao lớn. Nếu thuê xe máy tại Hà Nội cho buổi đi này, Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên mở cửa 09:00–21:00 nên hãy tính giờ nhận xe cho khớp buổi tham quan; việc chuẩn bị xe và giấy tờ trước khi nhận xe nằm trong trang [cho thuê xe máy](/thue-xe/).
 
-Cuối cùng, nhớ rằng bảo tàng nghỉ thứ Hai hằng tuần, nên nhóm đi ngày đầu tuần nên chọn từ thứ Ba trở đi. Tra trước giờ đóng cửa ngạch của ngày mình đi, mang theo nước vì khuôn viên rộng và các phòng trưng bày trải nhiều tầng, rồi khởi hành sớm để có trọn vẹn nửa ngày tại bảo tàng. Chuyện chọn cung đường và giữ xe an toàn được gom trong mục [du lịch](/du-lich/), nơi bạn có thể tích dần kinh nghiệm cho các buổi đi sau quanh Hà Nội.
+Cuối cùng, nhớ rằng bảo tàng nghỉ thứ Hai hằng tuần, nên nhóm đi ngày đầu tuần nên chọn từ thứ Ba trở đi. Tra trước giờ đóng cửa của ngày mình đi, mang theo nước vì khuôn viên rộng và các phòng trưng bày trải nhiều tầng, rồi khởi hành sớm để có trọn vẹn nửa ngày tại bảo tàng. Chuyện chọn cung đường và giữ xe an toàn được gom trong mục [du lịch](/du-lich/), nơi bạn có thể tích dần kinh nghiệm cho các buổi đi sau quanh Hà Nội.

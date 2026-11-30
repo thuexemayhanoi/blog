@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Sirius khó nổ buổi sáng là chuyện khách thuê đi làm sớm gặp nhiều nhất khi Hà Nội vào mùa đông: xe để ngoài sân chung cư hay trong ngõ cả đêm, sáu giờ sáng bấm đề thì máy chỉ kêu ì ì vài vòng rồi tắt, hoặc không chịu bắt lửa. Phần lớn trường hợp xe không hỏng, chỉ là máy lạnh, dầu đặc và bình điện yếu đi sau một đêm gió bấc. Bài này đi theo đúng thứ tự bạn sẽ làm trên một chiếc Sirius thuê: kiểm tra nhanh, bấm đề cho đúng cách, chuyển sang cần khởi động khi cần, và nhận ra lúc nào nên dừng tay để báo cửa hàng.
+Sirius khó nổ buổi sáng lạnh thì dùng đề điện trước: bấm ngắn vài giây, nghỉ mười, mười lăm giây rồi mới bấm lại. Nếu Sirius đề không nổ sau ba, bốn lần và máy quay chậm dần, về số N rồi đạp cần khởi động. Đề im bặt hoặc đạp năm, sáu lần vẫn không nổ thì dừng tay, gọi cửa hàng.
+
+Đây là chuyện khách thuê đi làm sớm gặp nhiều nhất khi Hà Nội vào mùa đông: xe để ngoài sân chung cư hay trong ngõ cả đêm, sáu giờ sáng bấm đề thì máy chỉ kêu ì ì vài vòng rồi tắt, hoặc không chịu bắt lửa. Phần lớn trường hợp xe không hỏng, chỉ là máy lạnh, dầu đặc và bình điện yếu đi sau một đêm gió bấc.
 
 ## Vì sao Sirius khó nổ buổi sáng sau một đêm lạnh
 
@@ -74,11 +76,11 @@ Tự xử lý là hợp lý khi máy có quay, có tiếng nổ lụp bụp, ch�
 - Đèn báo lỗi động cơ sáng mãi hoặc nhấp nháy liên tục trên bản phun xăng.
 - Cần đạp bị kẹt, rơ lỏng hoặc đạp hẫng không có lực cản.
 
-Khi gọi, hãy nói rõ: xe đang ở đâu, đã để ngoài trời bao lâu, đã đề và đạp bao nhiêu lần, đèn và còi còn sáng không, để cửa hàng đoán nhanh là do bình, do xăng hay bộ phận khác. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00; số liên hệ chính thức là 0942467674.
+Khi gọi, hãy nói rõ: xe đang ở đâu, đã để ngoài trời bao lâu, đã đề và đạp bao nhiêu lần, đèn và còi còn sáng không, để cửa hàng đoán nhanh là do bình, do xăng hay bộ phận khác. Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00; số liên hệ chính thức là 0942467674.
 
 ## Khách đi sớm trước giờ mở cửa: chuẩn bị từ tối hôm trước
 
-Người phải ra đường lúc sáu giờ sáng cần hiểu một điều: lúc đó cửa hàng chưa mở, nên kế hoạch dự phòng phải có sẵn từ tối hôm trước. Vài việc nên làm:
+Người phải ra đường lúc sáu giờ sáng cần hiểu một điều: lúc đó cửa hàng chưa mở và không giao xe ngoài giờ 09:00–21:00, nên kế hoạch dự phòng phải có sẵn từ tối hôm trước. Vài việc nên làm:
 
 - Đổ xăng buổi tối, đừng để sáng mai mới tìm cây xăng.
 - Gửi xe ở chỗ có mái, như hầm gửi xe chung cư hay nhà xe trong ngõ, thay vì để giữa sân trống gió.

@@ -45,7 +45,7 @@ Với thiết bị đắt tiền như máy ảnh, máy đo, laptop công ty, ngu
 
 ## Trao đổi với cửa hàng khi thuê dài hạn cho công việc
 
-Nếu bạn thuê xe theo tháng phục vụ công việc, hãy mô tả rõ đặc thù công việc ngay khi thuê. Cửa hàng biết bạn chở đồ nghề hàng chục ký mỗi ngày sẽ tư vấn dòng xe có giảm xóc tốt và động cơ bền, thay vì dòng xe nhẹ tối ưu cho đi phố. Việc trao đổi trước cũng giúp hai bên hiểu nhau về mức hao mòn bình thường, tránh bất ngờ lúc trả xe.
+Nếu bạn [thuê xe theo tháng](/thue-xe/thue-thang/) phục vụ công việc, hãy mô tả rõ đặc thù công việc ngay khi thuê. Cửa hàng biết bạn chở đồ nghề hàng chục ký mỗi ngày sẽ tư vấn dòng xe có giảm xóc tốt và động cơ bền, thay vì dòng xe nhẹ tối ưu cho đi phố. Việc trao đổi trước cũng giúp hai bên hiểu nhau về mức hao mòn bình thường, tránh bất ngờ lúc trả xe.
 
 Cũng nên hỏi về chính sách hỗ trợ giữa kỳ: việc kiểm tra và siết ốc định kỳ, châm áp suất lốp hay vệ sinh xích có thể được cửa hàng hỗ trợ trong kỳ thuê dài. Việc phối hợp đều đặn như vậy giữ chiếc xe ổn định suốt nhiều tháng, và với đồ nghề của bạn, một chiếc xe chắc chắn đồng nghĩa ít rung lắc, ít hư hỏng thiết bị.
 

@@ -14,13 +14,15 @@ article_id: BLG-01687
 writer: W1
 ---
 
-GPLX hết hạn khi thuê xe máy là tình huống nhiều người chỉ nhận ra khi gần đến ngày trả xe hoặc khi bị cảnh sát giao thông kiểm tra giấy tờ. Trả lời ngắn gọn: bạn không nên tiếp tục điều khiển xe khi bằng lái đã quá thời hạn, hãy báo ngay cho chủ xe, đặt lịch đổi giấy phép lái xe sớm nhất có thể và tạm thời di chuyển bằng phương tiện khác trong vài ngày chờ bằng mới. Kỳ thuê thường vẫn có thể tiếp tục nếu bạn trao đổi trước để hai bên thỏa thuận về những ngày bạn không dùng xe. Các nội dung về giấy tờ liên quan đến lối đi đường bộ được tập hợp ở mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/).
+GPLX hết hạn khi thuê xe máy là tình huống người dùng bằng có ghi thời hạn thường chỉ nhận ra khi gần đến ngày trả xe hoặc khi bị cảnh sát giao thông kiểm tra giấy tờ. Trả lời ngắn gọn: bạn không nên tiếp tục điều khiển xe khi bằng lái đã quá thời hạn, hãy báo ngay cho chủ xe, đặt lịch đổi giấy phép lái xe sớm nhất có thể và tạm thời di chuyển bằng phương tiện khác trong vài ngày chờ bằng mới. Kỳ thuê thường vẫn có thể tiếp tục nếu bạn trao đổi trước để hai bên thỏa thuận về những ngày bạn không dùng xe.
+
+Trước hết, hãy xem bằng của bạn có in ngày hết hạn hay không: giấy phép lái xe các hạng A1, A, B1 không thời hạn (Điều 57 khoản 5 điểm a Luật số 36/2024/QH15), còn giấy phép cấp trước 01/01/2025 tiếp tục được sử dụng theo thời hạn ghi trên giấy phép. Các nội dung về giấy tờ liên quan đến lối đi đường bộ được tập hợp ở mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/).
 
 ## GPLX hết hạn khi thuê xe ràng buộc bạn như thế nào
 
-Giấy phép lái xe quá thời hạn được xem như không còn giá trị lưu hành, nghĩa là dù bạn từng có bằng hợp lệ, việc cầm lái sau ngày hết hạn vẫn bị coi là điều khiển phương tiện khi chưa đủ giấy tờ theo quy định hiện hành. Mức xử phạt và hình thức xử lý do cơ quan chức năng quyết định theo từng thời kỳ và có thể thay đổi theo văn bản mới, vì vậy bạn không nên dựa vào con số rải rác trên mạng, hãy tra cứu thông tin chuẩn tại trang của [Cục Cảnh sát giao thông](https://www.csgt.vn/) hoặc cổng thông tin của Bộ Giao thông Vận tải trước khi kết luận.
+Giấy phép lái xe quá thời hạn được xem như không còn giá trị lưu hành, nghĩa là dù bạn từng có bằng hợp lệ, việc cầm lái sau ngày hết hạn vẫn bị coi là điều khiển phương tiện khi chưa đủ giấy tờ theo quy định hiện hành. Mức xử phạt và hình thức xử lý do cơ quan chức năng quyết định theo từng thời kỳ và có thể thay đổi theo văn bản mới, vì vậy bạn không nên dựa vào con số rải rác trên mạng, hãy tra cứu thông tin chuẩn tại trang của [Cục Cảnh sát giao thông](https://www.csgt.vn/) trước khi kết luận.
 
-Điều cần nhớ là trách nhiệm nằm ở người cầm lái, không nằm ở chủ xe cho thuê. Chủ xe có thể nhắc bạn về ngày hết hạn nếu họ biết, nhưng họ không thể chịu thay phần giấy tờ của người ngồi trên yên. Vì thế, ngay khi nhận xe thuê trong thời gian dài, bạn nên xem trước ngày hết hạn in trên bằng lái của mình và tính ngược lại để đặt lịch đổi kịp.
+Điều cần nhớ là trách nhiệm nằm ở người cầm lái, không nằm ở chủ xe cho thuê. Chủ xe có thể nhắc bạn về ngày hết hạn nếu họ biết, nhưng họ không thể chịu thay phần giấy tờ của người ngồi trên yên. Vì thế, ngay khi nhận xe thuê trong thời gian dài, bạn nên xem bằng lái của mình có in ngày hết hạn hay không và, nếu có, tính ngược lại để đặt lịch đổi kịp.
 
 Nhiều người chủ quan rằng chỉ đi lại ngắn trong phố thì không sao. Thực tế mỗi chuyến ra đường đều có khả năng gặp điểm kiểm tra, và một lần bị giữ lại giữa giờ đi làm thì thiệt đầu tiên là lịch trình của chính bạn. Đổi sớm luôn nhẹ hơn giải trình muộn, nhất là khi kỳ thuê còn dài phía trước.
 
@@ -44,7 +46,7 @@ Trong suốt quá trình này, bạn nên giữ lại mọi biên lai, tờ trì
 
 ## Chốt lại
 
-Đổi giấy phép lái xe hết hạn trong lúc thuê xe máy không quá phức tạp nếu bạn hành động sớm: dừng lái, báo chủ xe, nộp hồ sơ đổi bằng và chờ nhận bằng mới rồi mới nhận lại xe. Cách này giữ cho bạn vừa hợp lệ, vừa giữ được quan hệ tốt với chủ xe.
+Đổi giấy phép lái xe hết hạn trong lúc thuê xe máy chỉ đặt ra với bằng có ghi thời hạn, và cần làm sớm: dừng lái, báo chủ xe, nộp hồ sơ đổi bằng và chờ nhận bằng mới rồi mới nhận lại xe. Cách này giữ cho bạn vừa hợp lệ, vừa giữ được quan hệ tốt với chủ xe.
 
 Ba câu đáng nhớ:
 

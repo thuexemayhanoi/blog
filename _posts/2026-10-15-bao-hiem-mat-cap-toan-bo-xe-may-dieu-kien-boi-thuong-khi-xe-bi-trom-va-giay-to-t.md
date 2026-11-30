@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn dựng xe trước cổng chợ Long Biên, vào mua đồ chừng mười lăm phút, quay ra thì chỗ đỗ đã trống. Sau cú sốc đầu tiên, câu hỏi tiếp theo thường là bảo hiểm mất cắp xe máy có đền không, và cần giấy tờ gì. Câu trả lời phụ thuộc vào việc xe có mua quyền lợi mất cắp trong bảo hiểm vật chất tự nguyện hay không, và bạn trình báo, giữ giấy tờ ra sao ngay từ giờ đầu.
+Bảo hiểm mất cắp xe máy là quyền lợi của bảo hiểm vật chất xe tự nguyện, không phải của bảo hiểm bắt buộc trách nhiệm dân sự. Muốn được xem xét bồi thường khi xe bị trộm toàn bộ, giấy chứng nhận phải ghi quyền lợi này, và hồ sơ thường cần giấy xác nhận trình báo công an.
+
+Bạn dựng xe trước cổng chợ Long Biên, vào mua đồ chừng mười lăm phút, quay ra thì chỗ đỗ đã trống. Sau cú sốc đầu tiên, câu hỏi tiếp theo thường là bảo hiểm mất cắp xe máy có đền không, và cần giấy tờ gì. Ngoài quyền lợi đã mua, cách bạn trình báo và giữ giấy tờ ngay từ giờ đầu cũng ảnh hưởng trực tiếp tới hồ sơ.
 
 ## Bảo hiểm mất cắp xe máy nằm ở lớp bảo hiểm nào
 
@@ -94,7 +96,7 @@ Trách nhiệm của bãi giữ xe khi xe mất là chuyện riêng, phụ thu�
 
 ## Nếu xe bị mất là xe thuê
 
-Xe thuê đứng tên cửa hàng, nên bảo hiểm gắn với xe do chủ xe quyết định, người thuê không tự làm hồ sơ. Khi xe thuê của Nguyễn Tú bị mất, hãy trình báo công an ngay và gọi cửa hàng qua số 0942467674 (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00). Giữ giấy xác nhận trình báo, vé gửi xe và chìa khóa. Trách nhiệm của người thuê và việc bồi hoàn, nếu có, cần xác nhận trực tiếp với cửa hàng. Các bước chi tiết có ở bài [xe thuê bị mất cắp: việc cần làm ngay](/thue-xe/2026/10/11/xe-thue-bi-mat-cap-viec-can-lam-ngay-va-cach-bao-cho-cua-hang/).
+Xe thuê đứng tên cửa hàng, nên bảo hiểm gắn với xe do chủ xe quyết định, người thuê không tự làm hồ sơ. Nguyễn Tú không kèm bảo hiểm cho người thuê xe. Khi xe thuê của Nguyễn Tú bị mất, hãy trình báo công an ngay và gọi cửa hàng qua số 0942467674 (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00). Giữ giấy xác nhận trình báo, vé gửi xe và chìa khóa. Trách nhiệm của người thuê và việc bồi hoàn, nếu có, cần xác nhận trực tiếp với cửa hàng. Các bước chi tiết có ở bài [xe thuê bị mất cắp: việc cần làm ngay](/thue-xe/2026/10/11/xe-thue-bi-mat-cap-viec-can-lam-ngay-va-cach-bao-cho-cua-hang/).
 
 ## Nguồn tham khảo và lưu ý
 

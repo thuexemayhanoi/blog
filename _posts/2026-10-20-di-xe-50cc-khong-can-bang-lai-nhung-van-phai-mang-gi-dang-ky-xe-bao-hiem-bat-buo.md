@@ -25,7 +25,7 @@ Khoản 1 Điều 56 yêu cầu người lái xe đủ tuổi, sức khỏe và 
 
 Khoản 4 chỉ đòi người lái xe gắn máy "đủ điều kiện về độ tuổi, sức khỏe theo quy định tại điểm a khoản 1 và khoản 2 Điều 59", trong đó điểm a khoản 1 Điều 59 ghi người đủ 16 tuổi trở lên được điều khiển xe gắn máy. Phần miễn ở đây là bằng lái, không phải mọi loại giấy.
 
-Cũng khoản 1 Điều 56 liệt kê giấy tờ người lái phải mang theo:
+Vậy giấy tờ xe 50cc gồm những gì khi ra đường? Cũng khoản 1 Điều 56 liệt kê giấy tờ người lái phải mang theo:
 
 - **Điểm a:** chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm giấy xác nhận của tổ chức tín dụng nếu xe đang thế chấp.
 - **Điểm b:** giấy phép lái xe phù hợp, không đặt ra với người lái xe gắn máy.
@@ -38,7 +38,7 @@ Cũng khoản 1 Điều 56 liệt kê giấy tờ người lái phải mang theo
 
 ## Xe 50cc có cần đăng ký xe không
 
-Có. Xe gắn máy nằm trong nhóm xe cơ giới ở khoản 1 Điều 34, và việc đăng ký xe cơ giới được quy định tại Điều 39 của luật.
+Có, xe máy 50cc phải đăng ký. Xe gắn máy nằm trong nhóm xe cơ giới ở khoản 1 Điều 34, và việc đăng ký xe cơ giới được quy định tại Điều 39 của luật.
 
 Với giấy tờ xe 50cc thuê, điều người lái cần nhớ:
 
@@ -60,7 +60,7 @@ Theo tóm tắt từ trang phổ biến pháp luật của cơ quan nhà nước
 
 Danh mục giấy tờ ở khoản 1 Điều 56 không có thẻ căn cước. Dù vậy, khi bị dừng kiểm tra hay lập biên bản, cần xác định đúng người lái là ai, và căn cước làm việc đó. Luật Căn cước số 26/2023/QH15, hiệu lực từ 01/7/2024, quy định thẻ căn cước có giá trị chứng minh về căn cước của công dân.
 
-Nếu hay quên ví, tài khoản định danh điện tử mức 2 trên VNeID cho phép xuất trình căn cước điện tử. Đừng đưa ảnh chụp thẻ thay cho thẻ, vì ảnh chụp không phải căn cước điện tử. Tiệm có yêu cầu căn cước khi thuê hay giữ giấy tờ tùy thân hay không thì hỏi cửa hàng khi đặt xe.
+Nếu hay quên ví, tài khoản định danh điện tử mức 2 trên VNeID cho phép xuất trình căn cước điện tử. Đừng đưa ảnh chụp thẻ thay cho thẻ, vì ảnh chụp không phải căn cước điện tử. Tiệm có yêu cầu căn cước khi thuê hay không thì hỏi cửa hàng khi đặt xe; riêng Nguyễn Tú không giữ giấy tờ tùy thân gốc, chỉ xem và chụp lại để đối chiếu khi nhận xe.
 
 ## Xuất trình bản giấy hoặc trên VNeID khi được kiểm tra
 
@@ -92,7 +92,7 @@ Giấy tờ đủ rồi vẫn còn chiếc mũ: quãng ngắn cũng phải độ
 
 ## Hỏi cửa hàng trước khi thuê
 
-Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, có xe 50cc trong danh mục. Giá xe 50cc, giấy tờ tiệm yêu cầu, loại giấy tiệm đưa kèm xe và tiền cọc đều được xác nhận trực tiếp. Gọi 0942 467 674 hoặc xem trang [liên hệ](/lien-he/) trước khi đến.
+Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, có xe 50cc trong danh mục. Xe tay ga 50cc giá 200.000 đồng/ngày, tiền cọc 4.000.000 đồng, người thuê cần đủ 18 tuổi trở lên; giấy tờ tiệm yêu cầu và loại giấy tiệm đưa kèm xe đều được xác nhận trực tiếp. Gọi 0942 467 674 hoặc xem trang [liên hệ](/lien-he/) trước khi đến.
 
 ## Nguồn đối chiếu
 

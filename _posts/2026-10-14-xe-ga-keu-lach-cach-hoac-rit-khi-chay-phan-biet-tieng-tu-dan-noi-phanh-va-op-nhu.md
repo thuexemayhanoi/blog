@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Đang chạy trên đường Nguyễn Văn Cừ hay qua mặt cầu Long Biên mà nghe xe ga kêu lạch cạch dưới chân, hoặc một tiếng rít lạ mỗi lần bóp phanh, người đang thuê xe thường rơi vào một trong hai phản ứng: lo quá mà dừng giữa đường, hoặc kệ luôn cho đến khi trả xe. Cả hai đều chưa đúng. Xe tay ga có nhiều bộ phận nhựa, một bộ truyền động nằm kín phía sau và hai hệ phanh, mỗi nơi phát ra kiểu tiếng khác nhau. Bài này giúp bạn khoanh vùng tiếng kêu theo thời điểm nó xuất hiện, biết tiếng nào chỉ là ốp lỏng, tiếng nào cần báo tiệm kiểm tra ngay.
+Xe ga kêu lạch cạch hay rít khi chạy thì khoanh vùng nguồn tiếng theo lúc nó xuất hiện: tiếng lạch cạch theo độ xóc phần lớn là ốp nhựa lỏng hoặc đồ để trong cốp, tiếng đổi theo tay ga thường đến từ khu vực dàn nồi, còn rít hay ken két chỉ khi bóp phanh là tiếng phanh. Ốp lỏng vẫn đi tiếp được; phanh kêu kèm phanh yếu thì dừng xe ngay.
+
+Đang chạy trên đường Nguyễn Văn Cừ hay qua mặt cầu Long Biên mà nghe xe ga kêu lạch cạch dưới chân, hoặc một tiếng rít lạ mỗi lần bóp phanh, người đang thuê xe thường rơi vào một trong hai phản ứng: lo quá mà dừng giữa đường, hoặc kệ luôn cho đến khi trả xe. Cả hai đều chưa đúng. Xe tay ga có nhiều bộ phận nhựa, một bộ truyền động nằm kín phía sau và hai hệ phanh, mỗi nơi phát ra kiểu tiếng khác nhau.
 
 ## Xe ga kêu lạch cạch: ba câu hỏi để khoanh vùng
 
@@ -85,7 +87,7 @@ Thợ khoanh vùng nhanh hơn rất nhiều khi bạn mô tả đúng. Trước 
 
 Nếu được, quay một đoạn video ngắn có tiếng khi đang dừng an toàn bên lề, hoặc nhờ người đi cùng quay khi xe chạy chậm. Không tự cầm điện thoại quay khi đang lái.
 
-Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00. Nếu xe phát ra tiếng thuộc nhóm phải dừng ngay mà bạn ở xa, hãy liên hệ tiệm trong giờ mở cửa để cùng xác nhận cách xử lý; thời gian và chi phí hỗ trợ tận nơi cần hỏi rõ trước.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, số điện thoại 0942 467 674. Nếu xe phát ra tiếng thuộc nhóm phải dừng ngay mà bạn ở xa, hãy liên hệ tiệm trong giờ mở cửa để cùng xác nhận cách xử lý; thời gian và chi phí hỗ trợ tận nơi cần hỏi rõ trước.
 
 ## Tóm lại
 

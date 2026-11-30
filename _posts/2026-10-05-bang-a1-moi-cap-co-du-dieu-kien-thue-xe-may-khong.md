@@ -14,7 +14,7 @@ article_id: BLG-01427
 writer: W1
 ---
 
-Vừa thi đậu bằng A1, tay lái còn mới, và câu hỏi đặt ra là bằng A1 mới cấp thuê xe máy có bị tiệm từ chối không. Câu trả lời ngắn: bằng A1 hợp lệ, còn hạn, là đủ điều kiện để thuê xe máy theo quy định hiện hành, và phần lớn tiệm chỉ cần thấy bằng bản gốc hoặc bản photo kèm giấy tờ tùy thân. Không có quy định nào yêu cầu bằng phải trên một năm tuổi hay phải qua giai đoạn tập lái. Tuy nhiên, thuê được xe là một chuyện, chạy an toàn với tay lái mới lại là chuyện khác, và bài viết này đi qua cả hai, cùng các giấy tờ nên chuẩn bị.
+Vừa thi đậu bằng A1, tay lái còn mới, và câu hỏi đặt ra là bằng A1 mới cấp thuê xe máy có bị tiệm từ chối không. Câu trả lời ngắn: bằng A1 hợp lệ là đủ điều kiện để thuê xe máy theo quy định hiện hành, và phần lớn tiệm chỉ cần thấy bằng bản gốc hoặc bản photo kèm giấy tờ tùy thân. Giấy phép lái xe hạng A1 không thời hạn (Điều 57 khoản 5 điểm a Luật số 36/2024/QH15), nên bằng vừa cấp không lo hết hạn. Không có quy định nào yêu cầu bằng phải trên một năm tuổi hay phải qua giai đoạn tập lái. Tuy nhiên, thuê được xe là một chuyện, chạy an toàn với tay lái mới lại là chuyện khác, và bài viết này đi qua cả hai, cùng các giấy tờ nên chuẩn bị.
 
 Tổng quan về nhóm chủ đề nằm ở trang [an toàn pháp lý](/an-toan-phap-ly/), thông tin về giấy phép lái xe trong phần [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/), còn thủ tục thuê chung nằm trong trang [thuê xe máy](/thue-xe/).
 
@@ -42,7 +42,7 @@ Ngoài ra, người mới nên hỏi trước qua điện thoại hai điều: t
 
 Trường hợp đã thi đậu nhưng chưa nhận được bằng nhựa, chỉ có giấy hẹn hoặc chứng nhận, thì trạng thái pháp lý khác: giấy hẹn không thay thế bằng lái khi bị kiểm tra trên đường. Với tình huống này, tốt nhất là chờ nhận bằng rồi thuê, vì chạy xe mà giấy tờ chưa đủ vừa rủi ro bị xử lý, vừa làm tiệm khó xử khi có sự cố. Các quy định xử lý tình huống giấy tờ giao thông chi tiết có thể thay đổi theo văn bản hiện hành, nên bạn nên tra cứu tại cổng thông tin chính thống của cơ quan quản lý như https://www.csgt.vn hoặc https://dichvucong.gov.vn trước khi quyết định.
 
-Tương tự, bằng gần hết hạn thì nên gia hạn trước chuyến thuê dài, vì dính hạn giữa thời gian thuê vừa phiền vừa có thể phát sinh tranh luận với tiệm.
+Về thời hạn, giấy phép lái xe các hạng A1, A, B1 không thời hạn; giấy phép cấp trước 01/01/2025 tiếp tục được sử dụng theo thời hạn ghi trên giấy phép. Nếu bằng của bạn có ghi ngày hết hạn và mốc đó rơi vào kỳ thuê, hãy đổi bằng trước chuyến thuê dài, vì dính hạn giữa thời gian thuê vừa phiền vừa có thể phát sinh tranh luận với tiệm.
 
 ## Tóm lại, bằng mới đủ điều kiện, kinh nghiệm tự tích lũy
 

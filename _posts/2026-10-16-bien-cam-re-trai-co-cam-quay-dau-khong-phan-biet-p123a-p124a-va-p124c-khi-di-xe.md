@@ -15,13 +15,15 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách thuê xe ở tiệm tôi hỏi nhiều nhất về biển cấm rẽ trái quay đầu: gặp biển cấm rẽ trái ở ngã tư thì còn được quay đầu lại không. Câu trả lời phụ thuộc vào đúng mẫu biển bạn nhìn thấy, vì quy chuẩn hiện hành tách thành ba biển riêng là P.123a, P.124a và P.124c. Đọc nhầm một nét mũi tên là bạn có thể quay đầu sai chỗ ngay giữa ngã tư đông xe ở Hà Nội.
+Gặp biển cấm rẽ trái quay đầu được không? Theo QCVN 41:2024/BGTVT, biển P.123a "Cấm rẽ trái" không cấm quay đầu, biển P.124a "Cấm quay đầu xe" không cấm rẽ trái, còn biển P.124c "Cấm rẽ trái và quay đầu xe" cấm cả hai thao tác.
+
+Đây là câu khách thuê xe ở tiệm tôi hỏi nhiều nhất khi gặp biển cấm rẽ trái ở ngã tư. Câu trả lời phụ thuộc vào đúng mẫu biển bạn nhìn thấy, vì quy chuẩn hiện hành tách thành ba biển riêng là P.123a, P.124a và P.124c. Đọc nhầm một nét mũi tên là bạn có thể quay đầu sai chỗ ngay giữa ngã tư đông xe ở Hà Nội.
 
 ## Biển cấm rẽ trái quay đầu được không: câu trả lời ngắn
 
 Theo QCVN 41:2024/BGTVT, quy chuẩn về báo hiệu đường bộ ban hành kèm Thông tư 51/2024/TT-BGTVT và áp dụng từ 01/01/2025, biển P.123a "Cấm rẽ trái" chỉ cấm các loại xe rẽ sang phía trái. Biển này không có giá trị cấm quay đầu xe. Khi chỉ gặp P.123a, về nguyên tắc bạn vẫn có thể quay đầu tại nơi giao nhau đó, nếu không có biển, vạch kẻ đường hay quy định nào khác cấm quay đầu ở vị trí ấy.
 
-Muốn cấm cả hai thao tác, đơn vị quản lý đường phải đặt biển P.124c "Cấm rẽ trái và quay đầu xe". Còn biển P.124a "Cấm quay đầu xe" chỉ cấm quay đầu, không có giá trị cấm rẽ trái để đi sang hướng đường khác.
+Muốn cấm cả hai thao tác, đơn vị quản lý đường phải đặt biển P.124c "Cấm rẽ trái và quay đầu xe". Ngược lại, biển cấm quay đầu có cấm rẽ trái không? Không: biển P.124a "Cấm quay đầu xe" chỉ cấm quay đầu, không có giá trị cấm rẽ trái để đi sang hướng đường khác.
 
 ## Nhận diện P.123a, P.124a và P.124c trong vài giây
 

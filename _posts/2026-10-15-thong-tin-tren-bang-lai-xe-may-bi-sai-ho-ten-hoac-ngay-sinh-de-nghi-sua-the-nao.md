@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Sai thông tin trên bằng lái, như họ tên hay ngày sinh lệch căn cước, được xử lý bằng cách đề nghị đổi giấy phép lái xe theo điểm d khoản 2 Điều 62 Luật 36/2024/QH15, trường hợp thay đổi thông tin ghi trên giấy phép. Nếu chính căn cước ghi sai thì sửa căn cước trước, rồi mới đổi bằng.
+
 Bạn mở ví đối chiếu giấy tờ và giật mình: bằng lái ghi thiếu dấu trong tên đệm, hoặc ngày sinh lệch một con số so với căn cước. Sai thông tin trên bằng lái nghe thì nhỏ, nhưng dễ gây vướng khi bị kiểm tra, khi tích hợp vào VNeID hay khi đi thuê xe. Bài này giúp bạn xác định giấy nào sai, luật cho xử lý ra sao và chuẩn bị gì.
 
 ## Trước hết: xác định giấy nào đang sai

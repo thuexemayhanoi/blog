@@ -13,15 +13,15 @@ child_id: C-BAO-HIEM
 article_id: BLG-00625
 ---
 
-Không bảo hiểm xe máy bị phạt bao nhiêu là câu hỏi thực tế của nhiều người, vì tấm tem bảo hiểm trên cốp xe là thứ dễ bị quên nhất trong bộ giấy tờ phương tiện. Từ ngày 01/01/2025, mức phạt cho lỗi này đã tăng so với trước, và người đi xe thuê cần chú ý thêm một lớp trách nhiệm của riêng mình.
+Không bảo hiểm xe máy bị phạt từ 200 nghìn đồng đến 300 nghìn đồng theo điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP. Mức phạt lỗi không có bảo hiểm xe máy là câu hỏi thực tế của nhiều người, vì tấm tem bảo hiểm trên cốp xe là thứ dễ bị quên nhất trong bộ giấy tờ phương tiện. Từ ngày 01/01/2025, mức phạt cho lỗi này đã tăng so với trước, và người đi xe thuê cần chú ý thêm một lớp trách nhiệm của riêng mình.
 
 ## Quy định hiện hành về lỗi không có bảo hiểm
 
-Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới là loại bảo hiểm mọi chiếc xe máy tham gia giao thông tại Việt Nam phải có trước khi lưu thông. Nếu người điều khiển xe không có giấy chứng nhận bảo hiểm bắt buộc, hoặc có nhưng không mang theo, hoặc dùng giấy chứng nhận đã hết hiệu lực, thì vi phạm về chứng nhận bảo hiểm bắt buộc. Văn bản hiện hành áp dụng cho hành vi này là Nghị định 168/2024/NĐ-CP của Chính phủ, có hiệu lực từ ngày 01/01/2025, thay thế Nghị định 100/2019/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ.
+Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới là loại bảo hiểm mọi chiếc xe máy tham gia giao thông tại Việt Nam phải có trước khi lưu thông. Nếu người điều khiển xe không có giấy chứng nhận bảo hiểm bắt buộc còn hiệu lực, kể cả khi dùng giấy chứng nhận đã hết hiệu lực, thì vi phạm về chứng nhận bảo hiểm bắt buộc. Văn bản hiện hành áp dụng cho hành vi này là Nghị định 168/2024/NĐ-CP của Chính phủ, có hiệu lực từ ngày 01/01/2025, thay thế Nghị định 100/2019/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ.
 
 ## Mức phạt cụ thể
 
-Theo khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP, người điều khiển xe máy không có giấy chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự còn hiệu lực, không mang theo giấy chứng nhận còn hiệu lực, hoặc sử dụng giấy chứng nhận đã hết hiệu lực, bị phạt tiền từ 200 nghìn đồng đến 300 nghìn đồng. Đây là khung phạt mới, cao hơn khung 100 nghìn đến 200 nghìn đồng áp dụng trước ngày 01/01/2025 theo Nghị định 100/2019/NĐ-CP, cho thấy nhà làm luật siết chặt hơn hành vi đi xe không bảo hiểm.
+Theo điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP, người điều khiển xe máy không có giấy chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự còn hiệu lực, kể cả khi sử dụng giấy chứng nhận đã hết hiệu lực, bị phạt tiền từ 200 nghìn đồng đến 300 nghìn đồng. Đây là khung phạt mới, cao hơn khung 100 nghìn đến 200 nghìn đồng áp dụng trước ngày 01/01/2025 theo Nghị định 100/2019/NĐ-CP, cho thấy nhà làm luật siết chặt hơn hành vi đi xe không bảo hiểm. Riêng lỗi không mang theo giấy chứng nhận bảo hiểm (điểm a cùng khoản) chỉ áp dụng với xe mô tô, xe gắn máy kinh doanh vận tải.
 
 So để dễ hình dung: tiền phạt hiện hành tương đương tiền thuê một chiếc xe số phổ thông khoảng một ngày ở Hà Nội, nhưng khác ở chỗ khoản tiền này không đổi lại được thứ gì, chỉ trả cho một sai lầm có thể tránh hoàn toàn. Mức phạt và quy định có thể thay đổi theo văn bản mới, nên bạn nên kiểm tra nghị định hiện hành tại thời điểm đi xe.
 
@@ -49,7 +49,7 @@ Tổng hợp kiến thức về nhóm chủ đề này nằm trong trang [bảo 
 
 ## Kết luận về không bảo hiểm xe máy bị phạt
 
-Không có bảo hiểm xe máy hiện bị phạt từ 200 nghìn đến 300 nghìn đồng theo Nghị định 168/2024/NĐ-CP, cao gấp đôi khung cũ. Trước mỗi chuyến đi, kể cả với xe thuê, bạn hãy dành vài giây xem tem bảo hiểm còn hiệu lực. Nếu cần thuê xe máy ở Hà Nội với đội xe đầy đủ giấy tờ, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Không có bảo hiểm xe máy hiện bị phạt từ 200 nghìn đến 300 nghìn đồng theo Nghị định 168/2024/NĐ-CP, mức tối thiểu cao gấp đôi khung cũ. Trước mỗi chuyến đi, kể cả với xe thuê, bạn hãy dành vài giây xem tem bảo hiểm còn hiệu lực. Nếu cần thuê xe máy ở Hà Nội với đội xe đầy đủ giấy tờ, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
 
 ## Nguồn tham khảo
 

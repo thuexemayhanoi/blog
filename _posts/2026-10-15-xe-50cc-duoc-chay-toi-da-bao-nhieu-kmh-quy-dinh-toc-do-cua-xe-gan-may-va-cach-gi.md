@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Nhiều người thuê xe 50cc lần đầu hỏi cùng một câu: tốc độ tối đa xe 50cc là bao nhiêu, có được chạy ngang xe tay ga trên đường lớn không? Câu trả lời ngắn là xe 50cc thường được xếp vào nhóm xe gắn máy, và nhóm này có một mức tốc độ tối đa riêng, thấp hơn xe mô tô. Bài này giải thích mức đó lấy từ đâu, khi nào phải đi chậm hơn, và cách giữ tốc độ đều tay khi chạy trong phố Hà Nội, từ ngõ nhỏ tới các trục đường lớn.
+Nhiều người thuê xe 50cc lần đầu hỏi cùng một câu: tốc độ tối đa xe 50cc là bao nhiêu, có được chạy ngang xe tay ga trên đường lớn không? Câu trả lời ngắn: xe 50cc được phép chạy tối đa 40 km/h, vì loại xe này thường được xếp vào nhóm xe gắn máy, và nhóm này có một mức tốc độ tối đa riêng, thấp hơn xe mô tô. Bài này giải thích mức đó lấy từ đâu, khi nào phải đi chậm hơn, và cách giữ tốc độ đều tay khi chạy trong phố Hà Nội, từ ngõ nhỏ tới các trục đường lớn.
 
 ## Tốc độ tối đa xe 50cc theo Thông tư 38/2024/TT-BGTVT
 
@@ -66,7 +66,7 @@ Xe 50cc qua sông Hồng có thể chọn cầu Long Biên, Chương Dương, V�
 
 ## Những thói quen khiến xe 50cc dễ vượt tốc
 
-Người mới đi xe 50cc hay nghĩ xe nhỏ thì không thể chạy nhanh. Thực tế, xe vẫn có thể vượt mức 40 km/h trên đường thẳng, nhất là khi xuống dốc hoặc chở nhẹ. Một số thói quen dễ dẫn tới chuyện đó:
+Người mới đi xe 50cc hay nghĩ xe nhỏ thì không thể chạy nhanh. Thực tế, xe 50cc vẫn có thể chạy trên 40 km/h ở đường thẳng, nhất là khi xuống dốc hoặc chở nhẹ; chạy được không có nghĩa là được phép chạy. Một số thói quen dễ dẫn tới chuyện đó:
 
 - Vặn hết ga liên tục cho "đỡ chậm", không nhìn đồng hồ.
 - Bám đuôi xe tay ga phía trước trên đường thẳng.
@@ -83,6 +83,6 @@ Trước khi nhận xe, hỏi cửa hàng vài điều liên quan tới tốc đ
 - Phanh trước, phanh sau đã được kiểm tra chưa.
 - Xe phù hợp quãng đường nào, có nên chở thêm người hay đi xa không.
 
-Về giấy phép lái xe và độ tuổi cho xe 50cc, quy định đã thay đổi theo luật mới, nên hãy kiểm tra quy định hiện hành và hỏi trực tiếp cửa hàng thay vì dựa vào thông tin cũ. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 tới 21:00; cần hỏi thêm có thể gọi 0942467674.
+Về giấy phép lái xe và độ tuổi cho xe 50cc, quy định đã thay đổi theo luật mới, nên hãy kiểm tra quy định hiện hành và hỏi trực tiếp cửa hàng thay vì dựa vào thông tin cũ. Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 tới 21:00, cho thuê xe tay ga 50cc giá 200.000 đồng/ngày, tiền cọc 4.000.000 đồng, người thuê cần đủ 18 tuổi trở lên; cần hỏi thêm có thể gọi 0942467674.
 
 Tóm lại, xe gắn máy như xe 50cc có trần tốc độ 40 km/h và phải đi chậm hơn nếu biển báo yêu cầu. Giữ tốc độ đều, đi làn phải và để ý đồng hồ là đủ để đi phố Hà Nội an toàn. Các bài khác về loại xe này nằm ở chuyên mục [xe 50cc](/xe-may/xe-50cc/), còn kiến thức chọn và dùng xe chung có trong mục [xe máy](/xe-may/).

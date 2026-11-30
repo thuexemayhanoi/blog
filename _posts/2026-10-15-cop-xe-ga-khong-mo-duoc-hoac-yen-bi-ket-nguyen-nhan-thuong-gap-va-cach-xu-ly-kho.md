@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Cốp xe ga không mở được thường xảy ra vào đúng lúc bất tiện nhất: đứng trước cửa siêu thị cần lấy túi vải, tới bãi gửi xe cần lấy áo mưa vì trời bắt đầu lất phất, hay ví và giấy tờ đang nằm gọn dưới yên. Phản xạ đầu tiên của nhiều người là vặn chìa thật mạnh hoặc tìm thứ gì đó để nạy mép yên. Với xe thuê, đó là cách nhanh nhất để biến một cái kẹt vài phút thành một ổ khóa hỏng phải bồi thường. Bài này nói chung cho các mẫu xe ga phổ biến, giúp bạn đoán đúng nguyên nhân và gỡ theo thứ tự từ nhẹ tới nặng.
+Cốp xe ga không mở được thường do đồ trong cốp chèn lên chốt giữ yên, chìa hoặc núm Smartkey chưa ở đúng vị trí mở yên, hoặc ổ khóa bị ẩm bụi. Với trường hợp hay gặp nhất là đồ chèn, một tay ấn yên xuống gần chốt khóa, tay kia xoay chìa hoặc bấm nút mở yên; không cạy, và gọi cửa hàng nếu vẫn kẹt.
+
+Chuyện cốp kẹt thường xảy ra vào đúng lúc bất tiện nhất: đứng trước cửa siêu thị cần lấy túi vải, tới bãi gửi xe cần lấy áo mưa vì trời bắt đầu lất phất, hay ví và giấy tờ đang nằm gọn dưới yên. Phản xạ đầu tiên của nhiều người là vặn chìa thật mạnh hoặc tìm thứ gì đó để nạy mép yên. Với xe thuê, đó là cách nhanh nhất để biến một cái kẹt vài phút thành một ổ khóa hỏng phải bồi thường. Bài này nói chung cho các mẫu xe ga phổ biến, giúp bạn đoán đúng nguyên nhân và gỡ theo thứ tự từ nhẹ tới nặng.
 
 ## Vì sao cốp xe ga không mở được: đọc dấu hiệu trước khi ra tay
 

@@ -13,15 +13,15 @@ child_id: C-DIEM-DEN
 article_id: BLG-01009
 ---
 
-Đến Nhà hát Lớn Hà Nội bằng xe máy dễ hơn nhiều địa danh trong phố cổ, vì Nhà hát nằm ngay mé đông nam Hồ Gươm, cuối phố Tràng Tiền, kề các trục lớn và quảng trường thoáng. Phần việc khó thật sự chỉ có hai: chọn đúng hướng tiếp cận giữa hệ một chiều quanh khu hồ, và chọn được chỗ gửi xe hợp lý thay vì cứ xoay quanh quảng trường tìm chỗ sát mặt tiền. Giải quyết được hai khâu đó, phần còn lại của chuyến thong thả gần như không có gì đáng nói.
+Đến Nhà hát Lớn Hà Nội bằng xe máy dễ hơn nhiều địa danh trong phố cổ, vì Nhà hát nằm ngay mé đông nam Hồ Gươm, cuối phố Tràng Tiền, kề các trục lớn và quảng trường thoáng. Phần việc khó thật sự chỉ có hai: chọn đúng hướng tiếp cận giữa hệ một chiều quanh khu hồ, và chọn được chỗ gửi xe hợp lý thay vì cứ xoay quanh quảng trường tìm chỗ sát mặt tiền. Với đa số khách, cách gọn nhất là gửi xe ở bãi có người trông trên các phố quanh quảng trường hoặc phía mé hồ, rồi đi bộ một quãng ngắn tới mặt tiền Nhà hát.
 
 ## Đến Nhà hát Lớn Hà Nội bằng xe máy: định vị khu vực trước đã
 
-Nhà hát Lớn nằm ở đầu mút phía nam của dải phố Tràng Tiền, quay mặt về hướng quảng trường gần Bưu điện Trung ương và Ngân hàng Nhà nước, cách mép Hồ Gươm chỉ một quãng đi bộ ngắn. Toàn bộ khu xung quanh là vùng kiến trúc cũ rộng, vỉa hè cao và sạch, đường quanh quảng trường thoáng hơn hẳn các phố nhỏ bên trong. Chính vì thế, đây là điểm hiếm hoi của trung tâm mà bạn có thể nhìn thấy mặt tiền từ khá xa, điều giúp việc định hướng trở nên dễ hơn.
+Nhà hát Lớn nằm ở đầu mút của dải phố Tràng Tiền, quay mặt về hướng quảng trường gần Bưu điện Trung ương và Ngân hàng Nhà nước, cách mép Hồ Gươm chỉ một quãng đi bộ ngắn. Toàn bộ khu xung quanh là vùng kiến trúc cũ rộng, vỉa hè cao và sạch, đường quanh quảng trường thoáng hơn hẳn các phố nhỏ bên trong. Chính vì thế, đây là điểm hiếm hoi của trung tâm mà bạn có thể nhìn thấy mặt tiền từ khá xa, điều giúp việc định hướng trở nên dễ hơn.
 
 Nhận diện điểm đến cũng dễ: mặt tiền Nhà hát với mái vòm và tông màu đặc trưng nhìn thấy được từ phía quảng trường, còn từ phía hồ, chỉ cần bám theo dải phố Tràng Tiền là sẽ ra đúng chỗ. Nếu định ghép nhiều điểm trong một buổi, quãng từ Nhà hát sang Hồ Gươm hoặc sang phố sách đều ngắn, nên nhiều khi chọn điểm gửi xe một lần rồi đi bộ hết vòng lớn lại là gọn hơn cả chạy xe từng chặng.
 
-Tiếp cận từ hướng nào cũng được, miễn đúng chiều: từ phía ga, theo trục lớn về hướng trung tâm rồi rẽ vào các phố dẫn về phía Tràng Tiền; từ phía Hồ Gươm, đi theo đường ven hồ và chọn đúng ngõ rẽ vào khu quảng trường; từ phía phố cổ, men qua các phố phía đông hồ rồi vòng ra. Điều nên tránh là cố băng qua quảng trường ở các khúc cấm hoặc ngược chiều, vì sai một lần ở khu này là có thể gặp kiểm soát giao thông trên tuyến quanh hồ.
+Về đường đi Nhà hát Lớn Hà Nội, tiếp cận từ hướng nào cũng được, miễn đúng chiều: từ phía ga, theo trục lớn về hướng trung tâm rồi rẽ vào các phố dẫn về phía Tràng Tiền; từ phía Hồ Gươm, đi theo đường ven hồ và chọn đúng ngõ rẽ vào khu quảng trường; từ phía phố cổ, men qua các phố phía đông hồ rồi vòng ra. Điều nên tránh là cố băng qua quảng trường ở các khúc cấm hoặc ngược chiều, vì sai một lần ở khu này là có thể gặp kiểm soát giao thông trên tuyến quanh hồ.
 
 ## Gửi xe Nhà hát Lớn Hà Nội: chọn bãi nào
 
