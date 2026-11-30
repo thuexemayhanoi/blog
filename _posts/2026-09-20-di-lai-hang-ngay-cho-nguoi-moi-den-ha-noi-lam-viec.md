@@ -25,7 +25,7 @@ Cuối cùng, hãy chạy thử vào đúng khung giờ bạn sẽ đi thật. T
 
 Xe đi làm mỗi ngày khác xe đi chơi cuối tuần ở ba tiêu chí: chắc chắn, dễ luồn lách hợp lý, và tiết kiệm khi dùng với tần suất cao. Với người mới, xe tay ga nhẹ như Vision hay Click dễ làm quen vì không cần về số, còn xe số như Wave gọn và bền cho đường đông. Nếu bạn chưa chắc loại nào hợp, bài so sánh giữa xe số, xe ga và xe 50cc trình bày chi tiết ưu nhược điểm từng dòng chođường sá đô thị.
 
-Với kỳ thuê dài, giá thuê theo tháng thường rẻ hơn rất nhiều so với nhân gói ngày lên ba mươi. Ví dụ dòng Vision có gói tháng 1.800.000đ đến 2.000.000đ trong khi gói ngày là 200.000đ, hay Air Blade gói tháng 1.500.000đ so với 200.000đ mỗi ngày. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe. Với người mới đến chưa ổn định chỗ ở, thuê theo tuần rồi chuyển lên gói tháng khi đã chắc chắn là cách không bị khóa vốn.
+Với kỳ thuê dài, [giá thuê theo tháng](/thue-xe/thue-thang/) thường rẻ hơn rất nhiều so với nhân gói ngày lên ba mươi. Ví dụ dòng Vision có gói tháng 1.800.000đ đến 2.000.000đ trong khi gói ngày là 200.000đ, hay Air Blade gói tháng 1.500.000đ so với 200.000đ mỗi ngày. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe. Với người mới đến chưa ổn định chỗ ở, thuê theo tuần rồi chuyển lên gói tháng khi đã chắc chắn là cách không bị khóa vốn.
 
 ## Xây dựng tuyến cố định và thói quen kiểm tra
 
@@ -39,9 +39,9 @@ Về nhiên liệu, đừng để cạn mới đổ. Thói quen đổ xăng cố
 
 Gửi xe là một phần không thể tách rời của việc đi lại bằng xe máy ở Hà Nội. Nơi làm việc thường có chỗ gửi nội bộ, còn quanh thành phố là các bãi giữ xe vỉa hè và hầm chung cư. Nguyên tắc an toàn duy nhất: luôn lấy vé, và cất vé ngay vào ví thay vì để trên yên xe. Tranh cãi về mất vé diễn ra mỗi ngày ở khắp nơi, và tấm vé nhỏ là bằng chứng duy nhất của bạn.
 
-Về đồ đạc, túi xách máy tính và balo nên để trong cốp khi chạy đoạn dài, thay vì đeo trên vai. Cướp giật trên đường phố không phổ biến đến mức phải sợ hãi, nhưng đủ phổ biến để mọi hướng dẫn an toàn của cơ quan chức năng đều khuyên giữ túi phía trong,phía trong, tránh rìa đường. Chi tiết hơn về bảo vệ tài sản khi di chuyển bằng xe máy đã được tổng hợp trong bài riêng, đáng đọc cho người mới.
+Về đồ đạc, túi xách máy tính và balo nên để trong cốp khi chạy đoạn dài, thay vì đeo trên vai. Cướp giật trên đường phố không phổ biến đến mức phải sợ hãi, nhưng đủ phổ biến để mọi hướng dẫn an toàn của cơ quan chức năng đều khuyên giữ túi phía trong,phía trong, tránh rìa đường. Chi tiết hơn về [bảo vệ tài sản khi di chuyển](/xe-may/2026/10/15/phong-giat-tui-giat-dien-thoai-khi-chay-xe-ga-o-ha-noi-de-do-o-dau-tren-xe-va-tr/) bằng xe máy đã được tổng hợp trong bài riêng, đáng đọc cho người mới.
 
-Cuối ngày, hãy khoá cổ và bật khóa cổ luôn luôn thành phản xạ, kể cả khi chỉ ghé mua đồ hai phút. Xe thuê bị mất là rắc rối lớn hơn nhiều xe riêng bị mất, vì bạn chịu trách nhiệm theo hợp đồng với cửa hàng. Bài viết về mất xe thuê và cách xử lý trình bày đầy đủ các bước nếu điều không may xảy ra.
+Cuối ngày, hãy khoá cổ và bật khóa cổ luôn luôn thành phản xạ, kể cả khi chỉ ghé mua đồ hai phút. Xe thuê bị mất là rắc rối lớn hơn nhiều xe riêng bị mất, vì bạn chịu trách nhiệm theo hợp đồng với cửa hàng. Bài viết về [mất xe thuê và cách xử lý](/thue-xe/2026/10/11/xe-thue-bi-mat-cap-viec-can-lam-ngay-va-cach-bao-cho-cua-hang/) trình bày đầy đủ các bước nếu điều không may xảy ra.
 
 ## Mưa, nắng và các mùa trong năm
 

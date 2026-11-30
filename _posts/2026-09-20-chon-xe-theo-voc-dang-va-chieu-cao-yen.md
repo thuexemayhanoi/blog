@@ -51,11 +51,11 @@ Hãy hỏi người ngồi sau của bạn ngồi thử. Người ngồi sau c�
 
 Khi gọi điện hoặc nhắn tin hỏi xe, thay vì chỉ hỏi còn xe hay không, hãy mô tả ngắn gọn nhu cầu của bạn: chiều cao và mức kinh nghiệm đi xe của người lái chính, có chở người ngồi sau thường xuyên hay không, và dự định thuê trong bao lâu. Cửa hàng có kinh nghiệm sẽ dựa vào đó tư vấn loại xe phù hợp thay vì chỉ phân xe theo thứ tự.
 
-Với những yêu cầu đặc biệt, ví dụ người lái thấp dưới một mét năm mươi hoặc mới biết lái, nên nói rõ ngay từ đầu để được giao xe có yên thấp, nhẹ và dễ điều khiển. Tình trạng sẵn có của từng chiếc xe cũng nên xác nhận trực tiếp trước khi đặt cọc, vì cùng một dòng xe, từng chiếc có thể khác nhau về độ cao yên do độ mòn của giảm xóc.
+Với những yêu cầu đặc biệt, ví dụ [người lái thấp dưới một mét năm mươi](/thue-xe/2026/10/14/nguoi-thap-duoi-1m55-thue-xe-may-chon-xe-yen-thap-chan-cham-dat/) hoặc mới biết lái, nên nói rõ ngay từ đầu để được giao xe có yên thấp, nhẹ và dễ điều khiển. Tình trạng sẵn có của từng chiếc xe cũng nên xác nhận trực tiếp trước khi đặt cọc, vì cùng một dòng xe, từng chiếc có thể khác nhau về độ cao yên do độ mòn của giảm xóc.
 
 ## Gắn vóc dáng với quyết định thuê dài hạn
 
-Nếu bạn thuê theo tuần hoặc theo tháng, việc chọn đúng xe ngay từ đầu càng đáng giá. Đổi xe giữa kỳ là điều có thể trao đổi với cửa hàng, nhưng đổi xe đồng nghĩa với làm quen lại một chiếc xe mới, kiểm tra lại tình trạng và thủ tục bàn giao lần nữa. Một quyết định chọn xe đúng theo vóc dáng trong buổi đầu tiên giúp bạn tránh toàn bộ chuỗi việc đó.
+Nếu bạn [thuê theo tuần hoặc theo tháng](/thue-xe/thue-thang/), việc chọn đúng xe ngay từ đầu càng đáng giá. Đổi xe giữa kỳ là điều có thể trao đổi với cửa hàng, nhưng đổi xe đồng nghĩa với làm quen lại một chiếc xe mới, kiểm tra lại tình trạng và thủ tục bàn giao lần nữa. Một quyết định chọn xe đúng theo vóc dáng trong buổi đầu tiên giúp bạn tránh toàn bộ chuỗi việc đó.
 
 Trước khi chốt loại xe cho kỳ thuê dài, hãy đọc qua [bảng giá thuê xe máy]( {{ '/bang-gia/' | relative_url }}) để so sánh chi phí giữa các dòng theo ngày, tuần và tháng. Nếu chưa chắc loại xe nào phù hợp, bài viết về [xe số, xe tay ga và xe 50cc]({{ site.baseurl }}{% post_url 2026-09-13-xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao %}/) sẽ cho bạn cái nhìn tổng quan hơn về đặc điểm từng loại. Và khi cần tư vấn cụ thể theo vóc dáng, hãy [liên hệ trực tiếp]( {{ '/lien-he/' | relative_url }}) để trao đổi trước khi nhận xe.
 
@@ -65,7 +65,7 @@ Chiều cao yên, khoảng cách tay lái và trọng lượng xe không phải 
 
 Một sai lầm thường gặp là chọn xe vì thích ngoại hình mà bỏ qua sự phù hợp. Xe ga trông gọn gàng hiện đại, nhưng với người mới lái và vóc dáng nhỏ, thao tác lùi xe trong hầm gửi hoặc dựng xe trên vỉa hè dốc có thể trở thành việc đáng sợ mỗi ngày. Ngược lại, có người quen xe ga từ trước lại chọn thuê xe số vì giá rẻ hơn, rồi phải điều chỉnh lại toàn bộ thói quen sang số khi dừng đèn đỏ, dễ bị giật nảy máy trong tuần đầu.
 
-Điều thứ hai nên tránh là so sánh chiều cao yên chỉ qua thông số trên mạng. Cùng một dòng xe, độ cao thực tế khi ngồi có thể khác nhau tuỳ theo độ mòn săm, tải trọng người ngồi và cách thiết kế yên. Chỉ có cách ngồi trực tiếp lên xe mới cho câu trả lời chính xác. Nếu bắt buộc phải nhận xe được giao tận nơi trong lần đầu, hãy yêu cầu người giao xe để bạn ngồi thử ngay tại chỗ trước khi ký nhận, và trao đổi thẳng thắn nếu cảm thấy xe không vừa sức.
+Điều thứ hai nên tránh là so sánh chiều cao yên chỉ qua thông số trên mạng. Cùng một dòng xe, độ cao thực tế khi ngồi có thể khác nhau tuỳ theo độ mòn săm, tải trọng người ngồi và cách thiết kế yên. Chỉ có cách ngồi trực tiếp lên xe mới cho câu trả lời chính xác. Nếu bắt buộc phải nhận xe được giao tận nơi trong lần đầu, hãy yêu cầu người giao xe để bạn [ngồi thử ngay tại chỗ trước khi ký nhận](/thue-xe/2026/10/15/ngoi-thu-thay-xe-qua-cao-hoac-qua-nang-so-voi-minh-de-nghi-doi-dong-xe-ngay-luc/), và trao đổi thẳng thắn nếu cảm thấy xe không vừa sức.
 
 Thứ ba, đừng bỏ qua yếu tố độ cao ghi đông. Ghi đông thấp khiến người cao lưng gập người về trước, mỏi lưng trên đường dài; ghi đông cao với người vai hẹp lại khiến tay phải dang rộng. Những khó chịu này thường chỉ xuất hiện sau vài chục phút chạy xe liên tục, nên nếu có thể, hãy chạy thử một vòng ngắn quanh khu vực cửa hàng trước khi chốt.
 

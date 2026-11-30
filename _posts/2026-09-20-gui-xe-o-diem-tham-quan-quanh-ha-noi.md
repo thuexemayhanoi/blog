@@ -32,16 +32,16 @@ Các điểm tham quan quanh Hà Nội có những khung giờ và ngày bãi xe
 
 ## Điểm ven đường và các chỗ tự đỗ
 
-Không phải điểm tham quan nào cũng có bãi: nhiều đền nhỏ, hồ đẹp ven đường hay các điểm ngắm cảnh chỉ có lề đất hoặc khoảng trống bên đường. Với các chỗ tự đỗ này, nguyên tắc an toàn trước tiện lợi: đỗ sát vào trong xa lòng đường, dựng xe trên mặt phẳng, chân chống xuống chắc, và nếu phải đỗ trên dốc nhẹ thì nghiêng xe về phía có chân chống. Tránh đỗ ngay sau khúc cua hoặc chỗ tầm nhìn bị che, nơi các xe chạy tới không thấy xe mình kịp thời. Với xe thuê, việc chọn chỗ tự đỗ cẩn thận còn mang ý nghĩa tài chính: một cú đổ tại chỗ vắng có thể thành vết xước khó giải thích lúc trả.
+Không phải điểm tham quan nào cũng có bãi: nhiều đền nhỏ, hồ đẹp ven đường hay các điểm ngắm cảnh chỉ có lề đất hoặc khoảng trống bên đường. Với các chỗ tự đỗ này, nguyên tắc an toàn trước tiện lợi: đỗ sát vào trong xa lòng đường, dựng xe trên mặt phẳng, chân chống xuống chắc, và nếu phải đỗ trên dốc nhẹ thì nghiêng xe về phía có chân chống. Tránh đỗ ngay sau khúc cua hoặc chỗ tầm nhìn bị che, nơi các xe chạy tới không thấy xe mình kịp thời. Với xe thuê, việc chọn chỗ tự đỗ cẩn thận còn mang ý nghĩa tài chính: một cú đổ tại chỗ vắng có thể thành [vết xước khó giải thích lúc trả](/thue-xe/nhan-tra-xe/).
 
 ## Mũ và đồ đạc khi vào khu tham quan
 
 Khu tham quan là nơi việc mũ dễ bị bỏ quên nhất,
- vì nhịp di chuyển thay đổi: xuống xe, tháo mũ, mua vé, vào trong. Hãy áp dụng ngay các nguyên tắc đã bàn ở bài về để mũ khi xuống xe: cất cốp nếu xe ở bãi có trông, mang theo nếu tham quan lâu ở nơi đông người lạ. Đồ đạc giá trị tuyệt đối không để trong giỏ trước hoặc trên yên, kể cả chỉ vài phút, vì các khu du lịch đông người đúng là môi trường lý tưởng của các bàn tay nhanh. Nếu cốp đầy, xếp các món ít giá trị phía trên làm lớp che cho các món quan trọng bên dưới, và khóa cổ xe đủ vòng như thường lệ.
+ vì nhịp di chuyển thay đổi: xuống xe, tháo mũ, mua vé, vào trong. Hãy áp dụng ngay các nguyên tắc đã bàn ở bài về [để mũ khi xuống xe](/ky-nang/2026-09-29/giu-mu-bao-hiem-khi-xuong-xe-di-bo/): cất cốp nếu xe ở bãi có trông, mang theo nếu tham quan lâu ở nơi đông người lạ. Đồ đạc giá trị tuyệt đối không để trong giỏ trước hoặc trên yên, kể cả chỉ vài phút, vì các khu du lịch đông người đúng là môi trường lý tưởng của các bàn tay nhanh. Nếu cốp đầy, xếp các món ít giá trị phía trên làm lớp che cho các món quan trọng bên dưới, và khóa cổ xe đủ vòng như thường lệ.
 
 ## Gửi xe qua đêm ở các điểm xa
 
-Với các chuyến đi xa có lưu trú qua đêm, việc gửi xe chuyển từ bài toán phút sang bài toán ngày: xe dựng ở đâu, ai trông, và mức phí tính theo ngày hay theo lần. Nếu ở homestay hoặc nhà nghỉ, hãy hỏi chủ nơi ở về chỗ để xe an toàn trong khuôn viên, vì phần lớn các nơi lưu trú đều có sẵn chỗ hoặc có thể hướng dẫn bãi tin cậy gần đó. Gửi xe qua đêm ở bãi công cộng chỉ nên chọn các bãi có người trông thực sự qua đêm và có cổng khóa. Với xe thuê đi chuyến dài, một đêm để xe an toàn đáng giá hơn mọi khoản phí gửi, vì mất xe giữa chuyến đi là kịch bản hủy toàn bộ hành trình.
+Với các chuyến đi xa có lưu trú qua đêm, việc gửi xe chuyển từ bài toán phút sang bài toán ngày: xe dựng ở đâu, ai trông, và mức phí tính theo ngày hay theo lần. Nếu ở homestay hoặc nhà nghỉ, hãy hỏi chủ nơi ở về chỗ để xe an toàn trong khuôn viên, vì phần lớn các nơi lưu trú đều có sẵn chỗ hoặc có thể hướng dẫn bãi tin cậy gần đó. [Gửi xe qua đêm ở bãi công cộng](/ky-nang/2026-09-29/gui-xe-qua-dem-co-duoc-khong/) chỉ nên chọn các bãi có người trông thực sự qua đêm và có cổng khóa. Với xe thuê đi chuyến dài, một đêm để xe an toàn đáng giá hơn mọi khoản phí gửi, vì mất xe giữa chuyến đi là kịch bản hủy toàn bộ hành trình.
 
 ## Quay lại lấy xe và kiểm tra nhanh
 

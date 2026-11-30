@@ -21,7 +21,7 @@ Cũng cần lưu ý một loại chợ tạm khác: chợ phiên cuối tuần h
 
 ## Tầm nhìn thấp và các điểm mù đặc trưng
 
-Trong khu chợ, tầm nhìn của bạn bị che bởi người và hàng hóa; trẻ em chạy theo mẹ giữa các gánh gần như vô hình cho tới sát mép. Quy tắc quan sát trong chợ khác đường thường: nhìn xuống chân xe trước, hai ba mét thôi, và quan sát khe giữa hai người lớn để phát hiện bóng trẻ nhỏ thấp thoáng. Các xe đẩy, thùng hàng lớn chắn toàn bộ một bên là điểm mù kép: vừa che tầm nhìn của bạn, vừa che bạn khỏi tầm nhìn của người khác. Nhích qua các điểm này bằng tốc độ dắt bộ, và nếu có thể, xin đường bằng lời thay vì còi.
+Trong khu chợ, tầm nhìn của bạn bị che bởi người và hàng hóa; [trẻ em chạy theo mẹ giữa các gánh](/ky-nang/2026/10/07/chay-xe-may-thay-tre-lao-ra-duong-xu-ly-the-nao/) gần như vô hình cho tới sát mép. Quy tắc quan sát trong chợ khác đường thường: nhìn xuống chân xe trước, hai ba mét thôi, và quan sát khe giữa hai người lớn để phát hiện bóng trẻ nhỏ thấp thoáng. Các xe đẩy, thùng hàng lớn chắn toàn bộ một bên là điểm mù kép: vừa che tầm nhìn của bạn, vừa che bạn khỏi tầm nhìn của người khác. Nhích qua các điểm này bằng tốc độ dắt bộ, và nếu có thể, xin đường bằng lời thay vì còi.
 
 ## Nhường và được nhường: văn hóa đi trong chợ
 
@@ -41,7 +41,7 @@ Ngày mưa, khu chợ tạm co cụm lại dưới các mái bạt thấp, chi�
 
 ## Đỗ xe gần chợ: bài toán riêng
 
-Nếu điểm đến của bạn nằm sát khu chợ, việc đỗ xe có những ràng buộc đặc biệt: chỗ trống sáng sớm có thể là chỗ hàng hóa bày ra lúc bảy giờ, và chiếc xe để đó sẽ bị vây giữa các gánh. Cách an toàn là đỗ xa mép ngoài của khu chợ và đi bộ đoạn cuối, hoặc hỏi người bán gần chỗ định đỗ xem có phải chỗ họ bày hàng hay không. Một câu hỏi trước hai phút đỡ cho bạn việc xoay xe giữa các gánh sau hai tiếng. Với xe thuê, việc không bị vây trong chợ còn quan trọng hơn: một chiếc xe ngã giữa dãy gánh có thể kéo theo chuỗi hư hỏng khó phân định trách nhiệm.
+Nếu điểm đến của bạn nằm sát khu chợ, việc đỗ xe có những ràng buộc đặc biệt: chỗ trống sáng sớm có thể là chỗ hàng hóa bày ra lúc bảy giờ, và chiếc xe để đó sẽ bị vây giữa các gánh. Cách an toàn là đỗ xa mép ngoài của khu chợ và đi bộ đoạn cuối, hoặc hỏi người bán gần chỗ định đỗ xem có phải chỗ họ bày hàng hay không. Một câu hỏi trước hai phút đỡ cho bạn việc xoay xe giữa các gánh sau hai tiếng. Với xe thuê, việc không bị vây trong chợ còn quan trọng hơn: một chiếc xe ngã giữa dãy gánh có thể kéo theo [chuỗi hư hỏng khó phân định trách nhiệm](/thue-xe/su-co/).
 
 ## Mùi và tiếng: hai yếu tố đừng xem thường
 

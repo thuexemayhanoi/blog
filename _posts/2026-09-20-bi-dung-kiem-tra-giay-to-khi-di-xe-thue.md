@@ -19,7 +19,7 @@ Khi điều khiển xe máy, bộ giấy tờ pháp lý cần có gồm giấy p
 
 Ngay buổi nhận xe, hãy làm một việc đáng giá: kiểm tra và đọc qua bộ giấy tờ xe được bàn giao. Biết rõ có gì trong đó, giấy tờ nào còn hiệu lực đến đâu, và tờ nào là bản chính bản nào là bản sao theo quy định. Việc đọc mười phút này khiến bạn không bao giờ lúng túng khi được hỏi giấy tờ nào ở đâu, và cũng là một phần của kiểm tra xe tổng thể trong ngày đầu có xe thuê.
 
-Một điểm hay bị bỏ qua: nếu bạn là người nước ngoài, các quy định về giấy phép lái xe áp dụng cho giấy phép của bạn có thể thay đổi theo từng thời kỳ, và việc hiểu rõ tình trạng giấy phép của mình trước khi thuê xe quan trọng hơn nhiều so với việc giải thích nó sau khi bị dừng. Hãy kiểm tra quy định hiện hành từ nguồn chính thức của cơ quan quản lý giao thông trước chuyến đi.
+Một điểm hay bị bỏ qua: nếu bạn là người nước ngoài, [các quy định về giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/) áp dụng cho giấy phép của bạn có thể thay đổi theo từng thời kỳ, và việc hiểu rõ tình trạng giấy phép của mình trước khi thuê xe quan trọng hơn nhiều so với việc giải thích nó sau khi bị dừng. Hãy kiểm tra quy định hiện hành từ nguồn chính thức của cơ quan quản lý giao thông trước chuyến đi.
 
 ## Khi bị dừng: phối hợp đúng và giữ bình tĩnh
 
@@ -33,7 +33,7 @@ Trường hợp giấy tờ có thiếu sót, ví dụ quên giấy phép ở nh
 
 Ba loại điểm dừng phổ biến. Loại thứ nhất là chốt kiểm tra giấy tờ cố định ở các trục lớn, hay gặp khung cao điểm. Loại thứ hai là kiểm tra nồng độ cồn, tập trung vào khung tối và quanh các khu vui chơi. Loại thứ ba là kiểm tra theo chiến dịch về mũ bảo hiểm, đèn xe hoặc giấy tờ xe theo từng đợt. Với cả ba, cách chuẩn bị duy nhất là luôn đi đúng luật từ đầu: giấy tờ đầy đủ, không uống rồi lái, mũ cài quai, đèn hoạt động. Không có mẹo nào cho việc đi sai luật; chỉ có việc đi đúng luật để không cần mẹo.
 
-Với xe thuê, một nguồn lo riêng là các lỗi của chính chiếc xe: đèn chập chờn, còi hỏng, gương thiếu. Đây là lý do buổi nhận xe kỹ lưỡng có giá trị gấp đôi: phát hiện đèn hỏng lúc nhận để được đổi xe thì tốt hơn nhiều so với giải thích đèn hỏng lúc bị dừng. Nếu phát hiện giữa kỳ, báo cửa hàng sửa ngay thay vì để lâu, vì phần lỗi kỹ thuật của xe trên đường là rắc rối của người đang cầm lái trước hết.
+Với xe thuê, một nguồn lo riêng là các lỗi của chính chiếc xe: đèn chập chờn, còi hỏng, gương thiếu. Đây là lý do [buổi nhận xe kỹ lưỡng](/thue-xe/nhan-tra-xe/) có giá trị gấp đôi: phát hiện đèn hỏng lúc nhận để được đổi xe thì tốt hơn nhiều so với giải thích đèn hỏng lúc bị dừng. Nếu phát hiện giữa kỳ, báo cửa hàng sửa ngay thay vì để lâu, vì phần lỗi kỹ thuật của xe trên đường là rắc rối của người đang cầm lái trước hết.
 
 Cuối cùng, một thói quen nhỏ cho người hay quên: cất giấy phép lái ở đúng một chỗ duy nhất, ví dụ luôn túi trong bên trái hoặc luôn cùng ví. Người hay bị lúng túng lúc kiểm tra phần lớn không thiếu giấy tờ, chỉ không nhớ nó đang ở túi nào của chiếc áo nào.
 

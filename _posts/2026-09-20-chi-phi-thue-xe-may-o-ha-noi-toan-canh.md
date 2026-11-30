@@ -23,7 +23,7 @@ Với các dòng xe 50cc, xe máy điện hoặc xe đạp điện, giá cần h
 
 ## Tầng chi phí thứ hai: tiền cọc
 
-Tiền cọc là khoản chi phí dòng tiền, không phải chi tiêu, nhưng nó ảnh hưởng trực tiếp đến kế hoạch tài chính của bạn. Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Khoản này sẽ nằm ở cửa hàng suốt thời gian thuê và được hoàn lại khi bạn trả xe đúng hẹn, xe nguyên trạng theo biên bản.
+Tiền cọc là khoản chi phí dòng tiền, không phải chi tiêu, nhưng nó ảnh hưởng trực tiếp đến kế hoạch tài chính của bạn. [Mức đặt cọc thông thường](/thue-xe/dat-coc/) dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Khoản này sẽ nằm ở cửa hàng suốt thời gian thuê và được hoàn lại khi bạn trả xe đúng hẹn, xe nguyên trạng theo biên bản.
 
 Điểm cần lưu ý là dòng tiền này không nhỏ với người du lịch ngân sách hạn chế: nếu bạn thuê một tuần với khoản cọc mức trung bình, số tiền mặt cần chuẩn bị khi nhận xe gồm cả tiền thuê lẫn tiền cọc. Với thuê nhóm nhiều xe, khoản cọc nhân theo số xe. Hãy hỏi trước mức cọc cụ thể của dòng xe định thuê để mang đủ tiền mặt, vì đa số giao dịch cọc tại các cửa hàng nhỏ diễn ra bằng tiền mặt.
 
@@ -33,7 +33,7 @@ Cách bảo vệ khoản cọc của bạn cũng là một phần của quản l
 
 Xăng là khoản vận hành chính. Chi phí xăng, gửi xe và các khoản phát sinh thay đổi theo quãng đường, địa điểm, thời điểm và thói quen sử dụng, nên bất kỳ con số cụ thể nào cũng chỉ mang tính tham khảo cho từng chuyến đi. Với người chủ yếu đi lại trong nội thành, xăng thường chiếm phần nhỏ so với tiền thuê; các chuyến ra vùng ven hoặc ghé nhiều điểm trong ngày sẽ đẩy chi phí nhiên liệu lên rõ rệt. Cách ước tính thực tế nhất là lấy quãng đường dự kiến của chính mình nhân với mức tiêu hao trung bình của dòng xe, thay vì dùng con số chung của người khác.
 
-Phí gửi xe là khoản nhỏ nhưng cộng dồn nhanh: các bãi gửi quanh điểm tham quan, chợ và trung tâm thương mại tính phí theo địa điểm và loại khu vực, với mức thay đổi giữa các vùng trong thành phố. Nếu lịch trình của bạn gồm bốn điểm tham quan một ngày, tiền gửi xe có thể thành một khoản đáng kể. Chiến lược tiết kiệm đơn giản là chọn một bãi gửi trung tâm cho cả khu vực rồi đi bộ giữa các điểm gần nhau.
+Phí gửi xe là khoản nhỏ nhưng cộng dồn nhanh: các bãi gửi quanh điểm tham quan, chợ và trung tâm thương mại tính phí theo địa điểm và loại khu vực, với mức thay đổi giữa các vùng trong thành phố. Nếu lịch trình của bạn gồm bốn điểm tham quan một ngày, tiền gửi xe có thể thành một khoản đáng kể. Chiến lược tiết kiệm đơn giản là chọn [một bãi gửi trung tâm](/ky-nang/gui-xe-va-giu-xe/) cho cả khu vực rồi đi bộ giữa các điểm gần nhau.
 
 Rửa xe là khoản tùy chọn nhưng đáng kể với các chuyến dài: mưa bụi hoặc đường đất làm xe bẩn nhanh, và giá rửa ở các tiệm vỉa hè thay đổi theo khu vực. Không bắt buộc, nhưng trả một chiếc xe sạch sẽ luôn là cử chỉ đẹp và giúp buổi trả xe xuôn sẻ.
 

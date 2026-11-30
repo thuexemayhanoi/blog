@@ -29,7 +29,7 @@ Nếu phải đi mưa thường xuyên, áo mưa hai mảnh khóa kín ưu việ
 
 Trước mùa mưa hoặc trước một ngày có dự báo mưa, kiểm tra bốn điểm: độ mòn của lốp, độ ăn nhịp của phanh trước và phanh sau, đèn trước đèn sau, và gương chiếu hậu. Lốp mòn gần hết rãnh thì độ bám trên đường ướt giảm mạnh, đây là lúc cần thay hoặc báo ngay cửa hàng cho xe thuê. Đèn sau sáng là cách rẻ và hiệu quả nhất để xe phía sau nhìn thấy bạn từ xa trong mưa.
 
-Đối với xe thuê, các kiểm tra này nên làm ngay khi nhận xe, và mọi điểm bất thường cần ghi vào biên bản nhận xe. Khi trời bắt đầu mưa giữa chừng, hãy dừng ở nơi khô ráo và an toàn, mặc áo mưa xong xuôi rồi mới đi tiếp; vừa điều khiển xe vừa cố mặc áo mưa là một trong những nguyên nhân ngã xe phổ biến nhất vào mùa mưa.
+Đối với xe thuê, các kiểm tra này nên làm ngay khi nhận xe, và mọi điểm bất thường cần [ghi vào biên bản nhận xe](/thue-xe/nhan-tra-xe/). Khi trời bắt đầu mưa giữa chừng, hãy dừng ở nơi khô ráo và an toàn, mặc áo mưa xong xuôi rồi mới đi tiếp; vừa điều khiển xe vừa cố mặc áo mưa là một trong những nguyên nhân ngã xe phổ biến nhất vào mùa mưa.
 
 ## Tốc độ và khoảng cách trên đường ướt
 
@@ -51,7 +51,7 @@ Vạch sơn trắng trên đường, nắp cống, miệng bọng nước, gạc
 
 ## Đi qua vùng ngập nước
 
-Với vùng ngập cạn chưa tới nửa bánh xe, về số thấp, đi đều ga và chậm, giữ tua máy đủ để nước không tràn vào ống xả. Nếu có xe đi ngược chiều, chờ nó qua trước để sóng của nó không dâng vào xe mình. Sau khi ra khỏi vùng ngập, phanh nhè nhẹ vài lần cho má phanh khô lại rồi mới tăng tốc.
+Với vùng ngập cạn chưa tới nửa bánh xe, về số thấp, đi đều ga và chậm, giữ tua máy đủ để [nước không tràn vào ống xả](/xe-may/2026/10/14/xe-so-di-qua-doan-ngap-sau-mua-lon-giu-so-thap-va-ga-deu-de-nuoc-khong-tran-vao/). Nếu có xe đi ngược chiều, chờ nó qua trước để sóng của nó không dâng vào xe mình. Sau khi ra khỏi vùng ngập, phanh nhè nhẹ vài lần cho má phanh khô lại rồi mới tăng tốc.
 
 Vùng ngập sâu lên quá nửa bánh hoặc chảy mạnh thì tuyệt đối không cố đi qua: quay đầu tìm đường khác. Nước có thể tràn vào lọc gió khiến xe chết máy giữa chừng, và dòng nước chảy qua đường có thể cuốn cả người và xe. Với xe thuê, việc ép xe qua vùng ngập sâu còn có thể gây hư hỏng mà trách nhiệm không rõ ràng, vì vậy sự chủ động chọn đường khác luôn là lựa chọn đúng.
 

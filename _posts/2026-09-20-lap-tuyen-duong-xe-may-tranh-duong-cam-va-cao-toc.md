@@ -15,7 +15,7 @@ Một trong những trải nghiệm khó chịu nhất của người mới ch�
 
 ## Bắt đầu từ phân loại đường và xe của bạn
 
-Lập tuyến đúng bắt đầu bằng việc hiểu ba loại hạn chế thường gặp trong nội thành. Thứ nhất là đường một chiều: rất phổ biến ở phố cổ và các khu trung tâm, đổi hướng theo giờ ở một số tuyến. Thứ hai là đoạn cấm hoặc hạn chế xe máy: một số trục đường, đoạn cầu và vành đai cấm hoặc giới hạn xe hai bánh theo biển báo. Thứ ba là hạn chế theo giờ: một số tuyến cấm hoặc đổi chiều vào giờ cao điểm. Ba loại này đều được báo hiệu bằng biển báo tại chỗ, và biển báo luôn là căn cứ cuối cùng khi bạn phân vân.
+Lập tuyến đúng bắt đầu bằng việc hiểu ba loại hạn chế thường gặp trong nội thành. Thứ nhất là đường một chiều: rất phổ biến ở phố cổ và các khu trung tâm, đổi hướng theo giờ ở một số tuyến. Thứ hai là đoạn cấm hoặc hạn chế xe máy: một số trục đường, đoạn cầu và vành đai cấm hoặc giới hạn xe hai bánh theo biển báo. Thứ ba là [hạn chế theo giờ](/an-toan-phap-ly/2026/10/16/bien-cam-kem-bien-phu-ghi-khung-gio-doc-the-nao-de-biet-lenh-cam-co-ap-dung-luc/): một số tuyến cấm hoặc đổi chiều vào giờ cao điểm. Ba loại này đều được báo hiệu bằng biển báo tại chỗ, và biển báo luôn là căn cứ cuối cùng khi bạn phân vân.
 
 Với tuyến đi xa, thêm một lớp thứ tư: đường cao tốc và một số hầm đường bộ không cho xe máy lưu thông. Vì vậy khi ứng dụng gợi ý tuyến nhanh nhất cho ô tô, không có nghĩa là tuyến đó dành cho bạn. Luôn chọn chế độ đi xe máy trong ứng dụng bản đồ, và với những chặng liên tỉnh, hãy kiểm tra trước tuyến có đoạn nào bắt buộc qua cao tốc hay không để chọn quốc lộ thay thế.
 
@@ -23,7 +23,7 @@ Nguyên tắc tổng quát: quy định có thể thay đổi và điều kiện
 
 ## Dùng ứng dụng bản đồ đúng cách
 
-Ứng dụng bản đồ dùng cho xe máy cần ba thiết lập. Chọn chế độ phương tiện xe máy để tuyến được tính theo các đường cho phép xe hai bánh. Bật gợi ý đường tránh phà và cao tốc nếu ứng dụng có tùy chọn này. Và quan trọng nhất với an toàn: đặt hướng dẫn bằng giọng nói hoặc cần dừng xe ở nơi an toàn trước khi nhìn màn hình. Không bao giờ vừa chạy vừa đọc chỉ dẫn; nếu lỡ đi quá ngã rẽ, hãy chạy tiếp đến chỗ an toàn để dừng rồi tính lại, thay vì rẽ gấp hoặc quay đầu đột ngột.
+Ứng dụng bản đồ dùng cho xe máy cần ba thiết lập. Chọn chế độ phương tiện xe máy để tuyến được tính theo các đường cho phép xe hai bánh. Bật gợi ý đường tránh phà và cao tốc nếu ứng dụng có tùy chọn này. Và quan trọng nhất với an toàn: đặt hướng dẫn bằng giọng nói hoặc cần dừng xe ở nơi an toàn trước khi nhìn màn hình. Không bao giờ [vừa chạy vừa đọc chỉ dẫn](/kinh%20nghi%E1%BB%87m/2026/09/19/dung-ban-do-an-toan-tren-xe-may/); nếu lỡ đi quá ngã rẽ, hãy chạy tiếp đến chỗ an toàn để dừng rồi tính lại, thay vì rẽ gấp hoặc quay đầu đột ngột.
 
 Về cách dùng, hai thói quen đáng hình thành. Thói quen thứ nhất: xem trước toàn bộ tuyến một lượt trước khi xuất phát, nhớ ba đến bốn điểm mốc thay vì từng lệnh rẽ. Cách nhớ theo mốc giúp bạn không phụ thuộc hoàn toàn vào màn hình và kịp chuyển làn trước các ngã rẽ. Thói quen thứ hai: chạy thử tuyến mới vào lúc đường vắng trước khi dùng nó vào giờ cao điểm, ví dụ cuối tuần cho tuyến đi làm tuần sau.
 
@@ -35,7 +35,7 @@ Một lưu ý riêng cho du khách: tên đường Hà Nội lặp lại theo c�
 
 Khi đã lỡ đi vào đường một chiều theo hướng sai, cách xử lý đúng là dừng ngay vào lề an toàn, xuống xe và đẩy bộ qua đoạn ngắn, hoặc rẽ vào ngõ song song hợp lệ để thoát ra. Cách xử lý sai là quay đầu giữa dòng hoặc chạy ngược chiều tiếp với hy vọng gần ngõ thoát. Vài trăm mét đẩy xe trong tủi thân vẫn an toàn và rẻ hơn một biên bản vi phạm hoặc cú va chạm đầu trực diện.
 
-Với điểm quay đầu, hãy lên kế hoạch trước thay vì quyết định giữa đường. Các điểm quay đầu hợp lệ gồm ngã ba có làn rẽ, đoạn đường có vạch cho phép quay đầu, và các vòng xuyến. Quay đầu đột ngột qua dải phân cách hoặc trước đầu xe bus đang tiến lại là hai hành vi vừa vi phạm vừa nguy hiểm bậc nhất trong giao thông đô thị. Kỹ năng qua vòng xuyến và nút giao lớn đã có bài riêng, đáng đọc nếu bạn chưa quen kiểu giao cắt này của Hà Nội.
+Với điểm quay đầu, hãy lên kế hoạch trước thay vì quyết định giữa đường. Các điểm quay đầu hợp lệ gồm ngã ba có làn rẽ, đoạn đường có vạch cho phép quay đầu, và các vòng xuyến. Quay đầu đột ngột qua dải phân cách hoặc trước đầu xe bus đang tiến lại là hai hành vi vừa vi phạm vừa nguy hiểm bậc nhất trong giao thông đô thị. [Kỹ năng qua vòng xuyến và nút giao lớn](/kinh%20nghi%E1%BB%87m/2026/09/19/di-qua-vong-xuyen-va-nut-giao-lon-o-ha-noi/) đã có bài riêng, đáng đọc nếu bạn chưa quen kiểu giao cắt này của Hà Nội.
 
 ## Lưu trữ tuyến và lập phương án dự phòng
 

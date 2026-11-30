@@ -23,7 +23,7 @@ Ngày phỏng vấn có một đặc thù: bạn không kiểm soát được gi
 
 Đặt xe từ hôm trước, đừng sáng hôm ấy mới gọi, vì buổi sáng ngày phỏng vấn cần dành toàn bộ sự bình tĩnh cho nội dung chứ không phải cho chuyện phương tiện. Khi đặt, nói rõ với cửa hàng đây là xe đi phỏng vấn để được chiếc sạch và đáng tin về máy móc, một chiếc xe chết máy giữa cầu lúc tám giờ sáng là kịch bản không ai muốn.
 
-Chạy thử tuyến trước một ngày nếu địa điểm lạ. Chạy thử cho bạn ba thứ: biết thật chính xác thời gian di chuyển, biết chỗ để xe, và biết mình sẽ xuống xe ở cánh cửa nào của tòa nhà. Chỗ để xe của các tòa nhà văn phòng thường có cổng riêng cho xe máy, chạy thử giúp bạn khỏi vòng quanh khối nhà năm phút vào đúng giờ quan trọng. Nếu không chạy thử được, xem ảnh phố trên bản đồ và dò trước chỗ để xe qua ứng dụng bản đồ có ảnh đường phố.
+Chạy thử tuyến trước một ngày nếu địa điểm lạ. Chạy thử cho bạn ba thứ: biết thật chính xác thời gian di chuyển, biết chỗ để xe, và biết mình sẽ xuống xe ở cánh cửa nào của tòa nhà. [Chỗ để xe của các tòa nhà văn phòng](/kinh%20nghi%E1%BB%87m/2026/09/19/gui-xe-thue-tai-chung-cu-va-toa-nha-van-phong/) thường có cổng riêng cho xe máy, chạy thử giúp bạn khỏi vòng quanh khối nhà năm phút vào đúng giờ quan trọng. Nếu không chạy thử được, xem ảnh phố trên bản đồ và dò trước chỗ để xe qua ứng dụng bản đồ có ảnh đường phố.
 
 Tính giờ đi dư ba mươi phút so với thời gian chạy thử. Khoảng dư này che cho mọi biến số: kẹt xe bất thường, trời mưa phải đi chậm, đổ xăng, hoặc tới nơi rồi cần năm phút vào nhà vệ sinh chỉnh trang phục. Tới sớm mười lăm phút là đẹp, tới sớm một tiếng thì ngồi quán gần đó, đừng vào phòng nhân sự quá sớm làm mất nhịp chờ đợi của họ.
 

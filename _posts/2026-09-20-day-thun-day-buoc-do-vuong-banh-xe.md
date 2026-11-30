@@ -35,7 +35,7 @@ Lưới buộc là công cụ đáng giá tiếp theo sau dây thun, đặc bi�
 
 ## Chở đồ dạng dài và cồng kềnh
 
-Đồ dài như ống nhựa, cây gậy, thùng các tông dài đòi hỏi cách buộc riêng. Đồ dài phải nằm dọc theo xe, buộc ít nhất hai điểm, đầu trước kẹp bằng chân hoặc tay lái phần dưới, đầu sau buộc vào giá. Không bao giờ để đồ dài nhô ngang qua thân xe: nó quét trúng người đi đường ở các đoạn đông và làm xe mất thăng bằng khi vào cua. Đồ cồng kềnh nhưng nhẹ như thùng xốp, buộc theo hình chữ thập và kiểm tra rung. Nếu chuyến đi đòi hỏi nhiều hơn thế, cân nhắc gọi xe ôm tải hoặc giao hàng, vì có ngưỡng mà xe máy không phải công cụ phù hợp nữa, và nhận ra ngưỡng đó cũng là một kỹ năng.
+Đồ dài như ống nhựa, cây gậy, thùng các tông dài đòi hỏi cách buộc riêng. Đồ dài phải nằm dọc theo xe, buộc ít nhất hai điểm, đầu trước kẹp bằng chân hoặc tay lái phần dưới, đầu sau buộc vào giá. Không bao giờ [để đồ dài nhô ngang qua thân xe](/ky-nang/2026/10/15/hang-buoc-sau-xe-may-duoc-rong-nho-va-cao-toi-da-bao-nhieu-tu-do-bang-gang-tay-s/): nó quét trúng người đi đường ở các đoạn đông và làm xe mất thăng bằng khi vào cua. Đồ cồng kềnh nhưng nhẹ như thùng xốp, buộc theo hình chữ thập và kiểm tra rung. Nếu chuyến đi đòi hỏi nhiều hơn thế, cân nhắc gọi xe ôm tải hoặc giao hàng, vì có ngưỡng mà xe máy không phải công cụ phù hợp nữa, và nhận ra ngưỡng đó cũng là một kỹ năng.
 
 ## Khi xe có dấu hiệu dây vướng đang chạy
 
@@ -49,7 +49,7 @@ Với người thuê dài hạn hay chở đồ, hai lời khuyên thực tế. 
 
 ## Bài học từ các chuyến chở hoa và cây cảnh
 
-Một dạng đồ đặc thù của Hà Nội hay quên tính đến là hoa và cây cảnh: chậu cây có đất, cành cây nhọn lan, các bó hoa dài. Đất trong chậu rung theo đường và tràn ra nếu chậu kê nghiêng; giải pháp là đặt chậu trong túi nilon lớn buộc miệng, kê lên sàn xe kẹp chân thay vì trên giá sau cao. Bó hoa dài nằm dọc và buộc hai điểm như đồ dài khác, chú ý phần đầu hoa che không vướng mắt người sau nhìn gương. Cành gai nhọn cần bọc giấy hoặc vải quanh phần nhọn, vì một cành lan hoặc hoa hồng vung ra có thể quệt vào người đi đường. Chở sống và chở đồ khô khác nhau ở chỗ vật sống có xu hướng rơi theo cách khó đoán, nên buộc dư sức chắc luôn đáng.
+Một dạng đồ đặc thù của Hà Nội hay quên tính đến là [hoa và cây cảnh](/ky-nang/2026/10/04/cho-hoa-cay-canh-tren-xe-may-an-toan/): chậu cây có đất, cành cây nhọn lan, các bó hoa dài. Đất trong chậu rung theo đường và tràn ra nếu chậu kê nghiêng; giải pháp là đặt chậu trong túi nilon lớn buộc miệng, kê lên sàn xe kẹp chân thay vì trên giá sau cao. Bó hoa dài nằm dọc và buộc hai điểm như đồ dài khác, chú ý phần đầu hoa che không vướng mắt người sau nhìn gương. Cành gai nhọn cần bọc giấy hoặc vải quanh phần nhọn, vì một cành lan hoặc hoa hồng vung ra có thể quệt vào người đi đường. Chở sống và chở đồ khô khác nhau ở chỗ vật sống có xu hướng rơi theo cách khó đoán, nên buộc dư sức chắc luôn đáng.
 
 ## Tóm gọn các bước trước khi lăn bánh với đồ buộc
 

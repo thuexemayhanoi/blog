@@ -15,7 +15,7 @@ Người thuê xe máy theo tháng ở Hà Nội thường có hai nơi để xe
 
 ## Bãi ở đầu nhà: an toàn đêm là ưu tiên số một
 
-Xe về nhà thường đỗ qua đêm, chục tiếng mỗi đêm suốt cả tháng, nên đầu nhà cần tiêu chí an toàn cao hơn tiện lợi. Bãi gửi có người trực đêm hoặc camera là lớp bảo vệ tốt nhất. Nhà tập thể có tầng hầm gửi xe với khoá cổng giờ giấc cũng là lựa chọn đáng giá. Đỗ trên vỉa hè trước nhà mỗi đêm, dù quen thuộc và không tốn vé, là quyết định bạn chấp nhận rủi ro trộm cắp và va chạm từ xe cộ qua lại cho cả kỳ thuê dài hạn. Nếu buộc phải đỗ ngoài, chọn chỗ có cột đèn, camera nhà dân hướng ra, và dùng khóa bánh hoặc khóa đĩa mỗi đêm; hai loại khóa này rẻ hơn rất nhiều so với một khoản khấu trừ từ tiền cọc khi xe biến mất hoặc bị phá.
+Xe về nhà thường đỗ qua đêm, chục tiếng mỗi đêm suốt cả tháng, nên đầu nhà cần tiêu chí an toàn cao hơn tiện lợi. Bãi gửi có người trực đêm hoặc camera là lớp bảo vệ tốt nhất. Nhà tập thể có tầng hầm gửi xe với khoá cổng giờ giấc cũng là lựa chọn đáng giá. Đỗ trên vỉa hè trước nhà mỗi đêm, dù quen thuộc và không tốn vé, là quyết định bạn chấp nhận rủi ro trộm cắp và va chạm từ xe cộ qua lại cho cả kỳ thuê dài hạn. Nếu buộc phải đỗ ngoài, chọn chỗ có cột đèn, camera nhà dân hướng ra, và dùng khóa bánh hoặc khóa đĩa mỗi đêm; hai loại khóa này rẻ hơn rất nhiều so với một [khoản khấu trừ từ tiền cọc](/thue-xe/dat-coc/) khi xe biến mất hoặc bị phá.
 
 Về chi phí, vé tháng gần như luôn rẻ hơn vé lẻ nhân số buổi. Mức giá vé tháng khác nhau theo khu vực và loại bãi, nên cách đúng là hỏi trực tiếp vài bãi quanh nhà và so sánh, vì chi phí thực tế thay đổi theo thời điểm, địa điểm, quãng đường và mức sử dụng. Điểm đáng hỏi kèm: bãi có chấm vé qua đêm dài không, có giữ xe quá vài ngày nếu bạn vắng mặt, và giờ đóng mở có khớp lịch của bạn không.
 
@@ -37,7 +37,7 @@ Một lưu ý nhỏ cho người thuê dài hạn nghiêm túc: giữ vé gửi 
 Đi kh
 ảo sát bãi, đừng chỉ hỏi giá. Bốn điểm đáng nhìn bằng mắt: hệ thống mái che phủ hết diện tích đỗ hay chỉ một phần; sàn có được kê cao hoặc thoát nước tốt, vì sàn ngập sau mưa làm han gỉ phần dưới xe; luồng xe ra vào có tách khỏi lối đi bộ; và cuối cùng, thái độ người trông bãi khi bạn hỏi về quy trình nếu xe bị trầy hoặc mất đồ trong bãi. Cách bãi trả lời câu hỏi giả định này nói lên kinh nghiệm xử lý sự cố của họ. Bãi trả lời rõ ràng có quy trình, có camera trích xuất được, là bãi đã từng xử lý và biết mình đang làm gì.
 
-Với người đi xe điện, thêm hai câu hỏi: bãi có ổ cắm sạc được phép dùng không, và chính sách về xe điện qua đêm. Một số bãi chưa quen với xe điện và cần trao đổi trước, thay vì cắm sạc tự ý. Chủ đề lập kế hoạch pin hàng ngày cho xe điện đã có bài riêng, gắn với gửi xe là câu hỏi sạc qua đêm ở đầu nhà, đáng sắp xếp ngay tuần đầu tiên.
+Với người đi xe điện, thêm hai câu hỏi: bãi có ổ cắm sạc được phép dùng không, và chính sách về xe điện qua đêm. Một số bãi chưa quen với xe điện và cần trao đổi trước, thay vì cắm sạc tự ý. Chủ đề [lập kế hoạch pin hàng ngày cho xe điện](/kinh%20nghi%E1%BB%87m/2026/09/19/lap-ke-hoach-pin-xe-dien-hang-ngay/) đã có bài riêng, gắn với gửi xe là câu hỏi sạc qua đêm ở đầu nhà, đáng sắp xếp ngay tuần đầu tiên.
 
 
 ## Mùa mưa và mùa đông: điều chỉnh thói quen gửi
@@ -47,7 +47,7 @@ Hai mùa của Hà Nội thử thách việc gửi xe theo cách khác nhau. Mù
 ## Khi phải gửi xe ở nơi lạ
 
 Người thuê dài hạn đôi khi phải đỗ ở nơi không quen: đi công tác trong nội thành khác, dự tiệc tối ở khu vực mới, hoặc ghé chợ xa. Ba quy tắc nhanh cho nơi lạ: đỗ nơi có người trông và có vé, kể cả khi vỉa hè có vẻ vô hại; chụp nhanh tình trạng xung quanh xe và vị trí đỗ trước khi rời đi; và không đỗ chặn lối vào của nhà dân hoặc cửa hàng, vì xe bị dời bởi chủ nhà là ki
-ểu sự cố khó đòi lại nguyên vẹn. Nếu đỗ qua đêm ở khu vực lạ, ưu tiên bãi có người trực đêm và chuẩn bị trả mức giá cao hơn bình thường một chút; phần chênh đó là tiền mua sự an tâm cho chiếc xe đang chịu khoản cọc của bạn.
+ểu sự cố khó đòi lại nguyên vẹn. Nếu [đỗ qua đêm ở khu vực lạ](/kinh%20nghi%E1%BB%87m/2026/09/19/gui-xe-ban-dem-va-an-toan-xe-thue/), ưu tiên bãi có người trực đêm và chuẩn bị trả mức giá cao hơn bình thường một chút; phần chênh đó là tiền mua sự an tâm cho chiếc xe đang chịu khoản cọc của bạn.
 
 
 ## Bố trí hai đầu khi lịch thay đổi

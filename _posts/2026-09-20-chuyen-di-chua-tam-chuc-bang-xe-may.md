@@ -21,7 +21,7 @@ Thời điểm nên đi: ngày thường trong tuần vắng hơn hẳn, sáng s
 
 ## Tuyến đường và cách chia chặng
 
-Từ Hà Nội, đi theo trục hướng nam, tuyến đường lớn thẳng và nhựa tốt, gần sáu mươi cây số tới khu vực huyện Kim Bảng của Hà Nam. Chặng này không có cung dốc, xe ga hay xe số đều thoải mái. Buổi sáng trục hướng nam có xe tải và xe khách tuyến tỉnh, đi đúng làn và không chạy sát đoàn xe khách. Dừng nghỉ một lần ở giữa chặng là đủ, đến nơi trước chín giờ rưỡi để có trọn buổi sáng tươi nhất trong khu.
+Từ Hà Nội, đi theo trục hướng nam, tuyến đường lớn thẳng và nhựa tốt, gần sáu mươi cây số tới khu vực huyện Kim Bảng của Hà Nam. Chặng này không có cung dốc, xe ga hay xe số đều thoải mái. Buổi sáng trục hướng nam có xe tải và xe khách tuyến tỉnh, đi đúng làn và không chạy sát đoàn xe khách. [Dừng nghỉ một lần ở giữa chặng](/cung-duong/2026/10/04/diem-nghi-chan-tren-duong-di-chua-tam-chuc-bang-xe-may/) là đủ, đến nơi trước chín giờ rưỡi để có trọn buổi sáng tươi nhất trong khu.
 
 Gửi xe ở các bãi quanh cổng khu, chọn bãi có người trông, lấy vé và chụp ảnh mốc. Nếu nhóm đi nhiều xe, hẹn chỗ đợi cụ thể thay vì gọi điện giữa bãi đông, sóng và ồn lúc đông người khiến điện thoại khó dùng.
 
@@ -41,7 +41,7 @@ Trong khu, các điểm chính gồm tam quan, các điện thờ và khu vườ
 
 Xung quanh khu có dịch vụ ăn uống, giá cả hợp lý hơn nếu bạn ăn xa cổng chút. Bữa trưa nên ăn đầy đủ vì buổi chiều còn chặng sáu mươi cây số về. Sau bữa trưa, nếu còn sức, đi nốt phần khu chưa xem hoặc ngồi nghỉ ở khu vườn chờ giờ về. Rời khu trước ba giờ chiều mùa đông để không chạy đoạn cuối trong tối, trước bốn giờ rưỡi mùa hè. Chặng về theo đúng trục cũ, cuối chiều đông xe tải, giữ làn và khoảng cách, về tới nội thành trước giờ cao điểm tối là đẹp.
 
-Trả xe trong ngày: cửa hàng làm việc tới hai mươi mốt giờ, khe hở vừa phải, nhưng buổi lễ người mệt nhanh vì đi bộ, đừng dồn việc trả xe vào sát giờ.
+[Trả xe trong ngày](/thue-xe/nhan-tra-xe/): cửa hàng làm việc tới hai mươi mốt giờ, khe hở vừa phải, nhưng buổi lễ người mệt nhanh vì đi bộ, đừng dồn việc trả xe vào sát giờ.
 
 ## Một vài lưu ý về phép lịch sự nơi thờ tự
 
@@ -57,7 +57,7 @@ Một chi tiết hay quên: nhà vệ sinh ở các khu trong có khi xa điểm
 
 ## Nếu muốn ghép thêm điểm quanh đó
 
-Vùng Hà Nam quanh Tam Chúc còn có các điểm khác có thể ghép trong cùng ngày với người còn sức: các khu động núi đá và di tích gần đó. Cách ghép an toàn là chọn một điểm thôi và đặt nó sau Tam Chúc, ăn trưa xong mới đi, vì tham quan cụm chùa luôn tốn nhiều hơn dự kiến. Nhóm nào đi kiểu chiều còn hai ba điểm thường kết thúc ngày bằng việc bỏ dở điểm cuối và chạy về trong tối. Nếu các thành viên muốn đi nhiều, cân nhắc chuyển cả chuyến sang phương án hai ngày một đêm, nghỉ lại vùng đó, chất lượng trải nghiệm cao hơn hẳn so với cố nhồi.
+Vùng Hà Nam quanh Tam Chúc còn có các điểm khác có thể ghép trong cùng ngày với người còn sức: [các khu động núi đá](/cung-duong/2026/10/16/ngu-dong-thi-son-kim-bang-bang-xe-may-nam-hang-nui-da-voi-va-cach-ghep-voi-chuye/) và di tích gần đó. Cách ghép an toàn là chọn một điểm thôi và đặt nó sau Tam Chúc, ăn trưa xong mới đi, vì tham quan cụm chùa luôn tốn nhiều hơn dự kiến. Nhóm nào đi kiểu chiều còn hai ba điểm thường kết thúc ngày bằng việc bỏ dở điểm cuối và chạy về trong tối. Nếu các thành viên muốn đi nhiều, cân nhắc chuyển cả chuyến sang phương án hai ngày một đêm, nghỉ lại vùng đó, chất lượng trải nghiệm cao hơn hẳn so với cố nhồi.
 
 Và như mọi chuyến đi lễ xa bằng xe máy, hãy để phần thiêng của buổi lễ được trọn vẹn: điện thoại đủ pin, bình tĩnh với dòng người, và một chiếc xe đã được kiểm tra từ sáng sớm.
 

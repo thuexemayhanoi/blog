@@ -19,7 +19,7 @@ Xe điện phản ứng với ga trực tiếp và tức thì hơn xe xăng, kh�
 
 ## Phanh và phanh tái sinh
 
-Nhiều xe điện có phanh tái sinh, tức là khi bạn thả ga hoặc phanh nhẹ, xe chuyển động năng thành điện nạp lại pin, đồng thời tạo một lực hãm nhẹ. Cảm giác này khác với xe xăng: xe tự chậm lại dù bạn không bóp phanh, và bạn có thể điều khiển phần lớn tốc độ đi phố chỉ bằng ga. Lợi ích lớn nhất là giảm phụ thuộc phanh tay ở dòng xe cờ, giúp phanh bền hơn trong phố. Nhưng cũng lưu ý rằng lực hãm của phanh tái sinh có giới hạn, và phanh cơ vẫn là thứ dừng xe thật sự khi cần gấp. Lần đầu đi, hãy thử cảm nhận mức hãm khi thả ga ở đoạn vắng để biết xe tự chậm cỡ nào, và luôn bóp phanh thật sự khi cần dừng hẳn.
+Nhiều xe điện có [phanh tái sinh](/xe-may/2026/10/03/xe-dien-va-phanh-tai-sinh-lam-quen-lan-dau/), tức là khi bạn thả ga hoặc phanh nhẹ, xe chuyển động năng thành điện nạp lại pin, đồng thời tạo một lực hãm nhẹ. Cảm giác này khác với xe xăng: xe tự chậm lại dù bạn không bóp phanh, và bạn có thể điều khiển phần lớn tốc độ đi phố chỉ bằng ga. Lợi ích lớn nhất là giảm phụ thuộc phanh tay ở dòng xe cờ, giúp phanh bền hơn trong phố. Nhưng cũng lưu ý rằng lực hãm của phanh tái sinh có giới hạn, và phanh cơ vẫn là thứ dừng xe thật sự khi cần gấp. Lần đầu đi, hãy thử cảm nhận mức hãm khi thả ga ở đoạn vắng để biết xe tự chậm cỡ nào, và luôn bóp phanh thật sự khi cần dừng hẳn.
 
 ## Quản lý pin trên hành trình
 
@@ -27,7 +27,7 @@ Với xe xăng, bạn theo dõi vạch xăng và đổ khi gần hết. Với xe
 
 ## Thói quen sạc hợp lý
 
-Xe điện thuê thường đi kèm bộ sạc, và thói quen sạc của bạn ảnh hưởng trực tiếp đến trải nghiệm mỗi sáng. Cách đơn giản là sạc mỗi tối hoặc mỗi khi pin xuống mức nửa, tùy tần suất đi. Sạc qua đêm trong phòng có nguồn điện an toàn là chuyện phổ biến với xe điện nhỏ, nhưng hãy làm theo hướng dẫn của bộ sạc và nơi cho thuê về cách sạc đúng cho chiếc xe đó. Tránh để pin cạn kiệt hoàn toàn thường xuyên rồi mới sạc, vì cách dùng đó bất lợi cho pin. Nếu bạn ở khu trọ hoặc chung cư, hỏi trước chủ nhà hoặc ban quản lý về chỗ cắm an toàn, không nối dây dài qua hành lang. Mọi chi tiết về bộ sạc, pin và phạm vi đi của xe điện thuê nên được trao đổi rõ với nơi cho thuê ngay khi nhận xe.
+Xe điện thuê thường đi kèm bộ sạc, và thói quen sạc của bạn ảnh hưởng trực tiếp đến trải nghiệm mỗi sáng. Cách đơn giản là sạc mỗi tối hoặc mỗi khi pin xuống mức nửa, tùy tần suất đi. Sạc qua đêm trong phòng có nguồn điện an toàn là chuyện phổ biến với xe điện nhỏ, nhưng hãy làm theo hướng dẫn của bộ sạc và nơi cho thuê về cách sạc đúng cho chiếc xe đó. Tránh để pin cạn kiệt hoàn toàn thường xuyên rồi mới sạc, vì cách dùng đó bất lợi cho pin. Nếu bạn ở khu trọ hoặc chung cư, hỏi trước chủ nhà hoặc ban quản lý về [chỗ cắm an toàn](/xe-may/2026/10/15/sac-xe-may-dien-thue-o-chung-cu-hoac-nha-tro-chon-cho-cam-gio-sac-va-dau-hieu-pi/), không nối dây dài qua hành lang. Mọi chi tiết về bộ sạc, pin và phạm vi đi của xe điện thuê nên được trao đổi rõ với nơi cho thuê ngay khi nhận xe.
 
 ## Đi xe điện trong mưa và đường ngập
 
@@ -39,7 +39,7 @@ Vài chi tiết nhỏ làm nên sự khác biệt trong những ngày đầu. Xe
 
 ## Trao đổi với nơi cho thuê về xe điện
 
-Với xe điện thuê, buổi nhận xe nên có thêm vài câu hỏi riêng: pin hiện còn khoảng bao nhiêu phần trăm, bộ sạc kèm xe ở đâu, quãng đường ước tính đầy pin với chiếc xe này là bao nhiêu, và có ứng dụng theo dõi pin không nếu xe có kết nối. Cũng đáng hỏi về các điểm sạc hoặc chỗ sạc phù hợp nếu bạn thuê dài ngày, và cách xử lý nếu xe hết pin giữa đường. Tình trạng sẵn có của từng loại xe điện thay đổi theo thời gian, nên thay vì giả định, hãy liên hệ để xác nhận các loại xe điện hiện có và tình trạng của chúng. Người cho thuê cũng là nguồn tư vấn tốt về xe nào phù hợp với lộ trình hằng ngày của bạn, vì họ nắm rõ đặc tính từng xe trong đội của mình hơn mọi tài liệu quảng cáo.
+Với xe điện thuê, [buổi nhận xe](/thue-xe/nhan-tra-xe/) nên có thêm vài câu hỏi riêng: pin hiện còn khoảng bao nhiêu phần trăm, bộ sạc kèm xe ở đâu, quãng đường ước tính đầy pin với chiếc xe này là bao nhiêu, và có ứng dụng theo dõi pin không nếu xe có kết nối. Cũng đáng hỏi về các điểm sạc hoặc chỗ sạc phù hợp nếu bạn thuê dài ngày, và cách xử lý nếu xe hết pin giữa đường. Tình trạng sẵn có của từng loại xe điện thay đổi theo thời gian, nên thay vì giả định, hãy liên hệ để xác nhận các loại xe điện hiện có và tình trạng của chúng. Người cho thuê cũng là nguồn tư vấn tốt về xe nào phù hợp với lộ trình hằng ngày của bạn, vì họ nắm rõ đặc tính từng xe trong đội của mình hơn mọi tài liệu quảng cáo.
 
 ## Đỗ xe và bảo vệ pin dưới nắng
 

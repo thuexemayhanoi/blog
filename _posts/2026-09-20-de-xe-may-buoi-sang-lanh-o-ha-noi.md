@@ -27,15 +27,15 @@ Thói quen đáng nói nhất là vặn ga mạnh ngay khi máy vừa nổ để
 
 ## Sáng lạnh thường đi kèm các hiện tượng nào
 
-Ngoài tiếng đề chậm hơn, buổi sáng lạnh còn mang theo vài điều đáng chú ý. Kính mũ bảo hiểm dễ bị mờ hơi thở hơn, nên hạ visor sau khi đã đi được một đoạn. Tay lái và tay cầm lạnh khiến các thao tác kém nhạy hơn, nên găng tay mỏng có lót giữ nhiệt đáng mang theo hơn găng dày cứng. Đường có thể ẩm sương ở các đoạn cầu và ven sông dù phố khô ráo. Đèn xe nên bật sớm vì trời sáng muộn. Tất cả các chi tiết nhỏ này gộp lại thành thói quen buổi sáng mùa lạnh riêng, tách biệt với mùa nắng nóng quen thuộc.
+Ngoài tiếng đề chậm hơn, buổi sáng lạnh còn mang theo vài điều đáng chú ý. [Kính mũ bảo hiểm dễ bị mờ hơi thở](/ky-nang/2026/10/15/kinh-mu-bao-hiem-mo-hoi-khi-troi-mua-lanh-giu-tam-nhin-ma-van-lai-an-toan/) hơn, nên hạ visor sau khi đã đi được một đoạn. Tay lái và tay cầm lạnh khiến các thao tác kém nhạy hơn, nên găng tay mỏng có lót giữ nhiệt đáng mang theo hơn găng dày cứng. Đường có thể ẩm sương ở các đoạn cầu và ven sông dù phố khô ráo. Đèn xe nên bật sớm vì trời sáng muộn. Tất cả các chi tiết nhỏ này gộp lại thành thói quen buổi sáng mùa lạnh riêng, tách biệt với mùa nắng nóng quen thuộc.
 
 ## Những lần đề không nổ: kiểm tra gì trước
 
-Nếu đã đề vài lần mà xe không nổ, dừng lại và nhìn nhanh các thứ cơ bản: công tắc điện có đang ở đúng vị trí, chân chống có được gạt lên nếu xe yêu cầu, đèn báo nhiên liệu có báo cạn, và nếu là xe số thì có để nhầm số thay vì vị trí trung gian khi đề. Đây là những nguyên nhân phổ biến hơn nhiều so với hư hỏng thật sự, và mất một phút kiểm tra rẻ hơn nhiều lần đề tiếp kiệt pin. Đặc biệt với xe thuê mà bạn mới dùng vài ngày, vị trí công tắc và cách khóa của từng dòng xe khác nhau là điều dễ lẫn nhất vào buổi sáng còn mơ ngủ.
+Nếu đã [đề vài lần mà xe không nổ](/xe-may/2026/10/01/xe-thue-khong-no-may-buoi-sang-chan-doan-nhanh-truoc-khi-goi/), dừng lại và nhìn nhanh các thứ cơ bản: công tắc điện có đang ở đúng vị trí, chân chống có được gạt lên nếu xe yêu cầu, đèn báo nhiên liệu có báo cạn, và nếu là xe số thì có để nhầm số thay vì vị trí trung gian khi đề. Đây là những nguyên nhân phổ biến hơn nhiều so với hư hỏng thật sự, và mất một phút kiểm tra rẻ hơn nhiều lần đề tiếp kiệt pin. Đặc biệt với xe thuê mà bạn mới dùng vài ngày, vị trí công tắc và cách khóa của từng dòng xe khác nhau là điều dễ lẫn nhất vào buổi sáng còn mơ ngủ.
 
 ## Bao lâu thì nên dừng đề và hỏi hỗ trợ
 
-Không có con số chung cho mọi xe, nhưng nếu bạn đã đề nhiều lần với khoảng nghỉ hợp lý mà máy không có dấu hiệu nổ, hoặc nghe tiếng động bất thường khi đề, thì việc tiếp tục bấm đề chỉ làm pin yếu thêm. Với xe thuê, đây là lúc nhắn cho nơi cho thuê mô tả tình trạng: đã làm gì, xe phản ứng thế nào, có đèn báo gì sáng lên không. Mô tả rõ ràng giúp bên cho thuê đánh giá nhanh vấn đề từ xa, và nhiều khi chỉ là một thao tác bạn chưa biết trên dòng xe đó. Việc hỏi sớm luôn tốt hơn việc để pin kiệt và xe kẹt ở chỗ đỗ vào giờ đi làm.
+Không có con số chung cho mọi xe, nhưng nếu bạn đã đề nhiều lần với khoảng nghỉ hợp lý mà máy không có dấu hiệu nổ, hoặc nghe tiếng động bất thường khi đề, thì việc tiếp tục bấm đề chỉ làm pin yếu thêm. Với xe thuê, đây là lúc [nhắn cho nơi cho thuê mô tả tình trạng](/thue-xe/su-co/): đã làm gì, xe phản ứng thế nào, có đèn báo gì sáng lên không. Mô tả rõ ràng giúp bên cho thuê đánh giá nhanh vấn đề từ xa, và nhiều khi chỉ là một thao tác bạn chưa biết trên dòng xe đó. Việc hỏi sớm luôn tốt hơn việc để pin kiệt và xe kẹt ở chỗ đỗ vào giờ đi làm.
 
 ## Không tự tháo hay can thiệp máy lạnh sáng
 

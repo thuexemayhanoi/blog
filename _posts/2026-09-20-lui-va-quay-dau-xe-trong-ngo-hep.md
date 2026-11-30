@@ -39,11 +39,11 @@ Ngõ Hà Nội là không gian sống của dân cư: dây phơi, xe đạp củ
 
 ## Lùi vào lối gửi xe trong nhà
 
-Lùi vào lối gửi xe giữa hai xe đã đỗ là bài thi thực hành của riêng ngõ Hà Nội. Bí quyết nằm ở điểm mốc: trước khi lùi, nhìn qua vai xác định một điểm mốc trên tường hoặc trên xe bên phải sao cho khi gương phải của bạn song song với điểm đó thì xe vào đúng khoảng. Lùi theo điểm mốc này, đừng nhìn hai bên liên tục vì nhìn hai bên làm tay lái dao động. Khi xe đã vào nửa sau, chỉnh thẳng bằng các nhịp ngắn, và chống chân kết thúc ở vị trí giữa hai lối, không nghiêng hẳn về một bên vì xe bên cạnh có thể bị lôi đổ. Với xe thuê, gập gương trước khi lùi vào lối hẹp là thao tác nên thành phản xạ, vì phần lớn vết xước gương xảy ra ở chính giây cuối cùng này.
+Lùi vào lối gửi xe giữa hai xe đã đỗ là bài thi thực hành của riêng ngõ Hà Nội. Bí quyết nằm ở điểm mốc: trước khi lùi, nhìn qua vai xác định một điểm mốc trên tường hoặc trên xe bên phải sao cho khi gương phải của bạn song song với điểm đó thì xe vào đúng khoảng. Lùi theo điểm mốc này, đừng nhìn hai bên liên tục vì nhìn hai bên làm tay lái dao động. Khi xe đã vào nửa sau, chỉnh thẳng bằng các nhịp ngắn, và chống chân kết thúc ở vị trí giữa hai lối, không nghiêng hẳn về một bên vì xe bên cạnh có thể bị lôi đổ. Với xe thuê, [gập gương trước khi lùi vào lối hẹp](/xe-may/2026/10/15/gap-guong-xe-tay-ga-khi-dat-qua-khe-hep-va-xep-xe-o-bai-gui-gap-dung-chieu-chinh/) là thao tác nên thành phản xạ, vì phần lớn vết xước gương xảy ra ở chính giây cuối cùng này.
 
 ## Xe ga và xe số trong thao tác hẹp
 
-Xe ga và xe số có chút khác biệt trong ngõ. Xe ga nặng phần sau, khi lùi bằng chân cần giữ thẳng phần đuôi xe nhiều hơn, nếu không đuôi xe dễ vung sang phía đối trọng. Xe số nhẹ hơn nhưng có cần côn, khi xoay bằng cách đẩy tới, giữ côn nhẹ để bánh trước lăn tự do giúp các nhịp đẩy mượt hơn. Người mới làm quen xe ga thuê thường gặp rắc rối khi lùi vì phản xạ vặn tay ga khi xe nặng, nên hãy nhớ nguyên tắc: khi lùi, tay phải chỉ giữ phanh, mọi chuyển động bằng chân, ga bằng không.
+Xe ga và xe số có chút khác biệt trong ngõ. Xe ga nặng phần sau, khi lùi bằng chân cần giữ thẳng phần đuôi xe nhiều hơn, nếu không đuôi xe dễ vung sang phía đối trọng. Xe số nhẹ hơn nhưng có cần côn, khi xoay bằng cách đẩy tới, giữ côn nhẹ để [bánh trước lăn tự do](/xe-may/2026/10/15/dat-va-lui-xe-so-khi-da-tat-may-ve-so-mo-de-banh-lan-nhe-khi-ra-vao-hang-xe-o-ba/) giúp các nhịp đẩy mượt hơn. Người mới làm quen xe ga thuê thường gặp rắc rối khi lùi vì phản xạ vặn tay ga khi xe nặng, nên hãy nhớ nguyên tắc: khi lùi, tay phải chỉ giữ phanh, mọi chuyển động bằng chân, ga bằng không.
 
 ## Luyện ở đâu trước khi ra ngõ thật
 

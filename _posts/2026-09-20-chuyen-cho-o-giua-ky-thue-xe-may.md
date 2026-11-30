@@ -21,7 +21,7 @@ Với lộ trình, đáng chạy thử một lượt giữa hai địa điểm t
 
 ## Chở đồ bằng xe máy: nguyên tắc an toàn trước
 
-Chở đồ trên xe máy có các nguyên tắc đã được bàn trong bài về chở đồ dài và đồ dễ vỡ, và chuyển nhà là tình huống kiểm tra các nguyên tắc đó nhiều lần liên tiếp. Ba điểm đáng nhắc lại cho đợt dọn: thứ nhất, trọng tâm thấp và đối xứng, hai bên túi hoặc hai bên giỏ nặng ngang nhau, đồ cao nhẹ thì để trên, đồ nặng dưới; thứ hai, không che gương và không chặn tay thao tác phanh ga; thứ ba, mỗi chuyến chỉ chở mức khiến bạn còn đủ tự tin phanh gấp, và khi nghi ngờ thì tách làm hai chuyến.
+Chở đồ trên xe máy có các nguyên tắc đã được bàn trong bài về [chở đồ dài và đồ dễ vỡ](/kinh%20nghi%E1%BB%87m/2026/09/19/mang-do-dai-va-do-de-vo-tren-xe-may/), và chuyển nhà là tình huống kiểm tra các nguyên tắc đó nhiều lần liên tiếp. Ba điểm đáng nhắc lại cho đợt dọn: thứ nhất, trọng tâm thấp và đối xứng, hai bên túi hoặc hai bên giỏ nặng ngang nhau, đồ cao nhẹ thì để trên, đồ nặng dưới; thứ hai, không che gương và không chặn tay thao tác phanh ga; thứ ba, mỗi chuyến chỉ chở mức khiến bạn còn đủ tự tin phanh gấp, và khi nghi ngờ thì tách làm hai chuyến.
 
 Với các món cồng kềnh như thùng sách, quạt, hộp bếp, đừng cố nhét vào một chuyến "cho rồi". Lái xe chở tải bất thường cần tốc độ thấp và khoảng cách dài hơn, và đợt chuyển nhà vốn đã đủ căng không cần thêm một cú ngã giữa phố với đồ rơi đầy đường. Với các món thực sự lớn như tủ, nệm, giường, thuê xe ôm tải hoặc xe tải nhỏ cho riêng các món đó là quyết định đúng, và phần xe máy chỉ gánh các chuyến nhỏ lẻ.
 
@@ -35,13 +35,13 @@ Chiếc xe thuê trong các ngày dọn này chịu tải nặng và đi nhiều
 
 Việc đầu tiên cần thiết lập ở chỗ ở mới liên quan trực tiếp đến chiếc xe thuê: chỗ gửi qua đêm. Nếu nhà mới là trọ có sân, hỏi chủ nhà về chỗ dựng xe và các quy định khóa cổ đêm. Nếu là chung cư, làm ngay thủ tục đăng ký xe với ban quản lý như đã bàn trong bài về gửi xe tại tòa nhà. Nếu phải gửi bãi ngoài, dành buổi đầu tối đi bộ quanh khu tìm các bãi có biển báo, có người trông, và hỏi giá qua đêm trước khi cần dùng.
 
-Đừng để đêm đầu tiên ở nhà mới là lúc mới đi tìm chỗ gửi xe trong bóng tối. Việc này nên hoàn tất trước ngày chuyển chính, trong một buổi chạy thử hoặc một buổi qua xem nhà. Chuỗi thiết lập của địa bàn mới còn gồm điểm rửa xe gần, điểm bổ tí, và tuyến đi làm mới; các mục này có thể hoàn thiện dần trong tuần đầu, trừ chỗ gửi xe qua đêm, thứ cần có ngay từ đêm đầu.
+Đừng để đêm đầu tiên ở nhà mới là lúc mới đi tìm chỗ gửi xe trong bóng tối. Việc này nên hoàn tất trước ngày chuyển chính, trong một buổi chạy thử hoặc một buổi qua xem nhà. Chuỗi thiết lập của địa bàn mới còn gồm điểm rửa xe gần, điểm bổ tí, và tuyến đi làm mới; các mục này có thể hoàn thiện dần trong tuần đầu, trừ [chỗ gửi xe qua đêm](/ky-nang/2026-09-29/gui-xe-qua-dem-co-duoc-khong/), thứ cần có ngay từ đêm đầu.
 
 ## Cập nhật các thủ tục liên quan đến kỳ thuê
 
 Chuyển chỗ ở giữa kỳ thuê xe tạo ra vài điểm cần cập nhật. Với cửa hàng thuê, thông báo địa chỉ mới nếu hợp đồng hoặc thỏa thuận ghi địa chỉ nơi lưu giữ xe; đây là việc một tin nhắn nhưng giúp các sắp đặt giao nhận sau này, nếu có, đúng chỗ. Với bảo hiểm hoặc các đăng ký cá nhân khác, địa chỉ mới cần cập nhật theo quy định riêng của từng loại, không liên quan cửa hàng thuê xe nhưng cùng nằm trong danh sách việc cần làm khi chuyển nhà, nên viết ra giấy cho đỡ sót.
 
-Nếu kỳ thuê có giao xe tận nơi vào các mốc nào đó, địa chỉ mới và quãng đường từ cửa hàng đến chỗ mới ảnh hưởng thời gian và chi phí giao, nên đây là lúc xác nhận lại các sắp đặt đó. Với người thuê dài hạn nhiều tháng, chuyển chỗ ở cũng là dịp đáng đánh giá lại loại xe: quãng đường đi làm mới xa hay gần hơn, đường về có nhiều dốc hay bãi chung nào, và có đáng trao đổi đổi xe phù hợp hơn không.
+Nếu kỳ thuê có giao xe tận nơi vào các mốc nào đó, địa chỉ mới và quãng đường từ cửa hàng đến chỗ mới ảnh hưởng thời gian và chi phí giao, nên đây là lúc xác nhận lại các sắp đặt đó. Với [người thuê dài hạn nhiều tháng](/thue-xe/thue-thang/), chuyển chỗ ở cũng là dịp đáng đánh giá lại loại xe: quãng đường đi làm mới xa hay gần hơn, đường về có nhiều dốc hay bãi chung nào, và có đáng trao đổi đổi xe phù hợp hơn không.
 
 ## Tuần đầu ở chỗ mới: viết lại các vòng quen thuộc
 

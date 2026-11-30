@@ -39,9 +39,9 @@ Xe là bạn đồng hành suốt hai ngày, chọn kỹ hơn mọi chuyến ng�
 
 ## Tiền và giấy tờ cho chuyến qua tỉnh
 
-Đi qua tỉnh hai ngày, hãy chia tiền và cất thông minh: một phần tiền lẻ ngày một, phần còn lại cất trong cốp hoặc két khách sạn, giấy tờ tùy thân luôn mang theo người trong túi kín có khóa. Chụp ảnh hộ chiếu giấy tờ lưu điện thoại và gửi một bản về nhà. Trên đường, khi dừng nghỉ quán ven quốc lộ, lấy hết đồ có giá trị theo người, cốp xe khóa nhưng không phải két sắt. Buổi tối, nếu đi chơi xa chỗ nghỉ, mang theo đồ quý theo người thay vì để trong cốp xe đỗ ngoài trời.
+Đi qua tỉnh hai ngày, hãy chia tiền và cất thông minh: một phần tiền lẻ ngày một, phần còn lại cất trong cốp hoặc két khách sạn, giấy tờ tùy thân luôn mang theo người trong túi kín có khóa. Chụp ảnh hộ chiếu giấy tờ lưu điện thoại và gửi một bản về nhà. Trên đường, [khi dừng nghỉ quán ven quốc lộ](/ky-nang/2026/11/01/dung-an-trua-o-quan-ven-quoc-lo-khi-di-xe-may-xa-tu-ha-noi-giu-xe-va-hanh-ly-dan/), lấy hết đồ có giá trị theo người, cốp xe khóa nhưng không phải két sắt. Buổi tối, nếu đi chơi xa chỗ nghỉ, mang theo đồ quý theo người thay vì để trong cốp xe đỗ ngoài trời.
 
-Về thủ tục thuê xe: mang đủ giấy tờ theo yêu cầu của cửa hàng, hỏi rõ chính sách nếu có việc đột xuất phải kéo dài thêm một ngày, và lưu số điện thoại hỗ trợ của họ. Một cuộc gọi hỏi trước luôn rẻ hơn một tình huống xử lý bừa.
+Về [thủ tục thuê xe](/thue-xe/thu-tuc/): mang đủ giấy tờ theo yêu cầu của cửa hàng, hỏi rõ chính sách nếu có việc đột xuất phải kéo dài thêm một ngày, và lưu số điện thoại hỗ trợ của họ. Một cuộc gọi hỏi trước luôn rẻ hơn một tình huống xử lý bừa.
 
 ## Một vài kinh nghiệm nhỏ từng trải
 
@@ -57,7 +57,7 @@ Nước hồ và các dòng chèo sau mưa lớn có thể đục và dòng ch�
 
 ## Nếu có việc phát sinh giữa chuyến
 
-Chuyến hai ngày luôn có khả năng phát sinh: xe hỏng, trời mưa cả ngày, người trong nhóm ốm. Ba phương án xử lý nên nghĩ từ trước. Xe hỏng ở chặng quốc lộ: gọi cửa hàng cho thuê nhận tình huống, họ thường có hướng xử lý cho xe của họ ở xa, còn tự kéo vào tiệm gần nhất khi chưa hỏi có thể phát sinh tranh luận chi phí. Trời mưa cả ngày: đổi ngày thuyền sang sáng hôm sau nếu lịch cho phép, phần còn lại của ngày dành cho các điểm trong nhà quanh khu vực. Người ốm: dừng lại nghỉ, không cố hoàn thành lịch trình, sức khỏe con người không đánh đổi lấy một chuyến thuyền.
+Chuyến hai ngày luôn có khả năng phát sinh: xe hỏng, trời mưa cả ngày, người trong nhóm ốm. Ba phương án xử lý nên nghĩ từ trước. [Xe hỏng ở chặng quốc lộ](/xe-may/xu-ly-su-co-xe/): gọi cửa hàng cho thuê nhận tình huống, họ thường có hướng xử lý cho xe của họ ở xa, còn tự kéo vào tiệm gần nhất khi chưa hỏi có thể phát sinh tranh luận chi phí. Trời mưa cả ngày: đổi ngày thuyền sang sáng hôm sau nếu lịch cho phép, phần còn lại của ngày dành cho các điểm trong nhà quanh khu vực. Người ốm: dừng lại nghỉ, không cố hoàn thành lịch trình, sức khỏe con người không đánh đổi lấy một chuyến thuyền.
 
 Lưu số điện thoại của nơi cho thuê, của chỗ nghỉ và của một hai tiệm sửa xe trên trục về, ghi ra giấy bỏ trong ví. Điện thoại có lúc hết pin, và số viết trên giấy không bao giờ hết pin.
 

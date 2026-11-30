@@ -15,7 +15,7 @@ Trường của con ở xa nhà, xe nhà đang hỏng hoặc đã cho người k
 
 ## Vì sao đưa đón trường xa là nhu cầu khác biệt
 
-Đưa đón con đi học không giống đi làm: giờ giấc cứng, không trễ được, hai chiều cố định sáng chiều, và người ngồi sau là đứa trẻ nhà mình. Quãng đường xa, trên mười cây số một chiều, cộng thêm thời gian chờ giờ tan học. Chiếc xe vì thế phải đạt ba tiêu chí: ổn định mỗi sáng đều như nhau, đủ an toàn cho trẻ ngồi sau, và có cốp đủ chỗ cho cặp sách và áo mưa của hai bố mẹ con. Nhu cầu này cũng lặp lại hàng trăm lần mỗi năm học, nên việc thuê theo tháng thay vì theo ngày vừa rẻ hơn vừa cho phép bạn chọn kỹ xe ngay từ đầu và giữ nguyên một chiếc suốt năm, điều quan trọng với trẻ vì quen một chiếc xe cũng là một phần an toàn: con biết chỗ bám, chỗ để cặp, độ cao yên.
+Đưa đón con đi học không giống đi làm: giờ giấc cứng, không trễ được, hai chiều cố định sáng chiều, và người ngồi sau là đứa trẻ nhà mình. Quãng đường xa, trên mười cây số một chiều, cộng thêm thời gian chờ giờ tan học. Chiếc xe vì thế phải đạt ba tiêu chí: ổn định mỗi sáng đều như nhau, đủ an toàn cho trẻ ngồi sau, và có cốp đủ chỗ cho cặp sách và áo mưa của hai bố mẹ con. Nhu cầu này cũng lặp lại hàng trăm lần mỗi năm học, nên việc [thuê theo tháng thay vì theo ngày](/thue-xe/thue-thang/) vừa rẻ hơn vừa cho phép bạn chọn kỹ xe ngay từ đầu và giữ nguyên một chiếc suốt năm, điều quan trọng với trẻ vì quen một chiếc xe cũng là một phần an toàn: con biết chỗ bám, chỗ để cặp, độ cao yên.
 
 ## Tiêu chí chọn xe cho tuyến đưa đón
 
@@ -31,7 +31,7 @@ Khu vực cổng trường giờ tan học là một trong những đoạn đư�
 
 ## Trẻ ngồi sau trên tuyến dài hằng ngày
 
-Tuyến xa mỗi ngày nghĩa là con ngồi sau tổng cộng gần một tiếng mỗi ngày, mười hai tháng một năm học. Kiểm tra định kỳ chỗ ngồi của con: mũ vẫn vừa đầu không, vì trẻ lớn nhanh và mũ chật là đau đầu thật chứ không phải chuyện nhỏ, chân con với bậc chống vẫn thoải mái không, và cặp sách để ở đâu cho không đè lên người con. Với tuyến dài, cho con mang theo nước. Mùa đông, gió trên đường trường xa lạnh hơn hẳn trong phố, khăn cổ và giày kín là bắt buộc. Cũng dạy con các quy tắc ngồi sau: bám chắc, không buông tay, lên xuống khi được phép, quy tắc giữ cho hàng trăm chuyến trong năm đều an toàn.
+Tuyến xa mỗi ngày nghĩa là con ngồi sau tổng cộng gần một tiếng mỗi ngày, mười hai tháng một năm học. [Kiểm tra định kỳ chỗ ngồi của con](/thue-xe/2026/10/14/cho-con-di-hoc-bang-xe-may-thue-thang-mu-tre-em-cach-ngoi-va-gio-don-o-cong-truo/): mũ vẫn vừa đầu không, vì trẻ lớn nhanh và mũ chật là đau đầu thật chứ không phải chuyện nhỏ, chân con với bậc chống vẫn thoải mái không, và cặp sách để ở đâu cho không đè lên người con. Với tuyến dài, cho con mang theo nước. Mùa đông, gió trên đường trường xa lạnh hơn hẳn trong phố, khăn cổ và giày kín là bắt buộc. Cũng dạy con các quy tắc ngồi sau: bám chắc, không buông tay, lên xuống khi được phép, quy tắc giữ cho hàng trăm chuyến trong năm đều an toàn.
 
 ## Chi phí và cách tính hợp lý
 
@@ -39,7 +39,7 @@ Thuê theo tháng cho tuyến đưa đón thường có giá tháng riêng thay 
 
 ## Chăm sóc xe trong suốt năm học
 
-Xe chạy tuyến cố định hằng ngày cần được chăm theo chu kỳ, đừng đợi hỏng mới lo. Mỗi tuần một lần tự kiểm tra: áp suất lốp bằng cách nhìn và bóp, đèn còi, độ ăn của phanh, dây xích nếu là xe số, và giữ mức xăng trên một nửa bình để tránh đáy bình kéo cặn. Mỗi tháng một lần ghé cửa hàng cho họ siết lại, tra dầu, nhìn tổng thể. Ghi lại ngay mỗi tiếng kêu bất thường mới xuất hiện, vì tiếng kêu nhỏ hôm nay là hỏng hóc lớn cuối tuần sau. Với xe thuê, việc báo nhỏ đúng lúc giúp cửa hàng xử sớm, và bạn giữ được chiếc xe ổn định suốt năm học thay vì đổi xe giữa năm.
+Xe chạy tuyến cố định hằng ngày cần được [chăm theo chu kỳ](/xe-may/bao-duong-xe/), đừng đợi hỏng mới lo. Mỗi tuần một lần tự kiểm tra: áp suất lốp bằng cách nhìn và bóp, đèn còi, độ ăn của phanh, dây xích nếu là xe số, và giữ mức xăng trên một nửa bình để tránh đáy bình kéo cặn. Mỗi tháng một lần ghé cửa hàng cho họ siết lại, tra dầu, nhìn tổng thể. Ghi lại ngay mỗi tiếng kêu bất thường mới xuất hiện, vì tiếng kêu nhỏ hôm nay là hỏng hóc lớn cuối tuần sau. Với xe thuê, việc báo nhỏ đúng lúc giúp cửa hàng xử sớm, và bạn giữ được chiếc xe ổn định suốt năm học thay vì đổi xe giữa năm.
 
 ## Phương án dự phòng cho ngày xe hỏng
 

@@ -15,11 +15,11 @@ Giữa các dòng xe chằng chịt của Hà Nội, có những dải mặt đ�
 
 ## Vì sao việc nhận biết làn quan trọng với người đi xe máy
 
-Đi nhầm làn có hai cái giá. Cái giá an toàn: làn xe buýt có các khối lớn di chuyển theo lịch, và xe máy nhỏ bên trong vùng hoạt động của buýt ở sát điểm dừng là tổ hợp nguy hiểm; làn khẩn cấp bị chiếm thì các phương tiện ưu tiên mất lối đi đúng lúc cần nhất. Cái giá pháp lý: đi sai làn là một trong các lỗi bị xử lý phổ biến, và khó diễn đạt với người xử lý vi phạm rằng mình không nhìn thấy biển. Người đi xe máy thuê còn thêm một tầng: giấy tờ và hợp đồng của bạn cần trình ra đúng lúc, càng không có lý do gì để các lỗi quan sát tạo rắc rối không đáng có.
+Đi nhầm làn có hai cái giá. Cái giá an toàn: làn xe buýt có các khối lớn di chuyển theo lịch, và xe máy nhỏ bên trong vùng hoạt động của buýt ở sát điểm dừng là tổ hợp nguy hiểm; làn khẩn cấp bị chiếm thì các phương tiện ưu tiên mất lối đi đúng lúc cần nhất. Cái giá pháp lý: [đi sai làn](/an-toan-phap-ly/2026/10/15/di-lan-sang-lan-o-to-tren-truc-duong-phan-lan-o-ha-noi-loi-sai-lan-ma-camera-gia/) là một trong các lỗi bị xử lý phổ biến, và khó diễn đạt với người xử lý vi phạm rằng mình không nhìn thấy biển. Người đi xe máy thuê còn thêm một tầng: giấy tờ và hợp đồng của bạn cần trình ra đúng lúc, càng không có lý do gì để các lỗi quan sát tạo rắc rối không đáng có.
 
 ## Dấu hiệu nhận làn xe buýt
 
-Làn xe buýt ở Hà Nội thường được đánh dấu bằng màu sắc khác biệt trên mặt đường, vạch kẻ phân làn riêng, và các cụm biển báo đầu làn ghi rõ làn dành cho xe buýt, thường kèm khung giờ hiệu lực. Một số tuyến chỉ là buýt vào giờ cao điểm và trả lại cho dòng xe chung giờ vắng, nên cùng một dải đường, sáng và trưa là hai quy chế khác nhau. Điểm cần bám là biển báo tại đầu mỗi đoạn làn chứ không phải trí nhớ: các đoạn làn buýt có thể được điều chỉnh kéo dài hoặc rút ngắn theo từng giai đoạn tổ chức giao thông. Nhìn biển mỗi lần, dù đã đi hàng trăm lần, là thói quen rẻ và chắc nhất.
+Làn xe buýt ở Hà Nội thường được đánh dấu bằng màu sắc khác biệt trên mặt đường, vạch kẻ phân làn riêng, và các [cụm biển báo đầu làn](/an-toan-phap-ly/bien-bao/) ghi rõ làn dành cho xe buýt, thường kèm khung giờ hiệu lực. Một số tuyến chỉ là buýt vào giờ cao điểm và trả lại cho dòng xe chung giờ vắng, nên cùng một dải đường, sáng và trưa là hai quy chế khác nhau. Điểm cần bám là biển báo tại đầu mỗi đoạn làn chứ không phải trí nhớ: các đoạn làn buýt có thể được điều chỉnh kéo dài hoặc rút ngắn theo từng giai đoạn tổ chức giao thông. Nhìn biển mỗi lần, dù đã đi hàng trăm lần, là thói quen rẻ và chắc nhất.
 
 ## Làn khẩn cấp và các dải lề ưu tiên
 
@@ -43,7 +43,7 @@ Nếu phát hiện mình đang ở làn dành riêng, đừng phanh gấp hoặc
 
 ## Sắp xếp giấy tờ gọn gàng cho các lần dừng kiểm tra
 
-Một phần thực tế của việc đi đúng làn: đôi khi bạn vẫn bị dừng kiểm tra, do nhầm lẫn hoặc do cần xác nhận giấy tờ. Người thuê xe nên mang theo giấy tờ tùy thân, giấy phép lái xe, và giấy giao xe hoặc hợp đồng thuê theo dạng bản in hoặc ảnh trong điện thoại. Giữ các giấy tờ này ở một chỗ cố định, lấy ra được trong ba mươi giây. Cuộc kiểm tra nào cũng dễ chịu hơn khi các giấy tờ đầy đủ và trình ra nhanh. Và nếu có thắc mắc về vi phạm, ghi lại thông tin được thông báo rồi tra cứu sau từ nguồn chính thức, thay vì tranh luận giữa đường.
+Một phần thực tế của việc đi đúng làn: đôi khi bạn vẫn bị dừng kiểm tra, do nhầm lẫn hoặc do cần xác nhận giấy tờ. Người thuê xe nên mang theo giấy tờ tùy thân, giấy phép lái xe, và [giấy giao xe hoặc hợp đồng thuê](/thue-xe/thu-tuc/) theo dạng bản in hoặc ảnh trong điện thoại. Giữ các giấy tờ này ở một chỗ cố định, lấy ra được trong ba mươi giây. Cuộc kiểm tra nào cũng dễ chịu hơn khi các giấy tờ đầy đủ và trình ra nhanh. Và nếu có thắc mắc về vi phạm, ghi lại thông tin được thông báo rồi tra cứu sau từ nguồn chính thức, thay vì tranh luận giữa đường.
 
 
 

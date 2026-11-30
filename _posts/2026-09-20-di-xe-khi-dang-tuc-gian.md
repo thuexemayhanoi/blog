@@ -25,7 +25,7 @@ Một vòng luẩn quẩn đáng nói: chạy xe trong giận dữ làm giận t
 
 Tình huống bùng kinh điển thứ nhất: bị cắt mặt. Phản ứng tự nhiên là bứt ga song song với người kia để biểu thị, và đó là khoảnh khắc nguy hiểm nhất, vì hai xe song song chạy nhanh trong phố đông không còn dự phòng cho bất kỳ thứ gì khác xảy ra. Cách phá: đếm một nhịp, buông ga, và để người kia đi. Không phải vì họ đúng, mà vì mình có việc của mình.
 
-Tình huống thứ hai: bị bóp còi liên hồi từ phía sau. Áp lực được đẩy từ sau tạo cảm giác phải tăng tốc, trong khi điều an toàn là giữ tốc độ của mình và nhường làn khi có chỗ. Bóp còi là chuyện của người bóp; tăng tốc ngoài kiểm soát vì còi của người khác là biến còi thành vô lăng của mình.
+Tình huống thứ hai: [bị bóp còi liên hồi từ phía sau](/ky-nang/2026/10/11/bi-bam-coi-lien-tuc-tu-phia-sau-hieu-tieng-coi-o-ha-noi-va-phan-ung-binh-tinh/). Áp lực được đẩy từ sau tạo cảm giác phải tăng tốc, trong khi điều an toàn là giữ tốc độ của mình và nhường làn khi có chỗ. Bóp còi là chuyện của người bóp; tăng tốc ngoài kiểm soát vì còi của người khác là biến còi thành vô lăng của mình.
 
 Tình huống thứ ba: kẹt xe kéo dài sau một ngày mệt. Đây là cơn giận không có đối tượng cụ thể, vì thế dai dẳng nhất. Cách xử tốt nhất là chấp nhận thời gian, thêm khoảng cách với xe trước, và nếu quá ngột ngạt, ghé vào lề an toàn, uống ngụm nước, kéo dài cổ vai vài phút. Chậm mười phút về nhà vẫn tốt hơn về nhà bằng một cú va quẹt.
 
@@ -43,7 +43,7 @@ Nếu giận không hạ sau vài cây số, dừng hẳn. Một quán nước v
 
 Chở người ngồi sau khi đang giận cần thêm một bước trung thực: nói ra. Một câu ngắn là em đang hơi bực, chú ý giúp mình, làm người sau nắm tay chắc hơn và không nói thêm điều gì làm cơn giận có thêm nhiên liệu. Im lặng và gồng giữ im lặng đó lại chính là thứ khiến nhiều cú bùng có mặt người thứ hai.
 
-Với người thuê xe, cơn giận có thêm một tầng: đây không phải xe mình. Ga mạnh, phanh gấp, vượt liều trên xe thuê là mạo hiểm tài sản không thuộc về mình, và mọi va quẹt phát sinh từ cơn giận đều trở thành rắc rối tất toán gấp nhiều lần bình thường. Người từng thuê xe lâu năm đều biết: trên xe thuê, sự điềm tĩnh là một phần của chi phí thấp, và nóng tính là một loại phí phát sinh không ai niêm yết.
+Với người thuê xe, cơn giận có thêm một tầng: đây không phải xe mình. Ga mạnh, phanh gấp, vượt liều trên xe thuê là mạo hiểm tài sản không thuộc về mình, và mọi [va quẹt phát sinh](/thue-xe/su-co/) từ cơn giận đều trở thành rắc rối tất toán gấp nhiều lần bình thường. Người từng thuê xe lâu năm đều biết: trên xe thuê, sự điềm tĩnh là một phần của chi phí thấp, và nóng tính là một loại phí phát sinh không ai niêm yết.
 
 Nếu thấy người thân, bạn cùng đi thường xuyên lái khi nóng: đừng góp ý giữa cơn. Gợi ý dừng ở quán nước kế tiếp bằng một đề nghị bình thường, mời một ly gì đó, và để khoảng nghỉ làm phần việc còn lại. Sau chuyến đi, lúc cả hai đã bình tĩnh, nói chuyện về những gì hai người cùng chứng kiến trên đường hôm đó; nói về hành vi chứ không về tính cách, và về cảm giác chứ không về lỗi.
 
@@ -59,7 +59,7 @@ Thói quen thứ hai là chọn tuyến theo mức độ dễ chịu chứ khôn
 
 Thói quen thứ ba: tách mình khỏi những gì không kiểm soát được. Cách người khác lái không phải việc của mình; việc của mình là giữ khoảng cách đủ để cách lái của họ không chạm tới mình. Tư duy này nghe như hạ mình, nhưng nó chính là tư duy của các tài xế đi hàng chục năm không một va quẹt: kiểm soát được quãng đường quanh xe mình, và buông phần còn lại.
 
-Cuối cùng, ngủ đủ. Phần lớn các cú bùng trên đường không bắt đầu từ đường, mà bắt đầu từ một giấc ngủ thiếu. Cơ thể mệt có ngưỡng kích thấp hơn hẳn, và người lái biết điều này sẽ cân nhắc kỹ trước khi cầm ga vào những ngày đã cạn kiệt, hoặc chia sẻ việc lái với người cùng chuyến nếu có thể.
+Cuối cùng, ngủ đủ. Phần lớn các cú bùng trên đường không bắt đầu từ đường, mà bắt đầu từ [một giấc ngủ thiếu](/ky-nang/2026-09-29-chay-xe-khi-dang-met-hay-thieu-ngu-rui-ro/). Cơ thể mệt có ngưỡng kích thấp hơn hẳn, và người lái biết điều này sẽ cân nhắc kỹ trước khi cầm ga vào những ngày đã cạn kiệt, hoặc chia sẻ việc lái với người cùng chuyến nếu có thể.
 
 ## Ghi nhớ dài hạn
 

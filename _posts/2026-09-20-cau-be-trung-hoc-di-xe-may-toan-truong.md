@@ -13,7 +13,7 @@ campaign: hanoi-seo-480
 
 Câu chuyện con học cấp hai cấp ba đòi đi xe máy tới trường là một bước ngoặt của nhiều gia đình Hà Nội: vừa là dấu hiệu con lớn, vừa là mối lo mới của cha mẹ. Trường nằm xa, xe buýt không tiện, cha mẹ không thể đưa đón mỗi ngày, và xe máy trở thành phương án thực tế. Bài này viết cho cả hai bên: cha mẹ đang cân nhắc quyết định, và các em học sinh chuẩn bị tự đi xe máy tới trường lần đầu.
 
-Trước mọi lời khuyên kỹ thuật, một điều cần nói rõ và cẩn thận: quy định về độ tuổi được điều khiển xe máy từng loại phân khối được luật giao thông quy định và có thể thay đổi theo các văn bản sửa đổi. Cha mẹ và học sinh cần tự kiểm tra quy định hiện hành từ nguồn chính thống trước khi quyết định, vì việc để người dưới tuổi điều khiển xe máy là vi phạm với trách nhiệm thuộc về cả người giám hộ. Bài này không thay thế việc kiểm tra pháp lý đó, chỉ bàn quanh phần trang bị kỹ năng và an toàn cho các em đã ở độ tuổi phù hợp.
+Trước mọi lời khuyên kỹ thuật, một điều cần nói rõ và cẩn thận: quy định về độ tuổi được điều khiển xe máy từng loại phân khối được luật giao thông quy định và có thể thay đổi theo các văn bản sửa đổi. Cha mẹ và học sinh cần tự kiểm tra quy định hiện hành từ nguồn chính thống trước khi quyết định, vì việc để [người dưới tuổi điều khiển xe máy](/an-toan-phap-ly/2026/10/15/hoc-sinh-chua-du-18-tuoi-di-xe-may-tren-50cc-loi-cua-con-va-trach-nhiem-cua-phu/) là vi phạm với trách nhiệm thuộc về cả người giám hộ. Bài này không thay thế việc kiểm tra pháp lý đó, chỉ bàn quanh phần trang bị kỹ năng và an toàn cho các em đã ở độ tuổi phù hợp.
 
 ## Đánh giá sự sẵn sàng trước khi trao chìa khóa
 
@@ -25,7 +25,7 @@ Kỹ năng lái là phần dễ rèn nhất: một khóa học lái xe bài bả
 
 Xe cho học sinh nên chọn loại nhỏ gọn, nhẹ, đủ động lực cho đường phố chứ không phải kiểu xe mạnh thu hút tốc độ. Kiểm định trạng thái xe định kỳ là trách nhiệm của gia đình: phanh, đèn, còi, áp suất lốp, và gương chiếu hậu hai bên. Gương xe máy của học sinh hay bị tháo vẹo vì đỗ chật ở trường, nên dạy con thói quen chỉnh gương mỗi sáng trước khi nổ máy, một phút kéo dài thành thói quen an toàn cả đời.
 
-Trang bị an toàn cá nhân: mũ bảo hiểm đạt chuẩn là món không thỏa hiệp, và nên để con tự chọn kiểu dáng ưng ý trong nhóm đạt chuẩn, vì em nào cũng sẽ đội đều chiếc mũ mình thích. Áo mưa bộ đầy đủ để trong cốp quanh mùa mưa, và áo phản quang cho khung giờ sớm tối mùa đông. Mũ có kính che bụi mùa nồm là chi tiết nhỏ được nhiều phụ huynh đánh giá cao sau vài tuần con đi học buổi sáng mùa xuân.
+Trang bị an toàn cá nhân: [mũ bảo hiểm đạt chuẩn](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/) là món không thỏa hiệp, và nên để con tự chọn kiểu dáng ưng ý trong nhóm đạt chuẩn, vì em nào cũng sẽ đội đều chiếc mũ mình thích. Áo mưa bộ đầy đủ để trong cốp quanh mùa mưa, và áo phản quang cho khung giờ sớm tối mùa đông. Mũ có kính che bụi mùa nồm là chi tiết nhỏ được nhiều phụ huynh đánh giá cao sau vài tuần con đi học buổi sáng mùa xuân.
 
 Giấy tờ: dạy con hiểu rõ giấy tờ gì cần mang theo, và các giấy tờ đó để ở ngăn cốp nào cố định. Học sinh hay để giấy tờ lẫn vở bài tập rồi mang vào lớp thất lạc, một ngăn cốp riêng và túi ni lông chống ẩm giải quyết trọn gói.
 

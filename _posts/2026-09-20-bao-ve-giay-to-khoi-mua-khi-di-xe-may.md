@@ -21,7 +21,7 @@ Phân tầng này nghe có vẻ quá kỹ, nhưng nó phản ánh một thực t
 
 ## Giấy tờ xe và giấy tờ cá nhân: hai nhóm khác nhau
 
-Giấy tờ liên quan trực tiếp đến chiếc xe thuê cần được nói riêng, vì quy trình quản lý của nó đã được bàn trong bài về quản lý giấy tờ xe trong kỳ thuê dài hạn. Điểm đáng nhớ cho mùa mưa: giấy tờ xe nên nằm trong một túi niêm riêng, dày hơn túi thông thường, vì đây là nhóm giấy hay được rút ra nhất, và mỗi lần rút ra giữa trời mưa là một lần phơi giấy với nước. Cất lại đúng túi ngay sau khi dùng, không kẹp tạm lên gương hoặc đút túi quần ướt.
+Giấy tờ liên quan trực tiếp đến chiếc xe thuê cần được nói riêng, vì quy trình quản lý của nó đã được bàn trong bài về [quản lý giấy tờ xe](/kinh%20nghi%E1%BB%87m/2026/09/19/quan-ly-giay-to-xe-trong-ky-thue-dai-han/) trong kỳ thuê dài hạn. Điểm đáng nhớ cho mùa mưa: giấy tờ xe nên nằm trong một túi niêm riêng, dày hơn túi thông thường, vì đây là nhóm giấy hay được rút ra nhất, và mỗi lần rút ra giữa trời mưa là một lần phơi giấy với nước. Cất lại đúng túi ngay sau khi dùng, không kẹp tạm lên gương hoặc đút túi quần ướt.
 
 Giấy tờ cá nhân, giấy phép lái xe, thẻ căn cước, thì khác ở chỗ chúng đi theo người chứ không theo xe: nằm trong ví ngăn kín, và ví nằm trong túi có khóa hoặc ngăn trong áo khoác chống mưa. Chìa khóa và giấy tờ cá nhân có chung một nguyên tắc đã bàn trong bài về giữ chìa khóa: một vị trí cố định, và vị trí đó không phải là ngăn cốp xe, vì cốp là nơi ẩm nhanh nhất khi mưa.
 
@@ -35,7 +35,7 @@ Với tài liệu làm việc, hợp đồng, báo cáo, hồ sơ nộp, thêm m
 
 Cốp xe máy che được nước trực tiếp nhưng không kín tuyệt đối: các khe quanh mép nắp, bản lề, và các lỗ thoát là nơi nước có thể lùa vào khi mưa xéo hoặc khi xe đi qua đoạn ngập. Vì vậy nguyên tắc mùa mưa là không đặt giấy tờ trần trong cốp; mọi giấy trong cốp đều phải nằm trong lớp kín. Đồ ướt, áo mưa vừa cởi, dù, túi mua đồ có nước đọng, không đặt chung ngăn với giấy tờ; tách hẳn hai thế giới này trong cốp, giấy ở lớp trong cùng và khô, đồ ướt ở mép ngoài.
 
-Sau mỗi chuyến mưa, mở cốp hé cho thoáng như đã bàn trong bài xử lý đồ bảo hộ ướt. Đó cũng là lúc lướt mắt qua giấy tờ trong cốp: nếu túi niêm nào có dấu nước đọng bên trong, lấy ra xử lý ngay thay vì để giấy hút ẩm thêm vài ngày trong khoang kín.
+Sau mỗi chuyến mưa, mở cốp hé cho thoáng như đã bàn trong bài [xử lý đồ bảo hộ ướt](/kinh%20nghi%E1%BB%87m/2026/09/19/xu-ly-ao-mua-va-do-bao-ho-uot/). Đó cũng là lúc lướt mắt qua giấy tờ trong cốp: nếu túi niêm nào có dấu nước đọng bên trong, lấy ra xử lý ngay thay vì để giấy hút ẩm thêm vài ngày trong khoang kín.
 
 ## Khi giấy tờ đã bị ướt: cấp cứu đúng cách
 

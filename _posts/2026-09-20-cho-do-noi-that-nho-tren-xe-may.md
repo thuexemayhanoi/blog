@@ -31,7 +31,7 @@ Nội thất thường có bề mặt trơn, và dây thun trượt trên bề m
 
 ## Chạy xe khi chở hàng cồng kềnh
 
-Kinh nghiệm lái thay đổi theo hình dáng hàng: hàng cao làm xe hứng gió và lắc ngang mạnh hơn, nên tránh các đoạn trống có gió ngang và giảm tốc khi qua cầu. Hàng dài nhô sau làm điểm rẽ trở nên rộng hơn người ta tưởng, nên vào cua lấy vòng lớn và cảnh giác với các xe đi sát sau, vì họ không đoán được đuôi hàng của bạn dài hơn đuôi xe. Hàng nặng trên yên làm xe lún và phanh trước mất bớt độ nhạy, nên phanh sớm hơn và dồn trọng lượng về phía sau khi phanh. Nói ngắn gọn: đi chậm hơn bình thường một mức, tránh làn nhanh, và chấp nhận về trễ thay vì tìm cách bù bằng cách luồn lách.
+Kinh nghiệm lái thay đổi theo hình dáng hàng: [hàng cao làm xe hứng gió](/ky-nang/2026/10/14/cho-chan-goi-tam-xop-va-do-nhe-cong-kenh-khi-gio-mua-tranh-bi-thoi-lech-xe/) và lắc ngang mạnh hơn, nên tránh các đoạn trống có gió ngang và giảm tốc khi qua cầu. Hàng dài nhô sau làm điểm rẽ trở nên rộng hơn người ta tưởng, nên vào cua lấy vòng lớn và cảnh giác với các xe đi sát sau, vì họ không đoán được đuôi hàng của bạn dài hơn đuôi xe. Hàng nặng trên yên làm xe lún và phanh trước mất bớt độ nhạy, nên phanh sớm hơn và dồn trọng lượng về phía sau khi phanh. Nói ngắn gọn: đi chậm hơn bình thường một mức, tránh làn nhanh, và chấp nhận về trễ thay vì tìm cách bù bằng cách luồn lách.
 
 ## Chở ghế, kệ mua từ chợ đồ cũ
 
@@ -43,7 +43,7 @@ Ranh giới rõ ràng nhất: món đồ không thể lên xuống xe một các
 
 ## Trả xe sau ngày chở đồ
 
-Ngày chở nội thất xong, xe thường mang dấu vết: vết keo, bụi gỗ, dây cọ xước. Dành mười phút lau sơ và kiểm tra: dây buộc còn vương trên khung xe, mảnh vụn trong cốp, và đặc biệt các điểm mà hàng đè lên, xem có vết lõm hay xước mới trên xe không. Nếu có, chụp ảnh và chủ động báo nơi cho thuê trong ngày, vì một vết xước được báo sớm với ảnh chụp rõ hoàn cảnh luôn được xử lý suôn sẻ hơn một vết xước bị phát hiện lúc trả xe. Với xe thuê, phần cốp và giá sau là các điểm hay tổn thương nhất trong các chuyến chở đồ, nên kiểm tra kỹ hai khu vực này.
+Ngày chở nội thất xong, xe thường mang dấu vết: vết keo, bụi gỗ, dây cọ xước. Dành mười phút lau sơ và kiểm tra: dây buộc còn vương trên khung xe, mảnh vụn trong cốp, và đặc biệt các điểm mà hàng đè lên, xem có vết lõm hay xước mới trên xe không. Nếu có, chụp ảnh và chủ động báo nơi cho thuê trong ngày, vì một vết xước được báo sớm với ảnh chụp rõ hoàn cảnh luôn được xử lý suôn sẻ hơn một [vết xước bị phát hiện lúc trả xe](/thue-xe/nhan-tra-xe/). Với xe thuê, phần cốp và giá sau là các điểm hay tổn thương nhất trong các chuyến chở đồ, nên kiểm tra kỹ hai khu vực này.
 
 ## Các món đồ dễ chở và các món nên tránh hẳn
 

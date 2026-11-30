@@ -29,17 +29,17 @@ Nếu bạn không mang balo trước người mà để trên bậu để chân
 
 Mùa mưa ở Hà Nội không báo trước, và túi balo chống nước thông thường chỉ chống được mưa phùn. Giải pháp thực tế là luôn để sẵn một đến hai túi niêm lớn trong cốp xe, loại dày, mép hàn nguyên vẹn. Khi mưa đổ, rút túi niêm ra bọc balo lại trước khi khoác lên người đi tiếp. Với laptop nằm trong cốp xe, một túi niêm bọc thêm bên trong giúp cốp kín thêm một lớp, vì gioăng cổng nhiều xe tay ga đã cũ và không kín tuyệt đối.
 
-Sau khi đến nơi, nếu balo đã ướt mặt ngoài, đừng mở ngay phần chứa máy ở nơi ẩm. Lau khô mặt ngoài, để balo ở nơi thoáng khoảng mười lăm phút rồi mới lấy laptop ra. Hơi ẩm bốc lên từ mặt balo ướt ngưng lại trên vỏ máy lạnh là cách nhanh nhất để tạo các vết ố và về lâu dài ảnh hưởng mạch bên trong. Chủ đề bảo vệ giấy tờ và đồ dùng khỏi mưa khi đi xe máy đã được bàn kỹ, và laptop là trường hợp cần áp dụng nghiêm nhất.
+Sau khi đến nơi, nếu balo đã ướt mặt ngoài, đừng mở ngay phần chứa máy ở nơi ẩm. Lau khô mặt ngoài, để balo ở nơi thoáng khoảng mười lăm phút rồi mới lấy laptop ra. Hơi ẩm bốc lên từ mặt balo ướt ngưng lại trên vỏ máy lạnh là cách nhanh nhất để tạo các vết ố và về lâu dài ảnh hưởng mạch bên trong. Chủ đề [bảo vệ giấy tờ và đồ dùng khỏi mưa](/ky-nang/2026/10/09/chay-xe-may-ngay-mua-dam-giu-kho-do-cach-nao/) khi đi xe máy đã được bàn kỹ, và laptop là trường hợp cần áp dụng nghiêm nhất.
 
 ## Ổ gà và đường xấu: giảm tốc độ là giảm lực sốc
 
 Không có túi đệm nào thay thế được việc giảm tốc độ. Khi chở laptop, hãy coi các đoạn đường đang thi công, đường lát đá, các ngõ bê tông gồ ghề như tín hiệu phải về tốc độ thấp. Ổ gà lớn ở tốc độ cao tạo lực va đập gấp nhiều lần so với đi chậm, và lực đó truyền thẳng qua khung xe lên balo hoặc cốp. Người đi quen một tuyến đường dễ quên rằng cùng tuyến đó, hôm nay có thêm rãnh cắt mặt đường mới.
 
-Thói quen hữu ích là gán hành trình chở laptop với một tốc độ mặc định chậm hơn bình thường khoảng một phần tư. Không phải vì xe thuê không chịu nổi, mà vì bạn đang chở một món đồ có ổ cứng, bản lề màn hình và các điểm hàn mịn. Với những ai thuê xe theo tháng để đi làm, đây là một trong những điều chỉnh hành vi đáng giá nhất của cả kỳ thuê.
+Thói quen hữu ích là gán hành trình chở laptop với một tốc độ mặc định chậm hơn bình thường khoảng một phần tư. Không phải vì xe thuê không chịu nổi, mà vì bạn đang chở một món đồ có ổ cứng, bản lề màn hình và các điểm hàn mịn. Với những ai [thuê xe theo tháng](/thue-xe/thue-thang/) để đi làm, đây là một trong những điều chỉnh hành vi đáng giá nhất của cả kỳ thuê.
 
 ## Khi dừng xe: không để laptop trong cốp dưới nắng
 
-Một điều ít người để ý: cốp xe tay ga dưới nắng chiều có thể nóng lên mức đáng kể, và laptop tắt máy nằm trong đó hàng giờ không tốt cho pin và màn hình. Nếu buổi chiều bạn dừng chân lâu ở quán cà phê hay chờ bạn bè, tốt hơn là mang balo theo hoặc để xe trong bóng râm, mở nắp cốp vài phút cho thoát bớt nhiệt trước khi đi tiếp.
+Một điều ít người để ý: [cốp xe tay ga dưới nắng chiều](/xe-may/2026/10/11/do-khong-nen-de-trong-cop-xe-ga-khi-do-nang-nong/) có thể nóng lên mức đáng kể, và laptop tắt máy nằm trong đó hàng giờ không tốt cho pin và màn hình. Nếu buổi chiều bạn dừng chân lâu ở quán cà phê hay chờ bạn bè, tốt hơn là mang balo theo hoặc để xe trong bóng râm, mở nắp cốp vài phút cho thoát bớt nhiệt trước khi đi tiếp.
 
 Về an toàn trộm cắp, cốp xe không phải két sắt. Laptop để trong cốp ở bãi gửi xe công cộng lâu dài luôn có rủi ro hơn mang theo người. Nếu bắt buộc phải để, chọn bãi có người trông, lấy vé gửi giữ cẩn thận và khóa dây cố định balo vào khung xe bên trong cốp, khiến việc mở cốp nhanh không đủ để lấy được đồ.
 

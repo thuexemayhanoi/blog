@@ -24,11 +24,11 @@ Nguyên tắc đầu tiên: lau bằng vật liệu mềm và sạch. Khăn gi�
 
 ## Bụi bẩn khô và các vết bẩn lâu ngày
 
-Không phải vết bẩn nào cũng là nước: xe để dưới cây một đêm có thể dính nhựa cây, dịch bọ, hoặc phân chim, và đây là những vết khó hơn nhiều. Với bụi khô, phủi bằng khăn khô hoặc chổi lông nhỏ trước khi lau ẩm, vì lau ẩm trực tiếp lên lớp bụi dày sẽ biến nó thành bùn loang. Với phân chim còn tươi, gỡ nhẹ bằng khăn ẩm rồi lau lại; để lâu vết này ăn vào bề mặt. Nhựa cây thì dính và dai hơn, không nên cạy mạnh bằng vật cứng, vì làm vậy dễ để lại vết xước vĩnh viễn trên lớp phủ yên, thứ khó giải thích lúc trả xe. Nếu vết bẩn loại này đã khô cứng, cách trung thực là chụp ảnh và nhắn mô tả cho nơi cho thuê, để họ hướng dẫn cách xử lý phù hợp với chất liệu, thay vì tự ý dùng hóa chất tẩy.
+Không phải vết bẩn nào cũng là nước: xe để dưới cây một đêm có thể dính nhựa cây, dịch bọ, hoặc phân chim, và đây là những vết khó hơn nhiều. Với bụi khô, phủi bằng khăn khô hoặc chổi lông nhỏ trước khi lau ẩm, vì lau ẩm trực tiếp lên lớp bụi dày sẽ biến nó thành bùn loang. Với phân chim còn tươi, gỡ nhẹ bằng khăn ẩm rồi lau lại; để lâu vết này ăn vào bề mặt. Nhựa cây thì dính và dai hơn, không nên cạy mạnh bằng vật cứng, vì làm vậy dễ để lại vết xước vĩnh viễn trên lớp phủ yên, thứ [khó giải thích lúc trả xe](/thue-xe/nhan-tra-xe/). Nếu vết bẩn loại này đã khô cứng, cách trung thực là chụp ảnh và nhắn mô tả cho nơi cho thuê, để họ hướng dẫn cách xử lý phù hợp với chất liệu, thay vì tự ý dùng hóa chất tẩy.
 
 ## Vật nhỏ nên có sẵn trong cốp cho mùa mưa
 
-Một gói khăn giấy, một tấm nilon gấp tư và một tấm lau bằng vải vi sợi nhỏ là bộ ba chiếm chưa tới một phần tư ngăn cốp nhưng xử lý được hầu hết tình huống yên ướt. Tấm nilon có thêm một công dụng nữa: lót lên yên khi phải đỗ xe ngoài trời trong lúc mưa đang tươi, chừa mép cho nước chảy khỏi yên. Người hay phải để xe ngoài cả ngày còn cân nhắc một tấm trùm yên hoặc áo trùm xe gọn, món mua một lần dùng cả mùa. Nếu thường đi cùng áo mưa, treo áo cho khô trước khi gấp lại, vì áo mưa ướt đè lên yên khô cũng biến yên thành ướt: thứ tự các việc nhỏ này quyết định buổi chiều của bạn có phải ngồi trên đệm ẩm hay không.
+Một gói khăn giấy, một tấm nilon gấp tư và một tấm lau bằng vải vi sợi nhỏ là bộ ba chiếm chưa tới một phần tư ngăn cốp nhưng xử lý được hầu hết tình huống yên ướt. Tấm nilon có thêm một công dụng nữa: lót lên yên khi phải đỗ xe ngoài trời trong lúc mưa đang tươi, chừa mép cho nước chảy khỏi yên. Người hay phải để xe ngoài cả ngày còn cân nhắc một [tấm trùm yên hoặc áo trùm xe](/thue-xe/2026/10/15/xe-thue-thang-phai-do-ngoai-troi-ca-thang-ao-trum-che-yen-va-giu-dan-nhua-dong-h/) gọn, món mua một lần dùng cả mùa. Nếu thường đi cùng áo mưa, treo áo cho khô trước khi gấp lại, vì áo mưa ướt đè lên yên khô cũng biến yên thành ướt: thứ tự các việc nhỏ này quyết định buổi chiều của bạn có phải ngồi trên đệm ẩm hay không.
 
 ## Đỗ xe thông minh hơn trong ngày có mưa rào
 
@@ -40,7 +40,7 @@ Có những lúc không có lựa chọn: mưa vừa tạnh, lịch hẹn không
 
 ## Yên ướt và những lần đỗ liên tiếp trong ngày
 
-Người đi công việc nhiều điểm trong một ngày sẽ gặp tình huống này lặp lại: vừa lau khô, vừa đỗ thì mưa tiếp, và chu kỳ ướt rồi khô, khô rồi lại ướt lặp lại mấy lần trong cùng một ngày. Lúc này, cách xử lý tốt nhất là thay đổi chiến thuật: chọn một bãi gửi có mái trong bán kính gần các điểm đến, gửi xe ở đó cả buổi và đi bộ hoặc đi quãng ngắn giữa các điểm, thay vì mỗi lần lại đối mặt với một chiếc yên mới ướt. Chuỗi quyết định nhỏ kiểu này tiết kiệm thời gian tổng thể nhiều hơn tưởng tượng, và quần áo bạn cũng khô ráo hơn hẳn. Gửi xe một điểm cho nhiều việc lặt vặt là thói quen đáng hình thành trong mùa mưa, được bàn kỹ hơn trong bài về gửi xe tạm khi làm việc lặt vặt.
+Người đi công việc nhiều điểm trong một ngày sẽ gặp tình huống này lặp lại: vừa lau khô, vừa đỗ thì mưa tiếp, và chu kỳ ướt rồi khô, khô rồi lại ướt lặp lại mấy lần trong cùng một ngày. Lúc này, cách xử lý tốt nhất là thay đổi chiến thuật: chọn một bãi gửi có mái trong bán kính gần các điểm đến, gửi xe ở đó cả buổi và đi bộ hoặc đi quãng ngắn giữa các điểm, thay vì mỗi lần lại đối mặt với một chiếc yên mới ướt. Chuỗi quyết định nhỏ kiểu này tiết kiệm thời gian tổng thể nhiều hơn tưởng tượng, và quần áo bạn cũng khô ráo hơn hẳn. Gửi xe một điểm cho nhiều việc lặt vặt là thói quen đáng hình thành trong mùa mưa, được bàn kỹ hơn trong bài về [gửi xe tạm khi làm việc lặt vặt](/kinh%20nghi%E1%BB%87m/2026/09/19/gui-xe-tam-khi-vao-lam-viec-lat-vat/).
 
 ## Vết bẩn trên yên và buổi trả xe
 

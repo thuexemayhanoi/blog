@@ -21,7 +21,7 @@ Nguyên tắc thứ tư, cũng là nguyên tắc khó làm nhất: chuẩn bị 
 
 ## Nhóm giấy tờ, tiền và thông tin
 
-Giấy tờ tùy thân là nhóm bắt buộc: nếu thuê xe, mang theo biên bản thuê xe và chụp lại hợp đồng nếu cửa hàng chỉ giữ bản chính. Số điện thoại của cửa hàng thuê xe lưu trong danh bạ và chép sẵn một bản vào giấy bỏ trong ví, phòng điện thoại hết pin và phải mượn máy người khác gọi. Tiền mặt nên chia hai nơi: một phần nhỏ trong ví dùng thường xuyên, phần còn lại để sâu trong cốp, gồm các tờ nhỏ để trả phí gửi xe và mua nước ven đường.
+Giấy tờ tùy thân là nhóm bắt buộc: nếu thuê xe, [mang theo biên bản thuê xe](/thue-xe/thu-tuc/) và chụp lại hợp đồng nếu cửa hàng chỉ giữ bản chính. Số điện thoại của cửa hàng thuê xe lưu trong danh bạ và chép sẵn một bản vào giấy bỏ trong ví, phòng điện thoại hết pin và phải mượn máy người khác gọi. Tiền mặt nên chia hai nơi: một phần nhỏ trong ví dùng thường xuyên, phần còn lại để sâu trong cốp, gồm các tờ nhỏ để trả phí gửi xe và mua nước ven đường.
 
 Thẻ ngân hàng chỉ dự phòng cho trường hợp cần rút thêm, vì nhiều điểm ven đường và bãi gửi chỉ dùng tiền mặt. Với nhóm đi chung, thống nhất trước cách chia chi phí chung như tiền xăng và phí gửi xe để không phải đôi co từng khoản giữa đường, và chốt một người giữ quỹ chung cho gọn.
 
