@@ -25,7 +25,7 @@ Nguyên tắc thứ ba là để dành thời gian trống. Lịch trình kín c
 
 Buổi sáng sớm là thời điểm đẹp nhất của khu hồ Gươm. Người dân tập thể dục quanh hồ, không khí trong lành, và bạn có thể ghé một quán phở hoặc bún chả ven phố trước giờ cao điểm. Sau bữa sáng, dành một đến hai giờ đi bộ quanh hồ, ghé đền Ngọc Sơn và cầu Thê Húc. Xe máy để ở bãi gửi quanh hồ, phí gửi thường từ 5.000đ đến 10.000đ một lượt.
 
-Giữa trưa, khi nắng lên, chuyển sang các hoạt động trong nhà: bảo tàng, các ngôi nhà cổ trong phố, hoặc đơn giản là một quán cà phê trong ngõ. Buổi chiều, khi nắng dịu, chạy dạo các con phố cổ mang tên hàng hóa xưa, nơi bạn có thể tìm đủ thứ từ đồ thêu, giấy dó đến gia vị. Nếu là cuối tuần, tối đến khu vực quanh hồ trở thành phố đi bộ, và bạn nên gửi xe ở mép ngoài rồi đi bộ vào trong.
+Giữa trưa, khi nắng lên, chuyển sang các hoạt động trong nhà: bảo tàng, các ngôi nhà cổ trong phố, hoặc đơn giản là một quán cà phê trong ngõ. Buổi chiều, khi nắng dịu, chạy dạo các con phố cổ mang tên hàng hóa xưa, nơi bạn có thể tìm đủ thứ từ đồ thêu, giấy dó đến gia vị. Nếu là cuối tuần, tối đến [khu vực quanh hồ trở thành phố đi bộ](/ky-nang/2026/10/11/di-dao-pho-di-bo-quanh-ho-guom-cuoi-tuan-de-xe-may-o-dau-roi-di-bo-vao/), và bạn nên gửi xe ở mép ngoài rồi đi bộ vào trong.
 
 Buổi tối ngày một có thể kết thúc bằng một chuyến chạy ngắn qua cầu Long Biên để ngắm thành phố lên đèn từ giữa cầu. Quãng đường từ hồ Gươm ra cầu không xa, và không khí ven sông buổi tối là một trải nghiệm khác hẳn không gian phố xá.
 
@@ -39,7 +39,7 @@ Buổi tối, hãy thử một nhà hàng ở khu nhà cổ Tạ Hiện hoặc c
 
 ## Ngày ba: phía đông và ven đô
 
-Ngày ba là ngày của các cung đường rộng rãi. Buổi sáng, qua cầu Long Biên sang phía Bồ Đề, chạy lên đường đê sông Hồng. Cung đường đê thoáng, gió sông, và cảnh đồng ruộng hai bên rất phù hợp cho một buổi sáng khởi động chậm. Bạn có thể dừng ở bất kỳ điểm nào trên đê để chụp ảnh hoặc đơn giản ngồi ngắm dòng sông.
+Ngày ba là ngày của các cung đường rộng rãi. Buổi sáng, qua cầu Long Biên sang phía Bồ Đề, chạy lên [đường đê sông Hồng](/du-lich/2026/10/10/kham-pha-duong-de-song-hong-bang-xe-may/). Cung đường đê thoáng, gió sông, và cảnh đồng ruộng hai bên rất phù hợp cho một buổi sáng khởi động chậm. Bạn có thể dừng ở bất kỳ điểm nào trên đê để chụp ảnh hoặc đơn giản ngồi ngắm dòng sông.
 
 Tiếp tục lên phía Gia Lâm, bạn có thể ghé chợ Trâu Quỳ hoặc các con đường làng quanh khu vực, nơi nhịp sống ven đô vẫn giữ nhiều nét xưa. Trưa quay về khu Bồ Đề ăn uống, nơi tập trung nhiều quán bình dân của người địa phương. Buổi chiều, tùy thời gian bay hoặc về, bạn có thể ghé vài điểm mua quà trong phố cổ trước khi trả xe.
 
@@ -47,7 +47,7 @@ Nếu chuyến đi của bạn chỉ có hai ngày, hãy gộp ngày hai và ng�
 
 ## Chi phí và chuẩn bị
 
-Với lịch trình ba ngày như trên, chi phí xe thuê chiếm phần nhỏ trong tổng chi phí. Dòng xe số như Wave thường có giá tham khảo khoảng 150.000đ một ngày, phù hợp cho các cung đường trong và ven nội thành. Dòng tay ga như Vision thường khoảng 200.000đ một ngày. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe. Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể.
+Với lịch trình ba ngày như trên, chi phí xe thuê chiếm phần nhỏ trong tổng chi phí. Dòng xe số như Wave thường có [giá tham khảo khoảng 150.000đ một ngày](/thue-xe/thue-ngay/), phù hợp cho các cung đường trong và ven nội thành. Dòng tay ga như Vision thường khoảng 200.000đ một ngày. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe. Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể.
 
 Xăng cho ba ngày đi lại như lịch trình trên thường tốn khoảng 100.000đ trở xuống, tùy cường độ. Phí gửi xe ở các điểm tham quan nhỏ, mỗi lượt từ 5.000đ đến 10.000đ. Hãy dự trù thêm một khoản nhỏ cho các tình huống như mưa lớn buộc đổi kế hoạch, hoặc một quán ăn hấp dẫn ngoài dự kiến.
 

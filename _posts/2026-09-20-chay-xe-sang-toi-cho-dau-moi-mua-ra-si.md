@@ -21,7 +21,7 @@ Cách hỏi giá ở chợ đầu mối cũng khác: giá giao động theo ngà
 
 ## Chuẩn bị xe chở hàng nặng
 
-Chở hai ba thùng xốp rau trên một chiếc xe máy là tải trọng gần giới hạn của đa số xe số và xe ga phổ thông. Trước chuỗi ngày chạy chợ, kiểm tra lốp và bơm đúng áp suất cao hơn bình thường một chút vì chở nặng, phanh trước sau phải ăn khớp, xích xe số chỉnh đúng độ chùng, và nếu chở hàng mỗi ngày thì đây không phải thứ để trì hoãn. Cốp hay giá sau nên lắp thêm khung chở hàng thấp và rộng thay vì chất cao: hàng thấp trọng tâm, xe không bị ngả sau khi vào cua hay đứng đèn đỏ. Thùng xốp xếp chồng tối đa hai ba tầng và buộc dây chặt qua khung, không buộc vào yên vì yên sẽ xê dịch.
+[Chở hai ba thùng xốp rau](/ky-nang/2026/09/30/cho-thung-hang-nang-tren-xe-may-an-toan/) trên một chiếc xe máy là tải trọng gần giới hạn của đa số xe số và xe ga phổ thông. Trước chuỗi ngày chạy chợ, kiểm tra lốp và bơm đúng áp suất cao hơn bình thường một chút vì chở nặng, phanh trước sau phải ăn khớp, xích xe số chỉnh đúng độ chùng, và nếu chở hàng mỗi ngày thì đây không phải thứ để trì hoãn. Cốp hay giá sau nên lắp thêm khung chở hàng thấp và rộng thay vì chất cao: hàng thấp trọng tâm, xe không bị ngả sau khi vào cua hay đứng đèn đỏ. Thùng xốp xếp chồng tối đa hai ba tầng và buộc dây chặt qua khung, không buộc vào yên vì yên sẽ xê dịch.
 
 Cách xếp hàng trong thùng quyết định chất lượng rau về điểm bán. Rau cải, rau cần nước, đứng nén chặt vào nhau sẽ dập, xếp loại nhẹ ở trên, loại nặng như su hào, cà rốt ở dưới. Quả cứng chèn báo cũ hoặc màng bọc chống va đập giữa các lớp. Thùng đục lỗ vài lỗ nhỏ hai bên cho thoát nhiệt và hơi ẩm, rau thùng kín đóng kín hơi nước sẽ vàng úa trước khi về tới nơi. Mang theo vài tấm bìa các tông chèn giữa thùng và khung xe, vừa đỡ trầy xe vừa làm hàng đỡ xóc.
 
@@ -29,7 +29,7 @@ Cách xếp hàng trong thùng quyết định chất lượng rau về điểm 
 
 Đoạn nguy hiểm nhất của chuyến đi chợ thường không phải đường trường mà là khu vực cổng chợ đầu mối: mặt đường ướt đọng nước rỉa rau, lá rau rơi phủ nhớp, xe đẩy tay cắt ngang thiếu quan sát, và xe máy chở nặng khó phanh trên mặt đường nhớp. Nguyên tắc: vào khu chợ giảm xuống tốc độ hầu như thấp nhất, đi theo vết bánh xe của dòng xe phía trước, không phanh gấp trên vệt bùn nhớp. Khi ra khỏi chợ, ghé lề kiểm tra lại dây chằng hàng sau vài trăm mét đầu tiên, vì hàng sẽ lún xuống và lỏng dây sau những cú xóc đầu tiên.
 
-Trên đường về lúc trời mờ sáng, có thêm một nhóm rủi ro: người đi tập thể dục buổi sáng, người đi bộ qua đường ngơ ngác vì đường còn vắng, xe buýt những chuyến đầu. Đèn xe phải bật, đèn hậu và phản quang trên thùng hàng nên có, vì thùng xốp đen trên xe máy trong ánh sáng chập chờn là hình ảnh khó nhìn thấy nhất trên đường. Mũ bảo hiểm gài quai đúng chuẩn, điệu bộ buồn ngủ thì mở mui xe gió lùa nhẹ vào mặt, hoặc dừng rửa mặt, chứ đừng chống buồn ngủ bằng tốc độ cao cho tỉnh.
+Trên đường về lúc trời mờ sáng, có thêm một nhóm rủi ro: người đi tập thể dục buổi sáng, người đi bộ qua đường ngơ ngác vì đường còn vắng, xe buýt những chuyến đầu. Đèn xe phải bật, đèn hậu và phản quang trên thùng hàng nên có, vì thùng xốp đen trên xe máy trong ánh sáng chập chờn là hình ảnh khó nhìn thấy nhất trên đường. Mũ bảo hiểm gài quai đúng chuẩn, điệu bộ buồn ngủ thì mở mui xe gió lùa nhẹ vào mặt, hoặc dừng rửa mặt, chứ đừng [chống buồn ngủ bằng tốc độ cao](/ky-nang/2026/10/11/chong-buon-ngu-khi-chay-xe-may-sang-som/) cho tỉnh.
 
 ## Cân đong, thanh toán và ghi chép
 
@@ -43,7 +43,7 @@ Chuyến chợ đẹp là chuyến rau về tới điểm bán vẫn còn tỉnh
 
 ## Đi chợ đầu mối bằng xe thuê có đáng không
 
-Với người mới bắt đầu bán nhỏ, chưa chắc kênh nhập hàng đều đặn, mua xe riêng chỉ để chạy chợ vài buổi một tuần là đầu tư lớn. Thuê xe máy theo buổi đêm hoặc theo ngày cho các chuyến chợ là phương án được nhiều người chọn trong giai đoạn thử nghiệm: chọn loại xe số bền, giá sau chắc, và báo trước cửa hàng việc chở hàng nặng để được tư vấn loại phù hợp. Điều quan trọng khi thuê để chở hàng là thỏa thuận rõ về hư hỏng phát sinh từ tải nặng và hỏi nơi cho thuê về việc hỗ trợ trong nội thành nếu xe trục trặc giữa chặng về sáng sớm. Cũng nên nhớ chở nặng thường xuyên làm mòn lốp và xích nhanh, nên ưu tiên nơi cho thuê bảo dưỡng xe định kỳ.
+Với người mới bắt đầu bán nhỏ, chưa chắc kênh nhập hàng đều đặn, mua xe riêng chỉ để chạy chợ vài buổi một tuần là đầu tư lớn. [Thuê xe máy theo buổi đêm hoặc theo ngày](/thue-xe/thue-ngay/) cho các chuyến chợ là phương án được nhiều người chọn trong giai đoạn thử nghiệm: chọn loại xe số bền, giá sau chắc, và báo trước cửa hàng việc chở hàng nặng để được tư vấn loại phù hợp. Điều quan trọng khi thuê để chở hàng là thỏa thuận rõ về hư hỏng phát sinh từ tải nặng và hỏi nơi cho thuê về việc hỗ trợ trong nội thành nếu xe trục trặc giữa chặng về sáng sớm. Cũng nên nhớ chở nặng thường xuyên làm mòn lốp và xích nhanh, nên ưu tiên nơi cho thuê bảo dưỡng xe định kỳ.
 
 ## Ghi lại các điểm chính
 

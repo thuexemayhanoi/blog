@@ -19,7 +19,7 @@ Các concept ảnh cưới thiên về tự nhiên, đồng lúa, phố cổ, ve
 
 ## Chọn xe cho buổi chụp
 
-Chọn xe theo ba tiêu chí riêng của buổi chụp. Yên sau rộng và phẳng để váy cưới trải được, các dòng xe ga phổ thông có lợi thế ở chỗ này. Giá ba gang sau chắc để gắn giá chở phụ kiện. Màu xe và kiểu xe nếu xe xuất hiện trong khung hình, chọn theo concept, trắng cho phong cách tinh khôi, màu cổ điển cho concept hoài niệm. Đội gồm thường hai đến bốn xe: xe của cặp đôi, xe của thợ chụp chở máy, và có thể một xe phụ chở đồ. Nếu thuê, đặt sớm để chọn được màu và kiểu, hỏi kỹ cửa hàng về việc chạy cả ngày và các điểm dừng, một số nơi có gói theo ngày cho nhóm chụp ảnh.
+Chọn xe theo ba tiêu chí riêng của buổi chụp. Yên sau rộng và phẳng để váy cưới trải được, các dòng xe ga phổ thông có lợi thế ở chỗ này. Giá ba gang sau chắc để gắn giá chở phụ kiện. Màu xe và kiểu xe nếu xe xuất hiện trong khung hình, chọn theo concept, trắng cho phong cách tinh khôi, màu cổ điển cho concept hoài niệm. Đội gồm thường hai đến bốn xe: xe của cặp đôi, xe của thợ chụp chở máy, và có thể một xe phụ chở đồ. Nếu thuê, đặt sớm để chọn được màu và kiểu, hỏi kỹ cửa hàng về việc chạy cả ngày và các điểm dừng, một số nơi có [gói theo ngày cho nhóm chụp ảnh](/thue-xe/2026/10/07/thue-xe-may-trong-ngay-cho-buoi-chup-anh-ngoai-thanh/).
 
 ## Váy cưới trên yên sau
 
@@ -35,7 +35,7 @@ Thợ chụp đi xe máy cần bảo vệ thiết bị đắt tiền. Ba lô má
 
 ## Thỏa thuận giờ và chi phí với studio
 
-Trước buổi chụp, chốt các con số: tổng số giờ của thợ chụp, số điểm, và cách tính nếu buổi kéo dài vì thời tiết. Xe máy tự lo hay studio lo, nếu thuê ngoài thì ai đứng hợp đồng thuê xe. Các khoản phát sinh hay quên: phí vào cổng các điểm chụp có vé, ăn trưa nhóm, và xăng xe. Nếu cặp đôi tự thuê xe và thuê thợ riêng, viết lại lịch trình chia sẻ cho mọi người trong nhóm tối hôm trước, gồm địa điểm theo thứ tự, giờ, và số điện thoại các đầu mối. Một buổi chụp có kế hoạch tốt luôn rẻ hơn một buổi chụp đẹp ý tưởng nhưng rối lịch trình.
+Trước buổi chụp, chốt các con số: tổng số giờ của thợ chụp, số điểm, và cách tính nếu buổi kéo dài vì thời tiết. Xe máy tự lo hay studio lo, nếu thuê ngoài thì [ai đứng hợp đồng thuê xe](/thue-xe/thu-tuc/). Các khoản phát sinh hay quên: phí vào cổng các điểm chụp có vé, ăn trưa nhóm, và xăng xe. Nếu cặp đôi tự thuê xe và thuê thợ riêng, viết lại lịch trình chia sẻ cho mọi người trong nhóm tối hôm trước, gồm địa điểm theo thứ tự, giờ, và số điện thoại các đầu mối. Một buổi chụp có kế hoạch tốt luôn rẻ hơn một buổi chụp đẹp ý tưởng nhưng rối lịch trình.
 
 ## Thời tiết và phương án dự phòng
 

@@ -35,7 +35,7 @@ Với người thích phố, các tuyến phố cũ có hàng cây và nhà th�
 
 ## An toàn của buổi đi đêm một mình
 
-Chạy đêm mệt tinh thần cần tự đặt kỷ luật: đèn xe kiểm tra trước khi đi, mũ bảo hiểm cài quai, điện thoại đầy pin nhưng để chế độ im lặng trong túi, và một người nhà biết mình đi đâu khoảng bao lâu. Chạy đêm một mình tránh đoạn vắng hẳn và ngõ sâu, chọn tuyến có dòng xe thưa chứ không phải không xe nào, một dòng người cùng cảnh đêm về là lớp an toàn mỏng nhưng thật.
+Chạy đêm mệt tinh thần cần tự đặt kỷ luật: đèn xe kiểm tra trước khi đi, mũ bảo hiểm cài quai, điện thoại đầy pin nhưng để chế độ im lặng trong túi, và một người nhà biết mình đi đâu khoảng bao lâu. [Chạy đêm một mình](/ky-nang/2026-09-29/chay-xe-ban-dem-trong-noi-do/) tránh đoạn vắng hẳn và ngõ sâu, chọn tuyến có dòng xe thưa chứ không phải không xe nào, một dòng người cùng cảnh đêm về là lớp an toàn mỏng nhưng thật.
 
 Thời tiết đêm Hà Nội đổi nhanh, mang áo mưa nhỏ hoặc áo khoác mỏng gần như luôn đúng, kể cả mùa nóng. Và quan trọng nhất, tự biết dừng: nếu đang chạy mà nhận ra mình ngày càng tăng tốc, ngày càng khó chịu với xe khác, đó là dấu hiệu đầu óc chưa giải tỏa mà đang cáu, dừng lại ở quán mua ly nước nóng, ngồi mười lăm phút rồi về bằng tốc độ chậm. Buổi đi giải tỏa mà kết thúc bằng một cuộc va chạm khẩu thiệp với người lạ thì công cỗ cả buổi.
 
@@ -48,7 +48,7 @@ Có người kể rằng giai đoạn khó nhất đời họ được đi qua n
 
 ## Buổi đi đêm của người không có xe riêng
 
-Không có xe máy riêng không có nghĩa là không có buổi đi giải tỏa. Thuê xe theo buổi tối là cách nhiều người sinh viên và người mới đi làm đang dùng: nhận xe sau bữa tối, về trước giờ đóng cửa của cửa hàng, quãng thời gian ấy đủ cho một vòng quanh thành phố. Nói với cửa hàng mục đích đi đêm để được chiếc đèn tốt, và nhớ hỏi giờ trả muộn nhất, cửa hàng làm việc tới hai mươi mốt giờ, lấy mốc hai mươi giờ ba mươi cho kịp trả không vội.
+Không có xe máy riêng không có nghĩa là không có buổi đi giải tỏa. Thuê xe theo buổi tối là cách nhiều người sinh viên và người mới đi làm đang dùng: nhận xe sau bữa tối, về trước giờ đóng cửa của cửa hàng, quãng thời gian ấy đủ cho một vòng quanh thành phố. Nói với cửa hàng mục đích đi đêm để được chiếc đèn tốt, và nhớ [hỏi giờ trả muộn nhất](/thue-xe/nhan-tra-xe/), cửa hàng làm việc tới hai mươi mốt giờ, lấy mốc hai mươi giờ ba mươi cho kịp trả không vội.
 
 Một số người còn chia xe theo nhóm bạn: một chiếc xe, hai người thay nhau lái mỗi vòng quanh hồ, người ngồi sau cũng được phần giải tỏa của mình, vì được chở đi trong gió đêm không cần suy nghĩ gì cũng là một hình thức nghỉ ngơi. Chi phí chia đôi còn rẻ hơn ly trà đá, và buổi đi có thêm phần trò chuyện nhẹ, thứ mà với nhiều người còn quý hơn sự im lặng.
 

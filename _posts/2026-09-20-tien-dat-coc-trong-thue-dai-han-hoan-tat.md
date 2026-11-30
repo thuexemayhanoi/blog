@@ -15,7 +15,7 @@ Tiền đặt cọc là phần tế nhị nhất của mọi hợp đồng thuê
 
 ## Mức cọc và điều nó thực sự bảo đảm
 
-Tại các cửa hàng ở Hà Nội, tiền cọc thuê xe máy thường nằm trong khoảng hai triệu đến năm triệu đồng, tùy dòng xe và từng trường hợp cụ thể. Khoản này không phải doanh thu của cửa hàng; nó là một khoản bảo đảm để bên cho thuê yên tâm về tình trạng xe trong suốt kỳ dài. Xe tay ga đời mới có giá trị cao hơn xe số phổ thông nên cọc thường nhích lên đầu khoảng; xe 50cc và xe điện thường ở mức thấp hơn. Điều đáng nhớ: cọc là con số thương lượng được nếu bạn thuê dài và có nhu cầu đặc thù, và cách duy nhất biết chính xác là hỏi trực tiếp, vì mỗi cửa hàng có cách vận hành riêng.
+Tại các cửa hàng ở Hà Nội, [tiền cọc thuê xe máy](/thue-xe/dat-coc/) thường nằm trong khoảng hai triệu đến năm triệu đồng, tùy dòng xe và từng trường hợp cụ thể. Khoản này không phải doanh thu của cửa hàng; nó là một khoản bảo đảm để bên cho thuê yên tâm về tình trạng xe trong suốt kỳ dài. Xe tay ga đời mới có giá trị cao hơn xe số phổ thông nên cọc thường nhích lên đầu khoảng; xe 50cc và xe điện thường ở mức thấp hơn. Điều đáng nhớ: cọc là con số thương lượng được nếu bạn thuê dài và có nhu cầu đặc thù, và cách duy nhất biết chính xác là hỏi trực tiếp, vì mỗi cửa hàng có cách vận hành riêng.
 
 Cọc bảo đảm hai loại rủi ro chính: hư hỏng ngoài kiểm soát bình thường của người thuê, và biến mất của chính chiếc xe. Vì vậy cách cửa hàng nhìn khoản cọc gần giống cách chủ nhà nhìn cọc thuê trọ: họ muốn nó đủ để trang trải rủi ro, nhưng họ không muốn động đến nó nếu mọi thứ suôn sẻ. Người thuê hiểu điều này sẽ đối xử với tiền cọc như một khoản tiết kiệm tạm giao, không phải chi phí đã mất.
 
@@ -41,7 +41,7 @@ Thói quen thứ hai là giữ xe ở nơi có thể truy vết. Bãi gửi xe c
 
 ## Ngày trả xe: kiểm tra cùng nhau, ký nhận đủ
 
-Ngày hoàn tất nên có đủ ba phần: kiểm tra xe cùng mặt, đối chiếu với hồ sơ ảnh đầu kỳ, và ký biên bản trả xe ghi rõ xe đã nhận lại đầy đủ và tiền cọc sẽ hoàn theo phương thức nào trong thời hạn bao lâu. Nếu mọi thứ đạt, đừng rời đi chỉ với lời hứa miệng chuyển tiền sau. Biên bản ngắn hai dòng cũng đáng giá, vì nó chốt lại trạng thái mọi thứ và xóa quyền tranh luận về sau. Người thuê dài hạn nghiêm túc thường mang theo bản in ảnh đầu kỳ hoặc mở trên điện thoại ngay tại quầy.
+Ngày hoàn tất nên có đủ ba phần: kiểm tra xe cùng mặt, đối chiếu với hồ sơ ảnh đầu kỳ, và [ký biên bản trả xe](/thue-xe/2026/10/15/chot-ky-thue-khi-tra-xe-xin-xac-nhan-da-nhan-du-xe-chia-giay-to-va-phu-kien-bang/) ghi rõ xe đã nhận lại đầy đủ và tiền cọc sẽ hoàn theo phương thức nào trong thời hạn bao lâu. Nếu mọi thứ đạt, đừng rời đi chỉ với lời hứa miệng chuyển tiền sau. Biên bản ngắn hai dòng cũng đáng giá, vì nó chốt lại trạng thái mọi thứ và xóa quyền tranh luận về sau. Người thuê dài hạn nghiêm túc thường mang theo bản in ảnh đầu kỳ hoặc mở trên điện thoại ngay tại quầy.
 
 Nếu có điểm chưa thống nhất lúc trả, ưu tiên giải pháp ghi nhận thay vì giải quyết gấp. Ghi vết còn tranh luận vào biên bản kèm ảnh, thỏa thuận thời gian xác minh, và giữ liên lạc rõ ràng. Hầu hết tranh cãi về cọc cháy lên vì một bên muốn kết thúc ngay bằng một con số, trong khi vấn đề thật là thiếu thông tin.
 
@@ -52,7 +52,7 @@ Một câu hỏi thực tế của người thuê dài hạn: khi gia hạn thê
 
 ## Khi cọc bị khấu trừ: cách phản ứng đúng
 
-Nếu rơi vào tình huống bị trừ cọc mà bạn cho là không thỏa đáng, cách phản ứng đầu tiên là xin chi tiết: vết gì, ảnh nào, căn cứ nào, tính thế nào. Yêu cầu cụ thể buộc cuộc trao đổi đi trên sự thật thay vì cảm giác. Nếu hồ sơ ảnh đầu kỳ của bạn phủ nhận được vết được cho là mới, đây là lúc nó phát huy giá trị lớn nhất. Trong trường hợp hai bên vẫn chưa thống nhất, một đề nghị thực dụng là cùng mang xe qua một thợ sửa xe thứ ba để nghe nhận định độc lập. Với khoản chênh lệch vài trăm nghìn, mục tiêu không phải thắng thua mà quay về con số cả hai bên thấy hợp lý, vì chi phí thời gian và tinh thần của việc kéo dài thường vượt quá phần tiền đang tranh.
+Nếu rơi vào [tình huống bị trừ cọc](/thue-xe/2026/10/15/nhan-lai-coc-nhung-bi-tru-mot-khoan-xin-bang-ke-tung-muc-bi-tru-anh-hu-hong-va-l/) mà bạn cho là không thỏa đáng, cách phản ứng đầu tiên là xin chi tiết: vết gì, ảnh nào, căn cứ nào, tính thế nào. Yêu cầu cụ thể buộc cuộc trao đổi đi trên sự thật thay vì cảm giác. Nếu hồ sơ ảnh đầu kỳ của bạn phủ nhận được vết được cho là mới, đây là lúc nó phát huy giá trị lớn nhất. Trong trường hợp hai bên vẫn chưa thống nhất, một đề nghị thực dụng là cùng mang xe qua một thợ sửa xe thứ ba để nghe nhận định độc lập. Với khoản chênh lệch vài trăm nghìn, mục tiêu không phải thắng thua mà quay về con số cả hai bên thấy hợp lý, vì chi phí thời gian và tinh thần của việc kéo dài thường vượt quá phần tiền đang tranh.
 
 
 ## Câu hỏi nên hỏi trước khi đặt cọc cho kỳ dài

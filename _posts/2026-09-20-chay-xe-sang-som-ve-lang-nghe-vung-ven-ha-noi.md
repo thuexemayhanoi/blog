@@ -19,11 +19,11 @@ Buổi sáng sớm vùng ven có ba thứ mà giữa trưa không còn. Thứ nh
 
 ## Chọn hướng và gộp các làng theo một trục
 
-Vùng ven Hà Nội có các cụm làng nghề trải đều các hướng. Phía bắc sông Hồng có các làng gốm và làng nghề gỗ. Phía tây có các làng lụa và dệt. Phía nam có các làng nghề mây tre đan và làm nhang. Phía đông có các làng nghề truyền thống ven đê. Sai lầm phổ biến là gom các làng ở bốn hướng trong một sáng, kết quả là cả sáng ngồi trên đường chứ không ở trong làng. Chọn một hướng, lấy hai hoặc ba làng cách nhau dưới hai mươi cây số, chạy theo vòng chứ không đi quay đầu, rồi về nhà bằng trục lớn cho nhanh. Mỗi hướng như vậy cho một chủ đề buổi sáng: gốm và gỗ, lụa và vải, tre và nhang.
+Vùng ven Hà Nội có các cụm làng nghề trải đều các hướng. Phía bắc sông Hồng có các làng gốm và làng nghề gỗ. Phía tây có các làng lụa và dệt. Phía nam có các làng nghề mây tre đan và làm nhang. Phía đông có các làng nghề truyền thống ven đê. Sai lầm phổ biến là gom các làng ở bốn hướng trong một sáng, kết quả là cả sáng ngồi trên đường chứ không ở trong làng. Chọn một hướng, lấy hai hoặc ba làng cách nhau dưới hai mươi cây số, [chạy theo vòng chứ không đi quay đầu](/du-lich/2026/10/16/mot-ngay-lang-nghe-gia-lam-bang-xe-may-noi-bat-trang-kim-lan-va-kieu-ky-thanh-mo/), rồi về nhà bằng trục lớn cho nhanh. Mỗi hướng như vậy cho một chủ đề buổi sáng: gốm và gỗ, lụa và vải, tre và nhang.
 
 ## Chuẩn bị xe và đồ đạc cho chuyến sáng sớm
 
-Xe cần được kiểm tra tối hôm trước chứ không phải sáng hôm đó: xăng đủ cho tám mươi đến một trăm cây số, phanh ăn, còi kêu, đèn sáng vì về có thể trễ, và áp suất lốp cảm giác đầy. Đồ đạc gọn nhẹ: áo gió vì sáng ven đồng lạnh hơn trong phố rõ rệt, mũ bảo hiểm che tai, chai nước, áo mưa gấp nhỏ vì mưa rào sáng mùa hạ tới không báo trước. Điện thoại sạc đầy và gắn giá đỡ chắc. Với người thuê xe, hãy nhận xe từ tối hôm trước nếu cửa hàng hỗ trợ, để sáng chỉ việc nổ máy đi, và hỏi sẵn cửa hàng khung giờ họ mở cửa phòng khi bạn muốn về sớm hơn dự kiến.
+Xe cần được kiểm tra tối hôm trước chứ không phải sáng hôm đó: xăng đủ cho tám mươi đến một trăm cây số, phanh ăn, còi kêu, đèn sáng vì về có thể trễ, và áp suất lốp cảm giác đầy. Đồ đạc gọn nhẹ: áo gió vì sáng ven đồng lạnh hơn trong phố rõ rệt, mũ bảo hiểm che tai, chai nước, áo mưa gấp nhỏ vì mưa rào sáng mùa hạ tới không báo trước. Điện thoại sạc đầy và gắn giá đỡ chắc. Với người thuê xe, hãy [nhận xe từ tối hôm trước](/thue-xe/nhan-tra-xe/) nếu cửa hàng hỗ trợ, để sáng chỉ việc nổ máy đi, và hỏi sẵn cửa hàng khung giờ họ mở cửa phòng khi bạn muốn về sớm hơn dự kiến.
 
 ## Cách đi trên đường liên thôn và đường đê
 
@@ -31,7 +31,7 @@ Xe cần được kiểm tra tối hôm trước chứ không phải sáng hôm 
 
 ## Ghé thăm xưởng nghề đúng cách
 
-Vào một xưởng nghề ven đường, vài phép lịch sự cơ bản giúp bạn được chào đón. Chào người lớn tuổi trước, hỏi thăm trước khi chụp ảnh người thợ đang làm việc, không chạm tay vào sản phẩm đang trên bàn cho tới khi được mời. Nhiều xưởng có sẵn khu bán hàng nhỏ ở phía trước, còn phần xưởng sản xuất phía sau chỉ nên vào khi được dẫn. Đừng mặc cảm rằng mua ít thì không được chào đón, đa số nhà nghề quen với khách vãng lai ghé mua vài món nhỏ. Nếu thích một nghề cụ thể, hãy hỏi xem có xưởng nào cho khách xem trọn một công đoạn không, có nơi rất sẵn lòng kể, và đó chính là phần thú vị nhất của chuyến đi.
+Vào một xưởng nghề ven đường, vài phép lịch sự cơ bản giúp bạn được chào đón. Chào người lớn tuổi trước, [hỏi thăm trước khi chụp ảnh người thợ](/du-lich/2026/10/11/chup-anh-tho-lang-nghe-va-nguoi-dan-ngoai-thanh-xin-phep-mua-do-va-cach-ung-xu/) đang làm việc, không chạm tay vào sản phẩm đang trên bàn cho tới khi được mời. Nhiều xưởng có sẵn khu bán hàng nhỏ ở phía trước, còn phần xưởng sản xuất phía sau chỉ nên vào khi được dẫn. Đừng mặc cảm rằng mua ít thì không được chào đón, đa số nhà nghề quen với khách vãng lai ghé mua vài món nhỏ. Nếu thích một nghề cụ thể, hãy hỏi xem có xưởng nào cho khách xem trọn một công đoạn không, có nơi rất sẵn lòng kể, và đó chính là phần thú vị nhất của chuyến đi.
 
 ## Gửi xe và dừng chân ăn sáng
 

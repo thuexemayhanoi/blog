@@ -35,7 +35,7 @@ Với khách thuê đi trong ngày từ cửa hàng, kịch bản phổ biến l
 
 Một số quán cà phê, điểm nghỉ trên phố cũng cho khách mượn ổ điện khi bạn dùng đồ uống, đủ để bù một phần năng lượng cho chặng chiều. Đây là phương án dự phòng hợp lý, không phải phương án chính: đừng xây cả ngày di chuyển của mình trông chờ vào việc tìm được chỗ sạc ven đường.
 
-Thói quen sạc đúng cách cũng ảnh hưởng tuổi pin: tránh để pin cạn kiệt hoàn toàn trước khi sạc, tránh sạc ngay sau khi xe chạy xa và pin còn nóng, và rút phích khi đầy thay vì cắm qua đêm mỗi lần. Chi tiết hơn về thói quen bảo quản pin đã được tách thành một bài riêng, bạn nên đọc nếu định dùng xe điện dài ngày.
+Thói quen sạc đúng cách cũng ảnh hưởng tuổi pin: tránh để pin cạn kiệt hoàn toàn trước khi sạc, [tránh sạc ngay sau khi xe chạy xa](/xe-may/2026/10/15/cam-sac-xe-may-dien-ngay-khi-vua-chay-duong-dai-ve-vi-sao-nen-de-pin-nguoi-truoc/) và pin còn nóng, và rút phích khi đầy thay vì cắm qua đêm mỗi lần. Chi tiết hơn về thói quen bảo quản pin đã được tách thành một bài riêng, bạn nên đọc nếu định dùng xe điện dài ngày.
 
 ## Chi phí thuê xe máy điện
 
@@ -57,9 +57,9 @@ Nếu bạn đi chủ yếu trong phố và quan tâm độ nhẹ, dễ lái, d�
 
 ## Lưu ý khi thuê và trả xe điện
 
-Kiểm tra khi nhận xe điện cần thêm ba điểm so với xe xăng: màn hình điện năng hiển thị đúng, phích sạc và dây kèm theo đầy đủ, và mức pin tại thời điểm nhận được ghi nhận chung với cửa hàng. Ba điểm này giúp bạn và cửa hàng cùng rõ trạng thái ban đầu, tránh tranh chấp khi trả.
+[Kiểm tra khi nhận xe điện](/thue-xe/nhan-tra-xe/) cần thêm ba điểm so với xe xăng: màn hình điện năng hiển thị đúng, phích sạc và dây kèm theo đầy đủ, và mức pin tại thời điểm nhận được ghi nhận chung với cửa hàng. Ba điểm này giúp bạn và cửa hàng cùng rõ trạng thái ban đầu, tránh tranh chấp khi trả.
 
-Khi trả xe, hỏi rõ yêu cầu mức pin hoàn trả: một số nơi yêu cầu sạc đầy trước khi trả, số khác chỉ yêu cầu mức pin tương đương khi nhận. Đây thuộc nhóm câu hỏi nên hỏi trước khi đặt cọc, cùng giá thuê, thời gian sạc và địa điểm sạc hỗ trợ.
+Khi trả xe, hỏi rõ [yêu cầu mức pin hoàn trả](/xe-may/2026/10/14/tra-xe-may-dien-thue-muc-pin-khi-ban-giao-bo-sac-phu-kien-va-nhung-diem-chu-xe-s/): một số nơi yêu cầu sạc đầy trước khi trả, số khác chỉ yêu cầu mức pin tương đương khi nhận. Đây thuộc nhóm câu hỏi nên hỏi trước khi đặt cọc, cùng giá thuê, thời gian sạc và địa điểm sạc hỗ trợ.
 
 Trước khi trả xe điện, hãy hỏi trước cửa hàng về mức pin kỳ vọng khi trả để chủ động sạc lại. Bạn cũng nên lau sạch xe nếu đi đường đất, kiểm tra lại lốp bằng mắt và chắc chắn rằng không còn phụ kiện nào của bạn trong cốp. Những việc nhỏ này giúp lần trả xe nhanh gọn và không phát sinh trao đổi thêm.
 

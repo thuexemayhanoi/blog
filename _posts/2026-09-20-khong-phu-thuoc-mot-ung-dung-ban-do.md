@@ -36,7 +36,7 @@ Cách luyện tự nhiên là mỗi tuần chọn một trục và đi chậm m�
 
 Dự phòng không cần phức tạp: pin sạc dự phòng đủ cho điện thoại, một ứng dụng bản đồ thứ hai đã tải sẵn bản đồ offline, và với các chuyến quan trọng, địa chỉ và số điện thoại điểm đến ghi ra giấy hoặc tin nhắn đã gửi trước. Các ứng dụng bản đồ khác nhau có dữ liệu và thuật toán khác nhau, nên khi một ứng dụng dẫn vào đường đang bị chắn thi công, ứng dụng kia thường có phương án khác ngay.
 
-Một thói quen nhỏ nữa: bật tìm kiếm đường bằng giọng nói hoặc gắn điện thoại lên giá gắn điện thoại thay vì cầm tay. Cầm điện thoại khi đi xe vừa vi phạm quy định an toàn, vừa khiến bạn nghiêng đầu nhìn màn hình nhỏ, đánh mất tầm quan sát đường. Nếu không có giá giữ điện thoại, dừng hẳn xe vào lề an toàn rồi mới nhìn màn hình.
+Một thói quen nhỏ nữa: bật tìm kiếm đường bằng giọng nói hoặc gắn điện thoại lên giá gắn điện thoại thay vì cầm tay. [Cầm điện thoại khi đi xe](/an-toan-phap-ly/2026/10/15/gan-dien-thoai-len-gia-do-xem-ban-do-khi-chay-xe-may-luat-cam-cam-tay-su-dung-co/) vừa vi phạm quy định an toàn, vừa khiến bạn nghiêng đầu nhìn màn hình nhỏ, đánh mất tầm quan sát đường. Nếu không có giá giữ điện thoại, dừng hẳn xe vào lề an toàn rồi mới nhìn màn hình.
 
 ## Khi ứng dụng dẫn sai: xử lý bình tĩnh
 
@@ -49,7 +49,7 @@ Nếu thấy tuyến dẫn vào đoạn không phù hợp, như đường dành 
 
 Với các chuyến phượt hoặc đi công tác xa khỏi Hà Nội bằng xe máy thuê, sự phụ thuộc vào một ứng dụng càng rủi ro hơn: vùng sóng yếu, đường mới chưa cập nhật, và các đoạn rẽ nhỏ trong thị trấn dễ nhầm. Trong trường hợp này, hãy kết hợp: duyệt tuyến trước trên máy tính, hỏi trước người quen biết khu vực, và xác nhận với cửa hàng thuê xe về tuyến dự kiến khi tham khảo ý kiến về xe phù hợp chặng đường dài.
 
-Ghi lại các mốc lớn của chuyến đi theo kiểu cũ: tên các thị trấn sẽ đi qua, số đường quốc lộ. Khi có dấu hiệu lạc giữa vùng lạ, quay lại quốc lộ gần nhất luôn là phao cứu sinh đơn giản nhất, vì các trục lớn luôn có biển chỉ dẫn và người có thể hỏi thăm.
+Ghi lại các mốc lớn của chuyến đi theo kiểu cũ: tên các thị trấn sẽ đi qua, số đường quốc lộ. Khi có dấu hiệu lạc giữa vùng lạ, quay lại quốc lộ gần nhất luôn là phao cứu sinh đơn giản nhất, vì các trục lớn luôn có [biển chỉ dẫn](/an-toan-phap-ly/2026/09/28/bien-chi-dan-va-bien-phu-hieu-the-nao/) và người có thể hỏi thăm.
 
 ## Hỏi thăm vẫn là một kỹ năng đáng giá
 

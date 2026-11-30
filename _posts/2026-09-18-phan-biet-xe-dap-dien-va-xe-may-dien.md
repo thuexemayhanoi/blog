@@ -31,9 +31,9 @@ Xe đạp điện chậm hơn, phù hợp cung đường ngắn, phẳng, thưa 
 
 ## Giấy phép lái xe: khác biệt đáng chú ý nhất
 
-Đây là điểm pháp lý khiến hai dòng xe tách biệt rõ. Nhóm xe máy điện công suất và tốc độ thiết kế đủ lớn được quản lý như xe máy, nghĩa là người lái cần giấy phép lái xe hợp lệ như khi chạy xe xăng trên 50cc. Nhóm xe đạp điện, với tốc độ và công suất thấp, được xếp cùng nhóm xe đạp, không yêu cầu giấy phép lái xe theo quy định hiện hành.
+Đây là điểm pháp lý khiến hai dòng xe tách biệt rõ. Nhóm xe máy điện công suất và tốc độ thiết kế đủ lớn được quản lý như xe máy, nghĩa là người lái cần [giấy phép lái xe hợp lệ](/an-toan-phap-ly/giay-phep-lai-xe/) như khi chạy xe xăng trên 50cc. Nhóm xe đạp điện, với tốc độ và công suất thấp, được xếp cùng nhóm xe đạp, không yêu cầu giấy phép lái xe theo quy định hiện hành.
 
-Hệ quả thực tế khi thuê: nếu bạn chưa có giấy phép lái xe, dòng xe đạp điện là lựa chọn hợp pháp duy nhất trong nhóm xe điện. Nếu bạn có giấy phép và cần tốc độ cũng như quãng đường lớn hơn, xe máy điện là lựa chọn đúng. Cửa hàng sẽ hỏi giấy tờ khi bạn nhận xe, nên hãy chuẩn bị sẵn câu trả lời về giấy phép của mình để được tư vấn đúng dòng ngay từ đầu.
+Hệ quả thực tế khi thuê: nếu bạn chưa có giấy phép lái xe, dòng xe đạp điện là lựa chọn hợp pháp duy nhất trong nhóm xe điện. Nếu bạn có giấy phép và cần tốc độ cũng như quãng đường lớn hơn, xe máy điện là lựa chọn đúng. Cửa hàng sẽ [hỏi giấy tờ khi bạn nhận xe](/thue-xe/thu-tuc/), nên hãy chuẩn bị sẵn câu trả lời về giấy phép của mình để được tư vấn đúng dòng ngay từ đầu.
 
 Chi tiết về yêu cầu giấy tờ theo từng nhóm khách đã có bài viết riêng về giấy tờ thuê xe, bạn có thể tham khảo thêm trong mục [kinh nghiệm thuê xe máy]( {{ '/kinh-nghiem/' | relative_url }} ) trên trang.
 

@@ -31,7 +31,7 @@ Với thẻ ngân hàng, gọi tổng đài khóa thẻ ngay, kể cả khi chư
 
 ## Làm lại căn cước và giấy phép lái xe
 
-Với căn cước công dân, đến công an cấp xã hoặc phường nơi thường trú để làm thủ tục cấp lại; nếu bạn đang ở xa nơi đăng ký hộ khẩu, hỏi rõ quy trình tại chỗ vì các quy định về nơi nhận thủ tục đã thay đổi nhiều lần trong những năm gần đây, và câu trả lời chính xác chỉ có ở cơ quan tiếp nhận. Giấy phép lái xe làm lại qua cơ quan quản lý giao thông vận tải hoặc qua dịch vụ công trực tuyến tùy điều kiện. Mang theo ảnh chụp giấy tờ cũ nếu có trong điện thoại hoặc email, vì nó giúp quá trình tra cứu nhanh hơn hẳn. Trong thời gian chờ cấp lại, giấy biên nhận hồ sơ dùng được cho phần lớn các việc cần xuất trình.
+Với căn cước công dân, đến công an cấp xã hoặc phường nơi thường trú để làm thủ tục cấp lại; nếu bạn đang ở xa nơi đăng ký hộ khẩu, hỏi rõ quy trình tại chỗ vì các quy định về nơi nhận thủ tục đã thay đổi nhiều lần trong những năm gần đây, và câu trả lời chính xác chỉ có ở cơ quan tiếp nhận. [Giấy phép lái xe làm lại](/an-toan-phap-ly/2026/09/28/mat-bang-lai-xe-may-xin-cap-lai-the-nao/) qua cơ quan quản lý giao thông vận tải hoặc qua dịch vụ công trực tuyến tùy điều kiện. Mang theo ảnh chụp giấy tờ cũ nếu có trong điện thoại hoặc email, vì nó giúp quá trình tra cứu nhanh hơn hẳn. Trong thời gian chờ cấp lại, giấy biên nhận hồ sơ dùng được cho phần lớn các việc cần xuất trình.
 
 ## Người nước ngoài mất hộ chiếu ở Hà Nội
 
@@ -39,7 +39,7 @@ Với khách nước ngoài, mất hộ chiếu có thêm các bước: báo cô
 
 ## Về tiền cọc và các thỏa thuận đang dang dở
 
-Một câu hỏi thực tế đặt ra khi giấy tờ liên quan đến việc thuê nằm trong ví đã mất: các thỏa thuận ban đầu vẫn giữ nguyên hay cần làm lại gì. Cách chủ động là hỏi thẳng nơi cho thuê, nêu rõ bạn đã báo công an và đang chờ giấy biên nhận, rồi cùng thống nhất bằng tin nhắn về những gì sẽ bổ sung khi có giấy tờ mới. Nếu kỳ thuê sắp hết trong lúc giấy tờ chưa xong, trao đổi sớm về việc gia hạn hoặc cách trả xe, vì chủ động thông báo luôn dễ xử lý hơn mọi kịch bản im lặng kéo dài. Các nơi cho thuê làm việc lâu năm đều đã gặp tình huống này ít nhất một lần, nên cách tốt nhất là nói thẳng hoàn cảnh và hỏi kinh nghiệm xử lý của họ cho các trường hợp tương tự trước đây.
+Một câu hỏi thực tế đặt ra khi [giấy tờ liên quan đến việc thuê](/thue-xe/dat-coc/) nằm trong ví đã mất: các thỏa thuận ban đầu vẫn giữ nguyên hay cần làm lại gì. Cách chủ động là hỏi thẳng nơi cho thuê, nêu rõ bạn đã báo công an và đang chờ giấy biên nhận, rồi cùng thống nhất bằng tin nhắn về những gì sẽ bổ sung khi có giấy tờ mới. Nếu kỳ thuê sắp hết trong lúc giấy tờ chưa xong, trao đổi sớm về việc gia hạn hoặc cách trả xe, vì chủ động thông báo luôn dễ xử lý hơn mọi kịch bản im lặng kéo dài. Các nơi cho thuê làm việc lâu năm đều đã gặp tình huống này ít nhất một lần, nên cách tốt nhất là nói thẳng hoàn cảnh và hỏi kinh nghiệm xử lý của họ cho các trường hợp tương tự trước đây.
 
 ## Phòng tránh cho lần sau
 

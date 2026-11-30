@@ -17,7 +17,7 @@ Kết cấu của một chuyến chợ thông minh nằm ở danh sách, và dan
 
 ## Chuẩn bị xe và dụng cụ trước khi đi
 
-Một chiếc xe đi chợ cuối tuần cần ba thứ chuẩn bị: giỏ xe hoặc thùng xốp gắn chắc, hai móc hoặc quai treo hai bên hông, và dây buộc dự phòng trong cốp. Thùng xốp chữ nhật thấp là container chợ lý tưởng: đặt trên bệ chân trước hoặc bám sau cốp, chứa các món nặng như thịt hộp, gạo nhỏ, chai nước, và giữ các túi nilon không vắt vào nhau thành búi. Nhiều bà mẹ có thói quen giữ lại các thùng xốp chắc từ các lần mua hàng lớn, đúng để làm container chợ bền.
+Một chiếc xe đi chợ cuối tuần cần ba thứ chuẩn bị: [giỏ xe hoặc thùng xốp gắn chắc](/kinh%20nghi%E1%BB%87m/2026/09/19/cho-do-di-cho-va-mua-sam-bang-xe-thue/), hai móc hoặc quai treo hai bên hông, và dây buộc dự phòng trong cốp. Thùng xốp chữ nhật thấp là container chợ lý tưởng: đặt trên bệ chân trước hoặc bám sau cốp, chứa các món nặng như thịt hộp, gạo nhỏ, chai nước, và giữ các túi nilon không vắt vào nhau thành búi. Nhiều bà mẹ có thói quen giữ lại các thùng xốp chắc từ các lần mua hàng lớn, đúng để làm container chợ bền.
 
 Mang theo túi vải dày hoặc làn nhựa đan thay túi nilon mỏng: làn đan giữ hình dạng, các món nặng không cấn vào nhau, và lên xuống xe không lo tuột quai. Mang theo giấy báo hoặc túi riêng cho các món ướt (cá, thịt tươi) để cách ly khỏi rau và đồ khô, và một túi nhỏ riêng cho tiền lẻ và điện thoại, đeo chéo người để hai tay luôn rảnh cho xe và hàng.
 

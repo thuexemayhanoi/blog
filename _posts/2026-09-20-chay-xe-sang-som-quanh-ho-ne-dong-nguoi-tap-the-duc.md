@@ -23,7 +23,7 @@ Dòng người quanh hồ có nhịp rõ rệt. Từ năm giờ tới năm rư�
 
 ## Tốc độ và vị trí trên đường
 
-Tốc độ phù hợp quanh hồ giờ đông là tốc độ người đạp xe thong thả, đủ chậm để dừng ngay trong một hai mét. Vị trí nên giữ là làn ngoài cùng, sát mép đường xe cơ giới, vì mép trong là không gian của người đi bộ. Tuyệt đối không cắt qua giữa các nhóm người tập, hãy đi vòng ra ngoài. Khi vượt người đi bộ, giảm còn bước gần như chân và vượt với khoảng cách rộng, không bấm còi giục, tiếng còi sớm sáng quanh hồ là hành vi xâm phạm không gian của cả một nhóm người. Với chiều đường một chiều quanh hồ, đừng đi ngược lên cho ngắn, phần đường ngược vài chục mét đổi lấy rủi ro va với chính dòng người cùng hướng.
+Tốc độ phù hợp quanh hồ giờ đông là tốc độ người đạp xe thong thả, đủ chậm để dừng ngay trong một hai mét. Vị trí nên giữ là làn ngoài cùng, sát mép đường xe cơ giới, vì mép trong là không gian của người đi bộ. Tuyệt đối không cắt qua giữa các nhóm người tập, hãy đi vòng ra ngoài. Khi vượt người đi bộ, giảm còn bước gần như chân và vượt với khoảng cách rộng, không bấm còi giục, tiếng còi sớm sáng quanh hồ là hành vi xâm phạm không gian của cả một nhóm người. Với chiều đường một chiều quanh hồ, [đừng đi ngược lên cho ngắn](/an-toan-phap-ly/2026/10/16/nha-o-gan-dau-pho-mot-chieu-di-nguoc-chieu-vai-chuc-met-bang-xe-may-cho-nhanh-co/), phần đường ngược vài chục mét đổi lấy rủi ro va với chính dòng người cùng hướng.
 
 ## Xe đạp, xích lô và các phương tiện chậm khác
 
@@ -35,7 +35,7 @@ Mỗi hồ có các điểm nóng đặc trưng khung giờ sáng. Cổng chính
 
 ## Trời mưa và mùa đông quanh hồ
 
-Mưa làm dòng người quanh hồ biến mất nhanh, nhưng đường ven hồ ẩm trơn và lá cây rụng phủ mặt đường thành một lớp mượt nguy hiểm hơn hẳn mặt nhựa thường. Sau mưa, các đoạn men bóng quanh hồ lâu khô nhất vì ít nắng chiếu, đi chậm thêm một bậc ở các khúc cua ven hồ. Mùa đông sương mù giăng trên mặt hồ kéo lên mặt đường lúc sớm, tầm nhìn giảm và lớp ẩm phủ kính mũ. Vào các sáng này, đèn xe nên bật dù trời sáng dần, vì sương làm người đi bộ nhìn kém thấy xe của bạn. Và quan trọng nhất, sương lạnh buổi sớm mùa đông làm tay cứng nhanh hơn bạn nghĩ, găng tay mỏng vẫn cần thiết.
+Mưa làm dòng người quanh hồ biến mất nhanh, nhưng đường ven hồ ẩm trơn và lá cây rụng phủ mặt đường thành một lớp mượt nguy hiểm hơn hẳn mặt nhựa thường. Sau mưa, các đoạn men bóng quanh hồ lâu khô nhất vì ít nắng chiếu, đi chậm thêm một bậc ở các khúc cua ven hồ. [Mùa đông sương mù giăng trên mặt hồ](/du-lich/2026/10/16/gio-mua-dong-bac-thoi-qua-mat-ho-tay-chay-xe-may-ven-ho-sang-lanh-suong-mu-va-ma/) kéo lên mặt đường lúc sớm, tầm nhìn giảm và lớp ẩm phủ kính mũ. Vào các sáng này, đèn xe nên bật dù trời sáng dần, vì sương làm người đi bộ nhìn kém thấy xe của bạn. Và quan trọng nhất, sương lạnh buổi sớm mùa đông làm tay cứng nhanh hơn bạn nghĩ, găng tay mỏng vẫn cần thiết.
 
 ## Thái độ chia sẻ đường sáng sớm
 
@@ -47,7 +47,7 @@ Cuối tuần quanh hồ có thêm hai dòng người: gia đình dắt trẻ đ
 
 ## Dừng xe ven hồ đúng cách
 
-Nếu muốn dừng lại uống nước hoặc ngắm hồ, cách dừng cũng cần đúng quy củ. Chỉ dừng ở các đoạn có bãi gửi xe hoặc vỉa hè rộng, không dừng ngay khúc cua khuất tầm nhìn. Đưa xe vào sát mép trong, khóa cổ và khóa từ, mũ mang theo hoặc móc vào xe nơi dễ thấy. Không dừng ở đoạn trước cổng ra vào của các cụm nhà quanh hồ, vì dòng người tập ra vào lúc sáng sớm dày đặc. Cuối cùng, giữ yên tĩnh khi dừng: tắt máy sớm, không mở loa, tiếng động lớn quanh hồ sáng sớm làm phiền cả một khu vực đang yên ả, và cách cư xử đó cũng là phần của việc chia sẻ không gian công cộng.
+Nếu muốn [dừng lại uống nước hoặc ngắm hồ](/an-toan-phap-ly/2026/10/15/nhom-ban-dung-xe-may-duoi-long-duong-ven-ho-tay-chup-anh-khi-nao-bi-coi-la-tu-ta/), cách dừng cũng cần đúng quy củ. Chỉ dừng ở các đoạn có bãi gửi xe hoặc vỉa hè rộng, không dừng ngay khúc cua khuất tầm nhìn. Đưa xe vào sát mép trong, khóa cổ và khóa từ, mũ mang theo hoặc móc vào xe nơi dễ thấy. Không dừng ở đoạn trước cổng ra vào của các cụm nhà quanh hồ, vì dòng người tập ra vào lúc sáng sớm dày đặc. Cuối cùng, giữ yên tĩnh khi dừng: tắt máy sớm, không mở loa, tiếng động lớn quanh hồ sáng sớm làm phiền cả một khu vực đang yên ả, và cách cư xử đó cũng là phần của việc chia sẻ không gian công cộng.
 
 ## Người mới chạy tuyến quanh hồ
 

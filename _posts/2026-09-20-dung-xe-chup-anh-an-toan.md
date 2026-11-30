@@ -15,7 +15,7 @@ Một góc phố đẹp lúc chiều tà, một khúc sông hiện ra sau khúc 
 
 ## Điểm dừng an toàn có những đặc điểm gì
 
-Một điểm dừng chụp an toàn cần: lề hoặc vỉa hè thật sự rộng đủ cho cả xe lẫn người đứng, tầm nhìn từ xa cho các xe hai chiều, không nằm trên đường cong hoặc ngay sau đỉnh dốc, và mặt đường phẳng không phải mép sụt. Các đoạn đê, đường ven sông có nhiều điểm đẹp nhưng lề mềm, nên kiểm tra bằng chân trước khi dựng xe cả khối lượng người và máy. Tránh tuyệt đối: dừng trên làn xe chạy kể cả ít xe, dừng sát khúc cua, dừng ngay cổng ra vào của các khu dân cư hoặc bãi xe, và dừng nơi biển cấm dừng. Câu hỏi kiểm tra nhanh: nếu một chiếc xe tải bất cẩn đi lệch về phía mình, chỗ đứng hiện tại có phải nơi mình muốn ở không, nếu câu trả lời làm bạn do dự thì hãy di chuyển thêm một chút.
+Một điểm dừng chụp an toàn cần: lề hoặc vỉa hè thật sự rộng đủ cho cả xe lẫn người đứng, tầm nhìn từ xa cho các xe hai chiều, không nằm trên đường cong hoặc ngay sau đỉnh dốc, và mặt đường phẳng không phải mép sụt. [Các đoạn đê, đường ven sông](/an-toan-phap-ly/2026/10/16/dung-xe-may-chup-anh-canh-dong-duong-de-ngoai-thanh-ha-noi-luat-buoc-tap-vao-le/) có nhiều điểm đẹp nhưng lề mềm, nên kiểm tra bằng chân trước khi dựng xe cả khối lượng người và máy. Tránh tuyệt đối: dừng trên làn xe chạy kể cả ít xe, dừng sát khúc cua, dừng ngay cổng ra vào của các khu dân cư hoặc bãi xe, và dừng nơi biển cấm dừng. Câu hỏi kiểm tra nhanh: nếu một chiếc xe tải bất cẩn đi lệch về phía mình, chỗ đứng hiện tại có phải nơi mình muốn ở không, nếu câu trả lời làm bạn do dự thì hãy di chuyển thêm một chút.
 
 ## Phanh và dựng xe trước khi mở máy ảnh
 
@@ -32,11 +32,11 @@ Nhóm nhiều xe dừng chụp cần một người điều phối, thường l�
 
 ## Chụp ở cầu, đường ven sông và đường đê
 
-Ba loại địa hình đẹp nhất quanh Hà Nội cũng là ba loại cần cẩn trọng nhất khi dừng. Cầu: hầu hết cầu cấm dừng, lề hẹp, và gió cầu mạnh khiến người cầm máy khó đứng vững; nếu muốn chụp cầu, chọn điểm đầu cầu phía bến hoặc lối xuống, không dừng giữa nhịp. Đường ven sông: lề thường là đất đóng bên rìa, phần sát mép dễ sụt, nên dựng xe lùi vào sâu một mét và chụp từ vị trí đứng ổn định. Đường đê: dừng trên đỉnh đê che khuất tầm nhìn của xe sau, nên chọn các đoạn đê có lối lên xuống rộng hoặc các khúc đê cong lộ ra từ xa. Với cả ba loại, kiểm tra lại tín hiệu giao thông và người đi bộ quanh khu chụp, vì khu vực đẹp thường cũng là nơi người địa phương đi lại.
+Ba loại địa hình đẹp nhất quanh Hà Nội cũng là ba loại cần cẩn trọng nhất khi dừng. Cầu: [hầu hết cầu cấm dừng](/hoi-dap/2026/10/15/dung-xe-may-tren-cau-long-bien-de-chup-anh-quy-dinh-cam-dung-do-tren-cau-ap-dung/), lề hẹp, và gió cầu mạnh khiến người cầm máy khó đứng vững; nếu muốn chụp cầu, chọn điểm đầu cầu phía bến hoặc lối xuống, không dừng giữa nhịp. Đường ven sông: lề thường là đất đóng bên rìa, phần sát mép dễ sụt, nên dựng xe lùi vào sâu một mét và chụp từ vị trí đứng ổn định. Đường đê: dừng trên đỉnh đê che khuất tầm nhìn của xe sau, nên chọn các đoạn đê có lối lên xuống rộng hoặc các khúc đê cong lộ ra từ xa. Với cả ba loại, kiểm tra lại tín hiệu giao thông và người đi bộ quanh khu chụp, vì khu vực đẹp thường cũng là nơi người địa phương đi lại.
 
 ## Ánh sáng và khung giờ an toàn
 
-Khung giờ đẹp để chụp, sáng sớm và chiều muộn, cũng là các khung giờ ánh sáng thấp làm các xe cộ nhìn thấy người đứng ở lề kém đi. Người chụp trên đường nên mặc màu sáng hoặc có phụ kiện phản quang nhẹ, và tránh đứng lưng về phía mặt trời chiếu thẳng vào dòng xe phía sau, vì khi đó bạn là một bóng đen hoàn toàn trong mắt người lái tới. Đêm chụp phố cần thêm một nguyên tắc: đứng ở nơi có đèn, không dừng ở đoạn tối để chụp chính vì đoạn tối đẹp, và xe dựng nơi có đèn hoặc có người trông, vì các sự cố mất cắp tập trung đúng vào các xe để tối vắng.
+[Khung giờ đẹp để chụp](/thue-xe/2026/10/15/mot-ngay-chup-anh-duong-pho-ha-noi-bang-xe-may-thue-dung-do-khong-can-loi-canh-g/), sáng sớm và chiều muộn, cũng là các khung giờ ánh sáng thấp làm các xe cộ nhìn thấy người đứng ở lề kém đi. Người chụp trên đường nên mặc màu sáng hoặc có phụ kiện phản quang nhẹ, và tránh đứng lưng về phía mặt trời chiếu thẳng vào dòng xe phía sau, vì khi đó bạn là một bóng đen hoàn toàn trong mắt người lái tới. Đêm chụp phố cần thêm một nguyên tắc: đứng ở nơi có đèn, không dừng ở đoạn tối để chụp chính vì đoạn tối đẹp, và xe dựng nơi có đèn hoặc có người trông, vì các sự cố mất cắp tập trung đúng vào các xe để tối vắng.
 
 ## Thiết bị gắn trên xe
 

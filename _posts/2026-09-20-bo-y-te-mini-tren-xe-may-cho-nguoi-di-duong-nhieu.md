@@ -21,7 +21,7 @@ Thường xuyên kiểm tra và bổ sung. Vật tư dùng rồi thì thay, vậ
 
 ## Những món thực sự đáng mang
 
-Nhóm làm sạch vết thương: vài gói nước muối sinh lý nhỏ và gạc vô trùng, dùng rửa vết trầy trước khi băng. Đây là bước quan trọng nhất với vết trầy do ngã đường, vì bụi đường bám vào vết xước là nguyên nhân gây nhiễm trùng phổ biến. Nhóm bảo vệ vết thương: băng dính cá nhân kích cỡ nhỏ, vài miếng gạc và băng cuộn nhỏ, cùng một cuộn băng dính y tế. Nhóm hỗ trợ: khăn giấy nhỏ, cặp kẹp tóc hoặc kẹp giấy để giữ gạc, kéo mini hoặc dao rọc giấy để cắt băng.
+Nhóm làm sạch vết thương: vài gói [nước muối sinh lý nhỏ và gạc vô trùng](/ky-nang/2026/10/15/tui-so-cuu-nho-mang-theo-cho-chuyen-xe-may-di-xa-bang-gac-nuoc-muoi-va-nhung-thu/), dùng rửa vết trầy trước khi băng. Đây là bước quan trọng nhất với vết trầy do ngã đường, vì bụi đường bám vào vết xước là nguyên nhân gây nhiễm trùng phổ biến. Nhóm bảo vệ vết thương: băng dính cá nhân kích cỡ nhỏ, vài miếng gạc và băng cuộn nhỏ, cùng một cuộn băng dính y tế. Nhóm hỗ trợ: khăn giấy nhỏ, cặp kẹp tóc hoặc kẹp giấy để giữ gạc, kéo mini hoặc dao rọc giấy để cắt băng.
 
 Nhóm dành cho thời tiết: khẩu trang dự phòng, kem chống nắng tuýp nhỏ cho cổ tay và gáy, và một gói oresol hoặc vài viên kẹo để phòng chóng mặt do hạ đường huyết lúc đói giữa đường. Nhóm dành cho côn trùng: một tuýp nhỏ thuốc bôi giảm ngứa, vì vết cắn ở cổ tay hay cổ chân lúc đang lái rất gây phân tán. Tất cả gói lại còn nhỏ hơn một quyển sách mỏng.
 
@@ -49,7 +49,7 @@ Có bộ đồ chưa đủ; cần biết nó nằm đâu và các bước xử l
 
 ## Sức bền của người lái cũng là một dạng an toàn
 
-Ngoài các vật tư, hãy nhìn bản thân người ngồi trên yên như một phần của hệ thống an toàn. Mệt mỏi, mất nước và hạ đường huyết là ba trạng thái âm thầm làm chậm phản xạ, và phản xạ chậm đi vài phần giây là khoảng cách phanh dài thêm mấy mét. Người đi đường cả ngày nên xem nước là một phần của đồ mang theo, uống từng ngụm nhỏ ở các điểm dừng thay vì dồn một lần lúc khát đích thân. Bảo vệ cổ tay và gáy khỏi nắng gắt bằng găng mỏng và khăn, vì phỏng nắng nhẹ vùng cổ khiến người lái mất tập trung suốt nhiều ngày. Ngủ đủ trước ngày đi xa quan trọng hơn mọi món đồ trong cốp: kỹ năng tốt trong đầu óc thiếu ngủ chỉ còn một nửa tác dụng. Nếu giữa chặng thấy mắt nặng và ngáp liên tục, hãy dừng nghỉ thật sự, rửa mặt, đi bộ vài phút, hoặc hoãn chuyến đi nếu có thể. Sự kiên trì giả tạo lúc mệt là một trong những nguyên nhân ngã xe ít được nhắc đến nhất.
+Ngoài các vật tư, hãy nhìn bản thân người ngồi trên yên như một phần của hệ thống an toàn. [Mệt mỏi, mất nước và hạ đường huyết](/ky-nang/suc-khoe-khi-lai-xe/) là ba trạng thái âm thầm làm chậm phản xạ, và phản xạ chậm đi vài phần giây là khoảng cách phanh dài thêm mấy mét. Người đi đường cả ngày nên xem nước là một phần của đồ mang theo, uống từng ngụm nhỏ ở các điểm dừng thay vì dồn một lần lúc khát đích thân. Bảo vệ cổ tay và gáy khỏi nắng gắt bằng găng mỏng và khăn, vì phỏng nắng nhẹ vùng cổ khiến người lái mất tập trung suốt nhiều ngày. Ngủ đủ trước ngày đi xa quan trọng hơn mọi món đồ trong cốp: kỹ năng tốt trong đầu óc thiếu ngủ chỉ còn một nửa tác dụng. Nếu giữa chặng thấy mắt nặng và ngáp liên tục, hãy dừng nghỉ thật sự, rửa mặt, đi bộ vài phút, hoặc hoãn chuyến đi nếu có thể. Sự kiên trì giả tạo lúc mệt là một trong những nguyên nhân ngã xe ít được nhắc đến nhất.
 
 ## Một túi nhỏ biết giới hạn của chính nó
 

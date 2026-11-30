@@ -23,11 +23,11 @@ Nhóm một, khẩn cấp và không chờ được: tai nạn có người bị
 
 ## Tai nạn và mất cắp: xử lý ngay trong đêm
 
-Với tai nạn có người bị thương, trình tự không có gì phải bàn: gọi cấp cứu và công an trước, rồi mới là chuyện xe. Với tai nạn nhẹ không ai bị thương, chụp ảnh hiện trường, đổi thông tin liên lạc với các bên liên quan nếu có, và di chuyển xe về chỗ ở nếu xe còn chạy được. Với xe bị mất cắp hoặc mất chìa: báo công an khu vực trong đêm để có ghi nhận, vì giấy báo này là thứ bạn cần cho buổi sáng hôm sau với nơi cho thuê. Các bước trong đêm đều hướng tới một mục tiêu: bảo toàn bằng chứng và ghi nhận chính thức, để mọi thương lượng về trách nhiệm diễn ra dựa trên tài liệu chứ không dựa trên trí nhớ của các bên lúc nửa đêm.
+Với tai nạn có người bị thương, trình tự không có gì phải bàn: gọi cấp cứu và công an trước, rồi mới là chuyện xe. Với tai nạn nhẹ không ai bị thương, chụp ảnh hiện trường, đổi thông tin liên lạc với các bên liên quan nếu có, và di chuyển xe về chỗ ở nếu xe còn chạy được. Với [xe bị mất cắp](/thue-xe/2026/10/11/xe-thue-bi-mat-cap-viec-can-lam-ngay-va-cach-bao-cho-cua-hang/) hoặc mất chìa: báo công an khu vực trong đêm để có ghi nhận, vì giấy báo này là thứ bạn cần cho buổi sáng hôm sau với nơi cho thuê. Các bước trong đêm đều hướng tới một mục tiêu: bảo toàn bằng chứng và ghi nhận chính thức, để mọi thương lượng về trách nhiệm diễn ra dựa trên tài liệu chứ không dựa trên trí nhớ của các bên lúc nửa đêm.
 
 ## Xe hỏng giữa đêm: an toàn trước, sửa sau
 
-Nếu xe chết máy hoặc gặp trục trặc giữa đêm, các bước đúng: dừng xe ở nơi an toàn, đẩy vào lề hoặc vỉa hè rộng, gọi xe ôm hoặc taxi về nếu gần nhà, và để xe ở chỗ đỗ có người qua lại hoặc có camera nếu có thể. Việc kéo xe đi tìm quán sửa lúc mười một giờ đêm thường không khả thi và không cần thiết, vì các tiệm sửa đóng cửa, và để xe qua đêm ở nhà rồi sửa sáng sớm luôn đơn giản hơn. Điều đáng làm trong đêm: chụp ảnh vị trí xe đỗ, ghi lại địa chỉ và mô tả biểu hiện hỏng chính xác, nổ không được, nổ rồi chết máy, có tiếng lạch cạch ở đâu, vì các chi tiết này giúp nơi cho thuê đưa ra hướng xử lý nhanh hơn hẳn qua điện thoại buổi sáng.
+Nếu [xe chết máy hoặc gặp trục trặc giữa đêm](/thue-xe/2026/10/11/xe-may-thue-chet-may-giua-dem-kiem-tra-theo-thu-tu/), các bước đúng: dừng xe ở nơi an toàn, đẩy vào lề hoặc vỉa hè rộng, gọi xe ôm hoặc taxi về nếu gần nhà, và để xe ở chỗ đỗ có người qua lại hoặc có camera nếu có thể. Việc kéo xe đi tìm quán sửa lúc mười một giờ đêm thường không khả thi và không cần thiết, vì các tiệm sửa đóng cửa, và để xe qua đêm ở nhà rồi sửa sáng sớm luôn đơn giản hơn. Điều đáng làm trong đêm: chụp ảnh vị trí xe đỗ, ghi lại địa chỉ và mô tả biểu hiện hỏng chính xác, nổ không được, nổ rồi chết máy, có tiếng lạch cạch ở đâu, vì các chi tiết này giúp nơi cho thuê đưa ra hướng xử lý nhanh hơn hẳn qua điện thoại buổi sáng.
 
 ## Nhắn tin chuẩn bị cho cuộc gọi sáng
 
@@ -47,7 +47,7 @@ Ba việc làm giảm mạnh xác suất gặp sự cố ngoài giờ: hỏi k�
 
 ## Về việc trả xe trễ vì sự cố đêm
 
-Một hệ quả thường gặp của sự cố đêm: lịch trả xe sáng hôm sau bị xê dịch vì xe chưa xử lý xong. Cách xử lý sớm nhất vẫn là báo ngay trong đầu giờ hoạt động: nói rõ dự kiến xe sẵn sàng trả lúc nào, và hỏi về cách tính thời gian trong trường hợp này. Việc chủ động báo trước luôn được nhìn nhận tốt hơn việc để trễ rồi mới giải thích, và với các sự cố không do lỗi người dùng, các nơi cho thuê thường có cách sắp xếp hợp lý. Điều nên tránh là im lặng kéo dài chờ mọi thứ tự ổn định, vì sự im lặng khiến bên cho thuê không thể sắp lịch xe cho khách sau, và biến một vấn đề kỹ thuật nhỏ thành một vấn đề hợp tác lớn hơn nhiều.
+Một hệ quả thường gặp của sự cố đêm: [lịch trả xe sáng hôm sau](/thue-xe/nhan-tra-xe/) bị xê dịch vì xe chưa xử lý xong. Cách xử lý sớm nhất vẫn là báo ngay trong đầu giờ hoạt động: nói rõ dự kiến xe sẵn sàng trả lúc nào, và hỏi về cách tính thời gian trong trường hợp này. Việc chủ động báo trước luôn được nhìn nhận tốt hơn việc để trễ rồi mới giải thích, và với các sự cố không do lỗi người dùng, các nơi cho thuê thường có cách sắp xếp hợp lý. Điều nên tránh là im lặng kéo dài chờ mọi thứ tự ổn định, vì sự im lặng khiến bên cho thuê không thể sắp lịch xe cho khách sau, và biến một vấn đề kỹ thuật nhỏ thành một vấn đề hợp tác lớn hơn nhiều.
 
 ## Kết lại
 

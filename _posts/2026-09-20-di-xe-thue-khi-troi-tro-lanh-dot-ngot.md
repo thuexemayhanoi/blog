@@ -15,13 +15,13 @@ Hà Nội có những đợt lạnh bất chợt: không phải cái lạnh dài
 
 ## Trang phục nhiều lớp là nguyên tắc số một
 
-Cách mặc chống lạnh trên xe máy khác với cách mặc chống lạnh khi đi bộ: gió trực tiếp thổi qua thân người ở tốc độ xe làm mất nhiệt nhanh gấp nhiều lần, nên dù nhiệt độ không quá thấp, cảm giác lạnh khi đi xe luôn lớn hơn. Nguyên tắc trang phục là nhiều lớp: một lớp trong hút ẩm, lớp giữa giữ nhiệt, lớp ngoài chắn gió. Ba lớp mỏng luôn ấm hơn một lớp dày, vì lớp không khí kẹp giữa các lớp là lớp cách nhiệt tốt nhất.
+[Cách mặc chống lạnh trên xe máy](/ky-nang/2026/10/09/ngay-dau-dong-gio-lanh-ve-chay-xe-mac-gi/) khác với cách mặc chống lạnh khi đi bộ: gió trực tiếp thổi qua thân người ở tốc độ xe làm mất nhiệt nhanh gấp nhiều lần, nên dù nhiệt độ không quá thấp, cảm giác lạnh khi đi xe luôn lớn hơn. Nguyên tắc trang phục là nhiều lớp: một lớp trong hút ẩm, lớp giữa giữ nhiệt, lớp ngoài chắn gió. Ba lớp mỏng luôn ấm hơn một lớp dày, vì lớp không khí kẹp giữa các lớp là lớp cách nhiệt tốt nhất.
 
 Ba điểm cơ thể cần che kỹ nhất: cổ, tay và đầu gối. Khăn trùm cổ hoặc áo có cổ cao giữ hơi ấm của thân không thoát ra, găng tay giữ độ linh hoạt của các ngón khi bóp phanh và bóp còi, và quần dài dày hoặc gối bảo vệ giữ khớp gối không bị cứng vì lạnh. Khớp cứng là lý do các thao tác như bóp còi, xi nhan trở nên chậm chạp trong ngày lạnh, và đó là lúc dễ xảy ra sai sót.
 
 ## Xe máy ngày lạnh: đề máy và ắc quy
 
-Xe máy nói chung, cả xăng lẫn điện, đều khó chịu với đợt lạnh đột ngột. Với xe xăng, đề máy buổi sáng lạnh có thể chậm hơn mọi ngày khác, và đây là lúc đề pa hoặc đề điện yếu hiện nguyên hình. Nếu sáng đầu tiên của đợt lạnh mà đề đã ì, báo cửa hàng để kịp kiểm tra, đừng chờ đến sáng thứ ba khi xe từ chối khởi động trong giờ đi làm. Với xe điện, pin cho quãng đường ngắn hơn khi trời lạnh, nên sạc đầy hơn mức thường dùng và cộng thêm biên độ cho các chặng đầu ngày.
+Xe máy nói chung, cả xăng lẫn điện, đều khó chịu với đợt lạnh đột ngột. Với xe xăng, [đề máy buổi sáng lạnh](/kinh%20nghi%E1%BB%87m/2026/09/19/de-xe-may-buoi-sang-lanh-o-ha-noi/) có thể chậm hơn mọi ngày khác, và đây là lúc đề pa hoặc đề điện yếu hiện nguyên hình. Nếu sáng đầu tiên của đợt lạnh mà đề đã ì, báo cửa hàng để kịp kiểm tra, đừng chờ đến sáng thứ ba khi xe từ chối khởi động trong giờ đi làm. Với xe điện, pin cho quãng đường ngắn hơn khi trời lạnh, nên sạc đầy hơn mức thường dùng và cộng thêm biên độ cho các chặng đầu ngày.
 
 Áp suất lốp cũng thay đổi khi nhiệt độ tụt: lốp non hơn làm xe đầm hơn nhưng mòn và dễ nổ hơn, còn lốp căng quá làm bánh cứng và trơn. Một lượt ghé tiệm xăng có máy bơm trong tuần đầu của đợt lạnh để kiểm tra áp suất là việc đáng làm, nhất là với xe thuê dài hạn đi hằng ngày.
 

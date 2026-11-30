@@ -23,7 +23,7 @@ Chạy quá kỳ nhớt ngắn thì chưa thấy gì, nhưng chạy quãng rất
 
 ## Đánh giá tình huống trước mắt
 
-Khi phát hiện kỳ nhớt sắp đến, hãy trả lời ba câu hỏi. Một, đã trễ bao lâu hay còn bao nhiêu cây số: dựa vào sticker nhớt, sổ bảo dưỡng, hoặc số km trên đồng hồ trừ mốc thay gần nhất. Hai, cách chạy những ngày gần đây ra sao: đi phố ngắn nhiều lần hay chạy trường dài liên tục, vì đi phố ngắn làm nhớt biến chất nhanh hơn chạy trường. Ba, xe có dấu hiệu bất thường không: máy khô tiếng hơn, đề nặng, khói cửa ống xả khác thường, nhiệt độ thành máy cao hơn mức quen thuộc.
+Khi phát hiện kỳ nhớt sắp đến, hãy trả lời ba câu hỏi. Một, đã trễ bao lâu hay còn bao nhiêu cây số: [dựa vào sticker nhớt](/xe-may/2026/10/15/tem-nhac-thay-nhot-dan-tren-xe-thue-doc-so-km-hen-lan-toi-va-doi-chieu-voi-dong/), sổ bảo dưỡng, hoặc số km trên đồng hồ trừ mốc thay gần nhất. Hai, cách chạy những ngày gần đây ra sao: đi phố ngắn nhiều lần hay chạy trường dài liên tục, vì đi phố ngắn làm nhớt biến chất nhanh hơn chạy trường. Ba, xe có dấu hiệu bất thường không: máy khô tiếng hơn, đề nặng, khói cửa ống xả khác thường, nhiệt độ thành máy cao hơn mức quen thuộc.
 
 Nếu mới đến kỳ hoặc trễ trong phạm vi vài trăm cây số, xe không có dấu hiệu bất thường, và những ngày tới đi lại bình thường, thì chạy thêm vài ngày chờ đến lịch thay thuận tiện là chấp nhận được, miễn là có kế hoạch thay rõ ràng chứ không phải trượt dần vô thời hạn. Nếu đã trễ xa, chạy nặng liên tục, hoặc có dấu hiệu bất thường, thì việc thay nên được ưu tiên lên trước mọi lịch trình khác, vì chi phí thay nhớt luôn nhỏ hơn bất cứ chi phí sửa máy nào.
 
@@ -31,11 +31,11 @@ Nếu mới đến kỳ hoặc trễ trong phạm vi vài trăm cây số, xe kh
 
 Một thao tác đáng biết là thăm dầu. Với xe số, dựng xe thẳng bằng chân giữa, tua máy hoặc để xe nguội vài phút, rút que thăm lau khô, cắm lại hết cỡ rồi rút ra đọc vết dầu. Mức trong khoảng hai vạch là được, dưới vạch dưới là phải bổ sung ngay. Que thăm dầu của xe tay ga nằm ở cùm máy, thao tác tương tự nhưng cần để xe nguội. Với xe thuê mà không có que thăm hoặc vị trí khó với tới, đừng mò mẫm tháo lung tung, gọi hỏi nơi cho thuê để được hướng dẫn hoặc mang xe tới kiểm.
 
-Mức nhớt và chất nhớt là hai việc khác nhau: mức đủ nhưng nhớt đã đen đặc và loãng như nước thì vẫn là nhớt hết kỳ, và màu nhớt trên que thăm là chỉ báo thô nhưng hữu ích. Nhớt mới có màu nâu sáng sẫm, nhớt cũ đen bẩn là bình thường, nhưng nhớt màu sữa trắng ngà báo có nước lọt vào, và đó là lý do phải đến cửa hàng ngay chứ không phải chuyện thay nhớt định kỳ nữa.
+Mức nhớt và chất nhớt là hai việc khác nhau: mức đủ nhưng nhớt đã đen đặc và loãng như nước thì vẫn là nhớt hết kỳ, và màu nhớt trên que thăm là chỉ báo thô nhưng hữu ích. Nhớt mới có màu nâu sáng sẫm, nhớt cũ đen bẩn là bình thường, nhưng [nhớt màu sữa trắng ngà](/xe-may/2026/10/15/nhot-duc-nhu-sua-hoac-noi-bot-khi-kiem-tra-dau-hieu-can-bao-tiem-ngay-va-vi-sao/) báo có nước lọt vào, và đó là lý do phải đến cửa hàng ngay chứ không phải chuyện thay nhớt định kỳ nữa.
 
 ## Trao đổi với nơi cho thuê xe
 
-Với xe thuê dài ngày, tình huống kỳ nhớt đến giữa hợp đồng là chuyện bình thường và nên trao đổi thẳng thắn. Các cửa hàng cho thuê uy tín có lịch bảo dưỡng xe của họ, và người thuê đi lại nhiều có trách nhiệm báo lại số km đã đi hoặc các dấu hiệu bất thường để cửa hàng cân nhắc. Đừng tự ý thay nhớt ở nơi tùy tiện rồi đòi tính vào chi phí mà không báo trước, và cũng đừng im lặng chạy xe cày một quãng rất dài cho hết hạn thuê rồi trả xe trong tình trạng máy suy giảm, cách nào cũng dễ sinh tranh cãi.
+Với [xe thuê dài ngày](/thue-xe/thue-thang/), tình huống kỳ nhớt đến giữa hợp đồng là chuyện bình thường và nên trao đổi thẳng thắn. Các cửa hàng cho thuê uy tín có lịch bảo dưỡng xe của họ, và người thuê đi lại nhiều có trách nhiệm báo lại số km đã đi hoặc các dấu hiệu bất thường để cửa hàng cân nhắc. Đừng tự ý thay nhớt ở nơi tùy tiện rồi đòi tính vào chi phí mà không báo trước, và cũng đừng im lặng chạy xe cày một quãng rất dài cho hết hạn thuê rồi trả xe trong tình trạng máy suy giảm, cách nào cũng dễ sinh tranh cãi.
 
 Cách làm chủ động: khi nhận xe hỏi luôn chu kỳ bảo dưỡng xe đang ở đâu, ghi lại số km, và giữ liên lạc nếu đi lại nhiều hơn dự kiến. Khi có dấu hiệu xe cần chăm sóc, chụp ảnh bảng đồng hồ, mô tả triệu chứng cụ thể, và hỏi phương án cửa hàng đề xuất. Cửa hàng có thể bảo ghé cơ sở gần nhất để thay, hoặc sắp lịch khi trả xe tùy mức độ, và người thuê có được quyết định rõ ràng thay vì tự đoán.
 

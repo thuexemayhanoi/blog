@@ -15,7 +15,7 @@ Mùa đông Hà Nội, thường kéo dài từ tháng mười hai đến hết 
 
 ## Mùa đông Hà Nội khác mùa khô thế nào
 
-Khác với mùa hè nóng và mưa to nhanh, mùa đông Hà Nội lạnh kéo dài, trời nhiều mây, có mưa phùn và sương mù, đặc biệt vào buổi sáng sớm và tối muộn. Nhiệt độ thấp nhất thường vào khoảng rạng sáng, và nhiệt độ cảm nhận trên xe máy còn thấp hơn so với số đo, vì gió lạnh thổi trực tiếp vào người. Độ ẩm cao khiến quần áo khó khô, và cũng khiến mặt đường hơi ẩm ngay cả khi không mưa.
+Khác với mùa hè nóng và mưa to nhanh, mùa đông Hà Nội lạnh kéo dài, trời nhiều mây, có mưa phùn và sương mù, đặc biệt vào buổi sáng sớm và tối muộn. Nhiệt độ thấp nhất thường vào khoảng rạng sáng, và [nhiệt độ cảm nhận trên xe máy](/ky-nang/2026/10/15/gio-khi-chay-xe-khien-nguoi-lanh-hon-nhiet-do-du-bao-hieu-de-mac-du-am-truoc-khi/) còn thấp hơn so với số đo, vì gió lạnh thổi trực tiếp vào người. Độ ẩm cao khiến quần áo khó khô, và cũng khiến mặt đường hơi ẩm ngay cả khi không mưa.
 
 Điều này tạo ra một tình huống đặc thù: người lái vừa chịu lạnh vừa phải đối mặt với mặt đường bám kém hơn ngày khô. Kết hợp hai yếu tố này, các vụ ngã xe mùa đông thường xuất hiện nhiều nhất vào khung giờ sáng sớm, khi tay chân chưa quen với cái lạnh và sương mù làm giảm tầm nhìn.
 
@@ -39,9 +39,9 @@ Uống nước ấm trước khi xuất phát và mang theo nước ấm trong c
 
 ## Lạnh ảnh hưởng đến xe máy
 
-Thời tiết lạnh làm động cơ khó khởi động hơn, nhất là với xe số đời cũ: nếu máy khó nổ, đề nhẹ nhàng từng nhịp, để máy nổ ổn vài phút cho nhớt lưu chuyển rồi mới đi. Lốp xe hơi cứng hơn khi trời lạnh, độ bám giảm nhẹ, nên áp suất lốp cần kiểm tra thường xuyên hơn. Mặt đường ẩm vì mưa phùn hoặc sương đêm cũng làm giảm độ bám, đặc biệt trên các tấm vạch sơn và nắp cống.
+Thời tiết lạnh làm [động cơ khó khởi động hơn](/thue-xe/2026/10/14/mua-dong-ha-noi-di-lam-som-bang-xe-may-ret-buot-suong-mu-va-xe-kho-no-buoi-sang/), nhất là với xe số đời cũ: nếu máy khó nổ, đề nhẹ nhàng từng nhịp, để máy nổ ổn vài phút cho nhớt lưu chuyển rồi mới đi. Lốp xe hơi cứng hơn khi trời lạnh, độ bám giảm nhẹ, nên áp suất lốp cần kiểm tra thường xuyên hơn. Mặt đường ẩm vì mưa phùn hoặc sương đêm cũng làm giảm độ bám, đặc biệt trên các tấm vạch sơn và nắp cống.
 
-Đèn xe mùa đông quan trọng gấp đôi, vì trời âm u khiến nhiều đoạn đường tối ngay cả giữa trưa, và sương mù buổi sáng làm khoảng nhìn xa thu hẹp. Kiểm tra đèn trước, đèn sau và còi trước mùa đông là việc nên làm trong vòng vài phút, kể cả với xe thuê: nói với cửa hàng ngay khi nhận xe nếu đèn yếu.
+Đèn xe mùa đông quan trọng gấp đôi, vì trời âm u khiến nhiều đoạn đường tối ngay cả giữa trưa, và sương mù buổi sáng làm khoảng nhìn xa thu hẹp. Kiểm tra đèn trước, đèn sau và còi trước mùa đông là việc nên làm trong vòng vài phút, kể cả với xe thuê: nói với cửa hàng [ngay khi nhận xe](/thue-xe/nhan-tra-xe/) nếu đèn yếu.
 
 ## Thời điểm hợp lý để đi trong ngày
 

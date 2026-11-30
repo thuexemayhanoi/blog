@@ -41,9 +41,9 @@ Thử đường từ phòng tới trục đường chính vào đúng giờ bạ
 
 ## Xe máy cho ngày chuyển nhà sau đó
 
-Chuyến xem phòng xong, nếu chốt được căn, xe máy tiếp tục phục vụ ngày chuyển đồ: với đồ gọn gàng của người thuê trọ, hai ba chuyến xe trong cùng ngày thường đủ, sắp đồ theo nguyên tắc nặng dưới nhẹ trên, dùng thùng giấy thay túi nilon để xếp chắc. Quy hoạch trước chỗ để xe tạm ở căn mới và hỏi trước chủ nhà về giờ cổng, để chuyến cuối không bị nhậu ngoài cổng chung.
+Chuyến xem phòng xong, nếu chốt được căn, xe máy tiếp tục phục vụ ngày chuyển đồ: với đồ gọn gàng của người thuê trọ, [hai ba chuyến xe trong cùng ngày](/ky-nang/2026/10/14/chuyen-phong-tro-bang-xe-may-thue-chia-may-chuyen-do-nao-cho-truoc/) thường đủ, sắp đồ theo nguyên tắc nặng dưới nhẹ trên, dùng thùng giấy thay túi nilon để xếp chắc. Quy hoạch trước chỗ để xe tạm ở căn mới và hỏi trước chủ nhà về giờ cổng, để chuyến cuối không bị nhậu ngoài cổng chung.
 
-Với người thuê xe máy theo tuần hoặc tháng cho cả giai đoạn tìm ở và chuyển nhà, kết thúc kỳ thuê đúng ngày nhận phòng mới là cách gọn nhất, tránh khoảng trống không có phương tiện giữa hai nhà.
+Với người [thuê xe máy theo tuần](/thue-xe/thue-tuan/) hoặc tháng cho cả giai đoạn tìm ở và chuyển nhà, kết thúc kỳ thuê đúng ngày nhận phòng mới là cách gọn nhất, tránh khoảng trống không có phương tiện giữa hai nhà.
 
 
 ## An toàn cho người và đồ khi đi xem trọ cả ngày
@@ -54,7 +54,7 @@ Cuối buổi dài chạy xe, sự mệt cũng ảnh hưởng tới phán đoán
 
 ## Tính chi phí đi lại vào quyết định thuê
 
-Một điểm hay bị bỏ qua khi so sánh các căn: chi phí và thời gian đi lại hằng ngày. Căn rẻ hơn hai trăm nghìn một tháng nhưng xa chỗ làm thêm ba cây số, mỗi ngày thêm chục phút và tiền xăng, cộng dồn cả năm thường lỗ hơn căn gần đắt hơn. Khi xem mỗi căn, mở ứng dụng bản đồ đo thử quãng đường đi làm lúc cao điểm từ ngay cửa phòng, và ghi số đó vào mẫu ghi chép như một dòng chính thức, cạnh giá thuê. Căn phòng được đánh giá bằng tổng chi phí sống thật của nó, không phải bằng giá niêm yết trên bài đăng.
+Một điểm hay bị bỏ qua khi so sánh các căn: [chi phí và thời gian đi lại hằng ngày](/thue-xe/2026/10/15/thue-phong-tro-xa-trung-tam-cho-re-roi-thue-xe-may-theo-thang-cong-tien-xe-vao-b/). Căn rẻ hơn hai trăm nghìn một tháng nhưng xa chỗ làm thêm ba cây số, mỗi ngày thêm chục phút và tiền xăng, cộng dồn cả năm thường lỗ hơn căn gần đắt hơn. Khi xem mỗi căn, mở ứng dụng bản đồ đo thử quãng đường đi làm lúc cao điểm từ ngay cửa phòng, và ghi số đó vào mẫu ghi chép như một dòng chính thức, cạnh giá thuê. Căn phòng được đánh giá bằng tổng chi phí sống thật của nó, không phải bằng giá niêm yết trên bài đăng.
 ## Tóm lại
 
 Xem trọ bằng xe máy: gom căn theo cụm, mỗi ngày hai cụm, hẹn khung giờ rộng, hỏi bộ câu hỏi giống nhau và ghi theo mẫu thống nhất, chụp ảnh theo thứ tự cố định. Tự kiểm tra nước, điện, tiếng ồn, thấm, và thử ngõ vào đúng giờ đi làm. Ghi chép tổng kết cuối ngày và quyết định sau một đêm ngủ. Xem thêm về chuyển chỗ ở bằng xe máy trong mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }}), và thông tin liên hệ trong mục [liên hệ]( {{ '/lien-he/' | relative_url }}).

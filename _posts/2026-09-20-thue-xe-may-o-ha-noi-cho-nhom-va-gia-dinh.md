@@ -27,7 +27,7 @@ Khi thuê cho nhiều người, việc chọn cùng một dòng xe cho cả nhó
 
 Nếu nhóm có cả người nước ngoài mới đến Việt Nam, hãy cân nhắc để những người này dùng xe tay ga nhỏ gọn, dễ điều khiển, và đi ở vị trí giữa đoàn. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
 
-Mức đặt cọc khi thuê nhiều xe cũng cần tính trước: với mức cọc thông thường từ 2.000.000đ đến 5.000.000đ mỗi xe tùy dòng xe và từng trường hợp, một nhóm bốn xe cần chuẩn bị khoản tiền mặt đáng kể. Hãy hỏi cửa hàng trước về cách xử lý cọc cho nhóm để không bị động lúc nhận xe. Cửa hàng Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề luôn sẵn sàng bàn các phương án cụ thể cho nhóm đông.
+[Mức đặt cọc khi thuê nhiều xe](/thue-xe/dat-coc/) cũng cần tính trước: với mức cọc thông thường từ 2.000.000đ đến 5.000.000đ mỗi xe tùy dòng xe và từng trường hợp, một nhóm bốn xe cần chuẩn bị khoản tiền mặt đáng kể. Hãy hỏi cửa hàng trước về cách xử lý cọc cho nhóm để không bị động lúc nhận xe. Cửa hàng Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề luôn sẵn sàng bàn các phương án cụ thể cho nhóm đông.
 
 ## Quy tắc đi đoàn trong phố
 
@@ -35,13 +35,13 @@ Mức đặt cọc khi thuê nhiều xe cũng cần tính trước: với mức 
 
 Khoảng cách giữa các xe nên giữ ở mức nhìn thấy nhau, khoảng năm đến mười mét trong phố. Trong phố cổ hoặc khu đông, đoàn có thể kéo thành hàng một và chấp nhận bị người khác chen vào giữa, việc này bình thường và không cần cố giữ đội hình. Điều quan trọng duy nhất là người cuối cùng luôn nhìn thấy người kế cuối.
 
-Hãy thống nhất trước điểm hẹn nếu bị lạc: không phải tìm nhau giữa dòng xe, mà chạy đến điểm hẹn gần nhất đã thống nhất và chờ. Mỗi người nên lưu số điện thoại của người dẫn đường và của cửa hàng thuê xe. Khi dừng nghỉ hoặc tham quan, thống nhất giờ khởi hành lại và địa điểm đỗ xe cụ thể trước khi tách ra.
+Hãy [thống nhất trước điểm hẹn nếu bị lạc](/du-lich/2026/10/11/di-nhom-23-xe-quanh-long-bien-giu-doi-hinh-chon-diem-hen-va-tranh-lac-nhau/): không phải tìm nhau giữa dòng xe, mà chạy đến điểm hẹn gần nhất đã thống nhất và chờ. Mỗi người nên lưu số điện thoại của người dẫn đường và của cửa hàng thuê xe. Khi dừng nghỉ hoặc tham quan, thống nhất giờ khởi hành lại và địa điểm đỗ xe cụ thể trước khi tách ra.
 
 ## Lịch trình phù hợp cho nhóm
 
 Nhóm đông di chuyển chậm hơn nhóm lẻ, vì mỗi lần dừng, mỗi lần đổi hướng đều cần thời gian đồng bộ. Hãy nhân đôi thời gian dự kiến của chuyến đi so với khi đi một mình, và giảm số điểm tham quan trong ngày xuống mức mà thành viên chậm nhất vẫn thấy thoải mái. Một ngày hai đến ba điểm, xen kẽ nghỉ cà phê và ăn uống, là nhịp hợp lý cho nhóm năm người trở lên.
 
-Chọn điểm đỗ xe chung ngay từ đầu cũng quan trọng. Trong phố cổ, hãy chọn một bãi gửi xe làm điểm neo, gửi hết xe ở đó rồi đi bộ tham quan khu vực lân cận. Cách này vừa rẻ, vừa giúp cả đoàn khỏi phải chen nhau qua các con phố nhỏ. Phí gửi xe máy thường từ 5.000đ đến 10.000đ một lượt mỗi xe.
+Chọn điểm đỗ xe chung ngay từ đầu cũng quan trọng. Trong phố cổ, hãy [chọn một bãi gửi xe làm điểm neo](/ky-nang/gui-xe-va-giu-xe/), gửi hết xe ở đó rồi đi bộ tham quan khu vực lân cận. Cách này vừa rẻ, vừa giúp cả đoàn khỏi phải chen nhau qua các con phố nhỏ. Phí gửi xe máy thường từ 5.000đ đến 10.000đ một lượt mỗi xe.
 
 Với các chặng dài như chạy ra hồ Tây hoặc đường đê Long Biên, hãy đi vào khung giờ vắng và dừng nghỉ định kỳ. Các điểm dừng ngắn mỗi 45 phút đến một tiếng giúp cả đoàn giữ tỉnh táo, đặc biệt với người ít chạy xe đường dài. Cuối mỗi ngày, đếm lại số xe và số mũ bảo hiểm trước khi tách nhóm về nghỉ.
 

@@ -33,7 +33,7 @@ Một vài nhận xét thực tế từ kiểu ước này: quãng đường ng�
 
 ## Quãng đường ảnh hưởng đến kế hoạch thuê thế nào
 
-Biết quãng đường hằng ngày giúp chọn giữa thuê theo ngày, tuần hay tháng. Với người đi đều đặn mỗi ngày trong nhiều tuần, gói tuần hoặc tháng là một hướng đáng cân nhắc; cách tính cụ thể của từng gói cần được xác nhận trực tiếp với cửa hàng trước khi quyết định. Với người chỉ đi đột xuất vài ngày, thuê theo ngày vẫn là lựa chọn đơn giản, không cần gói dài hạn.
+Biết quãng đường hằng ngày giúp chọn giữa thuê theo ngày, tuần hay tháng. Với người đi đều đặn mỗi ngày trong nhiều tuần, gói tuần hoặc tháng là một hướng đáng cân nhắc; [cách tính cụ thể của từng gói](/thue-xe/gia-thue/) cần được xác nhận trực tiếp với cửa hàng trước khi quyết định. Với người chỉ đi đột xuất vài ngày, thuê theo ngày vẫn là lựa chọn đơn giản, không cần gói dài hạn.
 
 Quãng đường còn quyết định thời điểm đổi loại xe trong đầu. Người đi quãng ngắn, đông đúc, chậm, thường hợp với xe nhỏ gọn, dễ xoay trở và đỗ trong điều kiện đô thị. Người đi quãng dài mỗi ngày, lên ngoại thành hoặc chạy tuyến quốc lộ giáp ranh, thường muốn xe có yên cao hơn, giảm xóc tốt hơn, để ít mệt lưng. Đây là chuyện đáng nói rõ với cửa hàng khi đặt xe, kèm con số quãng đường ước lượng của bạn.
 
@@ -47,7 +47,7 @@ Sự quen thuộc với khu vực mình hay đi là tài sản thật khi lên k
 
 Sai lầm hay gặp khi ước lượng là lấy thời gian ngồi trên xe nhân với tốc độ tưởng tượng. Trong nội thành Hà Nội, tốc độ trung bình thực tế thường thấp hơn nhiều so với cảm giác, vì đèn đỏ, tắc đoạn và chọn đường vòng tránh cấm rẽ. Một tiếng chạy trong nội thành có khi chỉ đi được quãng ngắn hơn tưởng tượng, trong khi một tiếng trên đường ngoại thành thông thoáng lại đi được xa. Vì vậy đừng ước quãng đường từ giờ ngồi trên yên; hãy dùng công-tơ-mét hoặc dữ liệu bản đồ.
 
-Điều này cũng giải thích vì sao hai người cùng thuê xe đi tám tiếng một ngày có thể chênh nhau cả chục kilômét quãng đường. Quãng đường đi được nhiều hay ít cũng có thể ảnh hưởng đến tần suất cần kiểm tra, bảo dưỡng xe, tùy từng xe và hướng dẫn của nhà sản xuất hoặc cửa hàng. Người quản lý được tuyến đường của mình sẽ chủ động hơn trong việc sắp xếp các mốc kiểm tra đó.
+Điều này cũng giải thích vì sao hai người cùng thuê xe đi tám tiếng một ngày có thể chênh nhau cả chục kilômét quãng đường. Quãng đường đi được nhiều hay ít cũng có thể ảnh hưởng đến tần suất cần [kiểm tra, bảo dưỡng xe](/xe-may/bao-duong-xe/), tùy từng xe và hướng dẫn của nhà sản xuất hoặc cửa hàng. Người quản lý được tuyến đường của mình sẽ chủ động hơn trong việc sắp xếp các mốc kiểm tra đó.
 
 ## Dùng dữ liệu của chính mình cho kỳ thuê sau
 

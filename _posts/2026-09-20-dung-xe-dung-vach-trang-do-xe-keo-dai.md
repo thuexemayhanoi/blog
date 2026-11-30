@@ -13,7 +13,7 @@ campaign: hanoi-seo-480
 
 Vạch trắng trước ngã tư là một trong những dòng trắng ngắn nhất nhưng gây nhiều cuộc tranh luận nhất trên đường phố Hà Nội. Dừng đúng vạch, dừng lấn vạch, hay dừng quá vạch một đầu xe, mỗi người một kiểu, và mỗi kiểu một hệ quả. Bài này nói về cách dừng đúng, cách đỗ xe lâu trên lề mà không phiền ai, và những điều nên tự kiểm tra về quy định hiện hành.
 
-Trước hết, vạch dừng tồn tại vì một lý do kỹ thuật: phía sau vạch là không gian dành cho dòng xe ngược chiều rẽ trái và cho người đi bộ qua đường trên vạch kẻ dành cho họ. Lấn qua vạch dù chỉ nửa mét là chiếm mất không gian đó, và hậu quả thường thấy là hàng xe rẽ trái bị tắc, hoặc người đi bộ phải vòng ra lòng đường. Dừng đúng vạch vì thế không phải để đẹp, mà là giữ nhịp của cả nút giao.
+Trước hết, vạch dừng tồn tại vì một lý do kỹ thuật: phía sau vạch là không gian dành cho dòng xe ngược chiều rẽ trái và cho người đi bộ qua đường trên vạch kẻ dành cho họ. [Lấn qua vạch dù chỉ nửa mét](/an-toan-phap-ly/2026/10/15/dung-cho-den-do-de-vach-dung-hoac-lan-vach-nguoi-di-bo-vi-tri-dung-dung-de-khong/) là chiếm mất không gian đó, và hậu quả thường thấy là hàng xe rẽ trái bị tắc, hoặc người đi bộ phải vòng ra lòng đường. Dừng đúng vạch vì thế không phải để đẹp, mà là giữ nhịp của cả nút giao.
 
 ## Dừng đúng vạch trong thực tế phố đông
 
@@ -43,7 +43,7 @@ Với xe thuê, việc đỗ lâu càng nên chọn chỗ có người trông. C
 
 Các quy định về dừng đỗ, lấn vạch, và mức xử phạt thay đổi theo thời gian, và từng đoạn đường còn có biển cấm dừng theo giờ mà chỉ người đi thường mới nhớ hết. Thay vì trích dẫn con số phạt có thể đã cũ, cách an toàn là hiểu logic của các quy tắc: không chắn dòng xe, không chắn người bộ hành, không chiếm chỗ có biển cấm, và khi không chắc thì tìm chỗ gửi xe có người trông. Ai cần biết chính xác mức xử phạt hiện hành nên tra văn bản pháp luật mới nhất hoặc hỏi trực tiếp cơ quan chức năng.
 
-Một thói quen đáng có là nhìn biển báo quanh chỗ định đỗ trước khi rời xe, mất mười giây. Rất nhiều lệnh cấm dừng theo giờ gắn ở cột đèn mà người đi vội không để ý, và tờ giấy dưới gạt mưa thì đã muộn. Đỗ xe cũng là một phần của kỹ năng đi phố, không phải việc phụ sau khi tắt máy.
+Một thói quen đáng có là [nhìn biển báo quanh chỗ định đỗ](/an-toan-phap-ly/2026/10/10/bien-bao-cam-dung-do-va-cho-de-xe-hop-le/) trước khi rời xe, mất mười giây. Rất nhiều lệnh cấm dừng theo giờ gắn ở cột đèn mà người đi vội không để ý, và tờ giấy dưới gạt mưa thì đã muộn. Đỗ xe cũng là một phần của kỹ năng đi phố, không phải việc phụ sau khi tắt máy.
 
 ## Tình huống dừng đỗ quanh trường học và chợ
 

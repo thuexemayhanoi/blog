@@ -15,7 +15,7 @@ Cùng một chuyến đi dài, xe số và xe ga cho hai trải nghiệm khác n
 
 ## Xe số trên chặng dài
 
-Xe số như Honda Wave có ba ưu điểm rõ trên đường trường: nhẹ, tiết kiệm xăng và bền bỉ. Trọng lượng nhẹ giúp xe dễ điều khiển ở tốc độ thấp khi vào ngõ hoặc đường đất, dễ đẩy khi hỏng, và ít bị gió tạt khi có xe lớn vượt qua. Động cơ xe số với hệ thống về số bằng chân cho cảm giác trực tiếp khi tăng tốc, thuận lợi trên dốc: về số thấp, kéo ga, leo đèo nhẹ nhàng hơn hẳn xe ga cùng phân khối.
+[Xe số như Honda Wave](/xe-may/xe-so/) có ba ưu điểm rõ trên đường trường: nhẹ, tiết kiệm xăng và bền bỉ. Trọng lượng nhẹ giúp xe dễ điều khiển ở tốc độ thấp khi vào ngõ hoặc đường đất, dễ đẩy khi hỏng, và ít bị gió tạt khi có xe lớn vượt qua. Động cơ xe số với hệ thống về số bằng chân cho cảm giác trực tiếp khi tăng tốc, thuận lợi trên dốc: về số thấp, kéo ga, leo đèo nhẹ nhàng hơn hẳn xe ga cùng phân khối.
 
 Nhược điểm của xe số trên chặng dài nằm ở thao tác: tay trái và bàn chân trái làm việc liên tục khi qua đô thị và đoạn đông, người mới lái dễ mỏi và phối hợp sai ở ngã tư. Xe số cũng thường có cốp nhỏ, hành lý nhiều phải buộc sau yên, và không có chỗ chống chân thoải mái cho người ngồi sau trên chặng dài.
 
@@ -45,7 +45,7 @@ Một điểm hay bị bỏ qua: sự tương xứng giữa tầm vóc người 
 
 ## Thuê theo ngày hay theo tuần cho chuyến dài
 
-Với chuyến hai ngày trở lên, hỏi giá theo tuần thay vì cộng dồn theo ngày: phần lớn các dòng thuê tuần đều rẻ hơn đáng kể so với lũy kế ngày. Cách tính này cũng cho bạn sự chủ động lịch trình: chuyến đi kéo dài thêm một ngày vì thời tiết hoặc vì muốn ở thêm, không biến thành bài toán tính lại tiền gấp gáp.
+Với chuyến hai ngày trở lên, [hỏi giá theo tuần](/thue-xe/thue-tuan/) thay vì cộng dồn theo ngày: phần lớn các dòng thuê tuần đều rẻ hơn đáng kể so với lũy kế ngày. Cách tính này cũng cho bạn sự chủ động lịch trình: chuyến đi kéo dài thêm một ngày vì thời tiết hoặc vì muốn ở thêm, không biến thành bài toán tính lại tiền gấp gáp.
 
 Khi đặt xe cho chuyến dài, nói rõ với cửa hàng lộ trình dự kiến và số ngày: cửa hàng sẽ chuẩn bị xe đã kiểm tra tổng thể, pha đủ nhớt và bơm đủ lốp cho chặng dài, cũng như tư vấn thêm về dòng xe hợp tuyến. Đặt xe trước qua Zalo hoặc điện thoại giúp chủ động chọn đúng dòng mình muốn vào đúng ngày cần, nhất là các dịp cuối tuần cao điểm.
 

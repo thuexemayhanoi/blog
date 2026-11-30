@@ -15,7 +15,7 @@ Dưới đây là tập hợp các câu hỏi mà khách hàng hay hỏi nhất 
 
 ## Về giấy tờ và thủ tục
 
-Hỏi: Tôi cần mang giấy tờ gì khi thuê xe? Trả lời: Với người Việt Nam, mang theo căn cước công dân hoặc giấy tờ tùy thân bản gốc để đối chiếu. Bản gốc vẫn do bạn giữ trong suốt thời gian thuê, cửa hàng chỉ ghi lại thông tin cần thiết vào hợp đồng. Với người nước ngoài, cần hộ chiếu và giấy phép lái xe có hiệu lực, vì lái xe không có giấy phép phù hợp vừa rủi ro pháp lý vừa làm mọi tình huống phát sinh phức tạp hơn.
+Hỏi: Tôi cần mang giấy tờ gì khi thuê xe? Trả lời: Với người Việt Nam, mang theo căn cước công dân hoặc giấy tờ tùy thân bản gốc để đối chiếu. Bản gốc vẫn do bạn giữ trong suốt thời gian thuê, cửa hàng chỉ ghi lại thông tin cần thiết vào hợp đồng. Với người nước ngoài, cần hộ chiếu và [giấy phép lái xe có hiệu lực](/an-toan-phap-ly/giay-phep-lai-xe/), vì lái xe không có giấy phép phù hợp vừa rủi ro pháp lý vừa làm mọi tình huống phát sinh phức tạp hơn.
 
 Hỏi: Tôi mất căn cước, có thuê được xe không? Trả lời: Hãy gọi trước cho cửa hàng để hỏi các giấy tờ thay thế được chấp nhận, vì mỗi nơi có quy định riêng. Một số nơi chấp nhận hộ chiếu hoặc giấy xác nhận tạm thời kèm giấy tờ khác có ảnh. Việc gọi trước luôn tốt hơn việc đến rồi bị từ chối.
 
@@ -23,7 +23,7 @@ Hỏi: Thủ tục mất bao lâu? Trả lời: Với khách đã chốt thông 
 
 ## Về tiền cọc và thanh toán
 
-Hỏi: Tiền cọc bao nhiêu? Trả lời: Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Khoản này được hoàn trả theo điều khoản hợp đồng sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan.
+Hỏi: Tiền cọc bao nhiêu? Trả lời: [Mức đặt cọc thông thường](/thue-xe/dat-coc/) dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Khoản này được hoàn trả theo điều khoản hợp đồng sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan.
 
 Hỏi: Tôi nhận lại cọc khi nào? Trả lời: Theo điều khoản hợp đồng, sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan; thời điểm và hình thức hoàn cần được xác nhận trước khi ký hợp đồng. Hai bên cùng kiểm tra và chốt các điểm cần đối chiếu. Hãy giữ tin nhắn xác nhận của cửa hàng sau khi hoàn tất.
 
@@ -45,7 +45,7 @@ Hỏi: Xe hỏng giữa đường thì sao? Trả lời: Dừng xe ở nơi an t
 
 Hỏi: Xe bị mất thì xử lý thế nào? Trả lời: Báo ngay cho công an địa phương nơi mất xe để lập biên bản, đồng thời thông báo cho cửa hàng. Trách nhiệm bồi thường theo hợp đồng thuê, và việc có biên bản công an giúp mọi thủ tục sau đó rõ ràng hơn. Vì lý do này, hãy luôn khóa xe kỹ và đỗ ở nơi có người qua lại hoặc bãi gửi xe.
 
-Hỏi: Xe bị thủng lốp, tôi tự vá được không? Trả lời: Với các sự cố nhỏ như thủng lốp, việc vá ở tiệm gần nhất là bình thường, nhưng hãy chụp lại tình trạng và giữ hóa đơn, rồi báo cho cửa hàng khi trả xe. Với các sửa chữa lớn hơn, hãy liên hệ cửa hàng trước để tránh hiểu lầm về chi phí.
+Hỏi: Xe bị thủng lốp, tôi tự vá được không? Trả lời: Với các sự cố nhỏ như thủng lốp, việc vá ở tiệm gần nhất là bình thường, nhưng hãy [chụp lại tình trạng và giữ hóa đơn](/thue-xe/2026/10/14/da-va-hoac-thay-sam-doc-duong-truoc-khi-tra-xe-thue-giu-bien-nhan-va-bao-cua-han/), rồi báo cho cửa hàng khi trả xe. Với các sửa chữa lớn hơn, hãy liên hệ cửa hàng trước để tránh hiểu lầm về chi phí.
 
 ## Về giao xe và các dịch vụ
 
