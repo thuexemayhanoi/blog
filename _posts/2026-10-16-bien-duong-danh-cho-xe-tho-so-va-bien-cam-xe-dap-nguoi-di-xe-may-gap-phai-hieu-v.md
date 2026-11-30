@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Hai tấm biển cùng vẽ chiếc xe đạp nhưng nghĩa gần như ngược nhau: biển đường dành cho xe thô sơ nền xanh và biển cấm xe đạp viền đỏ. Khách thuê xe máy của tôi hay nhầm khi chạy đường gom hay đường nội bộ khu đô thị ở Hà Nội, có người tưởng biển xanh cho mọi xe hai bánh vào, có người lại thấy biển cấm xe đạp là quay đầu. Bài này giải thích từng biển và chỉ lối đi hợp lệ cho xe máy.
+Biển đường dành cho xe thô sơ là biển tròn nền xanh hình xe đạp trắng: xe máy chỉ được cắt ngang, không được chạy dọc trên đoạn đường đó. Biển cấm xe đạp là biển tròn viền đỏ, không áp dụng cho xe máy.
+
+Hai tấm biển cùng vẽ chiếc xe đạp nhưng nghĩa gần như ngược nhau. Khách thuê xe máy của tôi hay nhầm khi chạy đường gom hay đường nội bộ khu đô thị ở Hà Nội, có người tưởng biển xanh cho mọi xe hai bánh vào, có người lại thấy biển cấm xe đạp là quay đầu. Bài này giải thích từng biển và chỉ lối đi hợp lệ cho xe máy.
 
 ## Biển đường dành cho xe thô sơ trông thế nào
 

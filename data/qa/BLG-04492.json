@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1330,
+  "word_count": 1365,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-khong-doi-mu-bao-hiem-khi-di-qua-camera-giam-sat-loi-cua-nguoi-lai-va-nguoi-ngoi.md",
-  "content_sha256": "dfd5b207df773d69dcf00d1addbbf66c2501be6d6c2d4498757b643f834cf989",
+  "content_sha256": "4bc4d233fdc343982f365247b27011c87b6f9c7a2cc060bb328ff86cc5472189",
   "matrix_row_sha256": "78064f16cbb61f203fea58405a949082e2ee474ee08e84fc2b3053c385bb786e",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T02:33:50+00:00"
+  "published_at": "2026-10-16T02:33:50+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O3",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o3a",
+    "revised_at": "2026-11-30T08:37:42+00:00",
+    "previous_evidence_sha256": "5cd3c4bfa2280fd8286b1af676924c52b21c1a18dd86d949a7c8ffad36a19ebd",
+    "previous_content_sha256": "dfd5b207df773d69dcf00d1addbbf66c2501be6d6c2d4498757b643f834cf989",
+    "previous_matrix_row_sha256": "78064f16cbb61f203fea58405a949082e2ee474ee08e84fc2b3053c385bb786e",
+    "new_content_sha256": "4bc4d233fdc343982f365247b27011c87b6f9c7a2cc060bb328ff86cc5472189",
+    "edit_count": 5,
+    "edits_sha256": "7956ce206b98c27f36af7c22581354b29e28ec4e84e0e757ce472dbb67ee10e0",
+    "chars_changed": 913,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "9151015dd463020a9f9adf736c1f7bde1c953529",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

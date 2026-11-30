@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn thuê xe ở Long Biên, chở bạn sang phố cổ ăn tối. Đoạn đường ngắn, người ngồi sau cầm mũ trên tay cho mát, hoặc đội mà không cài quai. Câu hỏi hay gặp sau những chuyến như vậy là không đội mũ bị phạt nguội được không, và nếu có thì lỗi tính cho người lái hay người ngồi sau. Bài này đọc lại văn bản luật để trả lời phần chắc chắn, đồng thời chỉ rõ phần nào phải chờ cơ quan chức năng xác định.
+Đi xe máy không đội mũ bị phạt nguội là điều có thể xảy ra: luật cho phép dùng camera giao thông để phát hiện vi phạm, lỗi mũ lại thể hiện rõ trên hình ảnh, và thông báo thường gửi về chủ xe theo biển số. Theo Nghị định 168/2024/NĐ-CP, người lái bị phạt 400.000 đến 600.000 đồng khi không đội mũ hoặc chở người ngồi sau không đội mũ.
+
+Bạn thuê xe ở Long Biên, chở bạn sang phố cổ ăn tối. Đoạn đường ngắn, người ngồi sau cầm mũ trên tay cho mát, hoặc đội mà không cài quai. Câu hỏi hay gặp sau những chuyến như vậy là không đội mũ bị phạt nguội được không, và nếu có thì lỗi tính cho người lái hay người ngồi sau.
 
 ## Luật buộc cả người lái lẫn người ngồi sau
 
@@ -47,10 +49,8 @@ Vì đầu mối là biển số, thông báo thường đi theo thông tin đă
 
 ## Người lái hay người ngồi sau bị xử lý
 
-Đây là phần nhiều người muốn có câu trả lời gọn nhất, nhưng cũng là phần chúng tôi phải thận trọng nhất.
-
 - **Phần luật đã rõ:** khoản 2 Điều 33 đặt nghĩa vụ đội mũ, cài quai cho cả người lái và người được chở.
-- **Phần thuộc nghị định:** ai bị xử phạt khi người ngồi sau không đội mũ, người lái có liên đới hay không, áp dụng thế nào với người được chở chưa đủ tuổi, đều do Nghị định 168/2024/NĐ-CP của Chính phủ quy định. Bài này không khẳng định chi tiết các điểm đó và không nêu mức phạt.
+- **Phần thuộc nghị định:** ai bị xử phạt khi người ngồi sau không đội mũ, người lái có liên đới hay không, áp dụng thế nào với người được chở chưa đủ tuổi, đều do Nghị định 168/2024/NĐ-CP của Chính phủ quy định. Mức phạt người lái 400.000 đến 600.000 đồng nằm ở điểm h, i khoản 2 Điều 7; các điểm còn lại bài này không khẳng định.
 
 Cách làm an toàn về pháp lý cũng là cách an toàn trên đường: người cầm lái coi việc người ngồi sau đội mũ, cài quai là điều kiện để nổ máy. Chưa cài xong thì chưa đi.
 
@@ -85,7 +85,7 @@ Phần lớn lỗi mũ xảy ra ở những đoạn ngắn: từ chỗ gửi xe 
 
 ## Nguồn tham khảo và lưu ý
 
-Đây là thông tin tham khảo, quy định có thể thay đổi, không thay cho giải đáp của cơ quan có thẩm quyền. Hành vi bị xử phạt, đối tượng và mức phạt thuộc Nghị định 168/2024/NĐ-CP, bài này không nêu.
+Đây là thông tin tham khảo, quy định có thể thay đổi, không thay cho giải đáp của cơ quan có thẩm quyền. Hành vi bị xử phạt, đối tượng và các mức phạt khác thuộc Nghị định 168/2024/NĐ-CP, bài này không nêu.
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 9 khoản 25; Điều 33 khoản 2; Điều 67 khoản 1, 4, 6.
 - Thông tư 73/2024/TT-BCA, Điều 24: chỉ qua tóm tắt thứ cấp, chưa đối chiếu Công báo.

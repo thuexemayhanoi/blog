@@ -15,9 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Trong ngăn bàn có một thông báo vi phạm từ mấy tháng trước, hoặc bạn vừa tra cứu thấy biển số xe mình có một lỗi cũ chưa xử lý. Rồi có người bảo cứ để đó, quá hạn là xong. Bài này giải thích thời hiệu xử phạt phạt nguội theo Luật Xử lý vi phạm hành chính, phân biệt nó với thời hiệu thi hành quyết định, và lý do vì sao chờ cho hết hạn là một tính toán rủi ro, không phải lối thoát.
+Lỗi phạt nguội bao lâu thì hết hiệu lực? Theo các nguồn trích Luật Xử lý vi phạm hành chính mà chúng tôi đối chiếu, thời hiệu xử phạt phạt nguội với lỗi giao thông đường bộ là một năm, tính từ lúc hành vi vi phạm chấm dứt; quyết định xử phạt đã ra thì còn được thi hành trong một năm kể từ ngày ra quyết định. Cố tình trốn tránh thì thời hiệu được tính lại.
 
-Đây là thông tin tham khảo, quy định có thể thay đổi. Bài không nêu mức phạt. Các con số thời hiệu dưới đây được tổng hợp từ nhiều nguồn trích dẫn luật khớp nhau, chúng tôi chưa đối chiếu Công báo.
+Trong ngăn bàn có một thông báo vi phạm từ mấy tháng trước, hoặc bạn vừa tra cứu thấy biển số xe mình có một lỗi cũ chưa xử lý. Rồi có người bảo cứ để đó, quá hạn là xong. Phần dưới phân biệt thời hiệu xử phạt với thời hiệu thi hành quyết định, và giải thích vì sao chờ cho hết hạn là một tính toán rủi ro, không phải lối thoát.
+
+Đây là thông tin tham khảo, quy định có thể thay đổi. Bài không nêu mức phạt. Các con số thời hiệu trong bài được tổng hợp từ nhiều nguồn trích dẫn luật khớp nhau, chúng tôi chưa đối chiếu Công báo.
 
 ## Hai loại thời hiệu dễ bị nhầm làm một
 

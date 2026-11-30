@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1264,
+  "word_count": 1325,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-thong-tin-tren-bang-lai-xe-may-bi-sai-ho-ten-hoac-ngay-sinh-de-nghi-sua-the-nao.md",
-  "content_sha256": "f5edb42c7e2a21fe6f9203e4527db81375e0b017899b28d51379c51baa4a8738",
+  "content_sha256": "db7512e09ae0ffa3a142454d82ea8c3961970c0de8d2b466a91b71ce220c8ce8",
   "matrix_row_sha256": "b4a98c85fb8235bc4446d3d8ef88033d3de8de5440962af137725ed54e06b9f6",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-15T23:44:39+00:00"
+  "published_at": "2026-10-15T23:44:39+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O3",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o3a",
+    "revised_at": "2026-11-30T08:37:41+00:00",
+    "previous_evidence_sha256": "8f0534ac817e31c370f23fb171a41e057654a3787790197e53917e5e38323b21",
+    "previous_content_sha256": "f5edb42c7e2a21fe6f9203e4527db81375e0b017899b28d51379c51baa4a8738",
+    "previous_matrix_row_sha256": "b4a98c85fb8235bc4446d3d8ef88033d3de8de5440962af137725ed54e06b9f6",
+    "new_content_sha256": "db7512e09ae0ffa3a142454d82ea8c3961970c0de8d2b466a91b71ce220c8ce8",
+    "edit_count": 1,
+    "edits_sha256": "bffb86f9f9f95eabf4d0af02c75131257f4e899f7fff976351f119d265c239ca",
+    "chars_changed": 368,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "9151015dd463020a9f9adf736c1f7bde1c953529",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

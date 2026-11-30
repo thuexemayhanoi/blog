@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Tờ giấy đăng ký nằm trong ví nhiều năm, gáy gấp đã nứt, dòng số máy mờ gần hết, lớp ép nhựa bên ngoài bong mép. Đăng ký xe máy bị rách hay mờ như vậy có còn mang đi đường được không, và ai phải đi đổi? Bài này trả lời theo đúng chữ của luật, chỉ ra chỗ luật chưa nói, rồi đi vào cách xử lý cho cả xe nhà lẫn xe thuê.
+Đăng ký xe máy bị rách, mờ chữ hay bong lớp ép còn dùng đi đường được hay không, luật không đặt ngưỡng cụ thể; người kiểm tra đánh giá tại chỗ, nên tờ giấy cần còn đọc rõ biển số, số khung, số máy để đối chiếu với xe. Giấy đã "mờ, hỏng" thuộc diện đổi theo điểm a khoản 3 Điều 39 Luật 36/2024/QH15, do chủ xe làm thủ tục.
+
+Tờ giấy đăng ký nằm trong ví nhiều năm, gáy gấp đã nứt, dòng số máy mờ gần hết, lớp ép nhựa bên ngoài bong mép. Với tờ giấy như vậy, ai phải đi đổi và trong lúc chờ thì xử lý thế nào? Bài này trả lời theo đúng chữ của luật, chỉ ra chỗ luật chưa nói, rồi đi vào cách xử lý cho cả xe nhà lẫn xe thuê.
 
 Các điều khoản dưới đây trích nguyên văn Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, đối chiếu trên văn bản hợp nhất số 55/VBHN-VPQH.
 

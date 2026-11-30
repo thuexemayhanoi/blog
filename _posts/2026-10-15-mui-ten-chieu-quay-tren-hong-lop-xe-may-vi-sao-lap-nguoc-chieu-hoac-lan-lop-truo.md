@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Cách lắp lốp xe máy đúng chiều là theo mũi tên in trên hông lốp: ở nửa trên của bánh, mũi tên phải chỉ về phía đầu xe; lốp in chữ FRONT lắp bánh trước, lốp in chữ REAR lắp bánh sau.
+
 Chiều lắp lốp xe máy thường chỉ được để ý khi đã lỡ lắp sai: bạn vừa thay lốp ở hàng sửa ven đường, rồi mới thấy hông lốp có mũi tên và chữ in nhỏ mà không ai nhắc tới. Với xe đi mưa ở Hà Nội, hai chi tiết ấy liên quan trực tiếp đến việc lốp bám đường thế nào. Bài gợi ý cách đọc mũi tên chiều quay, chữ chỉ bánh trước hay bánh sau, vì sao lắp ngược hoặc lẫn lốp là sai và việc nên làm ngay sau khi thay lốp. Đây là mô tả chung, không thay lời của tiệm.
 
 Bài không biết lốp trên xe của bạn thuộc hãng nào, có mũi tên hay không và ai đã lắp. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.

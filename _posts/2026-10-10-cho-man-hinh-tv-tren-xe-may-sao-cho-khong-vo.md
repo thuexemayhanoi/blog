@@ -14,7 +14,9 @@ article_id: BLG-01848
 writer: W1
 ---
 
-Mua xong chiếc TV mới, nhiều người ở Hà Nội đứng trước bài toán quen thuộc: chở màn hình TV trên xe máy về nhà sao cho không vỡ. Màn hình ngày càng mỏng và nhẹ, nhưng tấm nền và mặt kính lại nhạy cảm hơn xưa, chỉ một cú va chạm nhẹ ở góc cũng đủ tạo vết nứt khó sửa. Bài viết này đi từng bước từ cách đóng gói, cố định lên xe đến cách chạy xe an toàn. Tổng quan về kinh nghiệm chở đồ trên xe máy nằm ở trang [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/).
+Muốn chở màn hình TV trên xe máy mà không vỡ, cần ba bước: bọc kín, nhất là hai góc dưới; dựng đứng hộp trên giá sau, chằng dây chữ V cho hộp không xê dịch; rồi chạy chậm, giảm tốc sớm trước gờ và ổ gà. TV từ 50 inch trở lên nên chuyển sang xe ba gác hoặc dịch vụ giao hàng của nơi bán.
+
+Mua xong chiếc TV mới, nhiều người ở Hà Nội đứng trước bài toán quen thuộc: cách chở tivi bằng xe máy về nhà sao cho không vỡ. Màn hình ngày càng mỏng và nhẹ, nhưng tấm nền và mặt kính lại nhạy cảm hơn xưa, chỉ một cú va chạm nhẹ ở góc cũng đủ tạo vết nứt khó sửa. Bài viết này đi từng bước từ cách đóng gói, cố định lên xe đến cách chạy xe an toàn. Tổng quan về kinh nghiệm chở đồ trên xe máy nằm ở trang [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/).
 
 ## Vì sao chở màn hình TV trên xe máy dễ vỡ
 
@@ -46,7 +48,7 @@ Nếu phải đi xa hơn vài cây số, hãy dừng kiểm tra độ căng dây
 
 Màn hình từ 50 inch trở lên, TV dạng cong hoặc quãng đường phải đi nhiều km đường xấu nên chuyển sang phương án khác: xe ba gác có khoang chở rộng, xe ôm chở đồ hoặc dịch vụ giao hàng của nơi bán. Chi phí nhỏ hơn nhiều so với rủi ro làm hỏng màn hình.
 
-Nếu bạn đang thuê xe máy cho các việc trong ngày, hãy chọn loại xe có giá sau chắc và dây chằng đi kèm; khách ở khu Long Biên, Gia Lâm thường lấy xe tại cửa hàng cho thuê ở 112 Nguyễn Văn Cừ, phường Bồ Đề, Long Biên. Tham khảo thêm về các dòng xe phù hợp từng nhu cầu ở trang [xe máy](/xe-may/).
+Nếu bạn đang thuê xe máy cho các việc trong ngày, hãy chọn loại xe có giá sau chắc và hỏi trước xem có kèm dây chằng không; ở khu Long Biên, Gia Lâm có thể lấy xe tại Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, phường Bồ Đề, Long Biên. Tham khảo thêm về các dòng xe phù hợp từng nhu cầu ở trang [xe máy](/xe-may/).
 
 ## Câu hỏi thường gặp khi chở TV trên xe máy
 

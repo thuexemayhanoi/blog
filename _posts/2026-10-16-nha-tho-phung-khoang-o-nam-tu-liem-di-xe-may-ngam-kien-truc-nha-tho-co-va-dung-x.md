@@ -15,6 +15,8 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
+Nhà thờ Phùng Khoang, tên chính thức là nhà thờ Đức Mẹ Mân Côi của giáo xứ Phùng Khoang, ở số 161 Phùng Khoang, gần đường Nguyễn Trãi, Hà Nội. Công trình được dựng vào đầu thế kỷ XX theo phong cách tân cổ điển Pháp.
+
 Giữa khu phố đông đúc gần đường Nguyễn Trãi, nhà thờ Phùng Khoang hiện ra với mặt tiền cổ kính, tháp chuông cao và khoảng sân rộng hiếm có ở vùng ven nội thành. Đây là một trong những nhà thờ có tuổi đời hơn một thế kỷ ở Hà Nội, quen thuộc với nhiều thế hệ sinh viên học ở các trường quanh trục Nguyễn Trãi. Đi xe máy tới ngắm kiến trúc nhà thờ rất tiện, nhưng nên chọn giờ ngoài thánh lễ, biết chỗ dừng xe và giữ phép lịch sự của một nơi thờ tự. Bài này gợi ý một buổi ghé thăm như vậy.
 
 ## Nhà thờ Phùng Khoang: vài nét lịch sử
@@ -37,7 +39,7 @@ Trục Nguyễn Trãi giờ cao điểm rất đông, có tuyến đường sắ
 
 ## Giờ lễ: nên tránh hay nên biết
 
-Theo trang của Tổng giáo phận Hà Nội, lễ ngày thường (thứ Hai tới thứ Bảy) lúc 5 giờ 30 và 19 giờ; Chúa nhật có lễ lúc 6 giờ, 8 giờ (thiếu nhi), 16 giờ, 18 giờ và 20 giờ. Giờ lễ có thể thay đổi vào dịp lễ lớn, nên xem thông báo của giáo xứ trước khi đi.
+Theo trang của Tổng giáo phận Hà Nội, giờ lễ nhà thờ Phùng Khoang ngày thường (thứ Hai tới thứ Bảy) là 5 giờ 30 và 19 giờ; Chúa nhật có lễ lúc 6 giờ, 8 giờ (thiếu nhi), 16 giờ, 18 giờ và 20 giờ. Giờ lễ có thể thay đổi vào dịp lễ lớn, nên xem thông báo của giáo xứ trước khi đi.
 
 - **Muốn ngắm kiến trúc, chụp ảnh:** đi ngoài giờ lễ, ví dụ giữa buổi sáng hoặc đầu giờ chiều ngày thường.
 - **Muốn dự lễ:** tới sớm để gửi xe và tìm chỗ ngồi; buổi tối và Chúa nhật thường đông.

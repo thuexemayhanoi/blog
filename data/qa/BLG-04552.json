@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1311,
+  "word_count": 1361,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,46 +49,82 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-16-bien-tre-em-va-bien-nguoi-di-bo-cat-ngang-thay-bien-tam-giac-nay-nguoi-di-xe-may.md",
-  "content_sha256": "43c0ac99a6bf440cf1a0daa364a484ed6eb692e6ef6636b74b979ce789af66e5",
+  "content_sha256": "d67de6f4d7ac87493d3a55b3212bd0e7fb5081f08ac68195abe39ead5378024e",
   "matrix_row_sha256": "da2f1ca0618adc0a4c26cb274d6df9ccbbee15219e2565500677a1fb7df67ec4",
   "result": "PASS",
   "grade": "EXCELLENT",
   "published_at": "2026-10-16T04:05:23+00:00",
   "revision": {
     "schema": "revision/1",
-    "kind": "link-retarget",
-    "purpose": "internal-link-retarget",
-    "reason": "Tro lien ket noi bo thang toi URL moi (sau di tru slug d -> d, hoac them dau / cuoi) thay vi qua trang chuyen huong/301 cua may chu. Issue #77.",
-    "approval_ref": "chu-repo:chi-thi-2026-10-26-master-task-hoan-thanh-1410-url/issue-77 (session_01D88QamSe7ksLm1ZpE5Y7fT)",
-    "batch_id": "links-20261027-p37",
-    "revised_at": "2026-10-27T02:33:28+00:00",
-    "previous_evidence_sha256": "adaf1e421d0232cd867036d789b4ff30e76115dd605d778c06b31b58998a92ad",
-    "previous_content_sha256": "3ed6b8bd3c8bec13cbad19a511600909c4345274719f07d7875a9b3475df4695",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O3",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o3a",
+    "revised_at": "2026-11-30T08:37:43+00:00",
+    "previous_evidence_sha256": "34f3507389396d64ad638030ab3e5aecf192c83e037fb576238c0fcfb2082d51",
+    "previous_content_sha256": "43c0ac99a6bf440cf1a0daa364a484ed6eb692e6ef6636b74b979ce789af66e5",
     "previous_matrix_row_sha256": "da2f1ca0618adc0a4c26cb274d6df9ccbbee15219e2565500677a1fb7df67ec4",
-    "new_content_sha256": "43c0ac99a6bf440cf1a0daa364a484ed6eb692e6ef6636b74b979ce789af66e5",
-    "mapping_sha256": "2d8e3b4cec45c8f31e31c9ce93f8c5931578094a7a3c26351b319199a52eb170",
-    "links_retargeted": 1,
-    "targets": {
-      "/an-toan-phap-ly/2026/09/28/bien-bao-nguy-hiem-tren-uong-truong/": 1
-    },
+    "new_content_sha256": "d67de6f4d7ac87493d3a55b3212bd0e7fb5081f08ac68195abe39ead5378024e",
+    "edit_count": 3,
+    "edits_sha256": "69c8f5db4ae4039a0dca74a7ecd2204a7dedeaefa759078f0b83ec8b012570e9",
+    "chars_changed": 1017,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
       "grade": "EXCELLENT"
     },
+    "base": "INTACT",
     "scorer": "operator-qa-deterministic-v1",
     "thresholds": {
       "quality_min": 75,
       "seo_min": 70
     },
-    "tool": "scripts/factory/migrate-slug-urls.py links-apply",
-    "tool_commit": "df50694d09de3b87c269d7e31d5b67d08302bcea",
-    "scorer_code_sha256": "b4a8836fab455ec134ecb2a01ebaa1ebce70e7a503a12e3fb00265e671d73201",
-    "business_facts_sha256": "2b9fe988a0199fb40834a6b14afd7497b9bbf53aff574c686a8d19b715dc7ac6",
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "9151015dd463020a9f9adf736c1f7bde1c953529",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "migrate_tool_sha256": "ddd2be356a2f313bf991d56eab56c101545909274cab45dcbb11e2039f5bcefd",
-    "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
-    "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
-    "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "link-retarget",
+        "purpose": "internal-link-retarget",
+        "reason": "Tro lien ket noi bo thang toi URL moi (sau di tru slug d -> d, hoac them dau / cuoi) thay vi qua trang chuyen huong/301 cua may chu. Issue #77.",
+        "approval_ref": "chu-repo:chi-thi-2026-10-26-master-task-hoan-thanh-1410-url/issue-77 (session_01D88QamSe7ksLm1ZpE5Y7fT)",
+        "batch_id": "links-20261027-p37",
+        "revised_at": "2026-10-27T02:33:28+00:00",
+        "previous_evidence_sha256": "adaf1e421d0232cd867036d789b4ff30e76115dd605d778c06b31b58998a92ad",
+        "previous_content_sha256": "3ed6b8bd3c8bec13cbad19a511600909c4345274719f07d7875a9b3475df4695",
+        "previous_matrix_row_sha256": "da2f1ca0618adc0a4c26cb274d6df9ccbbee15219e2565500677a1fb7df67ec4",
+        "new_content_sha256": "43c0ac99a6bf440cf1a0daa364a484ed6eb692e6ef6636b74b979ce789af66e5",
+        "mapping_sha256": "2d8e3b4cec45c8f31e31c9ce93f8c5931578094a7a3c26351b319199a52eb170",
+        "links_retargeted": 1,
+        "targets": {
+          "/an-toan-phap-ly/2026/09/28/bien-bao-nguy-hiem-tren-uong-truong/": 1
+        },
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/migrate-slug-urls.py links-apply",
+        "tool_commit": "df50694d09de3b87c269d7e31d5b67d08302bcea",
+        "scorer_code_sha256": "b4a8836fab455ec134ecb2a01ebaa1ebce70e7a503a12e3fb00265e671d73201",
+        "business_facts_sha256": "2b9fe988a0199fb40834a6b14afd7497b9bbf53aff574c686a8d19b715dc7ac6",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "migrate_tool_sha256": "ddd2be356a2f313bf991d56eab56c101545909274cab45dcbb11e2039f5bcefd",
+        "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
+        "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
+        "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

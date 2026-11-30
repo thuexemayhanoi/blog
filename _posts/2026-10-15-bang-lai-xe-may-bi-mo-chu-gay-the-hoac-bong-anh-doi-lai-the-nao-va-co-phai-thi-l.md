@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Tấm bằng để trong ví nhiều năm, đến lúc lấy ra thì chữ đã mờ, góc thẻ nứt gãy, hoặc ảnh bong khỏi mặt bìa. Bằng lái xe máy bị hỏng như vậy khiến nhiều người lo hai chuyện: còn dùng được không, và đổi lại có phải thi lại không. Bài này đi theo đúng thứ tự đó: tự đánh giá tấm thẻ, điều luật nói gì, chuẩn bị hồ sơ đổi, và cách xử lý khi đã thất lạc hồ sơ gốc.
+Bằng lái xe máy bị hỏng không còn sử dụng được, như mờ chữ, mờ ảnh, gãy thẻ hay bong ảnh, thuộc diện đổi, cấp lại theo khoản 2 Điều 62 Luật số 36/2024/QH15, và điều luật này không đặt yêu cầu thi lại. Thủ tục chi tiết vẫn cần xác nhận khi nộp hồ sơ.
+
+Tấm bằng để trong ví nhiều năm, lúc lấy ra thì chữ đã mờ, góc thẻ nứt gãy hoặc ảnh bong khỏi mặt bìa. Khi đó nhiều người lo hai chuyện: còn dùng được không, và đổi lại có phải thi lại không. Bài này đi theo đúng thứ tự đó: tự đánh giá tấm thẻ, điều luật nói gì, chuẩn bị hồ sơ đổi, và cách xử lý khi đã thất lạc hồ sơ gốc.
 
 ## Bằng lái xe máy bị hỏng đến mức nào thì nên đổi
 
@@ -47,7 +49,7 @@ Với bằng bìa giấy cũ, ảnh dán có thể bong mép rồi rơi hẳn. K
 
 ## Đổi bằng lái bị mờ: luật có bắt thi lại không
 
-Đây là câu hỏi chính của bài. Điều 62 Luật 36/2024/QH15 tách hai việc khác nhau:
+Điều 62 Luật 36/2024/QH15 tách hai việc khác nhau:
 
 - **Khoản 1:** giấy phép lái xe được cấp cho người tham dự kỳ sát hạch lái xe có kết quả đạt yêu cầu. Đây là cấp mới.
 - **Khoản 2:** người có giấy phép lái xe được đổi, cấp lại trong các trường hợp được liệt kê, trong đó có giấy phép bị mất và giấy phép bị hỏng không còn sử dụng được.

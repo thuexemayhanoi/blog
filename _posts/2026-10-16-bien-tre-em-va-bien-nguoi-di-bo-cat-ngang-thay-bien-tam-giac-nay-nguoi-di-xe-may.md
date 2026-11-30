@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách thuê xe dài ngày ở tiệm tôi, nhất là các gia đình đưa đón con, hay hỏi: gặp biển báo trẻ em hay biển người đi bộ cắt ngang thì phải làm gì, chỉ cần chú ý hay bắt buộc giảm tốc. Câu trả lời là phải giảm tốc, quan sát và sẵn sàng dừng. Bài này giải thích hai biển tam giác W.225 và W.224 cùng cách xử lý trên đường quanh trường học và khu dân cư Hà Nội.
+Gặp biển báo trẻ em W.225 hay biển người đi bộ cắt ngang W.224, người đi xe máy phải giảm tốc, quan sát và sẵn sàng dừng; có người đi bộ đang sang đường thì phải nhường. Cả hai là biển cảnh báo hình tam giác viền đỏ, nền vàng, báo trước đoạn đường thường có trẻ em qua lại hoặc phần đường dành cho người đi bộ sang ngang.
+
+Khách thuê xe dài ngày ở tiệm tôi, nhất là các gia đình đưa đón con, hay hỏi: thấy hai biển này thì chỉ cần chú ý hay bắt buộc giảm tốc. Bài này giải thích hai biển tam giác W.225 và W.224 cùng cách xử lý trên đường quanh trường học và khu dân cư Hà Nội.
 
 ## Hai biển tam giác này thuộc nhóm nào
 
@@ -25,7 +27,7 @@ Biển cảnh báo không cấm điều gì cụ thể như biển tròn, nhưng
 
 ## Biển báo trẻ em W.225 báo hiệu điều gì
 
-Theo phụ lục về biển cảnh báo của quy chuẩn, W.225 báo trước đoạn đường thường có trẻ em đi ngang qua hoặc tụ tập, như gần nhà trẻ, trường học, câu lạc bộ. Gặp biển này, người lái phải giảm tốc độ và đề phòng trẻ em xuất hiện, chạy ra đường bất ngờ. Bên dưới có thể có biển phụ S.501 ghi chiều dài đoạn đường chịu tác dụng.
+Theo phụ lục về biển cảnh báo của quy chuẩn, biển W.225 "Trẻ em" báo trước đoạn đường thường có trẻ em đi ngang qua hoặc tụ tập, như gần nhà trẻ, trường học, câu lạc bộ. Gặp biển này, người lái phải giảm tốc độ và đề phòng trẻ em xuất hiện, chạy ra đường bất ngờ. Bên dưới có thể có biển phụ S.501 ghi chiều dài đoạn đường chịu tác dụng.
 
 Trẻ nhỏ không đoán được tốc độ xe như người lớn. Một em đang đứng trên vỉa hè có thể lao xuống lòng đường vì thấy bố mẹ bên kia đường, hoặc chạy theo quả bóng. Vì vậy giảm tốc ngay tại biển, đừng chờ đến cổng trường mới bóp phanh.
 
@@ -39,7 +41,7 @@ Trẻ nhỏ không đoán được tốc độ xe như người lớn. Một em 
 
 ## Biển người đi bộ cắt ngang W.224 khác gì
 
-W.224 báo trước sắp tới phần đường dành cho người đi bộ sang qua đường, tức vạch vằn trên mặt đường. Gặp biển này, người lái phải giảm tốc, nhường ưu tiên cho người đi bộ và đề phòng họ xuất hiện bất ngờ; chỉ đi tiếp khi không gây nguy hiểm cho người đang sang.
+Biển W.224 báo trước sắp tới phần đường dành cho người đi bộ sang qua đường, tức vạch vằn trên mặt đường. Gặp biển này, người lái phải giảm tốc, nhường ưu tiên cho người đi bộ và đề phòng họ xuất hiện bất ngờ; chỉ đi tiếp khi không gây nguy hiểm cho người đang sang.
 
 Đừng nhầm W.224 với biển chỉ dẫn hình vuông nền xanh có hình người đi bộ. Biển tam giác đặt trước một quãng để báo sắp tới; biển vuông thường đặt ngay tại vị trí vạch sang đường.
 

@@ -44,7 +44,7 @@ Quy chuẩn đang áp dụng là QCVN 41:2024/BGTVT về báo hiệu đường b
 - **Mũi tên xanh sáng cùng đèn tròn đỏ hoặc vàng:** xe được đi theo hướng mũi tên, nhưng phải nhường đường cho người và xe ở hướng khác đang được đi.
 - **Mũi tên chỉ hướng rẽ trái:** theo các bản tóm tắt, đồng thời cho phép quay đầu, trừ nơi có biển cấm quay đầu.
 
-Hiểu đơn giản: đèn tròn là tín hiệu chung, đèn mũi tên là tín hiệu riêng cho một hướng. Mũi tên trái xanh không mở đường cho hướng thẳng.
+Hiểu đơn giản: đèn tròn là tín hiệu chung, đèn mũi tên là tín hiệu riêng cho một hướng. Đèn tín hiệu mũi tên rẽ trái bật xanh không mở đường cho hướng thẳng.
 
 ### Ba tổ hợp đèn hay gặp
 

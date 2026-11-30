@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Lốp sau xe máy mòn nhanh hơn lốp trước là điều nhiều người thuê xe dài hạn nhận ra khi nhìn hai bánh cạnh nhau: bánh sau đã nhẵn gai trong khi bánh trước trông còn như mới. Người hay chở người hoặc chở đồ thường thấy rõ hơn. Bài giải thích vì sao, vì sao không đảo lốp trước sau như ô tô, cách theo dõi hai lốp riêng và việc cần báo tiệm. Đây là mô tả chung, không thay lời của tiệm.
+Lốp sau xe máy mòn nhanh hơn lốp trước chủ yếu vì bánh sau là bánh dẫn động: lốp sau nhận lực kéo của động cơ mỗi lần vặn ga, và khi chở người hay chở đồ, tải trọng cũng dồn về bánh sau. Không nên đảo lốp trước sau như ô tô, vì lốp trước và lốp sau xe máy khác nhau về thiết kế, thường chỉ lắp đúng vị trí trước hoặc sau.
+
+Đó là điều nhiều người thuê xe dài hạn nhận ra khi nhìn hai bánh cạnh nhau: bánh sau đã nhẵn gai trong khi bánh trước trông còn như mới. Người hay chở người hoặc chở đồ thường thấy rõ hơn. Đây là mô tả chung, không thay lời của tiệm.
 
 Bài không biết lốp xe của bạn thuộc hãng nào, đã chạy bao lâu và tiệm thay lốp theo mốc nào. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

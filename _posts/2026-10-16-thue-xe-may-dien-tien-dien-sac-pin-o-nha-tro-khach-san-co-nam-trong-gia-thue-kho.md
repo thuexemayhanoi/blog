@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Thuê xe máy điện đi lại ở Hà Nội, tối về phòng trọ hay khách sạn thì pin chỉ còn một nửa, và câu hỏi đầu tiên là cắm sạc ở đâu, ai trả tiền điện. Trả lời ngắn: tiền điện sạc xe máy điện thuê phát sinh ở chỗ bạn ở, nên bạn cần hỏi cửa hàng giá thuê gồm những gì, rồi thỏa thuận với chủ trọ hoặc lễ tân trước khi cắm. Các câu hỏi khác về tiền thuê nằm trong mục [hỏi đáp về giá](/hoi-dap/hoi-dap-gia/).
+Tiền điện sạc xe máy điện thuê ở nhà trọ, khách sạn là khoản bạn thỏa thuận với chủ trọ hoặc lễ tân, vì cửa hàng cho thuê không trả hóa đơn điện nơi bạn ở. Giá thuê xe máy điện tại Nguyễn Tú thì bạn liên hệ để kiểm tra giá hiện tại theo mẫu xe, và hỏi luôn giá thuê gồm những gì.
+
+Thuê xe máy điện đi lại ở Hà Nội, tối về phòng trọ hay khách sạn thì pin chỉ còn một nửa, và câu hỏi đầu tiên là cắm sạc ở đâu, ai trả tiền điện. Thứ tự nên làm: hỏi cửa hàng trước, rồi nói chuyện với chủ trọ hoặc lễ tân trước khi cắm. Các câu hỏi khác về tiền thuê nằm trong mục [hỏi đáp về giá](/hoi-dap/hoi-dap-gia/).
 
 Tình huống hay gặp: nhận xe ở Long Biên, về phòng trọ bên Cầu Giấy cắm sạc xong mới bị chủ nhà gọi xuống hỏi chuyện. Không ai sai, chỉ là chưa ai nói trước với ai.
 
@@ -46,7 +48,7 @@ Với xe máy điện phổ thông, một lần sạc đầy thường chỉ t�
 
 ## Sạc xe điện ở nhà trọ có mất tiền không: thỏa thuận với chủ trọ
 
-Có mất, chỉ là ít hay nhiều và trả theo cách nào. Nhà trọ ở Hà Nội mỗi nơi một kiểu tính điện.
+Sạc xe điện ở nhà trọ có mất tiền, chỉ là ít hay nhiều và trả theo cách nào: cộng vào công tơ phòng hoặc nộp khoán cho chủ trọ. Nhà trọ ở Hà Nội mỗi nơi một kiểu tính điện.
 
 ### Phòng có công tơ riêng
 
@@ -90,7 +92,7 @@ Muốn so kỹ hai loại, xem bài [giá thuê xe máy điện và xe xăng ch�
 
 ## Hỏi cửa hàng khi đặt xe máy điện
 
-Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Bạn gọi 0942 467 674 hoặc xem trang [liên hệ](/lien-he/) để hỏi giá xe máy điện, bộ sạc đi kèm và mức pin khi nhận, trả xe. Giao nhận xe ngoài cửa hàng thì thời gian và chi phí cần xác nhận trước.
+Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Bạn gọi 0942 467 674 hoặc xem trang [liên hệ](/lien-he/) để hỏi giá xe máy điện, bộ sạc đi kèm và mức pin khi nhận, trả xe. Giao nhận xe ngoài cửa hàng thì thời gian và chi phí cần xác nhận trước; cửa hàng không giao xe ngoài giờ mở cửa.
 
 Nếu lúc nhận xe thấy giá khác với lúc nhắn, bình tĩnh hỏi lại từng khoản theo gợi ý trong bài [giá lúc nhận xe khác với giá đã nhắn trước](/hoi-dap/2026/10/14/gia-luc-nhan-xe-khac-voi-gia-da-nhan-truoc-binh-tinh-xu-ly-the-nao/).
 

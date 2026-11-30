@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Cách dựng chân chống giữa Honda Vision nhẹ nhàng: đứng sát bên trái xe, đặt chân phải lên mấu chân chống, tay trái giữ tay lái, tay phải nắm quai sau yên, rồi dồn trọng lượng xuống chân phải và kéo xe lùi về sau. Làm đúng tư thế thì người nhỏ người cũng dựng được.
+
 Nhiều chị em và người nhỏ người thuê Vision vì xe nhẹ, yên thấp, dễ chạy trong phố, nhưng lại ngại nhất một việc: dựng chân chống giữa Honda Vision mỗi khi gửi xe ở bãi chung cư hay dắt vào nhà ống. Cứ cố nhấc bằng tay thì xe không lên, mặt đỏ bừng, có khi còn suýt đổ. Thật ra chiếc Vision không đòi hỏi sức khỏe; nó đòi hỏi đúng tư thế, đúng điểm đặt chân và đúng hướng kéo. Bài này chỉ cách làm trên chính chiếc Vision, từng bước, cho người có thân hình nhỏ.
 
 ## Vì sao dựng chân chống giữa Honda Vision không cần sức tay
@@ -66,7 +68,7 @@ Nếu đúng, bạn sẽ thấy xe lùi một đoạn ngắn, rồi "bập" lên
 
 ## Tập cho quen trước khi cần dùng
 
-Lần đầu nhận chiếc Vision thuê ở cửa hàng tại Long Biên, bạn có thể nhờ nhân viên làm mẫu một lần, rồi tự tập ngay tại sân trước khi đi. Hãy tập năm, sáu lần liên tiếp trên nền phẳng, để ý cảm giác lúc xe "bập" lên chân chống. Khi đã quen nhịp, việc dựng xe trong bãi gửi xe đông ở Cầu Giấy hay trước cửa nhà trong một con ngõ phố cổ Hoàn Kiếm sẽ nhanh và nhẹ hơn nhiều.
+Lần đầu nhận chiếc Vision thuê ở cửa hàng Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, bạn có thể nhờ nhân viên làm mẫu một lần, rồi tự tập ngay tại sân trước khi đi. Hãy tập năm, sáu lần liên tiếp trên nền phẳng, để ý cảm giác lúc xe "bập" lên chân chống. Khi đã quen nhịp, việc dựng xe trong bãi gửi xe đông ở Cầu Giấy hay trước cửa nhà trong một con ngõ phố cổ Hoàn Kiếm sẽ nhanh và nhẹ hơn nhiều.
 
 Muốn hạ xe xuống, đứng vẫn bên trái, tay trái giữ tay lái, đẩy nhẹ xe về trước cho chân chống tự gập lên, và bóp phanh nhẹ ngay khi bánh xe chạm đất để xe không lao đi.
 

@@ -15,11 +15,13 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Chặng từ ngã ba Tòng Đậu vào Mai Châu chỉ dài vài cây số, nhưng là đoạn nhiều nhóm đi nhầm nhất cả chuyến: vừa xuống đèo xong, mắt còn mỏi, biển chỉ dẫn lướt qua nhanh, và chỉ cần đi thẳng thêm hai cây số là tuột mất lối vào thung lũng. Bài này mô tả đúng trình tự từ lúc gặp ngã ba, qua thị trấn, tới khi tới bản Lác hoặc Pom Coọng, kèm các điểm mốc để bạn luôn biết mình đang ở đâu dù không mở bản đồ.
+Ngã ba Tòng Đậu là nút giao trên Quốc lộ 6 ngay sau khi xuống hết dốc đèo Thung Khe, nơi Quốc lộ 15 tách ra đi vào thị trấn Mai Châu. Từ ngã ba Tòng Đậu vào Mai Châu, người đi từ phía Hà Nội lên rẽ trái theo biển chỉ hướng thị trấn, qua thị trấn rồi theo đường liên thôn tới bản Lác hoặc Pom Coọng.
+
+Chặng này chỉ dài vài cây số, nhưng là đoạn nhiều nhóm đi nhầm nhất cả chuyến: vừa xuống đèo xong, mắt còn mỏi, biển chỉ dẫn lướt qua nhanh, và chỉ cần đi thẳng thêm hai cây số là tuột mất lối vào thung lũng. Bài này mô tả đúng trình tự từ lúc gặp ngã ba, qua thị trấn, tới khi tới bản Lác hoặc Pom Coọng, kèm các điểm mốc để bạn luôn biết mình đang ở đâu dù không mở bản đồ.
 
 ## Ngã ba Tòng Đậu vào Mai Châu: nhận đúng chỗ rẽ
 
-Sau khi xuống hết dốc đèo Thung Khe, đường quốc lộ sáu chảy vào vùng đồng bằng nhỏ, và ngã ba Tòng Đậu xuất hiện bên tay phải: một nút giao có đảo, có biển xanh ghi hướng vào thị trấn Mai Châu. Điểm nhận quan trọng nhất không phải biển mà là nhịp đường: hết dốc, đường thẳng tắp, các nhà hai bên dày lên, là dấu hiệu ngã ba đang tới, nên chuẩn bị giảm tốc từ trước. Rẽ vào theo hướng biển chỉ thị trấn, không đi thẳng theo trục lớn.
+Sau khi xuống hết dốc đèo Thung Khe, đường quốc lộ sáu chảy vào vùng đồng bằng nhỏ, và ngã ba Tòng Đậu xuất hiện, lối vào thị trấn nằm bên tay trái: một nút giao có đảo, có biển xanh ghi hướng vào thị trấn Mai Châu. Điểm nhận quan trọng nhất không phải biển mà là nhịp đường: hết dốc, đường thẳng tắp, các nhà hai bên dày lên, là dấu hiệu ngã ba đang tới, nên chuẩn bị giảm tốc từ trước. Rẽ trái theo hướng biển chỉ thị trấn, không đi thẳng theo trục lớn.
 
 Trường hợp lỡ đi quá ngã ba, dấu hiệu nhận biết là đường lại bắt đầu lên dốc nhẹ và dân cư thưa dần: lúc đó đừng quay đầu giữa trục, mà chạy tới hết thẳng một đoạn, quan sát dòng xe, rồi quay đầu ở chỗ đường thông thoáng. Quay đầu tại ngã ba là dễ va, xe máy nhỏ ở góc mù của xe tải, nên thà tốn thêm một cây số còn hơn mạo hiểm giữa trục đường trường.
 
@@ -43,6 +45,6 @@ Về Pom Coọng thì hơi khác hướng một chút: từ thị trấn hỏi �
 
 ## Về đường: tóm tắt trình tự cho người lần đầu
 
-Nhớ theo trình tự sáu bước: một, xuống hết đèo Thung Khe là chuẩn bị ngã ba tới; hai, gặp ngã ba Tòng Đậu rẽ theo biển vào thị trấn; ba, qua trung tâm thị trấn theo hướng thung lũng, mua đồ ăn tối nếu cần; bốn, ra khỏi phố là đồng ruộng, chạy thẳng theo đường liên thôn; năm, tới đầu bản Lác gọi chủ nhà nhận ngõ; sáu, nếu đi Pom Coọng, hỏi hướng ngay từ bước ba. Trình tự này không cần sóng, không cần pin, chỉ cần nhớ ba từ mốc: đèo, ngã ba, thị trấn.
+Nhớ theo trình tự sáu bước: một, xuống hết đèo Thung Khe là chuẩn bị ngã ba tới; hai, gặp ngã ba Tòng Đậu rẽ trái theo biển vào thị trấn; ba, qua trung tâm thị trấn theo hướng thung lũng, mua đồ ăn tối nếu cần; bốn, ra khỏi phố là đồng ruộng, chạy thẳng theo đường liên thôn; năm, tới đầu bản Lác gọi chủ nhà nhận ngõ; sáu, nếu đi Pom Coọng, hỏi hướng ngay từ bước ba. Trình tự này không cần sóng, không cần pin, chỉ cần nhớ ba từ mốc: đèo, ngã ba, thị trấn.
 
 Ai hay quên thì chụp lại các mốc: một ảnh chụp tại ngã ba, một ảnh ở trung tâm thị trấn, và ảnh bản đồ khung cuối ghim trước lúc mất sóng. Chiều về thì trình tự ngược lại, và điểm đáng nhớ duy nhất là khi ra tới ngã ba Tòng Đậu phải nhường xe và nhìn kỹ dòng xe quốc lộ trước khi nhập, vì xe container trục này chạy nhanh và ngã ba có góc mù. Muốn nắm tổng quan trước khúc này, đọc tổng quan [đi Mai Châu bằng xe máy](/cung-duong/mai-chau/), xem [cách chọn cung đường](/cung-duong/) để hiểu vị trí đoạn rẽ trong toàn trục, và tham khảo nhóm điểm [du lịch](/du-lich/) quanh Hà Nội nếu muốn thêm dừng ghé trước khúc vào thung lũng.

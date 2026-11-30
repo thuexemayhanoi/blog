@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Chiếc Honda Vision đi qua đường ngập rồi vẫn nổ, vẫn chạy về được tới nhà, nhiều người thuê xe thở phào và quên luôn chuyện đó. Nhưng với xe ga, nước không chỉ gây chết máy ngay lúc lội. Có những ảnh hưởng chỉ lộ ra vài giờ, thậm chí một hai ngày sau: sáng hôm sau đề mãi mới nổ, xe ì khi vặn ga, hay một tiếng rít lạ từ phía sau. Bài này dành cho người thuê Vision trong mùa mưa bão ở Hà Nội, lỡ đi qua một đoạn ngập và muốn biết nên làm gì tiếp, dấu hiệu nào cần báo tiệm, và việc gì không nên tự xử lý.
+Xe Vision đi ngập nước có sao không? Có thể có, dù lúc đó xe chưa có biểu hiện gì. Khi Honda Vision đi qua đường ngập, nước có thể lọt vào hộp truyền động, lọc gió, ống xả và cốp dưới yên, nên cần theo dõi xe thêm vài ngày và báo tiệm ngay khi thấy dấu hiệu lạ.
+
+Lội nước xong mà chiếc Vision vẫn nổ, vẫn chạy về được tới nhà, nhiều người thuê xe thở phào và quên luôn chuyện đó. Nhưng với xe ga, nước không chỉ gây chết máy ngay lúc lội. Có những ảnh hưởng chỉ lộ ra vài giờ, thậm chí một hai ngày sau: sáng hôm sau đề mãi mới nổ, xe ì khi vặn ga, hay một tiếng rít lạ từ phía sau. Bài này dành cho người thuê Vision trong mùa mưa bão ở Hà Nội, lỡ đi qua một đoạn ngập và muốn biết nên làm gì tiếp, dấu hiệu nào cần báo tiệm, và việc gì không nên tự xử lý.
 
 ## Honda Vision đi qua đường ngập: vì sao xe ga nhạy cảm hơn
 
@@ -74,7 +76,7 @@ Nếu muốn hiểu thêm về lọc gió và dây curoa để mô tả triệu 
 
 Khi gọi, hãy nói rõ: bạn đi qua đoạn ngập ở đâu, nước sâu tới đâu trên xe, máy có tắt giữa nước không, và các dấu hiệu bạn thấy từ lúc đó. Ví dụ: "chiều qua lội đoạn Nguyễn Khuyến gần Văn Miếu, nước tới sàn để chân, xe không tắt máy, sáng nay đề ba lần mới nổ và có tiếng rít khi khởi hành". Gửi kèm ảnh vệt nước trên thân xe và đáy cốp.
 
-Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, làm việc từ 09:00 đến 21:00. Việc mang xe về tiệm hay hỗ trợ ở đâu, và mọi khoản chi phí kiểm tra, sửa chữa nếu có, đều cần **xác nhận trực tiếp với cửa hàng** trước khi làm. Đừng tự mang xe ra tiệm sửa ngoài khi chưa trao đổi, vì như vậy dễ phát sinh tranh cãi lúc trả xe. Xin biên nhận hoặc tin nhắn ghi lại những gì đã thống nhất.
+Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, làm việc từ 09:00 đến 21:00, số điện thoại 0942467674. Việc mang xe về tiệm hay hỗ trợ ở đâu, và mọi khoản chi phí kiểm tra, sửa chữa nếu có, đều cần **xác nhận trực tiếp với cửa hàng** trước khi làm. Đừng tự mang xe ra tiệm sửa ngoài khi chưa trao đổi, vì như vậy dễ phát sinh tranh cãi lúc trả xe. Xin biên nhận hoặc tin nhắn ghi lại những gì đã thống nhất.
 
 ## Lần sau gặp đường ngập
 

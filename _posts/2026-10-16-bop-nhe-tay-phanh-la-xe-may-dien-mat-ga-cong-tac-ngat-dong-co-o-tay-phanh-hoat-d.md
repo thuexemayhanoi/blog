@@ -15,7 +15,9 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
-Đang chạy đều trên đường Nguyễn Văn Cừ, bạn chỉ chạm nhẹ ngón tay vào tay phanh và chiếc xe máy điện thuê bỗng hụt lực như bị ai kéo lại. Nhiều người gọi đó là xe điện mất ga khi bóp phanh và lo xe hỏng. Phần lớn trường hợp, đó là công tắc phanh điện đang làm đúng việc của nó. Bài này giải thích công tắc ấy hoạt động ra sao, vì sao thói quen đặt hờ tay lên tay phanh làm xe hụt lực, và khi nào thì đúng là công tắc bị kẹt cần báo chủ xe.
+Xe điện mất ga khi bóp phanh là do công tắc phanh điện ở tay phanh: tay phanh chỉ hơi nhích, kể cả khi mới chạm nhẹ, công tắc đã có thể báo bộ điều khiển ngắt lực kéo của động cơ. Đây là thiết kế an toàn, không phải xe hỏng. Chỉ khi đã buông hẳn tay phanh mà xe vẫn không nhận ga mới nên nghi công tắc bị kẹt.
+
+Đang chạy đều trên đường Nguyễn Văn Cừ, bạn chỉ chạm nhẹ ngón tay vào tay phanh và chiếc xe máy điện thuê bỗng hụt lực như bị ai kéo lại. Bài này giải thích công tắc ấy hoạt động ra sao, vì sao thói quen đặt hờ tay lên tay phanh làm xe hụt lực, và khi nào thì đúng là công tắc bị kẹt cần báo chủ xe.
 
 ## Vì sao xe điện mất ga khi bóp phanh
 
@@ -70,6 +72,6 @@ Khi gặp, làm theo thứ tự:
 
 Lúc nhận xe, dựng xe, bật nguồn rồi bóp từng tay phanh: đèn phanh phải sáng, chỉ thị phanh phải hiện, nhả ra thì cả hai tắt. Hướng dẫn xe Evo dặn nếu đèn phanh không sáng khi bóp phanh thì cần đưa xe đi kiểm tra. Với xe thuê, bạn chỉ cần báo ngay cho cửa hàng trước khi lăn bánh.
 
-Trên bảng giá của Cho Thuê Xe Máy Nguyễn Tú, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng, Honda Wave và Honda Click có giá ngày 150.000 đồng; xe máy điện chưa có giá ngày cố định nên bạn liên hệ Nguyễn Tú để kiểm tra giá hiện tại, tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674.
+Trên bảng giá của Thuê Xe Máy Hà Nội Nguyễn Tú, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng, Honda Wave và Honda Click có giá ngày 150.000 đồng; xe máy điện chưa có giá ngày cố định nên bạn liên hệ Nguyễn Tú để kiểm tra giá hiện tại, tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674.
 
 Các bài khác về dòng xe này có ở chuyên mục [xe máy điện](/xe-may/xe-dien/ "Xe máy điện"), còn thông tin chung về các dòng xe ở mục [xe máy](/xe-may/ "Xe máy cho thuê ở Hà Nội").

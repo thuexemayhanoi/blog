@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Chân chống xe máy bị lỏng là lỗi nhỏ mà người thuê xe hay bỏ qua nhất: xe vẫn nổ, vẫn chạy, phanh vẫn ăn, chỉ có cái chân chống hơi lắc hay bật về chậm một nhịp. Nhưng chính chi tiết đó quyết định chiếc xe có đứng yên khi bạn đỗ ở ngõ dốc, trong hầm gửi xe chung cư, và có quệt xuống mặt đường khi bạn nghiêng xe vào cua hay không. Bài này nói chung cho mọi xe thuê, từ xe số tới xe ga: ba kiểu hỏng, cách thử khi nhận xe, cách đỗ dốc và vì sao nên báo tiệm thay vì tự uốn.
+Chân chống xe máy bị lỏng nhận ra được ngay lúc nhận xe bằng ba động tác: gạt lên xuống ba lần nghe tiếng bật, nhìn khe hở khi chân chống đã gập, và lay đầu chân chống sang hai bên. Thấy lỏng, lò xo yếu hay không tự bật thì báo cửa hàng để siết lại, thay lò xo hoặc đổi xe, đừng tự uốn.
+
+Đây là lỗi nhỏ mà người thuê xe hay bỏ qua nhất: xe vẫn nổ, vẫn chạy, phanh vẫn ăn, chỉ có cái chân chống hơi lắc hay bật về chậm một nhịp. Nhưng chính chi tiết đó quyết định chiếc xe có đứng yên khi bạn đỗ ở ngõ dốc, trong hầm gửi xe chung cư, và có quệt xuống mặt đường khi bạn nghiêng xe vào cua hay không. Bài này nói chung cho mọi xe thuê, từ xe số tới xe ga: ba kiểu hỏng, cách thử khi nhận xe, cách đỗ dốc và vì sao nên báo tiệm thay vì tự uốn.
 
 ## Chân chống xe máy bị lỏng, lò xo yếu, không tự bật: ba lỗi khác nhau
 
@@ -65,7 +67,7 @@ Khi thấy chân chống lỏng hay lò xo yếu, nhiều người có phản x�
 - **Dây chun, dây thép** có thể tuột ra lúc đang chạy, thả chân chống xuống đúng lúc bạn vào cua.
 - **Gõ hay uốn chân chống** dễ làm nứt mối hàn hoặc lệch khớp, biến một lỗi nhỏ thành chi tiết phải thay. Khi trả xe, rất khó chứng minh vết cong đó có từ trước hay do bạn làm.
 
-Việc nên làm là chụp ảnh hoặc quay một đoạn ngắn lúc gạt chân chống lên xuống, rồi gọi cho cửa hàng. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00, số điện thoại 0942467674. Nếu phát hiện ngay lúc nhận xe, tiệm có thể thay lò xo, siết lại hoặc đổi xe khác. Nếu phát hiện giữa kỳ thuê, mô tả rõ đó là lỏng khớp, lò xo yếu hay không tự bật, để hai bên thống nhất cách xử lý và thời gian mang xe qua. Nếu cần giao đổi xe tận nơi, thời gian và chi phí phải xác nhận trước, và chỉ trong giờ mở cửa.
+Việc nên làm là chụp ảnh hoặc quay một đoạn ngắn lúc gạt chân chống lên xuống, rồi gọi cho cửa hàng. Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00, số điện thoại 0942467674. Nếu phát hiện ngay lúc nhận xe, tiệm có thể thay lò xo, siết lại hoặc đổi xe khác. Nếu phát hiện giữa kỳ thuê, mô tả rõ đó là lỏng khớp, lò xo yếu hay không tự bật, để hai bên thống nhất cách xử lý và thời gian mang xe qua. Nếu cần giao đổi xe tận nơi, thời gian và chi phí phải xác nhận trước, và chỉ trong giờ mở cửa.
 
 ## Bài theo từng mẫu xe
 

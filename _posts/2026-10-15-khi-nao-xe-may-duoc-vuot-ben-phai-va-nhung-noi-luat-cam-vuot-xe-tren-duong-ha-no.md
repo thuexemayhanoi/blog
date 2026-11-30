@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Chạy đường dài bằng xe máy thuê, bạn sẽ gặp lúc chiếc ô tô phía trước dừng chờ rẽ, bên phải còn trống một khoảng, và tay ga muốn lách lên. Vượt bên phải xe máy có được không, chỗ nào không được vượt, đều nằm trong một điều luật. Bài này đứng ở vị trí người muốn vượt, từ nội đô Hà Nội ra quốc lộ ngoại thành.
+Vượt bên phải xe máy chỉ được phép khi xe phía trước có tín hiệu rẽ trái hoặc đang rẽ trái, hoặc khi xe chuyên dùng đang làm việc trên đường mà không thể vượt bên trái, theo khoản 2 Điều 14 Luật số 36/2024/QH15. Ngoài hai trường hợp đó, xe máy vượt ô tô hay xe khác đều phải vượt bên trái.
+
+Chạy đường dài bằng xe máy thuê, bạn sẽ gặp lúc chiếc ô tô phía trước dừng chờ rẽ, bên phải còn trống một khoảng, và tay ga muốn lách lên. Bài này đứng ở vị trí người muốn vượt, từ nội đô Hà Nội ra quốc lộ ngoại thành.
 
 ## Vượt xe theo luật nghĩa là gì
 
