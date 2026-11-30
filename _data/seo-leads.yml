@@ -13,6 +13,8 @@ C-BAO-DUONG:
 - t: Lốp xe máy khi nào cần thay
   u: /xe-may/2026/09/27/lop-xe-may-khi-nao-can-thay/
 C-BAO-HIEM:
+- t: 'Bảo hiểm xe máy hết hạn vài ngày mới phát hiện: có bị coi là chưa có bảo hiểm, mua lại hiệu lực từ lúc nào'
+  u: /an-toan-phap-ly/2026/10/24/bao-hiem-xe-may-het-han-vai-ngay-moi-phat-hien-co-bi-coi-la-chua-co-bao-hiem-mua/
 - t: 'Bảo hiểm xe máy bán dạo ven đường ở Hà Nội: cách kiểm tra giấy chứng nhận thật trước khi trả tiền'
   u: /an-toan-phap-ly/2026/10/15/bao-hiem-xe-may-ban-dao-ven-duong-o-ha-noi-cach-kiem-tra-giay-chung-nhan-that-tr/
 - t: Không có bảo hiểm xe máy bị phạt thế nào
@@ -21,8 +23,6 @@ C-BAO-HIEM:
   u: /an-toan-phap-ly/2026/10/10/mang-theo-giay-bao-hiem-xe-may-khi-di-duong/
 - t: Mua bảo hiểm xe máy ở đâu và hiệu lực ra sao
   u: /an-toan-phap-ly/2026/09/28/mua-bao-hiem-xe-may-o-dau-va-hieu-luc-ra-sao/
-- t: 'Mất giấy chứng nhận bảo hiểm xe máy bản giấy: xin cấp lại hay tra cứu bản điện tử để xuất trình'
-  u: /an-toan-phap-ly/2026/10/15/mat-giay-chung-nhan-bao-hiem-xe-may-ban-giay-xin-cap-lai-hay-tra-cuu-ban-dien-tu/
 C-BAO-TANG:
 - t: Kinh nghiệm ghé thăm bảo tàng Hà Nội nửa ngày
   u: /du-lich/2026/10/01/kinh-nghiem-ghe-tham-bao-tang-ha-noi-nua-ngay/
@@ -47,16 +47,16 @@ C-CD-CUOI-TUAN:
 - t: Chạy xe từ Hà Nội đến Hồ Lục Quân cuối tuần
   u: /cung-duong/2026/09/28/chay-xe-tu-ha-noi-den-ho-luc-quan-cuoi-tuan/
 C-CD-HA-GIANG:
+- t: 'Hà Giang dịp Tết Nguyên đán và mùa hoa đào, mận, cải vàng đầu năm: chạy xe máy lúc rét, đường đông và quán nghỉ Tết'
+  u: /cung-duong/2026/10/31/ha-giang-dip-tet-nguyen-dan-va-mua-hoa-dao-man-cai-vang-dau-nam-chay-xe-may-luc/
+- t: Thuê xe máy Hà Nội chạy Hà Giang nên hay không nên
+  u: /cung-duong/2026/10/09/thue-xe-may-ha-noi-chay-ha-giang-nen-hay-khong-nen/
+- t: Thuê xe máy đi Hà Giang người mới có nên tự lái không
+  u: /cung-duong/2026/10/05/thue-xe-may-di-ha-giang-nguoi-moi-co-nen-tu-lai-khong/
 - t: Xe ga đi được Hà Giang không
   u: /cung-duong/2026/09/28/xe-ga-di-duoc-ha-giang-khong/
 - t: Thẻ thông hành và giấy tờ khi đi Hà Giang
   u: /cung-duong/2026/09/28/the-thong-hanh-va-giay-to-khi-di-ha-giang/
-- t: Từ Hà Nội lên Hà Giang nên nghỉ đêm đầu ở đâu
-  u: /cung-duong/2026/10/09/tu-ha-noi-len-ha-giang-nen-nghi-dem-dau-o-dau/
-- t: Chuẩn bị xe máy đi Hà Giang từ nhà xe thuê
-  u: /cung-duong/2026/09/28/chuan-bi-xe-may-di-ha-giang-tu-nha-xe-thue/
-- t: Thuê xe máy Hà Nội chạy Hà Giang nên hay không nên
-  u: /cung-duong/2026/10/09/thue-xe-may-ha-noi-chay-ha-giang-nen-hay-khong-nen/
 C-CD-MAI-CHAU:
 - t: Mai Châu mùa lúa chín đi xe máy lúc nào đẹp
   u: /cung-duong/2026/10/05/mai-chau-mua-lua-chin-di-xe-may-luc-nao-dep/
@@ -77,8 +77,8 @@ C-CD-MOC-CHAU:
   u: /cung-duong/2026/10/11/moc-chau-mua-man-chin-va-dau-tay-di-thang-nao-de-hai-qua/
 - t: 'Mộc Châu mùa dã quỳ cuối tháng Mười, đầu tháng Mười Một: cung đường hoa vàng bằng xe máy'
   u: /cung-duong/2026/10/15/moc-chau-mua-da-quy-cuoi-thang-muoi-dau-thang-muoi-mot-cung-duong-hoa-vang-bang/
-- t: Chạy xe máy Mộc Châu trong 2 ngày
-  u: /cung-duong/2026/09/28/chay-xe-may-moc-chau-trong-2-ngay/
+- t: Từ Hà Nội thuê xe máy đi Mộc Châu nên đi mấy ngày
+  u: /cung-duong/2026/10/07/tu-ha-noi-thue-xe-may-di-moc-chau-nen-di-may-ngay/
 C-CD-NOI-THANH:
 - t: Cung đường ven sông Hồng cho buổi chiều Hà Nội
   u: /cung-duong/2026/10/10/cung-duong-ven-song-hong-cho-buoi-chieu-ha-noi/
@@ -100,12 +100,12 @@ C-GIAY-TO:
   u: /kinh nghiệm/2026/09/19/bi-kiem-tra-giay-to-khi-di-xe-thue/
 - t: 'Tài khoản VNeID mới ở mức 1: nâng lên mức 2 ở đâu tại Hà Nội để xuất trình giấy tờ khi đi xe máy'
   u: /an-toan-phap-ly/2026/10/15/tai-khoan-vneid-moi-o-muc-1-nang-len-muc-2-o-dau-tai-ha-noi-de-xuat-trinh-giay-t/
+- t: 'Giấy tờ thuê xe máy ở Hà Nội: cần mang gì khi đến cửa hàng'
+  u: /kinh nghiệm/2026/09/18/giay-to-thue-xe-may-o-ha-noi-can-mang-gi/
 - t: Giấy tờ cần mang khi đi xe máy thường ngày
   u: /kinh nghiệm/2026/09/19/giay-to-can-mang-khi-di-xe-may-thuong-ngay/
 - t: Bảo vệ giấy tờ và tài liệu khỏi mưa khi đi xe máy ở Hà Nội
   u: /kinh nghiệm/2026/09/19/bao-ve-giay-to-khoi-mua-khi-di-xe-may/
-- t: Giấy tờ định danh điện tử khi đi xe thuê
-  u: /kinh nghiệm/2026/09/19/giay-to-dinh-danh-dien-tu-khi-di-xe-thue/
 C-GPLX:
 - t: 'Giấy phép lái xe máy bị thu hồi trong những trường hợp nào: khác với tạm giữ và tước quyền sử dụng'
   u: /an-toan-phap-ly/2026/10/15/giay-phep-lai-xe-may-bi-thu-hoi-trong-nhung-truong-hop-nao-khac-voi-tam-giu-va-t/
@@ -236,10 +236,10 @@ C-QUY-DINH:
   u: /an-toan-phap-ly/2026/09/28/nghi-dinh-xu-phat-vi-pham-giao-thong-xe-may/
 - t: Quy định mới về xe máy cần biết
   u: /an-toan-phap-ly/2026/09/28/quy-dinh-moi-ve-xe-may-can-biet/
+- t: Quy định chở hàng cồng kềnh trên xe máy
+  u: /an-toan-phap-ly/2026/09/30/quy-dinh-cho-hang-cong-kenh-tren-xe-may/
 - t: Quy định tốc độ xe máy trong đô thị và ngoài đô thị
   u: /an-toan-phap-ly/2026/09/30/quy-dinh-toc-do-xe-may-trong-do-thi-va-ngoai-do-thi/
-- t: 'Chở người trên xe máy: quy định hiện hành'
-  u: /an-toan-phap-ly/2026/09/28/cho-nguoi-tren-xe-may-quy-dinh-hien-hanh/
 C-THUE-DAT-COC:
 - t: Đặt cọc khi thuê xe máy hoạt động thế nào
   u: /thue-xe/2026/09/27/dat-coc-khi-thue-xe-may-hoat-dong-the-nao/
@@ -413,14 +413,14 @@ C-XE-KHAC-PHUC:
 - t: 'Xe máy thuê tăng ga không đều: vệ sinh họng ga trước'
   u: /xe-may/2026/10/11/xe-may-thue-tang-ga-khong-deu-ve-sinh-hong-ga-truoc/
 C-XE-LUA-CHON:
+- t: Thuê xe máy chở người thứ hai cần lưu ý gì
+  u: /xe-may/2026/09/29/thue-xe-may-cho-nguoi-thu-hai-can-luu-y-gi/
 - t: Mùa mưa lớn nên thuê dòng xe máy nào
   u: /xe-may/2026/09/29/mua-mua-lon-nen-thue-dong-xe-may-nao/
 - t: 'Thuê một tháng để thử xe trước khi mua: nên thuê dòng nào'
   u: /xe-may/2026/10/14/thue-mot-thang-de-thu-xe-truoc-khi-mua-nen-thue-dong-nao/
 - t: Phanh CBS trên xe ga là gì và người mới có nên ưu tiên khi chọn xe thuê
   u: /xe-may/2026/10/14/phanh-cbs-tren-xe-ga-la-gi-va-nguoi-moi-co-nen-uu-tien-khi-chon-xe-thue/
-- t: Thuê xe máy chở người thứ hai cần lưu ý gì
-  u: /xe-may/2026/09/29/thue-xe-may-cho-nguoi-thu-hai-can-luu-y-gi/
 - t: Có nên thuê xe cao cấp khi chỉ đi phố cổ
   u: /xe-may/2026/09/29/co-nen-thue-xe-cao-cap-khi-chi-di-pho-co/
 C-XE-SO:
@@ -437,12 +437,12 @@ C-XE-SO:
 C-XE-SO-SANH:
 - t: So sánh thuê xe máy theo tháng với thuê xe ôm công nghệ
   u: /xe-may/2026/10/09/so-sanh-thue-xe-may-theo-thang-voi-thue-xe-om-cong-nghe/
-- t: So sánh chi phí thuê xe số và xe ga theo tháng
-  u: /xe-may/2026/10/01/so-sanh-chi-phi-thue-xe-so-va-xe-ga-theo-thang/
 - t: So sánh chi phí thuê xe máy và taxi trong tuần
   u: /xe-may/2026/10/09/so-sanh-chi-phi-thue-xe-may-va-taxi-trong-tuan/
 - t: So sánh đặt cọc giữa các hình thức thuê xe máy
   u: /xe-may/2026/09/29/so-sanh-dat-coc-giua-cac-hinh-thuc-thue-xe-may/
+- t: So sánh chi phí thuê xe số và xe ga theo tháng
+  u: /xe-may/2026/10/01/so-sanh-chi-phi-thue-xe-so-va-xe-ga-theo-thang/
 - t: So sánh Sirius và Wave khi thuê để đi xa
   u: /xe-may/2026/09/30/so-sanh-sirius-va-wave-khi-thue-de-di-xa/
 C-YAMAHA-SIRIUS:

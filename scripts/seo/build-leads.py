@@ -10,6 +10,8 @@ Nguyên tắc chọn (xác định, tái lập được, không dùng dữ liệ
   2. điểm = 3*[tiêu đề chứa nguyên cụm từ khóa] + 2*[tiêu đề bắt đầu bằng cụm] + 2*độ phủ token từ khóa
             + 1*điểm QA chuẩn hóa + 0.5*độ sâu (số từ, trần 1800) - 0.12*số token phụ ngoài từ khóa (trần 15):
             tiêu đề ngắn, ít token phụ = truy vấn rộng (INFERRED) nên hợp làm điểm vào của hub hơn bài long-tail;
+            + RENTAL_BONUS nếu tiêu đề có cụm "thuê xe máy" (ưu tiên từ khóa thương mại của chủ website 27/11/2026, cùng quy tắc
+            với khối bài liên quan trong _includes/related-articles.html);
   3. loại bài bổ trợ của nhóm trùng khóa cannibalization (chỉ bài dài nhất của nhóm được xét) để không đẩy cặp trùng intent;
   4. đa dạng: bỏ bài có tiêu đề gần trùng (Jaccard >= 0.6) với bài đã chọn;
   5. tối đa 5 bài/hub; hub không có ứng viên đạt ngưỡng tối thiểu thì để trống (không hiển thị khối).
@@ -34,6 +36,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 MAX_LEADS = 5
 MIN_SCORE = 2.0  # tối thiểu: phải khớp tốt từ khóa cụm, không chọn bài lạc đề cho đủ số lượng
+RENTAL_BONUS = 1.0  # tiêu đề có "thuê xe máy": ưu tiên nhưng vẫn phải đạt MIN_SCORE nhờ khớp từ khóa cụm
+RENTAL = "thue xe may"
 STOP = set("va la cua cho khi o tai co can khong nhu the nao de den tu trong voi cac mot nhung".split())
 
 
@@ -102,7 +106,10 @@ def main() -> int:
             starts = 1.0 if t.startswith(kw) else 0.0
             depth = min(int(r["words"] or 0), 1800) / 1800.0
             extra = min(len(tt - kt), 15)
+            rental = RENTAL_BONUS if RENTAL in t else 0.0
             score = 3 * phrase + 2 * starts + 2 * cover + 1 * qa_score(r["article_id"]) + 0.5 * depth - 0.12 * extra
+            if score >= MIN_SCORE:   # thưởng chỉ đổi thứ tự giữa các bài đã đủ khớp, không kéo bài lạc đề vào
+                score += rental
             scored.append((score, r, tt))
         scored.sort(key=lambda x: (-x[0], x[1]["url"]))
         chosen: list[tuple[float, dict, frozenset]] = []
