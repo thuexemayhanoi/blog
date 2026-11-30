@@ -14,17 +14,19 @@ article_id: BLG-02065
 writer: W1
 ---
 
-Nhiều khách thuê xe tại Hà Nội quen với quãng ngắn trong phố, rồi tới kỳ cuối tuần lại băn khoăn một câu rất thực tế: liệu xe 50cc đi đường trường có chịu nổi cung vài chục cây số ra ngoại thành hay tỉnh lân cận hay không. Câu trả lời ngắn gọn là chịu được, nhưng chỉ khi bạn hiểu rõ giới hạn tốc độ của dòng xe này, chọn tuyến hợp lý và chuẩn bị tử tế trước khi lên đường. Bài viết dưới đây tóm mức tốc độ tối đa theo quy định hiện hành, những tuyến nên và không nên đi, cùng cách giữ xe và giữ sức cho bản thân trên quốc lộ.
+Xe 50cc đi đường trường được, nhưng chỉ ổn với cung ngắn dưới bốn mươi cây số, đi ban ngày và chấp nhận tốc độ tối đa 40 km/h mà Thông tư 38/2024/TT-BGTVT đặt cho xe gắn máy.
+
+Nhiều khách thuê xe tại Hà Nội quen với quãng ngắn trong phố, rồi tới kỳ cuối tuần lại băn khoăn một câu rất thực tế: liệu xe 50cc đi đường trường có chịu nổi cung vài chục cây số ra ngoại thành hay tỉnh lân cận hay không. Điều kiện là bạn hiểu rõ giới hạn tốc độ của dòng xe này, chọn tuyến hợp lý và chuẩn bị tử tế trước khi lên đường. Bài viết dưới đây tóm mức tốc độ tối đa theo quy định hiện hành, những tuyến nên và không nên đi, cùng cách giữ xe và giữ sức cho bản thân trên quốc lộ.
 
 ## Xe 50cc đi đường trường: cái giá của việc nhẹ
 
 Trong phố, độ nhẹ là ưu điểm lớn nhất của xe 50cc: lên xuống nhanh, len khe dễ, tốn ít xăng. Ra đến đường trường, chính độ nhẹ lại trở thành điểm yếu. Bánh xe nhỏ và trục bánh ngắn nghĩa là chỉ cần một ổ gà hay vệt lún trên quốc lộ, đầu xe đã nảy lệch rõ rệt, trong khi xe cỡ trung đi qua cùng vị trí đó vẫn giữ hướng tốt. Khi xe container vượt ở tốc độ cao, luồng gió ép mạnh sang bên, một chiếc xe dưới năm mươi phân khối bị giật lệch nhiều hơn hẳn dòng xe một trăm mười phân khối chạy cùng chỗ.
 
-Sức máy mỏng là giới hạn thứ hai. Xe 50cc tăng tốc chậm, nên mỗi lần bị tách khỏi dòng xe là một lần phải vặn ga rất lâu mới ghép lại được. Với cung dưới bốn mươi cây số, quãng nghỉ ngắn, xe vẫn chuẩn. Nhưng nếu kế hoạch là trọn tuyến dài trăm cây số chạy suốt ngày, dòng xe này khiến người lái mệt sớm, vì luôn ở thế bị bỏ lại và phải căng mắt quan sát gương liên tục.
+Sức máy mỏng là giới hạn thứ hai. Xe 50cc tăng tốc chậm, nên mỗi lần bị tách khỏi dòng xe là một lần phải vặn ga rất lâu mới ghép lại được. Với cung dưới bốn mươi cây số, quãng nghỉ ngắn, xe vẫn chuẩn. Nhưng nếu kế hoạch là trọn tuyến dài trăm cây số chạy suốt ngày, dòng xe này khiến người lái mệt sớm, vì luôn ở thế bị bỏ lại và phải căng mắt quan sát gương liên tục. Vậy xe 50 đi phượt được không? Được với chuyến ngắn trong ngày quanh Hà Nội, không hợp với chuyến phượt dài.
 
 ## Tốc độ tối đa xe 50cc theo quy định hiện hành
 
-Theo Thông tư 38/2024 của Bộ Giao thông Vận tải, có hiệu lực từ đầu năm 2025, xe gắn máy dưới năm mươi phân khối không được vượt bốn mươi cây số mỗi giờ trên mọi loại đường. Con số này thấp hơn rõ so với xe máy thông thường, và cũng gần trùng với tốc độ tối đa xe 50cc đạt được khi vặn hết ga trên đường bằng. Nói cách khác, quy định không hề ép dòng xe này chậm hơn khả năng của nó bao nhiêu. Về giấy tờ, người điều khiển dòng xe này không cần giấy phép lái xe nhưng phải đủ mười sáu tuổi, đội mũ bảo hiểm đạt chuẩn, và vẫn bị ràng buộc bởi đèn đỏ, chiều đường, làn đường và nồng độ cồn như mọi xe hai bánh khác.
+Theo Thông tư 38/2024 của Bộ Giao thông Vận tải, có hiệu lực từ đầu năm 2025, xe gắn máy, gồm xe 50cc nguyên bản có dung tích không lớn hơn năm mươi phân khối, không được vượt bốn mươi cây số mỗi giờ trên mọi loại đường. Con số này thấp hơn rõ so với xe máy thông thường, và cũng gần trùng với tốc độ tối đa xe 50cc đạt được khi vặn hết ga trên đường bằng. Nói cách khác, quy định không hề ép dòng xe này chậm hơn khả năng của nó bao nhiêu. Về giấy tờ, người điều khiển dòng xe này không cần giấy phép lái xe nhưng phải đủ mười sáu tuổi, đội mũ bảo hiểm đạt chuẩn, và vẫn bị ràng buộc bởi đèn đỏ, chiều đường, làn đường và nồng độ cồn như mọi xe hai bánh khác.
 
 Hệ quả thực tế của con số này: bạn sẽ bị vượt liên tục, cả từ bên trái lẫn bên phải. Cách đi đúng là bám làn ngoài cùng bên phải, giữ ga đều, và tuyệt đối không cố bứt lên để chặn người sau vượt, vì ga đã vặn hết mà xe vẫn chậm thì bạn tự đưa mình vào thế kẹt giữa dòng xe lớn.
 

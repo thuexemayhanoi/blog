@@ -14,6 +14,8 @@ article_id: BLG-01311
 writer: W2
 ---
 
+Xe điện không nhận sạc, hay xe điện sạc không vào, thường do ổ điện, củ sạc và dây, cổ sạc trên xe, pin hoặc bộ điều khiển sạc; đôi khi chỉ vì cắm sạc sai trạng thái khóa điện.
+
 Cắm sạc cả tiếng đồng hồ mà đồng hồ báo vẫn dừng nguyên, xe điện không nhận sạc là tình huống gây hoảng cho người mới thuê xe. Trước khi kết luận pin hỏng, bạn nên đi qua từng bước kiểm tra từ nguồn điện cho tới cổ sạc của xe. Bài viết này hướng dẫn trình tự đơn giản để lần ra chỗ trục trặc, phân biệt được lỗi nhỏ tự xử được với lỗi cần báo ngay chủ cho thuê ở Hà Nội.
 
 ## Kiểm tra nguồn điện trước khi lo cho xe
@@ -44,7 +46,7 @@ Ngoài ra, hãy thử cắm sạc khi khóa điện đang bật rồi lại th�
 
 ## Trường hợp cần báo ngay chủ cho thuê xe
 
-Với xe điện thuê, bạn không nên tự tháo ắc quy, mở nắp bình pin hay thử bất kỳ cách sạc cường độ cao nào. Nếu đã qua các bước trên mà xe vẫn không nhận sạc, hãy liên hệ ngay với chủ cho thuê, kể rõ các bước đã thử và hiện trạng xe. Chủ cho thuê sẽ quyết định mang củ sạc dự phòng, đổi xe khác hoặc đưa xe đi kiểm tra sửa chữa tùy tình huống, vì những việc đó thuộc về bên cho thuê.
+Với xe điện thuê, bạn không nên tự tháo ắc quy, mở nắp bình pin hay thử bất kỳ cách sạc cường độ cao nào. Nếu đã qua các bước trên mà xe máy điện vẫn sạc không vào, hãy liên hệ ngay với chủ cho thuê, kể rõ các bước đã thử và hiện trạng xe. Chủ cho thuê sẽ quyết định mang củ sạc dự phòng, đổi xe khác hoặc đưa xe đi kiểm tra sửa chữa tùy tình huống, vì những việc đó thuộc về bên cho thuê. Với xe thuê ở Nguyễn Tú, gọi 0942 467 674 trong giờ 09:00–21:00.
 
 Tuyệt đối không cố chạy xe đi xa khi pin đang có dấu hiệu lạ, vì xe có thể chết máy giữa đường. Nếu đang ở xa chỗ ở, hãy dừng ở điểm an toàn và gọi hỗ trợ.
 

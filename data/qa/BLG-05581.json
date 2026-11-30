@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1316,
+  "word_count": 1362,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-20-di-xe-50cc-khong-can-bang-lai-nhung-van-phai-mang-gi-dang-ky-xe-bao-hiem-bat-buo.md",
-  "content_sha256": "8f7c4a49f245152acd4d39bee0cbe44aacc69006e852ff7a993f7fbbe638ac8f",
+  "content_sha256": "381e047ebf1863b26ae50a4d91100172260045e323d746428fc036dbd4dd2107",
   "matrix_row_sha256": "eb48112ac1af3f8262c06efcdfb071a9efe6fdf7c7dd6d8a37834898802a62f9",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-20T09:54:56+00:00"
+  "published_at": "2026-10-20T09:54:56+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra U1",
+    "reason": "Nâng cấp bài có hiển thị Search Console nhưng vị trí > 20: đoạn mở đầu trả lời thẳng truy vấn có nhiều hiển thị nhất, làm rõ góc riêng so với bài trùng truy vấn, sửa dữ kiện theo nguồn đã đối chiếu; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-u1",
+    "revised_at": "2026-11-30T08:38:10+00:00",
+    "previous_evidence_sha256": "28f90ce5c6524d7a5fd8417a74cda36a4a8e119e7eb2dcb4e75075268a691b59",
+    "previous_content_sha256": "8f7c4a49f245152acd4d39bee0cbe44aacc69006e852ff7a993f7fbbe638ac8f",
+    "previous_matrix_row_sha256": "eb48112ac1af3f8262c06efcdfb071a9efe6fdf7c7dd6d8a37834898802a62f9",
+    "new_content_sha256": "381e047ebf1863b26ae50a4d91100172260045e323d746428fc036dbd4dd2107",
+    "edit_count": 4,
+    "edits_sha256": "880f0c01cf3c74380c9bfdab966cae42b14b6da6c38f9619c4bc157dbac7487d",
+    "chars_changed": 579,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "22bc4594731437a55b037fe480e108020a2076eb",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }
