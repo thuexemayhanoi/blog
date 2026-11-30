@@ -13,11 +13,11 @@ child_id: C-NOI-DO-CONG
 article_id: BLG-00634
 ---
 
-Mũ bảo hiểm đạt chuẩn là cụm từ in trên tem của từng chiếc mũ, nhưng ít người kiểm tra đúng nghĩa trước khi mua hoặc trước khi đội mũ đi xe. Từ các quy định hiện hành, bài này trả lời mũ hợp lệ phải đạt chuẩn nào, cách nhận biết, và hệ quả pháp lý khi đội mũ không đạt chuẩn.
+Mũ bảo hiểm đạt chuẩn khi đi xe máy tại Việt Nam là mũ đáp ứng quy chuẩn QCVN 2:2021/BKHCN và có nhãn ghi đúng quy chuẩn này. Cụm từ đạt chuẩn thường in trên tem của mũ, nhưng ít người kiểm tra đúng nghĩa trước khi mua hoặc trước khi đội mũ đi xe. Từ các quy định hiện hành, bài này trả lời mũ hợp lệ phải đạt chuẩn nào, cách nhận biết, và hệ quả pháp lý khi đội mũ không đạt chuẩn.
 
 ## Chuẩn hiện hành của mũ bảo hiểm xe máy
 
-Quy chuẩn kỹ thuật quốc gia hiện hành đối với mũ bảo hiểm cho người đi mô tô, xe máy là QCVN 2:2021/BKHCN, do Bộ Khoa học và Công nghệ ban hành ngày 15/6/2021 kèm Thông tư số 04/2021/TT-BKHCN, thay thế phiên bản QCVN 02:2019/BKHCN trước đó. Quy chuẩn áp dụng với mũ sản xuất trong nước và mũ nhập khẩu; kể từ ngày 01/01/2024, các mũ bảo hiểm sản xuất trong nước, nhập khẩu phải đáp ứng các yêu cầu của quy chuẩn này mới được lưu thông.
+Quy chuẩn kỹ thuật quốc gia hiện hành đối với mũ bảo hiểm cho người đi mô tô, xe máy là QCVN 2:2021/BKHCN, do Bộ Khoa học và Công nghệ ban hành ngày 15/6/2021 kèm Thông tư số 04/2021/TT-BKHCN, thay thế QCVN 2:2008/BKHCN trước đó. Quy chuẩn áp dụng với mũ sản xuất trong nước và mũ nhập khẩu; kể từ ngày 01/01/2024, các mũ bảo hiểm sản xuất trong nước, nhập khẩu phải đáp ứng các yêu cầu của quy chuẩn này mới được lưu thông trên thị trường.
 
 Nội dung chính của quy chuẩn gồm các nhóm yêu cầu: kích thước, khối lượng, vùng che phủ đầu, hệ thống giữ mũ với quai khóa, độ hấp thụ xung lực, độ xuyên thủng và một số chỉ tiêu an toàn khác, cùng quy định về ghi, nhãn mác và hướng dẫn sử dụng. Phiên bản 2021 phân loại mũ theo vùng che phủ, bổ sung nhóm mũ che ba phần tư đầu so với bản trước. Với người dùng, điều này nghĩa là một chiếc mũ hợp pháp phải có nhãn ghi đúng quy chuẩn và được sản xuất, nhập khẩu trong thời điểm quy chuẩn có hiệu lực.
 

@@ -13,13 +13,13 @@ child_id: C-THUE-THU-TUC
 article_id: BLG-00500
 ---
 
-Câu hỏi đầu tiên của người lần đầu thuê xe luôn là cần gì khi thuê xe: phải mang CCCD hay chỉ chụp ảnh, có bắt buộc giấy phép lái không, và người chưa đủ tuổi lái xe thì sao. Bài này liệt kê giấy tờ thuê xe máy theo từng tình huống cụ thể ở Hà Nội để bạn chuẩn bị đúng và không mất chuyến đi vì thiếu hồ sơ.
+Giấy tờ thuê xe máy cơ bản gồm hai loại: căn cước công dân còn hiệu lực (khách quốc tế dùng hộ chiếu) và giấy phép lái xe đúng hạng của xe định thuê. Câu hỏi đầu tiên của người lần đầu thuê xe luôn là cần gì khi thuê xe: phải mang CCCD hay chỉ chụp ảnh, có bắt buộc giấy phép lái không, và người chưa đủ tuổi lái xe thì sao. Bài này liệt kê giấy tờ thuê xe máy theo từng tình huống cụ thể ở Hà Nội để bạn chuẩn bị đúng và không mất chuyến đi vì thiếu hồ sơ.
 
 ## Giấy tờ thuê xe máy gồm những loại nào
 
 Để trả lời câu hỏi giấy tờ thuê xe máy gồm những gì, hãy bắt đầu từ danh sách cơ bản dưới đây.
 
-Bộ hồ sơ cần mang gồm hai loại chính. Thứ nhất là giấy tờ tùy thân: căn cước công dân còn hiệu lực, hoặc hộ chiếu nếu bạn là khách quốc tế. Thứ hai là giấy phép lái xe phù hợp với loại xe định thuê: hạng A1 cho xe số và xe ga dưới 175cc. Giấy phép lái điện tử trên ứng dụng cũng được dùng như bản gốc khi có kiểm tra. Cửa hàng cần bản gốc hoặc bản photo kèm bản gốc để đối chiếu, tùy quy định từng nơi.
+Bộ hồ sơ cần mang gồm hai loại chính. Thứ nhất là giấy tờ tùy thân: căn cước công dân còn hiệu lực, hoặc hộ chiếu nếu bạn là khách quốc tế. Thứ hai là giấy phép lái xe phù hợp với loại xe định thuê: hạng A1 cho xe mô tô hai bánh, gồm xe số và xe tay ga, có dung tích xi-lanh đến 125 cm3 hoặc công suất động cơ điện đến 11 kW; xe trên mức này cần hạng A. Từ 01/01/2025 không còn hạng A2, và mốc 175 cm3 chỉ còn gắn với giấy phép A1 cấp trước 01/01/2025 theo Luật số 36/2024/QH15. Giấy phép lái điện tử trên ứng dụng cũng được dùng như bản gốc khi có kiểm tra. Cửa hàng cần bản gốc hoặc bản photo kèm bản gốc để đối chiếu, tùy quy định từng nơi.
 
 Ngoài hai loại trên, một số nơi có thể yêu cầu thêm giấy tờ xác nhận nơi ở hoặc liên hệ khẩn cấp. Danh sách không cố định cho tất cả khách, mà tùy nhóm xe và thời gian thuê: thuê ngắn ngày thường chỉ cần hai loại chính, thuê dài hạn có thể cần bổ sung. Hỏi trước qua điện thoại luôn nhanh hơn mang thừa hồ sơ đi đường xa. Danh sách đầy đủ theo từng nhóm xe đã được xếp trong chuyên mục [giấy tờ pháp lý](/an-toan-phap-ly/giay-to/), còn trình tự thuê từ A-Z nằm tại trang [thủ tục thuê xe](/thue-xe/thu-tuc/). Bạn nên đọc cả hai để vừa đủ hồ sơ vừa đúng các bước.
 

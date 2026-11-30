@@ -17,15 +17,15 @@ Nếu bạn đang tìm tuổi tối thiểu khi thuê xe máy (trung lập + ph�
 
 ## Thuê xe máy cần bao nhiêu tuổi
 
-Trả lời ngắn: mốc 18 tuổi là điều kiện để tự đứng tên hợp đồng thuê xe máy tại phần lớn cửa hàng, vì đây là tuổi có đầy đủ năng lực hành vi dân sự theo pháp luật. Độ tuổi để điều khiển xe lại phụ thuộc loại xe: dưới 50 cm³ chỉ cần đủ 16 tuổi, từ 50 cm³ trở lên cần đủ 18 tuổi kèm giấy phép lái xe tương ứng.
+Trả lời ngắn: mốc 18 tuổi là điều kiện để tự đứng tên hợp đồng thuê xe máy tại phần lớn cửa hàng, vì đây là tuổi có đầy đủ năng lực hành vi dân sự theo pháp luật. Độ tuổi để điều khiển xe lại phụ thuộc loại xe: xe gắn máy không quá 50 cm³ (kể cả đúng 50 cm³) chỉ cần đủ 16 tuổi, xe trên 50 cm³ cần đủ 18 tuổi kèm giấy phép lái xe tương ứng.
 
-Ví dụ để dễ hình dung: một bạn 17 tuổi muốn tự thuê chiếc xe số 110 cc thì chưa đạt cả hai mốc, vì chưa đủ 18 tuổi để ký hợp đồng và cũng chưa đủ tuổi để điều khiển loại xe đó. Ngược lại, cùng bạn ấy với xe dưới 50 cm³ thì phần điều khiển đã hợp lệ, chỉ còn thiếu người đủ tuổi đứng tên hợp đồng.
+Ví dụ để dễ hình dung: một bạn 17 tuổi muốn tự thuê chiếc xe số 110 cc thì chưa đạt cả hai mốc, vì chưa đủ 18 tuổi để ký hợp đồng và cũng chưa đủ tuổi để điều khiển loại xe đó. Ngược lại, cùng bạn ấy với xe gắn máy không quá 50 cm³ thì phần điều khiển đã hợp lệ, chỉ còn thiếu người đủ tuổi đứng tên hợp đồng.
 
-Tóm lại cách nhớ nhanh: mốc 18 gắn với chữ ký trong hợp đồng, mốc 16 gắn với loại xe nhỏ dưới 50 cm³. Hai mốc này độc lập với nhau, nghĩa là đạt mốc này chưa chắc đạt mốc kia.
+Tóm lại cách nhớ nhanh: mốc 18 gắn với chữ ký trong hợp đồng, mốc 16 gắn với loại xe gắn máy không quá 50 cm³. Hai mốc này độc lập với nhau, nghĩa là đạt mốc này chưa chắc đạt mốc kia.
 
 ## Thuê xe máy bao nhiêu tuổi theo khung pháp lý
 
-Khung pháp lý hiện hành quy định: người đủ 16 tuổi được điều khiển xe gắn máy có dung tích xi-lanh dưới 50 cm³; người đủ 18 tuổi được điều khiển xe mô tô hai bánh từ 50 cm³ trở lên, kèm giấy phép lái xe hạng phù hợp. Các hạng giấy phép được tóm tắt trong bài [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/). Đây là hai mốc cần nhớ khi bạn tính chuyện thuê và chạy xe.
+Theo Điều 34 và Điều 59 Luật Trật tự, an toàn giao thông đường bộ: người đủ 16 tuổi được điều khiển xe gắn máy có dung tích không lớn hơn 50 cm³ (bao gồm đúng 50 cm³) và vận tốc thiết kế không lớn hơn 50 km/h; người đủ 18 tuổi được điều khiển xe mô tô hai bánh trên 50 cm³, kèm giấy phép lái xe hạng phù hợp. Các hạng giấy phép được tóm tắt trong bài [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/). Đây là hai mốc cần nhớ khi bạn tính chuyện thuê và chạy xe.
 
 Trên thực tế, nhân viên cửa hàng xác minh tuổi qua giấy tờ tùy thân chứ không phỏng đoán qua ngoại hình, nên bạn nên mang bản gốc khi đến. Nếu giấy tờ chưa có mặt thì câu hỏi về tuổi cũng chưa thể được trả lời dứt điểm.
 
@@ -41,7 +41,7 @@ Một số cửa hàng ghi rõ độ tuổi tối thiểu ngay trong thông báo
 
 ## Thuê xe dưới 18 tuổi cần lưu ý gì
 
-Trường hợp thuê xe dưới 18 tuổi thường rơi vào ba nhóm: học sinh đi học bằng xe dưới 50 cm³, sinh viên năm đầu chưa đủ điều kiện chạy xe trên 50 cm³, và người nhờ người thân đứng tên thuê giúp. Cả ba nhóm đều cần người đủ tuổi ký hợp đồng và chọn đúng loại xe tương ứng độ tuổi của người lái. Chạy xe vượt quá loại được phép là rủi ro pháp lý của chính người điều khiển.
+Trường hợp thuê xe dưới 18 tuổi thường rơi vào ba nhóm: học sinh đi học bằng xe gắn máy không quá 50 cm³, sinh viên năm đầu chưa đủ điều kiện chạy xe trên 50 cm³, và người nhờ người thân đứng tên thuê giúp. Cả ba nhóm đều cần người đủ tuổi ký hợp đồng và chọn đúng loại xe tương ứng độ tuổi của người lái. Chạy xe vượt quá loại được phép là rủi ro pháp lý của chính người điều khiển.
 
 Một lưu ý thực tế cho bạn gần đủ 18 tuổi: hãy tính cả thời gian chờ cấp giấy phép lái xe vào kế hoạch. Thuê xe trước khi có bằng là trình tự ngược, và có thể khiến chiếc xe phải nằm bãi trong lúc chờ sát hạch.
 

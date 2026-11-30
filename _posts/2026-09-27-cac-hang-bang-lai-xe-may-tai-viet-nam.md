@@ -12,13 +12,13 @@ parent_id: P-PHAP-LY
 child_id: C-GPLX
 article_id: BLG-00614
 ---
-Các hạng bằng lái xe máy tại Việt Nam được phân theo dung tích xi lanh, và hiểu rõ phân loại này giúp bạn chọn đúng hồ sơ khi làm thủ tục.
+Các hạng bằng lái xe máy tại Việt Nam gồm ba hạng: A1 cho xe mô tô hai bánh đến 125 cm3 hoặc động cơ điện đến 11 kW, A cho xe mô tô hai bánh trên mức đó, B1 cho xe mô tô ba bánh. Hầu hết xe số và xe tay ga phổ thông chỉ cần bằng lái xe máy hạng A1. Hiểu rõ phân loại này giúp bạn chọn đúng hồ sơ khi làm thủ tục.
 
 Ở Việt Nam, điều khiển xe mô tô trên đường bộ yêu cầu giấy phép lái xe đúng hạng; riêng xe gắn máy không cần giấy phép nhưng người lái phải đủ 16 tuổi. Những ai chuẩn bị thi bằng, hoặc mới đến tuổi đủ điều kiện lái xe, thường hỏi: các hạng bằng lái xe máy gồm những gì, hạng nào lái được xe nào, và tuổi tối thiểu là bao nhiêu. Bài viết này giải thích các hạng bằng lái xe máy theo quy định hiện hành, cùng điều kiện thi và những điểm cần lưu ý cho người thuê xe.
 
 ## Luật mới cần biết
 
-Từ ngày 01 tháng 01 năm 2025, Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, chính thức có hiệu lực, thay thế nhiều quy định cũ về giấy phép lái xe. Theo đó, giấy phép lái xe hạng A1 và hạng A được cấp cho người đủ điều kiện theo độ tuổi và sức khỏe, và mỗi hạng tương ứng với nhóm xe được phép điều khiển. Cách phân hạng này được quy định cụ thể trong Luật và các văn bản hướng dẫn thi hành, trong đó có Thông tư 35/2024/TT-BGTVT ngày 15 tháng 11 năm 2024 của Bộ Giao thông vận tải về cấp, quản lý giấy phép lái xe. Vì các mức quy định có thể thay đổi theo văn bản mới, bạn nên kiểm tra văn bản pháp luật mới nhất trước khi đăng ký thi.
+Từ ngày 01 tháng 01 năm 2025, Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, chính thức có hiệu lực, thay thế nhiều quy định cũ về giấy phép lái xe. Theo đó, giấy phép lái xe hạng A1 và hạng A được cấp cho người đủ điều kiện theo độ tuổi và sức khỏe, và mỗi hạng tương ứng với nhóm xe được phép điều khiển. Cách phân hạng này được quy định cụ thể trong Luật và các văn bản hướng dẫn thi hành, trong đó Thông tư 108/2026/TT-BCA (hiệu lực từ 01/7/2026, thay Thông tư 12/2025/TT-BCA) quy định sát hạch, cấp, đổi giấy phép lái xe, còn Thông tư 14/2025/TT-BXD quy định đào tạo lái xe. Vì các mức quy định có thể thay đổi theo văn bản mới, bạn nên kiểm tra văn bản pháp luật mới nhất trước khi đăng ký thi.
 
 ## Hạng A1
 

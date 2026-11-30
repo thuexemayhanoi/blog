@@ -48,7 +48,10 @@ class TestData(unittest.TestCase):
         self.assertEqual(self.data["_meta"]["schema"], "legal-notices/1")
         self.assertRegex(self.data["_meta"]["verified_on"], r"^\d{4}-\d{2}-\d{2}$")
         self.assertRegex(self.data["verified_on_display"], r"^\d{2}/\d{2}/\d{4}$")
-        self.assertTrue(self.data["catalog"] and self.data["posts"])
+        self.assertIsInstance(self.data["catalog"], dict)
+        self.assertIsInstance(self.data["posts"], dict)
+        # Lớp có thể rỗng khi mọi bài đã được sửa gốc (quy tắc 3 docs/LEGAL-NOTICES.md); catalog rỗng <=> posts rỗng.
+        self.assertEqual(bool(self.data["catalog"]), bool(self.data["posts"]), "catalog và posts phải cùng rỗng hoặc cùng có mục")
 
     def test_posts_are_real_published_posts(self):
         for url, entry in self.data["posts"].items():

@@ -13,11 +13,11 @@ child_id: C-BIEN-BAO
 article_id: BLG-00644
 ---
 
-Đường trường là nơi xe máy chạy nhanh hơn, đồng thời là nơi biển báo nguy hiểm xuất hiện dày đặc nhất: cua gắt, dốc dài, đường trơn sau mưa, giao lộ không đèn. Biển báo nguy hiểm trên đường trường gồm những biển nào, và nên phản ứng thế nào khi gặp từng loại? Bài này giúp bạn nhận diện nhóm cảnh báo theo QCVN 41:2019/BGTVT và xây dựng thói quen xử lý đúng ngay từ lần đầu chạy xa.
+Đường trường là nơi xe máy chạy nhanh hơn, đồng thời là nơi biển báo nguy hiểm xuất hiện dày đặc nhất: cua gắt, dốc dài, đường trơn sau mưa, giao lộ không đèn. Biển báo nguy hiểm trên đường trường gồm những biển nào, và nên phản ứng thế nào khi gặp từng loại? Nói ngắn gọn, đó là nhóm biển tam giác nền vàng như biển dốc, biển đường trơn, biển giao nhau và biển cảnh báo người đi bộ hay gia súc qua đường, quy định trong QCVN 41:2024/BGTVT. Phần dưới giúp bạn nhận diện từng loại và xây dựng thói quen xử lý đúng ngay từ lần đầu chạy xa.
 
 ## Nhận diện nhóm biển báo nguy hiểm
 
-Theo QCVN 41:2019/BGTVT, biển báo nguy hiểm và cảnh báo là nhóm biển hình tam giác, nền màu vàng, viền đen, dùng để cảnh báo nguy hiểm có thể xảy ra để người tham gia giao thông chủ động phòng tránh. Đây là nhóm biển không ra lệnh và không cấm, nhưng lại quyết định sống còn trên đường trường: nó cho bạn biết trước vài trăm mét điều gì đang chờ phía trước, khi mọi thông tin còn lại chỉ là con đường dài phía trước.
+Theo QCVN 41:2024/BGTVT (ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025, thay QCVN 41:2019/BGTVT), biển báo nguy hiểm và cảnh báo là nhóm biển hình tam giác, nền màu vàng, dùng để cảnh báo nguy hiểm có thể xảy ra để người tham gia giao thông chủ động phòng tránh. Đây là nhóm biển không ra lệnh và không cấm, nhưng lại quyết định sống còn trên đường trường: nó cho bạn biết trước vài trăm mét điều gì đang chờ phía trước, khi mọi thông tin còn lại chỉ là con đường dài phía trước.
 
 Đặc điểm nhận diện rất dễ nhớ: tam giác đều, đỉnh hướng lên, nền vàng. Trên đường trường Việt Nam, nhóm biển này thường đặt trước các khúc cua gắt, đèo dốc, đoạn hay xảy ra tai nạn, và luôn xuất hiện trước biển hiệu lệnh hoặc vạch giảm tốc. Khi thấy tam giác vàng, nguyên tắc chung là giảm tốc ngay, kể cả khi chưa đọc kịp chi tiết hình vẽ.
 
@@ -47,10 +47,10 @@ Cũng nên nhớ rằng biển cảnh báo không thay thế được quan sát:
 
 ## Kết luận về biển báo nguy hiểm đường trường
 
-Biển báo nguy hiểm là biển tam giác nền vàng theo QCVN 41:2019/BGTVT, cảnh báo dốc, đường trơn, giao lộ, chốt cua và các đối tượng bất ngờ. Gặp tam giác vàng, giảm tốc và đọc kỹ hình vẽ trước khi vào đoạn nguy hiểm. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Biển báo nguy hiểm là biển tam giác nền vàng theo QCVN 41:2024/BGTVT, cảnh báo dốc, đường trơn, giao lộ, chốt cua và các đối tượng bất ngờ. Gặp tam giác vàng, giảm tốc và đọc kỹ hình vẽ trước khi vào đoạn nguy hiểm. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
 
 ## Nguồn tham khảo
 
-Văn bản chính thức: [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT.
+Văn bản chính thức: [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT, nay đã được thay bằng QCVN 41:2024/BGTVT ban hành kèm Thông tư 51/2024/TT-BGTVT.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

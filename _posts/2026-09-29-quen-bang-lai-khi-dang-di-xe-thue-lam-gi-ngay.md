@@ -13,7 +13,7 @@ child_id: C-HD-PHAP-LY
 article_id: BLG-00876
 ---
 
-Giữa chuyến đi, câu hỏi quên bằng lái làm sao để không rối thêm xuất hiện đúng lúc bạn móc ví ra và thấy thiếu giấy phép lái xe. Nếu bạn đang đi xe thuê và phát hiện quên bằng ở nhà, vài phút tiếp theo quyết định chuyện bạn chỉ mất thời gian quay lại lấy giấy hay bị xử phạt khi gặp chốt kiểm tra. Các bước dưới đây giúp bạn xử lý đúng cách trong cả hai tình huống.
+Giữa chuyến đi, câu hỏi quên bằng lái làm sao để không rối thêm xuất hiện đúng lúc bạn móc ví ra và thấy thiếu giấy phép lái xe. Nếu bạn đang đi xe thuê và phát hiện quên bằng ở nhà, vài phút tiếp theo quyết định chuyện bạn chỉ mất thời gian quay lại lấy giấy hay gặp rắc rối ở chốt kiểm tra. Các bước dưới đây giúp bạn xử lý đúng cách trong cả hai tình huống.
 
 ## Quên bằng lái khi đang đi xe thuê: làm gì ngay
 
@@ -23,9 +23,9 @@ Trình tự xử lý khi nhận ra quên bằng lái làm sao cũng cần rất 
 
 ## Lỗi đi xe không mang bằng bị xử lý thế nào
 
-Theo Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, người điều khiển xe mô tô không mang theo giấy phép lái xe khi tham gia giao thông thuộc nhóm lỗi bị xử phạt. Khung phạt cụ thể, các tình tiết tăng nặng và giảm nhẹ được quy định chi tiết trong văn bản gốc, bạn có thể tham khảo bản tổng hợp tại [trang phân tích Nghị định 168/2024/NĐ-CP](https://luatvietnam.vn/giao-thong/tai-nghi-dinh-168-nd-cp-2024-pdf-xu-phat-hanh-chinh-ve-giao-thong-863-103957-article.html).
+Theo Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, lỗi không mang theo giấy phép lái xe (khoản 2 điểm d Điều 18) được quy định cho xe mô tô và xe tương tự xe mô tô kinh doanh vận tải, không phải cho mọi người lái xe máy. Khung phạt cụ thể, các tình tiết tăng nặng và giảm nhẹ được quy định chi tiết trong văn bản gốc, bạn có thể tham khảo bản tổng hợp tại [trang phân tích Nghị định 168/2024/NĐ-CP](https://luatvietnam.vn/giao-thong/tai-nghi-dinh-168-nd-cp-2024-pdf-xu-phat-hanh-chinh-ve-giao-thong-863-103957-article.html).
 
-Điểm mấu chốt cần phân biệt: lỗi không mang theo bằng khác với lỗi không có bằng. Người có bằng hợp lệ nhưng quên ở nhà thường được xử lý ở mức nhẹ hơn, còn người không có giấy phép lái xe điều khiển phương tiện sẽ chịu hình thức xử lý nặng hơn kèm khả năng tạm giữ xe kéo dài. Tuy vậy, mức xử phạt có thể thay đổi theo các văn bản sửa đổi, nên bạn nên tra cứu lại quy định hiện hành trước chuyến đi xa.
+Điểm mấu chốt cần phân biệt: lỗi không mang theo bằng khác với lỗi không có bằng. Theo Điều 18 Nghị định 168/2024/NĐ-CP, người không có giấy phép lái xe bị phạt 2–4 triệu đồng với mô tô hai bánh có dung tích xi-lanh đến 125 cm3 (hoặc công suất động cơ điện đến 11 kW), và 6–8 triệu đồng với xe trên 125 cm3 (hoặc trên 11 kW). Tuy vậy, mức xử phạt có thể thay đổi theo các văn bản sửa đổi, nên bạn nên tra cứu lại quy định hiện hành trước chuyến đi xa.
 
 Ngoài ra, khi bị dừng kiểm tra, thái độ hợp tác của bạn ảnh hưởng đáng kể đến tiến độ xử lý. Xuất trình căn cước công dân, nêu rõ lý do quên bằng và địa chỉ có thể xác minh được giúp cuộc kiểm tra kết thúc nhanh. Nếu bạn đang đi xe thuê, hãy nói ngay điều này để người kiểm tra hiểu rằng hồ sơ xe và hợp đồng có thể đối chiếu qua cửa hàng cho thuê.
 

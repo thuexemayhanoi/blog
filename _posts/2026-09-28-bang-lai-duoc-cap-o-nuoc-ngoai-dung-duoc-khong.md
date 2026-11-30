@@ -13,9 +13,9 @@ child_id: C-GPLX
 article_id: BLG-00618
 ---
 
-Bằng lái nước ngoài dùng được không khi lưu thông tại Việt Nam là câu hỏi thực tế của khách quốc tế đến Hà Nội làm việc hoặc du lịch và muốn tự lái xe máy. Câu trả lời ngắn gọn: tùy loại giấy tờ. Bài viết này phân biệt giấy phép lái xe quốc tế, bằng quốc gia do nước ngoài cấp và việc đổi sang bằng Việt Nam, kèm những điều khách quốc tế cần chuẩn bị trước khi thuê xe máy.
+Bằng lái nước ngoài dùng được không khi lưu thông tại Việt Nam là câu hỏi thực tế của khách quốc tế đến Hà Nội làm việc hoặc du lịch và muốn tự lái xe máy. Câu trả lời ngắn gọn: tùy loại giấy tờ. Giấy phép lái xe quốc tế do nước thành viên Công ước 1968 cấp dùng được khi mang kèm bằng quốc gia còn hiệu lực, còn bằng quốc gia thuần thì cần đổi sang bằng Việt Nam để lái lâu dài. Phần dưới phân biệt giấy phép lái xe quốc tế, bằng quốc gia do nước ngoài cấp và việc đổi sang bằng Việt Nam, kèm những điều khách quốc tế cần chuẩn bị trước khi thuê xe máy.
 
-Khung pháp lý hiện hành gồm Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, cùng Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải về cấp, sử dụng giấy phép lái xe quốc tế. Việt Nam là thành viên Công ước của Liên Hợp Quốc về Giao thông đường bộ năm 1968, nên giấy phép lái xe quốc tế do các nước thành viên Công ước cấp được sử dụng tại Việt Nam theo đúng điều khoản Công ước và quy định hiện hành.
+Khung pháp lý hiện hành gồm Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, cùng Thông tư 108/2026/TT-BCA của Bộ Công an về sát hạch, cấp, đổi giấy phép lái xe và giấy phép lái xe quốc tế, có hiệu lực từ 01/7/2026 và thay Thông tư 12/2025/TT-BCA. Việt Nam là thành viên Công ước của Liên Hợp Quốc về Giao thông đường bộ năm 1968, nên giấy phép lái xe quốc tế do các nước thành viên Công ước cấp được sử dụng tại Việt Nam theo đúng điều khoản Công ước và quy định hiện hành.
 
 ## Giấy phép lái xe quốc tế: công nhận theo Công ước 1968
 
@@ -25,7 +25,7 @@ Lưu ý quan trọng: IDP không thay thế bằng quốc gia, và thời hạn 
 
 ## Bằng quốc gia do nước ngoài cấp: dùng trực tiếp hay không
 
-Bằng lái quốc gia thuần do nước ngoài cấp, không kèm IDP, nhìn chung không được dùng trực tiếp để điều khiển xe cơ giới tại Việt Nam. Người có nhu cầu lái xe lâu dài cần làm thủ tục đổi giấy phép lái xe do nước ngoài cấp sang giấy phép lái xe Việt Nam theo quy định hiện hành, với hồ sơ gồm đơn đề nghị, bản dịch giấy tờ hợp pháp, giấy tờ chứng minh cư trú và các yêu cầu về sức khỏe. Quy trình đổi được hướng dẫn trong Thông tư 35/2024/TT-BGTVT và thực hiện tại cơ quan được giao nhiệm vụ quản lý giấy phép lái xe.
+Bằng lái quốc gia thuần do nước ngoài cấp, không kèm IDP, nhìn chung không được dùng trực tiếp để điều khiển xe cơ giới tại Việt Nam. Người có nhu cầu lái xe lâu dài cần làm thủ tục đổi giấy phép lái xe do nước ngoài cấp sang giấy phép lái xe Việt Nam theo quy định hiện hành, với hồ sơ gồm đơn đề nghị, bản dịch giấy tờ hợp pháp, giấy tờ chứng minh cư trú và các yêu cầu về sức khỏe. Quy trình đổi hiện do Thông tư 108/2026/TT-BCA quy định và thực hiện tại cơ quan được giao nhiệm vụ quản lý giấy phép lái xe.
 
 Nếu bạn là người Việt Nam từng học và lấy bằng ở nước ngoài rồi về nước, nguyên tắc tương tự áp dụng: kiểm tra xem nước cấp bằng có tham gia Công ước 1968 với Việt Nam hay không, sau đó chọn lộ trình dùng IDP hoặc đổi bằng theo quy định.
 

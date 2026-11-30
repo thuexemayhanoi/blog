@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1051,
+  "word_count": 1088,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-09-28-phat-nguoi-loi-nao-thuong-gap-voi-xe-may.md",
-  "content_sha256": "88709935eed708d137abc3c47fc7dc8fdb972802dac8977bb1c660fc2dc2f10d",
+  "content_sha256": "30f6ed7f4b2d8c795a5a21f03b07355716d08f6ec51fad23fb9ffc59c7ecea63",
   "matrix_row_sha256": "529dc4faf529615cd1ac4bf52c19afb2c8418ca1a8b72461b92e5a1cd50b5346",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,43 +57,79 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "Gỡ mức phạt vượt đèn đỏ SAI (600.000–800.000 đồng) trong BLG-00639; mức đúng theo Nghị định 168/2024/NĐ-CP là 4–6 triệu đồng, đã nêu có nguồn ở lớp đính chính FINES_COMMON của bài",
-    "reason": "Evidence lệch hash chỉ do đổi domain (DOMAIN_ONLY_PROVEN) nhưng chấm lại rớt business_amounts vì con số sai; reattest từ chối (FRESH_QA_FAILED). Chủ website MASTER COMMAND 28/11/2026 (total cleanup) duyệt sửa lỗi qua công cụ chuẩn.",
-    "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
-    "batch_id": "revise-20261129-legal-00639-drift",
-    "revised_at": "2026-11-29T07:51:12+00:00",
-    "previous_evidence_sha256": "6aaef48e249f22e5aa78fd4276cf2ac8af745f969199a532f703051a037b1db3",
-    "previous_content_sha256": "06f1df08484b5c9524e4160b5da7e23dca1a61de10d846530eba7e454bd36152",
-    "previous_matrix_row_sha256": "37c1a4d66c32bfb24cf69eb9a8ada8bad3b66d940f941643fe043f6617200a75",
-    "new_content_sha256": "88709935eed708d137abc3c47fc7dc8fdb972802dac8977bb1c660fc2dc2f10d",
-    "edit_count": 1,
-    "edits_sha256": "4ff6b36e5888f61e3fe4b35cfdcbed3c8aa5ce5c5b20ee2e9428c7048f511e74",
-    "chars_changed": 253,
+    "purpose": "seo-autopilot-ultra N1",
+    "reason": "Sửa gốc câu pháp lý lỗi thời/chưa chính xác theo nội dung đính chính đã đối chiếu văn bản chính thức (_data/legal-notices.json), để gỡ khối đính chính; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-n1",
+    "revised_at": "2026-11-30T08:35:45+00:00",
+    "previous_evidence_sha256": "8227733a3afcc1403e37d9e566560057108d2ebab3aa77e14a86b9c74e3bda8b",
+    "previous_content_sha256": "88709935eed708d137abc3c47fc7dc8fdb972802dac8977bb1c660fc2dc2f10d",
+    "previous_matrix_row_sha256": "529dc4faf529615cd1ac4bf52c19afb2c8418ca1a8b72461b92e5a1cd50b5346",
+    "new_content_sha256": "30f6ed7f4b2d8c795a5a21f03b07355716d08f6ec51fad23fb9ffc59c7ecea63",
+    "edit_count": 5,
+    "edits_sha256": "2bda64ed37e78761f2a466e6f62b2f76890081850b286f2d09be8597e45da623",
+    "chars_changed": 814,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
-      "grade": null
+      "grade": "EXCELLENT"
     },
-    "base": "DOMAIN_ONLY_PROVEN",
+    "base": "INTACT",
     "scorer": "operator-qa-deterministic-v1",
     "thresholds": {
       "quality_min": 75,
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "e08ffd7040e597c7f1e977c7f8e34364cd85d4c2",
-    "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+    "tool_commit": "18b393902013c155d3942a1ced5f279be40ae616",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
     "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
-    "domain_only_proof": {
-      "classification": "DOMAIN_ONLY_PROVEN",
-      "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
-      "baseline_content_sha256": "06f1df08484b5c9524e4160b5da7e23dca1a61de10d846530eba7e454bd36152",
-      "baseline_matrix_sha256": "37c1a4d66c32bfb24cf69eb9a8ada8bad3b66d940f941643fe043f6617200a75",
-      "pre_edit_content_sha256": "8035291446ca6a70221ced0cd9c18c3ce84c1003bb84a302c386e1369e39b15c",
-      "pre_edit_matrix_row_sha256": "529dc4faf529615cd1ac4bf52c19afb2c8418ca1a8b72461b92e5a1cd50b5346"
-    }
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "Gỡ mức phạt vượt đèn đỏ SAI (600.000–800.000 đồng) trong BLG-00639; mức đúng theo Nghị định 168/2024/NĐ-CP là 4–6 triệu đồng, đã nêu có nguồn ở lớp đính chính FINES_COMMON của bài",
+        "reason": "Evidence lệch hash chỉ do đổi domain (DOMAIN_ONLY_PROVEN) nhưng chấm lại rớt business_amounts vì con số sai; reattest từ chối (FRESH_QA_FAILED). Chủ website MASTER COMMAND 28/11/2026 (total cleanup) duyệt sửa lỗi qua công cụ chuẩn.",
+        "approval_ref": "chu-website:MASTER-COMMAND-2026-11-28-BLOG-TOTAL-CLEANUP-PRODUCTION-SYNC (full autonomous execution; session_011a4uftqtonFbxWyeFFj36W)",
+        "batch_id": "revise-20261129-legal-00639-drift",
+        "revised_at": "2026-11-29T07:51:12+00:00",
+        "previous_evidence_sha256": "6aaef48e249f22e5aa78fd4276cf2ac8af745f969199a532f703051a037b1db3",
+        "previous_content_sha256": "06f1df08484b5c9524e4160b5da7e23dca1a61de10d846530eba7e454bd36152",
+        "previous_matrix_row_sha256": "37c1a4d66c32bfb24cf69eb9a8ada8bad3b66d940f941643fe043f6617200a75",
+        "new_content_sha256": "88709935eed708d137abc3c47fc7dc8fdb972802dac8977bb1c660fc2dc2f10d",
+        "edit_count": 1,
+        "edits_sha256": "4ff6b36e5888f61e3fe4b35cfdcbed3c8aa5ce5c5b20ee2e9428c7048f511e74",
+        "chars_changed": 253,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": null
+        },
+        "base": "DOMAIN_ONLY_PROVEN",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "e08ffd7040e597c7f1e977c7f8e34364cd85d4c2",
+        "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+        "domain_only_proof": {
+          "classification": "DOMAIN_ONLY_PROVEN",
+          "baseline_commit": "1b55bd810aac85dc919eb2a43d71de30ad8d4595",
+          "baseline_content_sha256": "06f1df08484b5c9524e4160b5da7e23dca1a61de10d846530eba7e454bd36152",
+          "baseline_matrix_sha256": "37c1a4d66c32bfb24cf69eb9a8ada8bad3b66d940f941643fe043f6617200a75",
+          "pre_edit_content_sha256": "8035291446ca6a70221ced0cd9c18c3ce84c1003bb84a302c386e1369e39b15c",
+          "pre_edit_matrix_row_sha256": "529dc4faf529615cd1ac4bf52c19afb2c8418ca1a8b72461b92e5a1cd50b5346"
+        }
+      }
+    ]
   }
 }

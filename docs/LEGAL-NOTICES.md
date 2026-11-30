@@ -23,6 +23,12 @@ Trong lúc chờ, lớp này hiển thị một khối đính chính có nguồn
    `catalog` (test sẽ báo mã thừa).
 4. Văn bản đổi hiệu lực → cập nhật `catalog` (một chỗ) và `verified_on`/`verified_on_display`.
 
+## Trạng thái 30/11/2026: lớp rỗng
+Cả 25 bài còn khối đính chính đã được sửa gốc qua `revise-published.py` (lô `revise-20261130-seo-n1`, verify sạch 25/25, chấm lại độc lập
+không tiêu chí nào tụt; backup `reports/qa-audit/revise/revise-20261130-seo-n1.json`). Theo quy tắc 3, `posts` và `catalog` nay rỗng; template
+vẫn giữ nguyên (không in gì) để dùng lại nếu văn bản đổi hiệu lực. Catalog đã đối chiếu và ánh xạ bài → mã cũ lưu tại
+`reports/factory/seo-master/legal-notices-retired-2026-11-30.json`. Test cho phép lớp rỗng nhưng `catalog` và `posts` phải cùng rỗng hoặc cùng có mục.
+
 ## Phạm vi lần đầu (23/10/2026)
 22 bài, 9 mã: độ tuổi A1 (5), hạng A1/A (2), Thông tư 35/2024 hết hiệu lực (9), QCVN 41:2024 (5) + mã biển (1), mức phạt Nghị định 168/2024 (4 mã, 4 bài),
 ví dụ tiền chậm nộp phạt (1). Các bài còn lại có evidence nguyên vẹn hoặc là bài legacy đã được sửa gốc bằng đường chính thức.

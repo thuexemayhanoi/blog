@@ -13,11 +13,11 @@ child_id: C-BIEN-BAO
 article_id: BLG-00641
 ---
 
-Ra đường hàng ngày nhưng không ít người vẫn đọc sai biển cấm, dẫn đến rẽ nhầm ở ngã tư có camera hoặc lao vào đường một chiều. Biển báo cấm xe máy thường gặp thuộc nhóm nào, hình dạng ra sao và cấm điều gì? Bài này giúp bạn nhận diện nhanh toàn bộ nhóm biển cấm theo QCVN 41:2019/BGTVT, điểm danh các biển hay gặp nhất với người đi xe hai bánh và cách xử lý khi biển cấm xuất hiện ngay trước mặt.
+Ra đường hàng ngày nhưng không ít người vẫn đọc sai biển cấm, dẫn đến rẽ nhầm ở ngã tư có camera hoặc lao vào đường một chiều. Biển báo cấm xe máy thường gặp thuộc nhóm nào, hình dạng ra sao và cấm điều gì? Bài này giúp bạn nhận diện nhanh toàn bộ nhóm biển cấm theo QCVN 41:2024/BGTVT, điểm danh các biển hay gặp nhất với người đi xe hai bánh và cách xử lý khi biển cấm xuất hiện ngay trước mặt.
 
 ## Nhóm biển cấm có đặc điểm nhận diện chung
 
-Theo QCVN 41:2019/BGTVT, biển cấm là nhóm biển tròn, nền trắng, viền đỏ, có hình vẽ biểu thị điều bị cấm bên trong. Đây là một trong năm nhóm biển báo đường bộ chính, và là nhóm cần đọc chính xác nhất vì vi phạm biển cấm hầu hết đều bị xử phạt. Mọi biển tròn viền đỏ mà bạn thấy ở đường đều thuộc nhóm này, kể cả khi không vẽ rõ đối tượng bị cấm, ví dụ các biển cấm dừng, cấm đỗ hay cấm vượt.
+Theo QCVN 41:2024/BGTVT (ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025, thay QCVN 41:2019/BGTVT), biển cấm là nhóm biển tròn, nền trắng, viền đỏ, có hình vẽ biểu thị điều bị cấm bên trong. Đây là một trong năm nhóm biển báo đường bộ chính, và là nhóm cần đọc chính xác nhất vì vi phạm biển cấm hầu hết đều bị xử phạt. Mọi biển tròn viền đỏ mà bạn thấy ở đường đều thuộc nhóm này, kể cả khi không vẽ rõ đối tượng bị cấm, ví dụ các biển cấm dừng, cấm đỗ hay cấm vượt.
 
 Điểm dễ nhầm là phạm vi hiệu lực: biển cấm đặt tại vị trí nào thì có hiệu lực từ vị trí đó trở đi theo chiều xe chạy, đến khi gặp biển báo hết hạn chế hoặc đường giao nhau thay đổi hướng. Với người đi xe máy, cần nhớ thêm rằng nhiều tuyến đường chỉ cấm một số nhóm phương tiện, biển có biểu tượng mô tô mới cấm trực tiếp xe hai bánh của bạn.
 
@@ -45,10 +45,10 @@ Vi phạm biển cấm với xe máy hiện bị xử phạt theo Nghị định
 
 ## Kết luận về biển báo cấm xe máy
 
-Biển báo cấm là biển tròn viền đỏ theo QCVN 41:2019/BGTVT, gồm các biển cấm xe máy, cấm ngược chiều, cấm rẽ, cấm dừng và cấm đỗ thường gặp nhất. Nhận diện chuẩn hình dạng và đọc biển phụ theo khung giờ giúp bạn tránh hồ sơ phạt nguội phát sinh tại giao lộ có camera. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Biển báo cấm là biển tròn viền đỏ theo QCVN 41:2024/BGTVT, gồm các biển cấm xe máy, cấm ngược chiều, cấm rẽ, cấm dừng và cấm đỗ thường gặp nhất. Nhận diện chuẩn hình dạng và đọc biển phụ theo khung giờ giúp bạn tránh hồ sơ phạt nguội phát sinh tại giao lộ có camera. Nếu cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
 
 ## Nguồn tham khảo
 
-Văn bản chính thức: [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT.
+Văn bản chính thức: [QCVN 41:2019/BGTVT](https://vanban.chinhphu.vn/) về báo hiệu đường bộ, ban hành kèm Thông tư 54/2019/TT-BGTVT, nay đã được thay bằng QCVN 41:2024/BGTVT ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

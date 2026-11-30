@@ -13,9 +13,9 @@ child_id: C-GPLX
 article_id: BLG-00622
 ---
 
-Bạn là người nước ngoài đang sinh sống, làm việc tại Hà Nội và muốn đổi bằng lái nước ngoài sang Việt Nam để tự lái xe máy hoặc ô tô trong thời gian cư trú dài. Bài viết này hướng dẫn cơ bản từ điều kiện, hồ sơ đến quy trình nộp, kèm những lưu ý giúp bạn nhận xe thuê nhanh chóng sau khi có bằng mới.
+Bạn là người nước ngoài đang sinh sống, làm việc tại Hà Nội và muốn đổi bằng lái nước ngoài sang Việt Nam để tự lái xe máy hoặc ô tô trong thời gian cư trú dài. Thủ tục đổi bằng lái xe nước ngoài sang bằng Việt Nam dành cho người cư trú hợp pháp, có bằng quốc gia còn hiệu lực; hồ sơ nộp tại cơ quan cấp giấy phép lái xe. Phần dưới hướng dẫn cơ bản từ điều kiện, hồ sơ đến quy trình nộp, kèm những lưu ý giúp bạn nhận xe thuê nhanh chóng sau khi có bằng mới.
 
-Nền pháp lý hiện hành gồm Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, cùng Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải về đào tạo, sát hạch, cấp và quản lý giấy phép lái xe, trong đó có hướng dẫn về công nhận và đổi giấy phép lái xe do nước ngoài cấp. Việc đổi bằng cho người nước ngoài gắn với điều kiện cư trú hợp pháp tại Việt Nam và giấy phép lái xe gốc còn hiệu lực.
+Nền pháp lý hiện hành gồm Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15, có hiệu lực từ ngày 01 tháng 01 năm 2025, cùng Thông tư 108/2026/TT-BCA của Bộ Công an về sát hạch, cấp, đổi giấy phép lái xe và giấy phép lái xe quốc tế, có hiệu lực từ 01/7/2026 và thay Thông tư 12/2025/TT-BCA; đào tạo lái xe theo Thông tư 14/2025/TT-BXD. Việc đổi bằng cho người nước ngoài gắn với điều kiện cư trú hợp pháp tại Việt Nam và giấy phép lái xe gốc còn hiệu lực.
 
 ## Điều kiện để đổi bằng lái
 

@@ -15,11 +15,11 @@ article_id: BLG-00619
 
 Lý thuyết bằng lái A1 là chặng đầu tiên của kỳ sát hạch và cũng là chặng khiến nhiều người phải thi lại chỉ vì chủ quan. Bài viết này điểm qua các nhóm câu hỏi sát hạch A1 hay gặp nhất, cách ôn theo bộ câu hỏi chuẩn hiện hành và những lỗi mất điểm cần tránh khi làm bài trên máy.
 
-Kỳ sát hạch lý thuyết hạng A1 hiện hành được tổ chức theo quy định của Thông tư 35/2024/TT-BGTVT của Bộ Giao thông vận tải, áp dụng trên nền tảng pháp lý của Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15. Nội dung đề ra từ bộ câu hỏi chuẩn do cơ quan quản lý ban hành, bao trùm năm mảng kiến thức lớn: khái niệm và quy định chung, tốc độ và khoảng cách, biển báo hiệu, giải thế sa hình và xử lý tình huống. Cấu trúc đề, số lượng câu và điểm đạt chuẩn theo đúng văn bản hiện hành, và các nội dung này có thể được điều chỉnh theo từng đợt sửa đổi, nên bạn luôn cần đối chiếu bộ câu hỏi mới nhất trước kỳ thi.
+Kỳ sát hạch lý thuyết hạng A1 hiện hành được tổ chức theo Thông tư 108/2026/TT-BCA của Bộ Công an, hiệu lực từ 01/7/2026, thay Thông tư 12/2025/TT-BCA (Thông tư 35/2024/TT-BGTVT không còn hiệu lực), áp dụng trên nền tảng pháp lý của Luật Trật tự, an toàn giao thông đường bộ năm 2024, số 36/2024/QH15. Nội dung đề ra từ bộ câu hỏi chuẩn do cơ quan quản lý ban hành, bao trùm năm mảng kiến thức lớn: khái niệm và quy định chung, tốc độ và khoảng cách, biển báo hiệu, giải thế sa hình và xử lý tình huống. Cấu trúc đề, số lượng câu và điểm đạt chuẩn theo đúng văn bản hiện hành, và các nội dung này có thể được điều chỉnh theo từng đợt sửa đổi, nên bạn luôn cần đối chiếu bộ câu hỏi mới nhất trước kỳ thi.
 
 ## Nhóm câu về khái niệm và quy định chung
 
-Nhóm này kiểm tra hiểu biết nền tảng: thế nào là xe cơ giới, phân biệt đường một chiều với đường hai chiều, các khái niệm về làn đường, phần đường xe chạy và lòng đường ven. Trong bộ câu hỏi A1, nhóm này thường xuất hiện dưới dạng định nghĩa trắc nghiệm, và mẹo làm bài là nắm chắc các từ khóa phân loại thay vì học vẹt từng câu. Ví dụ phổ biến: phân biệt xe mô tô với xe gắn máy theo dung tích xi-lanh hoặc công suất động cơ điện, kiến thức cũng chính là ranh giới giữa hạng bằng A1 và hạng A.
+Nhóm này kiểm tra hiểu biết nền tảng: thế nào là xe cơ giới, phân biệt đường một chiều với đường hai chiều, các khái niệm về làn đường, phần đường xe chạy và lòng đường ven. Trong bộ câu hỏi A1, nhóm này thường xuất hiện dưới dạng định nghĩa trắc nghiệm, và mẹo làm bài là nắm chắc các từ khóa phân loại thay vì học vẹt từng câu. Ví dụ phổ biến: phân biệt xe mô tô với xe gắn máy theo dung tích xi-lanh hoặc công suất động cơ điện, kiến thức nền trước khi tìm hiểu phạm vi của từng hạng bằng như A1 và A.
 
 ## Nhóm câu về tốc độ và khoảng cách
 
