@@ -14,7 +14,9 @@ article_id: BLG-02355
 writer: W2
 ---
 
-Bạn dắt chiếc xe đạp điện hoặc xe máy điện về tới nơi nghỉ khi trời đã tối, pin gần cạn, sáng mai lại có lịch đi tiếp. Câu hỏi đầu tiên lúc nhận phòng không còn là "phòng có điều hòa không" mà là "cắm sạc ở đâu". Chuyện sạc xe điện qua đêm khi gửi xe nghe nhỏ, nhưng nhiều khách sạn, nhà nghỉ và tòa chung cư ở Hà Nội có nội quy riêng, có nơi từ chối hẳn. Bài này giúp bạn hỏi đúng người, hiểu vì sao họ ngại và sạc theo cách hạn chế rủi ro khi được đồng ý.
+Sạc xe điện qua đêm khi gửi xe ở khách sạn, nhà nghỉ hay chung cư chỉ nên làm khi nơi ở đồng ý rõ ràng, tại chỗ thoáng, khô, có ổ cắm tường tốt, không chắn lối thoát hiểm và có người trong tầm gọi. Nhiều tòa nhà không cho sạc trong hầm, nên hãy hỏi trước khi mang xe tới.
+
+Bạn dắt chiếc xe đạp điện hoặc xe máy điện về tới nơi nghỉ khi trời đã tối, pin gần cạn, sáng mai lại có lịch đi tiếp. Câu hỏi đầu tiên lúc nhận phòng không còn là "phòng có điều hòa không" mà là "cắm sạc ở đâu". Chuyện chỗ sạc nghe nhỏ, nhưng nhiều khách sạn, nhà nghỉ và tòa chung cư ở Hà Nội có nội quy riêng, có nơi từ chối hẳn.
 
 ## Vì sao nhiều nơi hạn chế sạc xe điện qua đêm khi gửi xe
 

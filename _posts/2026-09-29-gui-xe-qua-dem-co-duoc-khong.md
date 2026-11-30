@@ -12,7 +12,7 @@ parent_id: P-KY-NANG
 child_id: C-KY-NANG-GUI-XE
 article_id: BLG-00846
 ---
-Hiểu gửi xe qua đêm được hay không sẽ giúp bạn chủ động hơn khi kế hoạch đi chơi kéo dài về khuya hoặc khi bạn quyết định ở lại nhà bạn bè qua đêm. Không phải bãi giữ xe nào cũng nhận xe qua đêm, và cách hỏi đúng sẽ giúp bạn tránh cảnh đứng trước cửa bãi đóng kín lúc nửa đêm. Bài viết tóm lại những câu cần hỏi, cách chốt với người trông xe và việc kiểm tra khi nhận lại xe vào sáng hôm sau.
+Hiểu gửi xe qua đêm được hay không sẽ giúp bạn chủ động hơn khi kế hoạch đi chơi kéo dài về khuya hoặc khi bạn quyết định ở lại nhà bạn bè qua đêm. Không phải bãi giữ xe nào cũng nhận xe qua đêm, và cách hỏi đúng sẽ giúp bạn tránh cảnh đứng trước cửa bãi đóng kín lúc nửa đêm. Ba việc cần làm là hỏi đúng câu trước khi để xe, chốt rõ với người trông xe trước khi rời bãi và kiểm tra kỹ khi nhận lại xe vào sáng hôm sau.
 
 ## Gửi xe qua đêm có được không: tùy bãi và tùy khu vực
 

@@ -18,11 +18,11 @@ writer: W1
 
 ## Đường đi đến Phủ Tây Hồ: hướng vào từ đâu dễ nhất
 
-Phủ Tây Hồ nằm ở khu Quảng Bá, quận Tây Hồ, phía đông trục đường Âu Cơ chạy dọc bờ hồ. Cổng chính quay ra Âu Cơ nên hầu hết mọi hướng đi cuối cùng đều hội về trục này.
+Phủ Tây Hồ nằm ở khu Quảng Bá, quận Tây Hồ, phía mặt hồ của trục đường Âu Cơ chạy dọc bờ hồ. Cổng chính quay ra Âu Cơ nên hầu hết mọi hướng đi cuối cùng đều hội về trục này.
 
 Từ phía Long Biên hoặc Gia Lâm, có hai lối quen. Một là qua cầu Chương Dương, chạy theo hướng tây rồi rẽ lên trục Âu Cơ theo biển chỉ dẫn về khu Tây Hồ: lối này đường rộng, ít ngã tư rối, hợp với người mới chạy nội đô. Hai là qua cầu Nhật Tân nếu xuất phát từ khu Thượng Thanh, xuống cầu thẳng vào Âu Cơ chạy về phía nam, chỉ vài phút là tới đền. Người từ bờ bắc nên nhớ Âu Cơ đổi chiều từng đoạn, nên nhìn biển trước mỗi ngã tư: nhầm chiều là phải vòng khá xa mới quay lại được.
 
-Từ phía nội đô hồ Gươm, lối ngắn nhất thường là lên đường Xuân Thủy theo hướng Tây Hồ, chạy hết trục rồi nối vào Âu Cơ. Cuối tuần đoạn quanh hồ đông xe, nên ai không vội có thể chạy vòng ven hồ Tây từ phía nam lên: dài hơn chút nhưng dễ chịu hơn chen cua.
+Từ phía nội đô hồ Gươm, lối ngắn nhất thường là chạy theo hướng bắc lên khu Tây Hồ rồi nối vào trục Âu Cơ. Cuối tuần đoạn quanh hồ đông xe, nên ai không vội có thể chạy vòng ven hồ Tây từ phía nam lên: dài hơn chút nhưng dễ chịu hơn chen cua.
 
 Một lưu ý cho người đi lần đầu: quanh khu đền có đoạn vỉa hè hẹp và nhiều sạp bán lễ vật, nên giảm tốc từ khi thấy biển chỉ dẫn đền, tránh rẽ gấp theo thói quen mà không nhìn biển báo chiều đường.
 
@@ -50,6 +50,6 @@ Phủ Tây Hồ hợp để ghép trong nửa ngày. Lịch trình hay gặp là
 
 Chạy xe quanh khu Tây Hồ buổi chiều dễ chịu nhờ đường ven hồ rợp cây, nhưng đoạn Âu Cơ giờ tan tầm nhiều xe tải và xe khách. Nếu chỉ vừa lễ vừa ngắm hồ, cách tốt là giữ xe ở bãi đền cho đến lúc ra về, thay vì di chuyển từng đoạn ngắn — mỗi lần vào ra bãi mùa đông khách cũng mất vài phút.
 
-Người mới thuê xe máy chạy nội đô lần đầu nên đọc nhanh mục [kinh nghiệm](/kinh-nghiem/) trước buổi đi, và xem thêm các lựa chọn điểm đến quanh thành phố trong mục [điểm đến Hà Nội](/du-lich/diem-den/). Ai cần xe máy gần tuyến này có thể liên hệ số 0942467674 — Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Long Biên, đầu cầu Long Biên, lấy xe vài phút sau là chạy thẳng lên khu Tây Hồ.
+Người mới thuê xe máy chạy nội đô lần đầu nên đọc nhanh mục [kinh nghiệm](/kinh-nghiem/) trước buổi đi, và xem thêm các lựa chọn điểm đến quanh thành phố trong mục [điểm đến Hà Nội](/du-lich/diem-den/). Ai cần xe máy gần tuyến này có thể liên hệ số 0942467674 — Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00; nhận xe xong, qua cầu Chương Dương rồi rẽ lên trục Âu Cơ là tới khu Tây Hồ.
 
 Cập nhật chung về các lộ trình du lịch bằng xe máy được gom tại trang [du lịch](/du-lich/), trong đó khu vực ven hồ Tây luôn có nhiều buổi đi đáng thử quanh năm.

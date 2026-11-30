@@ -14,7 +14,9 @@ article_id: BLG-01869
 writer: W1
 ---
 
-Chở máy giặt trên xe máy là việc nhiều người gặp sau khi mua máy ở đại lý mà chưa muốn chờ giao hàng: máy gọn hơn tủ lạnh nhưng nặng và sợ xóc hơn đa số đồ đạc trong nhà. Bài viết tóm tắt điều cần biết trước khi chở, cách chèn góc, bọc và buộc máy, cùng cách chạy xe cho máy về tới nhà nguyên vẹn.
+Muốn chở máy giặt trên xe máy an toàn, hãy đặt máy đứng trên ba ga sau, bọc góc, chèn hai bên, buộc hai dây chằng chéo, có người ngồi sau giữ máy và chạy chậm, tránh phanh gấp. Cách này chỉ hợp với máy dưới sáu chục ký và quãng ngắn trong nội thành.
+
+Chở máy giặt bằng xe máy là việc nhiều người gặp sau khi mua máy ở đại lý mà chưa muốn chờ giao hàng: máy gọn hơn tủ lạnh nhưng nặng và sợ xóc hơn đa số đồ đạc trong nhà. Bài viết tóm tắt điều cần biết trước khi chở, cách chèn góc, bọc và buộc máy, cùng cách chạy xe cho máy về tới nhà nguyên vẹn.
 
 ## Vận chuyển máy giặt bằng xe máy cần biết trước
 
@@ -34,7 +36,7 @@ Người ngồi sau giữ máy bằng hai tay đè nhẹ hai mép trên của m�
 
 ## Cách chạy khi đã chở máy trên xe
 
-Tốc độ thấp và ga đều là hai chữ khóa: chạy chậm hơn thường ngày, giữ số thấp khi qua đoạn xóc, và tránh phanh gấp bằng mọi giá, vì quán tính của khối máy sẽ đẩy cả người giữ về phía trước. Khoảng cách với xe trước để rộng gấp đôi thường lệ, sang đường sớm để khỏi phải phanh bất ngờ.
+Xe máy chở máy giặt nặng phía sau hơn hẳn lúc thường, nên tốc độ thấp và ga đều là hai chữ khóa: chạy chậm hơn thường ngày, giữ số thấp khi qua đoạn xóc, và tránh phanh gấp bằng mọi giá, vì quán tính của khối máy sẽ đẩy cả người giữ về phía trước. Khoảng cách với xe trước để rộng gấp đôi thường lệ, sang đường sớm để khỏi phải phanh bất ngờ.
 
 Chọn tuyến ít ổ gà và ít đèn đỏ, đoạn qua gờ giảm tốc thì tiến thẳng cho hai bánh qua gờ cùng lúc, người giữ máy hơi nhún theo để máy đỡ hẫng. Nếu trời mưa, dừng trú rồi hẵng đi tiếp, vì đường ướt cộng khối máy nặng khiến xe dễ trượt hơn hẳn.
 

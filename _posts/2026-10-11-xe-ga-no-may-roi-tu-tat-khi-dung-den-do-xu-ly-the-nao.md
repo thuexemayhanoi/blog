@@ -14,7 +14,9 @@ article_id: BLG-02002
 writer: W1
 ---
 
-Xe ga tự tắt máy khi dừng đèn đỏ là một trong những trải nghiệm gây toát mồ hôi nhất khi đi xe máy trong phố Hà Nội: đèn vừa chuyển đỏ, bạn dừng đúng vạch, và "tụt" một cái, máy im lặng giữa hàng chục xe chực chờ phía sau. Với xe ga không có cần số, mọi thao tác sau đó chỉ gói gọn trong nút đề và tay ga, nhưng chính vì lúng túng mà nhiều người đề liền tục, ga vár hết cỡ, làm tình huống nhỏ thành sự cố giữa ngã tư. Bài viết này đi qua nguyên nhân xe ga tự tắt máy khi dừng, trình tự nổ lại an toàn, và các dấu hiệu cho biết xe thuê cần được cửa hàng kiểm tra.
+Xe ga tự tắt máy khi dừng đèn đỏ có hai khả năng. Đèn báo Idling Stop trên đồng hồ đang nhấp nháy là chức năng ngắt động cơ tạm thời, vặn ga là máy nổ lại. Nếu không, lỗi thường ở vòng cầm cua chỉnh thấp, bugi mòn hoặc bướm ga bám bẩn: dắt xe sát mép đường, đề lại không quá ba nhát và báo cửa hàng nếu lặp lại.
+
+Máy tắt ngay lúc dừng đèn đỏ là một trong những trải nghiệm gây toát mồ hôi nhất khi đi xe máy trong phố Hà Nội: đèn vừa chuyển đỏ, bạn dừng đúng vạch, và "tụt" một cái, máy im lặng giữa hàng chục xe chực chờ phía sau. Với xe ga không có cần số, mọi thao tác sau đó chỉ gói gọn trong nút đề và tay ga, nhưng chính vì lúng túng mà nhiều người đề liên tục, vặn ga hết cỡ, làm tình huống nhỏ thành sự cố giữa ngã tư. Bài viết này đi qua nguyên nhân xe ga tự tắt máy khi dừng, trình tự nổ lại an toàn, và các dấu hiệu cho biết xe thuê cần được cửa hàng kiểm tra.
 
 Các vấn đề về nổ máy ở điều kiện khác, như trời lạnh, đã có bài riêng; chuyên mục [xe ga](/xe-may/xe-ga/) là nơi tổng hợp đủ các tình huống của dòng xe này.
 
@@ -50,7 +52,7 @@ Nếu xe nổ lại êm và chạy tiếp bình thường, ghi nhớ tình huố
 
 Hầu hết các trường hợp xe ga tắt máy bất ngờ khi dừng đều có thể phòng bằng thói quen nhỏ:
 
-- Với chế độ cầm cua thấp: hiện tượng gần như lặp lại mỗi lần dừng lâu. Cách nhận biết: vòng máy lúc đứng chờ thường chênh chếch, kim đồng hồ (nếu có) tụt sát đáy rồi mới tắt. Đây là lỗi chỉnh, cần cửa hàng can thiệp, không phải lỗi bạn dùng xe.
+- Với chế độ cầm cua thấp: hiện tượng gần như lặp lại mỗi lần dừng lâu. Cách nhận biết: vòng máy lúc đứng chờ yếu dần, kim đồng hồ (nếu có) tụt sát đáy rồi mới tắt. Đây là lỗi chỉnh, cần cửa hàng can thiệp, không phải lỗi bạn dùng xe.
 
 - Với bugi mòn: đi kèm hiện tượng đề lâu mới nổ lúc sáng, máy rung nhẹ ở ga nhỏ. Nếu bạn thuê xe cho hành trình dài, nhờ cửa hàng kiểm bugi trong buổi nhận xe là hợp lý.
 
@@ -58,7 +60,7 @@ Hầu hết các trường hợp xe ga tắt máy bất ngờ khi dừng đều 
 
 - Với máy nóng sau kẹt xe dài: cho xe nghỉ, tắt máy khi dừng quá hai phút trong nắng nóng, hạn chế để xe nổ chờ trong lúc đứng lâu.
 
-Một tình huống dễ nhầm với "tắt máy do hỏng" là xe ga dùng công tắc nguồn điện tử tự ngắt khi máy nghiêng hoặc rung mạnh; hiếm nhưng có. Nếu tắt máy kèm đèn màn hình tắt theo, thử tắt nguồn rồi bật lại trước khi đề.
+Trường hợp thường bị tưởng nhầm là hỏng máy là chức năng ngắt động cơ tạm thời (Idling Stop) trên một số phiên bản xe ga Honda như Vision, Lead: công tắc đang bật, đóng hết ga và xe dừng lại thì máy tự tắt, đèn báo nhấp nháy; vặn ga là máy nổ lại. Một tình huống khác dễ nhầm với "tắt máy do hỏng" là xe ga dùng công tắc nguồn điện tử tự ngắt khi máy nghiêng hoặc rung mạnh; hiếm nhưng có. Nếu tắt máy kèm đèn màn hình tắt theo, thử tắt nguồn rồi bật lại trước khi đề.
 
 ## Khi nào cần báo cửa hàng
 

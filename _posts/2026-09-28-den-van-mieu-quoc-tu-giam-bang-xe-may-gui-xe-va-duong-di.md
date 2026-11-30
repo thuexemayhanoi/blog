@@ -12,13 +12,13 @@ parent_id: P-DU-LICH
 child_id: C-DIEM-DEN
 article_id: BLG-00660
 ---
-Đến Văn Miếu - Quốc Tử Giám bằng xe máy là lựa chọn của phần lớn khách tự đi, vì khu di tích nằm giữa trục phố trung tâm của Hà Nội. Khuôn viên không quá rộng nhưng nằm giữa trục phố đông, nên nếu đi bằng xe máy, hai câu hỏi thực tế nhất là đi đường nào cho thuận và gửi xe ở đâu cho yên tâm. Bài này đi theo đúng trình tự một chuyến thăm bằng xe hai bánh: từ khi rời cửa hàng thuê xe ở Long Biên tới khi dựng xe trước cổng khu di tích.
+Đến Văn Miếu - Quốc Tử Giám bằng xe máy, bạn chạy tới cổng chính trên phố Quốc Tử Giám rồi gửi xe ở bãi quanh cổng, mở theo giờ của khu di tích; từ Long Biên, đường thuận nhất là theo trục Nguyễn Văn Cừ sang sông rồi đi các trục lớn phía Hoàn Kiếm. Khuôn viên không quá rộng nhưng nằm giữa trục phố đông, nên nếu đi bằng xe máy, hai câu hỏi thực tế nhất là đi đường nào cho thuận và gửi xe ở đâu cho yên tâm. Bài này đi theo đúng trình tự một chuyến thăm bằng xe hai bánh: từ khi rời cửa hàng thuê xe ở Long Biên tới khi dựng xe trước cổng khu di tích.
 
 ## Văn Miếu - Quốc Tử Giám ở đâu
 
 Khu di tích nằm trên phố Quốc Tử Giám, phường Văn Miếu, tiếp giáp các trục Nguyễn Thái Học, Văn Miếu và Tôn Đức Thắng, thuộc vùng trung tâm nên gần như mọi lộ trình của Hà Nội đều có thể bám vào một trong các trục lớn để tới nơi. Cổng chính đón khách đặt trên phố Quốc Tử Giám, phía trước có không gian gửi xe và vỉa hè rộng so với mặt bằng chung của khu phố. Việc cần làm trước khi khởi hành chỉ là xác định giờ mở cửa hiện hành của khu di tích, vì giờ nhận khách có thể thay đổi theo thời điểm trong năm.
 
-Từ khu Bồ Đề, Long Biên, khoảng cách tới Văn Miếu không xa nhưng cắt qua nhiều nút giao đông. Cách đi thuận nhất là bám trục Nguyễn Văn Cừ sang sông, theo các trục đường lớn phía Hoàn Kiếm, Đống Đa như Bà Triệu rồi rẽ vào khu vực Nguyễn Khuyến, Quốc Tử Giám. Trong giờ cao điểm buổi sáng và chiều tối, nên tính thêm thời gian dừng đèn ở các ngã tư lớn như Hàng Xanh hay ngã tư Bà Triệu - Trần Hưng Đạo.
+Đường đi đến Văn Miếu - Quốc Tử Giám từ khu Bồ Đề, Long Biên không xa nhưng cắt qua nhiều nút giao đông. Cách đi thuận nhất là bám trục Nguyễn Văn Cừ sang sông, theo các trục đường lớn phía Hoàn Kiếm, Đống Đa như Bà Triệu rồi rẽ vào khu vực Nguyễn Khuyến, Quốc Tử Giám. Trong giờ cao điểm buổi sáng và chiều tối, nên tính thêm thời gian dừng đèn ở các ngã tư lớn như Bà Triệu - Trần Hưng Đạo.
 
 ## Vài nét về Văn Miếu - Quốc Tử Giám
 
@@ -32,7 +32,7 @@ Một lưu ý thực tế: cuối tuần và các dịp lễ, lượng khách đ
 
 ## Tham quan gì trong khuôn viên
 
-Bên trong, dòng khách đi theo trục từ cổng chính qua Hồ Văn tới Khuê Văn Các, rồi đến khu nhà bia Tiến sĩ và khu Thái Học phía sau. Từng khu mang một tầng nghĩa riêng: Hồ Văn là khoảng lặng xanh giữa phố, Khuê Văn Các là biểu tượng quen thuộc in trên tờ giấy bạc hai chục nghìn, dãy bia đá khắc tên các tiến sĩ là minh chứng cho nền khoa bảng gần bảy thế kỷ của Quốc Tử Giám. Cuối khuôn viên là không gian trưng bày về lịch sử giáo dục, nơi dừng hợp lý trước khi vòng ra.
+Bên trong, dòng khách đi theo trục từ cổng chính qua Hồ Văn tới Khuê Văn Các, rồi đến khu nhà bia Tiến sĩ và khu Thái Học phía sau. Từng khu mang một tầng nghĩa riêng: Hồ Văn là khoảng lặng xanh giữa phố, Khuê Văn Các là biểu tượng quen thuộc nhất của khu di tích, dãy bia đá khắc tên các tiến sĩ là minh chứng cho nền khoa bảng gần bảy thế kỷ của Quốc Tử Giám. Cuối khuôn viên là không gian trưng bày về lịch sử giáo dục, nơi dừng hợp lý trước khi vòng ra.
 
 Chu kỳ tham quan trọn vẹn thường cần khoảng một giờ rưỡi tới hai giờ, đi chậm và đọc bia. Vì mặt đường trong khuôn viên là gạch và sỏi, giày đế bằng thoải mái hơn giày cao gót. Các điểm tham quan lân cận có thể ghép trong cùng buổi như khu Ba Đình, hướng dẫn chi tiết tại trang [du lịch Hà Nội](/du-lich/), hoặc thả bộ khu phố cổ theo kinh nghiệm chia sẻ tại trang [kinh nghiệm đi xe máy](/kinh-nghiem/).
 

@@ -14,7 +14,9 @@ article_id: BLG-02240
 writer: W1
 ---
 
-Câu hỏi quen thuộc của người thuê lần đầu là xe 50cc bình xăng nhỏ đổ xăng khi nào cho kịp, vì khoảng cách từ lúc kim bắt đầu tụt đến lúc máy ho rồi tắt ngắn hơn họ tưởng. Nhiều người chưa quen đọc đồng hồ, chưa biết nắp bình nằm ở đâu, và đến khi đèn báo sáng thì đã ở giữa đoạn đường vắng. Bài này đi từ cách đọc kim hoặc đèn báo, mốc đổ xăng, các bước ở cây xăng, tới việc xử lý khi xăng cạn giữa đường.
+Xe 50cc bình xăng nhỏ đổ xăng hợp lý nhất khi kim còn khoảng một phần tư bình; chậm nhất là lúc kim vào vùng đỏ hoặc đèn báo xăng cạn sáng thì phải tìm cây xăng gần nhất ngay.
+
+Đổ khi nào cho kịp là câu hỏi quen thuộc của người thuê lần đầu, vì khoảng cách từ lúc kim bắt đầu tụt đến lúc máy ho rồi tắt ngắn hơn họ tưởng. Nhiều người chưa quen đọc đồng hồ, chưa biết nắp bình nằm ở đâu, và đến khi đèn báo sáng thì đã ở giữa đoạn đường vắng.
 
 ## Đọc đồng hồ xăng xe ga 50cc: kim, vạch hay đèn báo
 

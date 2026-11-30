@@ -14,11 +14,13 @@ article_id: BLG-02245
 writer: W1
 ---
 
-Chế độ lái Eco Sport xe máy điện là cái nút nhỏ mà nhiều người nhận xe xong vẫn chưa biết bấm thế nào. Bạn bật khóa, thấy gạt chọn ghi Eco, Normal, Sport hoặc ký hiệu tương tự, nhân viên chỉ kịp nói vài câu, còn bạn đứng bên vỉa hè tự hỏi nên chọn cái nào cho đỡ tụt pin. Bài này giải thích mỗi chế độ ảnh hưởng thế nào đến lực kéo, độ vọt ga và mức hao pin, rồi gợi ý cách chọn cho từng đoạn đường quen ở Hà Nội.
+Chế độ lái Eco Sport xe máy điện là các mức phản hồi tay ga do bộ điều khiển đặt sẵn. Eco là chế độ tiết kiệm, xe êm ga và đi được xa hơn; Normal là chế độ thường, cân bằng giữa lực kéo và pin; Sport là chế độ thể thao, xe vọt và leo dốc khỏe nhưng tốn pin hơn rõ rệt.
+
+Nút chọn chế độ nhỏ, nên nhiều người nhận xe xong vẫn chưa biết bấm thế nào. Bạn bật khóa, thấy gạt chọn ghi Eco, Normal, Sport hoặc ký hiệu tương tự, nhân viên chỉ kịp nói vài câu, còn bạn đứng bên vỉa hè tự hỏi nên chọn cái nào cho đỡ tụt pin.
 
 ## Nút chọn chế độ lái thực chất làm gì
 
-Hiểu đơn giản, chế độ lái là cách bộ điều khiển diễn giải cú vặn ga của bạn. Cùng một góc ga, chế độ này cho xe nhích nhẹ nhàng, chế độ kia cho xe lao lên nhanh hơn. Pin và động cơ vẫn là một, thứ thay đổi là lượng điện được phép chảy ra trong từng khoảnh khắc.
+Hiểu đơn giản, chế độ lái là cách bộ điều khiển diễn giải cú vặn ga của bạn. Cùng một góc ga, chế độ này cho xe nhích nhẹ nhàng, chế độ kia cho xe lao lên nhanh hơn. Pin và động cơ vẫn là một, thứ thay đổi là lượng điện được phép chảy ra trong từng khoảnh khắc. Chế độ Eco và Sport trên xe điện khác nhau chính ở điểm này: Eco giữ dòng điện thấp để pin trụ lâu, Sport cho dòng điện lớn hơn để xe vọt nhanh.
 
 Không phải xe nào cũng có đủ ba chế độ. Có xe chỉ có hai, có xe đặt tên khác như Tiết kiệm, Thường, Thể thao, có xe không có nút chọn nào. Tên gọi, mức chênh lệch và cách bấm đều tùy xe, tùy hãng. Vì vậy hãy xem phần dưới đây là nguyên tắc chung, rồi đối chiếu với chiếc xe thực tế trong tay bạn.
 
@@ -37,7 +39,7 @@ Nhược điểm cũng rõ: khi cần vượt xe hoặc lên dốc có chở th�
 
 ## Chế độ Normal: cân bằng cho phần lớn chuyến đi
 
-Normal, hay chế độ thường, là mức cân bằng giữa lực kéo và pin, hướng tới số đông người dùng. Nếu chưa biết chọn gì, đây là điểm xuất phát hợp lý: xe phản hồi vừa phải, đủ hòa vào dòng xe nội đô, đủ vượt một chiếc đang chạy chậm, mà chưa ngốn pin quá tay.
+Chế độ Normal là chế độ lái thường, mức cân bằng giữa lực kéo và pin, hướng tới số đông người dùng. Nếu chưa biết chọn gì, đây là điểm xuất phát hợp lý: xe phản hồi vừa phải, đủ hòa vào dòng xe nội đô, đủ vượt một chiếc đang chạy chậm, mà chưa ngốn pin quá tay.
 
 Một cách dùng khá hay là để Normal làm mặc định, chỉ chuyển sang Eco khi pin xuống thấp hoặc đường êm, và sang Sport khi thật sự cần lực. Cách này giống người đi xe số biết sang số đúng lúc, thay vì ôm một số suốt đường.
 

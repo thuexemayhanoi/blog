@@ -14,7 +14,9 @@ article_id: BLG-02186
 writer: W1
 ---
 
-Sáng sớm bạn cắm chìa, xoay sang vị trí bật điện và nghe ngay một tiếng rè rè nhỏ vang lên từ phía dưới yên rồi tắt. Nhiều người thuê xe lần đầu giật mình, nghĩ xe vừa hỏng thứ gì đó. Thực ra tiếng bơm xăng xe máy kêu ngắn ngủi ở thời điểm này thường chỉ là hệ thống đang làm đúng việc của nó. Rắc rối chỉ bắt đầu khi tiếng quá to, kéo dài không dứt hoặc im bặt. Bài viết này giúp bạn phân biệt hai trường hợp và biết nên làm gì tiếp theo.
+Tiếng bơm xăng xe máy kêu rè rè vài giây ngay khi bật chìa trên xe phun xăng điện tử thường là bình thường: bơm đang nạp áp lực xăng cho kim phun rồi tự tắt. Chỉ nên lo khi tiếng to hơn hẳn mọi ngày, kéo dài không dứt hoặc im bặt.
+
+Sáng sớm bạn cắm chìa, xoay sang vị trí bật điện và nghe ngay một tiếng rè rè nhỏ vang lên từ phía dưới yên rồi tắt. Nhiều người thuê xe lần đầu giật mình, nghĩ xe vừa hỏng thứ gì đó, trong khi bơm chỉ đang làm đúng việc của nó.
 
 ## Tiếng rè vài giây khi bật chìa là bơm đang chuẩn bị xăng cho máy
 

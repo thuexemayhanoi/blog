@@ -35,7 +35,7 @@ Nhóm được lưu thông trên cao tốc theo quy định là các xe cơ gi�
 
 ## Đi xa bằng xe máy thì đi tuyến nào
 
-Khi cần đi xa bằng xe máy, cách làm đúng là chọn quốc lộ, tỉnh lộ và đường địa phương cho phép xe hai bánh, tránh các đoạn đường gom chỉ dành cho cao tốc. Trước khi lên đường, hãy:
+Không có đường cao tốc nào cho xe máy chạy, nên khi cần đi xa bằng xe máy, cách làm đúng là chọn quốc lộ, tỉnh lộ và đường địa phương cho phép xe hai bánh, tránh các đoạn đường gom chỉ dành cho cao tốc. Trước khi lên đường, hãy:
 
 - Kiểm tra bản đồ chọn tuyến quốc lộ song song với cao tốc thay vì để ứng dụng dẫn vào đường gom.
 - Chia nhỏ hành trình, nghỉ định kỳ, vì đi xe máy đường dài mệt nhanh hơn lái ô tô.

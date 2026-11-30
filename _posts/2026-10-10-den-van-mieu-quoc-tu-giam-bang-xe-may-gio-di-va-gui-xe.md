@@ -14,7 +14,9 @@ article_id: BLG-01807
 writer: W1
 ---
 
-Đến Văn Miếu Quốc Tử Giám bằng xe máy là lựa chọn hợp lý cho một buổi cuối tuần của gia đình: di tích nằm ngay phía nam Hồ Gươm, đường vào ngắn, quanh khu lại nhiều chỗ để xe. Chuyến đi chỉ suôn sẻ khi bạn biết trước giờ nào vắng, cung nào dễ đi và chỗ gửi xe ở đâu, vì đây là một trong những điểm tham quan đông nhất thủ đô vào ngày nghỉ. Bài này xếp theo đúng trình tự một buổi đi thật, mở ra từ danh sách các [điểm đến quanh Hà Nội](/du-lich/diem-den/) và khung tổng quan ở trang [du lịch](/du-lich/).
+Đến Văn Miếu Quốc Tử Giám bằng xe máy, bạn nên đi sớm khi khu di tích vừa mở cửa, để ý biển báo khi vào các phố quanh khu, gửi xe ở các bãi quanh cổng chính rồi đi bộ vào tham quan.
+
+Đi xe máy là lựa chọn hợp lý cho một buổi cuối tuần của gia đình: di tích nằm gần Hồ Gươm, đường vào ngắn, quanh khu lại nhiều chỗ để xe. Chuyến đi chỉ suôn sẻ khi bạn biết trước giờ nào vắng, cung nào dễ đi và chỗ gửi xe ở đâu, vì đây là một trong những điểm tham quan đông nhất thủ đô vào ngày nghỉ. Bài này xếp theo đúng trình tự một buổi đi thật, mở ra từ danh sách các [điểm đến quanh Hà Nội](/du-lich/diem-den/) và khung tổng quan ở trang [du lịch](/du-lich/).
 
 ## Chọn giờ đi cho buổi tham quan
 
@@ -36,13 +38,13 @@ Quãng từ Hồ Gươm đến cổng di tích chỉ chừng hơn một cây s�
 
 ## Gửi xe văn miếu: khu vực quanh di tích
 
-Quanh cổng chính có nhiều bãi giữ xe tư nhân song hành với khu gửi của khu di tích, mở theo khung tham quan. Cuối tuần, bãi sát cổng kín trước, bạn dự phòng phương án dắt thêm vài chục mét vào các ngõ bên trong khu Quốc Tử Giám.
+Gửi xe ở Văn Miếu Quốc Tử Giám không khó: quanh cổng chính có nhiều bãi giữ xe tư nhân song hành với khu gửi của khu di tích, mở theo khung tham quan. Cuối tuần, bãi sát cổng kín trước, bạn dự phòng phương án dắt thêm vài chục mét vào các ngõ bên trong khu Quốc Tử Giám.
 
 Lệ phí gửi xe theo lượt và thay đổi theo thời điểm, bạn chuẩn bị sẵn tiền lẻ để phần giao dịch nhanh, vì khung sáng khối lượng xe vào ra liên tục. Trước khi rời xe, bạn khóa cổ cẩn thận và kéo thử cả khóa tiếp điện, vì khu đông người qua lại.
 
 Thói quen chụp lại vị trí xe với một cột mốc gần đó đáng giữ hơn bao giờ hết ở khu này: các con phố quanh Văn Miếu dài và giống nhau, một tấm ảnh biển hiệu quán hay số nhà giúp bạn tìm lại xe nhanh. Đồ cá nhân như mũ bảo hiểm và áo mưa nên cầm theo hoặc buộc gọn, không để hở trên xe ở bãi đông.
 
-Với khách đi theo nhóm gia đình có trẻ nhỏ, bạn chọn chỗ gửi có mái che nếu trời báo mưa, và dừng hẳn hẳn xe rồi mới tháo đồ, tránh đứng giữa lối xe ra vào.
+Với khách đi theo nhóm gia đình có trẻ nhỏ, bạn chọn chỗ gửi có mái che nếu trời báo mưa, và dừng hẳn xe rồi mới tháo đồ, tránh đứng giữa lối xe ra vào.
 
 ## Vài lưu ý khi tham quan cùng gia đình
 
@@ -50,9 +52,9 @@ Bên trong khu di tích chỉ đi bộ, xe máy gửi ngoài bãi. Sân gạch v
 
 Khu Khuê Văn các, giếng Thiên Quang và dãy bia Tiến sĩ là các điểm dừng chính, phần lớn du khách đi một vòng theo chiều kim đồng hồ quanh sân trong. Mùa hè khu có nhiều bóng cây nhưng vẫn nên mang nước theo, vì hàng nước chỉ ở đầu khu.
 
-Trang phục gọn gàng và kín dành là cách ứng xử phù hợp với nơi lưu giữ bia đá cổ. Bạn cũng giữ âm lượng nhỏ khi kể chuyện cho trẻ, vì quanh khu thường có các nhóm học sinh đến thực hành.
+Trang phục gọn gàng và kín đáo là cách ứng xử phù hợp với nơi lưu giữ bia đá cổ. Bạn cũng giữ âm lượng nhỏ khi kể chuyện cho trẻ, vì quanh khu thường có các nhóm học sinh đến thực hành.
 
-Xuống xe máy cả buổi khiến mệt chân, bạn dành khoảng năm phút nghỉ ở sân trước khi ra bãi lấy xe, và nếu còn sức, ghép thêm chiều với các [bảo tàng khác quanh thành phố](/du-lich/bao-tang/) để dòng lịch trình của ngày thêm đầy.
+Đi bộ cả buổi trong khu di tích khiến mệt chân, bạn dành khoảng năm phút nghỉ ở sân trước khi ra bãi lấy xe, và nếu còn sức, ghép thêm chiều với các [bảo tàng khác quanh thành phố](/du-lich/bao-tang/) để dòng lịch trình của ngày thêm đầy.
 
 ## Chốt lại
 

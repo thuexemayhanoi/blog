@@ -14,7 +14,9 @@ article_id: BLG-01243
 writer: W2
 ---
 
-Một nửa buổi ở phía tây Hà Nội có thể gói gọn trong Công viên Nghĩa Đô: hồ nhỏ giữa vườn, đường chạy bộ ven sông Tô Lịch, ghế đá dưới bóng cây và các quán nhỏ quanh khu đô thị. Dạo Công viên Nghĩa Đô nửa ngày bằng xe máy vì thế là kế hoạch gọn cho cá nhân, cặp đôi hoặc nhóm gia đình sống quanh các quận phía tây. Bài này gợi khung giờ, thứ tự dạo và phần chuẩn bị cho người chạy xe máy từ xa đến.
+Dạo Công viên Nghĩa Đô nửa ngày bằng xe máy gọn nhất vào sáng sớm hoặc chiều muộn: dành hai đến ba tiếng cho một vòng quanh hồ nhỏ, đoạn ven sông và chỗ nghỉ, rồi gửi xe ở bãi có người trông trước cổng.
+
+Một nửa buổi ở phía tây Hà Nội có thể gói gọn trong Công viên Nghĩa Đô: hồ nhỏ giữa vườn, đường chạy bộ ven sông Tô Lịch, ghế đá dưới bóng cây và các quán nhỏ quanh khu đô thị. Chuyến dạo nửa ngày bằng xe máy vì thế là kế hoạch gọn cho cá nhân, cặp đôi hoặc nhóm gia đình sống quanh các quận phía tây. Bài này gợi khung giờ, thứ tự dạo và phần chuẩn bị cho người chạy xe máy từ xa đến.
 
 ## Dạo Công viên Nghĩa Đô nửa ngày: khung giờ nên chọn
 
@@ -36,7 +38,7 @@ Nếu muốn kéo dài buổi đi, các khu phố quanh Cầu Giấy còn nhiề
 
 ## Chạy xe máy từ trung tâm và gửi xe
 
-Từ khu Hồ Hoàn Kiếm, theo các trục lên phía tây như Kim Mã nối Đường Láng hoặc Xuân Thủy rồi rẽ vào khu Nghĩa Đô, chừng hai mươi phút khi đường thông. Gửi xe ở bãi trước cổng hoặc ven đường nội bộ lân cận, lấy phi và khóa kỹ. Cuối tuần đến sớm để còn chỗ gần cổng, hoặc chấp nhận đi bộ thêm vài phút.
+Từ khu Hồ Hoàn Kiếm, theo các trục lên phía tây như Kim Mã nối Đường Láng hoặc Xuân Thủy rồi rẽ vào khu Nghĩa Đô, chừng hai mươi phút khi đường thông. Gửi xe ở bãi trước cổng hoặc ven đường nội bộ lân cận, lấy vé xe và khóa kỹ. Cuối tuần đến sớm để còn chỗ gần cổng, hoặc chấp nhận đi bộ thêm vài phút.
 
 Với khách thuê xe máy, chụp biển giá bãi, không để giấy tờ trên xe, và thử đề máy trước khi rời khu gửi xe. Các trục phía tây giờ tan tầm đông, nên về sớm hoặc cộng thời gian dự phòng. Khi về, chọn đường lớn thay vì cắt các ngõ nội bộ giữa giờ đông, vừa nhanh vừa đỡ mệt.
 
@@ -50,4 +52,4 @@ Cuối cùng, lưu ý giờ về: nếu tính trả xe thuê theo giờ, cộng 
 
 Bạn có thể xem thêm các điểm đến quanh thành phố trong trang [điểm đến](/du-lich/diem-den/), tổng quan du lịch trong trang [du lịch](/du-lich/), và các kinh nghiệm đi thực tế trong mục [kinh nghiệm](/kinh-nghiem/).
 
-Tóm lại, dạo Công viên Nghĩa Đô nửa ngày hợp nhất vào sáng sớm hoặc chiều muộn: hồ nhỏ dễ chịu, đường ven sông thoáng, và quanh khu đủ chỗ ăn nhẹ. Đi bằng xe máy từ trung tâm qua các trục phía tây chỉ mất một quãng ngắn, gửi xe nơi có người trông và giữ phi. Tra giờ mở cửa mới nhất, và tính giờ về trước giờ tan tầm của khu Cầu Giấy.
+Tóm lại, dạo Công viên Nghĩa Đô nửa ngày hợp nhất vào sáng sớm hoặc chiều muộn: hồ nhỏ dễ chịu, đường ven sông thoáng, và quanh khu đủ chỗ ăn nhẹ. Đi bằng xe máy từ trung tâm qua các trục phía tây chỉ mất một quãng ngắn, gửi xe nơi có người trông và giữ vé xe. Tra giờ mở cửa mới nhất, và tính giờ về trước giờ tan tầm của khu Cầu Giấy.
