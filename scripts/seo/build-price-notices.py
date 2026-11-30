@@ -37,8 +37,10 @@ SCHEMA = "price-notices/1"
 # bộ quét gắn nhầm vì chữ "gói tuần"/"tuần sau" đứng cạnh.
 # BLG-06152 (đăng 2026-10-29, giá đúng bảng 27/10/2026, đã đọc tay từng câu): "Phần chênh cả tháng là 900.000 đồng" = 1.800.000 (Vision)
 # − 900.000 (Wave) theo giá tháng hiện hành, là phép tính đúng, không phải giá tháng Vision cũ.
+# BLG-04492 (sau lô revise-20261130-seo-o3a, đã đọc tay): "400.000 đến 600.000 đồng" là mức PHẠT không đội mũ bảo hiểm theo điểm h, i khoản 2
+# Điều 7 Nghị định 168/2024/NĐ-CP (business-facts verified_legal_amounts), không phải giá thuê xe; cùng loại với BLG-00874.
 EXCLUDE = {"BLG-04794", "BLG-00634", "BLG-02389", "BLG-02158", "BLG-02383", "BLG-02384", "BLG-03582", "BLG-00639", "BLG-00872", "BLG-00874",
-           "BLG-03574", "BLG-06152"}
+           "BLG-03574", "BLG-06152", "BLG-04492"}
 
 
 def post_url(row: dict, text: str) -> str:
