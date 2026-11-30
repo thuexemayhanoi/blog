@@ -45,6 +45,7 @@ ENGINE_PREFIXES = (
     '.github/workflows/',
     'docs/',
     'data/factory/',
+    'assets/',          # CSS/JS/ảnh dùng chung toàn site (ISS-16)
 )
 ENGINE_FILES = (
     '_config.yml',

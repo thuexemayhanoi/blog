@@ -10,6 +10,8 @@
 # Ship mặc định DRY-RUN: không có cờ wake thật -> workflow này
 # KHÔNG BAO GIỜ kích hoạt production; bật wake thật là quyết
 # định của người vận hành (thêm cờ wake vào lệnh dưới đây).
+# ISS-16: thêm bước chỉ-đọc check-pages-sync.py so commit Pages đã deploy
+# với đầu main (permissions pages/deployments: read).
 name: production watchdog
 on:
   schedule:
@@ -17,6 +19,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  pages: read        # check-pages-sync.py: đọc commit Pages đã deploy (ISS-16), chỉ đọc
+  deployments: read  # dự phòng khi pages/builds/latest không trả commit
 concurrency:
   group: production-watchdog
   cancel-in-progress: false
@@ -28,3 +32,10 @@ jobs:
       - name: Run production watchdog (dry-run)
         run: |
           python3 scripts/factory/production-watchdog.py --dry-run
+      # ISS-16: production (Pages) phải chạy đúng đầu main sau thời gian ân hạn; tụt quá 60 phút => run đỏ (cảnh báo).
+      # Chỉ đọc API GitHub bằng token sẵn có của run; không build, không ghi, không gọi host ngoài GitHub.
+      - name: Production Pages sync (read-only)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/factory/check-pages-sync.py --grace-minutes 60

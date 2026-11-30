@@ -25,9 +25,9 @@ name: Quality gate
 on:
   push:
     branches: [main]
-    paths: ['data/content-matrix.csv', 'data/qa/**', 'reports/qa-audit/**', '_drafts/**', '_posts/**', 'scripts/**', '_layouts/**', '_includes/**', '_data/**', '_config.yml', 'redirects/**', '.github/workflows/**']
+    paths: ['data/content-matrix.csv', 'data/qa/**', 'reports/qa-audit/**', '_drafts/**', '_posts/**', 'scripts/**', '_layouts/**', '_includes/**', '_data/**', '_config.yml', 'redirects/**', 'assets/**', '.github/workflows/**']
   pull_request:
-    paths: ['data/content-matrix.csv', 'data/qa/**', 'reports/qa-audit/**', '_drafts/**', '_posts/**', 'scripts/**', '_layouts/**', '_includes/**', '_data/**', '_config.yml', 'redirects/**', '.github/workflows/**']
+    paths: ['data/content-matrix.csv', 'data/qa/**', 'reports/qa-audit/**', '_drafts/**', '_posts/**', 'scripts/**', '_layouts/**', '_includes/**', '_data/**', '_config.yml', 'redirects/**', 'assets/**', '.github/workflows/**']
   workflow_dispatch:
 
 permissions:

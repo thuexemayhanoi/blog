@@ -38,7 +38,7 @@ TESTS = os.path.join(ROOT, 'scripts', 'factory', 'tests')
 
 CI = [
     # hợp đồng workflow / gate (rất nhanh)
-    'test_gate_scope', 'test_workflow_syntax', 'test_agent_integration',
+    'test_gate_scope', 'test_pages_sync', 'test_workflow_syntax', 'test_agent_integration',
     'test_operator', 'test_publish_gate', 'test_production_watchdog',
     'test_reports_resume', 'test_repair_agent', 'test_supervisor_agent',
     'test_topic_universe', 'test_legacy_qa_audit', 'test_reattest_legacy_qa',
