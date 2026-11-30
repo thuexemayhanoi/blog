@@ -31,11 +31,11 @@ Các ngã ba lên xuống đê thường có bậc cửa cao và cua gấp, nơi
 
 Đường đê đẹp nhất vào sáng sớm và chiều muộn, khi nắng chưa quá gắt và gió sông dễ chịu. Buổi trưa, bê tông đê hấp nhiệt mạnh, và với người đi xe dài, đây là lúc dễ mệt và mất tập trung nhất. Nếu dự định đi xa, chọn khung sáng sớm để tận dụng khí trời mát, mang đủ nước, và nghỉ ở những điểm có bóng cây.
 
-Mùa mưa biến nhiều đoạn chân đê thành lầy trơn. Sau cơn mưa, lớp đất sét trơn như xà phòng, và bánh xe mất ma sát đột ngột khi chạm vào. Nếu bắt buộc phải đi lúc mặt đường còn ướt, giữ tốc độ thấp, tránh phanh gấp, và không đi sát mép ngoài. Cũng nên tránh đi đê ban đêm trừ khi thật sự quen cung đường, vì đèn chiếu của xe máy chỉ rọi được chục mét, không đủ để phản ứng với ổ gà hay người đi bộ.
+Mùa mưa biến nhiều đoạn chân đê thành lầy trơn. Sau cơn mưa, lớp đất sét trơn như xà phòng, và bánh xe mất ma sát đột ngột khi chạm vào. Nếu bắt buộc phải [đi lúc mặt đường còn ướt](/ky-nang/thoi-tiet-va-duong-sa/), giữ tốc độ thấp, tránh phanh gấp, và không đi sát mép ngoài. Cũng nên tránh đi đê ban đêm trừ khi thật sự quen cung đường, vì đèn chiếu của xe máy chỉ rọi được chục mét, không đủ để phản ứng với ổ gà hay người đi bộ.
 
 ## Lên kế hoạch cho chuyến đi
 
-Trước khi xuất phát, quyết định cung đường và chiều dài hợp lý. Với xe thuê, đừng ấn định quãng đường quá tham lam trong một ngày; hai trăm kilômét đường đê và đường liên huyện mệt gấp ba lần cùng số kilômét nội thành vì mặt đường và gió. Nên chia chuyến thành các chặng có điểm nghỉ, mang theo nước và đồ ăn nhẹ, và báo cho người thân lộ trình dự kiến. Đồ bảo hộ tối thiểu vẫn là mũ bảo hiểm đạt chuẩn và giày kín mũi; mũ bảo hiểm nên được xác nhận với cửa hàng cho thuê khi nhận xe.
+Trước khi xuất phát, quyết định cung đường và chiều dài hợp lý. Với xe thuê, đừng ấn định quãng đường quá tham lam trong một ngày; hai trăm kilômét đường đê và đường liên huyện mệt gấp ba lần cùng số kilômét nội thành vì mặt đường và gió. Nên chia chuyến thành các chặng có điểm nghỉ, mang theo nước và đồ ăn nhẹ, và báo cho người thân lộ trình dự kiến. Đồ bảo hộ tối thiểu vẫn là [mũ bảo hiểm đạt chuẩn](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/) và giày kín mũi; mũ bảo hiểm nên được xác nhận với cửa hàng cho thuê khi nhận xe.
 
 Kiểm tra xe trước chuyến đi: áp suất lốp, mức xăng, đèn và đèn tín hiệu, và độ ăn phanh. Xe thuê tốt thường được bảo dưỡng định kỳ, nhưng kiểm tra nhanh năm phút trước mỗi chuyến xa là thói quen không thừa với bất kỳ chiếc xe nào. Với các cung đê dài, việc đổ xăng dự phòng ở các trạm lớn dọc đường giúp bạn không rơi vào thế bị động ở vùng ít trạm.
 

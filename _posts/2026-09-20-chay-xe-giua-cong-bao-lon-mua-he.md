@@ -29,11 +29,11 @@ Một lưu ý về thời gian trú: cơn dông giảm không có nghĩa là h�
 
 Xe máy trong bão cần được chăm chút hơn ngày thường. Chọn chỗ dựng xe tránh gió lùa trực tiếp giữa hai lối thoáng, vì gió mạnh có thể lật cả xe đã chống giữa. Hạ thấp và hướng xe nghiêng theo chiều gió nếu buộc phải dựng ngoài hiên thoáng. Không đỗ sát gốc cây hay dưới mái tôn mỏng. Nếu bắt buộc phải tiếp tục đi trong mưa vừa sau bão, các điểm cần nhớ: phanh đĩa ướt ăn yếu vài mét đầu, đi nhẹ nhàng làm nóng lại phanh bằng vài cú bóp nhấp nháy, tránh đoạn ngập không thấy mặt đường, và theo vết bánh xe của xe phía trước.
 
-Với xe máy điện, giữa bão tuyệt đối không sạc và không để lộ ổ sạc, sau bão kiểm tra khô ráo trước khi cắm. Với xe để ngoài bão cả cơn, khi lấy lại xe: lau khô chỗ ngồi, kiểm tra đèn, và đề thử trước khi tin là mọi thứ bình thường.
+Với xe máy điện, giữa bão tuyệt đối không sạc và [không để lộ ổ sạc](/xe-may/2026/10/15/xe-may-dien-thue-do-ngoai-troi-mua-ca-dem-che-cong-sac-man-hinh-va-kiem-tra-gi-t/), sau bão kiểm tra khô ráo trước khi cắm. Với xe để ngoài bão cả cơn, khi lấy lại xe: lau khô chỗ ngồi, kiểm tra đèn, và đề thử trước khi tin là mọi thứ bình thường.
 
 ## Khi nào bắt buộc hoãn hẳn
 
-Có những lúc đúng là không nên đi tiếp, dù trời đã tạnh: sau bão mà dự báo còn đợt giông tiếp theo trong buổi, quãng đường còn lại trùm lên các vùng ngập sâu, trời đã tối hẳn cộng đường bão chưa ráo, hoặc bản thân đã ướt lướt thướt và lạnh run giữa mùa hè cũng xảy ra với mưa bão to. Các phương án hoãn: gửi xe qua đêm ở bãi trông tin cậy, tận dụng nơi trú là chỗ quen để chờ người nhà, hoặc chấp nhận motel quán trọ gần nếu quãng về quá dài. Quyết định hoãn một buổi tối giá rẻ hơn nhiều quyết định băng qua vùng ngập đêm.
+Có những lúc đúng là không nên đi tiếp, dù trời đã tạnh: sau bão mà dự báo còn đợt giông tiếp theo trong buổi, quãng đường còn lại trùm lên các vùng ngập sâu, trời đã tối hẳn cộng đường bão chưa ráo, hoặc bản thân đã ướt lướt thướt và lạnh run giữa mùa hè cũng xảy ra với mưa bão to. Các phương án hoãn: [gửi xe qua đêm ở bãi trông tin cậy](/ky-nang/2026/10/11/gui-xe-may-qua-dem-o-bai-trong-giu/), tận dụng nơi trú là chỗ quen để chờ người nhà, hoặc chấp nhận motel quán trọ gần nếu quãng về quá dài. Quyết định hoãn một buổi tối giá rẻ hơn nhiều quyết định băng qua vùng ngập đêm.
 
 Với các chuyến đi có lịch hẹn trong bão, hẹn có thể dời, và một tin nhắn báo lý do ai cũng hiểu, vì người nhận tin có lẽ cũng đang trú bão đâu đó.
 

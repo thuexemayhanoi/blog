@@ -29,7 +29,7 @@ Kiểm tra khi nhận xe như mọi chuyến dài: phanh hai bánh, đèn còi, 
 
 Từ Hà Nội, bạn đi theo trục quốc lộ hướng nam, sau đó rẽ theo tuyến đường dẫn về khu vực Mỹ Đức. Đoạn trong thành phố nên đi sớm để tránh giờ cao điểm, vì mất ba mươi phút kẹt xe ngay đầu chuyến sẽ phá hết nhịp của ngày. Trên quốc lộ, hãy đi đúng làn, tránh sánh hàng với xe khách chở khách đi lễ, loại xe này chiếm số lượng lớn vào mùa lễ và tài xế thường đi rất gấp. Dừng nghỉ một lần ở giữa chặng là đủ, vừa đi vệ sinh vừa uống nước.
 
-Đến khu vực chùa Hương, việc đầu tiên là gửi xe. Bãi gửi quanh khu vực cửa ngõ nhiều, mùa lễ chật, hãy chọn bãi có người trông và lấy vé. Ghi nhớ vị trí bãi bằng cách chụp ảnh biển số nhà hoặc mốc gần đó, vì chiều về mệt lử giữa hàng chục bãi giống nhau, trí nhớ của bạn không đáng tin như tấm ảnh.
+Đến khu vực chùa Hương, việc đầu tiên là gửi xe. [Bãi gửi quanh khu vực cửa ngõ](/ky-nang/2026/10/11/di-chua-huong-mua-le-hoi-bang-xe-may-gui-xe-gan-ben-thuyen-va-canh-gio-ve/) nhiều, mùa lễ chật, hãy chọn bãi có người trông và lấy vé. Ghi nhớ vị trí bãi bằng cách chụp ảnh biển số nhà hoặc mốc gần đó, vì chiều về mệt lử giữa hàng chục bãi giống nhau, trí nhớ của bạn không đáng tin như tấm ảnh.
 
 ## Đi thuyền và leo núi: phân bổ sức khỏe
 
@@ -45,7 +45,7 @@ Trang phục nên kín đáo và thoải mái, đây là nơi thờ tự và cũ
 
 ## An toàn chuyến về
 
-Chiều về từ chùa Hương vào mùa lễ có một rủi ro riêng: dòng xe máy và xe khách cùng đổ ra quốc lộ trong khung giờ chiều tối, mọi người đều mệt và muốn về. Hãy đi chậm hơn tốc độ bạn nghĩ mình còn đủ tỉnh, dừng nghỉ một lần nữa trước khi vào khu vực đô thị. Nếu trời đã nhá nhem, bật đèn sớm. Trả xe nếu thuê trong ngày: tính khe hở rộng so với giờ đóng cửa hai mươi mốt giờ của cửa hàng, vì chặng về mùa lễ có thể chậm hơn ngày thường.
+Chiều về từ chùa Hương vào mùa lễ có một rủi ro riêng: dòng xe máy và xe khách cùng đổ ra quốc lộ trong khung giờ chiều tối, mọi người đều mệt và muốn về. Hãy đi chậm hơn tốc độ bạn nghĩ mình còn đủ tỉnh, dừng nghỉ một lần nữa trước khi vào khu vực đô thị. Nếu trời đã nhá nhem, bật đèn sớm. [Trả xe nếu thuê trong ngày](/thue-xe/nhan-tra-xe/): tính khe hở rộng so với giờ đóng cửa hai mươi mốt giờ của cửa hàng, vì chặng về mùa lễ có thể chậm hơn ngày thường.
 
 Một lưu ý nhỏ về phép lịch sự trên đường về: dòng người đi lễ về chiều thường dừng ăn ở các quán ven quốc lộ, hàng ghế dài đông đúc. Nếu bạn định dừng, chọn quán có chỗ gửi xe thoáng, không chặn dòng xe phía sau.
 

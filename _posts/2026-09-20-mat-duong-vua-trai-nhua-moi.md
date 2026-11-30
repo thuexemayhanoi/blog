@@ -15,7 +15,7 @@ Một đoạn đường vừa trải nhựa mới nhìn như một món quà: đ
 
 ## Bốn rủi ro của nhựa mới
 
-Rủi ro thứ nhất là lớp sỏi rải trên mặt nhựa. Nhựa trải nóng được phủ một lớp đá nhỏ để bảo vệ bề mặt trong giai đoạn đông cứng, và trong những ngày đầu, lớp đá này chưa bị xe cộ ép vào nhựa. Bánh xe trên lớp đá lỏng này hành xử gần giống trên đường đá dăm: trượt khi phanh gấp, trượt khi ga mạnh, và lạng khi đánh lái gắt. Khác biệt là lớp đá mỏng hơn, nên chỉ cần vài ngày xe chạy, các vệt chính sẽ sạch đá và bám tốt.
+Rủi ro thứ nhất là lớp sỏi rải trên mặt nhựa. Nhựa trải nóng được phủ một lớp đá nhỏ để bảo vệ bề mặt trong giai đoạn đông cứng, và trong những ngày đầu, lớp đá này chưa bị xe cộ ép vào nhựa. Bánh xe trên lớp đá lỏng này hành xử gần giống trên [đường đá dăm](/ky-nang/2026-09-29/duong-da-dam-va-duong-vung-nui/): trượt khi phanh gấp, trượt khi ga mạnh, và lạng khi đánh lái gắt. Khác biệt là lớp đá mỏng hơn, nên chỉ cần vài ngày xe chạy, các vệt chính sẽ sạch đá và bám tốt.
 
 Rủi ro thứ hai là nhựa mềm khi trời nắng to. Nhựa mới tích nhiệt và mềm trở lại dưới nắng gay gắt; dấu hiệu là mặt đường bóng loáng và lốp để lại vết in rõ. Trên nhựa mềm, phanh gấp làm lốp khòe và trượt, các vệt bánh xe cũ tạo rãnh nhỏ làm xe lag nhẹ khi đi lệch vệt, và lớp nhựa bám vào lốp theo về, làm giảm độ bám trên những đoạn sau đó.
 
@@ -29,7 +29,7 @@ Giảm tốc ngay khi thấy màu đường đổi sang đen bóng và mặt đ�
 
 Giữ vệt sạch. Trên đoạn nhựa mới có xe đi trước, các vệt bánh xe đã quét lớp đá lỏng thành hai rãnh lộ nhựa; đi theo vệt đó bám tốt hơn hẳn đi giữa lớp đá nguyên. Vệt sạch thường xuất hiện sau vài trăm xe qua lại, tức là trên các đoạn đường đông, rủi ro đá lỏng tự giảm nhanh; ngược lại đoạn vắng, cả mặt đường còn nguyên lớp đá, và tốc độ phải chậm hơn nữa.
 
-Không phanh gấp và không tăng ga mạnh, cùng lý do như trên đường đá dăm nhưng mức độ nhẹ hơn. Cú ngã kinh điển trên nhựa mới là phanh gấp tránh người băng đường ngay trên lớp đá lỏng: bánh trước trượt, và vì mặt đường nhìn phẳng đẹp, người lái không kịp chỉnh tư thế như khi thấy ổ gà.
+Không phanh gấp và không tăng ga mạnh, cùng lý do như trên đường đá dăm nhưng mức độ nhẹ hơn. Cú ngã kinh điển trên nhựa mới là phanh gấp [tránh người băng đường](/ky-nang/2026-09-29/nguoi-di-bo-bong-xuat-hien-cach-phan-ung/) ngay trên lớp đá lỏng: bánh trước trượt, và vì mặt đường nhìn phẳng đẹp, người lái không kịp chỉnh tư thế như khi thấy ổ gà.
 
 Tránh đi sát rìa hai bên nơi lớp đá dồn thành đống sau thi công, và tránh làn cùng chiều sát vạch công trường nơi máy xúc và xe ben ra vào, mang theo bùn và đá rơi vãi. Quy tắc chung khi qua khu thi công: đi giữa phần đường đã hoàn thiện nhất, không tò mò ghé sát phần đang đổ.
 
@@ -37,7 +37,7 @@ Tránh đi sát rìa hai bên nơi lớp đá dồn thành đống sau thi công
 
 Nhựa bắn là chuyện nhỏ nhưng phiền toái: mặc quần dài, giày kín nếu biết trước tuyến qua đoạn mới trải, và bọc hoặc tránh túi đồ nhạy cảm. Nếu nhựa dính vào xe, đừng cậy ngay khi còn dẻo; đợi nguội cứng rồi tẩy bằng dung dịch phù hợp, cạy khi dẻo chỉ làm vết bẩn loang rộng. Về lâu dài, nhựa bắn bám ở vành và gọng nếu để lâu sẽ khó làm sạch hơn nhiều so với xử lý sớm.
 
-Với người thuê xe đi qua đoạn thi công trong ngày, một vòng kiểm tra lốp và vành lúc dừng tiếp theo là đủ: gỡ những viên đá dằm chặt vào gai lốp, và kiểm tra áp suất nếu cảm giác xe nặng khác thường. Đá kẹt trong gai lốp làm giảm độ bám một cách âm thầm suốt nhiều ngày sau đó, là thứ người ta chỉ phát hiện khi phanh trên đường ướt.
+Với người thuê xe đi qua đoạn thi công trong ngày, một vòng kiểm tra lốp và vành lúc dừng tiếp theo là đủ: gỡ những viên đá dằm chặt vào gai lốp, và kiểm tra áp suất nếu cảm giác xe nặng khác thường. Đá kẹt trong gai lốp làm giảm độ bám một cách âm thầm suốt nhiều ngày sau đó, là thứ người ta chỉ phát hiện khi [phanh trên đường ướt](/kinh%20nghi%E1%BB%87m/2026/09/19/duong-tron-sau-mua-o-ga-va-vet-dau/).
 
 Với người đi hằng ngày trên tuyến vừa trải lại: tận dụng những ngày đầu để quan sát và ghi nhớ mặt đường mới. Mặt nhựa mới chuẩn hóa các ổ gà cũ, nhưng cũng xóa sạch mọi trí nhớ về vị trí miệng cống và gờ cứng; một tuần quan sát kỹ giúp trí nhớ mới kịp trí nhớ cũ, trước khi các điểm xấu mới hình thành theo thời gian.
 

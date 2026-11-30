@@ -14,7 +14,9 @@ article_id: BLG-02675
 writer: W2
 ---
 
-Đi từ phố cổ ra Mỹ Đình bằng xe máy có ba trục chính, và chọn sai trục vào giờ cao điểm là cách nhanh nhất để đến muộn hội nghị hay trận bóng. Bài này so sánh từng hướng, nói rõ hướng nào hợp với điểm đến nào trong khu Mỹ Đình và nên đi theo khung giờ nào.
+Đi từ phố cổ ra Mỹ Đình bằng xe máy có ba trục chính: Kim Mã – Cầu Giấy – Xuân Thủy hợp khi đến sân vận động và bến xe Mỹ Đình, Nguyễn Chí Thanh – Trần Duy Hưng hợp khi đến Trung tâm Hội nghị Quốc gia và phía nam Phạm Hùng, còn vòng Hoàng Quốc Việt – Phạm Văn Đồng là đường dự phòng khi Cầu Giấy tắc.
+
+Chọn sai trục vào giờ cao điểm là cách nhanh nhất để đến muộn hội nghị hay trận bóng. Bài này so sánh từng hướng, nói rõ hướng nào hợp với điểm đến nào trong khu Mỹ Đình và nên đi theo khung giờ nào.
 
 ## Mỹ Đình là một khu rộng, hãy xác định điểm đến trước
 
@@ -81,7 +83,7 @@ Tối có trận bóng hay chương trình ca nhạc ở sân vận động, cá
 - **Áo mưa và khẩu trang** để trong cốp, các trục này ít chỗ trú mưa ngay sát đường.
 - **Giấy tờ xe và bằng lái** mang theo đầy đủ; nếu là xe thuê, giữ số điện thoại cửa hàng trong máy.
 
-Nếu bạn thuê xe ở Thuê Xe Máy Hà Nội Nguyễn Tú (112 Nguyễn Văn Cừ, Long Biên), hãy hẹn nhận xe trong khung 09:00–21:00 và hỏi trước các điều kiện thuê, kể cả khoản cọc cần xác nhận trực tiếp.
+Nếu bạn thuê xe ở Thuê Xe Máy Hà Nội Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên), hãy hẹn nhận xe trong khung 09:00–21:00; cửa hàng không giao xe ngoài giờ này. Tiền cọc từ 2.000.000 đến 5.000.000 đồng tùy dòng xe, là khoản riêng ngoài giá thuê và được xác nhận rõ trước khi ký hợp đồng.
 
 ## Nên chọn hướng nào: gợi ý nhanh
 

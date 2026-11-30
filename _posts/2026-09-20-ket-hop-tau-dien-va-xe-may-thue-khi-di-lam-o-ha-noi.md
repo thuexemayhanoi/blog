@@ -39,7 +39,7 @@ Có một cấu trúc đáng cân nhắc nếu bạn định thuê xe dài hạn
 
 ## Ngày cuối tuần và các chuyến không theo lịch
 
-Mô hình tàu điện cộng xe máy không chỉ dành cho đi làm. Cuối tuần, khi tàu vắng và không còn áp lực giờ giấc, chiếc xe thuê trở thành phương tiện chính cho các chuyến đi trong phố và vùng ven, việc tàu điện không làm được. Ngược lại, các ngày có sự kiện lớn khiến phố đông đặc hoặc đóng đường, chuyển hẳn sang tàu điện cho chặng dài lại hợp lý. Người giỏi sử dụng mô hình hỗn hợp là người nhìn mỗi ngày của mình và chọn công thức phù hợp, thay vì cố bám một công thức duy nhất cho mọi loại ngày.
+Mô hình tàu điện cộng xe máy không chỉ dành cho đi làm. Cuối tuần, khi tàu vắng và không còn áp lực giờ giấc, chiếc xe thuê trở thành phương tiện chính cho các chuyến đi trong phố và vùng ven, việc tàu điện không làm được. Ngược lại, [các ngày có sự kiện lớn](/thue-xe/2026/10/15/ngay-ha-noi-phan-luong-vi-su-kien-lon-nguoi-di-lam-bang-xe-may-xem-thong-bao-o-d/) khiến phố đông đặc hoặc đóng đường, chuyển hẳn sang tàu điện cho chặng dài lại hợp lý. Người giỏi sử dụng mô hình hỗn hợp là người nhìn mỗi ngày của mình và chọn công thức phù hợp, thay vì cố bám một công thức duy nhất cho mọi loại ngày.
 
 ## Một vài thói quen nhỏ giúp mô hình trơn tru
 
@@ -48,7 +48,7 @@ cuối cùng, luôn để năm phút dự phòng trong mỗi khâu chuyển đ�
 
 ## Khi mô hình không còn phù hợp
 
-Có những giai đoạn mô hình hỗn hợp tự nhiên mất tác dụng, và nhận ra điều đó sớm giúp bạn đổi kịp. Giai đoạn bận dự án, đi về lệch giờ, tàu thưa và bãi gửi vắng thì xe máy trực tiếp lại gọn hơn cả. Giai đoạn chuyển nhà hoặc chuyển chỗ làm, hai đầu của hành trình đổi vị trí, toàn bộ phép tính gửi xe và khớp giờ phải làm lại từ đầu. Đừng giữ một mô hình chỉ vì nó từng đúng; hãy để mỗi thay đổi lớn trong lịch trình là dấu hiệu xem lại cách đi lại của mình, và trao đổi lại với cửa hàng cho thuê về gói và dòng xe phù hợp với nhịp mới. Sự linh hoạt trong cách đi lại cũng là một dạng tiết kiệm, vì bạn chỉ trả cho đúng mức di chuyển mình thực sự dùng.
+Có những giai đoạn mô hình hỗn hợp tự nhiên mất tác dụng, và nhận ra điều đó sớm giúp bạn đổi kịp. Giai đoạn bận dự án, đi về lệch giờ, tàu thưa và bãi gửi vắng thì xe máy trực tiếp lại gọn hơn cả. Giai đoạn chuyển nhà hoặc chuyển chỗ làm, hai đầu của hành trình đổi vị trí, toàn bộ phép tính gửi xe và khớp giờ phải làm lại từ đầu. Đừng giữ một mô hình chỉ vì nó từng đúng; hãy để mỗi thay đổi lớn trong lịch trình là dấu hiệu xem lại cách đi lại của mình, và trao đổi lại với cửa hàng cho thuê về [gói và dòng xe phù hợp với nhịp mới](/thue-xe/thue-thang/). Sự linh hoạt trong cách đi lại cũng là một dạng tiết kiệm, vì bạn chỉ trả cho đúng mức di chuyển mình thực sự dùng.
 
 ## Mỗi chặng một phương tiện đúng thế mạnh
 

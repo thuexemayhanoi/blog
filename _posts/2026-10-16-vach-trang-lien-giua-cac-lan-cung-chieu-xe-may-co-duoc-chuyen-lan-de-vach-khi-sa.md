@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
+Vạch liền màu trắng có được chuyển làn không? Không: theo QCVN 41:2024/BGTVT, vạch trắng liền phân làn giữa các làn cùng chiều nghĩa là xe không được chuyển làn và không được đè lên vạch, xe máy cũng vậy. Muốn sang làn thì sang ở đoạn vạch trắng nét đứt.
+
 Trên đường nhiều làn ở Hà Nội, càng gần nút giao thì vạch trắng giữa các làn càng hay đổi từ nét đứt sang nét liền. Nhiều khách thuê xe của tôi không để ý chỗ đổi đó, đến sát đèn đỏ mới lách sang làn bên cạnh và đè lên vạch trắng liền phân làn. Họ hay hỏi: xe máy nhỏ, lách một chút có sao không. Có sao, và bài này giải thích vì sao, cùng cách chọn làn sớm để khỏi phải lách.
 
 ## Vạch trắng liền phân làn và vạch nét đứt nghĩa là gì

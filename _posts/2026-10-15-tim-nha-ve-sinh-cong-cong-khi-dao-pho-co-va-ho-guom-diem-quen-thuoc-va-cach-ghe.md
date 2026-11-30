@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Dạo quanh hồ và các phố nhỏ bằng xe máy, ai cũng có lúc cần nhà vệ sinh mà chưa biết nên dừng xe ở đâu. Bài này không đưa danh sách địa chỉ nhà vệ sinh công cộng Hồ Gươm, vì vị trí, giờ mở cửa và điều kiện sử dụng của từng nơi có thể đổi theo thời gian. Thay vào đó là cách tìm tại chỗ, các lựa chọn dự phòng, cách để xe thuê an toàn khi rời yên và cách lên kế hoạch cho gia đình có trẻ nhỏ hoặc người lớn tuổi.
+Muốn tìm nhà vệ sinh công cộng Hồ Gươm hoặc trong phố cổ Hà Nội khi đang đi xe máy, hãy dừng xe ở chỗ được phép rồi mở bản đồ gõ “nhà vệ sinh công cộng”, hoặc hỏi bảo vệ, người bán hàng, người trông xe gần đó. Chưa thấy thì hỏi xin dùng nhờ ở quán cà phê, quán ăn, trung tâm thương mại hay khách sạn, và chỉ rời xe sau khi đã khóa cổ, mang chìa theo người.
+
+Dạo quanh hồ và các phố nhỏ bằng xe máy, ai cũng có lúc cần nhà vệ sinh mà chưa biết nên dừng xe ở đâu. Bài này không đưa danh sách địa chỉ cụ thể, vì vị trí, giờ mở cửa và điều kiện sử dụng của từng nơi có thể đổi theo thời gian. Thay vào đó là cách tìm tại chỗ, các lựa chọn dự phòng, cách để xe thuê an toàn khi rời yên và cách lên kế hoạch cho gia đình có trẻ nhỏ hoặc người lớn tuổi.
 
 ## Nhà vệ sinh công cộng Hồ Gươm: vì sao bài không chỉ tên từng điểm
 

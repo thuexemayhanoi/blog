@@ -25,7 +25,7 @@ Với người hay bị đèn xe ngược chiều chói, đừng nhìn thẳng v
 
 ## Tốc độ và khoảng cách: quy tắc nhìn được bao xa thì đi bấy nhiêu
 
-Cách đơn giản nhất để xác định tốc độ an toàn trong sương mù là quy tắc: bạn phải luôn dừng được trong quãng đường mình nhìn thấy rõ. Nếu nhìn rõ ba mươi mét, bạn phải dừng được trong ba mươi mét ở tốc độ hiện tại. Với xe máy, ở tầm nhìn ba mươi mét, tốc độ nên giữ ở mức đi xe đạp điện nhanh, tay luôn sẵn trên cần phanh. Khoảng cách với xe trước nên gấp đôi ngày thường, vì đèn hậu nhòe khiến việc phán đoán xe trước đang chạy hay đang dừng trở nên chậm.
+Cách đơn giản nhất để xác định tốc độ an toàn trong sương mù là quy tắc: bạn phải luôn dừng được trong quãng đường mình nhìn thấy rõ. Nếu nhìn rõ ba mươi mét, bạn phải dừng được trong ba mươi mét ở tốc độ hiện tại. Với xe máy, ở tầm nhìn ba mươi mét, tốc độ nên giữ ở mức đi xe đạp điện nhanh, tay luôn sẵn trên cần phanh. [Khoảng cách với xe trước](/ky-nang/2026/10/04/di-xe-may-trong-suong-mu-buoi-som-mua-dong-giu-khoang-cach/) nên gấp đôi ngày thường, vì đèn hậu nhòe khiến việc phán đoán xe trước đang chạy hay đang dừng trở nên chậm.
 
 Cũng nên tránh đi đúng giữa làn ngay sau xe container hoặc xe tải: khối xe to che hết tầm nhìn phía trước của bạn, và khi nó phanh, bạn gần như không có điểm tham chiếu. Nhích sang nửa làn bên trái để nhìn qua hông xe, nhưng vẫn giữ đủ khoảng cách và không vượt trong tầm nhìn thấp.
 
@@ -49,11 +49,11 @@ Một chiến lược phụ trợ khi tầm nhìn thấp là đi cùng dòng xe 
 
 ## Nói chuyện với người đi cùng khi có sương
 
-Nếu buổi sáng sương mù bạn chở thêm người ngồi sau, hãy thống nhất trước vài quy tắc nhỏ. Người ngồi sau không nên nói chuyện liên tục, vì trong tầm nhìn thấp, phần lớn năng lực chú ý của người lái phải dành cho đường. Nếu người ngồi sau phát hiện nguy hiểm từ phía sau, hãy báo bằng cách nói rõ bên nào, thay vì chỉ hô lên chung chung khiến người lái giật mình. Thoả thuận trước một câu đơn giản như bên trái có xe là đủ để hai người phối hợp mượt mà. Với các chặng sương dày, người ngồi sau cũng nên mặc màu sáng và không che khuất gương chiếu hậu bằng ô hay áo khoắc rộng.
+Nếu buổi sáng sương mù bạn chở thêm người ngồi sau, hãy thống nhất trước vài quy tắc nhỏ. Người ngồi sau không nên nói chuyện liên tục, vì trong tầm nhìn thấp, phần lớn năng lực chú ý của người lái phải dành cho đường. Nếu người ngồi sau phát hiện nguy hiểm từ phía sau, hãy báo bằng cách nói rõ bên nào, thay vì chỉ hô lên chung chung khiến người lái giật mình. Thoả thuận trước một câu đơn giản như bên trái có xe là đủ để hai người phối hợp mượt mà. Với các chặng sương dày, người ngồi sau cũng nên mặc màu sáng và không [che khuất gương chiếu hậu](/xe-may/2026/10/15/nguoi-ngoi-sau-che-mat-guong-chieu-hau-xe-tay-ga-chinh-guong-ngoi-lech-nhe-va-ng/) bằng ô hay áo khoắc rộng.
 
 ## Kiểm tra lại chặng đã đi khi tới nơi
 
-Đến nơi sau một chặng sương mù, đáng dành một phút nhìn lại chiếc xe: kính mũ có bị ẩm đọng ở mép, đèn có còn sáng đều sau thời gian bật liên tục, và gương có bị mờ lớp hơi. Lau lại gương trước khi bước vào công sở giúp chặng chiều về bắt đầu với tầm quan sát đầy đủ. Với xe thuê đi cả mùa đông, việc để ý các hiện tượng nhỏ này còn giúp bạn phát hiện sớm đèn yếu pin hoặc chập chờn, từ đó báo cửa hàng kịp thời để xử lý trước khi rủi ro xảy ra giữa đường.
+Đến nơi sau một chặng sương mù, đáng dành một phút nhìn lại chiếc xe: kính mũ có bị ẩm đọng ở mép, đèn có còn sáng đều sau thời gian bật liên tục, và gương có bị mờ lớp hơi. Lau lại gương trước khi bước vào công sở giúp chặng chiều về bắt đầu với tầm quan sát đầy đủ. Với xe thuê đi cả mùa đông, việc để ý các hiện tượng nhỏ này còn giúp bạn phát hiện sớm đèn yếu pin hoặc chập chờn, từ đó [báo cửa hàng kịp thời để xử lý](/thue-xe/su-co/) trước khi rủi ro xảy ra giữa đường.
 
 ## Những buổi sáng sương mù dạy ta chậm lại
 

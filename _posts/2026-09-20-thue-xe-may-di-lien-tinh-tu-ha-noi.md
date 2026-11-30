@@ -39,17 +39,17 @@ Về nhịp nghỉ, nguyên tắc đơn giản: nghỉ ngắn và thường hơn
 
 ## Xử lý sự cố giữa tỉnh
 
-Kịch bản không ai muốn nhưng cần chuẩn bị: xe gặp sự cố ở nơi cách Hà Nội tám mươi cây số. Trình tự xử lý an toàn đã được bàn trong bài về xe hỏng giữa đường, và bản chất của nó giữ nguyên ở mọi địa điểm: dừng an toàn, di chuyển xe khỏi dòng chảy, đánh giá vấn đề, rồi quyết định sửa tại chỗ hay cần hỗ trợ khác. Điểm khác biệt khi đi tỉnh là khoảng cách đến cửa hàng, nên hai việc cần làm ngay là gọi báo cho cửa hàng để nghe tư vấn, và tìm vị trí của mình chính xác để mô tả.
+Kịch bản không ai muốn nhưng cần chuẩn bị: xe gặp sự cố ở nơi cách Hà Nội tám mươi cây số. Trình tự xử lý an toàn đã được bàn trong bài về [xe hỏng giữa đường](/kinh%20nghi%E1%BB%87m/2026/09/19/xe-hong-giua-duong-xu-ly-an-toan/), và bản chất của nó giữ nguyên ở mọi địa điểm: dừng an toàn, di chuyển xe khỏi dòng chảy, đánh giá vấn đề, rồi quyết định sửa tại chỗ hay cần hỗ trợ khác. Điểm khác biệt khi đi tỉnh là khoảng cách đến cửa hàng, nên hai việc cần làm ngay là gọi báo cho cửa hàng để nghe tư vấn, và tìm vị trí của mình chính xác để mô tả.
 
 Với các sự cố nhỏ như thủng lốp hay bugi, các tiệm sửa ven quốc lộ xử lý nhanh và bạn nên chụp ảnh, giữ hóa đơn và báo lại cửa hàng, vì các chi phí phát sinh giữa kỳ thuộc diện cần thống nhất theo hợp đồng. Với các sự cố lớn, quyết định sửa ở đâu cần có sự đồng ý của cửa hàng, vì xe là tài sản của họ và họ có lý do để quan tâm chất lượng phụ tùng. Đó chính là lý do trao đổi trước về các tình huống này quan trọng đến vậy: khi mọi thứ đã được bàn, các quyết định giữa đường chỉ là thực thi thay vì thương lượng trong điều kiện kém.
 
-Một lưu ý thực tế cho các hành trình dài: đừng để bình xăng cạn kiệt giữa các trạm. Các quốc lộ chính có trạm xăng dày, nhưng các tỉnh lộ và đường đèo có đoạn dài không có gì, nên nguyên tắc đổ xăng khi còn hơn nửa bình trên các tuyến lạ giữ cho bạn luôn trong vùng an toàn. Cách đổ xăng và nghỉ tuyến trên đường trường đã được bàn chi tiết trong bài kinh nghiệm đổ xăng đường trường.
+Một lưu ý thực tế cho các hành trình dài: đừng để bình xăng cạn kiệt giữa các trạm. Các quốc lộ chính có trạm xăng dày, nhưng các tỉnh lộ và đường đèo có đoạn dài không có gì, nên nguyên tắc đổ xăng khi còn hơn nửa bình trên các tuyến lạ giữ cho bạn luôn trong vùng an toàn. Cách đổ xăng và nghỉ tuyến trên đường trường đã được bàn chi tiết trong bài [kinh nghiệm đổ xăng đường trường](/chia%20s%E1%BA%BB/2026/09/18/kinh-nghiem-do-xang-va-nghi-tuyen/).
 
 ## Trả xe sau hành trình dài
 
 Xe đi đường trường về thường bẩn hơn nhiều xe đi phố: bụi, côn trùng, và nếu gặp mưa thì bùn đất. Trước khi trả, một lần rửa xe không bắt buộc nhưng là cử chỉ tử tế, giúp quá trình kiểm tra tình trạng xe dễ hơn cho cả hai bên, vì bụi dày che các vết trầy mới cũng như cũ. Quan trọng hơn, kể lại cho cửa hàng diễn biến hành trình nếu có bất thường: đoạn ngập nước đã đi qua, tiếng kêu mới xuất hiện trên đường về, để cửa hàng kiểm tra đúng chỗ.
 
-Việc trả xe đúng giờ sau hành trình dài cần được tính trong kế hoạch từ đầu, vì chặng về dễ bị kéo dài bởi mệt mỏi và các yếu tố bất ngờ. Nếu thấy khả năng trễ, gọi trước thay vì ép tốc độ về, bởi các giờ trễ được tính phụ phí theo quy định đã thống nhất, còn chạy vội trên quốc lộ vào buổi chiều muộn là một rủi ro không đáng để đổi lấy ít giờ thuê chênh lệch.
+Việc [trả xe đúng giờ](/thue-xe/nhan-tra-xe/) sau hành trình dài cần được tính trong kế hoạch từ đầu, vì chặng về dễ bị kéo dài bởi mệt mỏi và các yếu tố bất ngờ. Nếu thấy khả năng trễ, gọi trước thay vì ép tốc độ về, bởi các giờ trễ được tính phụ phí theo quy định đã thống nhất, còn chạy vội trên quốc lộ vào buổi chiều muộn là một rủi ro không đáng để đổi lấy ít giờ thuê chênh lệch.
 
 ## Tóm lại
 

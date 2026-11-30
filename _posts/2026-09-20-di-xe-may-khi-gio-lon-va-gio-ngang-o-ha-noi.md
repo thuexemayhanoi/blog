@@ -25,11 +25,11 @@ Tránh việc bám theo một chiếc xe tải lớn trong gió ngang để che 
 
 ## Qua cầu khi gió mạnh
 
-Cầu là đoạn gió mạnh và đều nhất trong nội thành, vì mặt sông tạo hành lang gió không bị che chắn. Trước khi lên cầu trong ngày gió mạnh, quan sát lá cờ hoặc tán cây ven đường để ước lượng hướng và sức gió. Trên cầu, đi giữa phần làn xe máy, không bám sát mép ngoài, bởi gió bật từ lan can có thể tạo lực đẩy kép. Tốc độ trên cầu ngày gió mạnh nên thấp hơn ngày thường, nhưng không thấp đến mức mất ổn định: xe máy có tốc độ quá thấp cũng rung lắc nhiều hơn trong gió. Một tốc độ vừa phải, tay lái chủ động, người hơi cúi là bộ ba chuẩn để qua cầu an toàn trong gió.
+Cầu là đoạn gió mạnh và đều nhất trong nội thành, vì mặt sông tạo hành lang gió không bị che chắn. Trước khi [lên cầu trong ngày gió mạnh](/ky-nang/2026/10/15/gio-ngang-khi-di-xe-may-qua-cau-lon-giu-lai-tren-cau-nhat-tan-va-vinh-tuy/), quan sát lá cờ hoặc tán cây ven đường để ước lượng hướng và sức gió. Trên cầu, đi giữa phần làn xe máy, không bám sát mép ngoài, bởi gió bật từ lan can có thể tạo lực đẩy kép. Tốc độ trên cầu ngày gió mạnh nên thấp hơn ngày thường, nhưng không thấp đến mức mất ổn định: xe máy có tốc độ quá thấp cũng rung lắc nhiều hơn trong gió. Một tốc độ vừa phải, tay lái chủ động, người hơi cúi là bộ ba chuẩn để qua cầu an toàn trong gió.
 
 ## Đoạn khe gió giữa các tòa nhà cao tầng
 
-Trong các khu đô thị mới, hiện tượng khe gió giữa hai tòa nhà cao là bẫy thường gặp: hai bên đường được che kín, đáng nhẽ an toàn, thì đúng khe hở giữa hai tòa, luồng gió dồn ập vào người đi hoàn toàn không báo trước. Người quen các khu này biết trước vị trí các khe gió và đã giảm tốc sẵn; người lạ thường bị giật tay lái ở đúng chỗ đó. Cách phòng tránh chung: trong ngày gió mạnh, quan sát bố cục nhà cửa phía trước, và chuẩn bị tư thế vững mỗi khi thấy một khe hở lớn giữa hai khối nhà sắp tới. Khu vực quanh các hồ lớn cũng có gió dồn tương tự, nhất là buổi chiều.
+Trong các khu đô thị mới, hiện tượng [khe gió giữa hai tòa nhà cao](/ky-nang/2026/10/16/gio-hut-manh-giua-cac-toa-chung-cu-cao-tang-luong-gio-ngang-bat-ngo-o-loi-ra-khu/) là bẫy thường gặp: hai bên đường được che kín, đáng nhẽ an toàn, thì đúng khe hở giữa hai tòa, luồng gió dồn ập vào người đi hoàn toàn không báo trước. Người quen các khu này biết trước vị trí các khe gió và đã giảm tốc sẵn; người lạ thường bị giật tay lái ở đúng chỗ đó. Cách phòng tránh chung: trong ngày gió mạnh, quan sát bố cục nhà cửa phía trước, và chuẩn bị tư thế vững mỗi khi thấy một khe hở lớn giữa hai khối nhà sắp tới. Khu vực quanh các hồ lớn cũng có gió dồn tương tự, nhất là buổi chiều.
 
 ## Gió trước cơn dông mùa hè
 

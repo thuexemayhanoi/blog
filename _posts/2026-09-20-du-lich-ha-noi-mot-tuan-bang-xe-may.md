@@ -32,7 +32,7 @@ Về mùa, Hà Nội đẹp nhất cho chạy xe vào thu và xuân. Mùa hè c�
 
 ## Kỳ thuê tuần và cách quản lý chi phí
 
-Với bảy ngày, thuê theo gói tuần gần như luôn hợp lý hơn gói ngày nhân bảy. Ví dụ dòng Vision có gói tuần 1.000.000đ so với 200.000đ mỗi ngày, dòng Air Blade 1.000.000đ một tuần, hay dòng Click và Mio 700.000đ một tuần. Dòng Honda Wave có mức tham khảo 150.000đ mỗi ngày và 700.000đ một tuần, nên thuê Wave bảy ngày theo gói tuần cũng rẻ hơn cộng bảy mức giá ngày. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
+Với bảy ngày, [thuê theo gói tuần](/thue-xe/thue-tuan/) gần như luôn hợp lý hơn gói ngày nhân bảy. Ví dụ dòng Vision có gói tuần 1.000.000đ so với 200.000đ mỗi ngày, dòng Air Blade 1.000.000đ một tuần, hay dòng Click và Mio 700.000đ một tuần. Dòng Honda Wave có mức tham khảo 150.000đ mỗi ngày và 700.000đ một tuần, nên thuê Wave bảy ngày theo gói tuần cũng rẻ hơn cộng bảy mức giá ngày. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
 
 Lưu ý về tiền đặt cọc: khoản cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp, và sẽ được hoàn khi trả xe đúng trạng thái. Hãy chuẩn bị sẵn khoản này bằng hình thức thanh toán được cửa hàng chấp nhận, để buổi nhận xe nhanh gọn.
 
@@ -43,7 +43,7 @@ Chi ph
 
 Một tuần nghĩa là bảy lần gửi xe, bảy lần khóa xe và nhiều lần đối mặt với giờ cao điểm. Ba nguyên tắc dùng cho cả tuần: luôn lấy vé gửi xe, luôn khóa cổ lẫn khóa điện, và không để đồ có giá trị trong cốp qua đêm ở chỗ gửi công cộng. Ở phố cổ, các bãi giữ xe chật và đông, nên chụp lại vị trí gửi xe hoặc ghi nhớ biển hiệu đường, vì sau vài giờ dạo phố, nhiều người không nhớ xe để ở ngõ nào.
 
-Về an toàn khi chạy, ba thói quen đáng giữ cả tuần: đội mũ bảo hiểm cài quai trước mọi chuyến, không dùng điện thoại khi xe đang chuyển động, và đi theo làn đúng thay vì luồn lách tùy hứng. Quy định giao thông áp dụng cho người lái xe máy có những điểm người du lịch hay bỏ qua như đèn đỏ buổi tối hoặc chiều ngược đường một chiều, nên hãy đọc kỹ bài tổng hợp quy định giao thông cần nhớ trước ngày đầu tiên, và luôn tuân theo biển báo trên từng tuyến thực tế.
+Về an toàn khi chạy, ba thói quen đáng giữ cả tuần: đội mũ bảo hiểm cài quai trước mọi chuyến, không dùng điện thoại khi xe đang chuyển động, và đi theo làn đúng thay vì luồn lách tùy hứng. Quy định giao thông áp dụng cho người lái xe máy có những điểm người du lịch hay bỏ qua như đèn đỏ buổi tối hoặc chiều ngược đường một chiều, nên hãy đọc kỹ bài tổng hợp [quy định giao thông cần nhớ](/kinh%20nghi%E1%BB%87m/2026/09/19/quy-dinh-giao-thong-can-nho-khi-thue-xe-may-ha-noi/) trước ngày đầu tiên, và luôn tuân theo biển báo trên từng tuyến thực tế.
 
 ## Nếu thời tiết xấu bất chợt
 
@@ -54,7 +54,7 @@ Nếu cả ngày mưa, hoán đổi lịch trình: chuyển ngày phố cổ ho�
 Ngoài các 
 mảng chính, một tuần còn cho phép những trải nghiệm chỉ có ở Hà Nội: sáng sớm đi chợ hoa, giữa tuần xem một buổi biểu diễn múa rối nước, hoặc chiều muộn ngồi bậc thềm phố cổ xem dòng xe trôi qua. Những hoạt động này không cần đặt trước và thường là phần đáng nhớ nhất của chuyến đi, nhưng chúng đòi hỏi thứ mà khách hai ba ngày không có: thời gian rảnh không có kế hoạch. Đừng xếp đầy từng khung giờ; hãy để mỗi ngày có một khoảng trống cho việc tự do khám phá.
 
-Một chi tiết nhỏ về giữ mũ bảo hiểm: nếu dùng mũ của cửa hàng, hãy để mũ trong cốp hoặc mang theo khi rời xe, thay vì treo trên gương ở bãi gửi qua đêm. Mũ để ngoài trời bảy ngày liên tục qua nắng và mưa sẽ giảm chất lượng đệm lót, và mũ bị bám mùi ẩm cũng không thoải mái khi đội. Nếu bạn nhạy cảm với việc này, hãy cân nhắc mang theo mũ của riêng mình cho cả tuần.
+Một chi tiết nhỏ về [giữ mũ bảo hiểm](/ky-nang/2026-09-29/giu-mu-bao-hiem-khi-xuong-xe-di-bo/): nếu dùng mũ của cửa hàng, hãy để mũ trong cốp hoặc mang theo khi rời xe, thay vì treo trên gương ở bãi gửi qua đêm. Mũ để ngoài trời bảy ngày liên tục qua nắng và mưa sẽ giảm chất lượng đệm lót, và mũ bị bám mùi ẩm cũng không thoải mái khi đội. Nếu bạn nhạy cảm với việc này, hãy cân nhắc mang theo mũ của riêng mình cho cả tuần.
 
 ## Tóm lại
 

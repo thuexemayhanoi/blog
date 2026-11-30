@@ -18,7 +18,7 @@ Phố đi bộ Hồ Gươm cuối tuần xe máy gửi ở đâu là câu hỏi 
 
 ## Kinh nghiệm gửi xe phố đi bộ Hồ Gươm
 
-Các bãi gửi xe quanh vành hồ là lựa chọn tiện nhất: vị trí sát lối vào phố đi bộ, có người trông suốt buổi, và vé gửi xe máy rất dễ chịu. Cuối tuần bãi mở rộng, hàng xe nối dài theo mép đường được khoanh vùng, bạn cứ theo người hướng dẫn.
+Địa điểm gửi xe máy phố đi bộ Hồ Gươm chia làm hai nhóm: bãi ven vành hồ và bãi nhỏ của dân phố trong các ngõ phía ngoài khu đi bộ. Các bãi gửi xe quanh vành hồ là lựa chọn tiện nhất: vị trí sát lối vào phố đi bộ, có người trông suốt buổi, và vé gửi xe máy rất dễ chịu. Cuối tuần bãi mở rộng, hàng xe nối dài theo mép đường được khoanh vùng, bạn cứ theo người hướng dẫn.
 
 Nếu bãi ven hồ kín, các ngõ phía ngoài khu đi bộ luôn có bãi nhỏ của dân phố, cách lối vào chỉ một quãng bộ ngắn. Nhìn biển hiệu gửi xe trước cửa nhà là được, hỏi nhanh giá rồi cầm vé theo người.
 
@@ -48,7 +48,7 @@ Giấy tờ xe mang theo người, nón cầm hoặc gửi theo xe tùy bãi. Đ
 
 Nếu bạn ở khách sạn trong khu phố cổ, nhiều chỗ chỉ cần đi bộ, nhưng khách thuê xe phía ngoài vẫn nên áp sát vành hồ để tiết kiệm thời gian và sức chân.
 
-Mang theo chút tiền lẻ cho vé gửi xe, vì quanh vành hồ bãi nhỏ nhiều lúc không quét chuyển đổi. Nhỏ mà có võ, khoản lẻ luôn đáng giữ sẵn.
+Mang theo chút tiền lẻ cho vé gửi xe, vì quanh vành hồ bãi nhỏ nhiều lúc không nhận chuyển khoản hay quét mã. Hỏi giá trước, trả tiền lẻ rồi cầm vé theo người.
 
 ## Ghép buổi tối quanh hồ
 
@@ -81,7 +81,7 @@ Phố đi bộ Hồ Gươm cuối tuần xe máy gửi ở đâu? Gọn nhất: 
 Ba câu đáng nhớ:
 
 - Gửi xe ở bãi ven vành hồ, kín chỗ thì vòng sang ngõ phía ngoài.
-- Đến sớm sau giờ ăn tối là khung kín nhất, canh giờ cho chủ động.
+- Sau giờ ăn tối là khung kín chỗ nhất, nên đến sớm hơn, canh giờ cho chủ động.
 - Mang tiền lẻ, giữ vé và chìa theo người, không uống rồi lái.
 
-Còn về mẫu xe, bạn có thể tham khảo các dòng [xe máy](/xe-may/) đang cho thuê để chọn chiếc gọn, nhẹ, dễ gửi quanh khu phố đi bộ cuối tuần của mình.
+Còn về mẫu xe, bạn có thể tham khảo các dòng [xe máy](/xe-may/) đang cho thuê tại Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, để chọn chiếc gọn, nhẹ, dễ gửi quanh khu phố đi bộ cuối tuần của mình.

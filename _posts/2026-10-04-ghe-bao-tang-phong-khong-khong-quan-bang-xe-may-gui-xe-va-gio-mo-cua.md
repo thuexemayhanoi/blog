@@ -14,11 +14,11 @@ article_id: BLG-01255
 writer: W3
 ---
 
-Nếu bạn dự định ghé Bảo tàng Phòng không - Không quân bằng xe máy, bài viết này sẽ giúp bạn nắm trước vị trí, đường đi, chỗ để xe cùng khung giờ mở cửa để chuyến tham quan được chủ động. Bảo tàng đặt tại số 173C đường Trường Chinh, phường Khương Mai, quận Thanh Xuân, Hà Nội, nổi bật với khu trưng bày ngoài trời tập trung nhiều khí tài quân sự cỡ lớn. Đây là điểm dừng thú vị cho cả người lớn lẫn trẻ em thích máy bay.
+Nếu bạn dự định ghé Bảo tàng Phòng không - Không quân bằng xe máy, hãy nhớ: bảo tàng mở cửa tất cả các ngày trừ thứ Sáu, sáng từ 8 giờ đến 11 giờ, chiều từ 13 giờ đến 16 giờ, và có chỗ để xe trước cổng cho khách tham quan. Bảo tàng đặt tại số 173C đường Trường Chinh, phường Khương Mai, quận Thanh Xuân, Hà Nội, nổi bật với khu trưng bày ngoài trời tập trung nhiều khí tài quân sự cỡ lớn. Đây là điểm dừng thú vị cho cả người lớn lẫn trẻ em thích máy bay.
 
 ## Bảo tàng Phòng không - Không quân nằm ở đâu
 
-Bảo tàng đặt tại số 173C đường Trường Chinh, thuộc địa bàn phường Khương Mai, quận Thanh Xuân, phía nam so với khu trung tâm. Nơi đây được hình thành từ năm 1963 với tiền thân là phòng truyền thống của bộ đội hàng không, đến năm 1979 thì chính thức mở cửa đón khách tham quan tại địa chỉ hiện nay. Phần trưng bày chia thành khu nhà trưng bày trong nhà và sân khí tài ngoài trời, tạo thành một quần thể rộng rãi, thoáng đãng.
+Bảo tàng đặt tại số 173C đường Trường Chinh, thuộc địa bàn phường Khương Mai, quận Thanh Xuân, phía nam so với khu trung tâm. Nơi đây có tiền thân là Nhà truyền thống Bộ Tư lệnh Phòng không lập năm 1958, được xây dựng lại và khánh thành năm 2007 tại địa chỉ hiện nay. Phần trưng bày chia thành khu nhà trưng bày trong nhà và sân khí tài ngoài trời, tạo thành một quần thể rộng rãi, thoáng đãng.
 
 ## Đường đi bằng xe máy từ trung tâm
 
@@ -38,7 +38,7 @@ Mùa hè nắng gắt, nên ưu tiên các vị trí có bóng mát hoặc chu�
 
 Theo thông tin công bố của bảo tàng, khu trưng bày mở cửa đón khách tất cả các ngày trong tuần trừ thứ Sáu, với khung giờ buổi sáng từ 8 giờ đến 11 giờ và buổi chiều từ 13 giờ đến 16 giờ. Riêng khách đoàn đăng ký trước vẫn được phục vụ cả ngày thứ Sáu. Lịch này có thể thay đổi theo kế hoạch chuyên môn, vì vậy bạn nên kiểm tra lại trước chuyến đi.
 
-Một điểm thú vị là khu trưng bày ngoài trời thường vẫn mở cho khách tự do xem kể cả khi phần trong nhà đã hết giờ đón khách. Vì vậy nếu đến muộn, bạn vẫn có thể dạo quanh sân ngắm khí tài, rồi hẹn hôm sau quay lại phần trong nhà. Ngược lại, nếu muốn xem kỹ phần trưng bày trong nhà, hãy canh khung mở đầu giờ chiều hoặc giữa buổi sáng để có trọn thời gian.
+Một điểm thú vị là khu trưng bày ngoài trời vào thứ Bảy, Chủ nhật vẫn đón khách lẻ từ 16 giờ đến 18 giờ 30, khi phần trong nhà đã hết giờ đón khách. Vì vậy nếu đến muộn, bạn vẫn có thể dạo quanh sân ngắm khí tài, rồi hẹn hôm sau quay lại phần trong nhà. Ngược lại, nếu muốn xem kỹ phần trưng bày trong nhà, hãy canh khung mở đầu giờ chiều hoặc giữa buổi sáng để có trọn thời gian.
 
 ## Trong nhà và ngoài trời có gì
 

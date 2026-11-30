@@ -19,19 +19,19 @@ Nguyên tắc chạy xuyên suốt các hợp đồng thuê tài sản: người
 
 Cấu trúc này không phải điều khoản bất thường nào cả, mà là logic chung của mọi hợp đồng thuê, từ thuê nhà đến thuê thiết bị. Nó cũng là lý do các cửa hàng bài bản hỏi ai sẽ là người chính điều khiển khi bạn thuê, và vì sao việc khai báo trung thực người thứ hai sẽ dùng xe là bước nên làm ngay từ đầu. Một số nơi ghi thêm người điều khiển thứ hai vào hợp đồng khi được báo trước; điều này khiến ranh trách nhiệm rõ ràng hơn cho cả ba bên.
 
-Hệ quả thực tế của nguyên tắc gốc: trước khi trao chìa khóa, bạn đang đặt toàn bộ khoản đặt cọc của mình, thường từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp, vào độ tin cậy của người sắp nhận xe. Câu hỏi nên tự hỏi rất giản dị: người này té xe hoặc làm hỏng xe, mình có sẵn sàng đứng ra xử lý không. Nếu câu trả lời do dự, thì câu trả lời cho việc trao chìa khóa cũng đã có.
+Hệ quả thực tế của nguyên tắc gốc: trước khi trao chìa khóa, bạn đang đặt [toàn bộ khoản đặt cọc của mình](/thue-xe/dat-coc/), thường từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp, vào độ tin cậy của người sắp nhận xe. Câu hỏi nên tự hỏi rất giản dị: người này té xe hoặc làm hỏng xe, mình có sẵn sàng đứng ra xử lý không. Nếu câu trả lời do dự, thì câu trả lời cho việc trao chìa khóa cũng đã có.
 
 ## Người mượn có hợp lệ không: ba điều kiện phải đủ
 
 Điều kiện thứ nhất: giấy phép lái xe hợp lệ cho loại xe. Nếu bạn thuê Vision và người mượn không có giấy phép mô tô, việc trao xe là đưa họ vào tình trạng vi phạm ngay từ khi nổ máy, và mọi hậu quả của tình trạng đó đều trôi về hợp đồng của bạn. Với các dòng xe gắn máy hoặc xe điện nhóm thấp không yêu cầu giấy phép theo quy định hiện hành, điều kiện vẫn là đủ tuổi tối thiểu, nhưng luôn cần kiểm tra quy định hiện hành vì các ngưỡng phân loại có thể thay đổi.
 
-Điều kiện thứ hai: kỹ năng thực tế. Có giấy phép không đồng nghĩa với có kinh nghiệm chạy xe ga trong đường đông. Một người mới lấy bằng thuê chạy thử lần đầu trong giờ tan tầm là tổ hợp rủi ro cao, và phần thiệt hại rơi vào cọc của bạn. Nếu mục đích là tập cho quen xe, hãy chọn khung giờ vắng, khu vực thoáng, đúng như hướng dẫn trong bài về làm quen xe máy thuê ở Hà Nội.
+Điều kiện thứ hai: kỹ năng thực tế. Có giấy phép không đồng nghĩa với có kinh nghiệm chạy xe ga trong đường đông. Một người mới lấy bằng thuê chạy thử lần đầu trong giờ tan tầm là tổ hợp rủi ro cao, và phần thiệt hại rơi vào cọc của bạn. Nếu mục đích là tập cho quen xe, hãy chọn khung giờ vắng, khu vực thoáng, đúng như hướng dẫn trong bài về [làm quen xe máy thuê ở Hà Nội](/hoi-dap/2026/10/09/lan-dau-thue-xe-may-nen-di-duong-nao-lam-quen/).
 
 Điều kiện thứ ba: sự cho phép của cửa hàng, nếu hợp đồng có điều khoản hạn chế người điều khiển. Một số hợp đồng ghi rõ xe chỉ do người ký hoặc người được ghi tên điều khiển. Vi phạm điều khoản này, cho dù không xảy ra thiệt hại gì, cũng là vi phạm hợp đồng và có thể ảnh hưởng đến việc hoàn cọc. Cách xử lý sạch nhất: hỏi thẳng khi đặt xe rằng liệu có ai khác trong nhóm sẽ thay nhau chạy, và ghi nhận câu trả lời bằng văn bản.
 
 ## Rủi ro cụ thể khi xe thuê rơi vào tay người khác
 
-Rủi ro thứ nhất và rõ nhất là va chạm và hư hỏng: mọi vết xước, móp và hỏng hóc từ người mượn đều được đối chiếu với bộ ảnh của bạn lúc nhận xe, và khoản chênh lệch trừ vào cọc của bạn. Rủi ro thứ hai nghiêm trọng hơn là mất xe: xe cho mượn rồi bị mất do không khóa, gửi ở nơi không đáng tin, hoặc để qua đêm sai cách, và trong hợp đồng thuê, trách nhiệm mất xe thuộc về người ký hợp đồng. Bài viết riêng về mất xe thuê đã trình bày chi tiết các bước xử lý.
+Rủi ro thứ nhất và rõ nhất là va chạm và hư hỏng: mọi vết xước, móp và hỏng hóc từ người mượn đều được đối chiếu với bộ ảnh của bạn lúc nhận xe, và khoản chênh lệch trừ vào cọc của bạn. Rủi ro thứ hai nghiêm trọng hơn là mất xe: xe cho mượn rồi bị mất do không khóa, gửi ở nơi không đáng tin, hoặc để qua đêm sai cách, và trong hợp đồng thuê, trách nhiệm mất xe thuộc về người ký hợp đồng. Bài viết riêng về [mất xe thuê](/thue-xe/2026/09/27/xe-thue-bi-mat-trinh-tu-bao-va-trach-nhiem/) đã trình bày chi tiết các bước xử lý.
 
 Rủi ro thứ ba liên quan đến pháp lý khi có tai nạn: nếu người mượn gây va chạm với người thứ ba, các vấn đề bồi thường và trình báo diễn ra quanh người điều khiển, nhưng người ký hợp đồng vẫn dính vào với vai trò bên thuê tài sản. Rủi ro thứ tư, ít được nghĩ tới nhất: vi phạm giao thông không phát hiện ngay. Người mượn chạy qua đèn đỏ trước ống kính camera, và giấy tờ phạt gửi về theo biển số: người xử lý cuối cùng là chủ hợp đồng, tức bạn.
 

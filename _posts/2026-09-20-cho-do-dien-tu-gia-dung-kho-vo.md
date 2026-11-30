@@ -27,7 +27,7 @@ Chỉ hướng lên trên và ghi mũi tên lên hộp bằng bút nếu hộp c
 
 Hộp nhỏ gọn (quạt, ấm siêu tốc, nồi chiên cỡ vừa) buộc lên bệ cốp sau bằng dây chun rộng hai vòng, chốt vào khung xe. Hộp cao hơn ba mươi cm thì thêm hai cột chống nghiêng bằng cách buộc chéo hình chữ X qua đỉnh hộp xuống hai bên hông xe, kiểu buộc này giữ hộp thẳng đứng qua từng cú phanh. Hộp thấp dài (loại máy cắt cỏ, thùng loa nằm) có thể buộc nằm ngang trên cốp, mặt có chữ hướng lên, và kẹp hai đầu bằng các túi đồ mềm làm vật chèn.
 
-Màn hình máy tính là món khó nhất: luôn giữ thẳng đứng theo đúng hướng mũi tên trên hộp, nghiêng nhẹ lưng dựa vào lưng người ngồi sau nếu có người đi cùng, với lớp khăn tắm đệm giữa. Một mình thì buộc vào bên hông xe phía trong cùng, sát với đuôi xe, hướng màn hình quay vào thân xe để kính được bảo vệ bằng chính thân xe. Không bao giờ để màn hình nằm phẳng trên cốp, vì mọi rung động sốc trực diện vào mặt kính, đây là hướng làm vỡ màn hình nhanh nhất.
+[Màn hình máy tính](/ky-nang/2026/10/10/cho-man-hinh-may-tinh-tren-xe-may-boc-va-giu-huong/) là món khó nhất: luôn giữ thẳng đứng theo đúng hướng mũi tên trên hộp, nghiêng nhẹ lưng dựa vào lưng người ngồi sau nếu có người đi cùng, với lớp khăn tắm đệm giữa. Một mình thì buộc vào bên hông xe phía trong cùng, sát với đuôi xe, hướng màn hình quay vào thân xe để kính được bảo vệ bằng chính thân xe. Không bao giờ để màn hình nằm phẳng trên cốp, vì mọi rung động sốc trực diện vào mặt kính, đây là hướng làm vỡ màn hình nhanh nhất.
 
 Bình ắc quy hay các thiết bị có chất lỏng (máy rửa xe mini, bình ẩm) để thẳng đứng theo hướng gốc, nắp kín, và đặt ở vị trí thấp nhất có thể trên xe. Chất lỏng trong bình đựng chuyển động theo quán tính, làm lệch trọng tâm xe bất thường trong cua và phanh.
 
@@ -35,7 +35,7 @@ Bình ắc quy hay các thiết bị có chất lỏng (máy rửa xe mini, bìn
 
 Đi chậm hơn bình thường một mức và đều, khoảng cách với xe trước gấp đôi, phanh sớm và nhẹ. Mọi cú sốc mà đồ điện tử nhận trên đường đều đến từ hai nguồn: ổ gà và phanh gấp, và cả hai đều kiểm soát được bằng cách đi. Người chở đồ dễ vỡ nên nói chuyện với dòng xe bằng đèn xi nhan sớm, cho các xe xung quanh biết mình di chuyển thận trọng, tránh bị ép chạy theo nhịp người khác.
 
-Chọn tuyến đường quen và đã biết vị trí các đoạn xóc, thà dài thêm một km qua đường nhựa phẳng còn hơn đi tắt qua đoạn đá dăm đang vá đường. Qua gờ giảm tốc thì cân bằng tốc độ ở mức thấp nhất mà xe không chết máy, gần như rà phanh lết qua, vì gờ giảm tốc đi nhanh là cú sốc lớn nhất mà hộp hàng nhận trên đường phố.
+Chọn tuyến đường quen và đã biết vị trí các đoạn xóc, thà dài thêm một km qua đường nhựa phẳng còn hơn đi tắt qua đoạn đá dăm đang vá đường. [Qua gờ giảm tốc](/ky-nang/2026/10/15/qua-go-giam-toc-va-o-ga-bang-xe-may-nha-ga-dung-nhe-va-giu-tay-lai-long/) thì cân bằng tốc độ ở mức thấp nhất mà xe không chết máy, gần như rà phanh lết qua, vì gờ giảm tốc đi nhanh là cú sốc lớn nhất mà hộp hàng nhận trên đường phố.
 
 Gió lớn và đường trống là tổ hợp dễ quên: xe chạy nhanh trên đường trường tạo gió tương đối mạnh, đủ bứt các mối băng keo và làm lung lay dây buộc hộp nhẹ. Nếu phải đi đường dài trống, thêm một vòng dây chun thứ ba và định kỳ dừng kiểm tra độ căng dây mỗi mười lăm phút.
 
@@ -47,7 +47,7 @@ Mở hộp kiểm tra ngay trong ngày, chứ không để vài ngày sau: hầu
 
 ## Những món không nên chở bằng xe máy
 
-Đàn tính thì phần còn lại của gia đình chịu, và sự thật thẳng thắn là một số món không nên chở bằng xe máy dù có kỹ năng: tủ lạnh, máy giặt, tivi lớn, bàn ghế. Các món này vượt cả ba giới hạn: khối lượng làm xe mất kiểm soát, kích thước che tầm nhìn và đèn tín hiệu, và giá trị đủ cao để một cú va nhẹ thành thiệt hại lớn. Thuê xe tải chở nhỏ hoặc nhờ giao hàng của cửa hàng luôn là khoản đầu tư đúng cho các món cỡ lớn, và người bán hàng nghiêm túc sẽ nói thẳng điều đó với khách đi xe máy.
+Đàn tính thì phần còn lại của gia đình chịu, và sự thật thẳng thắn là một số món không nên chở bằng xe máy dù có kỹ năng: tủ lạnh, máy giặt, tivi lớn, bàn ghế. Các món này vượt cả ba giới hạn: khối lượng làm xe mất kiểm soát, [kích thước che tầm nhìn và đèn tín hiệu](/an-toan-phap-ly/2026/09/30/quy-dinh-cho-hang-cong-kenh-tren-xe-may/), và giá trị đủ cao để một cú va nhẹ thành thiệt hại lớn. Thuê xe tải chở nhỏ hoặc nhờ giao hàng của cửa hàng luôn là khoản đầu tư đúng cho các món cỡ lớn, và người bán hàng nghiêm túc sẽ nói thẳng điều đó với khách đi xe máy.
 
 Nguyên tắc cắt ngọt: nếu món hàng khiến mình phải ngồi lệch khỏi vị trí lái, hoặc che khuất gương, hoặc không thể đặt cả hai chân xuống đất khi dừng, thì nó không thuộc về chuyến xe máy này.
 

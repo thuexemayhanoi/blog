@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Đồng hồ xe Sirius không phức tạp, nhưng với người mới làm quen xe số thì lúc đang chạy giữa phố Hà Nội lại là lúc khó đọc nhất. Mắt phải nhìn đường, tay phải giữ ga và côn tay chưa có, chân lo vào số, còn trên mặt đồng hồ thì kim, đèn và ký hiệu nhấp nháy. Bài này không hướng dẫn ghi số km lúc nhận xe, mà tập trung vào chuyện đọc đồng hồ khi xe đang lăn bánh: liếc vào đâu, mỗi đèn nói gì và khi nào cần làm gì ngay.
+Đồng hồ xe Sirius cho biết tốc độ, lượng xăng còn lại, xe có đang ở số N không (có đời hiện cả số đang vào), xi nhan còn nháy không và đèn pha xa có đang bật không. Với người mới làm quen xe số, lúc đang chạy giữa phố Hà Nội lại là lúc khó đọc nhất: mắt phải nhìn đường, tay phải giữ ga, chân lo vào số, còn trên mặt đồng hồ thì kim, đèn và ký hiệu nhấp nháy. Bài này không hướng dẫn ghi số km lúc nhận xe, mà tập trung vào chuyện đọc đồng hồ khi xe đang lăn bánh: liếc vào đâu, mỗi đèn nói gì và khi nào cần làm gì ngay.
 
 Nếu bạn cần cách đọc đồng hồ để ghi lúc nhận và trả xe, đã có bài [đọc đồng hồ Honda Wave để ghi lúc nhận, trả xe](/xe-may/2026/10/14/doc-dong-ho-honda-wave-den-bao-so-kim-xang-va-so-km-de-ghi-luc-nhan-tra-xe/), cách làm áp dụng được cho Sirius. Với xe ga, xem thêm bài [đọc đồng hồ Honda Air Blade thuê](/xe-may/2026/10/14/doc-dong-ho-honda-air-blade-thue-muc-xang-den-bao-va-khi-nao-nen-dung-xe-hoi-tie/).
 

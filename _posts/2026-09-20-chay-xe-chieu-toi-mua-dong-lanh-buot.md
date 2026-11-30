@@ -33,7 +33,7 @@ Ngồi tư thế gập người sát tay lái giảm diện tích đón gió và
 
 ## Đèn và tầm nhìn chiều tối đông
 
-Mùa đông sương và mưa phùn chiều làm không khí mờ đục, đèn xe mình yếu hơn cảm giác, và mọi xe quanh mình cũng vậy. Bật đèn sớm, kiểm tra cả đèn hậu, và lau đèn pha trước khi lên đường nếu xe đỗ ngoài trời bụi. Sương chiều còn tạo hiệu ứng đèn loang, chóa các đèn ngược chiều trong quầng mờ, giảm tốc độ trong sương dày và không nhìn thẳng vào đèn xe ngược chiều mà nhìn về phía lề phải của làn mình. Mưa phùn kèm rét làm mặt kính mũ bảo hiểm mờ hơi nước từ chính hơi thở mình, cứ mười lăm phút có một quãng lau kính ở chỗ an toàn, hoặc hé kính một khe nhỏ nếu mũ không có khí thoát.
+Mùa đông sương và mưa phùn chiều làm không khí mờ đục, đèn xe mình yếu hơn cảm giác, và mọi xe quanh mình cũng vậy. Bật đèn sớm, kiểm tra cả đèn hậu, và lau đèn pha trước khi lên đường nếu xe đỗ ngoài trời bụi. Sương chiều còn tạo hiệu ứng đèn loang, chóa các đèn ngược chiều trong quầng mờ, giảm tốc độ trong sương dày và không nhìn thẳng vào đèn xe ngược chiều mà nhìn về phía lề phải của làn mình. Mưa phùn kèm rét làm [mặt kính mũ bảo hiểm mờ hơi nước](/ky-nang/2026/10/15/kinh-mu-bao-hiem-mo-hoi-khi-troi-mua-lanh-giu-tam-nhin-ma-van-lai-an-toan/) từ chính hơi thở mình, cứ mười lăm phút có một quãng lau kính ở chỗ an toàn, hoặc hé kính một khe nhỏ nếu mũ không có khí thoát.
 
 ## Xe máy trong rét đỉnh điểm
 
@@ -41,11 +41,11 @@ Xe máy cũng khởi động khó hơn trong rét: để máy nổ không tải 
 
 ## Về tới nhà: các việc sau chuyến rét
 
-Chuyến chiều đông kết thúc không phải khi về tới cửa nhà mà khi cơ thể hồi phục. Vào nhà, thay ngay quần áo ướt sương, uống nước ấm, và đừng tắm nước nóng ngay lập tức với người đang run, để cơ thể ổn định mười lăm phút trước. Kiểm tra xe: rác và sương ẩm làm ướt dây xích, lau khô và nhớ tra lại dầu xích nếu chiều đó đi mưa phùn. Cất xe chỗ khô, vì đỗ ẩm qua đêm là mồi cho sáng mai lại khó nổ.
+Chuyến chiều đông kết thúc không phải khi về tới cửa nhà mà khi cơ thể hồi phục. Vào nhà, thay ngay quần áo ướt sương, uống nước ấm, và đừng tắm nước nóng ngay lập tức với người đang run, để cơ thể ổn định mười lăm phút trước. Kiểm tra xe: rác và sương ẩm làm ướt dây xích, lau khô và nhớ tra lại dầu xích nếu chiều đó đi mưa phùn. Cất xe chỗ khô, vì đỗ ẩm qua đêm là mồi cho [sáng mai lại khó nổ](/thue-xe/2026/10/14/mua-dong-ha-noi-di-lam-som-bang-xe-may-ret-buot-suong-mu-va-xe-kho-no-buoi-sang/).
 
 ## Ăn uống và năng lượng trước khi ra đường
 
-Rét chiều tối đánh vào người đang cạn năng lượng mạnh hơn nhiều so với người còn đầy. Nếu biết chiều nay sẽ chạy xe xa trong lạnh, hãy ăn chút gì ấm và đủ chất trước khi lên xe chứ không nhịn đói về nhà ăn bữa tối. Một bát phở nóng, tô cháo, hay thậm chí ly sữa nóng trước giờ tan tầm giúp cơ thể có nhiên liệu để duy trì thân nhiệt trong bốn mươi phút tới một tiếng trên yên xe. Người nhịn đói đi xe rét thường nhận ra tay chân bắt đầu tê sớm hơn hẳn, vì cơ thể không còn calo để đốt giữ ấm, và tâm trí cũng lơ đãng hơn, dễ bỏ qua các mối nguy trên đường như xe ôm đỗ lấn làn hay hố ga không nắp.
+Rét chiều tối đánh vào người đang cạn năng lượng mạnh hơn nhiều so với người còn đầy. Nếu biết chiều nay sẽ chạy xe xa trong lạnh, hãy ăn chút gì ấm và đủ chất trước khi lên xe chứ không nhịn đói về nhà ăn bữa tối. Một bát phở nóng, tô cháo, hay thậm chí ly sữa nóng trước giờ tan tầm giúp cơ thể có nhiên liệu để duy trì thân nhiệt trong bốn mươi phút tới một tiếng trên yên xe. Người nhịn đói đi xe rét thường nhận ra tay chân bắt đầu tê sớm hơn hẳn, vì cơ thể không còn calo để đốt giữ ấm, và tâm trí cũng lơ đãng hơn, dễ bỏ qua các mối nguy trên đường như xe ôm đỗ lấn làn hay [hố ga không nắp](/ky-nang/2026/10/10/ho-ga-khong-nap-tren-duong-tranh-va-giu-lai/).
 
 Nước uống cũng đáng chú ý. Rét làm ít khát nên nhiều người cả buổi chiều không uống gì, nhưng cơ thể mất nước qua hơi thở lạnh vẫn diễn ra, và mất nước nhẹ cũng khiến người uể oải, tay lái chậm phản xạ. Uống nước ấm trước khi đi, mang theo một chai nhỏ đựng nước ấm cầm tay nếu đường dài, và tránh cà phê đặc lúc chiều muộn nếu bạn là người nhạy caffeine, vì run tay vì cà phê cộng thêm run tay vì rét là combo tệ cho tay lái.
 

@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Lần đầu thuê xe, bạn được dắt ra một chiếc tay ga trước cửa tiệm ở Long Biên, nhìn xuống đuôi xe thấy một dãy chữ và số mà không rõ phần nào nói lên điều gì. Biết cách đọc biển số xe máy giúp bạn nhận ra xe đăng ký ở đâu, hiểu màu nền tấm biển, và so biển với giấy đăng ký trước khi lăn bánh.
+Cách đọc biển số xe máy mẫu đang cấp: hàng trên là ký hiệu địa phương nơi đăng ký (xe Hà Nội mang số 29 đến 33 hoặc 40), gạch ngang rồi sê-ri; hàng dưới là năm chữ số thứ tự đăng ký. Màu nền tấm biển xe máy cho biết nhóm chủ xe, phổ biến nhất là nền trắng chữ đen.
+
+Lần đầu thuê xe, bạn được dắt ra một chiếc tay ga trước cửa tiệm ở Long Biên, nhìn xuống đuôi xe thấy một dãy chữ và số. Đọc được dãy đó, bạn so được biển với giấy đăng ký trước khi lăn bánh.
 
 Phần màu nền và mã định danh dưới đây trích nguyên văn Luật số 36/2024/QH15. Phần ký hiệu địa phương và sê-ri là tóm tắt từ các trang tra cứu dẫn Thông tư của Bộ Công an, chưa đối chiếu Công báo.
 

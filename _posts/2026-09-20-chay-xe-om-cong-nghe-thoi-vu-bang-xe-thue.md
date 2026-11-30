@@ -23,7 +23,7 @@ Xe chạy ôm công nghệ đi khác xe đi chơi: một trăm hai trăm cây s�
 
 ## Chi phí thật của ca chạy bằng xe thuê
 
-Tính đủ các khoản trước khi bắt đầu, vì mô hình chỉ đáng giá khi còn dư sau mọi chi phí. Giá thuê tháng chia ra mỗi ngày. Nhiên liệu theo quãng đường thực tế từng ngày. Phí gửi xe ở các điểm đón khách. Một khoản dự phòng sửa chữa vặt và ngày mưa to không chạy được. Cuối cùng là phần ăn và nước giữa ca, khoản mà nhiều người xem là không tính nhưng lại là chi phí thật của việc ngồi trên xe tám tiếng. Sau tuần chạy đầu, chốt bảng này lại với số liệu thật. Nếu thấy biên dư quá mỏng, cân nhắc đổi khung giờ hoặc khu vực chạy thay vì kéo dài giờ, vì giờ mệt cho thu nhập giảm dần còn rủi ro tăng dần.
+Tính đủ các khoản trước khi bắt đầu, vì mô hình chỉ đáng giá khi còn dư sau mọi chi phí. [Giá thuê tháng](/thue-xe/thue-thang/) chia ra mỗi ngày. Nhiên liệu theo quãng đường thực tế từng ngày. Phí gửi xe ở các điểm đón khách. Một khoản dự phòng sửa chữa vặt và ngày mưa to không chạy được. Cuối cùng là phần ăn và nước giữa ca, khoản mà nhiều người xem là không tính nhưng lại là chi phí thật của việc ngồi trên xe tám tiếng. Sau tuần chạy đầu, chốt bảng này lại với số liệu thật. Nếu thấy biên dư quá mỏng, cân nhắc đổi khung giờ hoặc khu vực chạy thay vì kéo dài giờ, vì giờ mệt cho thu nhập giảm dần còn rủi ro tăng dần.
 
 ## An toàn khi chở hành khách
 
@@ -31,7 +31,7 @@ Chở khách khác chở người quen: bạn chịu trách nhiệm cho một ng
 
 ## Pin, điện thoại và các ca liên tục
 
-Công cụ của nghề nằm gọn trên điện thoại, nên quản lý pin là quản lý việc. Máng sạc trên xe với bộ đổi điện cần hoạt động ổn định, và dây sạc dự phòng để trong cốp. Chạy ca liên tục khiến pin nóng là chuyện thường, cho máy nghỉ lúc ăn trưa thay vì sạc lướt web. Về điện thoại, gói dữ liệu cần đủ cho cả tháng, hết dữ liệu giữa ca là mất chuyến. Chia màn hình ứng dụng gọn, tắt thông báo không cần thiết, vì mỗi lần liếc màn hình là một lần rời mắt khỏi đường, và tài xế ôm công nghệ liếc màn hình nhiều lần mỗi giờ. Đặt chế độ tự động nhận chuyến nếu ứng dụng có, để quyết định đừng xảy ra khi tay đang cầm lái.
+Công cụ của nghề nằm gọn trên điện thoại, nên quản lý pin là quản lý việc. [Máng sạc trên xe với bộ đổi điện](/thue-xe/2026/10/14/lap-gia-do-dien-thoai-va-cong-sac-len-xe-thue-thang-loai-kep-khong-khoan-va-luu/) cần hoạt động ổn định, và dây sạc dự phòng để trong cốp. Chạy ca liên tục khiến pin nóng là chuyện thường, cho máy nghỉ lúc ăn trưa thay vì sạc lướt web. Về điện thoại, gói dữ liệu cần đủ cho cả tháng, hết dữ liệu giữa ca là mất chuyến. Chia màn hình ứng dụng gọn, tắt thông báo không cần thiết, vì mỗi lần liếc màn hình là một lần rời mắt khỏi đường, và tài xế ôm công nghệ liếc màn hình nhiều lần mỗi giờ. Đặt chế độ tự động nhận chuyến nếu ứng dụng có, để quyết định đừng xảy ra khi tay đang cầm lái.
 
 ## Sức khỏe của người chạy: phần hay bị bỏ quên
 

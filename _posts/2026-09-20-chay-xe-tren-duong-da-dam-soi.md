@@ -39,7 +39,7 @@ Cua trên đường sỏi là thao tác sai nhiều nhất: người lái quen m
 
 ## Những tình huống thường gặp
 
-Đoạn đường đang thi công thường có tấm tôn hoặc ván thép trải tạm. Kim loại trơn, nhất là khi ướt hoặc phủ bụi đá, và các mép tôn nhô lên thành bậc. Chạy qua tôn: vuông góc với mép tôn, tốc độ chậm, không phanh và không ga trên tấm. Đây là chi tiết gây ngã phổ biến nhất tại các công trình nội thành.
+[Đoạn đường đang thi công](/ky-nang/2026/10/15/di-qua-doan-duong-dang-thi-cong-tam-thep-lot-duong-rao-chan-va-lan-bi-thu-hep/) thường có tấm tôn hoặc ván thép trải tạm. Kim loại trơn, nhất là khi ướt hoặc phủ bụi đá, và các mép tôn nhô lên thành bậc. Chạy qua tôn: vuông góc với mép tôn, tốc độ chậm, không phanh và không ga trên tấm. Đây là chi tiết gây ngã phổ biến nhất tại các công trình nội thành.
 
 Đường sỏi sau mưa là hỗn hợp đá và bùn trơn như xà phòng. Nếu buộc phải đi, giảm tốc xuống mức tối thiểu, đi giữa vệt bánh xe cũ, và tuyệt đối tránh phanh trước. Người đi lại thường xuyên vùng ven thường đợi nắng ráo nửa ngày cho đá se lại; một giờ chờ đợi đổi lấy cả đầu gối là thương vụ tốt.
 

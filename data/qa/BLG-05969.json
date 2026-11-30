@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1338,
+  "word_count": 1369,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-can-cuoc-cong-dan-gan-chip-con-han-co-bat-buoc-doi-sang-the-can-cuoc-mau-moi-de.md",
-  "content_sha256": "4f553f059eaf01ce42ece5d0f8f4131d85c13a1ee5afd63c8889c10fe07fd9ed",
+  "content_sha256": "c5afd4b9d9da0a28bd17eb3f2c5e1e93f3d2d65246fbea7774c66291258f6653",
   "matrix_row_sha256": "260054a2197f2bc9806cb6e52284ffa86a90229a39cd97791780c39393fa3d1d",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-21T07:06:47+00:00"
+  "published_at": "2026-10-21T07:06:47+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O1",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261129-seo-o1",
+    "revised_at": "2026-11-29T18:06:50+00:00",
+    "previous_evidence_sha256": "e986252c9972c41df999674475521d262a1bb98623c55adfa91b6785973652bf",
+    "previous_content_sha256": "4f553f059eaf01ce42ece5d0f8f4131d85c13a1ee5afd63c8889c10fe07fd9ed",
+    "previous_matrix_row_sha256": "260054a2197f2bc9806cb6e52284ffa86a90229a39cd97791780c39393fa3d1d",
+    "new_content_sha256": "c5afd4b9d9da0a28bd17eb3f2c5e1e93f3d2d65246fbea7774c66291258f6653",
+    "edit_count": 4,
+    "edits_sha256": "476bd06e9da9569e5fe26a303019fdc96e2ba2a8154fd81bebd0da5fdf7f5e55",
+    "chars_changed": 841,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "bb9a889d02b3f6e2c74ec7e416cf84bee4359939",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

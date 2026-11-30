@@ -15,11 +15,13 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Đang chạy trên đường Nguyễn Văn Cừ, liếc xuống đồng hồ thấy đèn FI Sirius nhấp nháy, phản xạ đầu tiên của nhiều người là tấp vào lề và tắt máy ngay. Có lúc đó là việc đúng, có lúc chỉ cần giảm ga và chạy chậm về cửa hàng. Khác biệt nằm ở việc bạn đọc đúng đèn và quan sát xe trong một phút tiếp theo. Bài này nói rõ đèn ấy báo gì, năm thứ cần nhìn để quyết định, và những việc người thuê xe không nên tự làm.
+Đèn FI Sirius nhấp nháy nghĩa là đèn báo của hệ thống phun xăng đang phát mã lỗi để thợ đọc. Nếu máy vẫn nổ đều, vặn ga không hụt, không có mùi xăng hay tiếng lạ, bạn có thể chạy chậm về cửa hàng; máy giật, hụt ga hoặc tắt giữa chừng thì dừng ở chỗ an toàn và gọi cửa hàng.
+
+Đang chạy trên đường Nguyễn Văn Cừ, liếc xuống đồng hồ thấy đèn này nhấp nháy, phản xạ đầu tiên của nhiều người là tấp vào lề và tắt máy ngay. Có lúc đó là việc đúng, có lúc chỉ cần giảm ga và chạy chậm về cửa hàng. Khác biệt nằm ở việc bạn đọc đúng đèn và quan sát xe trong một phút tiếp theo. Bài này nói rõ đèn ấy báo gì, năm thứ cần nhìn để quyết định, và những việc người thuê xe không nên tự làm.
 
 ## Đèn FI Sirius nhấp nháy nghĩa là gì: đọc đúng đèn trước khi lo
 
-Trên đồng hồ Sirius bản phun xăng điện tử có một đèn hình động cơ màu vàng cam, là đèn báo của hệ thống phun xăng. Khi bật chìa, đèn sáng vài giây rồi tắt: đó là bước tự kiểm tra, hoàn toàn bình thường. Nếu bật chìa mà đèn không sáng lên chút nào, có thể bóng hỏng, không nguy hiểm nhưng nên báo cửa hàng để sửa, vì sau này có lỗi thật bạn sẽ không được báo.
+Trên đồng hồ Sirius bản phun xăng điện tử có một đèn hình động cơ màu vàng cam, là đèn báo của hệ thống phun xăng. Khi nói xe Sirius FI báo đèn vàng, người ta thường nói tới chính đèn này. Khi bật chìa, đèn sáng vài giây rồi tắt: đó là bước tự kiểm tra, hoàn toàn bình thường. Nếu bật chìa mà đèn không sáng lên chút nào, có thể bóng hỏng, không nguy hiểm nhưng nên báo cửa hàng để sửa, vì sau này có lỗi thật bạn sẽ không được báo.
 
 Đèn sáng liên tục khi đang chạy nghĩa là bộ điều khiển đã ghi nhận một lỗi ở cảm biến hay mạch nào đó; xe thường vẫn chạy được ở chế độ dự phòng, máy có thể yếu hơn một chút. Đèn nhấp nháy theo nhịp, lúc dài lúc ngắn, là xe đang phát mã lỗi để thợ đọc bằng cách đếm nhịp. Người thuê không cần giải mã, chỉ cần ghi nhớ đèn sáng liên tục hay nháy, và nháy bắt đầu từ lúc nào. Đừng nhầm đèn này với đèn báo xăng, đèn báo số không hay đèn pha trên cùng mặt đồng hồ.
 

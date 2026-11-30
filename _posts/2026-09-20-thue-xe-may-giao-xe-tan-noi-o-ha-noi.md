@@ -37,13 +37,13 @@ Thứ ba là chuẩn bị giấy tờ và tiền cọc sẵn sàng tại chỗ. 
 
 Nhiều người lỏng tay hơn khi nhận xe tại nhà so với khi đến cửa hàng, nhưng đây là lúc cần làm ngược lại. Vì bạn không có cơ hội thứ hai để quay lại mặt bằng của cửa hàng, mọi vấn đề về tình trạng xe cần được phát hiện ngay khi người giao xe còn ở đó.
 
-Hãy đi quanh xe, kiểm tra vết trầy xước, thử phanh, đèn, còi và nổ máy nghe tiếng chạy. Người giao xe sẽ ghi các vết xước có sẵn vào biên bản, và bạn nên chụp ảnh xe từ nhiều góc trước khi để họ rời đi. Ảnh chụp tại thời điểm nhận xe là bằng chứng tốt nhất khi có tranh luận lúc trả xe về các hư hỏng có từ trước hay phát sinh trong thời gian thuê.
+Hãy đi quanh xe, kiểm tra vết trầy xước, thử phanh, đèn, còi và nổ máy nghe tiếng chạy. Người giao xe sẽ [ghi các vết xước có sẵn vào biên bản](/thue-xe/2026/10/14/ghi-vet-xuoc-cu-vao-hop-dong-thue-xe-cach-mo-ta-bang-chu-de-hai-ben-cung-hieu/), và bạn nên chụp ảnh xe từ nhiều góc trước khi để họ rời đi. Ảnh chụp tại thời điểm nhận xe là bằng chứng tốt nhất khi có tranh luận lúc trả xe về các hư hỏng có từ trước hay phát sinh trong thời gian thuê.
 
 Xăng cũng cần thống nhất ngay. Hỏi xe đang ở mức nào và yêu cầu chỉ trạm xăng gần nhất trong trường hợp bạn cần đổ ngay. Với xe điện hoặc xe 50cc, hãy hỏi rõ cách sạc hoặc trạm sạc gần địa điểm của bạn, vì các dòng xe này có đặc thù vận hành riêng được trình bày trong bài so sánh [xe số, xe tay ga và xe 50cc]({{ site.baseurl }}{% post_url 2026-09-13-xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao %}/).
 
 ## Trả xe tại địa điểm của bạn
 
-Trước giờ trả, hãy nhắn cho cửa hàng để chốt thời gian và địa điểm. Nếu bạn muốn trả xe ở địa chỉ khác địa điểm nhận, báo trước là điều bắt buộc, vì cửa hàng cần cân nhắc quãng đường thu hồi xe. Một số nơi tính thêm phí cho việc này, và mức phí chỉ được xác nhận qua trao đổi trực tiếp.
+Trước giờ trả, hãy nhắn cho cửa hàng để chốt thời gian và địa điểm. Nếu bạn muốn [trả xe ở địa chỉ khác địa điểm nhận](/thue-xe/nhan-tra-xe/), báo trước là điều bắt buộc, vì cửa hàng cần cân nhắc quãng đường thu hồi xe. Một số nơi tính thêm phí cho việc này, và mức phí chỉ được xác nhận qua trao đổi trực tiếp.
 
 Tình trạng xe lúc trả cũng nên được hai bên cùng kiểm tra, tương tự lúc nhận. Chụp ảnh sau khi trả và giữ lại tin nhắn xác nhận của cửa hàng; tiền cọc được hoàn trả theo điều khoản hợp đồng sau khi bàn giao xe và hoàn thành các nghĩa vụ liên quan. Nếu dự kiến trả muộn, hãy báo sớm để xác nhận lại thời gian và các khoản phát sinh (nếu có) theo hợp đồng hoặc thỏa thuận.
 

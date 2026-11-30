@@ -15,7 +15,7 @@ campaign: hanoi-seo-480
 
 ## Vì sao điện thoại hay rơi trên xe
 
-Bốn tình huống rơi phổ biến: giá đỡ lỏng do rung động dài ngày, điện thoại để trên đùi hoặc trong túi áo rộng khi ngồi trên xe, cầm điện thoại vừa đi vừa tra bản đồ, và lấy điện thoại khỏi giá đỡ lúc xe chưa dừng hẳn. Cả bốn đều phòng được. Đáng chú ý là giá đỡ: loại rẻ tiền sau vài tháng rung theo ổ gà làm ốc lỏng và cơ cấu kẹp mòn, và người dùng ít khi kiểm tra lại. Mỗi tuần một lần bẻ thử giá đỡ bằng tay, nếu có độ lỏng thì siết hoặc thay, công việc mất một phút.
+Bốn tình huống rơi phổ biến: giá đỡ lỏng do rung động dài ngày, điện thoại để trên đùi hoặc trong túi áo rộng khi ngồi trên xe, [cầm điện thoại vừa đi vừa tra bản đồ](/an-toan-phap-ly/2026/10/15/gan-dien-thoai-len-gia-do-xem-ban-do-khi-chay-xe-may-luat-cam-cam-tay-su-dung-co/), và lấy điện thoại khỏi giá đỡ lúc xe chưa dừng hẳn. Cả bốn đều phòng được. Đáng chú ý là giá đỡ: loại rẻ tiền sau vài tháng rung theo ổ gà làm ốc lỏng và cơ cấu kẹp mòn, và người dùng ít khi kiểm tra lại. Mỗi tuần một lần bẻ thử giá đỡ bằng tay, nếu có độ lỏng thì siết hoặc thay, công việc mất một phút.
 
 ## Quyết định trong ba giây đầu sau khi rơi
 
@@ -35,7 +35,7 @@ Màn hình đen hoàn toàn giữa kỳ thuê xe là rắc rối có hệ thốn
 
 ## Phòng tránh phần cứng: giá đỡ và túi kín
 
-Phòng tránh thì đơn giản và rẻ. Giá đỡ điện thoại nên chọn loại có cơ cấu khóa kép, kẹp bốn phía hoặc càng ôm, và siết lại định kỳ. Với đường dài nhiều ổ gà, thêm một sợi dây đeo nối điện thoại với cổ tay hoặc ghi đông. Không bao giờ để điện thoại trong túi áo ngực hoặc túi quần sau, hai vị trí trượt ra dễ nhất khi ngồi trên xe. Túi niêm phong nhỏ đựng điện thoại móc vào cổ hoặc để trong ngăn cốp kín là phương án tốt cho mưa. Và nếu chỉ cần nghe chỉ đường, dùng tai nghe một bên để tay không phải chạm vào máy suốt chuyến.
+Phòng tránh thì đơn giản và rẻ. [Giá đỡ điện thoại](/thue-xe/2026/10/14/lap-gia-do-dien-thoai-va-cong-sac-len-xe-thue-thang-loai-kep-khong-khoan-va-luu/) nên chọn loại có cơ cấu khóa kép, kẹp bốn phía hoặc càng ôm, và siết lại định kỳ. Với đường dài nhiều ổ gà, thêm một sợi dây đeo nối điện thoại với cổ tay hoặc ghi đông. Không bao giờ để điện thoại trong túi áo ngực hoặc túi quần sau, hai vị trí trượt ra dễ nhất khi ngồi trên xe. Túi niêm phong nhỏ đựng điện thoại móc vào cổ hoặc để trong ngăn cốp kín là phương án tốt cho mưa. Và nếu chỉ cần nghe chỉ đường, dùng tai nghe một bên để tay không phải chạm vào máy suốt chuyến.
 
 ## Phương án định vị và liên lạc dự phòng
 

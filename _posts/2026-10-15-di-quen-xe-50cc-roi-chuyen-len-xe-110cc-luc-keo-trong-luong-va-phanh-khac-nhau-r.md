@@ -15,11 +15,13 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
+Từ xe 50cc lên xe 110cc như Honda Wave, bạn sẽ gặp bốn khác biệt chính: ga nhạy hơn, xe nặng hơn khi dắt, phanh xa hơn ở tốc độ cao, và người lái cần bằng A1.
+
 Nhiều người ở Hà Nội đi xe 50cc từ thời học sinh, rồi khi đủ tuổi và thi xong bằng A1 mới chuyển lên một chiếc xe 110cc như Honda Wave. Lên xe mới, cảm giác đầu tiên thường là xe "bốc" hơn hẳn, nặng hơn khi dắt, và phanh cũng khác. Chuyển từ xe 50cc lên xe 110cc không khó, nhưng vài ngày đầu nếu giữ nguyên thói quen cũ, bạn dễ bị bất ngờ ở những chỗ như ngã tư đông, dốc cầu hay ngõ hẹp. Bài này đi qua từng khác biệt về lực kéo, trọng lượng, phanh và giấy tờ, kèm cách làm quen cho chắc tay.
 
 ## Giấy tờ: xe 110cc cần bằng A1
 
-Xe 50cc là xe gắn máy, còn xe 110cc như Wave là xe mô tô, và người lái cần có giấy phép lái xe hạng A1. Nếu bạn mới chỉ đi xe 50cc mà chưa có bằng, đừng chuyển lên xe lớn hơn cho tới khi có bằng. Những điều cơ bản về giấy tờ khi đi xe 50cc có ở bài [có cần bằng lái khi đi xe 50cc không](/xe-may/2026/09/27/co-can-bang-lai-khi-di-xe-50cc-khong/ "Có cần bằng lái khi đi xe 50cc không"). Khi thuê xe 110cc, mang theo bằng lái và giấy tờ tùy thân để cửa hàng kiểm tra.
+Xe 50cc là xe gắn máy, còn xe 110cc như Wave là xe mô tô, và người lái cần có giấy phép lái xe hạng A1. Nếu bạn mới chỉ đi xe 50cc mà chưa có bằng, đừng chuyển lên xe lớn hơn cho tới khi có bằng. Những điều cơ bản về giấy tờ khi đi xe 50cc có ở bài [có cần bằng lái khi đi xe 50cc không](/xe-may/2026/09/27/co-can-bang-lai-khi-di-xe-50cc-khong/ "Có cần bằng lái khi đi xe 50cc không"). Khi thuê xe 110cc, mang theo bằng lái và giấy tờ tùy thân để cửa hàng kiểm tra; người thuê cần đủ 18 tuổi trở lên.
 
 ## Từ xe 50cc lên xe 110cc: lực kéo và tay ga
 
@@ -68,6 +70,6 @@ Bài viết theo chiều ngược lại, [người quen xe 110cc chuyển sang x
 2. **Ngày thứ hai, thứ ba:** đi những tuyến quen trong phố vào giờ vắng, tránh giờ cao điểm.
 3. **Sau đó:** mới đi giờ đông, qua cầu lớn hay chở người ngồi sau.
 
-Nếu bạn thuê xe để làm quen, Honda Wave có giá ngày 150.000 đồng trên bảng giá của Nguyễn Tú ở 112 Nguyễn Văn Cừ, Long Biên; giá thuê dài ngày thì liên hệ cửa hàng qua số 0942 467 674 để được báo. Thông tin chung về dòng xe này có ở trang [Honda Wave](/xe-may/honda-wave/ "Honda Wave").
+Nếu bạn thuê xe để làm quen, Honda Wave có giá ngày 150.000 đồng, giá tuần 700.000 đồng, giá tháng từ 900.000 đến 1.200.000 đồng trên bảng giá của Nguyễn Tú ở 112 Nguyễn Văn Cừ, Long Biên. Tiền cọc Honda Wave từ 2.000.000 đến 3.000.000 đồng; hãy xác nhận giá và cọc với cửa hàng qua số 0942 467 674 trước khi nhận xe. Thông tin chung về dòng xe này có ở trang [Honda Wave](/xe-may/honda-wave/ "Honda Wave").
 
 Các bài khác về xe nhỏ có ở chuyên mục [xe 50cc](/xe-may/xe-50cc/ "Xe 50cc"), còn toàn bộ thông tin về các dòng xe ở mục [xe máy](/xe-may/ "Xe máy cho thuê ở Hà Nội").

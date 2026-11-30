@@ -15,7 +15,7 @@ Lịch đi sớm không chờ giờ mở cửa: ca sáng ở khu công nghiệp,
 
 ## Phương án một: nhận xe tối hôm trước
 
-Phương án phổ biến và đơn giản nhất: nhận xe buổi tối của ngày hôm trước, tính thuê từ hôm sau hoặc theo thỏa thuận về ngày tính, và sáng sớm xe đã ở sẵn dưới nhà. Khi trao đổi, hỏi rõ cách tính thời gian cho phương án này, vì mỗi nơi có cách tính khác nhau khi xe được giao trước giờ đóng cửa ngày hôm trước, và làm rõ ngay từ đầu tránh mọi ngạc nhiên khi trả xe. Phương án này có thêm một lợi ích ít ai tính: buổi tối nhận xe còn giờ kiểm tra từ từ, thử đèn phanh còi, chỉnh gương theo mình, và phát hiện mọi bất thường còn kịp xử lý trong giờ hoạt động, thay vì sáng sớm phát hiện vấn đề giữa khung giờ gấp.
+Phương án phổ biến và đơn giản nhất: [nhận xe buổi tối của ngày hôm trước](/thue-xe/nhan-tra-xe/), tính thuê từ hôm sau hoặc theo thỏa thuận về ngày tính, và sáng sớm xe đã ở sẵn dưới nhà. Khi trao đổi, hỏi rõ cách tính thời gian cho phương án này, vì mỗi nơi có cách tính khác nhau khi xe được giao trước giờ đóng cửa ngày hôm trước, và làm rõ ngay từ đầu tránh mọi ngạc nhiên khi trả xe. Phương án này có thêm một lợi ích ít ai tính: buổi tối nhận xe còn giờ kiểm tra từ từ, thử đèn phanh còi, chỉnh gương theo mình, và phát hiện mọi bất thường còn kịp xử lý trong giờ hoạt động, thay vì sáng sớm phát hiện vấn đề giữa khung giờ gấp.
 
 ## Phương án hai: nhờ người thân nhận hộ
 
@@ -31,7 +31,7 @@ Nội dung cuộc trao đổi nhận sớm nên gồm: thời gian tính thuê b
 
 ## Chuẩn bị mọi thứ từ tối hôm trước
 
-Buổi sáng trước giờ mở cửa không có chỗ cho việc chuẩn bị, nên tối hôm trước phải hoàn tất: xăng đủ cho chặng đầu hoặc định vị trạm xăng mở sớm trên đường, mũ và găng xếp sẵn cạnh xe, giấy tờ cần mang theo vào túi, và lộ trình đã xem trước. Kiểm tra thời tiết dự báo cho khung giờ đi, vì sương mù sáng sớm hoặc mưa rào đêm thay đổi cả cách đi và trang bị. Nếu đi chuyến dài sớm, chia đồ ra từ tối và chèn vào cốp luôn, sáng chỉ lắp các thứ cuối. Người hay quên nên viết một danh sách ba bốn món quan trọng dán lên cửa: chìa xe, giấy tờ, mũ, điện thoại, vì thời điểm sáu giờ sáng, trí nhớ của mọi người đều hoạt động kém hơn mức tự đánh giá của chính nó, và danh sách giấy nhỏ treo ở cửa ra vào là công cụ đã cứu rất nhiều chuyến đi sớm khỏi việc quay đầu giữa đường.
+Buổi sáng trước giờ mở cửa không có chỗ cho việc chuẩn bị, nên tối hôm trước phải hoàn tất: xăng đủ cho chặng đầu hoặc định vị trạm xăng mở sớm trên đường, mũ và găng xếp sẵn cạnh xe, giấy tờ cần mang theo vào túi, và lộ trình đã xem trước. Kiểm tra thời tiết dự báo cho khung giờ đi, vì [sương mù sáng sớm hoặc mưa rào đêm](/ky-nang/thoi-tiet-va-duong-sa/) thay đổi cả cách đi và trang bị. Nếu đi chuyến dài sớm, chia đồ ra từ tối và chèn vào cốp luôn, sáng chỉ lắp các thứ cuối. Người hay quên nên viết một danh sách ba bốn món quan trọng dán lên cửa: chìa xe, giấy tờ, mũ, điện thoại, vì thời điểm sáu giờ sáng, trí nhớ của mọi người đều hoạt động kém hơn mức tự đánh giá của chính nó, và danh sách giấy nhỏ treo ở cửa ra vào là công cụ đã cứu rất nhiều chuyến đi sớm khỏi việc quay đầu giữa đường.
 
 ## Đi trong khung giờ sáng sớm
 

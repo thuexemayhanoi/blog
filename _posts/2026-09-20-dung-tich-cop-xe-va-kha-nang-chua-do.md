@@ -24,7 +24,7 @@ Lưu ý rằng cốp xe ga có giới hạn tải trọng, thường được gh
 ## Xe số: 
 nhỏ gọn nhưng không có cốp kín
 
-Xe số như Honda Wave không có cốp dưới yên. Không gian để đồ gồm móc treo phía trước, bệ để chân và nếu xe có, giá sau hoặc hộp đồ gắn thêm. Điều này có nghĩa mọi thứ bạn mang theo đều nằm ngoài trời, hoặc phải đeo trên người.
+[Xe số như Honda Wave](/xe-may/honda-wave/) không có cốp dưới yên. Không gian để đồ gồm móc treo phía trước, bệ để chân và nếu xe có, giá sau hoặc hộp đồ gắn thêm. Điều này có nghĩa mọi thứ bạn mang theo đều nằm ngoài trời, hoặc phải đeo trên người.
 
 Với nhiều người, đây không phải vấn đề lớn. Đi làm với một balo để lưng là giải pháp phổ biến nhất ở Hà Nội, không phụ thuộc loại xe. Balo để lưng giữ đồ sát người, không vướng khi xuống xe và luôn trong tầm mắt. Tuy nhiên nếu bạn thường mang theo laptop, hồ sơ giấy quan trọng hoặc đồ dễ hỏng nước, việc không có cốp kín khiến bạn phụ thuộc hoàn toàn vào chất lượng balo và áo mưa.
 
@@ -49,9 +49,9 @@ Với xe thuê, một nguyên tắc đáng nhớ: mọi vật dụng cá nhân �
 
 ## Kiểm tra cốp và phụ kiện khi nhận xe
 
-Khi nhận xe, hãy mở cốp thử, đóng lại và khóa mở vài lần. Những điểm cần chú ý: bản lề nắp cốp có lỏng không, gioăng cao su còn kín không, khóa cốp hoạt động ổn không, và bên trong cốp có còn vật gì của người thuê trước không. Với xe có giá sau, lắc nhẹ để kiểm tra ốc và khung giá có chắc không.
+Khi nhận xe, hãy mở cốp thử, đóng lại và khóa mở vài lần. Những điểm cần chú ý: bản lề nắp cốp có lỏng không, gioăng cao su còn kín không, khóa cốp hoạt động ổn không, và bên trong cốp có còn vật gì của người thuê trước không. Với xe có giá sau, lắc nhẹ để [kiểm tra ốc và khung giá](/thue-xe/2026/10/15/xe-thue-co-gan-thung-sau-thu-khoa-thung-do-chac-gia-bat-va-gioang-chong-nuoc-tru/) có chắc không.
 
-Nếu phát hiện cốp khó mở hoặc bản lề lệch, báo ngay cho cửa hàng để ghi nhận vào biên bản bàn giao, tránh tình huống tranh chấp khi trả xe vì hư hỏng đã có sẵn. Việc ghi rõ tình trạng ban đầu của cốp, khóa và phụ kiện là thói quen đáng giá, tương tự việc chụp ảnh tổng thể chiếc xe trước khi lái đi.
+Nếu phát hiện cốp khó mở hoặc bản lề lệch, báo ngay cho cửa hàng để [ghi nhận vào biên bản bàn giao](/thue-xe/nhan-tra-xe/), tránh tình huống tranh chấp khi trả xe vì hư hỏng đã có sẵn. Việc ghi rõ tình trạng ban đầu của cốp, khóa và phụ kiện là thói quen đáng giá, tương tự việc chụp ảnh tổng thể chiếc xe trước khi lái đi.
 
 ## Chọn loại xe theo nhu cầu chứa đồ trước khi thuê
 

@@ -15,7 +15,7 @@ Hà Nội có mật độ giao thông vào loại cao nhất khu vực, với d�
 
 ## Bảo hộ cá nhân: lớp phòng thủ đầu tiên
 
-Mũ bảo hiểm là trang bị không thương lượng. Chiếc mũ đạt chuẩn, vừa đầu và thắt dây đúng cách giảm thiểu đáng kể chấn thương đầu, loại chấn thương nghiêm trọng nhất và cũng phổ biến nhất trong tai nạn xe máy. Khi nhận xe thuê, hãy chọn chiếc mũ ôm đầu, không lệch khi lắc nhẹ, và kéo quai đến kín. Mũ quá lỏng sẽ rơi hoặc lệch khỏi vị trí bảo vệ ngay khi va chạm đầu tiên.
+Mũ bảo hiểm là trang bị không thương lượng. [Chiếc mũ đạt chuẩn](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/), vừa đầu và thắt dây đúng cách giảm thiểu đáng kể chấn thương đầu, loại chấn thương nghiêm trọng nhất và cũng phổ biến nhất trong tai nạn xe máy. Khi nhận xe thuê, hãy chọn chiếc mũ ôm đầu, không lệch khi lắc nhẹ, và kéo quai đến kín. Mũ quá lỏng sẽ rơi hoặc lệch khỏi vị trí bảo vệ ngay khi va chạm đầu tiên.
 
 Trang phục bảo hộ còn lại gồm quần dài, áo dài tay và giày bít mũi. Những thứ này làm giảm trầy xước da đáng kể khi ngã ở tốc độ thấp, vốn là loại tai nạn thường thấy trong phố. Kính râm hoặc kính rõ giúp mắt không bị côn trùng, bụi và nắng chiếu làm mất tập trung. Nếu đi nhiều ngày, việc đầu tư nhẹ vào găng tay mỏng cũng đáng cân nhắc, vì bản năng chống tay khi ngã khiến lòng bàn tay là nơi trầy đầu tiên.
 
@@ -41,13 +41,13 @@ Tốc độ phù hợp ở nội đô thường dưới bốn mươi km một gi
 
 Đường trơn sau mưa: giảm tốc, tránh phanh gấp, không đạp ly hợp vào cua và tránh các vệt dầu loang tại ngã tư, thường thấy như các vệt cầu vồng trên mặt nhựa ướt. Đi theo vệt bánh xe của xe phía trước cũng là cách né các hố ngập không thấy đáy. Sau đoạn ngập, bóp phanh nhẹ vài lần cho khô trước khi cần đến phanh thật sự.
 
-Đèn xanh nhưng giao thông tắc: không nhốn nhô lên vỉa hè hay đi ngược chiều để đi nhanh hơn vài chục mét, vì các pha đi tắt như thế chiếm tỷ lệ lớn trong các va chạm nhẹ. Chờ dòng chảy là lựa chọn chậm mà an toàn, và trong lúc chờ, giữ khoảng hở với xe phía trước đủ để thoát ra nếu cần.
+Đèn xanh nhưng giao thông tắc: không nhốn nhô [lên vỉa hè hay đi ngược chiều](/an-toan-phap-ly/2026/10/16/tac-duong-gio-cao-diem-lan-sang-phan-duong-nguoc-chieu-bang-xe-may-luat-coi-la-l/) để đi nhanh hơn vài chục mét, vì các pha đi tắt như thế chiếm tỷ lệ lớn trong các va chạm nhẹ. Chờ dòng chảy là lựa chọn chậm mà an toàn, và trong lúc chờ, giữ khoảng hở với xe phía trước đủ để thoát ra nếu cần.
 
 Có va chạm nhẹ hoặc tranh chấp: dừng hẳn, giữ bình tĩnh, không đôi co ngay tại giữa đường gây tắc và rủi ro thêm. Hoán đổi thông tin liên hệ, chụp ảnh hiện trường nếu cần và xử lý theo quy định. Với xe thuê, thông báo cửa hàng về sự cố càng sớm càng tốt, vì họ cần biết tình trạng tài sản của mình và các điều khoản hợp đồng có quy định về trách nhiệm. Nếu bạn muốn nắm rõ phần trách nhiệm trước khi đặt cọc, hãy hỏi trước qua trang [liên hệ]( {{ '/lien-he/' | relative_url }}).
 
 ## Sức khỏe và trạng thái khi lái
 
-Không bao giờ lái xe sau khi uống rượu bia, kể cả lượng nhỏ, vì phản xạ và phán đoán giảm từ trước khi bạn cảm nhận được. Với các ngày đi lâu, mệt mỏi cũng là một dạng suy giảm tương tự: sau ba bốn giờ liên tục trên xe, thời gian phản ứng của bạn chậm đi rõ rệt. Chia chuyến đi thành các chặng có nghỉ, uống nước và ăn nhẹ giữ mức năng lượng ổn định, và nếu buồn ngủ giữa đường, dừng hẳn nghỉ, vì chợp mắt trên yên xe là một trong những tình huống nguy hiểm nhất.
+Không bao giờ [lái xe sau khi uống rượu bia](/an-toan-phap-ly/noi-do-cong/), kể cả lượng nhỏ, vì phản xạ và phán đoán giảm từ trước khi bạn cảm nhận được. Với các ngày đi lâu, mệt mỏi cũng là một dạng suy giảm tương tự: sau ba bốn giờ liên tục trên xe, thời gian phản ứng của bạn chậm đi rõ rệt. Chia chuyến đi thành các chặng có nghỉ, uống nước và ăn nhẹ giữ mức năng lượng ổn định, và nếu buồn ngủ giữa đường, dừng hẳn nghỉ, vì chợp mắt trên yên xe là một trong những tình huống nguy hiểm nhất.
 
 Những người mới đến Hà Nội còn nên lưu ý tác động của thời tiết: nắng gắt mùa hè gây mất nước và chóng mặt, rét đậm mùa đông làm tay chân cứng nhắc. Trang bị theo mùa và chọn khung giờ đi hợp lý, tránh giữa trưa mùa hè và tối muộn mùa đông, là một phần của an toàn ít ai nhắc tới. Chi tiết về việc đối phó nắng nóng và mưa giông khi thuê xe đã được đề cập trong loạt bài kinh nghiệm khác trên trang [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }}).
 

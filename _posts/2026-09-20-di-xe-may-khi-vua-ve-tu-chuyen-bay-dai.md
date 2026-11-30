@@ -31,11 +31,11 @@ Có những tình huống buộc phải đi: việc gia đình, giờ giấc g�
 
 ## Về sân bay bằng xe máy và chuyện để xe qua đêm
 
-Một bài toán thực tế nữa: đi xe máy ra Nội Bài đón chuyến về của chính mình, hoặc để xe máy ở sân bay từ hôm đi. Với người mệt, chặng từ sân bay về nội thành hơn hai mươi cây số đường lớn, xe container và xe khách tuyến dài lưu thông nhiều lúc sáng sớm, là chặng không nên đi trong trạng thái uể oải. Nếu bạn vừa hạ cánh mệt, cân nhắc taxi hoặc xe về điểm trong thành phố, quay lại lấy xe máy hôm sau bằng phương tiện công cộng hoặc nhờ người đưa. Phí một chuyến taxi trong trường hợp này rẻ hơn rất nhiều so với một lần ngủ gật trên đường sân bay.
+Một bài toán thực tế nữa: đi xe máy ra Nội Bài đón chuyến về của chính mình, hoặc [để xe máy ở sân bay từ hôm đi](/ky-nang/2026/10/10/gui-xe-may-o-noi-bai-khi-bay-chuyen-trong-nuoc/). Với người mệt, chặng từ sân bay về nội thành hơn hai mươi cây số đường lớn, xe container và xe khách tuyến dài lưu thông nhiều lúc sáng sớm, là chặng không nên đi trong trạng thái uể oải. Nếu bạn vừa hạ cánh mệt, cân nhắc taxi hoặc xe về điểm trong thành phố, quay lại lấy xe máy hôm sau bằng phương tiện công cộng hoặc nhờ người đưa. Phí một chuyến taxi trong trường hợp này rẻ hơn rất nhiều so với một lần ngủ gật trên đường sân bay.
 
 ## Chuyến bay dài lệch múi giờ: kế hoạch vài ngày đầu
 
-Với người bay từ xa, lệch múi giờ không hết sau một giấc, nó kéo theo vài ngày với các khung giờ cụ thể mắt nặng. Kế hoạch thực tế cho ba ngày đầu: hạn chế cầm lái vào khung giờ đêm theo múi giờ cũ của bạn, vì cơ thể muốn ngủ đúng giờ đó bất chấp trời Hà Nội còn sáng. Cầm lái nhiều vào khung giờ buổi sáng địa phương, ánh sáng ban ngày giúp cơ thể chỉnh đồng hồ nhanh hơn. Không nhận chạy xe đường dài tuần đầu về. Nếu công việc đòi hỏi đi lại nhiều, sắp xếp lịch dày đặc vào giữa ngày, để trống các đầu ngày và cuối ngày, và đi ngủ đúng giờ Hà Nội ngay từ đêm đầu kể cả không buồn ngủ, tránh ngủ bù giờ cũ.
+Với người bay từ xa, [lệch múi giờ không hết sau một giấc](/thue-xe/2026/10/15/vua-xuong-chuyen-bay-dai-den-ha-noi-co-nen-nhan-xe-may-ngay-lech-mui-gio-met-va/), nó kéo theo vài ngày với các khung giờ cụ thể mắt nặng. Kế hoạch thực tế cho ba ngày đầu: hạn chế cầm lái vào khung giờ đêm theo múi giờ cũ của bạn, vì cơ thể muốn ngủ đúng giờ đó bất chấp trời Hà Nội còn sáng. Cầm lái nhiều vào khung giờ buổi sáng địa phương, ánh sáng ban ngày giúp cơ thể chỉnh đồng hồ nhanh hơn. Không nhận chạy xe đường dài tuần đầu về. Nếu công việc đòi hỏi đi lại nhiều, sắp xếp lịch dày đặc vào giữa ngày, để trống các đầu ngày và cuối ngày, và đi ngủ đúng giờ Hà Nội ngay từ đêm đầu kể cả không buồn ngủ, tránh ngủ bù giờ cũ.
 
 ## Người đón và vai trò của họ
 
@@ -51,7 +51,7 @@ Một chi tiết hay bị bỏ qua: hành lý nặng làm chuyến về sau bay 
 
 ## Nhóm người cần đặc biệt cẩn thận hơn
 
-Một số nhóm nên nhân đôi sự thận trọng sau chuyến bay dài. Người lớn tuổi hồi phục lệch múi giờ chậm hơn người trẻ. Người đang dùng thuốc cảm hoặc thuốc khiến buồn ngủ không nên cầm lái trong ngày đầu về. Người có tiền chứng đau nửa đầu do thay đổi áp suất khoang bay thường gặp cơn đau trong ngày về, và đau đầu là trạng thái cầm lái kém. Người đi công tác về đêm rồi sáng lại họp sớm nên sắp xếp lại lịch, vì chuỗi thiếu ngủ cộng dồn là kiểu mệt nguy hiểm nhất mà mọi người hay xem nhẹ. Với các nhóm này, nguyên tắc đơn giản: chuyến về sau bay dài nên có người khác lái, hoặc chuyển sang phương án không tự lái.
+Một số nhóm nên nhân đôi sự thận trọng sau chuyến bay dài. Người lớn tuổi hồi phục lệch múi giờ chậm hơn người trẻ. Người đang [dùng thuốc cảm hoặc thuốc khiến buồn ngủ](/chia%20s%E1%BA%BB/2026/09/19/di-xe-may-khi-dang-om-hoac-dung-thuoc-gay-buon-ngu/) không nên cầm lái trong ngày đầu về. Người có tiền chứng đau nửa đầu do thay đổi áp suất khoang bay thường gặp cơn đau trong ngày về, và đau đầu là trạng thái cầm lái kém. Người đi công tác về đêm rồi sáng lại họp sớm nên sắp xếp lại lịch, vì chuỗi thiếu ngủ cộng dồn là kiểu mệt nguy hiểm nhất mà mọi người hay xem nhẹ. Với các nhóm này, nguyên tắc đơn giản: chuyến về sau bay dài nên có người khác lái, hoặc chuyển sang phương án không tự lái.
 
 ## Tóm lại về lái xe sau chuyến bay
 

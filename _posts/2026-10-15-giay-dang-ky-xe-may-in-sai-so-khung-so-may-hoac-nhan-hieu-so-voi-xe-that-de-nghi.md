@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đăng ký xe in sai số khung là chuyện làm người mua xe máy giật thót khi so giấy với chiếc xe thật. Số khung hay số máy lệch một ký tự, nhãn hiệu ghi khác, hoặc một dòng thông tin không khớp với xe. Họ hỏi lỗi do ai, có phải đổi giấy không, đổi ở đâu và trong lúc chờ có đi xe được không. Bài đọc Điều 39 và Điều 43 của Luật Trật tự, an toàn giao thông đường bộ và Điều 6, 18, 19, 20 và 31 của Thông tư 79/2024/TT-BCA, nói điều bài không kết luận và gợi ý cách chuẩn bị. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Đăng ký xe in sai số khung, số máy hay nhãn hiệu so với xe thật thì nên chụp ảnh giấy cùng số trên xe, không tự sửa số và hỏi cơ quan đăng ký xe nơi đã cấp. Điều 18 Thông tư 79/2024/TT-BCA không liệt kê riêng trường hợp giấy in sai.
+
+Người mua xe máy thường phát hiện khi so giấy với xe: số khung, số máy lệch một ký tự hoặc nhãn hiệu ghi khác. Bài đọc Điều 39 và Điều 43 của Luật Trật tự, an toàn giao thông đường bộ và Điều 6, 18, 19, 20 và 31 của Thông tư 79/2024/TT-BCA, nói điều bài không kết luận và gợi ý cách chuẩn bị. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu lệ phí, không nêu mức xử phạt và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

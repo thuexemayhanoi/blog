@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách thuê xe đi làm, đi học theo giờ cố định hay hỏi tôi một câu: sáng qua nút này rẽ được, sao chiều lại bị thổi còi? Câu trả lời thường nằm ở tấm biển nhỏ dưới biển tròn viền đỏ. Đó là biển cấm theo khung giờ, và chỉ cần đọc sai một con số là bạn đi vào đúng lúc lệnh cấm đang có hiệu lực. Bài này hướng dẫn đọc giờ, ngày và các chữ đi kèm cho chắc chắn trước khi rẽ.
+Biển cấm theo khung giờ là biển cấm có biển phụ biểu thị thời gian treo ngay bên dưới, nhiều người gọi tắt là biển cấm theo giờ. Lệnh cấm chỉ áp dụng trong khung giờ (và ngày, nếu có) ghi trên biển phụ; không có biển phụ thời gian thì lệnh cấm áp dụng cả ngày lẫn đêm, mọi ngày.
+
+Khách thuê xe đi làm, đi học theo giờ cố định hay hỏi tôi một câu: sáng qua nút này rẽ được, sao chiều lại bị thổi còi? Câu trả lời thường nằm ở tấm biển nhỏ dưới biển tròn viền đỏ. Đó là biển phụ biểu thị thời gian, và chỉ cần đọc sai một con số là bạn đi vào đúng lúc lệnh cấm đang có hiệu lực. Bài này hướng dẫn đọc giờ, ngày và các chữ đi kèm cho chắc chắn trước khi rẽ.
 
 ## Biển cấm theo khung giờ dựa trên quy định nào
 

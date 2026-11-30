@@ -31,11 +31,11 @@ Nếu chết máy rồi thì giữ bình tĩnh: bóp phanh giữ xe, kéo côn, 
 
 ## Các gốc rễ kỹ thuật thường gặp
 
-Gốc phổ biến nhất là ga không tải chỉnh thấp. Mỗi xe có ốc chỉnh ga không tải, và theo năm tháng rung động làm ốc dịch, hoặc ai đó chỉnh thấp hơn cho máy êm, tới mức máy chỉ cần thêm một chút tải là hụt. Chỉnh lại ga không tải là việc thợ làm trong vài phút, và người có kinh nghiệm có thể tự chỉnh theo tài liệu của xe, nhưng nếu không chắc thì để thợ, vì chỉnh cao quá tốn xăng và số khó vào.
+Gốc phổ biến nhất là [ga không tải chỉnh thấp](/xe-may/2026/10/15/xe-may-hay-chet-may-khi-dung-den-do-garanti-thap-xe-nguoi-hay-loc-gio-va-luc-nao/). Mỗi xe có ốc chỉnh ga không tải, và theo năm tháng rung động làm ốc dịch, hoặc ai đó chỉnh thấp hơn cho máy êm, tới mức máy chỉ cần thêm một chút tải là hụt. Chỉnh lại ga không tải là việc thợ làm trong vài phút, và người có kinh nghiệm có thể tự chỉnh theo tài liệu của xe, nhưng nếu không chắc thì để thợ, vì chỉnh cao quá tốn xăng và số khó vào.
 
 Gốc thứ hai là bộ hòa khí bẩn. Cặn xăng, bụi lọc gió mịn, và nhựa đường đóng ở các lỗ nhỏ của hòa khí làm hỗn hợp không tải nghèo. Vệ sinh hòa khí là việc định kỳ của mọi xe số, và ai đi phố bụi nhiều thì chu kỳ vệ sinh còn ngắn hơn. Triệu chứng hòa khí bẩn ngoài chết máy còn có giật nhẹ khi mở ga đầu tiên và máy ấm lâu.
 
-Gốc thứ ba là hệ đánh lửa biên giới: bugi già, mũ bugi nứt nhỏ. Máy vẫn nổ và đi bình thường, chỉ trượt ở vòng không tải, vì tia lửa yếu chịu được tải cao nhưng không đủ cho hỗn hợp loãng lúc không tải. Thay bugi là khoản rẻ, và nên thử trước khi đụng tới hòa khí.
+Gốc thứ ba là hệ đánh lửa biên giới: [bugi già, mũ bugi nứt nhỏ](/xe-may/2026/10/29/bugi-yeu-tren-xe-thue-dai-ngay-dau-hieu-kho-no-may-rung-khi-de-khong-tai-hut-ga/). Máy vẫn nổ và đi bình thường, chỉ trượt ở vòng không tải, vì tia lửa yếu chịu được tải cao nhưng không đủ cho hỗn hợp loãng lúc không tải. Thay bugi là khoản rẻ, và nên thử trước khi đụng tới hòa khí.
 
 Một gốc nữa ít gặp hơn: lọc gió bẩn kín, làm máy nghèo hỗn hợp toàn dải nhưng lộ rõ nhất ở không tải. Nhìn lọc gió qua một mùa bụi là biết cần thay hay chưa, và nhiều người đi phố luôn có lọc gió dự phòng trong ngăn tủ đồ xe.
 
@@ -43,7 +43,7 @@ Một gốc nữa ít gặp hơn: lọc gió bẩn kín, làm máy nghèo hỗn 
 
 Xe thuê chết máy đèn đỏ là lỗi ảnh hưởng trực tiếp an toàn, đáng báo ngay chứ không đợi hết hạn thuê. Mô tả theo trình tự có ích cho chẩn đoán: chết ở đúng lúc dừng hay lúc nhả côn đi lại, chết khi máy nguội hay cả khi máy nóng, nổ lại ngay được không, và xe đã đi bao nhiêu cây số từ đầu hạn thuê. Các thông tin đó giúp cửa hàng quyết định xe vào tiệm ngay hay đổi xe khác cho phần còn lại của hợp đồng.
 
-Giữa dòng xe, một chiếc xe chết máy là một chướng ngại di động, và người thuê có quyền yêu cầu xe thay nếu lỗi lặp lại gây mất an toàn. Cửa hàng nghiêm túc thì việc đó bình thường như thay lốp non.
+Giữa dòng xe, một chiếc xe chết máy là một chướng ngại di động, và người thuê có quyền [yêu cầu xe thay nếu lỗi lặp lại](/thue-xe/su-co/) gây mất an toàn. Cửa hàng nghiêm túc thì việc đó bình thường như thay lốp non.
 
 ## Luyện tai nghe vòng tua của xe mình
 

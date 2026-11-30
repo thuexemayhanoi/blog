@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Bạn đang chạy chiếc Vision thuê trên đường Nguyễn Văn Linh về phía Gia Lâm, hay lượn quanh hồ Tây buổi chiều, thì thấy đuôi xe lắc nhẹ, tay lái nặng dần và mỗi lần qua gờ giảm tốc lại nghe tiếng dội lạ. Rất có thể Honda Vision thủng lốp. Vài phút đầu xử lý đúng hay sai quyết định bạn chỉ mất công vá một lỗ đinh hay phải trả xe với cái vành móp. Bài này dành cho người thuê Vision đi trong phố và ra ngoại thành, đi lần lượt từ lúc nhận ra lốp có vấn đề, tấp vào lề, dắt xe, tìm chỗ vá cho tới cách báo tiệm.
+Honda Vision thủng lốp giữa đường thì làm theo thứ tự: tấp vào lề ngay, không chạy tiếp trên lốp xẹp, tắt máy rồi dắt xe tới điểm vá gần nhất và báo tiệm cho thuê trước khi sửa.
+
+Bạn đang chạy chiếc Vision thuê trên đường Nguyễn Văn Linh về phía Gia Lâm, hay lượn quanh hồ Tây buổi chiều, thì thấy đuôi xe lắc nhẹ, tay lái nặng dần và mỗi lần qua gờ giảm tốc lại nghe tiếng dội lạ. Rất có thể xe Vision thủng lốp. Vài phút đầu xử lý đúng hay sai quyết định bạn chỉ mất công vá một lỗ đinh hay phải trả xe với cái vành móp. Bài này dành cho người thuê Vision đi trong phố và ra ngoại thành, đi lần lượt từ lúc nhận ra lốp có vấn đề, tấp vào lề, dắt xe, tìm chỗ vá cho tới cách báo tiệm.
 
 ## Dấu hiệu Honda Vision thủng lốp khi đang chạy
 
@@ -64,7 +66,7 @@ Không thấy thì hỏi người bán nước, xe ôm hoặc bảo vệ tòa nh
 
 ## Lốp không săm trên xe ga: vá nhanh thế nào, khi nào không nên vá
 
-Nhiều xe ga phổ thông như Vision dùng lốp không săm. Nói chung, với lỗ đinh nhỏ ở mặt gai, thợ có thể vá từ bên ngoài mà không cần tháo bánh, nên làm khá nhanh.
+Lốp xe Vision có vá được không? Có, nếu chỗ thủng nhỏ và nằm ở mặt gai; rách hông lốp hoặc lỗ to thì thường không vá dọc đường. Nhiều xe ga phổ thông như Vision dùng lốp không săm. Nói chung, với lỗ đinh nhỏ ở mặt gai, thợ có thể vá từ bên ngoài mà không cần tháo bánh, nên làm khá nhanh.
 
 Nhưng vá nhanh không có nghĩa lúc nào cũng nên vá tại chỗ:
 

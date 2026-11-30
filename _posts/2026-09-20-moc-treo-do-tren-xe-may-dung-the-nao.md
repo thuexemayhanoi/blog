@@ -19,7 +19,7 @@ Móc treo được thiết kế cho các túi có quai mềm và trọng lượn
 
 ## Vị trí treo và tầm với của người lái
 
-Điểm nguy hiểm ít người để ý của móc treo là sự xâm phạm vào không gian thao tác. Một túi to treo phía trước có thể chặn tầm nhìn xuống đồng hồ, cản tay lái khi quay đầu, hoặc vướng chân khi đặt chân xuống tại đèn đỏ. Trước khi lăn bánh, nhìn xuống xem túi nằm thế nào: quai túi phải nằm gọn trong móc, thân túi không nhô lên quá cổ chân, và không có dây quai thừa thõng xuống sàn xe. Nếu túi to đến mức bạn phải vòng chân qua nó để đạp chân chống, đó là túi đã vượt quá vai trò của móc treo.
+Điểm nguy hiểm ít người để ý của móc treo là sự xâm phạm vào không gian thao tác. Một [túi to treo phía trước](/xe-may/2026/10/14/moc-treo-do-va-hoc-dung-phia-truoc-xe-ga-treo-tui-the-nao-de-khong-vuong-chan-va/) có thể chặn tầm nhìn xuống đồng hồ, cản tay lái khi quay đầu, hoặc vướng chân khi đặt chân xuống tại đèn đỏ. Trước khi lăn bánh, nhìn xuống xem túi nằm thế nào: quai túi phải nằm gọn trong móc, thân túi không nhô lên quá cổ chân, và không có dây quai thừa thõng xuống sàn xe. Nếu túi to đến mức bạn phải vòng chân qua nó để đạp chân chống, đó là túi đã vượt quá vai trò của móc treo.
 
 ## Những gì không bao giờ nên treo
 
@@ -31,7 +31,7 @@ Móc treo có giới hạn lực mà nhà sản xuất không ghi rõ trên xe, 
 
 ## Kiểm tra móc treo khi nhận xe thuê
 
-Với xe thuê, móc treo là chi tiết nên thử ngay lúc nhận xe, cùng với đèn và phanh. Kéo móc nhẹ lên và đẩy xuống kiểm tra độ chắc; một móc lỏng sẽ để túi rơi đúng lúc bạn không thể dừng lại. Nhìn giá đỡ quanh móc có vết nứt hay mòn bất thường không. Nếu phát hiện móc yếu hoặc gãy, đề nghị đổi xe hoặc ghi nhận tình trạng này với nơi cho thuê ngay từ đầu, thay vì để tới lúc túi rau của bạn nằm giữa ngã tư rồi mới nhắn tin. Một móc hỏng không làm xe không chạy được, nhưng nó là một trong những lý do phổ biến nhất của các túi mất tích.
+Với xe thuê, móc treo là chi tiết nên [thử ngay lúc nhận xe](/thue-xe/nhan-tra-xe/), cùng với đèn và phanh. Kéo móc nhẹ lên và đẩy xuống kiểm tra độ chắc; một móc lỏng sẽ để túi rơi đúng lúc bạn không thể dừng lại. Nhìn giá đỡ quanh móc có vết nứt hay mòn bất thường không. Nếu phát hiện móc yếu hoặc gãy, đề nghị đổi xe hoặc ghi nhận tình trạng này với nơi cho thuê ngay từ đầu, thay vì để tới lúc túi rau của bạn nằm giữa ngã tư rồi mới nhắn tin. Một móc hỏng không làm xe không chạy được, nhưng nó là một trong những lý do phổ biến nhất của các túi mất tích.
 
 ## Khi túi rơi khỏi móc giữa đường
 
@@ -39,7 +39,7 @@ Túi rơi khỏi móc khi đang chạy là tình huống xử lý theo một tr�
 
 ## Phương án thay thế khi móc không đủ dùng
 
-Khi đồ nhiều hơn khả năng của một cái móc, các phương án xếp theo độ ưu tiên như sau. Cốp xe ga cho đồ khô, gọn và không quá số lượng. Sàn xe kẹp bằng chân cho túi nặng. Giá đồ sau xe cho các túi lớn, chằng bằng dây thun hoặc lưới buộc. Ba lô đeo trên người cho đồ cần mang theo khi rời xe. Kết hợp hai phương án luôn tốt hơn dồn hết vào một: túi nhẹ lên móc, túi nặng xuống sàn, ví cất cốp. Người chở được nhiều đồ không phải người treo được nhiều túi nhất, mà là người phân bổ đồ hợp lý nhất.
+Khi đồ nhiều hơn khả năng của một cái móc, các phương án xếp theo độ ưu tiên như sau. Cốp xe ga cho đồ khô, gọn và không quá số lượng. Sàn xe kẹp bằng chân cho túi nặng. Giá đồ sau xe cho các túi lớn, [chằng bằng dây thun hoặc lưới buộc](/ky-nang/2026/10/15/chon-day-buoc-do-cho-xe-may-day-chun-moc-luoi-rang-day-du-hay-day-dai-khoa-cam-c/). Ba lô đeo trên người cho đồ cần mang theo khi rời xe. Kết hợp hai phương án luôn tốt hơn dồn hết vào một: túi nhẹ lên móc, túi nặng xuống sàn, ví cất cốp. Người chở được nhiều đồ không phải người treo được nhiều túi nhất, mà là người phân bổ đồ hợp lý nhất.
 
 ## Móc treo và người ngồi sau
 

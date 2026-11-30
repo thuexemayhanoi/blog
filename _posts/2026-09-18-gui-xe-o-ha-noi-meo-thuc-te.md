@@ -47,7 +47,7 @@ Với loại giữ vé giấy, giữ vé cẩn thận như tiền mặt. Nếu l
 
 ## Gửi xe khi đi tham quan
 
-Điểm tham quan lớn ở Hà Nội như khu Phố Cổ, Quảng trường Ba Đình, Văn Miếu đều có hệ thống bãi gửi quanh khu, nhưng vị trí và giờ hoạt động khác nhau. Kinh nghiệm chung: tìm bãi trước khi đến sát điểm, vì khu vực quanh các điểm tham quan thường cấm dừng đỗ.
+Điểm tham quan lớn ở Hà Nội như khu Phố Cổ, Quảng trường Ba Đình, Văn Miếu đều có [hệ thống bãi gửi quanh khu](/du%20l%E1%BB%8Bch/2026/09/19/gui-xe-o-diem-tham-quan-quanh-ha-noi/), nhưng vị trí và giờ hoạt động khác nhau. Kinh nghiệm chung: tìm bãi trước khi đến sát điểm, vì khu vực quanh các điểm tham quan thường cấm dừng đỗ.
 
 Cuối tuần, các bãi quanh điểm tham quan đông từ giữa sáng. Đi sớm không chỉ giúp tránh kẹt xe trên đường mà còn giúp có chỗ gửi xe thoải mái. Nếu bãi chính đã đầy, nhân viên thường chỉ hướng bãi phụ gần đó, hãy hỏi thay vì tự tìm vòng vòng.
 
@@ -63,7 +63,7 @@ Vé thất lạc: báo ngay người trông bãi, làm theo quy trình xác minh
 
 ## Gửi xe qua đêm và gửi xe dài ngày
 
-Gửi qua đêm thường chỉ có ở bãi có người trông hoặc bãi của tòa nhà có dịch vụ trông đêm, với mức phí cao hơn lượt ngày. Hỏi trước giá và giờ mở cửa sáng hôm sau; nếu bãi mở muộn hơn lịch trình của bạn, chọn bãi khác.
+[Gửi qua đêm](/ky-nang/2026-09-29/gui-xe-qua-dem-co-duoc-khong/) thường chỉ có ở bãi có người trông hoặc bãi của tòa nhà có dịch vụ trông đêm, với mức phí cao hơn lượt ngày. Hỏi trước giá và giờ mở cửa sáng hôm sau; nếu bãi mở muộn hơn lịch trình của bạn, chọn bãi khác.
 
 Với khách thuê xe nhiều ngày, không nên gửi xe ở bãi công cộng qua đêm thường xuyên. Nếu không có chỗ để xe an toàn tại chỗ ở, hãy trao đổi với cửa hàng thuê xe: một số nhu cầu đặc biệt có thể có phương án hỗ trợ, mọi trao đổi đều thực hiện được qua trang [liên hệ]( {{ '/lien-he/' | relative_url }} ).
 

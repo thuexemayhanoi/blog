@@ -27,9 +27,9 @@ Khi dừng xong, bật đèn khẩn cấp nếu xe có, hoặc để đèn pha b
 
 ## Các cơn đau thường gặp và mức độ đáng lo
 
-Đau đầu nhói một bên sau vài tiếng chạy nắng thường là dấu hiệu mất nước và say nắng nhẹ: dừng, vào bóng mát, uống nước chậm từng ngụm, mát xa thái dương, nghỉ mười lăm phút tới nửa tiếng thường đỡ. Nhưng đau đầu kèm nói líu lưỡi, miệng méo, tê nửa người là dấu hiệu nghiêm trọng của tai biến mạch máu não, cần gọi người nhà hoặc cấp cứu tới đưa đi viện, tuyệt đối không tự chạy xe tiếp.
+Đau đầu nhói một bên sau vài tiếng chạy nắng thường là dấu hiệu [mất nước và say nắng nhẹ](/ky-nang/2026-09-29/troi-nang-gat-va-say-nang-khi-chay-xe/): dừng, vào bóng mát, uống nước chậm từng ngụm, mát xa thái dương, nghỉ mười lăm phút tới nửa tiếng thường đỡ. Nhưng đau đầu kèm nói líu lưỡi, miệng méo, tê nửa người là dấu hiệu nghiêm trọng của tai biến mạch máu não, cần gọi người nhà hoặc cấp cứu tới đưa đi viện, tuyệt đối không tự chạy xe tiếp.
 
-Quặn bụng dưới khi đang đi có nhiều nguyên nhân, từ lạnh bụng trời sớm sáng tới đau ruột thừa. Nghỉ, day nhẹ, nếu là lạnh bụng thì ấm dần lên và hết, nếu đau tăng dần và dịch xuống hố chậu phải thì không được coi thường. Tê tay chân sau thời gian dài ngồi xe là do tư thế, dừng xả tay, xòe nắm vài chục nhịp, vẩy tay, đứng dậy đi lại. Tê một bên mặt hoặc nửa người kèm mất sức là dấu hiệu khác thường cần đi khám. Mờ mắt đột ngột, chấm sáng lấp lánh, thường gặp với người tiểu đường, huyết áp thấp, hoặc mới ngồi dậy đi ngay: dừng ngay, nhắm mắt nghỉ, không cố đi tiếp vì đây là trạng thái gần như mù tạm thời. Tim đập nhanh bất thường, tức ngực lan xuống tay trái, vã mồ hôi lạnh: dừng, ngồi tựa, gọi người thân, đây không phải tình huống tự xử lý ở nhà.
+Quặn bụng dưới khi đang đi có nhiều nguyên nhân, từ lạnh bụng trời sớm sáng tới đau ruột thừa. Nghỉ, day nhẹ, nếu là lạnh bụng thì ấm dần lên và hết, nếu đau tăng dần và dịch xuống hố chậu phải thì không được coi thường. Tê tay chân sau thời gian dài ngồi xe là do tư thế, dừng xả tay, xòe nắm vài chục nhịp, vẩy tay, đứng dậy đi lại. Tê một bên mặt hoặc nửa người kèm mất sức là dấu hiệu khác thường cần đi khám. Mờ mắt đột ngột, chấm sáng lấp lánh, thường gặp với người tiểu đường, huyết áp thấp, hoặc mới ngồi dậy đi ngay: dừng ngay, nhắm mắt nghỉ, không cố đi tiếp vì đây là trạng thái gần như mù tạm thời. Tim đập nhanh bất thường, [tức ngực lan xuống tay trái](/ky-nang/2026/10/15/dang-chay-xe-may-bong-choang-vang-tuc-nguc-hoac-te-bat-thuong-tap-vao-le-bao-ngu/), vã mồ hôi lạnh: dừng, ngồi tựa, gọi người thân, đây không phải tình huống tự xử lý ở nhà.
 
 ## Việc không nên làm khi đang có cơn đau trên xe
 
@@ -37,7 +37,7 @@ Danh sách ngắn nhưng quan trọng. Không uống thuốc ngay trên xe rồi
 
 ## Bộ đồ dự phòng nên có trong cốp
 
-Với ai đi xe hằng ngày, một túi nhỏ trong cốp đáng có: một chai nước lọc nhỏ, một gói bánh quy hoặc kẹo dành cho người hay tụt huyết áp, một hộp dầu gió hoặc dầu nóng, khăn giấy ướt, và một túi nilon để ngồi lên khi mặt đường bẩn. Người có bệnh nền quen thuộc với mình nên mang theo thuốc riêng theo chỉ dẫn của bác sĩ, nhưng thuốc này dùng theo đúng tình huống bác sĩ đã dặn, không dùng bừa. Quan trọng không kém: giấy note vài dòng ghi nhóm máu, người thân cần gọi và bệnh nền, dán vào trong nắp mũ bảo hiểm hoặc ví, vì nếu ngã và không nói được thì đó là thông tin người giúp mình cần đầu tiên.
+Với ai đi xe hằng ngày, một túi nhỏ trong cốp đáng có: một chai nước lọc nhỏ, một gói bánh quy hoặc kẹo dành cho người hay tụt huyết áp, một hộp dầu gió hoặc dầu nóng, khăn giấy ướt, và một túi nilon để ngồi lên khi mặt đường bẩn. Người có bệnh nền quen thuộc với mình nên [mang theo thuốc riêng](/ky-nang/2026/10/15/nguoi-co-benh-man-tinh-di-xe-may-duong-xa-mang-theo-thuoc-dang-dung-bao-nguoi-di/) theo chỉ dẫn của bác sĩ, nhưng thuốc này dùng theo đúng tình huống bác sĩ đã dặn, không dùng bừa. Quan trọng không kém: giấy note vài dòng ghi nhóm máu, người thân cần gọi và bệnh nền, dán vào trong nắp mũ bảo hiểm hoặc ví, vì nếu ngã và không nói được thì đó là thông tin người giúp mình cần đầu tiên.
 
 ## Người ngồi sau và người xung quanh làm gì khi bạn gặp cơn đau
 

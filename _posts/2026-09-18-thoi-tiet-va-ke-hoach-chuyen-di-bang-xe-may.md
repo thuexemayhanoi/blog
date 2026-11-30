@@ -27,7 +27,7 @@ So sánh ít nhất hai nguồn dự báo khác nhau khi kết quả mâu thuẫ
 
 ## Bốn tình huống thời tiết thường gặp và cách xử lý
 
-Nắng nóng: xuất phát sớm hơn, nghỉ giữa trưa ở chỗ mát, uống nước thường xuyên, che kín tay chân vì gió nắng trên đường trường rát da. Mưa: nếu dự báo mưa rải rác, vẫn đi được nếu chuẩn bị áo mưa tốt và lộ trình có điểm trú dọc đường; nếu dự báo mưa to diện rộng kèm giông, hoãn là quyết định đúng. Gió mạnh: gió ngang trên đường đê và cầu lớn dễ làm xe chao đảo, đặc biệt nguy hiểm với xe nhẹ và người mới lái; nếu dự báo gió mạnh, chọn tuyến tránh quãng đê lộ thiên. Sương mù và lạnh: dịch giờ xuất phát vào giữa sáng cho sương tan, và mặc đủ lớp giữ ấm cho khung chiều tối.
+Nắng nóng: xuất phát sớm hơn, nghỉ giữa trưa ở chỗ mát, uống nước thường xuyên, che kín tay chân vì gió nắng trên đường trường rát da. Mưa: nếu dự báo mưa rải rác, vẫn đi được nếu chuẩn bị áo mưa tốt và lộ trình có điểm trú dọc đường; nếu dự báo mưa to diện rộng kèm giông, hoãn là quyết định đúng. Gió mạnh: [gió ngang trên đường đê và cầu lớn](/kinh%20nghi%E1%BB%87m/2026/09/19/di-xe-may-khi-gio-lon-va-gio-ngang-o-ha-noi/) dễ làm xe chao đảo, đặc biệt nguy hiểm với xe nhẹ và người mới lái; nếu dự báo gió mạnh, chọn tuyến tránh quãng đê lộ thiên. Sương mù và lạnh: dịch giờ xuất phát vào giữa sáng cho sương tan, và mặc đủ lớp giữ ấm cho khung chiều tối.
 
 Với mỗi tình huống, nguyên tắc chung là thay đổi kế hoạch chứ không cố giữ kế hoạch: đổi giờ, đổi tuyến hoặc đổi ngày. Kế hoạch tốt là kế hoạch có sẵn các phương án này từ trước, để sáng hôm đó bạn chỉ cần chọn, không phải vừa lo vừa quyết định.
 

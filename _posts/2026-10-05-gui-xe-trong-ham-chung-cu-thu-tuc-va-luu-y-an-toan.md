@@ -14,15 +14,17 @@ article_id: BLG-01303
 writer: W2
 ---
 
-Gửi xe trong hầm chung cư đã thành chuyện thường ngày ở Hà Nội, khi các khu chung cư cao tầng mọc lên ngày càng nhiều: hầm gửi xe là tiện ích đi kèm căn hộ, chỗ đỗ có vạch, có quạt thông gió, che nắng che mưa quanh năm. Nhưng chính sự tiện đó khiến nhiều người để xe kiểu thả rồi đi — đổ vào vị trí đầu tiên nhìn thấy, không làm thủ tục, không kiểm tra gì — và chỉ phát hiện vấn đề khi xe bị quẹt, bị xê, hoặc bị nhắc chuyển chỗ vì đỗ sai quy định. Bài này nói thủ tục đăng ký chỗ gửi từ đầu tới những lưu ý an toàn để xe của bạn êm ru trong hầm.
+Gửi xe trong hầm chung cư an toàn gồm bốn việc: đăng ký chỗ đỗ với ban quản trị hoặc lấy vé lượt ở quầy trực, đỗ đúng vạch ở chỗ có camera, khóa cổ kèm khóa bánh, và mang đồ cá nhân lên nhà.
+
+Gửi xe dưới hầm đã thành chuyện thường ngày ở Hà Nội, khi các khu chung cư cao tầng mọc lên ngày càng nhiều: hầm gửi xe là tiện ích đi kèm căn hộ, chỗ đỗ có vạch, có quạt thông gió, che nắng che mưa quanh năm. Nhưng chính sự tiện đó khiến nhiều người để xe kiểu thả rồi đi — đổ vào vị trí đầu tiên nhìn thấy, không làm thủ tục, không kiểm tra gì — và chỉ phát hiện vấn đề khi xe bị quẹt, bị xê, hoặc bị nhắc chuyển chỗ vì đỗ sai quy định.
 
 ## Hầm gửi xe chung cư khác gì bãi gửi ngoài đường
 
 Khác biệt lớn nhất là người quản lý: hầm chung cư do ban quản trị hoặc đơn vị dịch vụ của tòa nhà vận hành, có quy định bằng văn bản, có người trực ca, thường có camera. Bãi ngoài đường thì giá và quy định do người trông tự quyết. Trong hầm, bạn có đối tượng rõ ràng để hỏi quy định, nhận vé, truy camera khi có sự cố — nhưng cũng bị ràng buộc bởi quy định đó, kể cả quy định khắt khe như cấm xe lạ không đăng ký, cấm đỗ quá vạch.
 
-Thứ hai, môi trường hầm ổn định hơn ngoài đường: không mưa tạt, không nắng nung, không lo bãi bị dọn dãy giữa chừng. Đổi lại, hầm có đặc thù riêng: lối xuống dốc quanh co, trần thấp, cột nhiều — quẹt gương xảy ra nhiều nhất ở khúc xuống chứ không phải chỗ đỗ. Ai mới chuyển về chung cư nên đi chậm khúc xuống hầm, bật đèn cả ban ngày, để ý gương chiếu hậu ở các cột rẽ.
+Thứ hai, môi trường hầm ổn định hơn ngoài đường: không mưa tạt, không nắng nung, không lo bãi bị dẹp giữa chừng. Đổi lại, hầm có đặc thù riêng: lối xuống dốc quanh co, trần thấp, cột nhiều — quẹt gương xảy ra nhiều nhất ở khúc xuống chứ không phải chỗ đỗ. Ở lối xuống hầm chung cư, người mới chuyển về nên đi chậm, bật đèn cả ban ngày, để ý gương chiếu hậu ở các cột rẽ.
 
-Thứ ba, vấn đề trách nhiệm: đa số quy định tòa nhà ghi rõ đơn vị chỉ giữ chỗ và thu phí, không chịu trách nhiệm hư hỏng hay mất tài sản để trên xe. Câu chữ đó không phải để làm khó, mà là lý do bộ thủ tục và lưu ý dưới đây tồn tại: phía gửi xe càng làm đúng quy trình, phần rủi ro càng được thu hẹp.
+Thứ ba, vấn đề trách nhiệm: đa số quy định tòa nhà ghi rõ đơn vị chỉ giữ chỗ và thu phí, không chịu trách nhiệm hư hỏng hay mất tài sản để trên xe. Vì vậy, phía gửi xe càng làm đúng quy trình, phần rủi ro càng được thu hẹp.
 
 ## Thủ tục đăng ký chỗ gửi xe trong hầm
 

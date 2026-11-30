@@ -21,7 +21,7 @@ Một chiếc xe tải đầy hàng khi chạy năm mươi ki lô mét một gi�
 ## Các điểm mù của xe tải mà người đi xe máy hay nằm vào
 
 Xe tải có những vùng mà người lái không nhìn thấy được qua gương, và tên gọi điểm mù không phải nói quá. Vùng ngay sát sau đuôi xe, hai bên hông sát bánh sau,
- và phần trước đầu xe ở độ cao thấp là những chỗ xe máy biến mất hoàn toàn khỏi tầm mắt người lái. Trường hợp hay gặp ở Hà Nội là xe máy tấp vào sát hông phải một chiếc container đang chờ đèn đỏ, đúng vùng gương của xe không soi tới. Khi đèn xanh, tài xế rết xe sang phải để cua và không hề biết có xe máy ở đó. Cách tránh đơn giản: nếu buộc phải dừng cạnh xe lớn, hãy dừng lệch về phía sau, nơi tài xế nhìn thấy được trong gương, hoặc tốt hơn là dừng hẳn sau đuôi xe một khoảng. Nghe động cơ và nhìn bánh xe trước khi gần bất kỳ chiếc xe tải nào đang dừng, vì đó là tín hiệu sớm nhất cho thấy xe chuẩn bị lăn.
+ và phần trước đầu xe ở độ cao thấp là những chỗ xe máy biến mất hoàn toàn khỏi tầm mắt người lái. Trường hợp hay gặp ở Hà Nội là xe máy tấp vào sát hông phải một chiếc container đang chờ đèn đỏ, đúng vùng gương của xe không soi tới. Khi đèn xanh, tài xế rết xe sang phải để cua và không hề biết có xe máy ở đó. Cách tránh đơn giản: [nếu buộc phải dừng cạnh xe lớn](/ky-nang/2026/10/11/bi-kep-giua-xe-tai-tai-den-do-dat-xe-o-dau-cho-an-toan/), hãy dừng lệch về phía sau, nơi tài xế nhìn thấy được trong gương, hoặc tốt hơn là dừng hẳn sau đuôi xe một khoảng. Nghe động cơ và nhìn bánh xe trước khi gần bất kỳ chiếc xe tải nào đang dừng, vì đó là tín hiệu sớm nhất cho thấy xe chuẩn bị lăn.
 
 ## Đừng đi giữa hai xe lớn
 
@@ -43,7 +43,7 @@ Mưa và đèn thời gian muộn làm mọi khoảng cách an toàn đều ph�
 ## Lời nhắc cho người thuê xe ít kinh nghiệm
 
 Người mới lái xe máy ở Hà Nội, kể cả người có bằng lái nhưng ít đi đường nhiều xe tải, thường ước lượng sai khoảng cách vì chưa quen kích thước xe nặng. Nếu bạn thuê xe máy trong những ngày đầu đến thành phố và chưa quen các tuyến nhiều xe
- container, hãy chọn khung giờ vắng hơn, đi theo dòng xe máy đông thay vì len vào dòng xe ô tô, và tạm bỏ qua suy nghĩ phải đi nhanh cho kịp. Chậm hơn mười phút vẫn tốt hơn nhiều rủi ro không đáng có. Kinh nghiệm làm quen với đường sá Hà Nội được chia sẻ trong bài gợi ý khám phá thành phố bằng xe máy cho người mới, một bài viết đáng đọc trước những chuyến đi đầu tiên.
+ container, hãy chọn khung giờ vắng hơn, đi theo dòng xe máy đông thay vì len vào dòng xe ô tô, và tạm bỏ qua suy nghĩ phải đi nhanh cho kịp. Chậm hơn mười phút vẫn tốt hơn nhiều rủi ro không đáng có. Kinh nghiệm làm quen với đường sá Hà Nội được chia sẻ trong bài gợi ý [khám phá thành phố bằng xe máy](/du%20l%E1%BB%8Bch/2026/09/13/goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi/) cho người mới, một bài viết đáng đọc trước những chuyến đi đầu tiên.
 
 ## Một thói quen nhỏ: nhìn gương xe tải
 

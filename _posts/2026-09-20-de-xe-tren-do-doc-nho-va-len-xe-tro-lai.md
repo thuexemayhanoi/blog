@@ -21,7 +21,7 @@ Người có kinh nghiệm luôn để xe trên dốc theo kiểu đầu xe ch�
 
 Với dốc thoải vừa phải, một mẹo xưa vẫn đúng là để số. Xe số khi tắt máy mà vào số thì bánh sau bị khóa tương đối bởi động cơ, không tự lăn được. Thao tác là tắt máy, giữ côn, vào số một, buông côn từ từ cho xe khựng lại trong số, rồi mới chống chân. Khi lên xe chạy tiếp thì nhớ bấm côn ra số trước khi đề, nếu không xe sẽ giật tới như người ngủ bị đánh thức.
 
-Xe tay ga không có số để mà dựa vào, nên lựa chọn an toàn nhất là tìm vị trí nghiêng tự nhiên theo chân trụ thay vì cố để trên mặt dốc ngang. Nhiều bãi xe tầng có sẵn các rãnh thiết kế cho xe ga, và người gửi xe quen thuộc luôn hỏi hướng đổ dốc của từng tầng để chọn chỗ.
+[Xe tay ga không có số](/xe-may/2026/10/14/do-xe-ga-tren-duong-doc-va-doc-ham-gui-xe-chon-chan-chong-nao-de-xe-khong-troi-k/) để mà dựa vào, nên lựa chọn an toàn nhất là tìm vị trí nghiêng tự nhiên theo chân trụ thay vì cố để trên mặt dốc ngang. Nhiều bãi xe tầng có sẵn các rãnh thiết kế cho xe ga, và người gửi xe quen thuộc luôn hỏi hướng đổ dốc của từng tầng để chọn chỗ.
 
 ## Thao tác lên xe trên dốc không trôi
 
@@ -43,11 +43,11 @@ Nhiều khi buộc phải dừng tạm trên dốc: xuống mua thuốc, rút ti
 
 Xuất phát trên dốc khi đèn xanh cần quyết đoán. Do dự nửa nhịp, nhả côn thiếu, xe chết máy giữa dốc là cảnh thường thấy, và đằng sau là chuỗi tiếng còi. Nếu lỡ chết máy, giữ bình tĩnh: bóp phanh, bóp côn, đề lại, làm lại từ đầu chậm rãi. Tốt hơn nữa là tập thao tác điểm ma sát ở chỗ vắng để tay đã có trí nhớ, lúc đông người không cần nghĩ nữa.
 
-Với các dốc dài như dốc lên cầu, cách đi là giữ vòng tua máy đều, không cố lên dốc bằng tốc độ thấp vòng tua thấp vì xe dễ hụt hơi chết máy giữa chừng. Chọn số phù hợp, thường là số hai với dốc vừa, giữ ga ổn định, và quan sát phía trước xa để phán đoán dòng xe, thay vì chỉ nhìn bánh xe ngay trước mũi.
+Với [các dốc dài như dốc lên cầu](/xe-may/2026/10/14/honda-wave-len-doc-cau-va-duong-doc-ngoai-thanh-ve-so-thap-truoc-khi-xe-hut-hoi/), cách đi là giữ vòng tua máy đều, không cố lên dốc bằng tốc độ thấp vòng tua thấp vì xe dễ hụt hơi chết máy giữa chừng. Chọn số phù hợp, thường là số hai với dốc vừa, giữ ga ổn định, và quan sát phía trước xa để phán đoán dòng xe, thay vì chỉ nhìn bánh xe ngay trước mũi.
 
 ## Những lỗi hay gặp cần tránh
 
-Lỗi đầu tiên là tin quá vào chân chống. Chân chống có lò xo mòn và gỉ, đặc biệt với xe cũ hay xe thường đi mưa, và một chân chống yếu có thể gập lại giữa đêm để xe đổ. Với xe thuê, thử độ căng của chân chống ngay khi nhận xe là một bước kiểm tra đáng làm.
+Lỗi đầu tiên là tin quá vào chân chống. Chân chống có lò xo mòn và gỉ, đặc biệt với xe cũ hay xe thường đi mưa, và một chân chống yếu có thể gập lại giữa đêm để xe đổ. Với xe thuê, thử độ căng của chân chống [ngay khi nhận xe](/thue-xe/nhan-tra-xe/) là một bước kiểm tra đáng làm.
 
 Lỗi thứ hai là lên xe kiểu nhào người lên, đập mông xuống yên rồi mới tìm điểm ma sát. Thao tác gọn là người đã ngồi sẵn tư thế sẵn sàng trước khi nhả côn, trọng tâm giữ thấp, hai tay giữ lái chắc. Người mới hay ngả người ra sau khi lên xe, vô tình làm đầu xe hếch lên và mất tầm nhìn phía trước.
 

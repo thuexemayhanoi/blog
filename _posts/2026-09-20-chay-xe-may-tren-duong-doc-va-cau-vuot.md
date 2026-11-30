@@ -20,7 +20,7 @@ Dốc lên thoải hơn dốc xuống nhưng có ba điểm kỹ thuật. Thứ 
 
 Một kỹ năng đáng luyện riêng cho người thuê xe số: đề pa trên dốc. Tình huống kinh điển là đèn đỏ ngay sau chân cầu vượt: xe dừng trên dốc, và việc buông phanh, vào côn và đi tiếp mà không tụt về sau đòi hỏi sự phối hợp mà người quen xe ga chưa từng cần. Nếu thuê xe số và tuyến có đèn đỏ trên dốc, hãy tập đề pa dốc ở đường vắng trước: phanh sau giữ, côn vào nửa, ga nhẹ, buông phanh. Mười phút luyện ở nơi không xe là cả một kho an tâm ở nơi đông xe.
 
-Với xe ga, dốc lên đơn giản hơn về thao tác nhưng đòi hỏi ga mượt: một cú ga mạnh giữa dốc làm xe vọt và khó kiểm soát ở đỉnh cầu nơi đường thu hẹp. Luyện ga mượt như đã hướng dẫn trong bài về làm quen xe máy thuê là nền của mọi kỹ năng dốc.
+Với xe ga, dốc lên đơn giản hơn về thao tác nhưng đòi hỏi ga mượt: một cú ga mạnh giữa dốc làm xe vọt và khó kiểm soát ở đỉnh cầu nơi đường thu hẹp. Luyện ga mượt như đã hướng dẫn trong bài về [làm quen xe máy thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/tap-lam-quen-xe-may-thue-o-ha-noi/) là nền của mọi kỹ năng dốc.
 
 ## Dốc xuống: phanh và tư duy trước tốc độ
 
@@ -40,13 +40,13 @@ Tình huống thứ năm, rất riêng của Hà Nội: xe ba gác và xe đạp
 
 Một câu hỏi thường gặp: xe ga hay xe số dễ chạy dốc hơn? Mỗi loại có thế mạnh riêng. Xe số mạnh ở dốc xuống nhờ phanh động cơ và nhẹ ở đề pa khi đã quen phối hợp côn ga; xe ga mạnh ở thao tác đơn giản, không lo chết máy giữa dốc, nhưng phanh hoàn toàn dựa vào tay bóp nên mỏi tay hơn trên các cầu dài. Với người mới, xe ga thường an toàn hơn ở tuần đầu vì không có rủi ro chết máy giữa dốc đông xe; với người quen tay, hai loại tương đương. Chọn dòng xe theo trình độ hiện tại của bạn chứ không theo dòng xe từng chạy khi còn trẻ.
 
-Về bảo dưỡng, dốc là nơi kiểm tra phanh nhanh nhất: nếu phanh cảm giác khác sau vài lần xuống dốc dài, báo cửa hàng sớm. Má phanh mòn thường lộ rõ trên dốc trước khi lộ trên đường bằng, và với xe thuê, một tin nhắn báo sớm về cảm giác phanh là việc đáng làm cho cả phần còn lại của kỳ.
+Về bảo dưỡng, dốc là nơi kiểm tra phanh nhanh nhất: nếu phanh cảm giác khác sau vài lần xuống dốc dài, báo cửa hàng sớm. Má phanh mòn thường lộ rõ trên dốc trước khi lộ trên đường bằng, và với xe thuê, một [tin nhắn báo sớm về cảm giác phanh](/thue-xe/su-co/) là việc đáng làm cho cả phần còn lại của kỳ.
 
 ## Luyện trước khi cần
 
 Cầu vượt gần nhà là lớp học tốt nhất: chọn khung giờ cuối tuần vắng, chạy lên xuống vài vòng với các bài tập nhỏ, gồm đề pa dốc, phanh nhịp xuống dốc, và giữ làn qua đoạn thu hẹp. Một buổi luyện như vậy biến các quy tắc trên từ kiến thức thành phản xạ, và phản xạ mới là thứ có mặt cùng bạn ở đỉnh cầu đông xe. Nếu trong kỳ thuê có lịch trình qua các cầu lớn hoặc đường dốc vùng ven, hãy xếp buổi luyện này vào ngày đầu.
 
-Với nhóm người mới đến hoặc du khách, một lời khuyên lịch trình: các tuyến vào trung tâm qua cầu cần kinh nghiệm hơn chạy vòng quanh hồ, nên hãy để các ngày đầu cho tuyến phẳng, và chỉ thêm cầu vào tuyến khi đã quen xe và quen đường. Cách xếp lộ trình tăng dần độ khó này đã được trình bày trong bài về ngày đầu tiên có xe thuê, và nguyên tắc lặp lại ở đây: cầu là bài học nâng cao, không phải bài học nhập môn.
+Với nhóm người mới đến hoặc du khách, một lời khuyên lịch trình: các tuyến vào trung tâm qua cầu cần kinh nghiệm hơn chạy vòng quanh hồ, nên hãy để các ngày đầu cho tuyến phẳng, và chỉ thêm cầu vào tuyến khi đã quen xe và quen đường. Cách xếp lộ trình tăng dần độ khó này đã được trình bày trong bài về [ngày đầu tiên có xe thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/ngay-dau-tien-co-xe-thue-o-ha-noi/), và nguyên tắc lặp lại ở đây: cầu là bài học nâng cao, không phải bài học nhập môn.
 
 Trên mọi loại dốc và mọi dòng xe, hai nguyên tắc không bao giờ đổi: giảm tốc trước khi cần, và không phanh mạnh khi xe đang nghiêng. Nắm chắc hai nguyên tắc này, phần còn lại chỉ là luyện tập.
 

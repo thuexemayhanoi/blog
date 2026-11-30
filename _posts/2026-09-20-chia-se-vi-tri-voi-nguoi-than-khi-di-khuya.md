@@ -39,7 +39,7 @@ Bên kia của việc chia sẻ vị trí là người theo dõi, và họ cần
 
 ## Riêng cho phụ nữ đi khuya một mình
 
-Với các bạn nữ về khuya một mình, chia sẻ vị trí chỉ là một lớp trong vài lớp an toàn. Lớp đầu tiên vẫn là tuyến đường và giờ giấc: chọn tuyến chính có đèn và người, tránh các đường tắt vắng dù ngắn hơn. Chia sẻ vị trí với ít nhất hai người, ví dụ người nhà và một bạn thân, để không phụ thuộc một người thức. Khi dừng đèn đỏ ở đoạn vắng, dừng sát hàng xe phía trước thay vì chen lên đầu, và quan sát gương hơn bình thường. Nếu có cảm giác bị theo dõi, không về thẳng nhà, ghé vào cửa hàng tiện lợi hoặc điểm đông sáng đèn, gọi người thân và để họ ra đón hoặc đi cùng từ xa. Các ứng dụng có nút báo khẩn cấp gửi vị trí cho người thân, hãy biết trước nút này nằm đâu trên máy mình.
+Với các bạn nữ về khuya một mình, chia sẻ vị trí chỉ là một lớp trong vài lớp an toàn. Lớp đầu tiên vẫn là tuyến đường và giờ giấc: chọn tuyến chính có đèn và người, tránh các đường tắt vắng dù ngắn hơn. Chia sẻ vị trí với ít nhất hai người, ví dụ người nhà và một bạn thân, để không phụ thuộc một người thức. Khi dừng đèn đỏ ở đoạn vắng, dừng sát hàng xe phía trước thay vì chen lên đầu, và quan sát gương hơn bình thường. Nếu [có cảm giác bị theo dõi](/hoi-dap/2026/10/15/thay-xe-may-bam-theo-qua-may-nga-re-khi-chay-ve-khuya-khong-ve-thang-cho-o-vao-n/), không về thẳng nhà, ghé vào cửa hàng tiện lợi hoặc điểm đông sáng đèn, gọi người thân và để họ ra đón hoặc đi cùng từ xa. Các ứng dụng có nút báo khẩn cấp gửi vị trí cho người thân, hãy biết trước nút này nằm đâu trên máy mình.
 
 ## Sóng yếu và các khu vực tín hiệu kém
 

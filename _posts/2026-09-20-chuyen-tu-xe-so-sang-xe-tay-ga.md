@@ -49,7 +49,7 @@ Nếu trong tuần đầu bạn thấy xe ga không hợp: đừng vội kết l
 
 ## Đừng bỏ qua phần kiểm tra khi nhận xe ga
 
-Người chuyển từ xe số thường kiểm tra xe ga qua lăng kính kinh nghiệm cũ, bỏ sót những mục riêng của xe ga: cốp mở đóng và khóa, phanh tay nếu có, đồng hồ nhiên liệu, đèn tín hiệu trên bảng đồng hồ, và độ nhạy của ga. Đáng kiểm thêm: lắc nhẹ đầu xe kiểm tra cổ trước, và thử đạp phanh sau vài lần nghe độ ăn. Với xe thuê, mọi phát hiện buổi nhận là phát hiện miễn tranh cãi, mọi phát hiện sau đó cần hồ sơ đi kèm.
+Người chuyển từ xe số thường kiểm tra xe ga qua lăng kính kinh nghiệm cũ, bỏ sót những mục riêng của xe ga: cốp mở đóng và khóa, phanh tay nếu có, đồng hồ nhiên liệu, đèn tín hiệu trên bảng đồng hồ, và độ nhạy của ga. Đáng kiểm thêm: lắc nhẹ đầu xe kiểm tra cổ trước, và thử đạp phanh sau vài lần nghe độ ăn. Với xe thuê, [mọi phát hiện buổi nhận](/thue-xe/nhan-tra-xe/) là phát hiện miễn tranh cãi, mọi phát hiện sau đó cần hồ sơ đi kèm.
 
 ## Kết lại: cho bản thân một tuần
 

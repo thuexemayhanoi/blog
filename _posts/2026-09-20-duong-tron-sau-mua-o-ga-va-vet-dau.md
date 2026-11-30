@@ -28,7 +28,7 @@ Các chỗ xe hay dừng chờ như vạch dừng đèn đỏ, lối ra vào bã
 
 ## Gạch lát và các thảm trơn khác
 
-Hà Nội có nhiều đoạn vỉa hè và một số tuyến lót gạch block, loại mặt này khi ướt trơn hơn mặt nhựa nhiều, nhất là các gạch bị mòn nhẵn hoặc sứt mẻ. Các nắp cống và tấm thép che công trường cũng là những điểm trơn kinh điển, đủ làm bánh xe trượt khi phanh hoặc cua. Quy tắc an toàn là không phanh và không tăng ga khi bánh đang trên các mặt này, và nếu có thể, chọn quỹ đạo đi trên mặt nhựa liền kề. Đi trên vỉa hè bằng xe máy vốn không phải hành vi đẹp trên đường, nhưng nếu buộc phải, hãy đi thật chậm và né hẳn các tấm gạch trơn.
+Hà Nội có nhiều đoạn vỉa hè và một số tuyến lót gạch block, loại mặt này khi ướt trơn hơn mặt nhựa nhiều, nhất là các gạch bị mòn nhẵn hoặc sứt mẻ. Các [nắp cống và tấm thép che công trường](/ky-nang/2026/10/11/nap-cong-va-tam-thep-che-ho-cong-truong-be-mat-tron-nhat-khi-troi-mua/) cũng là những điểm trơn kinh điển, đủ làm bánh xe trượt khi phanh hoặc cua. Quy tắc an toàn là không phanh và không tăng ga khi bánh đang trên các mặt này, và nếu có thể, chọn quỹ đạo đi trên mặt nhựa liền kề. Đi trên vỉa hè bằng xe máy vốn không phải hành vi đẹp trên đường, nhưng nếu buộc phải, hãy đi thật chậm và né hẳn các tấm gạch trơn.
 
 ## Phanh và ga trên đường ướt
 
@@ -50,7 +50,7 @@ Mưa tạnh không đồng nghĩa tầm nhìn đã ổn: mưa tạt trên kính 
 ## Sau chuyến đi mưa: kiểm tra lại xe
 
 Chuyến đi trên đường mưa xong, hãy dành vài phút cho chiếc xe trước khi cất: lau khô các bộ phận điện như còi và đèn, kiểm tra phanh bằng vài cú bóp thử ở chỗ vắng, và phơi khô máy ở nơi thoáng nếu có thể. Đối với xe thuê, các kiểm tra này còn giúp phát hiện sớm bất thườn
-g do nước gây ra, như phanh ăn yếu hay đèn chập chờn, để báo nơi cho thuê kịp thời. Xe máy được đối xử tử tế sau mưa sẽ không để lại bất ngờ vào sáng hôm sau, và bất ngờ buổi sáng là loại tồi tệ nhất trong lịch trình của bất kỳ ai.
+g do nước gây ra, như phanh ăn yếu hay đèn chập chờn, để [báo nơi cho thuê kịp thời](/thue-xe/su-co/). Xe máy được đối xử tử tế sau mưa sẽ không để lại bất ngờ vào sáng hôm sau, và bất ngờ buổi sáng là loại tồi tệ nhất trong lịch trình của bất kỳ ai.
 
 ## Lốp xe và việc tự kiểm tra trước mùa mưa
 

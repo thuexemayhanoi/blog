@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đóng lại số khung số máy là việc nhiều chủ xe đời cũ nghe nhắc nhưng ít ai hiểu: số dập trên khung hay vỏ máy mờ dần, hoen gỉ, đến lúc cần giấy tờ thì không đọc rõ. Bài vạch ranh giới giữa số mờ theo năm tháng, có thể được cơ quan đăng ký xe xử lý, và số bị đục sửa, điều luật cấm. Bài không hướng dẫn tự làm gì lên số; việc duy nhất nên tự làm là chụp ảnh.
+Đóng lại số khung số máy bị mờ, hoen gỉ, theo tóm tắt Thông tư 79/2024/TT-BCA, là việc của cơ quan đăng ký xe và chỉ được làm khi cơ quan giám định kết luận số khung hoặc số máy là nguyên thủy. Nhiều chủ xe đời cũ nghe nhắc chuyện này nhưng ít ai hiểu: số dập trên khung hay vỏ máy mờ dần, hoen gỉ, đến lúc cần giấy tờ thì không đọc rõ. Bài vạch ranh giới giữa số mờ theo năm tháng, có thể được cơ quan đăng ký xe xử lý, và số bị đục sửa, điều luật cấm. Bài không hướng dẫn tự làm gì lên số; việc duy nhất nên tự làm là chụp ảnh.
 
 Điều luật của Luật số 36/2024/QH15 trích nguyên văn, đối chiếu qua văn bản hợp nhất số 55/VBHN-VPQH. Phần về Thông tư 79/2024/TT-BCA chỉ theo tóm tắt từ các trang pháp luật và báo, chưa đối chiếu Công báo. Bài không nêu lệ phí, số ngày hay tên cơ quan.
 
@@ -51,7 +51,7 @@ Thông tư đã được sửa đổi và có văn bản hợp nhất; các ngu�
 
 ## Giấy tờ cần gì khi đóng lại số: điều bài chưa kết luận được
 
-Từ điều kiện trên có ba thứ gắn với việc đóng lại: giấy tờ của chiếc xe đã đăng ký, chứng nhận nguồn gốc xe (vì số mới đóng theo số ghi trong đó) và kết luận giám định. Xe cũ nhiều năm thì chứng nhận nguồn gốc còn hay mất là điều nên hỏi sớm.
+Từ điều kiện trên, việc đóng lại số khung, số máy bị mờ gắn với ba thứ: giấy tờ của chiếc xe đã đăng ký, chứng nhận nguồn gốc xe (vì số mới đóng theo số ghi trong đó) và kết luận giám định. Xe cũ nhiều năm thì chứng nhận nguồn gốc còn hay mất là điều nên hỏi sớm.
 
 Danh mục hồ sơ đầy đủ cho xe máy, nơi nộp, thời gian và chi phí: bài chưa tìm được hai nguồn khớp nhau nên không liệt kê. Khi đến hỏi cơ quan đăng ký xe, hãy mang giấy chứng nhận đăng ký xe, giấy tờ cá nhân của chủ xe, ảnh số bị mờ và giấy tờ mua bán, nguồn gốc còn giữ.
 

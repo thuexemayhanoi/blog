@@ -23,7 +23,7 @@ Vật lý của việc chở hàng trên xe máy rất đơn giản: trọng tâ
 
 ## Buộc dây đúng cách cho đồ cồng kềnh
 
-Bạt, dù, ghế gấp là những món khó chở nhất vì dài và dễ trượt. Dây buộc nên là dây thun có móc hai đầu, ít nhất hai sợi cho một khối hàng dài: một sợi vòng qua giữa khối hàng và cố định vào giá sau xe, một sợi chốt phần đầu khối hàng để nó không vẫy khi xe chạy. Điểm buộc phải là bộ phận cứng của xe như khung đồ, chân giữ sau, tuyệt đối không móc vào ống xả vì nhiệt sẽ làm chảy dây nhựa. Trước khi lên đường, giật thử khối hàng bằng tay theo nhiều hướng; nếu đầu tự do của chiếc dù vẫn lắc lư hơn một gang tay, buộc thêm một vòng. Một khối hàng dài nên buộc lệch một góc nhỏ so với trục xe thay vì vuông góc hoàn toàn, để nó không vươn thẳng ra phía sau chắn tầm nhìn của xe đi sau.
+Bạt, dù, ghế gấp là những món khó chở nhất vì dài và dễ trượt. Dây buộc nên là [dây thun có móc hai đầu](/ky-nang/2026/10/15/chon-day-buoc-do-cho-xe-may-day-chun-moc-luoi-rang-day-du-hay-day-dai-khoa-cam-c/), ít nhất hai sợi cho một khối hàng dài: một sợi vòng qua giữa khối hàng và cố định vào giá sau xe, một sợi chốt phần đầu khối hàng để nó không vẫy khi xe chạy. Điểm buộc phải là bộ phận cứng của xe như khung đồ, chân giữ sau, tuyệt đối không móc vào ống xả vì nhiệt sẽ làm chảy dây nhựa. Trước khi lên đường, giật thử khối hàng bằng tay theo nhiều hướng; nếu đầu tự do của chiếc dù vẫn lắc lư hơn một gang tay, buộc thêm một vòng. Một khối hàng dài nên buộc lệch một góc nhỏ so với trục xe thay vì vuông góc hoàn toàn, để nó không vươn thẳng ra phía sau chắn tầm nhìn của xe đi sau.
 
 ## Đừng để đồ che gương và đèn
 
@@ -43,7 +43,7 @@ Vòng bán kính một ngày đi xe máy từ Hà Nội cho phép nhóm cắm tr
 
 ## Trả lại xe ở trạng thái sạch sẽ
 
-Một chi tiết mà người thuê xe ít khi nghĩ tới: sau chuyến cắm trại, xe thường dính bùn, cỏ và mùi khói. Trước khi trả xe, qua một trạm rửa gần nhà hoặc tự lau sơ bộ phần bùn khô, kiểm tra cốp còn sót đồ không và gỡ toàn bộ dây buộc còn vắt trên xe. Bụi đất đóng ở ổ xích và ở vùng gần bánh xe nếu để lâu sẽ khó vệ sinh hơn cho nơi cho thuê, và việc trả một chiếc xe tương đối sạch cũng là cách giữ mối quan hệ tốt cho những lần thuê sau. Với những chuyến đi bụi nhiều, nên hỏi nơi cho thuê trước về việc rửa xe ở trạm rửa có được không và nên rửa trước khi trả ở đâu, để cả hai bên đều rõ ràng.
+Một chi tiết mà người thuê xe ít khi nghĩ tới: sau chuyến cắm trại, xe thường dính bùn, cỏ và mùi khói. [Trước khi trả xe](/thue-xe/nhan-tra-xe/), qua một trạm rửa gần nhà hoặc tự lau sơ bộ phần bùn khô, kiểm tra cốp còn sót đồ không và gỡ toàn bộ dây buộc còn vắt trên xe. Bụi đất đóng ở ổ xích và ở vùng gần bánh xe nếu để lâu sẽ khó vệ sinh hơn cho nơi cho thuê, và việc trả một chiếc xe tương đối sạch cũng là cách giữ mối quan hệ tốt cho những lần thuê sau. Với những chuyến đi bụi nhiều, nên hỏi nơi cho thuê trước về việc rửa xe ở trạm rửa có được không và nên rửa trước khi trả ở đâu, để cả hai bên đều rõ ràng.
 
 ## Chuẩn bị phương án trời mưa cho đồ
 

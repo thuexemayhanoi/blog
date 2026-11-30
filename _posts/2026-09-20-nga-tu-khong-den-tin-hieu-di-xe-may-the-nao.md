@@ -44,7 +44,7 @@ Tin tốt là kỹ năng qua giao cắt không đèn tiến bộ nhanh nếu có
 
 ## Các biến thể của ngã tư không đèn
 
-Không phải giao cắt không đèn nào cũng giống nhau. Có ngã tư đường nhỏ vào đường lớn, nơi nguyên tắc thực tế là nhường cho dòng chính chứ chờ tín hiệu nào. Có ngã tư hai đường nhỏ vuông góc trong khu dân cư, nơi tốc độ cả hai bên đều chậm và sự nhường nhịn tự phát là luật. Có giao cắt dạng chữ T nơi đường nhánh đổ vào đường chính với tầm nhìn bị nhà cửa che khuất. Và có các vòng xuyến nhỏ không đèn, thứ mà nhiều người nhầm là ngã tư thường. Mỗi biến thể có nhịp riêng, và người lái cẩn thận là người điều chỉnh cách vào theo từng loại thay vì áp một công thức cho tất cả. Chạy thử tuyến mới vào lúc vắng để phân loại các giao cắt khó là cách chuẩn bị hiệu quả.
+Không phải giao cắt không đèn nào cũng giống nhau. Có [ngã tư đường nhỏ vào đường lớn](/an-toan-phap-ly/2026/10/16/tu-ngo-nho-cong-chung-cu-ra-duong-lon-bang-xe-may-luat-nhuong-duong-quy-dinh-ai/), nơi nguyên tắc thực tế là nhường cho dòng chính chứ chờ tín hiệu nào. Có ngã tư hai đường nhỏ vuông góc trong khu dân cư, nơi tốc độ cả hai bên đều chậm và sự nhường nhịn tự phát là luật. Có giao cắt dạng chữ T nơi đường nhánh đổ vào đường chính với tầm nhìn bị nhà cửa che khuất. Và có các vòng xuyến nhỏ không đèn, thứ mà nhiều người nhầm là ngã tư thường. Mỗi biến thể có nhịp riêng, và người lái cẩn thận là người điều chỉnh cách vào theo từng loại thay vì áp một công thức cho tất cả. Chạy thử tuyến mới vào lúc vắng để phân loại các giao cắt khó là cách chuẩn bị hiệu quả.
 
 ## Khi tầm nhìn bị che khuất hoàn toàn
 
@@ -52,7 +52,7 @@ Một trường hợp đáng nói riêng: giao cắt mà một phía bị che k�
 
 ## Vai trò của đèn xe vào buổi tối
 
-Tại ngã tư không đèn, đèn xe không chỉ để bạn nhìn ra mà còn để người khác nhìn thấy bạn. Bật đèn sớm khi trời chạng vạng, không dùng chế độ đèn chiếu xa gây chói cho người đối diện, và nhớ rằng một chiếc xe không bật đèn gần như vô hình với người đang nhìn ngang qua giao cắt. Người đi xe thuê đôi khi quên kiểm tra đèn trước khi nhận xe vào buổi chiều, và phát hiện đèn trước yếu đúng lúc cần nó ở ngã tư tối. Kiểm tra đèn là một trong các điểm nên xem khi nhận xe, cùng với còi và phanh.
+Tại ngã tư không đèn, đèn xe không chỉ để bạn nhìn ra mà còn để người khác nhìn thấy bạn. Bật đèn sớm khi trời chạng vạng, không dùng chế độ đèn chiếu xa gây chói cho người đối diện, và nhớ rằng một chiếc xe không bật đèn gần như vô hình với người đang nhìn ngang qua giao cắt. Người đi xe thuê đôi khi quên kiểm tra đèn trước khi nhận xe vào buổi chiều, và phát hiện đèn trước yếu đúng lúc cần nó ở ngã tư tối. Kiểm tra đèn là một trong [các điểm nên xem khi nhận xe](/thue-xe/nhan-tra-xe/), cùng với còi và phanh.
 
 
 ## Kết lại

@@ -19,13 +19,13 @@ Cuộc trao đổi đầu tiên nói lên nhiều thứ. Cửa hàng bài bản 
 
 Ngược lại, một số tín hiệu nên cân nhắc kỹ: báo giá mập mờ kiểu cứ đến rồi tính; né các câu hỏi về hợp đồng và cọc; hứa trọn gói mọi thứ không cần hỏi thêm; hoặc trả lời tin nhắn bằng những lời hứa chung chung mà không có con số hay điều kiện cụ thể. Không có tín hiệu nào trong số này tự động là dấu hiệu xấu, nhưng cộng dồn lên thì chúng cho biết cuộc thuê sắp tới sẽ dựa vào may mắn hay vào quy trình.
 
-Hãy chuẩn bị bốn câu hỏi để gửi ngay từ đầu: giá thuê theo dòng và theo gói cần dùng; khoản đặt cọc bao nhiêu và hoàn thế nào; cách tính khi trả trễ giờ; và cần những giấy tờ gì khi nhận xe. Bốn câu trả lời rõ ràng là nền tảng của mọi đánh giá tiếp theo.
+Hãy chuẩn bị bốn câu hỏi để gửi ngay từ đầu: giá thuê theo dòng và theo gói cần dùng; khoản đặt cọc bao nhiêu và hoàn thế nào; cách tính khi trả trễ giờ; và [cần những giấy tờ gì khi nhận xe](/thue-xe/thu-tuc/). Bốn câu trả lời rõ ràng là nền tảng của mọi đánh giá tiếp theo.
 
 ## Quy trình hợp đồng và cọc
 
 Hợp đồng là bản thiết kế của cả kỳ thuê, và chất lượng nó dễ đánh giá qua bốn điểm. Một: hợp đồng ghi rõ các điều khoản cơ bản, gồm bên thuê, bên cho thuê, thông tin xe, thời hạn, giá, cọc, và điều khoản trách nhiệm. Hai: quy trình cọc minh bạch, có xác nhận giao dịch, và thời điểm hoàn cọc được nói rõ. Ba: cách ghi nhận tình trạng xe lúc nhận, tốt nhất là kèm bộ ảnh hai bên cùng chụp. Bốn: các điều khoản về hỏng hóc, mất xe và kết thúc sớm được viết ra thay vì để mặc hiểu.
 
-Về khoản cọc, mức thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp. Mức cọc quá cao so với giá trị xe hoặc yêu cầu cọc bằng hình thức khó đối chiếu là hai điểm cần hỏi thêm. Và câu hỏi về giấy tờ cũng thuộc nhóm này: quy trình bài bản chỉ ghi nhận thông tin giấy tờ vào hợp đồng, còn bản gốc giấy tờ tùy thân vẫn do bạn giữ. Nếu nơi nào yêu cầu nộp hẳn bản gốc, hãy hỏi lý do và cân nhắc kỹ trước khi đồng ý.
+Về khoản cọc, mức thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp. Mức cọc quá cao so với giá trị xe hoặc [yêu cầu cọc bằng hình thức khó đối chiếu](/thue-xe/2026/10/15/bi-yeu-cau-dat-coc-bang-the-cao-dien-thoai-hoac-tien-ma-hoa-khi-thue-xe-vi-sao-n/) là hai điểm cần hỏi thêm. Và câu hỏi về giấy tờ cũng thuộc nhóm này: quy trình bài bản chỉ ghi nhận thông tin giấy tờ vào hợp đồng, còn bản gốc giấy tờ tùy thân vẫn do bạn giữ. Nếu nơi nào yêu cầu nộp hẳn bản gốc, hãy hỏi lý do và cân nhắc kỹ trước khi đồng ý.
 
 Một điểm đánh giá tinh tế hơn: cách cửa hàng trả lời các câu hỏi khó. Hỏi xem điều gì xảy ra nếu xe hỏng giữa đường ở tỉnh khác, hoặc nếu bị mất xe. Câu trả lời bài bản phân loại theo tình huống và nói rõ trách nhiệm hai bên; câu trả lời né tránh hoặc đổ hết về phía khách nói lên cách xử lý sẽ diễn ra khi vấn đề thật xảy ra. Một cửa hàng có quy trình cho tình huống xấu là nơi đã nghĩ đến tình huống xấu.
 

@@ -14,7 +14,7 @@ article_id: BLG-01767
 writer: W1
 ---
 
-Bạn đứng trước quầy cho thuê, chủ xe nói để lại căn cước bản gốc rồi mới nhận chìa khóa, và bạn phân vân điều đó có bắt buộc không. Trả lời ngắn: thuê xe cần CCCD gốc hay không tùy chính sách từng tiệm, không có quy định nào buộc bạn phải nộp bản gốc, nên bạn cứ đề xuất bản photo hoặc tiền cọc thay thế. Các thắc mắc về thủ tục đã gói trong trang [hỏi đáp thủ tục](/hoi-dap/hoi-dap-thu-tuc/) để bạn tra trước khi ra quầy.
+Bạn đứng trước quầy cho thuê, chủ xe nói để lại căn cước bản gốc rồi mới nhận chìa khóa, và bạn phân vân điều đó có bắt buộc không. Trả lời ngắn: thuê xe cần CCCD gốc hay không tùy chính sách từng tiệm, không có quy định nào buộc bạn phải nộp bản gốc, nên bạn cứ đề xuất bản photo hoặc tiền cọc thay thế. Ở Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, cửa hàng không giữ giấy tờ tùy thân gốc của khách; giấy tờ chỉ được xem và chụp lại để đối chiếu khi nhận xe. Các thắc mắc về thủ tục đã gói trong trang [hỏi đáp thủ tục](/hoi-dap/hoi-dap-thu-tuc/) để bạn tra trước khi ra quầy.
 
 Nhu cầu của tiệm là dễ hiểu. Giữ một giấy tờ gốc giúp họ bớt lo khách vội vàng trả xe trễ hoặc bỏ xe giữa chừng, đó là cách quản rủi ro thô sơ nhưng phổ biến.
 
@@ -30,7 +30,7 @@ Nhiều tiệm ngày nay đã nhận bản photo kèm tiền cọc, một số n
 
 Bạn đề xuất bản photo công chứng nếu cần sự chắc chắn. Bản đó đủ ràng buộc về danh tính trong mắt chủ tiệm, nhưng không giữ chân bạn suốt kỳ thuê.
 
-Bạn đề xuất tăng tiền cọc để thay cho giấy tờ gốc. Tiền là tài sản bạn có thể tạm gác, còn căn cước gốc là giấy tờ bạn không nên gác bao lâu.
+Bạn đề xuất tăng tiền cọc để thay cho giấy tờ gốc. Tiền là tài sản bạn có thể tạm gác, còn căn cước gốc là giấy tờ bạn không nên gác bao lâu. Để dễ hình dung: ở Nguyễn Tú, tiền cọc xe máy từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe, là khoản riêng không cộng vào giá thuê và được hoàn theo hợp đồng sau khi bạn bàn giao xe.
 
 Nếu buộc phải để một giấy tờ, hãy chọn thứ nào rủi ro thấp nhất với bạn trong kỳ thuê đó. Đánh đổi nào cũng nên tính bằng mức phiền phức khi giấy tờ vắng trong tay.
 

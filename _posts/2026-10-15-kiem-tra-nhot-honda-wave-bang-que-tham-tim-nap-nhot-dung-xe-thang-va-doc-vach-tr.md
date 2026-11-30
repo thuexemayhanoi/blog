@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn thuê Honda Wave cả tuần để đi làm, hay sắp chạy một chuyến xa lên Ba Vì, Tam Đảo, và muốn tự kiểm tra nhớt honda wave trước khi đi cho yên tâm. Việc này không cần dụng cụ, không cần mở ốp, chỉ cần một chiếc khăn sạch và vài phút. Cái khó là nhiều người chưa từng cầm que thăm nhớt: không biết nắp nằm ở đâu, đọc khi xe nghiêng hay thẳng, cắm que vào rồi có vặn ren hay không. Bài này đi lần lượt từng bước, theo đúng thứ tự bạn sẽ làm ngoài sân hoặc trước cửa nhà.
+Kiểm tra nhớt Honda Wave bằng que thăm gồm bốn bước: tìm nắp nhớt ở bên phải lốc máy, dựng xe thẳng bằng chân chống giữa trên nền phẳng, rút que lau sạch rồi cắm lại theo sổ tay, sau đó đọc vệt nhớt so với vạch trên và vạch dưới. Vệt nằm giữa hai vạch là đủ nhớt.
+
+Bạn thuê Honda Wave cả tuần để đi làm, hay sắp chạy một chuyến xa lên Ba Vì, Tam Đảo? Cách thăm nhớt xe máy Wave này không cần dụng cụ, không cần mở ốp, chỉ cần một chiếc khăn sạch và vài phút. Cái khó là nhiều người chưa từng cầm que thăm nhớt: không biết nắp nằm ở đâu, đọc khi xe nghiêng hay thẳng, cắm que vào rồi có vặn ren hay không. Bài này đi lần lượt từng bước, theo đúng thứ tự bạn sẽ làm ngoài sân hoặc trước cửa nhà.
 
 ## Vì sao nên tự kiểm tra nhớt Honda Wave khi thuê nhiều ngày
 

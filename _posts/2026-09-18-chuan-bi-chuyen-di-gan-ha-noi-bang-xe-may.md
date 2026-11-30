@@ -17,11 +17,11 @@ Bán kính một trăm cây số quanh Hà Nội có hàng chục điểm đi ch
 
 Điểm đến phù hợp là điểm đến tương xứng với thời gian và tay lái của bạn. Với một ngày, quãng đường một chiều dưới tám mươi cây số là hợp lý; xa hơn, bạn sẽ có nhiều giờ ngồi trên yên hơn giờ ở điểm đến. Với người ít chạy đường trường, chọn tuyến đường lớn dễ đi trước, đường đèo và đường đê để dành cho các chuyến sau khi đã quen.
 
-Xem trước tuyến trên bản đồ, chú ý đoạn nào là đường cao tốc cấm xe máy, đoạn nào đang thi công, và nơi nào có trạm xăng. Lên lịch trình với hai phương án: phương án chính và một phương án rút ngắn phòng khi thời tiết xấu hoặc xe có trục trặc nhỏ. Chỗ ăn trưa cũng nên chọn trước hai ba ứng viên thay vì để hôm ấy tự tìm.
+Xem trước tuyến trên bản đồ, chú ý đoạn nào là [đường cao tốc cấm xe máy](/an-toan-phap-ly/2026/09/28/xe-may-co-duoc-vao-cao-toc-khong/), đoạn nào đang thi công, và nơi nào có trạm xăng. Lên lịch trình với hai phương án: phương án chính và một phương án rút ngắn phòng khi thời tiết xấu hoặc xe có trục trặc nhỏ. Chỗ ăn trưa cũng nên chọn trước hai ba ứng viên thay vì để hôm ấy tự tìm.
 
 ## Bước 2: xem trước thời tiết
 
-Thời tiết là yếu tố quyết định chuyến đi gần Hà Nội có trọn vẹn hay không, nhất là vào mùa mưa và mùa đông. Xem dự báo cho cả điểm đến chứ không chỉ Hà Nội, vì núi và vùng ven thường có thời tiết khác hẳn thành phố: sáng thành phố nắng nhưng vùng núi có thể sương mù dày. Nếu dự báo mưa to hoặc gió mạnh, hoãn chuyến đi thay vì cố đi rồi xử lý tình huống trên đường.
+Thời tiết là yếu tố quyết định chuyến đi gần Hà Nội có trọn vẹn hay không, nhất là vào mùa mưa và mùa đông. [Xem dự báo cho cả điểm đến](/kinh%20nghi%E1%BB%87m/2026/09/18/thoi-tiet-va-ke-hoach-chuyen-di-bang-xe-may/) chứ không chỉ Hà Nội, vì núi và vùng ven thường có thời tiết khác hẳn thành phố: sáng thành phố nắng nhưng vùng núi có thể sương mù dày. Nếu dự báo mưa to hoặc gió mạnh, hoãn chuyến đi thay vì cố đi rồi xử lý tình huống trên đường.
 
 Mùa đông, sương mù rạng sáng trên đường đê và đường trường là rủi ro lớn nhất; mùa hè, cơn giông chiều là thứ cần tính giờ tránh. Một chuyến đi xuất phát chín giờ mười giờ sáng, giữa trưa ở điểm đến và về trước năm giờ chiều là khung an toàn cho phần lớn các mùa trong năm.
 
@@ -35,7 +35,7 @@ Với chuyến đi xa hơn năm mươi cây số, nói chuyện với cửa hàn
 
 Một khung giờ mẫu cho chuyến trong ngày: bảy giờ ba mươi kiểm tra đồ đạc, tám giờ nhận xe và chạy thử, tám giờ ba mươi xuất phát, mười giờ rưỡi tới nơi nghỉ giữa đường, mười hai giờ trưa ở điểm đến và ăn trưa, hai giờ chiều tham quan, ba giờ ba mươi bắt đầu quay về, về đến Hà Nội trước năm giờ rưỡi chiều, trả xe trước khi cửa hàng đóng cửa.
 
-Khung giờ này có phần dự phòng ở hai đầu: xuất phát không sớm hơn dự kiến, và quay về với khoảng đệm một tiếng trước giờ đóng cửa của cửa hàng thuê xe. Với các tuyến xa cần đi cả ngày, cân nhắc thuê xe theo khung hai ngày thay vì cố ép một ngày, để phần đường về không rơi vào lúc tối và mệt.
+Khung giờ này có phần dự phòng ở hai đầu: xuất phát không sớm hơn dự kiến, và quay về với khoảng đệm một tiếng trước giờ đóng cửa của cửa hàng thuê xe. Với các tuyến xa cần đi cả ngày, cân nhắc [thuê xe theo khung hai ngày](/thue-xe/thue-ngay/) thay vì cố ép một ngày, để phần đường về không rơi vào lúc tối và mệt.
 
 ## Bước 5: chuẩn bị đồ đạc gọn nhẹ
 

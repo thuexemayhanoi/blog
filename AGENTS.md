@@ -66,7 +66,8 @@ Triết lý: sản xuất → QA nhanh → publish → audit sâu định kỳ. 
   `FACTORY_LIVE_SITEMAP=1`).
 - `factory-soak.yml` — reliability/soak HERMETIC on-demand (CHỈ workflow_dispatch): KHÔNG mutation
   production state, KHÔNG commit.
-- `production-watchdog.yml` — cron `*/30`, READ-ONLY `--dry-run` (báo WOULD WAKE, không tự kích hoạt).
+- `production-watchdog.yml` — cron `*/30`, READ-ONLY `--dry-run` (báo WOULD WAKE, không tự kích hoạt) + `check-pages-sync.py`
+  (ISS-16, chỉ đọc API GitHub: commit Pages đã deploy tụt sau đầu `main` quá 60 phút thì run đỏ).
 - `factory-refill.yml` — refill DEDICATED, PUSH-DRIVEN + dispatch: khi writer đẩy batch chủ đề thật
   `data/factory/refill-batches/**` hoặc bump `data/factory/refill-request.json` thì workflow tự stage
   (gate G1-G9) → `factory-operator.py refill` (chỉ materialize khi claimable PLANNED < min_ready_queue)

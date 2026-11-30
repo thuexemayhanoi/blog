@@ -21,7 +21,7 @@ Ngay khi vừa đậu xe xong, trước khi đi vài bước, ngoái lại nhìn
 
 ## Vé gửi xe: cất đúng chỗ, không cất quá kỹ
 
-Vé gửi xe là bằng chứng quan trọng nhưng cũng là vật dễ thất lạc nhất: vé giấy nhỏ, và túi quần sau là nơi vé dễ bị vò nát và rơi khi ngồi lại lên xe. Cất vé vào một ngăn cố định của ví hoặc điện thoại, luôn cùng một ngăn mỗi lần, để cuối buổi tay bạn tự động tìm đúng chỗ mà không phải nhớ. Với các vé cứng dạng thẻ, cất vào cùng vị trí chìa khóa xe: hai vật này luôn cần cùng nhau lúc lấy xe.
+Vé gửi xe là bằng chứng quan trọng nhưng cũng là vật dễ thất lạc nhất: vé giấy nhỏ, và túi quần sau là nơi vé dễ bị vò nát và rơi khi ngồi lại lên xe. [Cất vé vào một ngăn cố định](/kinh%20nghi%E1%BB%87m/2026/09/19/the-ve-gui-xe-khi-di-xe-may-thue/) của ví hoặc điện thoại, luôn cùng một ngăn mỗi lần, để cuối buổi tay bạn tự động tìm đúng chỗ mà không phải nhớ. Với các vé cứng dạng thẻ, cất vào cùng vị trí chìa khóa xe: hai vật này luôn cần cùng nhau lúc lấy xe.
 
 Một số bãi giờ dùng vé điện tử mã quét trên điện thoại: lưu ảnh vé vào album ngay khi nhận, vì màn hình khóa hoặc hết pin cuối buổi là tình huống phổ biến nhất khiến người ta đứng khựt ở cửa bãi.
 
@@ -35,11 +35,11 @@ Ngoài ra, chụp một tấm ảnh xe sau khi đậu, lấy luôn khung cảnh 
 
 Mười phút đầu tìm không ra, cảm giác đầu tiên của nhiều người là hoảng: xe mất rồi. Nhưng trong bãi lớn, phần lớn các trường hợp không thấy xe chỉ là do sai hàng hoặc sai khu. Trình tự bình tĩnh: quay về lối ra, xác nhận lại khu mình vào từ bằng vé, rồi quét lại từng hàng theo trình tự, không nhảy loạn. Nhờ người trông bãi mô tả khu mình gửi: họ thường nhớ nhanh hơn bạn nghĩ vì họ là người xếp xe.
 
-Nếu thực sự nghi xe bị mất, trình tự là: báo ngay người trông bãi, kiểm tra lại lần cuối các khu lân cận, rồi liên hệ cửa hàng thuê xe để báo tình huống và xin hướng xử lý tiếp theo, kèm các giấy tờ và vé gửi. Giữ bình tĩnh và theo trình tự giúp mọi việc xử lý đúng luồng, và tránh các kết luận vội làm phức tạp tình huống.
+Nếu thực sự [nghi xe bị mất](/thue-xe/2026/10/15/xe-thue-bi-mat-trong-bai-trong-giu-co-ve-giu-ve-de-nghi-lap-bien-ban-va-trinh-ba/), trình tự là: báo ngay người trông bãi, kiểm tra lại lần cuối các khu lân cận, rồi liên hệ cửa hàng thuê xe để báo tình huống và xin hướng xử lý tiếp theo, kèm các giấy tờ và vé gửi. Giữ bình tĩnh và theo trình tự giúp mọi việc xử lý đúng luồng, và tránh các kết luận vội làm phức tạp tình huống.
 
 ## Bãi gửi tầng và các bãi có khu giống nhau
 
-Các bãi gửi tầng của trung tâm thương mại và chung cư có thêm một bậc khó: các tầng trông na nhau. Ghi nhớ tầng như một lớp thứ tư trong ba lớp đã nói, và dùng các biển hướng dẫn của bãi thay vì trí nhớ: cầu thang nào lên xuống, cột số bao nhiêu gần xe. Chụp ảnh biển khu vực ngay khi đậu là cách nhanh nhất, vì các biển này thường có ký hiệu riêng của từng khu.
+Các [bãi gửi tầng của trung tâm thương mại](/kinh%20nghi%E1%BB%87m/2026/09/19/gui-xe-o-trung-tam-thuong-mai/) và chung cư có thêm một bậc khó: các tầng trông na nhau. Ghi nhớ tầng như một lớp thứ tư trong ba lớp đã nói, và dùng các biển hướng dẫn của bãi thay vì trí nhớ: cầu thang nào lên xuống, cột số bao nhiêu gần xe. Chụp ảnh biển khu vực ngay khi đậu là cách nhanh nhất, vì các biển này thường có ký hiệu riêng của từng khu.
 
 Với các bãi có xe được người trông tự xếp dời, đừng bực mình khi xe không còn đúng chỗ mình đậu: hỏi người trông vị trí mới, và trong các giờ cao điểm vào, chọn gửi ở khu ít đông dù xa lối ra hơn: khu ít đông ít bị dời xe và dễ tìm hơn.
 

@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Đạp nổ xe Wave là kỹ năng nhỏ nhưng cứu được cả buổi sáng khi bạn bấm đề mà máy chỉ kêu tạch tạch rồi im. Chiếc Honda Wave thuê ở Hà Nội vẫn giữ cần đạp khởi động bên phải thân xe, đúng để dùng trong lúc đó. Khổ nỗi nhiều khách quen xe ga chưa từng đạp lần nào, đạp vài cú hụt đã đau cổ chân, có người còn đạp khi xe đang vào số và bị xe chồm lên. Bài này nói gọn về chiếc Wave: nhận ra lúc nào nên đạp, tìm và gạt cần ra sao, đạp thế nào cho nổ mà không đau chân, và khi nào dừng lại để báo cửa hàng.
+Đạp nổ xe Wave khi bấm đề không ăn gồm bốn bước: về số mo cho đèn N sáng, gạt cần khởi động bên phải ra nằm ngang, mang giày đặt chân lên đầu cần, rồi đạp dứt khoát một hơi hết hành trình, tay ga đóng hoặc hé rất nhẹ.
+
+Kỹ năng nhỏ này cứu được cả buổi sáng khi bạn bấm đề mà máy chỉ kêu tạch tạch rồi im. Chiếc Honda Wave thuê ở Hà Nội vẫn giữ cần đạp khởi động bên phải thân xe, đúng để dùng trong lúc đó. Khổ nỗi nhiều khách quen xe ga chưa từng đạp lần nào, đạp vài cú hụt đã đau cổ chân, có người còn đạp khi xe đang vào số và bị xe chồm lên. Bài này nói gọn về chiếc Wave: nhận ra lúc nào nên đạp, tìm và gạt cần ra sao, đạp thế nào cho nổ mà không đau chân, và khi nào dừng lại để báo cửa hàng.
 
 ## Khi nào cần đạp nổ xe Wave thay vì bấm đề
 
@@ -29,7 +31,7 @@ Nếu bấm đề vẫn quay khỏe mà không nổ, đạp cũng khó cứu hơ
 
 ## Tìm và gạt cần đạp ra trên Wave
 
-Trên Wave, cần đạp nằm phía bên phải, ngay sau gác chân phải, bản kim loại dài gập sát thân xe và chĩa về phía sau. Đừng nhầm với bàn đạp phanh sau, cũng ở bên phải nhưng nằm phía trước gác chân, và với cần số nằm bên trái.
+Cần khởi động xe Wave, tức cần đạp, nằm phía bên phải, ngay sau gác chân phải, bản kim loại dài gập sát thân xe và chĩa về phía sau. Đừng nhầm với bàn đạp phanh sau, cũng ở bên phải nhưng nằm phía trước gác chân, và với cần số nằm bên trái.
 
 Muốn dùng, lấy mũi giày hoặc tay gạt đầu cần xoay ra ngoài cho tới khi cần nằm ngang, vuông góc với thân xe. Phần đầu cần có chỗ đặt chân bọc cao su. Nếu cần chưa ra hết mà bạn đã đạp, chân dễ trượt khỏi cần và đập cổ chân vào ống xả hoặc thân máy.
 

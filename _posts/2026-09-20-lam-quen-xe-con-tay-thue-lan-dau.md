@@ -15,7 +15,7 @@ Xe côn tay là loại xe cho cảm giác điều khiển trực tiếp nhất, 
 
 ## Hỏi nơi cho thuê trước khi nhận xe côn
 
-Xe côn không phải loại xe mọi cửa hàng đều cho thuê, và những nơi có xe côn thường hỏi kỹ kinh nghiệm của người thuê, đó là câu hỏi chính đáng chứ không phải sự khó chịu. Khi đặt xe, nói thật trình độ của bạn: chưa từng đi côn bao giờ, đã đi côn lâu rồi nhưng lâu không chạm, hay chỉ cần xe côn cho một chuyến phượt. Nên hỏi trước về loại xe côn cửa hàng đang có, dung tích xy lanh và độ nặng của tay côn, vì mỗi mẫu xe có độ ăn côn khác nhau. Nếu cửa hàng có gợi ý tập thử trên đoạn vắng gần cửa hàng trước khi chốt nhận xe, hãy nhận lời, đó là cách tốt nhất để biết tay mình hợp với chiếc xe hay không.
+Xe côn không phải loại xe mọi cửa hàng đều cho thuê, và những nơi có xe côn thường hỏi kỹ kinh nghiệm của người thuê, đó là câu hỏi chính đáng chứ không phải sự khó chịu. Khi đặt xe, nói thật trình độ của bạn: [chưa từng đi côn bao giờ](/chia%20s%E1%BA%BB/2026/09/18/thue-xe-con-tay-co-nen-thu-cho-nguoi-moi-khong/), đã đi côn lâu rồi nhưng lâu không chạm, hay chỉ cần xe côn cho một chuyến phượt. Nên hỏi trước về loại xe côn cửa hàng đang có, dung tích xy lanh và độ nặng của tay côn, vì mỗi mẫu xe có độ ăn côn khác nhau. Nếu cửa hàng có gợi ý tập thử trên đoạn vắng gần cửa hàng trước khi chốt nhận xe, hãy nhận lời, đó là cách tốt nhất để biết tay mình hợp với chiếc xe hay không.
 
 ## Hiểu điểm tiếp xúc của tay côn
 
@@ -23,7 +23,7 @@ Khái niệm quan trọng nhất của xe côn là điểm tiếp xúc: vị tr�
 
 ## Phối hợp côn và ga khi khởi hành
 
-Khởi hành trên xe côn là lúc hay chết máy nhất. Trình tự chuẩn: bóp côn hết, vào số một, tăng ga nhẹ và giữ đều, nhả côn từ từ qua điểm tiếp xúc, và khi xe đã bò đều thì nhả nốt phần tay côn còn lại. Lỗi phổ biến của người mới là thả côn nhanh hơn tay ga kịp cấp lực, máy bị giật và chết, hoặc tăng ga quá mạnh khiến xe vọt đi khó kiểm soát. Mẹo cho buổi đầu: tập khởi hành mười lăm hai mươi lần liên tiếp trên một đoạn ngõ vắng, mỗi lần chỉ đi vài mét rồi dừng, làm cho tới khi tay và cổ chân phối hợp mà không cần suy nghĩ. Sau khi trình tự nằm ở phản xạ, mọi thứ còn lại của việc đi côn đều dễ hơn.
+[Khởi hành trên xe côn](/ky-nang/2026/10/15/nha-con-xe-con-tay-lan-dau-khong-chet-may-diem-bat-con-va-phoi-hop-ga/) là lúc hay chết máy nhất. Trình tự chuẩn: bóp côn hết, vào số một, tăng ga nhẹ và giữ đều, nhả côn từ từ qua điểm tiếp xúc, và khi xe đã bò đều thì nhả nốt phần tay côn còn lại. Lỗi phổ biến của người mới là thả côn nhanh hơn tay ga kịp cấp lực, máy bị giật và chết, hoặc tăng ga quá mạnh khiến xe vọt đi khó kiểm soát. Mẹo cho buổi đầu: tập khởi hành mười lăm hai mươi lần liên tiếp trên một đoạn ngõ vắng, mỗi lần chỉ đi vài mét rồi dừng, làm cho tới khi tay và cổ chân phối hợp mà không cần suy nghĩ. Sau khi trình tự nằm ở phản xạ, mọi thứ còn lại của việc đi côn đều dễ hơn.
 
 ## Vào số và về số giữa dòng phố
 

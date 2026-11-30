@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Mất hóa đơn xe máy mới là chuyện của người vừa mua xe ở Hà Nội, chưa kịp đi đăng ký thì làm thất lạc tờ hóa đơn hoặc phiếu xuất xưởng. Xe đã nhận, tiền đã trả, nhưng không có giấy thì không biết làm sao đăng ký, nhận biển số. Họ hỏi xin lại ở đâu, có phải mua lại hay không. Bài đọc Điều 39 của Luật Trật tự, an toàn giao thông đường bộ và các điều về hồ sơ đăng ký trong Thông tư 79/2024/TT-BCA, nói điều bài không kết luận và gợi ý cách xử lý. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Mất hóa đơn xe máy mới khi chưa đăng ký thì liên hệ ngay cửa hàng đã bán xe để xin bản sao, bản in lại hoặc bản điện tử của hóa đơn và phiếu xuất xưởng. Nếu cửa hàng đã xuất hóa đơn điện tử, hệ thống đăng ký xe có thể tự tiếp nhận dữ liệu này (Điều 12 Thông tư 79/2024/TT-BCA).
+
+Đây là chuyện của người vừa mua xe ở Hà Nội, chưa kịp đi đăng ký thì làm thất lạc tờ hóa đơn hoặc phiếu xuất xưởng. Xe đã nhận, tiền đã trả, nhưng không có giấy thì không biết làm sao đăng ký, nhận biển số. Họ hỏi xin lại ở đâu, có phải mua lại hay không. Bài đọc Điều 39 của Luật Trật tự, an toàn giao thông đường bộ và các điều về hồ sơ đăng ký trong Thông tư 79/2024/TT-BCA, nói điều bài không kết luận và gợi ý cách xử lý. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu lệ phí, không nêu mức xử phạt và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -35,7 +37,7 @@ Bài diễn đạt lại. Điều 12 Thông tư 79 xếp hóa đơn vào chứng
 
 Điều 33 khoản 1 điểm a viết với xe cấp mới chứng nhận đăng ký và biển số đã bán qua nhiều tổ chức, doanh nghiệp thì dùng hóa đơn của tổ chức, doanh nghiệp bán cuối cùng. Bài diễn đạt lại.
 
-Điều đó cho thấy nơi cần liên hệ để xin lại hóa đơn là cửa hàng bán xe cho bạn. Bài không biết cửa hàng của bạn có thể xuất lại bản sao hóa đơn hay chuyển đổi sang bản giấy như thế nào, và không nêu thời gian.
+Điều đó cho thấy muốn xin lại hóa đơn mua xe, nơi cần liên hệ là cửa hàng bán xe cho bạn. Bài không biết cửa hàng của bạn có thể xuất lại bản sao hóa đơn hay chuyển đổi sang bản giấy như thế nào, và không nêu thời gian.
 
 ## Mất phiếu xuất xưởng: Điều 6 khoản 3 nêu bản in từ hệ thống
 

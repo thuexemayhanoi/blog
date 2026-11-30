@@ -17,7 +17,7 @@ Mười phút hỏi kỹ trước khi đặt cọc có giá trị bằng hàng g
 
 Câu đầu tiên luôn là giá chính xác cho thời gian thuê của bạn. Đừng lấy mức giá chung chung trên mạng nhân với số ngày: hãy hỏi giá theo đúng gói, theo ngày, theo tuần hay theo tháng, vì đơn giá thay đổi giữa các gói. Ví dụ, dòng Vision thường có giá tham khảo khoảng 200.000đ một ngày nhưng gói tuần 1.000.000đ, nghĩa là thuê bảy ngày theo gói rẻ hơn rõ rệt so với bảy ngày tính lẻ. Đây là giá ước tính theo bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
 
-Câu thứ hai là mức cọc và cách hoàn trả: cọc bao nhiêu, nhận lại ngay khi trả xe hay sau vài ngày, và cần giữ những gì làm căn cứ. Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Câu thứ ba là các khoản có thể phát sinh: phí khi trả quá giờ được tính thế nào, có phí giao xe tận nơi không và bao nhiêu cho địa chỉ của bạn. Mỗi câu trả lời rõ ràng giúp bạn loại bỏ một bất ngờ tiềm ẩn.
+Câu thứ hai là [mức cọc và cách hoàn trả](/thue-xe/dat-coc/): cọc bao nhiêu, nhận lại ngay khi trả xe hay sau vài ngày, và cần giữ những gì làm căn cứ. Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Câu thứ ba là các khoản có thể phát sinh: phí khi trả quá giờ được tính thế nào, có phí giao xe tận nơi không và bao nhiêu cho địa chỉ của bạn. Mỗi câu trả lời rõ ràng giúp bạn loại bỏ một bất ngờ tiềm ẩn.
 
 ## Nhóm câu hỏi về thời gian
 
@@ -33,7 +33,7 @@ Hỏi xem xe có đi kèm mũ bảo hiểm không, nếu có thì chất lượn
 
 ## Nhóm câu hỏi về trách nhiệm và tình huống
 
-Đây là nhóm câu hỏi mà ít người thích hỏi nhưng ai cũng nên hỏi. Thứ nhất: nếu xe hỏng giữa đường, quy trình là gì, gọi ai và chi phí sửa chữa nhỏ như vá lốp được xử lý ra sao. Thứ hai: nếu xe bị mất, trách nhiệm bồi thường được tính theo cách nào. Thứ ba: các hư hỏng do va chạm nhẹ, xước xát khi đỗ xe, được phân định thế nào so với hao mòn tự nhiên.
+Đây là nhóm câu hỏi mà ít người thích hỏi nhưng ai cũng nên hỏi. Thứ nhất: nếu xe hỏng giữa đường, quy trình là gì, gọi ai và chi phí sửa chữa nhỏ như vá lốp được xử lý ra sao. Thứ hai: [nếu xe bị mất, trách nhiệm bồi thường](/thue-xe/2026/10/29/muc-gia-tri-xe-ghi-trong-hop-dong-thue-xe-may-can-cu-boi-thuong-khi-mat-xe-hay-h/) được tính theo cách nào. Thứ ba: các hư hỏng do va chạm nhẹ, xước xát khi đỗ xe, được phân định thế nào so với hao mòn tự nhiên.
 
 Những câu hỏi này không tạo ra không khí thiếu tin tưởng, ngược lại, một cửa hàng trả lời thoải mái và rõ ràng về các kịch bản xấu là cửa hàng đã xử lý các tình huống này nhiều lần và có quy trình. Sự lúng túng hoặc trả lời mơ hồ mới là tín hiệu đáng lo. Bạn cũng nên hỏi về việc cho người khác sử dụng xe, nếu có khả năng bạn sẽ nhường xe cho bạn bè hoặc người thân trong một số khung giờ.
 
@@ -45,7 +45,7 @@ Hỏi rõ giấy tờ cần mang: với người Việt là căn cước công d
 
 Cuối cùng, hỏi về phạm vi sử dụng: có giới hạn khu vực chạy không, có dùng xe đi các tỉnh lân cận được không, và nếu có thì cần báo trước những gì. Với các hành trình liên tỉnh, việc báo trước giúp cửa hàng chọn xe có tình trạng tốt hơn và hai bên bàn rõ phương án hỗ trợ trên đường. Hỏi luôn về quy định rửa xe và tình trạng trả xe: trả xe bẩn có bị tính thêm không, và mức xăng trả về thế nào.
 
-Ghi lại các câu trả lời quan trọng bằng tin nhắn sau cuộc trao đổi. Một tin nhắn tóm tắt kiểu như anh chị xác nhận giúp tôi giá tuần Vision và mức cọc đã trao đổi, trả xe trước 18 giờ Chủ nhật tại cửa hàng vừa là công cụ ghi nhớ, vừa là căn cứ hai bên cùng nhìn lại nếu có bất đồng. Đây là thói quen của những người thuê xe nhiều lần, và nó chưa bao giờ gây hại cho ai.
+Ghi lại các câu trả lời quan trọng [bằng tin nhắn sau cuộc trao đổi](/thue-xe/2026/10/15/chot-coc-thue-xe-qua-dien-thoai-nhan-tom-tat-thoa-thuan-ngay-sau-cuoc-goi-de-hai/). Một tin nhắn tóm tắt kiểu như anh chị xác nhận giúp tôi giá tuần Vision và mức cọc đã trao đổi, trả xe trước 18 giờ Chủ nhật tại cửa hàng vừa là công cụ ghi nhớ, vừa là căn cứ hai bên cùng nhìn lại nếu có bất đồng. Đây là thói quen của những người thuê xe nhiều lần, và nó chưa bao giờ gây hại cho ai.
 
 ## Kết luận
 

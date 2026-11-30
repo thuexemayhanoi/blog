@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Cổng sạc honda vision và cái hộc đồ nhỏ phía trước đầu gối là hai thứ người thuê xe hay hỏi nhất sau khi đã quen ga, phanh. Điện thoại sắp cạn pin giữa buổi chạy việc ở Cầu Giấy, vé gửi xe cầm trên tay không biết cất đâu, chai nước, khẩu trang lăn lóc dưới sàn: hộc đồ phía trước giải quyết được khá nhiều việc vặt, miễn là dùng đúng. Bài này nói về chuyện dùng hộc và sạc điện thoại hằng ngày, cách để vé gửi xe, và những thứ không nên để trong hộc, nhất là mùa mưa Hà Nội.
+Xe Vision có chỗ sạc điện thoại không? Có ở một số bản đời mới: theo trang sản phẩm của Honda Việt Nam, cổng sạc honda vision bản hiện hành là cổng USB loại C trong hộc đồ phía trước. Xe đời cũ hơn có thể không có, nên hỏi tiệm lúc nhận xe.
+
+Cổng sạc và cái hộc đồ nhỏ phía trước đầu gối là hai thứ người thuê xe hay hỏi nhất sau khi đã quen ga, phanh. Điện thoại sắp cạn pin giữa buổi chạy việc ở Cầu Giấy, vé gửi xe cầm trên tay không biết cất đâu, chai nước, khẩu trang lăn lóc dưới sàn: hộc đồ phía trước giải quyết được khá nhiều việc vặt, miễn là dùng đúng. Bài này nói về chuyện dùng hộc và sạc điện thoại hằng ngày, cách để vé gửi xe, và những thứ không nên để trong hộc, nhất là mùa mưa Hà Nội.
 
 ## Hộc đồ phía trước của Vision: nhỏ nhưng tiện tay
 

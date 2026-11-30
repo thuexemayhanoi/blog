@@ -19,7 +19,7 @@ Trước hết cần thừa nhận một điều: chen làn không xấu về b�
 
 Kỹ năng đầu tiên là nhìn xa để đánh giá khe trước khi vào. Một khe đáng chen phải đủ rộng cho thân xe cộng vai người, không thu hẹp dần về phía trước, và quan trọng nhất là có lối thoát: đầu khe phải thông ra khoảng trống thật sự, không phải là đáy chết giữa hai chiếc container. Người mới hay chỉ nhìn đoạn ba mét ngay trước mũi xe rồi mới phát hiện khe quá hẹp ở giữa chừng, lúc đó lùi xe giữa dòng người đang chen là thao tác khó nhất.
 
-Khe giữa hai xe tải container là loại khe nguy hiểm nhất và không bao giờ nên dùng. Vùng mù của tài xế container ở đèn đỏ rất rộng, và khi đèn xanh, chiếc xe tải sẽ bắt đầu lăn trước khi tài xế kịp thấy có xe máy đang kẹt bên hông. Nguyên tắc lâu đời của người chạy phố là không dừng ở vị trí mà mình không thể nhìn thấy gương của xe tải, vì nếu không thấy gương họ thì họ không thấy mình. Chọn khe giữa xe con, xe khách nhỏ, hoặc các xe máy đang dừng, luôn an toàn hơn hẳn.
+Khe giữa hai xe tải container là loại khe nguy hiểm nhất và không bao giờ nên dùng. [Vùng mù của tài xế container](/ky-nang/2026/10/09/giu-khoang-cach-voi-xe-container-khi-chay-pho/) ở đèn đỏ rất rộng, và khi đèn xanh, chiếc xe tải sẽ bắt đầu lăn trước khi tài xế kịp thấy có xe máy đang kẹt bên hông. Nguyên tắc lâu đời của người chạy phố là không dừng ở vị trí mà mình không thể nhìn thấy gương của xe tải, vì nếu không thấy gương họ thì họ không thấy mình. Chọn khe giữa xe con, xe khách nhỏ, hoặc các xe máy đang dừng, luôn an toàn hơn hẳn.
 
 Ngoài ra hãy nhìn xuống mặt đường trước khi vào khe: miếng vá đường nhô lên, nắp cống, hay vạch kẻ sơn trơn đều có thể khiến xe đập xích hoặc trượt bánh trong không gian chật, và trong khe hẹp một cú trượt nhỏ cũng đủ chạm xe hai bên.
 
@@ -41,13 +41,13 @@ Xe máy phía trước lùi lại là tình huống dễ bị cạ nhất. Ngư�
 
 ## Giao tiếp bằng tín hiệu khi chen
 
-Trong khe hẹp, lời nói không tồn tại, mọi giao tiếp đều qua tín hiệu nhỏ. Một cái còi ngắn trước khi vào khe báo cho người phía trước biết có xe sắp lách qua, tránh họ giật mình xoay xe đột ngột. Nhấp nháy đèn về ban đêm có cùng vai trò. Khi đã qua khỏi người ta, một cái gật đầu nhẹ hay đưa tay lên cảm ơn giữ cho văn hóa đường phố không rơi vào tính toán từng va vấp, và người được cảm ơn hôm nay sẽ nhường khe cho ai đó ngày mai.
+Trong khe hẹp, lời nói không tồn tại, [mọi giao tiếp đều qua tín hiệu nhỏ](/hoi-dap/2026/10/14/chop-den-vay-tay-bam-coi-nhe-o-ha-noi-nguoi-ta-muon-noi-gi-voi-ban/). Một cái còi ngắn trước khi vào khe báo cho người phía trước biết có xe sắp lách qua, tránh họ giật mình xoay xe đột ngột. Nhấp nháy đèn về ban đêm có cùng vai trò. Khi đã qua khỏi người ta, một cái gật đầu nhẹ hay đưa tay lên cảm ơn giữ cho văn hóa đường phố không rơi vào tính toán từng va vấp, và người được cảm ơn hôm nay sẽ nhường khe cho ai đó ngày mai.
 
 Ngược lại, khi nghe còi phía sau trong lúc mình đang chen, đừng vội ép sát sang bên để nhường nếu không đủ chỗ. Đứng yên yên ở vị trí hiện tại là cách nhường an toàn nhất, vì người phía sau thấy xe mình không di chuyển sẽ tự tìm đường khác. Ép sát theo phản xạ là nguyên nhân của rất nhiều cạ gương giữa hai xe máy, và người gây ra thường không dừng lại để nhìn kết quả.
 
 ## Khi nào không nên chen
 
-Ngồi chờ cũng là một kỹ năng. Không nên chen khi đèn đã chuyển vàng sắp xanh, vì cả dòng xe sắp cùng xuất phát và khe sẽ tự đóng lại, khi đó lở dở trong khe là nguy hiểm nhất. Không nên chen khi hàng xe máy phía trước đã kín đến vạch dừng, vì chen thêm chỉ làm dày hàng xe lên và cản đường xe ngược chiều rẽ trái. Và không nên chen khi mình đang chở đồ cồng kềnh hay chở người ngồi sau, vì độ rộng thân xe đã thay đổi mà cảm giác cũ vẫn theo ta.
+Ngồi chờ cũng là một kỹ năng. Không nên [chen khi đèn đã chuyển vàng sắp xanh](/ky-nang/2026/10/15/lach-len-dau-hang-cho-den-do-bang-xe-may-rui-ro-khi-den-chuyen-xanh-va-luc-nen-d/), vì cả dòng xe sắp cùng xuất phát và khe sẽ tự đóng lại, khi đó lở dở trong khe là nguy hiểm nhất. Không nên chen khi hàng xe máy phía trước đã kín đến vạch dừng, vì chen thêm chỉ làm dày hàng xe lên và cản đường xe ngược chiều rẽ trái. Và không nên chen khi mình đang chở đồ cồng kềnh hay chở người ngồi sau, vì độ rộng thân xe đã thay đổi mà cảm giác cũ vẫn theo ta.
 
 Mưa nhẹ, mặt đường ướt, hay đang muộn giờ là những yếu tố làm giảm chất lượng phán đoán. Nhiều va chạm xảy ra đúng vào lúc người ta vội nhất, và luật bất thành văn của phố đông là vội mười giây thì mất mười phút đứng xử lý va chạm. Đèn đỏ Hà Nội dài, hãy xem vài chục giây chờ thêm là cái giá của một thân xe sạch và một đầu óc thanh thản.
 

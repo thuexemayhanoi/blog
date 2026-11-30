@@ -23,7 +23,7 @@ Các nhà ở vùng ven thường nằm sâu trong ngõ hoặc trên các đư�
 
 ## Trang phục và cách sắp xếp trên xe
 
-Trang phục đi đám tang, đám giỗ là đồ tối màu, gọn gàng, và điều này tương thích tốt với xe máy nếu biết sắp xếp. Với nữ giới mặc váy dài, cách lên xuống xe và tư thế ngồi cần chủ động hơn, nên ưu tiên quần hoặc váy rộng may kiểu dễ vắt chân. Đồ đen hút nắng mạnh, nên nếu đi giữa trưa mùa hè, mang theo khăn hoặc áo khoác mỏng để mặc khi dừng xe. Không nên mang quá nhiều đồ đạc, vì bàn thờ và nhà tang thường đông, đồ để trên xe không ai trông. Một chiếc ô nhỏ gấp gọn hoặc áo mưa luôn nên có trong cốp, vì mưa ở vùng ven đến nhanh và buổi viếng không thể dời vì mưa.
+Trang phục đi đám tang, đám giỗ là đồ tối màu, gọn gàng, và điều này tương thích tốt với xe máy nếu biết sắp xếp. Với [nữ giới mặc váy dài](/chia%20s%E1%BA%BB/2026/09/19/di-xe-may-khi-mac-vay-va-trang-phuc-dai-cac-meo-thuc-te/), cách lên xuống xe và tư thế ngồi cần chủ động hơn, nên ưu tiên quần hoặc váy rộng may kiểu dễ vắt chân. Đồ đen hút nắng mạnh, nên nếu đi giữa trưa mùa hè, mang theo khăn hoặc áo khoác mỏng để mặc khi dừng xe. Không nên mang quá nhiều đồ đạc, vì bàn thờ và nhà tang thường đông, đồ để trên xe không ai trông. Một chiếc ô nhỏ gấp gọn hoặc áo mưa luôn nên có trong cốp, vì mưa ở vùng ven đến nhanh và buổi viếng không thể dời vì mưa.
 
 ## Đi theo đoàn xe của gia đình
 
@@ -31,7 +31,7 @@ Nhiều đám tang có đoàn xe riêng đi theo trình tự, và nếu bạn th
 
 ## Câu hỏi thuê xe khi đám ở xa
 
-Với người không có xe máy riêng hoặc xe riêng đang hỏng, thuê xe cho ngày viếng là giải pháp thường gặp. Điểm cần lưu ý khi thuê cho loại việc này: quãng đường liên tỉnh ngắn vẫn là đường trường, nên chọn xe ổn định và kiểm tra kỹ lốp, đèn, phanh khi nhận. Thỏa thuận trước với nơi cho thuê về tổng số cây số dự kiến, vì một số nơi muốn biết xe đi khỏi nội thành. Đám giỗ đầu tháng hay tập trung vào cuối tuần, khi nhu cầu thuê xe cao, nên đặt xe sớm thay vì tới sát ngày. Nếu đám kéo dài hai ngày và bạn cần xe cả hai ngày, thuê theo kiểu qua đêm hoặc theo ngày đôi thường gọn hơn là trả rồi thuê lại.
+Với người không có xe máy riêng hoặc xe riêng đang hỏng, [thuê xe cho ngày viếng](/thue-xe/thue-ngay/) là giải pháp thường gặp. Điểm cần lưu ý khi thuê cho loại việc này: quãng đường liên tỉnh ngắn vẫn là đường trường, nên chọn xe ổn định và kiểm tra kỹ lốp, đèn, phanh khi nhận. Thỏa thuận trước với nơi cho thuê về tổng số cây số dự kiến, vì một số nơi muốn biết xe đi khỏi nội thành. Đám giỗ đầu tháng hay tập trung vào cuối tuần, khi nhu cầu thuê xe cao, nên đặt xe sớm thay vì tới sát ngày. Nếu đám kéo dài hai ngày và bạn cần xe cả hai ngày, thuê theo kiểu qua đêm hoặc theo ngày đôi thường gọn hơn là trả rồi thuê lại.
 
 ## Đường về khi trời đã tối
 
@@ -43,7 +43,7 @@ Bãi giữ xe ở đám vùng ven thường là sân nhà hoặc lối đi đư�
 
 ## Ăn uống, nghỉ ngơi trên đường dài
 
-Các đám giỗ thường mời cơm, nhưng lịch ăn phụ thuộc trình tự nghi lễ, không chắc chắn theo giờ bụng đói của bạn. Với đường dài hai ba mươi cây số, ăn nhẹ trước khi đi là khôn ngoan hơn là đi bụng đói rồi chờ, vì lái xe khi tụt đường huyết cũng nguy hiểm như lái khi buồn ngủ. Nếu buổi kéo dài cả ngày, tìm các quán nước ven đường quen để nghỉ giữa buổi thay vì cố chịu, đặc biệt vào ngày nắng gắt hoặc lạnh sâu. Uống đủ nước nhưng không uống quá nhiều loại gây buồn tiểu khi đang trong nghi lễ dài, và tuyệt đối không dùng đồ có cồn rồi lên xe về, hãy nhờ người khác chở hoặc nghỉ tới khi hết tác dụng.
+Các đám giỗ thường mời cơm, nhưng lịch ăn phụ thuộc trình tự nghi lễ, không chắc chắn theo giờ bụng đói của bạn. Với đường dài hai ba mươi cây số, ăn nhẹ trước khi đi là khôn ngoan hơn là đi bụng đói rồi chờ, vì lái xe khi tụt đường huyết cũng nguy hiểm như lái khi buồn ngủ. Nếu buổi kéo dài cả ngày, tìm các quán nước ven đường quen để nghỉ giữa buổi thay vì cố chịu, đặc biệt vào ngày nắng gắt hoặc lạnh sâu. Uống đủ nước nhưng không uống quá nhiều loại gây buồn tiểu khi đang trong nghi lễ dài, và tuyệt đối không [dùng đồ có cồn rồi lên xe về](/an-toan-phap-ly/noi-do-cong/), hãy nhờ người khác chở hoặc nghỉ tới khi hết tác dụng.
 
 ## Thời tiết xấu và quyết định dời giờ đi
 

@@ -31,7 +31,7 @@ Xe ga đời sau dùng vạch điện tử thay kim cơ. Ưu điểm là ít sai
 
 ## Cảm giác hết xăng trên xe ga: nhận ra đúng lúc
 
-Xe ga hết xăng có tiếng báo trước khác xe số: máy gà nhẹ rồi nổ lại, khi vặn ga máy hụt giây lát rồi hồi, sau đó rung giật và tắt hẳn. Nhận ra các nấc này giúp bạn kịp lách vào lề có chủ đích thay vì máy chết giữa làn xe. Nếu máy bắt đầu có dấu hiệu gà, giảm tốc ngay, bật xi nhan, vào lề, đừng cố bứt lên hy vọng về được tới cây xăng gần nhất. Xe ga khi hết sạch xăng không có cần đề dự phòng như xe số, nên phần đường còn lại là đẩy xe, và xe ga nặng hơn xe số rõ rệt khi đẩy.
+Xe ga hết xăng có tiếng báo trước khác xe số: máy gà nhẹ rồi nổ lại, khi vặn ga máy hụt giây lát rồi hồi, sau đó rung giật và tắt hẳn. Nhận ra các nấc này giúp bạn kịp [lách vào lề có chủ đích](/ky-nang/2026/10/15/tap-xe-may-vao-le-an-toan-roi-nhap-lai-dong-xe-quan-sat-xi-nhan-va-thoi-diem/) thay vì máy chết giữa làn xe. Nếu máy bắt đầu có dấu hiệu gà, giảm tốc ngay, bật xi nhan, vào lề, đừng cố bứt lên hy vọng về được tới cây xăng gần nhất. Xe ga khi hết sạch xăng không có cần đề dự phòng như xe số, nên phần đường còn lại là đẩy xe, và xe ga nặng hơn xe số rõ rệt khi đẩy.
 
 ## Khi đẩy xe tới cây xăng
 
@@ -39,7 +39,7 @@ Nếu buộc phải đẩy, vài điểm giúp bớt khổ. Đẩy xe ga nên t�
 
 ## Xe thuê và việc báo đồng hồ lệch
 
-Với xe thuê, phát hiện kim báo sai là thông tin có giá trị cho cả khách sau. Ghi nhận lại bằng con số cụ thể: đổ đầy chạy bao nhiêu cây số thì kim về vạch đỏ, kim có nhảy theo dốc không. Báo các con số này cho cửa hàng khi trả xe hoặc thậm chí giữa kỳ thuê. Nếu kim sai nặng, kiểu nhảy loạn hoặc đứng im hoàn toàn, hãy yêu cầu cửa hàng kiểm tra cảm biến, vì đây là sửa nhỏ mà để lâu thành phiền toái lớn cho mọi khách thuê tiếp theo. Một cửa hàng trông xe tốt sẽ luôn muốn nhận thông tin kiểu này.
+Với xe thuê, phát hiện kim báo sai là thông tin có giá trị cho cả khách sau. Ghi nhận lại bằng con số cụ thể: đổ đầy chạy bao nhiêu cây số thì kim về vạch đỏ, kim có nhảy theo dốc không. Báo các con số này cho cửa hàng [khi trả xe](/thue-xe/nhan-tra-xe/) hoặc thậm chí giữa kỳ thuê. Nếu kim sai nặng, kiểu nhảy loạn hoặc đứng im hoàn toàn, hãy yêu cầu cửa hàng kiểm tra cảm biến, vì đây là sửa nhỏ mà để lâu thành phiền toái lớn cho mọi khách thuê tiếp theo. Một cửa hàng trông xe tốt sẽ luôn muốn nhận thông tin kiểu này.
 
 ## Thói quen quản lý nhiên liệu cho người đi nhiều
 

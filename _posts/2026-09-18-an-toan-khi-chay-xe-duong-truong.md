@@ -21,7 +21,7 @@ Giao tiếp trên đường cũng khác: trên quốc lộ, người ta nháy đ
 
 ## Tốc độ an toàn trên đường trường
 
-Tốc độ an toàn không phải là tốc độ tối đa cho phép, mà là tốc độ mà tại đó bạn luôn dừng được trong khoảng đường nhìn thấy phía trước. Với người mới chạy dài, khoảng năm mươi đến bảy mươi cây số một giờ là vùng an toàn, tùy tầm nhìn, mặt đường và mật độ xe. Tuân thủ biển báo tốc độ tại mọi đoạn, đặc biệt các đoạn qua thị trấn, trường học và ngã tư có đèn đỏ bất ngờ giữa quốc lộ.
+Tốc độ an toàn không phải là tốc độ tối đa cho phép, mà là tốc độ mà tại đó bạn luôn dừng được trong khoảng đường nhìn thấy phía trước. Với người mới chạy dài, khoảng năm mươi đến bảy mươi cây số một giờ là vùng an toàn, tùy tầm nhìn, mặt đường và mật độ xe. Tuân thủ biển báo tốc độ tại mọi đoạn, đặc biệt [các đoạn qua thị trấn, trường học](/an-toan-phap-ly/2026/10/16/nhung-truong-hop-nguoi-di-xe-may-bat-buoc-giam-toc-do-cong-truong-cho-duong-hep/) và ngã tư có đèn đỏ bất ngờ giữa quốc lộ.
 
 Đi nhanh hơn dòng xe chung một chút thường an toàn hơn đi chậm hơn dòng xe chung nhiều, vì chênh lệch tốc độ mới là nguồn xung đột. Nếu thấy mình liên tục bị vượt, hãy cân nhắc tăng nhẹ tốc độ lên ngang tầm dòng xe hoặc chuyển hẳn sang làn chậm thay vì giữ mãi tốc độ của mình.
 
@@ -57,7 +57,7 @@ Trên đường trường, mưa không chỉ làm trơn đường mà còn làm 
 
 ## Xe gặp sự cố giữa đường
 
-Xe chết máy hoặc thủng lốp trên đường trường: bật đèn khẩn nếu có, đẩy xe sát lề ra khỏi làn xe, và dựng xe đứng trước một vật dễ nhìn thấy như cột mốc cây số. Sửa chữa nhỏ như thay bugi hay vá lốp nhờ quán ven đường thì làm, nhưng sự cố lớn thì gọi cửa hàng thuê xe để được hướng dẫn, không tháo máy xe thuê tự sửa. Số điện thoại cửa hàng và biên bản thuê xe là hai thứ cứu bạn trong tình huống này, vì vậy luôn mang theo người.
+Xe chết máy hoặc thủng lốp trên đường trường: bật đèn khẩn nếu có, đẩy xe sát lề ra khỏi làn xe, và dựng xe đứng trước một vật dễ nhìn thấy như cột mốc cây số. Sửa chữa nhỏ như thay bugi hay vá lốp nhờ quán ven đường thì làm, nhưng sự cố lớn thì [gọi cửa hàng thuê xe để được hướng dẫn](/thue-xe/su-co/), không tháo máy xe thuê tự sửa. Số điện thoại cửa hàng và biên bản thuê xe là hai thứ cứu bạn trong tình huống này, vì vậy luôn mang theo người.
 
 Nếu phải bỏ xe lại để đi tìm giúp đỡ, chụp ảnh vị trí xe và các đặc điểm nhận biết đoạn đường, và khóa xe cẩn thận hết các khóa trước khi rời xe.
 

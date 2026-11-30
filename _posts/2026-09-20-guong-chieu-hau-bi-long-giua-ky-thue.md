@@ -17,7 +17,7 @@ Gương chiếu hậu là bộ phận bị va nhiều nhất trên xe máy: bãi
 
 Gương lỏng ít khi hỏng đột ngột; nó báo trước bằng vài dấu hiệu. Đầu tiên là rung: mặt kính rung nhẹ khi xe chạy trên mặt đường xấu, khiến hình ảnh phía sau nhòe theo nhịp. Tiếp theo là trôi: sau một buổi đi, gương lệch dần khỏi vị trí bạn chỉnh, và mỗi sáng lại phải chỉnh lại. Cuối cùng là xệ hẳn: cần gương không giữ được góc, rơi xuống sau mỗi ổ gà lớn. Mỗi cấp độ nghiêm trọng dần, và đều phát hiện được chỉ bằng cách quan sát hình ảnh phía sau mỗi ngày.
 
-Thói quen đáng có là nhìn gương ngay khi vừa lên xe, trước khi nổ máy: một giây kiểm tra xem hai gương còn đúng góc tối qua đã chỉnh không. Đây là thói quen mở rộng tự nhiên của việc chỉnh gương đúng cách, và nó phát hiện sớm hầu hết các vấn đề trước khi bạn cần đến gương trong một tình huống giao tiếp thật sự.
+Thói quen đáng có là nhìn gương ngay khi vừa lên xe, trước khi nổ máy: một giây kiểm tra xem hai gương còn đúng góc tối qua đã chỉnh không. Đây là thói quen mở rộng tự nhiên của [việc chỉnh gương đúng cách](/kinh%20nghi%E1%BB%87m/2026/09/19/chinh-guong-chieu-hau-xe-may-dung-cach/), và nó phát hiện sớm hầu hết các vấn đề trước khi bạn cần đến gương trong một tình huống giao tiếp thật sự.
 
 ## Vì sao gương lỏng là chuyện của an toàn
 
@@ -30,7 +30,7 @@ Có một điểm cần nói thẳng: đi với gương xệ hẳn hoặc không
 
 Cần gương giữ vị trí bằng ren hoặc cơ chế xoay có ốc vặn giữ lực, tùy dòng xe. Lỏng xảy ra khi ren mòn, ốc giữ lỏng dần theo các cú rung, hoặc cơ chế bên trong mòn sau thời gian dài chỉnh qua lại. Với xe thuê, một nguyên nhân thêm là lịch sử chỉnh gương của nhiều người: mỗi khách chỉnh góc theo vóc dáng của mình, và các cú chỉnh mạnh, kéo lệch thay vì vặn đúng trục, làm mòn cơ chế giữ nhanh hơn sức nặng của thời gian.
 
-Va chạm là nguyên nhân rõ nhất: cú chạm cửa cổng, cọ cột bãi gửi, hoặc xe ngã nhẹ đều có thể làm lệch hoặc gãy cần gương. Khi xe ngã, cần gương thường là điểm chạm đất đầu tiên, và dấu vết trầy trên đầu gương là minh chứng để đối chiếu với hồ sơ bàn giao.
+Va chạm là nguyên nhân rõ nhất: cú chạm cửa cổng, cọ cột bãi gửi, hoặc xe ngã nhẹ đều có thể làm lệch hoặc [gãy cần gương](/thue-xe/2026/10/07/xe-thue-bi-gay-guong-chieu-hau-giua-ky-xu-ly-the-nao/). Khi xe ngã, cần gương thường là điểm chạm đất đầu tiên, và dấu vết trầy trên đầu gương là minh chứng để đối chiếu với hồ sơ bàn giao.
 
 ## Xử lý tạm an toàn khi đang giữa đường
 

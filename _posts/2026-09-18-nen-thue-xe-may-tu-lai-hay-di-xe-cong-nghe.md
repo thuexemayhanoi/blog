@@ -17,7 +17,7 @@ Câu hỏi nghe đơn giản nhưng lại phụ thuộc hoàn toàn vào cách b
 
 Xe công nghệ là dạng dịch vụ gọi xe qua ứng dụng: bạn đặt chuyến, tài xế đến đón, trả tiền theo đồng hồ tính của ứng dụng. Ưu điểm là không cần biết lái xe, không lo gửi xe, không chịu trách nhiệm vận hành phương tiện. Nhược điểm là thời gian chờ đón, giá thay đổi theo giờ cao điểm và thời tiết, đồng thời mỗi chuyến phải đặt riêng.
 
-Thuê xe tự lái là bạn nhận một chiếc xe máy ở cửa hàng, tự điều khiển trong suốt thời gian thuê theo ngày, tuần hoặc tháng. Ưu điểm là chủ động hoàn toàn về thời gian và tuyến đường, muốn đi đâu đi ngay, dừng đâu tùy thích. Nhược điểm: bạn phải có kỹ năng lái, chịu trách nhiệm với xe trong thời gian thuê và tự lo chỗ gửi xe ở nơi đến.
+Thuê xe tự lái là bạn nhận một chiếc xe máy ở cửa hàng, tự điều khiển trong suốt thời gian thuê theo ngày, tuần hoặc tháng. Ưu điểm là chủ động hoàn toàn về thời gian và tuyến đường, muốn đi đâu đi ngay, dừng đâu tùy thích. Nhược điểm: bạn phải có kỹ năng lái, chịu trách nhiệm với xe trong thời gian thuê và [tự lo chỗ gửi xe ở nơi đến](/ky-nang/gui-xe-va-giu-xe/).
 
 ## So sánh chi phí theo tần suất
 
@@ -37,7 +37,7 @@ Xe tự lái không có khái niệm chờ đón. Bạn ra xe, nổ máy, đi. M
 
 Xe công nghệ chở được một balo nhẹ hoặc túi đồ vừa, nhưng hành lý cồng kềnh, hộp giấy lớn hay đồ dễ vỡ thường bị từ chối. Người đi cùng cũng phụ thuộc loại xe mà tài xế chạy. Thuê xe tự lái, bạn chủ động chở đồ vừa sức cho phép, tận dụng cốp xe ga hoặc buộc chắc balo phía sau. Nguyên tắc an toàn khi chở đồ trên xe máy đã được chia sẻ trong mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ) trên trang, bạn nên đọc trước khi chở nhiều đồ lần đầu.
 
-Lưu ý quan trọng: dù tự lái hay đi cùng tài xế, pháp luật chỉ cho phép xe máy chở tối đa hai người và nghiêm cấm chở hàng cồng kềnh che khuất tầm nhìn. Không phương án nào hợp lý nếu nó khiến bạn vi phạm quy tắc giao thông.
+Lưu ý quan trọng: dù tự lái hay đi cùng tài xế, pháp luật chỉ cho phép xe máy [chở tối đa hai người](/an-toan-phap-ly/quy-dinh-giao-thong/) và nghiêm cấm chở hàng cồng kềnh che khuất tầm nhìn. Không phương án nào hợp lý nếu nó khiến bạn vi phạm quy tắc giao thông.
 
 ## Thời tiết và sự cố
 
@@ -51,7 +51,7 @@ Mưa lớn là tình huống thử thách nhất cho mọi phương án di chuy�
 
 Đi xe công nghệ, bạn là hành khách, rủi ro điều khiển thuộc về người lái. Tự lái, an toàn của bạn phụ thuộc vào kỹ năng, tình trạng xe và ý thức giao thông. Với người mới đến Hà Nội, chưa quen mật độ giao thông dày đặc, vài tuần đầu đi xe công nghệ để quan sát dòng xe cũng là cách làm khôn ngoan, sau đó mới chuyển sang thuê tự lái khi đã quen mặt đường.
 
-Nếu chọn thuê tự lái, hãy kiểm tra kỹ xe khi nhận: phanh, đèn, còi, gương, áp suất lốp. Hỏi trước về mũ bảo hiểm khi thuê. Với xe trên 50cc, người lái cần có giấy phép lái xe hợp lệ, kể cả người Việt và khách nước ngoài. Và hãy nhớ rằng bảo hiểm thương mại cho người ngồi trên xe không được cửa hàng cung cấp, bạn cần tự chuẩn bị nếu muốn có lớp bảo vệ này.
+Nếu chọn thuê tự lái, hãy kiểm tra kỹ xe khi nhận: phanh, đèn, còi, gương, áp suất lốp. Hỏi trước về mũ bảo hiểm khi thuê. Với xe trên 50cc, người lái cần có [giấy phép lái xe hợp lệ](/an-toan-phap-ly/giay-phep-lai-xe/), kể cả người Việt và khách nước ngoài. Và hãy nhớ rằng bảo hiểm thương mại cho người ngồi trên xe không được cửa hàng cung cấp, bạn cần tự chuẩn bị nếu muốn có lớp bảo vệ này.
 
 ## Khi nào chọn phương án nào
 

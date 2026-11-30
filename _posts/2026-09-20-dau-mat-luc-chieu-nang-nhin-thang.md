@@ -25,7 +25,7 @@ Con ngươi khép lại khi chói, và với con ngươi khép, đèn phanh màu
 
 ## Kính râm và cách chọn cho người đi xe
 
-Kính đi xe chiều nắng nên có trám phủ nhẹ hoặc màu nâu xám, không quá tối vì chiều muộn ánh sáng giảm nhanh. Kính đổi màu sáng tối cũng thích hợp nhưng cần thời gian chuyển khi ra vào vùng sáng tối liên tục của phố. Loại quan trọng nhất cho người đi xe là kính có chắn gió hai bên, vì gió chiều làm mắt khô và chói thêm. Tráng chống phản xạ trên kính thuốc cũng đáng đầu tư cho người cận thị đi xe hằng ngày. Tránh đeo kính xanh lam thời trang cho lái xe, vì màu này làm nhiễu nhận màu đèn tín hiệu.
+[Kính đi xe chiều nắng](/ky-nang/2026/10/15/deo-kinh-ram-khi-di-xe-may-chon-trong-the-nao-va-khi-nao-phai-thao-ra-truoc-ham/) nên có trám phủ nhẹ hoặc màu nâu xám, không quá tối vì chiều muộn ánh sáng giảm nhanh. Kính đổi màu sáng tối cũng thích hợp nhưng cần thời gian chuyển khi ra vào vùng sáng tối liên tục của phố. Loại quan trọng nhất cho người đi xe là kính có chắn gió hai bên, vì gió chiều làm mắt khô và chói thêm. Tráng chống phản xạ trên kính thuốc cũng đáng đầu tư cho người cận thị đi xe hằng ngày. Tránh đeo kính xanh lam thời trang cho lái xe, vì màu này làm nhiễu nhận màu đèn tín hiệu.
 
 ## Dùng tấm che mặt mũ bảo hiểm thay kính
 
@@ -49,11 +49,11 @@ Người cận đi xe buổi chiều gặp ghép đôi khó khăn: kính cận t
 
 ## Chói nắng và mặt đường ướt sau mưa chiều
 
-Buổi chiều sau cơn mưa, mặt đường ẩm phản chiếu nắng xiên thành một tấm gương chói, tình huống ghép khó nhất: chói từ trên và chói từ dưới cùng lúc. Khi gặp tổ hợp này, giảm tốc sâu, bật đèn xe cho người khác thấy bạn, và tránh nhìn vào vệt phản chiếu dài trên mặt đường. Các vũng nước cũng che giấu ổ gà, nên đi chậm qua đoạn ẩm nắng chói là quyết định kép: bảo vệ mắt và bảo vệ bánh xe cùng lúc.
+Buổi chiều sau cơn mưa, [mặt đường ẩm phản chiếu nắng xiên](/ky-nang/2026/10/16/nang-len-ngay-sau-con-mua-rao-mat-duong-uot-phan-chieu-choi-mat-ma-banh-xe-van-d/) thành một tấm gương chói, tình huống ghép khó nhất: chói từ trên và chói từ dưới cùng lúc. Khi gặp tổ hợp này, giảm tốc sâu, bật đèn xe cho người khác thấy bạn, và tránh nhìn vào vệt phản chiếu dài trên mặt đường. Các vũng nước cũng che giấu ổ gà, nên đi chậm qua đoạn ẩm nắng chói là quyết định kép: bảo vệ mắt và bảo vệ bánh xe cùng lúc.
 
 ## Trẻ nhỏ và người già trên xe lúc chiều chói
 
-Hành khách ngồi sau chịu nắng xiên không kém người lái, mà trẻ nhỏ không biết tự nhận biết chói để lấy tay che. Khi chở trẻ chiều hướng nắng, hạ tấm che mũ của trẻ nếu có, cho trẻ đội mũ có vành mềm dưới mũ bảo hiểm, và cân nhắc đổi giờ đón thêm mười lăm phút muộn hơn để né nắng gắt nhất. Người già ngồi sau dễ chảy nước mắt vì gió và nắng, nên một kính mát dự phòng cho họ trong cốp là chi tiết quan tâm đáng giá.
+Hành khách ngồi sau chịu nắng xiên không kém người lái, mà trẻ nhỏ không biết tự nhận biết chói để lấy tay che. Khi [chở trẻ chiều hướng nắng](/ky-nang/2026/10/15/cho-tre-nho-bang-xe-may-ngay-ret-dam-hoac-nang-gat-giu-am-che-nang-ma-be-van-ngo/), hạ tấm che mũ của trẻ nếu có, cho trẻ đội mũ có vành mềm dưới mũ bảo hiểm, và cân nhắc đổi giờ đón thêm mười lăm phút muộn hơn để né nắng gắt nhất. Người già ngồi sau dễ chảy nước mắt vì gió và nắng, nên một kính mát dự phòng cho họ trong cốp là chi tiết quan tâm đáng giá.
 
 ## Kiểm tra mắt định kỳ cho dân đi xe hằng ngày
 

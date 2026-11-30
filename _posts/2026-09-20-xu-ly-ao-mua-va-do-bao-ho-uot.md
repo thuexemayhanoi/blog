@@ -23,7 +23,7 @@ Nguyên tắc tổng quát vì vậy rất ngắn: không món đồ bảo hộ 
 
 Mười phút đầu sau khi về là khung vàng. Cởi áo mưa ở ngoài cửa hoặc hành lang, không mang vào phòng và không đặt lên giường. Lắc nhẹ cho bớt nước, rồi mở toàn bộ các đường kéo và cúc, lộn phần lót ra ngoài nếu được. Treo áo lên móc hoặc căng trên ghế ở nơi thoáng gió, tránh ngay từ đầu việc xếp lại. Với quần áo mưa dạng bộ, treo cả hai món cạnh nhau, úp ngược để phần ướt nhất ở vị trí thấp nhất để nước chảy hết ra.
 
-Găng tay và ủng nên được xử lý riêng: găng lộn ngược phần lót, ủng nhổ nước, úp ngược hoặc nhét giấy vụn vào để hút ẩm và giữ form. Giấy báo cũ vo lại nhét vào ủng là mẹo cũ nhưng hiệu quả, vừa hút nước vừa giữ hình dáng; đổi giấy khi giấy đã ẩm. Với găng tay, một que gỗ hoặc cuộn giấy nhỏ nhét vào giữ phần ngón tay hở, giúp lót bên trong khô nhanh hơn và không bị dính thành các nếp cứng. Mũ bảo hiểm ướt mưa có cách xử lý riêng đã được bàn trong bài về vệ sinh mũ: mở visor hết cỡ và treo nơi thoáng, không bọc kín khi còn ẩm. Tất và các lớp lót vải khác thì giặt nhanh bằng nước sạch rồi vắt khô, vì mưa phố mang theo bụi và dầu đường, để lại trên vải các vệt bẩn khô rất khó giặt sau này.
+Găng tay và ủng nên được xử lý riêng: găng lộn ngược phần lót, ủng nhổ nước, úp ngược hoặc nhét giấy vụn vào để hút ẩm và giữ form. Giấy báo cũ vo lại nhét vào ủng là mẹo cũ nhưng hiệu quả, vừa hút nước vừa giữ hình dáng; đổi giấy khi giấy đã ẩm. Với găng tay, một que gỗ hoặc cuộn giấy nhỏ nhét vào giữ phần ngón tay hở, giúp lót bên trong khô nhanh hơn và không bị dính thành các nếp cứng. Mũ bảo hiểm ướt mưa có cách xử lý riêng đã được bàn trong bài về [vệ sinh mũ](/chia%20s%E1%BA%BB/2026/09/19/ve-sinh-mu-bao-hiem-khi-thue-xe/): mở visor hết cỡ và treo nơi thoáng, không bọc kín khi còn ẩm. Tất và các lớp lót vải khác thì giặt nhanh bằng nước sạch rồi vắt khô, vì mưa phố mang theo bụi và dầu đường, để lại trên vải các vệt bẩn khô rất khó giặt sau này.
 
 ## Phơi thế nào cho khô mà không hỏng
 
@@ -33,7 +33,7 @@ Về thời gian, tùy độ ẩm và gió, áo mưa khô tự nhiên trong vài
 
 ## Cốp xe và túi đựng: hai chỗ ẩm hay bị quên
 
-Hai điểm hay bị bỏ qua hơn cả áo mưa là cốp xe và túi đựng đồ mưa. Sau một chuyến mưa, cốp xe thường ẩm từ nước theo mép kín tràn vào hoặc từ đồ ướt đặt trong; cốp ẩm để qua đêm là môi trường mùi rất khó xử lý, vì khoang kín nhỏ. Khi về, mở cốp hé hoặc hé nắp hết cỡ trong vài tiếng ở nơi khô, lau nhanh nước đọng bằng khăn nếu có. Nếu cốp đã có mùi, để hé lâu hơn và đặt một túi chống ẩm hoặc gói hút ẩm nhỏ vào vài ngày.
+Hai điểm hay bị bỏ qua hơn cả áo mưa là cốp xe và túi đựng đồ mưa. Sau một chuyến mưa, [cốp xe thường ẩm](/ky-nang/2026/10/11/gui-xe-ngoai-troi-ngay-mua-nuoc-vao-cop-yen-uot-va-cach-lau-truoc-khi-di/) từ nước theo mép kín tràn vào hoặc từ đồ ướt đặt trong; cốp ẩm để qua đêm là môi trường mùi rất khó xử lý, vì khoang kín nhỏ. Khi về, mở cốp hé hoặc hé nắp hết cỡ trong vài tiếng ở nơi khô, lau nhanh nước đọng bằng khăn nếu có. Nếu cốp đã có mùi, để hé lâu hơn và đặt một túi chống ẩm hoặc gói hút ẩm nhỏ vào vài ngày.
 
 Túi đựng áo mưa cũng vậy: lộn túi ra, lau khô hoặc phơi cùng áo, vì túi ướt bọc quanh áo khô là cách hoàn hảo để tạo lại vấn đề vừa giải quyết xong. Túi niêm trong suốt có ưu điểm nhìn được đồ bên trong và dễ lau, đáng dùng làm túi đựng áo mưa cố định trên xe; giữ một túi riêng cho mục đích này, không trộn với túi đựng đồ khô khác.
 
@@ -45,7 +45,7 @@ Một phương án cấu trúc cho người thuê dài hạn: chọn một góc 
 
 ## Chuẩn bị cho chuyến mưa sau
 
-Phần thưởng của việc xử lý đúng là mọi thứ sẵn sàng cho cơn mưa sau. Trước mùa mưa hoặc trước các ngày dự báo mưa, rà lại bộ đồ bảo hộ: áo còn kín không, đường kéo còn trơn không, găng còn khô nguyên hay đã cứng, ủng còn nguyên hay đã nứt gót. Các món hỏng thì thay trước khi cần, vì mua đồ trong ngày mưa to giữa chặng là cách mua vội và đắt nhất. Bộ đồ che mưa che nắng nên mang theo thường trực trên xe trong mùa mưa, cùng các phụ kiện như túi niêm cho điện thoại và giấy tờ, như đã bàn trong bài về bộ đồ che mưa che nắng.
+Phần thưởng của việc xử lý đúng là mọi thứ sẵn sàng cho cơn mưa sau. Trước mùa mưa hoặc trước các ngày dự báo mưa, rà lại bộ đồ bảo hộ: áo còn kín không, đường kéo còn trơn không, găng còn khô nguyên hay đã cứng, ủng còn nguyên hay đã nứt gót. Các món hỏng thì thay trước khi cần, vì mua đồ trong ngày mưa to giữa chặng là cách mua vội và đắt nhất. Bộ đồ che mưa che nắng nên mang theo thường trực trên xe trong mùa mưa, cùng các phụ kiện như túi niêm cho điện thoại và giấy tờ, như đã bàn trong bài về [bộ đồ che mưa che nắng](/chia%20s%E1%BA%BB/2026/09/19/bo-do-che-mua-che-nang-mang-tren-xe-ca-ngay/).
 
 Cuối cùng, một thói quen đóng gói: trước khi ra đường trong mùa mưa, đồ bảo hộ khô được cuộn gọn theo đúng thứ tự sẽ mặc, áo ngoài cùng, găng và mũ trong lớp giữa. Mọi thao tác mặc áo mưa giữa đường dưới mưa đều tốt hơn khi món cần dùng nằm ngay tay, và phần lớn sự khó chịu của đi mưa đến từ các thao tác lục lọi hơn là từ nước.
 

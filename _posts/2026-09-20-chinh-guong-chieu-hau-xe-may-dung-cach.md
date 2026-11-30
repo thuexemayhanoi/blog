@@ -35,7 +35,7 @@ Nếu nhà bạn có hai người thay nhau đi xe thuê trong tuần, một th�
 
 ## Giữ gương sạch và nguyên trạng
 
-Gương bẩn bởi bụi và nước bắn là dạng suy giảm âm thầm: bạn vẫn nhìn thấy hình, nhưng độ rõ giảm, nhất là trời tối và mưa. Lau gương nên nằm trong thói quen lau xe định kỳ, và vào mùa mưa, một lớp phủ chống đọng nước cho kính gương là món phụ kiện nhỏ đáng giá. Khi đỗ xe ngoài đường lâu, gương cũng là bộ phận dễ bị xe khác quẹt; gập gương lại nếu dòng xe cho phép, và khi mở lại, kiểm tra xem góc đã giữ nguyên chưa.
+[Gương bẩn bởi bụi và nước bắn](/ky-nang/2026/10/15/guong-chieu-hau-dong-nuoc-mua-hoi-suong-buoi-som-lau-the-nao-va-khi-nao-guong-he/) là dạng suy giảm âm thầm: bạn vẫn nhìn thấy hình, nhưng độ rõ giảm, nhất là trời tối và mưa. Lau gương nên nằm trong thói quen lau xe định kỳ, và vào mùa mưa, một lớp phủ chống đọng nước cho kính gương là món phụ kiện nhỏ đáng giá. Khi đỗ xe ngoài đường lâu, gương cũng là bộ phận dễ bị xe khác quẹt; gập gương lại nếu dòng xe cho phép, và khi mở lại, kiểm tra xem góc đã giữ nguyên chưa.
 
 Với xe thuê, tránh tự thay gương hoặc gắn gương phụ thêm mà không hỏi cửa hàng, vì mọi thay đổi cấu tạo nên được chủ xe biết trước. Khi trả xe, nếu trong kỳ thuê bạn đã chỉnh gương theo mình, việc chỉnh lại về trạng thái trung bình cho người tiếp theo là một cử chỉ nhỏ nhưng thể hiện cách dùng xe tử tế. Không bắt buộc, song nó đúng tinh thần giữ đồ thuê như đồ của mình.
 
@@ -49,11 +49,11 @@ Với người mới đến Hà Nội và bắt đầu một kỳ thuê dài h�
 
 ## Gương và các tình huống đặc biệt
 
-Mưa lớn làm gương hai bên gần như vô dụng vì nước che mặt kính; lúc đó giảm tốc và tăng khoảng cách an toàn là cách bù đắp, thay vì cố ép mắt đọc những hình nhòe. Đi đêm, gương đúng hướng giúp phát hiện đèn pha của xe phía sau kịp thời, tránh bị chói bất ngờ khi xe đó vượt lên. Đi đường đê hoặc đường trường trống, gương giúp theo dõi các xe muốn vượt từ xa, cho bạn chủ động nhường làn thay vì bị ép sát vai đường lúc sát cuối. Trong mọi tình huống, gương là công cụ giảm bất ngờ, và người đi xe an toàn là người ghét bị bất ngờ.
+Mưa lớn làm gương hai bên gần như vô dụng vì nước che mặt kính; lúc đó giảm tốc và tăng khoảng cách an toàn là cách bù đắp, thay vì cố ép mắt đọc những hình nhòe. Đi đêm, gương đúng hướng giúp [phát hiện đèn pha của xe phía sau](/ky-nang/2026/10/15/xe-phia-sau-bat-den-pha-roi-thang-vao-guong-luc-di-dem-chinh-guong-nhuong-duong/) kịp thời, tránh bị chói bất ngờ khi xe đó vượt lên. Đi đường đê hoặc đường trường trống, gương giúp theo dõi các xe muốn vượt từ xa, cho bạn chủ động nhường làn thay vì bị ép sát vai đường lúc sát cuối. Trong mọi tình huống, gương là công cụ giảm bất ngờ, và người đi xe an toàn là người ghét bị bất ngờ.
 
 ## Khi gương bị hỏng giữa kỳ thuê
 
-Gương bị xe khác quẹt gãy trong lúc đỗ là sự cố nhỏ nhưng ảnh hưởng an toàn ngay, vì đi xe máy thiếu một bên gương trong phố đông là tự đặt mình vào thế mù một phía. Nếu xảy ra trong ngày, hãy báo cửa hàng theo kênh liên hệ thường dùng và mô tả cụ thể: gương bên nào, gãy ở thân hay chỉ lệch đế, xe có tiếp tục đi được an toàn không. Nhiều khi vặt gương chỉ cần siết lại là xong, còn gãy thân gương thì cần thay bộ phận, và đây là dạng hư hỏng nên để cửa hàng xử lý thay vì tự mua gương lạ về lắp. Trong lúc chờ xử lý, nếu buộc phải đi, chọn tuyến quen, giảm tốc, tăng khoảng cách và chủ động liếc vai nhiều hơn bù cho bên mất gương. Đừng kéo dài tình trạng này nhiều ngày, vì chi phí một bộ gương nhỏ hơn rất nhiều so với một lần va chạm do không thấy xe phía sau.
+Gương bị xe khác quẹt gãy trong lúc đỗ là sự cố nhỏ nhưng ảnh hưởng an toàn ngay, vì đi xe máy thiếu một bên gương trong phố đông là tự đặt mình vào thế mù một phía. Nếu xảy ra trong ngày, hãy báo cửa hàng theo kênh liên hệ thường dùng và mô tả cụ thể: gương bên nào, gãy ở thân hay chỉ lệch đế, xe có tiếp tục đi được an toàn không. Nhiều khi vặt gương chỉ cần siết lại là xong, còn gãy thân gương thì cần thay bộ phận, và đây là dạng [hư hỏng nên để cửa hàng xử lý](/thue-xe/su-co/) thay vì tự mua gương lạ về lắp. Trong lúc chờ xử lý, nếu buộc phải đi, chọn tuyến quen, giảm tốc, tăng khoảng cách và chủ động liếc vai nhiều hơn bù cho bên mất gương. Đừng kéo dài tình trạng này nhiều ngày, vì chi phí một bộ gương nhỏ hơn rất nhiều so với một lần va chạm do không thấy xe phía sau.
 
 ## Hai phút đầu tiên đáng giá nhất
 

@@ -27,7 +27,7 @@ Khung giờ cũng đáng tính. Cuối buổi chiều sau năm giờ có ít xe 
 
 ## Khoảng cách và vị trí của xe máy
 
-Nguyên tắc vàng: người lớn đi phía sau lệch trái nhẹ so với trẻ, cách trẻ chừng hai ba thân xe đạp. Đi phía sau để quan sát hết đường phía trước qua vai trẻ và chặn các xe đến từ sau, lệch trái để né phần đường trẻ có xu hướng quặt vào khi mất lái. Không đi song song sát trẻ, vì xe máy bên cạnh tạo hiệu ứng hút khiến trẻ lo giữ khoảng cách với người lớn thay vì với chướng ngại phía trước. Không đi phía trước bắt trẻ đuổi theo, trẻ sẽ vượt sức và lao xuống các chướng ngại mà người lớn không kịp chắn.
+Nguyên tắc vàng: người lớn [đi phía sau lệch trái nhẹ so với trẻ](/xe-may/2026/10/15/di-xe-dap-dien-kem-con-tu-dap-xe-dap-quanh-khu-nha-di-phia-nao-giu-toc-do-theo-c/), cách trẻ chừng hai ba thân xe đạp. Đi phía sau để quan sát hết đường phía trước qua vai trẻ và chặn các xe đến từ sau, lệch trái để né phần đường trẻ có xu hướng quặt vào khi mất lái. Không đi song song sát trẻ, vì xe máy bên cạnh tạo hiệu ứng hút khiến trẻ lo giữ khoảng cách với người lớn thay vì với chướng ngại phía trước. Không đi phía trước bắt trẻ đuổi theo, trẻ sẽ vượt sức và lao xuống các chướng ngại mà người lớn không kịp chắn.
 
 Khoảng cách hai ba thân xe là đủ thời gian phản ứng khi trẻ ngã về phía sau hoặc quặt ngang, và đủ gần để nói chuyện được mà không phải hét. Khi qua đoạn có xe ô tô đỗ, người lớn tăng tốc lên ngang trẻ một nhịp để quan sát rồi lùi về vị trí cũ, đây là ngoại lệ duy nhất của việc song song. Khi trẻ xuống dốc nhỏ, người lớn thả trẻ đi tự do phía trước và theo sau rộng hơn, tuyệt đối không phanh sát ngay sau trẻ vì xe đạp của trẻ có thể phanh gấp bất ngờ và cản đường xe mình.
 
@@ -47,7 +47,7 @@ Nói nhanh nhất về các lỗi phổ biến. Vượt lên trước trẻ đ�
 
 ## Chuẩn bị nhỏ đáng có
 
-Xe đạp của trẻ chỉnh yên đúng độ cao, để mũi chân chạm đất khi ngồi, thấp hơn kiểu chuyên nghiệp, vì khả năng chống chân khi mất lái là mạng sống ở giai đoạn đầu. Bánh xe bơm đủ, giò xe kiểm tra. Trẻ mặc quần dài, giày bít mũi, và mũ bảo hiểm xe đạp hoặc mũ bảo hiểm xe máy cỡ trẻ em đạt chuẩn. Người lớn trên xe máy chuẩn bị sẵn điện thoại đầy pin, một chai nước, một bộ băng cá nhân nhỏ cho đầu gối trẻ, và cất ý định quay video lên mạng lại sau: người lớn đang cầm tay lái quay video là người lớn đang không hộ tống.
+Xe đạp của trẻ chỉnh yên đúng độ cao, để mũi chân chạm đất khi ngồi, thấp hơn kiểu chuyên nghiệp, vì khả năng chống chân khi mất lái là mạng sống ở giai đoạn đầu. Bánh xe bơm đủ, giò xe kiểm tra. Trẻ mặc quần dài, giày bít mũi, và mũ bảo hiểm xe đạp hoặc [mũ bảo hiểm xe máy cỡ trẻ em](/an-toan-phap-ly/2026/10/05/chon-mu-bao-hiem-cho-tre-di-cung-tren-xe-may-thue/) đạt chuẩn. Người lớn trên xe máy chuẩn bị sẵn điện thoại đầy pin, một chai nước, một bộ băng cá nhân nhỏ cho đầu gối trẻ, và cất ý định quay video lên mạng lại sau: người lớn đang cầm tay lái quay video là người lớn đang không hộ tống.
 
 ## Tóm lại buổi tập cùng trẻ
 

@@ -19,7 +19,7 @@ Cần phân biệt hai điều thường bị gộp nhau: nước từ trời v�
 
 ## Nhận diện các đoạn ngập trước và trong khi đi
 
-Ở Hà Nội, các đoạn ngập thường lặp lại ở đúng các điểm quen thuộc sau mưa lớn: các hầm chui, đoạn trũng ở đầu cầu, và vài tuyến phố thấp. Nếu bạn đi tuyến quen, hãy nhớ các điểm trũng của tuyến đó, và khi mưa lớn, chủ động chọn tuyến thay thế tránh qua các điểm này dù xa hơn chút. Trong khi đi, cách nhận đoạn ngập an toàn: nhìn xe phía trước đi qua và xem nước dâng tới đâu trên bánh xe của họ, và nhìn các xe tương tự đang quay đầu tránh. Nếu không có xe nào đi qua làm mốc, coi như độ sâu chưa biết và chưa rõ thì không vào. Nước đục che mọi thứ dưới lòng đường, kể cả hố hổng và miệng cống mở, và các rủi ro đó áp dụng cho cả xe điện lẫn xe xăng.
+Ở Hà Nội, các đoạn ngập thường lặp lại ở đúng các điểm quen thuộc sau mưa lớn: các hầm chui, đoạn trũng ở đầu cầu, và vài tuyến phố thấp. Nếu bạn đi tuyến quen, hãy nhớ các điểm trũng của tuyến đó, và khi mưa lớn, chủ động chọn tuyến thay thế tránh qua các điểm này dù xa hơn chút. Trong khi đi, [cách nhận đoạn ngập an toàn](/thue-xe/2026/10/12/duong-ngap-sau-mua-lon-o-ha-noi-khi-nao-nen-dung-khi-nao-moi-qua-duoc/): nhìn xe phía trước đi qua và xem nước dâng tới đâu trên bánh xe của họ, và nhìn các xe tương tự đang quay đầu tránh. Nếu không có xe nào đi qua làm mốc, coi như độ sâu chưa biết và chưa rõ thì không vào. Nước đục che mọi thứ dưới lòng đường, kể cả hố hổng và miệng cống mở, và các rủi ro đó áp dụng cho cả xe điện lẫn xe xăng.
 
 ## Khi bắt buộc phải qua đoạn nước
 
@@ -27,7 +27,7 @@ Cần phân biệt hai điều thường bị gộp nhau: nước từ trời v�
 
 ## Sau khi qua nước: kiểm tra và lau khô
 
-Về tới nơi khô, dành vài phút cho chiếc xe: lau khô các phần quanh ổ sạc, công tắc nguồn và bảng điều khiển, vì đây là các điểm nước đọng dễ nhất. Mở nắp che ổ sạc kiểm tra khô ráo trước khi cắm sạc, và nếu thấy ẩm hoặc nước đọng trong ổ, để khô tự nhiên trước khi sạc, không sạc ngay. Nếu xe nằm ngoài trời dưới mưa cả ngày, lau các điểm tương tự trước khi khởi động. Kiểm tra đèn, còi và xi nhan hoạt động đủ, vì đây là các mạch điện nhỏ dễ bị ảnh hưởng nhất khi xe ẩm. Ba phút lau khô và kiểm tra sau mỗi chuyến mưa là thói quen giữ chiếc xe điện khỏe qua nhiều mùa mưa, và với xe thuê, nó cũng là cách bạn hoàn trả chiếc xe trong tình trạng tốt.
+Về tới nơi khô, dành vài phút cho chiếc xe: lau khô các phần quanh ổ sạc, công tắc nguồn và bảng điều khiển, vì đây là các điểm nước đọng dễ nhất. Mở nắp che ổ sạc kiểm tra khô ráo trước khi cắm sạc, và nếu thấy ẩm hoặc nước đọng trong ổ, để khô tự nhiên trước khi sạc, không sạc ngay. Nếu [xe nằm ngoài trời dưới mưa cả ngày](/xe-may/2026/10/15/xe-may-dien-thue-do-ngoai-troi-mua-ca-dem-che-cong-sac-man-hinh-va-kiem-tra-gi-t/), lau các điểm tương tự trước khi khởi động. Kiểm tra đèn, còi và xi nhan hoạt động đủ, vì đây là các mạch điện nhỏ dễ bị ảnh hưởng nhất khi xe ẩm. Ba phút lau khô và kiểm tra sau mỗi chuyến mưa là thói quen giữ chiếc xe điện khỏe qua nhiều mùa mưa, và với xe thuê, nó cũng là cách bạn hoàn trả chiếc xe trong tình trạng tốt.
 
 ## Sạc khi trời mưa và khi xe còn ẩm
 
@@ -39,7 +39,7 @@ Mưa trên xe điện có một điểm cần lưu ý thêm so với xe xăng: s
 
 ## Khi xe có biểu hiện bất thường sau khi ướt
 
-Các dấu hiệu đáng dừng ngay: nguồn bật không lên hoặc nhấp nháy, xe rung giật khi vặn ga, đèn báo lỗi trên bảng hiển thị, hoặc có mùi khét nhẹ. Nguyên tắc xử lý: ngừng sử dụng, không cố bật thử nhiều lần, để xe ở chỗ khô và liên hệ nơi cho thuê mô tả đúng các dấu hiệu. Việc cố chạy tiếp một xe điện có biểu hiện lỗi sau khi ướt có thể biến một sự cố nhỏ thành hư hỏng lớn ở pin hoặc bộ điều khiển, và đây là phần đắt nhất của chiếc xe. Với xe thuê, việc báo sớm các dấu hiệu bất thường cũng giúp bạn có phương án xe khác nhanh, thay vì dừng hẳn việc đi lại vì chờ xử lý một chiếc xe có thể đã báo trước.
+Các dấu hiệu đáng dừng ngay: nguồn bật không lên hoặc nhấp nháy, xe rung giật khi vặn ga, đèn báo lỗi trên bảng hiển thị, hoặc có mùi khét nhẹ. Nguyên tắc xử lý: ngừng sử dụng, không cố bật thử nhiều lần, để xe ở chỗ khô và liên hệ nơi cho thuê mô tả đúng các dấu hiệu. Việc cố chạy tiếp một xe điện có biểu hiện lỗi sau khi ướt có thể biến một sự cố nhỏ thành hư hỏng lớn ở pin hoặc bộ điều khiển, và đây là phần đắt nhất của chiếc xe. Với xe thuê, việc [báo sớm các dấu hiệu bất thường](/thue-xe/su-co/) cũng giúp bạn có phương án xe khác nhanh, thay vì dừng hẳn việc đi lại vì chờ xử lý một chiếc xe có thể đã báo trước.
 
 ## Chọn lộ trình trong các đợt mưa lớn
 

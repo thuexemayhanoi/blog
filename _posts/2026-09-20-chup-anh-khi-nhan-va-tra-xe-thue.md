@@ -19,13 +19,13 @@ Hầu hết các bất đồng lúc trả xe đều thuộc một kiểu: một 
 
 Điều đáng nói là bộ ảnh bảo vệ cả hai phía. Với người thuê, nó loại trừ việc nhận trách nhiệm cho các hư hỏng sẵn có. Với cửa hàng, nó là căn cứ khi xe thực sự bị hư trong kỳ thuê, tránh được các tình huống phải miễn cưỡng gánh thiệt hại không rõ nguyên nhân. Các cửa hàng bài bản thường tự chụp ảnh xe của họ trước khi giao, và khi hai bộ ảnh tồn tại, mọi thứ trở nên rất nhanh: đối chiếu, xác nhận, xong.
 
-Ngoài giá trị tranh tụng, bộ ảnh còn có một công dụng ít ai để ý: nó giúp bạn phát hiện sớm các vấn đề của xe. Khi buộc mình nhìn xe qua ống kính, mắt bạn quét có hệ thống hơn, và các chi tiết như vết nứt nhỏ trên đèn, lốp mòn không đều hay gương lỏng dễ bị bắt gặp hơn là một cái nhìn lướt qua. Nhiều hư hỏng tiềm ẩn được báo cửa hàng ngay lúc nhận được nhờ vào đúng thói quen chụp này.
+Ngoài giá trị tranh tụng, bộ ảnh còn có một công dụng ít ai để ý: nó giúp bạn phát hiện sớm các vấn đề của xe. Khi buộc mình nhìn xe qua ống kính, mắt bạn quét có hệ thống hơn, và các chi tiết như vết nứt nhỏ trên đèn, [lốp mòn không đều](/xe-may/2026/10/04/lop-xe-may-mon-khong-deu-nguyen-nhan-va-cach-de-y/) hay gương lỏng dễ bị bắt gặp hơn là một cái nhìn lướt qua. Nhiều hư hỏng tiềm ẩn được báo cửa hàng ngay lúc nhận được nhờ vào đúng thói quen chụp này.
 
 ## Chụp những gì khi nhận xe
 
 Nguyên tắc chung: chụp đủ để tái hiện tình trạng xe, ưu tiên các điểm dễ va chạm và dễ tranh cãi. Danh mục góc chụp nên có: hai bên hông xe, phần đầu xe với cụm đèn và phần che trước, phần đuôi xe với đèn sau và biển số, hai gương, hai bên lốp nhìn rõ độ mòn, mặt đồng hồ công tơ mét, bộ phanh tay, và cốp xe mở ra. Nếu xe có vết xước sẵn có, chụp riêng từng vết ở khoảng cách gần, đủ rõ để so sánh sau này.
 
-Ngoài phần thân xe, hãy chụp thêm các phụ kiện đi kèm: mũ bảo hiểm nếu cửa hàng giao kèm, áo mưa nếu có, chìa khóa, giấy tờ xe trong túi đựng. Với mức xăng, chụp kim đồng hồ xăng ở trạng thái thô, vì đây là căn cứ đối chiếu khi trả về mức xăng thỏa thuận. Nếu có biên bản giao nhận giấy, chụp luôn cả tờ đó sau khi hai bên ký, phòng trường hợp bản gốc bị thất lạc.
+Ngoài phần thân xe, hãy chụp thêm các phụ kiện đi kèm: mũ bảo hiểm nếu cửa hàng giao kèm, áo mưa nếu có, chìa khóa, giấy tờ xe trong túi đựng. Với mức xăng, chụp kim đồng hồ xăng ở trạng thái thô, vì đây là căn cứ đối chiếu khi trả về mức xăng thỏa thuận. Nếu có [biên bản giao nhận](/thue-xe/nhan-tra-xe/) giấy, chụp luôn cả tờ đó sau khi hai bên ký, phòng trường hợp bản gốc bị thất lạc.
 
 Về thời điểm, chụp trước khi xe lăn bánh khỏi cửa hàng, và chụp trong ánh sáng đủ. Chụp trong bóng tối làm các vết xước biến mất khỏi ảnh, và chính điều đó làm bộ ảnh mất giá trị. Nếu nhận xe vào buổi tối, hãy dành một phút chụp bổ sung vào sáng hôm sau dưới ánh sáng ngày, trước khi xuất phát, và lưu ý thời gian chụp trong thuộc tính ảnh là bằng chứng bổ sung về trình tự.
 

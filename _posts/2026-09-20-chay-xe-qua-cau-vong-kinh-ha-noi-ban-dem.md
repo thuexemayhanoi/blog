@@ -21,7 +21,7 @@ Thứ nhất, ánh sáng trên cầu không đều. Có đoạn đèn đường 
 
 ## Chuẩn bị trước khi lên cầu
 
-Trước khi vào cây cầu vòng kính, nên tự kiểm tra nhanh đèn trước, đèn hậu và gương. Đèn hậu sạch và sáng giúp xe phía sau nhận ra bạn từ xa trên quãng đường cong. Gương cần chỉnh sẵn tư thế ngồi lái thực tế, vì trên cầu bạn sẽ hay muốn liếc gương nhiều hơn để đo khoảng cách với xe tải hoặc xe container đi chậm. Nếu đi thuê xe máy và phát hiện đèn yếu, nên báo ngay cho nơi cho thuê trong giờ hoạt động để kịp xử lý trước chuyến đi đêm. Với xe điện, cần chú ý dư địa pin cho cả quãng cầu dài và đường về.
+Trước khi vào cây cầu vòng kính, nên tự [kiểm tra nhanh đèn trước, đèn hậu và gương](/thue-xe/2026/10/14/kiem-tra-den-pha-den-cot-va-den-hau-xe-thue-truoc-khi-chay-dem-qua-cau-nhat-tan/). Đèn hậu sạch và sáng giúp xe phía sau nhận ra bạn từ xa trên quãng đường cong. Gương cần chỉnh sẵn tư thế ngồi lái thực tế, vì trên cầu bạn sẽ hay muốn liếc gương nhiều hơn để đo khoảng cách với xe tải hoặc xe container đi chậm. Nếu đi thuê xe máy và phát hiện đèn yếu, nên báo ngay cho nơi cho thuê trong giờ hoạt động để kịp xử lý trước chuyến đi đêm. Với xe điện, cần chú ý dư địa pin cho cả quãng cầu dài và đường về.
 
 ## Chọn làn đi đúng với tốc độ của mình
 
@@ -29,7 +29,7 @@ Cầu vòng kính thường có nhiều làn, xe tải và xe khách giữ làn 
 
 ## Nhịp ánh sáng và cách giữ mắt khỏe
 
-Trên những đoạn đèn xen kẽ, hãy nhìn về phía trước xa thay vì dán mắt vào vệt đèn ngay trước bánh xe. Nhìn xa giúp não tự lọc nhịp sáng tối, còn mắt dán gần sẽ bị chói rồi tối đột ngột liên tục, gây mỏi nhanh. Khi có xe ngược chiều từ nhánh cầu khác rẽ vào, đừng nhìn thẳng vào cụm đèn pha của họ mà hướng mắt về mép làn bên phải mình. Nếu thường xuyên đi đêm và thấy mắt khô, nhức sau mỗi chuyến, nên kiểm tra kính áp tròng hoặc mắt tại cơ sở chuyên khoa.
+Trên những đoạn đèn xen kẽ, hãy nhìn về phía trước xa thay vì dán mắt vào vệt đèn ngay trước bánh xe. Nhìn xa giúp não tự lọc nhịp sáng tối, còn mắt dán gần sẽ bị chói rồi tối đột ngột liên tục, gây mỏi nhanh. Khi có xe ngược chiều từ nhánh cầu khác rẽ vào, [đừng nhìn thẳng vào cụm đèn pha của họ](/ky-nang/2026/10/15/bi-choi-den-pha-xe-nguoc-chieu-khi-di-xe-may-ban-dem-nhin-dau-va-giam-toc-the-na/) mà hướng mắt về mép làn bên phải mình. Nếu thường xuyên đi đêm và thấy mắt khô, nhức sau mỗi chuyến, nên kiểm tra kính áp tròng hoặc mắt tại cơ sở chuyên khoa.
 
 ## Gió cầu và vị trí lái
 

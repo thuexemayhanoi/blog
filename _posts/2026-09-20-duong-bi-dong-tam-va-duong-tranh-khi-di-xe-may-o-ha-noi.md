@@ -15,11 +15,11 @@ Người đi xe máy ở Hà Nội sớm muộn cũng gặp tình huống này: 
 
 ## Các tình huống đóng đường phổ biến ở Hà Nội
 
-Đóng đường vì thi công thường có báo trước bằng biển và rào chắn dài ngày. Đóng đường vì sự kiện, diễn tập, hoặc các đợt chuẩn bị lễ hội thường đột ngột hơn, có khi chỉ chặn vài giờ trong ngày. Đóng đường vì sự cố như gãy cây, bục ống nước thì không báo trước bao giờ. Nhận biết loại đóng đường giúp bạn ước lượng được phương án: nếu là thi công, đường tránh đã hình thành sẵn với dòng xe quen thuộc; nếu là sự kiện, có thể chỉ cần chờ hoặc đi vòng vài trăm mét; nếu là sự cố, nên hỏi người điều hướng trực tiếp vì họ nắm rõ nhất phạm vi chặn.
+Đóng đường vì thi công thường có báo trước bằng biển và rào chắn dài ngày. [Đóng đường vì sự kiện](/thue-xe/2026/10/15/ngay-ha-noi-phan-luong-vi-su-kien-lon-nguoi-di-lam-bang-xe-may-xem-thong-bao-o-d/), diễn tập, hoặc các đợt chuẩn bị lễ hội thường đột ngột hơn, có khi chỉ chặn vài giờ trong ngày. Đóng đường vì sự cố như gãy cây, bục ống nước thì không báo trước bao giờ. Nhận biết loại đóng đường giúp bạn ước lượng được phương án: nếu là thi công, đường tránh đã hình thành sẵn với dòng xe quen thuộc; nếu là sự kiện, có thể chỉ cần chờ hoặc đi vòng vài trăm mét; nếu là sự cố, nên hỏi người điều hướng trực tiếp vì họ nắm rõ nhất phạm vi chặn.
 
 ## Khi gặp chốt chặn: những việc nên làm trong ba mươi giây đầu
 
-Thứ nhất, chấp nhận giảm tốc sớm, không phanh gấp trước rào chắn vì xe sau có thể không kịp phản ứng. Thứ hai, quan sát người điều hướng: họ thường chỉ tay về hướng dẫn vòng, và đó là thông tin chính xác nhất tại thời điểm đó. Thứ ba, không hỏi vội rồi đứng lù lù giữa đường; hãy đẩy xe vào sát vỉa hè rồi mới hỏi nếu cần. Thứ tư, nếu thấy d
+Thứ nhất, chấp nhận giảm tốc sớm, không phanh gấp trước rào chắn vì xe sau có thể không kịp phản ứng. Thứ hai, [quan sát người điều hướng](/an-toan-phap-ly/2026/10/15/den-xanh-nhung-bien-cam-re-co-nguoi-phan-luong-xe-may-theo-bao-hieu-nao-khi-chi/): họ thường chỉ tay về hướng dẫn vòng, và đó là thông tin chính xác nhất tại thời điểm đó. Thứ ba, không hỏi vội rồi đứng lù lù giữa đường; hãy đẩy xe vào sát vỉa hè rồi mới hỏi nếu cần. Thứ tư, nếu thấy d
 òng xe máy phía trước đang đồng loạt rẽ vào một ngõ, khả năng cao đó chính là đường tránh mà mọi người đã tìm ra, đi theo dòng xe bản địa là một chiến lược rất hiệu quả ở Hà Nội.
 
 ## Tìm đường tránh khi không có chỉ dẫn
@@ -30,7 +30,7 @@ Một lưu ý khi đi ngõ tránh: ngõ hẹp có đoạn chỉ vừa một xe, 
 
 ## Công nghệ bản đồ và giới hạn của nó
 
-Ứng dụng bản đồ trên điện thoại rất hữu ích để tìm đường tránh, nhưng cần nhớ hai giới hạn. Một là thông tin đóng đường tạm thời hoặc sự kiện có khi chưa được cập nhật kịp, bản đồ vẫn dẫn bạn thẳng vào chốt chặn. Hai là bạn không nên nhìn màn hình khi đang cầm lái. Cách dùng an toàn: dừng hẳn ở vỉa hè, mở bản đồ, nhìn qua lộ trình đề xuất, nhớ hai ba điểm mốc lớn, cất điện thoại rồi mới đi. Việc cầm điện thoại khi đang điều khiển xe máy là hành vi bị nghiêm cấm theo quy định hiện hành, nên mọi thao tác với bản đồ phải làm khi xe đã dừng hẳn ở nơi an toàn.
+Ứng dụng bản đồ trên điện thoại rất hữu ích để tìm đường tránh, nhưng cần nhớ hai giới hạn. Một là thông tin đóng đường tạm thời hoặc sự kiện có khi chưa được cập nhật kịp, bản đồ vẫn dẫn bạn thẳng vào chốt chặn. Hai là bạn không nên nhìn màn hình khi đang cầm lái. Cách dùng an toàn: dừng hẳn ở vỉa hè, mở bản đồ, nhìn qua lộ trình đề xuất, nhớ hai ba điểm mốc lớn, cất điện thoại rồi mới đi. Việc [cầm điện thoại khi đang điều khiển xe máy](/an-toan-phap-ly/2026/10/15/cam-dien-thoai-nghe-goi-nhan-tin-khi-dang-chay-xe-may-camera-ai-o-ha-noi-ghi-nha/) là hành vi bị nghiêm cấm theo quy định hiện hành, nên mọi thao tác với bản đồ phải làm khi xe đã dừng hẳn ở nơi an toàn.
 
 ## Đóng đường vào giờ cao điểm: chiến lược khác hẳn ngày thường
 
