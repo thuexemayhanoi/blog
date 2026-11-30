@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Sang tên xe máy tặng cho là cách nhiều gia đình ở Hà Nội chuyển chiếc xe bố mẹ đang đứng tên sang con mà không bán; khi bố mẹ đã mất, việc ấy gọi là thừa kế. Hai đường này dẫn tới cùng một cổng trong Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15: thu hồi giấy đăng ký cũ rồi đăng ký cho người nhận. Bài không nêu lệ phí, số ngày hay tên nơi làm thủ tục.
+Sang tên xe máy tặng cho là cách nhiều gia đình ở Hà Nội chuyển chiếc xe bố mẹ đang đứng tên sang con mà không bán; khi bố mẹ đã mất, việc ấy gọi là thừa kế. Dù tặng cho hay thừa kế, việc sang tên xe từ bố mẹ sang con gồm hai phần: lập giấy tờ chuyển quyền (văn bản tặng cho, hoặc văn bản khai nhận hay thỏa thuận phân chia di sản), rồi qua cùng một cổng trong Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15: thu hồi giấy đăng ký cũ và đăng ký cho người nhận. Bài không nêu lệ phí, số ngày hay tên nơi làm thủ tục.
 
 Điều luật trích nguyên văn từ văn bản hợp nhất. Bộ luật Dân sự 2015, Thông tư 79/2024/TT-BCA và quy định thuế chỉ theo tóm tắt, chưa đối chiếu Công báo; nguồn mâu thuẫn thì bài nói thẳng và không kết luận.
 

@@ -25,7 +25,7 @@ Kiểu thứ hai là nhận ở mức ghi nhận, trả ở mức tương đươ
 
 Trong kỳ thuê, xăng là chi phí của bạn, và cách quản lý nó quyết định phần lớn trải nghiệm cuối kỳ. Chi phí xăng thay đổi theo quãng đường, thời điểm và thói quen sử dụng, nên thay vì ngân sách theo con số chung, hãy quản lý theo thói quen: đổ xăng khi kim xuống dưới nửa bình thay vì đợi gần cạn, chọn các trạm xăng lớn trên đường quen thuộc, và tránh đổ sát vạch đầy nếu xe sẽ để nắng lâu.
 
-Thói quen đổ khi còn nửa bình có vẻ lãng phí thời gian nhưng thực ra ngược lại: nó giữ bạn luôn trong vùng an toàn về hành trình, tránh các tình huống chạy kiệt giữa khu vực ít trạm, và mỗi lần đổ chỉ mất vài phút. Với các kỳ thuê dài đi đường trường, nguyên tắc này càng quan trọng, vì các đoạn quốc lộ vắng có khoảng cách trạm xăng dài bất ngờ, và cách đổ xăng trên đường trường đã được bàn riêng.
+Thói quen đổ khi còn nửa bình có vẻ lãng phí thời gian nhưng thực ra ngược lại: nó giữ bạn luôn trong vùng an toàn về hành trình, tránh các tình huống chạy kiệt giữa khu vực ít trạm, và mỗi lần đổ chỉ mất vài phút. Với các kỳ thuê dài đi đường trường, nguyên tắc này càng quan trọng, vì các đoạn quốc lộ vắng có khoảng cách trạm xăng dài bất ngờ, và [cách đổ xăng trên đường trường](/chia%20s%E1%BA%BB/2026/09/18/kinh-nghiem-do-xang-va-nghi-tuyen/) đã được bàn riêng.
 
 Một thói quen nữa đáng hình thành là ghi lại các lần đổ xăng trong kỳ thuê, dù chỉ bằng cách chụp ảnh màn hình kim xăng sau mỗi lần đổ. Chuỗi ảnh nhỏ này cho bạn thấy mức tiêu hao của chiếc xe theo từng chặng, một thông tin hữu ích khi ước tính cho các hành trình sau, và là cách phát hiện sớm các bất thường: nếu xe đột nhiên uống xăng nhanh hơn rõ rệt, đó thường là dấu hiệu cần báo cửa hàng kiểm tra, từ bugi bẩn đến lốp non hơi. Với người thuê nhiều lần, các ghi chép kiểu này còn tích lũy thành kiến thức thực tế về mức tiêu hao của từng dòng xe, thứ mà không bài viết nào cung cấp chính xác bằng chính trải nghiệm của bạn.
 
@@ -37,7 +37,7 @@ Khi trả xe, phần xăng được đối chiếu với mức xuất phát theo
 
 Vì sao nên quan tâm một khoản nhỏ đến vậy? Bởi vì cảm giác bị tính oan, đúng hay sai, là thứ đọng lại sau cả kỳ thuê, và nó xuất phát chủ yếu từ các quy ước không rõ ràng chứ không phải từ số tiền. Một kỳ thuê mà mọi khoản, kể cả khoản xăng lẻ, được chốt rõ ràng lúc nhận và đối chiếu rõ ràng lúc trả, là một kỳ thuê kết thúc êm đềm, và đó là điều cả hai bên đều muốn.
 
-Cách thực hành đơn giản nhất: biến xăng thành một việc có trong kế hoạch trả xe. Trước giờ trả nửa tiếng, ghé trạm xăng quen, đổ về mức thỏa thuận, chụp ảnh kim, rồi đến cửa hàng. Chuỗi việc này mất khoảng mười lăm phút và loại bỏ hoàn toàn khoản đối trừ cuối cùng, để buổi trả xe tập trung vào các việc quan trọng hơn: kiểm tra tình trạng xe, hoàn tất biên bản và nhận lại cọc.
+Cách thực hành đơn giản nhất: biến xăng thành một việc có trong [kế hoạch trả xe](/thue-xe/nhan-tra-xe/). Trước giờ trả nửa tiếng, ghé trạm xăng quen, đổ về mức thỏa thuận, chụp ảnh kim, rồi đến cửa hàng. Chuỗi việc này mất khoảng mười lăm phút và loại bỏ hoàn toàn khoản đối trừ cuối cùng, để buổi trả xe tập trung vào các việc quan trọng hơn: kiểm tra tình trạng xe, hoàn tất biên bản và nhận lại cọc.
 
 ## Các câu hỏi về xăng nên hỏi khi nhận xe
 

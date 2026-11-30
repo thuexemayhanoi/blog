@@ -21,7 +21,7 @@ Trang trí đèn Tết đẹp nhất nhìn từ đường đang di chuyển, the
 
 ## Tuyến đi và khung giờ
 
-Tuyến kinh điển là vòng quanh hồ trung tâm, nơi các vòm đèn lớn nhất và phố đi bộ mở vào cuối tuần. Trục phía nam của phố cổ với các con phố nghề cũng được treo đèn theo chủ đề, thưa hơn nhưng cổ kính hơn. Nhiều tuyến mới ven các công viên và trục đường mới dùng đèn hiện đại kiểu trăng sao, hợp người thích chụp ảnh. Một buổi đi trọn vẹn thường là một vòng lớn qua hai ba khu, chạy liền mạch trong khoảng một tiếng rưỡi.
+Tuyến kinh điển là vòng quanh hồ trung tâm, nơi các vòm đèn lớn nhất và [phố đi bộ mở vào cuối tuần](/thue-xe/2026/10/11/cuoi-tuan-quanh-ho-hoan-kiem-co-pho-di-bo-di-xe-may-vong-qua-the-nao/). Trục phía nam của phố cổ với các con phố nghề cũng được treo đèn theo chủ đề, thưa hơn nhưng cổ kính hơn. Nhiều tuyến mới ven các công viên và trục đường mới dùng đèn hiện đại kiểu trăng sao, hợp người thích chụp ảnh. Một buổi đi trọn vẹn thường là một vòng lớn qua hai ba khu, chạy liền mạch trong khoảng một tiếng rưỡi.
 
 Khung giờ quyết định trải nghiệm. Sáu giờ tới tám giờ tối là giờ đông nhất, dòng xe và người bộ chen nhau, người mới đi dễ căng thẳng. Sau chín giờ, đèn vẫn sáng nhưng dòng thưa hẳn, phố về gần trạng thái vừa đẹp vừa dễ đi, khung giờ vàng cho người cầm lái muốn vừa chạy vừa ngắm. Ngày giao thừa và mùng một, các trục trung tâm nhiều nơi hạn chế xe máy để người bộ đi lại, cần dò tin trước kế hoạch đi đêm hôm đó, và thường thì tối hai mươi tám, hai mươi chín là đẹp và tự do nhất.
 

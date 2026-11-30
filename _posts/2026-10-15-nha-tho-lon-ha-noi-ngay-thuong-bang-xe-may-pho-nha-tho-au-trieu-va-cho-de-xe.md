@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Ghé Nhà thờ Lớn Hà Nội đi xe máy vào một ngày thường là lựa chọn dễ chịu hơn nhiều so với tối cuối tuần hay dịp lễ: phố bớt người, bãi trông xe còn chỗ, và bạn có thể đứng ngắm hai tháp chuông mà không phải chen. Nhưng khu này nhỏ hơn người ta tưởng. Nhà thờ nằm ở giao điểm của mấy phố hẹp là Nhà Thờ, Ấu Triệu, Nhà Chung và Lý Quốc Sư, đi sai một phố là phải vòng lại. Bài này dành cho khách thích kiến trúc và chụp ảnh muốn đến vào ngày thường: chọn hướng vào, để xe đúng chỗ, xem nhà thờ thế nào cho phải phép.
+Nhà thờ Lớn Hà Nội đi xe máy vào ngày thường khá dễ: từ phía hồ Hoàn Kiếm vào theo phố Nhà Thờ, từ phía Hàng Bông vào theo Lý Quốc Sư hoặc Ấu Triệu, từ phía Tràng Thi vào theo Nhà Chung, rồi gửi xe ở chỗ có người trông và có vé, không dựng trước cổng nhà thờ.
+
+Ghé nhà thờ vào một ngày thường là lựa chọn dễ chịu hơn nhiều so với tối cuối tuần hay dịp lễ: phố bớt người, bãi trông xe còn chỗ, và bạn có thể đứng ngắm hai tháp chuông mà không phải chen. Nhưng khu này nhỏ hơn người ta tưởng. Nhà thờ nằm ở giao điểm của mấy phố hẹp là Nhà Thờ, Ấu Triệu, Nhà Chung và Lý Quốc Sư, đi sai một phố là phải vòng lại. Bài này dành cho khách thích kiến trúc và chụp ảnh muốn đến vào ngày thường: chọn hướng vào, để xe đúng chỗ, xem nhà thờ thế nào cho phải phép.
 
 ## Khu Nhà thờ Lớn trông thế nào khi đến gần
 
@@ -78,6 +80,6 @@ Nếu ngồi quán nhìn ra nhà thờ, chọn quán có chỗ trông xe hoặc 
 
 Toàn bộ những gì ở trên áp dụng cho ngày thường. Vào đêm Giáng sinh hay các dịp lễ lớn, khu này đông đến mức xe máy gần như không vào được, có phân luồng và cách đi khác hẳn. Nếu định đến vào dịp đó, đọc bài [đêm Noel quanh Nhà thờ Lớn bằng xe máy](/du-lich/2026/10/13/dem-noel-quanh-nha-tho-lon-bang-xe-may-gio-dong-nhat-phan-luong-va-cach-ve/).
 
-Nếu thuê xe từ cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, lưu ý cửa hàng mở từ 09:00 đến 21:00; giao xe tận nơi cũng chỉ trong khung giờ này, thời gian và chi phí giao nhận cần xác nhận trước khi đặt. Với phố hẹp quanh nhà thờ, xe ga nhỏ gọn hoặc xe số nhẹ dễ dắt và dễ quay đầu hơn.
+Nếu thuê xe từ cửa hàng Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, lưu ý cửa hàng mở từ 09:00 đến 21:00; giao xe tận nơi cũng chỉ trong khung giờ này, thời gian và chi phí giao nhận cần xác nhận trước khi đặt. Với phố hẹp quanh nhà thờ, xe ga nhỏ gọn hoặc xe số nhẹ dễ dắt và dễ quay đầu hơn.
 
 Một buổi ghé Nhà thờ Lớn ngày thường bằng xe máy chỉ cần nhớ: chọn hướng vào theo nơi xuất phát, gửi xe ở chỗ có người trông, không chắn lối, và tôn trọng giờ lễ. Các bài khác về khu này nằm ở mục [phố cổ Hoàn Kiếm](/du-lich/pho-co/), còn các hành trình khác có ở trang [du lịch Hà Nội bằng xe máy](/du-lich/).

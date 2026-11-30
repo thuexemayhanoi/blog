@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Phố ẩm thực Tống Duy Tân là chỗ nhiều nhóm bạn và khách du lịch chọn cho bữa tối ở Hà Nội, nhưng đi xe máy thì câu hỏi đầu tiên là vào từ đầu nào và để xe ở đâu. Tuyến phố ngắn, quán kê bàn sát mặt đường, nên cố chạy xe vào lúc đông là tự làm khó mình. Cách tôi vẫn chỉ cho khách thuê xe: chọn đầu phố theo hướng mình tới, gửi xe trước khi vào, và tránh đúng lúc phố chật nhất.
+Phố ẩm thực Tống Duy Tân nằm ở Hoàn Kiếm, gần Cửa Nam, là chỗ nhiều nhóm bạn và khách du lịch chọn cho bữa tối ở Hà Nội. Đi xe máy, hãy vào phía Hàng Bông nếu đến từ Hồ Gươm, phố cổ hay Long Biên, vào phía Điện Biên Phủ nếu đến từ Ba Đình, Đống Đa, Cầu Giấy, rồi gửi xe gần đầu phố và đi bộ vào.
+
+Tuyến phố ngắn, quán kê bàn sát mặt đường, nên cố chạy xe vào lúc đông là tự làm khó mình. Cách tôi vẫn chỉ cho khách thuê xe: chọn đầu phố theo hướng mình tới, gửi xe trước khi vào, và tránh đúng lúc phố chật nhất, thường khoảng 19h đến 21h.
 
 ## Phố ẩm thực Tống Duy Tân nằm ở đâu và có gì
 
@@ -80,11 +82,11 @@ Ai đã uống bia rượu thì không cầm lái. Để xe lại ở điểm g�
 
 ## Nếu bạn đang đi xe máy thuê
 
-Khách thuê xe ở cửa hàng chúng tôi tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên thường đi ăn tối ngay hôm nhận xe, nên có vài việc nên làm trước khi rời tiệm:
+Khách thuê xe ở cửa hàng Nguyễn Tú của chúng tôi tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên thường đi ăn tối ngay hôm nhận xe, nên có vài việc nên làm trước khi rời tiệm:
 
 - Bật thử đèn pha, đèn hậu, xi nhan và bóp thử phanh, vì đi tối trong phố cổ cần đèn tốt hơn ban ngày.
 - Thống nhất giờ trả xe từ đầu. Cửa hàng mở cửa 09:00–21:00 và không giao nhận xe ngoài giờ, nên đừng hẹn trả xe ngay sau một bữa tối kéo dài.
-- Các chi tiết như cọc, mũ bảo hiểm hay phí khi trả muộn, bạn hỏi và xác nhận trực tiếp với cửa hàng khi đặt xe.
+- Mũ bảo hiểm đi kèm xe khi nhận; trả xe trễ tính phí theo giờ, trễ quá 6 tiếng tính thêm một ngày thuê. Tiền cọc từ 2.000.000 đ đến 5.000.000 đ tùy dòng xe, bạn xác nhận trực tiếp với cửa hàng khi đặt xe.
 - Giá tham khảo theo ngày: Honda Wave 150.000 đ, Honda Vision 200.000 đ.
 
 Xe có trục trặc giữa đường, gọi 0942 467 674 để được hướng dẫn trước khi tự xử lý.

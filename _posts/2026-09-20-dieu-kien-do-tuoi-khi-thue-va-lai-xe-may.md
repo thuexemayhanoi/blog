@@ -17,9 +17,9 @@ Câu hỏi độ tuổi xuất hiện trong gần mọi cuộc trao đổi thuê
 
 Quy định giao thông đường bộ hiện hành đặt hai mốc chính. Mốc thứ nhất là đủ 16 tuổi được điều khiển xe gắn máy, tức nhóm xe có dung tích xi lanh đến 50 phân khối hoặc xe điện tương đương về công suất và tốc độ thiết kế; nhóm này không yêu cầu giấy phép lái xe theo quy định hiện hành. Mốc thứ hai là đủ 18 tuổi mới được cấp giấy phép lái xe mô tô hai bánh hạng A1, tức nhóm xe phổ biến nhất cho thuê như các dòng xe ga và xe số trên 50 phân khối.
 
-Nghĩa là ranh giới pháp lý quan trọng nhất nằm giữa 16 và 18 tuổi: người 16 và 17 tuổi chỉ được điều khiển nhóm xe gắn máy, còn mọi dòng xe phổ biến trong các cửa hàng cho thuê như Vision, Air Blade, Wave đều thuộc nhóm mô tô đòi hỏi giấy phép A1 và do đó đòi hỏi ít nhất 18 tuổi. Hai năm chênh lệch tuổi này không có vùng xám, và không có cách thỏa hiệp nào biến người 17 tuổi thành người đủ điều kiện chạy Vision.
+Nghĩa là ranh giới pháp lý quan trọng nhất nằm giữa 16 và 18 tuổi: [người 16 và 17 tuổi](/an-toan-phap-ly/2026/10/15/hoc-sinh-chua-du-18-tuoi-di-xe-may-tren-50cc-loi-cua-con-va-trach-nhiem-cua-phu/) chỉ được điều khiển nhóm xe gắn máy, còn mọi dòng xe phổ biến trong các cửa hàng cho thuê như Vision, Air Blade, Wave đều thuộc nhóm mô tô đòi hỏi giấy phép A1 và do đó đòi hỏi ít nhất 18 tuổi. Hai năm chênh lệch tuổi này không có vùng xám, và không có cách thỏa hiệp nào biến người 17 tuổi thành người đủ điều kiện chạy Vision.
 
-Về phía trên, không có mốc tuổi tối đa cho việc điều khiển xe máy trong quy định chung; người lớn tuổi hoàn toàn thuê và chạy xe được, với các lưu ý thực tế đã có bài riêng về thuê xe máy cho người lớn tuổi. Còn về khách nước ngoài, điều kiện độ tuổi và giấy phép đi theo các quy định về giấy phép lái xe của người nước ngoài tại Việt Nam, có thể thay đổi theo từng thời kỳ, nên cần kiểm tra quy định hiện hành từ nguồn chính thức trước khi thuê.
+Về phía trên, không có mốc tuổi tối đa cho việc điều khiển xe máy trong quy định chung; người lớn tuổi hoàn toàn thuê và chạy xe được, với các lưu ý thực tế đã có bài riêng về [thuê xe máy cho người lớn tuổi](/thue-xe/2026/09/30/thue-xe-may-cho-nguoi-lon-tuoi-o-ha-noi/). Còn về khách nước ngoài, điều kiện độ tuổi và giấy phép đi theo các quy định về giấy phép lái xe của người nước ngoài tại Việt Nam, có thể thay đổi theo từng thời kỳ, nên cần kiểm tra quy định hiện hành từ nguồn chính thức trước khi thuê.
 
 ## Lớp thứ hai: ký hợp đồng thuê
 
@@ -27,7 +27,7 @@ Về phía trên, không có mốc tuổi tối đa cho việc điều khiển x
 
 Quy tắc này giải quyết trôi chảy đa số các tình huống gia đình: phụ huynh ký hợp đồng, con 16 tuổi chạy xe gắn máy đúng nhóm; anh chị 20 tuổi ký, em 17 tuổi không chạy xe mô tô. Cái sai nằm ở tổ hợp ngược: để người chưa đủ điều kiện chạy dòng xe vượt nhóm của họ, hoặc để người chưa thành niên tự đứng tên hợp đồng lớn. Cả hai đều là rủi ro pháp lý cho chính người trẻ và cho cửa hàng, nên nơi nào nghiêm túc sẽ từ chối, và sự từ chối đó đáng được tôn trọng hơn là bị coi là khó tính.
 
-Đi cùng hợp đồng là khoản đặt cọc, thường từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp. Khoản cọc này cũng là lý do hợp đồng nên đứng tên người có khả năng tài chính rõ ràng: người trả cọc và người nhận lại cọc nên là một, để tránh các rắc rối đối chiếu khi kỳ thuê kết thúc.
+Đi cùng hợp đồng là [khoản đặt cọc](/thue-xe/dat-coc/), thường từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp. Khoản cọc này cũng là lý do hợp đồng nên đứng tên người có khả năng tài chính rõ ràng: người trả cọc và người nhận lại cọc nên là một, để tránh các rắc rối đối chiếu khi kỳ thuê kết thúc.
 
 ## Lớp thứ ba: điều kiện riêng của cửa hàng và của thực tế
 

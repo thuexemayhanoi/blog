@@ -23,7 +23,7 @@ Với gói dài hạn, hãy hỏi thêm các điều kiện vận hành: lịch 
 
 ## Thủ tục và chuẩn bị giấy tờ
 
-Người đi công tác trong nước cần mang theo căn cước công dân hoặc giấy tờ tùy thân bản gốc để đối chiếu khi nhận xe. Bản gốc giấy tờ vẫn do bạn giữ, cửa hàng chỉ ghi lại thông tin cần thiết vào hợp đồng. Với người nước ngoài, chuẩn bị hộ chiếu và giấy phép lái xe có hiệu lực là bắt buộc, vì lái xe không có giấy phép phù hợp vừa rủi ro pháp lý vừa làm mọi tình huống phát sinh thêm phức tạp.
+Người đi công tác trong nước cần mang theo căn cước công dân hoặc giấy tờ tùy thân bản gốc để đối chiếu khi nhận xe. Bản gốc giấy tờ vẫn do bạn giữ, cửa hàng chỉ ghi lại thông tin cần thiết vào hợp đồng. Với người nước ngoài, chuẩn bị hộ chiếu và [giấy phép lái xe có hiệu lực](/an-toan-phap-ly/giay-phep-lai-xe/) là bắt buộc, vì lái xe không có giấy phép phù hợp vừa rủi ro pháp lý vừa làm mọi tình huống phát sinh thêm phức tạp.
 
 Mức đặt cọc thông thường dao động từ 2.000.000đ đến 5.000.000đ tùy dòng xe và từng trường hợp cụ thể. Với người công tác dài hạn, khoản cọc này sẽ nằm ở cửa hàng nhiều tuần hoặc nhiều tháng, nên hãy lấy biên lai hoặc ghi chú rõ ràng về số tiền cọc trong hợp đồng. Khi trả xe, kiểm tra cùng cửa hàng tình trạng xe và hỏi rõ thời điểm, hình thức hoàn cọc theo điều khoản hợp đồng.
 
@@ -49,7 +49,7 @@ Nếu công việc của bạn kéo dài sang các khu vực ven như Gia Lâm, 
 
 Chuyến công tác hay thay đổi nhất là thời gian về. Khi có dấu hiệu dời lịch, hãy nhắn cho cửa hàng sớm nhất có thể để bàn phương án gia hạn hoặc đổi gói thuê. Các khoản phát sinh do trả muộn (nếu có) cần được xác nhận theo hợp đồng hoặc thỏa thuận, không mặc định một mức phí giờ chung. Việc báo trước giúp hai bên chủ động sắp xếp lịch xe.
 
-Nếu bạn phải rời Hà Nội đột ngột, hãy trao đổi thẳng thắn về phương án trả xe sớm. Mỗi cửa hàng có cách xử lý riêng với các gói đã thuê dài hạn, và sự chủ động thông tin từ phía bạn luôn giúp mọi thỏa thuận thuận lợi hơn. Giữ xe đã thuê khi không dùng tới vừa tốn kém vừa tạo rủi ro không đáng có cho khoản cọc của bạn.
+Nếu bạn phải rời Hà Nội đột ngột, hãy trao đổi thẳng thắn về [phương án trả xe sớm](/kinh%20nghi%E1%BB%87m/2026/09/19/tra-xe-som-va-cau-hoi-hoan-tien/). Mỗi cửa hàng có cách xử lý riêng với các gói đã thuê dài hạn, và sự chủ động thông tin từ phía bạn luôn giúp mọi thỏa thuận thuận lợi hơn. Giữ xe đã thuê khi không dùng tới vừa tốn kém vừa tạo rủi ro không đáng có cho khoản cọc của bạn.
 
 Với người công tác thường xuyên quay lại Hà Nội, việc lưu số điện thoại của một cửa hàng quen mang lại lợi ích dài hạn: bạn được tư vấn nhanh theo nhu cầu từng chuyến, thủ tục gọn hơn vì thông tin đã từng làm việc, và việc nhận trả xe trở thành chuyện vài phút.
 

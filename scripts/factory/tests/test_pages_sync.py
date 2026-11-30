@@ -55,6 +55,15 @@ class TestDecide(unittest.TestCase):
     def test_errored_build_after_grace_is_stale(self):
         self.assertEqual(PS.decide(A, 'errored', B, ago(120), NOW)[0], 'STALE')
 
+    def test_failed_build_on_main_is_not_sync(self):
+        # Codex review PR #230: build mới nhất nhắm đúng main nhưng lỗi => production vẫn ở commit cũ
+        self.assertEqual(PS.decide(B, 'errored', B, ago(20), NOW)[0], 'PENDING')
+        v, msg = PS.decide(B, 'errored', B, ago(90), NOW)
+        self.assertEqual(v, 'STALE')
+        self.assertIn('THẤT BẠI', msg)
+        self.assertEqual(PS.decide(B, 'failure', B, ago(90), NOW)[0], 'STALE')
+        self.assertEqual(PS.decide(B, 'built', B, ago(90), NOW)[0], 'SYNC')
+
     def test_missing_data_is_unknown_not_alarm(self):
         self.assertEqual(PS.decide(None, None, B, ago(500), NOW)[0], 'UNKNOWN')
         self.assertEqual(PS.decide(A, 'built', None, None, NOW)[0], 'UNKNOWN')

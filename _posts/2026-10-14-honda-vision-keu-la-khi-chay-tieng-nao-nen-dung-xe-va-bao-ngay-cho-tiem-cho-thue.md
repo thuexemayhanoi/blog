@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Thuê một chiếc Vision cả tháng để đi làm, sau vài tuần bạn thuộc tiếng xe như thuộc giọng người quen. Vì thế, hôm nào Honda Vision kêu lạ khi chạy, bạn sẽ nhận ra ngay: một tiếng rít khi vừa vặn ga ở đèn đỏ Nguyễn Văn Cừ, một tiếng lạch cạch mỗi lần qua gờ giảm tốc trong ngõ, hay tiếng cọ khe khẽ khi bóp phanh xuống dốc cầu. Câu hỏi khó không phải là có tiếng hay không, mà là tiếng đó có cần dừng xe ngay hay chỉ cần nhắn tiệm để hẹn kiểm tra. Bài này gom bốn nhóm tiếng hay gặp trên Vision và cách người thuê dài ngày xử lý từng nhóm.
+Honda Vision kêu lạ khi chạy thì dừng xe, báo tiệm ngay nếu có tiếng kim loại cọ mạnh, mùi khét, rung bất thường, phanh yếu hẳn hoặc máy gõ to. Tiếng rít thoáng qua vào sáng ẩm hay tiếng lạch cạch ốp nhựa thì vẫn đi nhẹ được, báo tiệm để hẹn xem sau.
+
+Thuê một chiếc Vision cả tháng để đi làm, sau vài tuần bạn thuộc tiếng xe như thuộc giọng người quen. Vì thế, hôm nào xe phát ra tiếng lạ, bạn sẽ nhận ra ngay: một tiếng rít khi vừa vặn ga ở đèn đỏ Nguyễn Văn Cừ, một tiếng lạch cạch mỗi lần qua gờ giảm tốc trong ngõ, hay tiếng cọ khe khẽ khi bóp phanh xuống dốc cầu. Câu hỏi khó không phải là có tiếng hay không, mà là tiếng đó có cần dừng xe ngay hay chỉ cần nhắn tiệm để hẹn kiểm tra.
 
 Nếu bạn đi xe số, phần tiếng xích và yếm có trong bài [Honda Wave thuê kêu lạch cạch](/xe-may/2026/10/14/honda-wave-thue-keu-lach-cach-phan-biet-tieng-xich-tieng-yem-va-luc-nao-phai-dun/); xe máy điện có cách nghe khác, xem bài [xe máy điện kêu lạ ở bánh sau](/xe-may/2026/10/14/xe-may-dien-keu-la-o-banh-sau-phan-biet-tieng-dong-co-binh-thuong-va-dau-hieu-ca/).
 

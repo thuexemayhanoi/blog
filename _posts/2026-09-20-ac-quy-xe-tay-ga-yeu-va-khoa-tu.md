@@ -21,7 +21,7 @@ Cách phản ứng đúng với chuỗi dấu hiệu này là nhắn cửa hàng
 
 ## Xe không đề vì ắc quy: xử lý tại chỗ
 
-Tình huống điển hình: khóa mở bình thường, đèn bảng sáng yếu, bóp đề có tiếng tạch tạch nhỏ hoặc không có gì. Các bước xử lý theo thứ tự an toàn. Trước hết loại trừ các nguyên nhân vặt theo bài kiểm tra khi xe không nổ máy: chân chống đã nhấc, phanh sau đang bóp khi đề với nhiều dòng xe ga, nút tắt khẩn cấp chưa bấm nhầm. Nếu các mục này ổn mà đề vẫn đuối, khả năng cao ắc quy. Thứ hai, tắt toàn bộ điện không cần thiết, đèn, và chờ một phút rồi thử đề lại một lần, không bóp liên tục; mỗi cú đề kéo nguồn lớn, và bóp dồn làm ắc quy kiệt nhanh hơn. Thứ ba, nếu có thể, thử mở cốp bằng nút cơ dự phòng nếu dòng xe có, để lấy đồ cần thiết, vì từ hôm đó đến khi được chăm, cốp điện có thể không mở.
+Tình huống điển hình: khóa mở bình thường, đèn bảng sáng yếu, bóp đề có tiếng tạch tạch nhỏ hoặc không có gì. Các bước xử lý theo thứ tự an toàn. Trước hết loại trừ các nguyên nhân vặt theo bài [kiểm tra khi xe không nổ máy](/xe-may/2026/10/15/xe-ga-thue-bam-de-khong-no-chan-chong-nghieng-bop-phanh-cong-tac-may-va-ac-quy-t/): chân chống đã nhấc, phanh sau đang bóp khi đề với nhiều dòng xe ga, nút tắt khẩn cấp chưa bấm nhầm. Nếu các mục này ổn mà đề vẫn đuối, khả năng cao ắc quy. Thứ hai, tắt toàn bộ điện không cần thiết, đèn, và chờ một phút rồi thử đề lại một lần, không bóp liên tục; mỗi cú đề kéo nguồn lớn, và bóp dồn làm ắc quy kiệt nhanh hơn. Thứ ba, nếu có thể, thử mở cốp bằng nút cơ dự phòng nếu dòng xe có, để lấy đồ cần thiết, vì từ hôm đó đến khi được chăm, cốp điện có thể không mở.
 
 Việc không nên làm: không cắm sạc điện thoại vào xe để cố kích, không tháo ắc quy ra nếu không quen, và đặc biệt không nhờ xe khác nối dây tiếp sức trừ khi bạn biết rõ thứ tự cắm và dòng xe cho phép; nối sai cực trên xe có khóa từ có thể hỏng cả cụm điện tử đắt tiền. Cách an toàn nhất với xe thuê: gọi cửa hàng, mô tả dấu hiệu, và để họ quyết định hướng xử lý, vì họ hiểu dòng xe và có thể sắp xếp đổi ắc quy hoặc hướng dẫn thêm.
 
@@ -35,7 +35,7 @@ Cũng đáng nhắc một cặp thói quen tiêu cực điển hình: buýt còi
 
 Chìa khóa từ của xe ga có pin tí hon, và nó yếu theo thời gian, thường trước cả ắc quy xe. Dấu hiệu quen thuộc: khoảng cách nhận tín hiệu ngắn dần, phải bấm nhiều lần, và có dòng báo bằng đèn nhấp nháy trên chìa. Đổi pin chìa là việc nhỏ, pin cúc áo mua ở đâu cũng có, nhưng với xe thuê có hai điểm cần cẩn trọng. Thứ nhất, mở chìa để đổi pin với một số dòng cần khéo, làm vẹch tiếp điểm hoặc làm mất mối hàn là rắc rối lớn hơn con pin; nếu không chắc, nhờ cửa hàng hoặc thợ tin cậy làm. Thứ hai, sau khi đổi pin, một số dòng cần làm lại đồng bộ giữa chìa và xe, nên có chìa dự phòng trong tay lúc thao tác luôn là khôn ngoan, để không rơi vào cảnh cả hai chìa cùng bất khả dụng trong một buổi chiều.
 
-Chủ đề này nối tiếp trực tiếp bài về mất chìa khóa xe thuê: phân biệt chìa hết pin và chìa mất là bước đầu tiên của mọi cuộc tìm kiếm, và người mang theo pin dự phòng trong cốp gần như không bao giờ nhầm hai chuyện đó.
+Chủ đề này nối tiếp trực tiếp bài về [mất chìa khóa xe thuê](/chia%20s%E1%BA%BB/2026/09/19/mat-chia-khoa-xe-thue-xu-ly-the-nao/): phân biệt chìa hết pin và chìa mất là bước đầu tiên của mọi cuộc tìm kiếm, và người mang theo pin dự phòng trong cốp gần như không bao giờ nhầm hai chuyện đó.
 
 
 ## Ắc quy và mùa lạnh: mối quan hệ ít ai nói

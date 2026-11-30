@@ -15,9 +15,9 @@ Kỳ thuê dài hạn luôn có những khoảng xe nằm không: tuần về qu
 
 ## Chọn chỗ đỗ cho những ngày vắng mặt
 
-Tiêu chí đầu tiên của chỗ đỗ dài hạn là an toàn, tiêu chí thứ hai là che được nắng mưa, thứ ba là không cản trở người khác. Kết hợp cả ba không phải lúc nào dễ: bãi gửi có mái che là lựa chọn tốt nhất cho kỳ nghỉ dài, đặc biệt bãi có vé dài hạn hoặc thỏa thuận theo tuần; chỗ để xe trong nhà hoặc dưới ban công có mái là kế tiếp; còn vỉa hè có mái che công cộng là phương án cuối cùng, chỉ dùng khi không có gì khác.
+Tiêu chí đầu tiên của chỗ đỗ dài hạn là an toàn, tiêu chí thứ hai là che được nắng mưa, thứ ba là không cản trở người khác. Kết hợp cả ba không phải lúc nào dễ: [bãi gửi có mái che](/ky-nang/gui-xe-va-giu-xe/) là lựa chọn tốt nhất cho kỳ nghỉ dài, đặc biệt bãi có vé dài hạn hoặc thỏa thuận theo tuần; chỗ để xe trong nhà hoặc dưới ban công có mái là kế tiếp; còn vỉa hè có mái che công cộng là phương án cuối cùng, chỉ dùng khi không có gì khác.
 
-Về chi phí, bãi gửi tính theo tuần hoặc tháng cho kỳ dài thường rẻ hơn tính lẻ hàng ngày, nên đáng hỏi trước. So sánh nhanh với tổng tiền thuê xe đang trả: nếu chi phí gửi tuần của kỳ vắng mặt vượt một phần đáng kể giá thuê một tuần cùng dòng xe, cân nhắc phương án trả xe sớm cho quãng vắng mặt rồi thuê lại khi về, tùy điều khoản hợp đồng của bạn.
+Về chi phí, bãi gửi tính theo tuần hoặc tháng cho kỳ dài thường rẻ hơn tính lẻ hàng ngày, nên đáng hỏi trước. So sánh nhanh với tổng tiền thuê xe đang trả: nếu chi phí gửi tuần của kỳ vắng mặt vượt một phần đáng kể [giá thuê một tuần cùng dòng xe](/thue-xe/thue-tuan/), cân nhắc phương án trả xe sớm cho quãng vắng mặt rồi thuê lại khi về, tùy điều khoản hợp đồng của bạn.
 
 Nếu phải để xe ngoài trời không có mái, ít nhất hãy che xe. Áo che xe nguyên chiếc loại tốt chống nước và chống nắng, chật hết bánh và cốp, cột chặt mép dưới tránh gió cuốn. Tránh che bằng bạt nhựa lớn buộc hờ: gió Hà Nội mùa bão đủ làm bạt quật vào xe hàng đêm, tạo những vết trầy mà không cơn mưa nào gây ra được.
 
@@ -31,7 +31,7 @@ Việc ba: dọn đồ đạc trong cốp và khóa kỹ. Lấy mọi vật dụ
 
 ## Riêng với xe máy điện: pin là ưu tiên số một
 
-Xe điện nghỉ dài ngày có một việc quan trọng hơn mọi việc khác: pin không được để cạn khi đứng lâu. Pin lithium để ở mức rất thấp trong nhiều tuần là kịch bản xấu nhất cho tuổi thọ của nó, thậm chí có thể về mức sâu khiến không sạc lại được bằng bộ sạc thường. Trước kỳ nghỉ dài, sạc pin tới khoảng nửa trở lên, tốt nhất là khoảng sáu bảy mươi phần trăm, mức được coi là lành mạnh cho việc bảo quản lithium theo tài liệu của các nhà sản xuất.
+Xe điện nghỉ dài ngày có một việc quan trọng hơn mọi việc khác: [pin không được để cạn khi đứng lâu](/xe-may/2026/10/11/xe-may-dien-de-khong-dung-vai-ngay-giua-ky-thue-pin-co-tu-hao-khong/). Pin lithium để ở mức rất thấp trong nhiều tuần là kịch bản xấu nhất cho tuổi thọ của nó, thậm chí có thể về mức sâu khiến không sạc lại được bằng bộ sạc thường. Trước kỳ nghỉ dài, sạc pin tới khoảng nửa trở lên, tốt nhất là khoảng sáu bảy mươi phần trăm, mức được coi là lành mạnh cho việc bảo quản lithium theo tài liệu của các nhà sản xuất.
 
 Nếu chỗ ở có ổ cắm gần chỗ để xe và kỳ vắng mặt dài hơn một tháng, phương án chu đáo hơn là nhờ người thân sạc bổ sung một lần giữa kỳ, giữ pin quanh mức bảo quản. Nếu không có người nhờ, mức sáu bảy mươi phần trăm ban đầu thường đủ cho sáu tám tuần đứng yên mà không xuống mức nguy hiểm, tùy dòng xe và tuổi pin. Khi quay lại, sạc đầy trước khi đi lại như thường lệ, và nếu thấy thời gian sạc đầy bất thường so với trước, báo cửa hàng để kiểm pin.
 

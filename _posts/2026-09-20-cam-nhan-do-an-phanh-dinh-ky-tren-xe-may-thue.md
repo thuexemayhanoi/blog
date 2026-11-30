@@ -15,7 +15,7 @@ Trong mọi bộ phận của chiếc xe máy, phanh là bộ phận mà sự su
 
 ## Bốn tín hiệu phanh yếu dần cần biết
 
-Tín hiệu thứ nhất là hành trình tay nắm: khoảng cách từ lúc bóp tới lúc phanh bắt đầu ăn. Nếu tay nắm phải kéo về sát hơn trước mới có lực, má phanh hoặc bố phanh đang mòn dần. Tín hiệu thứ hai là khoảng cách dừng: cùng một tốc độ, cùng một điểm phanh quen thuộc, mà xe lại dừng lếch thêm vài mét, cấu trúc phanh đã thay đổi. Tín hiệu thứ ba là tiếng: tiếng rít đều nhẹ, tiếng lạch cạch, tiếng lép mép khi phanh, mỗi loại tiếng kể một câu chuyện khác nhau về bố, đĩa, hoặc trục cam. Tín hiệu thứ tư là cảm giác rung: tay lái hoặc bàn đạp rung nhẹ khi phanh, gợi ý đĩa phanh cong hoặc bẩn dầu mỡ. Bốn tín hiệu này đều phát hiện được trong tuần đầu với chiếc xe lạ, nếu chịu dành ba phút có chủ đích.
+Tín hiệu thứ nhất là hành trình tay nắm: khoảng cách từ lúc bóp tới lúc phanh bắt đầu ăn. Nếu tay nắm phải kéo về sát hơn trước mới có lực, [má phanh hoặc bố phanh đang mòn dần](/hoi-dap/2026/09/29/xe-may-thue-phanh-yeu-phai-lam-gi/). Tín hiệu thứ hai là khoảng cách dừng: cùng một tốc độ, cùng một điểm phanh quen thuộc, mà xe lại dừng lếch thêm vài mét, cấu trúc phanh đã thay đổi. Tín hiệu thứ ba là tiếng: tiếng rít đều nhẹ, tiếng lạch cạch, tiếng lép mép khi phanh, mỗi loại tiếng kể một câu chuyện khác nhau về bố, đĩa, hoặc trục cam. Tín hiệu thứ tư là cảm giác rung: tay lái hoặc bàn đạp rung nhẹ khi phanh, gợi ý đĩa phanh cong hoặc bẩn dầu mỡ. Bốn tín hiệu này đều phát hiện được trong tuần đầu với chiếc xe lạ, nếu chịu dành ba phút có chủ đích.
 
 ## Thử phanh đúng cách mỗi sáng
 
@@ -23,7 +23,7 @@ Thói quen đáng có là thử phanh ở đầu mỗi buổi đi, và cách th�
 
 ## Phanh trước và phanh sau: hai công cụ hai tính cách
 
-Nguyên tắc phổ biến trong kỹ năng lái xe máy: phanh sau cho việc giảm tốc ổn định, phanh trước cho lực phanh chính, nhưng phanh trước cần mượt mà vì bánh trước là bánh giữ hướng. Khi cảm nhận độ ăn phanh, hãy thử hai phanh riêng biệt để biết từng bên đang ở trạng thái nào: nhiều xe có phanh trước tốt nhưng phanh sau gần hết bố, và người lái chỉ phát hiện khi cần cả hai cùng lúc. Với xe tay ga có hệ thống phanh tích hợp hoặc phanh phối hợp, việc cảm nhận cần làm trên tổng thể: bóp cần nào, lực phân bổ thế nào, thử cả hai cần nếu xe có hai cần tay.
+Nguyên tắc phổ biến trong kỹ năng lái xe máy: phanh sau cho việc giảm tốc ổn định, phanh trước cho lực phanh chính, nhưng phanh trước cần mượt mà vì bánh trước là bánh giữ hướng. Khi cảm nhận độ ăn phanh, hãy thử hai phanh riêng biệt để biết từng bên đang ở trạng thái nào: nhiều xe có phanh trước tốt nhưng phanh sau gần hết bố, và người lái chỉ phát hiện khi cần cả hai cùng lúc. Với xe tay ga có [hệ thống phanh tích hợp hoặc phanh phối hợp](/xe-may/2026/10/14/phanh-ket-hop-cbs-tren-xe-tay-ga-thue-bop-phanh-trai-the-nao-de-xe-dung-thang-va/), việc cảm nhận cần làm trên tổng thể: bóp cần nào, lực phân bổ thế nào, thử cả hai cần nếu xe có hai cần tay.
 
 Trong điều kiện đường ẩm hoặc mưa, mọi kết luận về phanh cần nhân với hệ số dè dặt: cùng độ ăn phanh như ngày khô, khoảng cách dừng dài hơn hẳn, và đây không phải lỗi của phanh mà là của ma sát mặt đường. Người hay đi mưa vì vậy có thói quen thử phanh sớm hơn trong mỗi chặng mưa, ngay sau khi ra khỏi điểm xuất phát.
 
@@ -33,7 +33,7 @@ Không phải tiếng kêu nào của phanh cũng đáng lo, và không cái nà
 
 ## Ranh giới tự xử và báo cửa hàng
 
-Với xe thuê, phanh thuộc nhóm bộ phận không nên tự tháo vặn. Việc xịt rửa bụi quanh caliper, lau đĩa phanh bằng khăn sạch khi có dầu mỡ bám, và chỉnh độ rông cần tay nếu có ốc chỉnh lộ rõ là những việc nhẹ trong khả năng. Mọi việc sâu hơn: thay bố, mài đĩa, thay dầu phanh dầu, xử lý rít kéo dài, là việc của thợ, và với xe thuê, nên qua cửa hàng cho thuê trước tiên để họ quyết định nơi sửa theo quy trình của họ. Lý do không phải thủ tục quan liêu: phanh là bộ phận an toàn số một, và trách nhiệm về tình trạng phanh lúc trả xe cần một dòng thời gian rõ ràng giữa hai bên. Một cú gọi mô tả chính xác hiện tượng luôn được hoan nghênh hơn một buổi tự sửa tốt nhất.
+Với xe thuê, phanh thuộc nhóm bộ phận không nên tự tháo vặn. Việc xịt rửa bụi quanh caliper, lau đĩa phanh bằng khăn sạch khi có dầu mỡ bám, và chỉnh độ rông cần tay nếu có ốc chỉnh lộ rõ là những việc nhẹ trong khả năng. Mọi việc sâu hơn: thay bố, mài đĩa, thay dầu phanh dầu, xử lý rít kéo dài, là việc của thợ, và với xe thuê, nên qua cửa hàng cho thuê trước tiên để họ quyết định nơi sửa theo quy trình của họ. Lý do không phải thủ tục quan liêu: phanh là bộ phận an toàn số một, và trách nhiệm về [tình trạng phanh lúc trả xe](/thue-xe/nhan-tra-xe/) cần một dòng thời gian rõ ràng giữa hai bên. Một cú gọi mô tả chính xác hiện tượng luôn được hoan nghênh hơn một buổi tự sửa tốt nhất.
 
 ## Ghi chép nhỏ trong suốt kỳ thuê dài hạn
 

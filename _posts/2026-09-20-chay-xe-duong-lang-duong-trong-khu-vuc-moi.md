@@ -25,7 +25,7 @@ Câu trả lời ngắn gọn: đi chậm đủ để dừng lại trong tầm m
 
 ## Kỹ thuật lái trên cát và sỏi
 
-Khi buộc phải đi qua đoạn cát sỏi ngắn, giữ ga đều nhẹ, hai chân hạ thấp làm đà cân bằng, hướng thẳng tay lái và tuyệt đối không phanh gấp hay xoay tay ga mạnh. Bánh xe muốn bám đường cần được lăn đều, mọi thay đổi tốc độ đột ngột đều làm lốp đào cát và mất kiểm soát. Nếu đoạn cát dài, đi theo vệt bánh xe của các xe trước, vì cát ở vệt đã được nén chặt hơn. Với xe tay ga, nên đi chậm và giữ thăng bằng bằng thân trên, vì lốp trước nhỏ dễ chìm trong cát tơi hơn xe số.
+Khi buộc phải [đi qua đoạn cát sỏi ngắn](/ky-nang/2026/10/15/di-xe-may-tren-duong-soi-da-va-duong-dat-ngoai-thanh-toc-do-tu-the-va-tranh-phan/), giữ ga đều nhẹ, hai chân hạ thấp làm đà cân bằng, hướng thẳng tay lái và tuyệt đối không phanh gấp hay xoay tay ga mạnh. Bánh xe muốn bám đường cần được lăn đều, mọi thay đổi tốc độ đột ngột đều làm lốp đào cát và mất kiểm soát. Nếu đoạn cát dài, đi theo vệt bánh xe của các xe trước, vì cát ở vệt đã được nén chặt hơn. Với xe tay ga, nên đi chậm và giữ thăng bằng bằng thân trên, vì lốp trước nhỏ dễ chìm trong cát tơi hơn xe số.
 
 ## Đường trơn sau mưa và vệt bánh luồng
 
@@ -33,7 +33,7 @@ Sau mưa, đường đất nén tạo hai loại bề mặt: luồng bánh xe �
 
 ## Những chướng ngại đặc thù của đường làng
 
-Ngoài mặt đường, đường làng có bộ chướng ngại riêng: gà chó băng ngang, rơm rạ phơi trải cả đoạn, cột mốc và dây điện hạ thấp, xe tải chở vật liệu đi chậm thải đá ra sau, và trẻ em chơi gần sân. Tiếng động cơ xe máy nhỏ khó lấn át tiếng gió và tiếng xay xay của thôn, nên đừng trông cậy vào việc người đi bộ nghe thấy bạn. Nhấn còi nhẹ từ xa khi qua khu dân cư dày, và luôn chuẩn bị tinh thần có gì đó băng ngang ở khoảng cách ngắn hơn bạn tưởng.
+Ngoài mặt đường, đường làng có bộ chướng ngại riêng: gà chó băng ngang, [rơm rạ phơi trải cả đoạn](/ky-nang/2026/10/11/duong-lang-mua-gat-thoc-phoi-rom-rai-va-may-nong-nghiep-tren-mat-duong/), cột mốc và dây điện hạ thấp, xe tải chở vật liệu đi chậm thải đá ra sau, và trẻ em chơi gần sân. Tiếng động cơ xe máy nhỏ khó lấn át tiếng gió và tiếng xay xay của thôn, nên đừng trông cậy vào việc người đi bộ nghe thấy bạn. Nhấn còi nhẹ từ xa khi qua khu dân cư dày, và luôn chuẩn bị tinh thần có gì đó băng ngang ở khoảng cách ngắn hơn bạn tưởng.
 
 ## Đi nhóm trên đường làng
 
@@ -41,7 +41,7 @@ Ngoài mặt đường, đường làng có bộ chướng ngại riêng: gà ch
 
 ## Với xe máy thuê đi đường lạ
 
-Xe thuê đi đường đất đá chịu áp lực lớn hơn đường phố: lọc gió hút bụi nhiều hơn, lốp mòn nhanh hơn ở vai bánh, giảm xóc làm việc liên tục. Trước chuyến đi xa ngoài khu vực quen, nên kiểm tra lốp còn độ gai tốt không, và hỏi nơi cho thuê về mức phù hợp của xe với loại đường dự kiến. Sau chuyến về có sình bùn, rửa xe sạch giúp phát hiện sớm vết nứt hay ốc lỏng, đồng thời cũng là phép lịch sự khi trả xe. Nếu định đi xa nhiều ngày trên đường xấu, trao đổi thẳng thắn để được tư vấn loại xe phù hợp.
+Xe thuê đi đường đất đá chịu áp lực lớn hơn đường phố: lọc gió hút bụi nhiều hơn, lốp mòn nhanh hơn ở vai bánh, giảm xóc làm việc liên tục. Trước chuyến đi xa ngoài khu vực quen, nên kiểm tra lốp còn độ gai tốt không, và hỏi nơi cho thuê về mức phù hợp của xe với loại đường dự kiến. Sau chuyến về có sình bùn, rửa xe sạch giúp phát hiện sớm vết nứt hay ốc lỏng, đồng thời cũng là [phép lịch sự khi trả xe](/thue-xe/nhan-tra-xe/). Nếu định đi xa nhiều ngày trên đường xấu, trao đổi thẳng thắn để được tư vấn loại xe phù hợp.
 
 ## Bụi mù và tầm nhìn bị che
 

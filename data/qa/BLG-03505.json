@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1102,
+  "word_count": 1163,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-tu-trung-tam-ve-vinhomes-smart-city-tay-mo-bang-xe-may-cac-huong-di-duong-gom-va.md",
-  "content_sha256": "555205ea809d07eeeda89d705f806c0bc5b6e80d4282c784e6cb1b5a1270a7c1",
+  "content_sha256": "08ce737197e7662e597cb985dca84fd82725ed7084d59264cb2406b3550793d2",
   "matrix_row_sha256": "f0624cac2fd02b97b1de7954d648891dc78e8cc9bb0f5148235f79ad769b06f7",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-15T05:33:56+00:00"
+  "published_at": "2026-10-15T05:33:56+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O2",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o2",
+    "revised_at": "2026-11-30T03:21:49+00:00",
+    "previous_evidence_sha256": "05c8ce0715e8cc182eda7606519ac3937054b1948d834d43884854f5a5a887b6",
+    "previous_content_sha256": "555205ea809d07eeeda89d705f806c0bc5b6e80d4282c784e6cb1b5a1270a7c1",
+    "previous_matrix_row_sha256": "f0624cac2fd02b97b1de7954d648891dc78e8cc9bb0f5148235f79ad769b06f7",
+    "new_content_sha256": "08ce737197e7662e597cb985dca84fd82725ed7084d59264cb2406b3550793d2",
+    "edit_count": 2,
+    "edits_sha256": "eb95410e0a0b9f55489b9c7c7054e049915a915f1ded2721eac7d9ec54299e74",
+    "chars_changed": 441,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

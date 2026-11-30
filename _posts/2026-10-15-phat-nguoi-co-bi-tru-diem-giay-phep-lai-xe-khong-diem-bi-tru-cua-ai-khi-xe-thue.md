@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Phạt nguội có bị trừ điểm giấy phép lái xe không là câu người thuê xe máy có bằng A1 hay hỏi khi nghe tin camera ghi được lỗi của chiếc xe mình từng chạy. Lo lắng thường có hai lớp: lỗi ghi qua camera, không bị dừng xe tại chỗ, thì có tính vào 12 điểm không; và xe đứng tên cửa hàng, vậy điểm trừ vào bằng của ai. Bài này chỉ trả lời theo những gì văn bản luật ghi, phần nào thuộc nghị định hay cần cơ quan chức năng xác định sẽ nói rõ, không đoán thay.
+Phạt nguội có bị trừ điểm bằng lái không? Có, nếu hành vi đó theo Nghị định 168/2024/NĐ-CP có kèm trừ điểm: Điều 58 Luật 36/2024/QH15 không đặt điều kiện phải bị dừng xe tại chỗ, và điểm trừ vào giấy phép lái xe của người vi phạm sau khi quyết định xử phạt có hiệu lực.
+
+Câu hỏi này hay đến từ người thuê xe máy có bằng A1 khi nghe tin camera ghi được lỗi của chiếc xe mình từng chạy. Lo lắng thường có hai lớp: lỗi ghi qua camera, không bị dừng xe tại chỗ, thì có tính vào 12 điểm không; và xe đứng tên cửa hàng, vậy điểm trừ vào bằng của ai. Bài này chỉ trả lời theo những gì văn bản luật ghi, phần nào thuộc nghị định hay cần cơ quan chức năng xác định sẽ nói rõ, không đoán thay.
 
 Đây là thông tin tham khảo, không phải tư vấn pháp lý; quy định có thể thay đổi.
 

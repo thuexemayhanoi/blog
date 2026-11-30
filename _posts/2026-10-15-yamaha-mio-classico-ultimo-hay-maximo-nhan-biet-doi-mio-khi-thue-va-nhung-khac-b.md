@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách nhận Yamaha Mio ở tiệm hay hỏi tôi một câu: xe này đời nào, Classico hay Ultimo, có khác gì chiếc Mio bạn mình thuê hôm trước không. Nhiều người còn gõ cả cụm "mio classico ultimo maximo" lên mạng để tra, rồi càng đọc càng rối vì mỗi nơi gọi một kiểu. Bài này chỉ cách nhận ra đời Mio bằng mắt trong vài phút lúc nhận xe ở Hà Nội, cùng những khác biệt nhỏ về cốp, phanh và chỗ ngồi đáng để ý trước khi lăn bánh.
+Khách nhận Yamaha Mio ở tiệm hay hỏi tôi một câu: xe này đời nào, Classico hay Ultimo, có khác gì chiếc Mio bạn mình thuê hôm trước không. Nhiều người còn gõ cả cụm "mio classico ultimo maximo" lên mạng để tra, rồi càng đọc càng rối vì mỗi nơi gọi một kiểu. Thực ra Classico, Ultimo và Maximo là ba bộ vỏ của cùng một họ Yamaha Mio: Classico ra trước, dáng tròn cổ điển; Maximo và Ultimo ra sau, dáng khỏe hơn; khung và động cơ về cơ bản như nhau. Bài này chỉ cách nhận ra đời Mio bằng mắt trong vài phút lúc nhận xe ở Hà Nội, cùng những khác biệt nhỏ về cốp, phanh và chỗ ngồi đáng để ý trước khi lăn bánh.
 
 ## Mio Classico Ultimo Maximo: ba bộ vỏ trên cùng một họ máy
 
@@ -88,6 +88,6 @@ Khi nhận xe, dành năm phút cho danh sách sau:
 
 Danh sách đầy đủ hơn cho xe ga cỡ nhỏ có ở bài [kiểm tra nhanh xe ga thuê trước khi lăn bánh](/xe-may/2026/10/13/nhan-xe-ga-thue-kiem-tra-nhanh-honda-click-truoc-khi-lan-banh/).
 
-Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở 09:00–21:00, điện thoại 0942 467 674. Mio có giá ngày 150.000 đồng, cùng mức với Click; giá tuần, tháng xem ở [bảng giá](/bang-gia/), còn tiền cọc và các điều khoản khác xác nhận trực tiếp khi đặt xe. Muốn một đời Mio cụ thể thì gọi trước để hỏi hôm đó xe nào đang sẵn.
+Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở 09:00–21:00, không giao xe ngoài giờ này, điện thoại 0942 467 674. Mio có giá 150.000 đồng/ngày và 700.000 đồng/tuần, cùng mức với Click; giá tháng xem ở [bảng giá](/bang-gia/). Tiền cọc cho Mio là 2.000.000 đồng, khoản riêng không cộng vào giá thuê; các điều khoản khác xác nhận trực tiếp khi đặt xe. Muốn một đời Mio cụ thể thì gọi trước để hỏi hôm đó xe nào đang sẵn.
 
 Xem thêm các bài về nhóm xe ga nhỏ ở chuyên mục [Honda Click](/xe-may/honda-click/) và trang tổng hợp [xe máy](/xe-may/).

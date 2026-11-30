@@ -29,7 +29,7 @@ Sương đọng tạo một lớp ẩm mỏng trên mặt đường, và lớp �
 
 ## Lạnh và sự phản xạ của cơ thể
 
-Nhiệt độ sáng sớm mùa thu đông ở Hà Nội đủ làm tay chân co cứng nếu mặc mỏng, và tay co cứng là tay phanh chậm. Ngày sương, mặc theo kiểu lớp: áo trong thấm ẩm, áo giữa giữ ấm, áo ngoài gió cản, và găng tay mỏng đủ giữ cảm giác ngón tay. Mũ che kín hai tai cũng quan trọng, vì tai lạnh gây đau đầu âm ỉ làm mất tập trung. Uống ngụm nước ấm trước khi lên xe là cách đánh thức cơ thể từ trong ra, quan trọng hơn mọi lớp áo.
+Nhiệt độ sáng sớm mùa thu đông ở Hà Nội đủ làm tay chân co cứng nếu mặc mỏng, và tay co cứng là tay phanh chậm. Ngày sương, [mặc theo kiểu lớp](/thue-xe/2026/10/15/sang-se-lanh-trua-nong-toi-lai-lanh-xep-lop-ao-cho-ngay-thue-xe-may-o-ha-noi-de/): áo trong thấm ẩm, áo giữa giữ ấm, áo ngoài gió cản, và găng tay mỏng đủ giữ cảm giác ngón tay. Mũ che kín hai tai cũng quan trọng, vì tai lạnh gây đau đầu âm ỉ làm mất tập trung. Uống ngụm nước ấm trước khi lên xe là cách đánh thức cơ thể từ trong ra, quan trọng hơn mọi lớp áo.
 
 ## Đèn xe trong sương sáng
 
@@ -57,11 +57,11 @@ Xe để qua đêm ngoài trời sương lên một lớp ẩm phủ yên, gươ
 
 ## Sương kết hợp bụi mù giao thông sáng sớm
 
-Sáng sớm còn là lúc không khí tĩnh, bụi từ đêm qua chưa lắng hết, và sương kết hợp bụi tạo màn mù trắng đục hơn sương thuần khiết. Đây là lúc khẩu trang và kính có giá trị kép: vừa lọc bụi vừa giữ ấm đường thở cho phổi, và giữ mắt khỏi khô. Người hen suyễn hoặc nhạy cảm không khí nên theo dõi chất lượng không khí buổi sáng và cân nhắc đổi lịch đi khi màn sương bụi dày, vì sức khỏe phổi cũng là một phần của an toàn lái xe.
+Sáng sớm còn là lúc không khí tĩnh, bụi từ đêm qua chưa lắng hết, và sương kết hợp bụi tạo màn mù trắng đục hơn sương thuần khiết. Đây là lúc khẩu trang và kính có giá trị kép: vừa lọc bụi vừa giữ ấm đường thở cho phổi, và giữ mắt khỏi khô. Người hen suyễn hoặc nhạy cảm không khí nên [theo dõi chất lượng không khí buổi sáng](/thue-xe/2026/10/11/di-xe-may-khi-khong-khi-o-nhiem-o-ha-noi-khau-trang-kinh-va-gio-di-hop-ly/) và cân nhắc đổi lịch đi khi màn sương bụi dày, vì sức khỏe phổi cũng là một phần của an toàn lái xe.
 
 ## Chuyến đầu của ngày với động cơ lạnh
 
-Xe máy để qua đêm lạnh và ẩm, vài giây đầu đề máy có thể khó hơn bình thường, và dầu máy chưa lưu chuyển đều. Sau khi đề, để máy nổ ổn định một lúc ngắn trước khi tăng ga đi, đặc biệt với xe số đời cũ. Phanh đĩa ẩm sương cũng cần một cú bóp nhẹ thử ở chỗ vắng trước khi vào dòng xe chính. Đây là những bước khởi động quen thuộc mà người đi sớm nên duy trì như nghi thức, vì buổi sáng sương giá là buổi sáng mọi thứ đều khởi động chậm hơn một nhịp, kể cả con người và cỗ máy.
+Xe máy để qua đêm lạnh và ẩm, vài giây đầu đề máy có thể khó hơn bình thường, và dầu máy chưa lưu chuyển đều. Sau khi đề, [để máy nổ ổn định một lúc ngắn](/xe-may/2026/10/10/khoi-dong-xe-so-mua-lanh-va-luu-y-dau-buoi-di/) trước khi tăng ga đi, đặc biệt với xe số đời cũ. Phanh đĩa ẩm sương cũng cần một cú bóp nhẹ thử ở chỗ vắng trước khi vào dòng xe chính. Đây là những bước khởi động quen thuộc mà người đi sớm nên duy trì như nghi thức, vì buổi sáng sương giá là buổi sáng mọi thứ đều khởi động chậm hơn một nhịp, kể cả con người và cỗ máy.
 
 ## Tóm lại
 

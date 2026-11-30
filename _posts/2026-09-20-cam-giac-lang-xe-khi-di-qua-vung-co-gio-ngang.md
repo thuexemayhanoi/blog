@@ -33,7 +33,7 @@ Tránh gió ngang bằng tốc độ là chiến lược chính đáng: hạ t�
 
 ## Gió ngang khi chở người hoặc hàng
 
-Chở người thứ hai tăng diện hứng gió và thay đổi mômen quay của khối xe, làm cú lạng rõ hơn và độ phục hồi chậm hơn. Với hành khách sau, dặn họ ôm nhẹ vào người lái hoặc ngồi ép sát thay vì ngồi thẳng lỏng lẻo, và giữ yên người khi có cú gió, vì một cú nghiêng ngả theo phản xạ của hành khách đúng lúc gió quật là đủ mất thăng bằng. Với hàng cồng kềnh chằng phía sau, hạ tốc ở các đoạn gió hơn mức bình thường, và cân đối lại việc chia đồ nếu có thể, vì hàng xếp trọng tâm thấp luôn dễ giữ hơn.
+Chở người thứ hai tăng diện hứng gió và thay đổi mômen quay của khối xe, làm cú lạng rõ hơn và độ phục hồi chậm hơn. Với hành khách sau, dặn họ ôm nhẹ vào người lái hoặc ngồi ép sát thay vì ngồi thẳng lỏng lẻo, và giữ yên người khi có cú gió, vì một cú nghiêng ngả theo phản xạ của hành khách đúng lúc gió quật là đủ mất thăng bằng. Với [hàng cồng kềnh chằng phía sau](/ky-nang/cho-do-va-hanh-ly/), hạ tốc ở các đoạn gió hơn mức bình thường, và cân đối lại việc chia đồ nếu có thể, vì hàng xếp trọng tâm thấp luôn dễ giữ hơn.
 
 ## Kỹ thuật qua cầu và đầu cầu
 
@@ -53,7 +53,7 @@ Gió mạnh thường đến sau các đợt không khí lạnh hoặc trước 
 
 ## Gió ngang và loại xe bạn đi
 
-Mỗi loại xe phản ứng với gió theo cách riêng: xe nặng và yên thấp thường bám đường tốt hơn, xe nhẹ với thân cao dễ bị quật rõ hơn, và các xe có tấm chắn gió lớn trước người vừa giúp chắn gió xuôi vừa tăng lực hứng gió ngang. Với xe điện nhiều dòng có khối pin đặt thấp, trọng tâm thấp lại là lợi thế đáng kể trong gió ngang. Nếu bạn thường xuyên đi các tuyến thoáng gió và sắp thuê xe dài hạn, đây là một tiêu chí đáng để trao đổi với nơi cho thuê, cùng những tiêu chí quen thuộc như độ êm và độ tiết kiệm nhiên liệu.
+Mỗi loại xe phản ứng với gió theo cách riêng: xe nặng và yên thấp thường bám đường tốt hơn, xe nhẹ với thân cao dễ bị quật rõ hơn, và các xe có tấm chắn gió lớn trước người vừa giúp chắn gió xuôi vừa tăng lực hứng gió ngang. Với xe điện nhiều dòng có khối pin đặt thấp, trọng tâm thấp lại là lợi thế đáng kể trong gió ngang. Nếu bạn thường xuyên đi các tuyến thoáng gió và [sắp thuê xe dài hạn](/thue-xe/thue-thang/), đây là một tiêu chí đáng để trao đổi với nơi cho thuê, cùng những tiêu chí quen thuộc như độ êm và độ tiết kiệm nhiên liệu.
 
 ## Khi gió kèm mưa hoặc bụi
 

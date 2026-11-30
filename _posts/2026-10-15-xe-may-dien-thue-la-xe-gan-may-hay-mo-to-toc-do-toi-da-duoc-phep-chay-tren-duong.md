@@ -15,9 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Tốc độ tối đa xe máy điện là điều người thuê xe điện ở Hà Nội hay hỏi tiệm: xe này chạy được bao nhiêu, có bị coi là xe gắn máy hay là mô tô, và được phép chạy nhanh đến đâu trên đường. Câu trả lời bắt đầu bằng việc xe điện thuộc loại nào theo luật. Bài đọc Điều 34 và Điều 12 của Luật Trật tự, an toàn giao thông đường bộ theo câu chữ, nói điều bài không kết luận và gợi ý cách hỏi tiệm. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Tốc độ tối đa xe máy điện được phép chạy tùy vào loại xe. Vận tốc tối đa của xe máy điện theo thiết kế, cùng công suất động cơ, quyết định xe là xe gắn máy (không quá 50 km/h và 04 kW) hay xe mô tô. Xe gắn máy được chạy tối đa 40 km/h theo Điều 7 Thông tư 38/2024/TT-BGTVT; xe mô tô theo mức riêng tùy loại đường.
 
-Bài không nêu số tốc độ tối đa, không nêu mức xử phạt, không biết xe điện bạn thuê thuộc loại nào và không đánh giá tốc độ của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
+Đây là điều người thuê xe điện ở Hà Nội hay hỏi tiệm: xe này chạy được bao nhiêu, có bị coi là xe gắn máy hay là mô tô, và được phép chạy nhanh đến đâu trên đường. Bài đọc Điều 34 và Điều 12 của Luật Trật tự, an toàn giao thông đường bộ theo câu chữ, nói điều bài không kết luận và gợi ý cách hỏi tiệm. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+
+Bài không nêu mức xử phạt, không biết xe điện bạn thuê thuộc loại nào và không đánh giá tốc độ của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
 ## Tốc độ tối đa xe máy điện phụ thuộc loại xe: xe gắn máy theo Điều 34 có vận tốc thiết kế và công suất động cơ điện giới hạn
 
@@ -41,7 +43,7 @@ Bài [xe đạp điện khác gì xe máy điện](/xe-may/2026/09/27/xe-dap-die
 
 Điều 12 khoản 1 yêu cầu người lái xe chấp hành quy định về tốc độ, khoản 2 yêu cầu tốc độ phù hợp điều kiện của cầu, đường, mật độ giao thông, thời tiết và các yếu tố khác. Khoản 4 viết Bộ trưởng quy định chi tiết về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng tham gia giao thông.
 
-Vì vậy con số tốc độ tối đa cho từng loại xe, từng loại đường nằm ở văn bản quy định chi tiết, không nằm trong các điều bài đọc. Bài chưa đọc văn bản đó nên không nêu số km/h và không nói xe điện của bạn được chạy bao nhiêu trên phố.
+Vì vậy con số tốc độ tối đa cho từng loại xe, từng loại đường nằm ở văn bản quy định chi tiết, hiện là Thông tư 38/2024/TT-BGTVT: Điều 7 đặt tốc độ khai thác tối đa 40 km/h cho xe gắn máy và các loại xe tương tự, còn xe mô tô theo bảng riêng. Chưa biết xe thuộc loại nào thì bài không nói xe điện của bạn được chạy bao nhiêu trên phố.
 
 ## Quy tắc khác vẫn áp dụng: mũ bảo hiểm, chở người, dàn hàng ngang
 
@@ -57,7 +59,7 @@ Hãy hỏi cả giấy phép lái xe nào cần có cho loại xe đó. Bài kh�
 
 ## Nguồn đối chiếu và điều bài chưa kiểm chứng
 
-[Luật 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 12 khoản 1, khoản 2 và khoản 4, Điều 33 khoản 1, khoản 2 và khoản 3, Điều 34 khoản 1 điểm e, điểm g và khoản 2 điểm b. Bài chưa đối chiếu văn bản quy định chi tiết về tốc độ, quy chuẩn về xe điện, quy định về giấy phép lái xe cho từng loại xe hay văn bản xử phạt.
+[Luật 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 12 khoản 1, khoản 2 và khoản 4, Điều 33 khoản 1, khoản 2 và khoản 3, Điều 34 khoản 1 điểm e, điểm g và khoản 2 điểm b. Mức 40 km/h dẫn theo Điều 7 Thông tư 38/2024/TT-BGTVT. Bài chưa đối chiếu bảng tốc độ của xe mô tô, quy chuẩn về xe điện, quy định về giấy phép lái xe cho từng loại xe hay văn bản xử phạt.
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
@@ -67,4 +69,4 @@ Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đ�
 
 ## Tóm lại
 
-Về tốc độ tối đa xe máy điện, Điều 34 xếp xe gắn máy là xe hai, ba bánh có vận tốc thiết kế không quá 50 km/h và, nếu chạy điện, công suất động cơ không quá 04 kW, xe mô tô là phần còn lại, còn xe đạp điện thuộc xe thô sơ với nguồn động lực ngắt ở 25 km/h. Con số tốc độ tối đa nằm ở văn bản quy định chi tiết mà bài chưa đọc. Hãy hỏi tiệm loại xe, giữ tốc độ phù hợp đường phố và nhờ tiệm trả lời bằng chữ. Xem thêm chuyên mục [xe máy điện](/xe-may/xe-dien/) và trang [xe máy](/xe-may/).
+Về tốc độ tối đa xe máy điện, Điều 34 xếp xe gắn máy là xe hai, ba bánh có vận tốc thiết kế không quá 50 km/h và, nếu chạy điện, công suất động cơ không quá 04 kW, xe mô tô là phần còn lại, còn xe đạp điện thuộc xe thô sơ với nguồn động lực ngắt ở 25 km/h. Con số tốc độ tối đa nằm ở văn bản quy định chi tiết, với xe gắn máy là 40 km/h. Hãy hỏi tiệm loại xe, giữ tốc độ phù hợp đường phố và nhờ tiệm trả lời bằng chữ. Xem thêm chuyên mục [xe máy điện](/xe-may/xe-dien/) và trang [xe máy](/xe-may/).

@@ -15,13 +15,15 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
+Theo các hướng dẫn du lịch gần đây, bến đạp vịt Hồ Tây quen thuộc đã chuyển sang phía hồ Trúc Bạch, sát đường Thanh Niên. Từ Long Biên, đi xe máy qua cầu Chương Dương, lên Yên Phụ rồi rẽ vào Thanh Niên, mất chừng hai mươi đến ba mươi phút.
+
 Muốn cho con đi đạp vịt Hồ Tây cuối tuần, nhiều gia đình chỉ hỏi giá thuyền, còn chạy xe tới đâu, để xe chỗ nào và giữ bé an toàn trên mặt nước thì đến nơi mới tính. Khách thuê xe ở cửa hàng tôi tại Long Biên hay gọi lại hỏi đúng mấy chuyện đó. Bài này gom những điều tôi vẫn dặn: bến ở đâu, đi đường nào, gửi xe ra sao, chọn giờ nào đỡ nắng gió và lưu ý gì khi có trẻ nhỏ.
 
 ## Bến đạp vịt Hồ Tây hiện nằm ở đâu
 
 Người Hà Nội vẫn quen gọi chung là đạp vịt Hồ Tây, nhưng theo các bài hướng dẫn du lịch cập nhật gần đây, bến thuyền thiên nga quen thuộc đã chuyển sang phía hồ Trúc Bạch, sát đường Thanh Niên, gần ngã ba Thanh Niên – Trấn Vũ. Hai hồ chỉ cách nhau một con đường, nên người đi chơi vẫn coi đây là khu Hồ Tây. Hồ Trúc Bạch nhỏ hơn, thường kín gió và mặt nước êm hơn hồ lớn, điều này lại có lợi khi đi cùng trẻ nhỏ.
 
-Vị trí bến, giờ hoạt động và giá thuyền có thể thay đổi theo mùa và theo cách quản lý mặt hồ. Trước khi đi, hãy tìm "bến đạp vịt Trúc Bạch" trên bản đồ, xem ảnh và đánh giá mới nhất, hoặc hỏi người bán hàng quanh đường Thanh Niên khi đến nơi. Đừng chở bé chạy vòng quanh hồ lớn tìm bến khác khi chưa hỏi chắc chắn.
+Vị trí bến, giờ hoạt động và giá thuyền có thể thay đổi theo mùa và theo cách quản lý mặt hồ. Trước khi đi, hãy tìm "bến đạp vịt Trúc Bạch" trên bản đồ, xem giờ mở cửa, ảnh và đánh giá mới nhất, hoặc hỏi người bán hàng quanh đường Thanh Niên khi đến nơi. Đừng chở bé chạy vòng quanh hồ lớn tìm bến khác khi chưa hỏi chắc chắn.
 
 ## Đi xe máy từ Long Biên đến bến thuyền
 
@@ -86,6 +88,6 @@ Bạn có thể đi bộ một đoạn để [ăn phở cuốn Ngũ Xã](/du-lic
 
 Chở thêm trẻ nhỏ và túi đồ, xe tay ga có cốp rộng sẽ dễ chịu hơn. Ở Thuê Xe Máy Hà Nội Nguyễn Tú, Honda Vision và Honda Air Blade đều là 200.000 đ/ngày; cặp đôi đi nhẹ có thể chọn Honda Wave 150.000 đ/ngày. Giá thuê theo tuần, theo tháng xem ở [bảng giá thuê xe](/bang-gia/).
 
-Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa 09:00–21:00, điện thoại 0942 467 674. Đặt cọc xác nhận trực tiếp; thời gian và chi phí giao nhận cần xác nhận trước, và cửa hàng không giao xe ngoài giờ mở cửa. Cần mũ bảo hiểm cỡ trẻ em thì hỏi cửa hàng khi đặt xe, hoặc mang mũ của bé theo.
+Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa 09:00–21:00, điện thoại 0942 467 674. Tiền cọc từ 2.000.000 đ đến 5.000.000 đ tùy dòng xe, xác nhận trực tiếp; thời gian và chi phí giao nhận cần xác nhận trước, và cửa hàng không giao xe ngoài giờ mở cửa. Mũ bảo hiểm đi kèm xe khi nhận; cần mũ cỡ trẻ em thì hỏi cửa hàng khi đặt xe, hoặc mang mũ của bé theo.
 
 Muốn ghép buổi đạp vịt với vài điểm khác quanh hồ, bạn xem cụm bài [Hồ Tây và lân cận](/du-lich/ho-tay/) hoặc chuyên mục [du lịch Hà Nội bằng xe máy](/du-lich/).

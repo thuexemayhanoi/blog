@@ -15,7 +15,7 @@ Người đi xe máy ở Hà Nội ít khi nghĩ tới tư thế ngồi, cho đ�
 
 ## Ba điểm tiếp xúc quyết định tư thế
 
-Tư thế ngồi xe máy được quyết định bởi ba điểm tiếp xúc: hai tay trên tay lái, hai bàn chân trên chân chống, và hông trên yên. Khi cả ba điểm đúng vị trí, trọng lượng cơ thể chia đều giữa hông và hai chân, hai tay chỉ giữ nhẹ để điều khiển. Khi sai vị trí, thường là yên quá thấp hoặc quá xa tay lái, cánh tay duỗi thẳng hết cỡ và toàn bộ trọng lượng dồn lên cổ vai. Đó là lý do nhiều người mới thuê xe xong đầu tiên là đau cổ, không phải vì đường xấu.
+Tư thế ngồi xe máy được quyết định bởi ba điểm tiếp xúc: hai tay trên tay lái, hai bàn chân trên chân chống, và hông trên yên. Khi cả ba điểm đúng vị trí, trọng lượng cơ thể chia đều giữa hông và hai chân, hai tay chỉ giữ nhẹ để điều khiển. Khi sai vị trí, thường là yên quá thấp hoặc quá xa tay lái, cánh tay duỗi thẳng hết cỡ và [toàn bộ trọng lượng dồn lên cổ vai](/chia%20s%E1%BA%BB/2026/09/19/dau-lung-vai-co-khi-di-xe-may-hang-ngay-nguyen-nhan-va-cach-giam/). Đó là lý do nhiều người mới thuê xe xong đầu tiên là đau cổ, không phải vì đường xấu.
 
 Cách kiểm tra nhanh khi nhận xe: ngồi lên yên, hai chân đặt lên chân chống, khuỷu tay hơi cong tự nhiên như khi cầm bút. Nếu hai tay phải duỗi thẳng hoặc vai nhô lên, yên và tay lái không vừa tầm với bạn. Với xe số phổ thông như Honda Wave, yên thường thấp và dễ tiếp đất nhưng khoảng cách tới tay lái ngắn, hợp người tầm vóc trung bình trở xuống. Với xe tay ga, yên cao và rộng hơn, người thấp chân sẽ phải kiễng khi dừng, một điểm đáng cân nhắc đã được bàn trong bài [chọn xe theo vóc dáng và chiều cao yên]( {{ '/kinh-nghiem/' | relative_url }}).
 
@@ -45,7 +45,7 @@ Cốp xe thuê là không gian dùng chung qua nhiều kỳ thuê trước, và 
 
 ## Khi cơ thể báo hiệu không nên đi tiếp
 
-Có những ngày cơ thể không thuộc về chiếc xe: sốt, mất ngủ đêm trước, uống rượu bia ở bữa trưa. Cản trở lớn nhất của người thuê dài hạn là tâm lý xe đã trả tiền theo tháng, nên buộc phải dùng mỗi ngày cho đáng. Suy nghĩ này bỏ qua phép tính thật: một ngày nghỉ đi taxi hoặc đi xe ôm công nghệ rẻ hơn nhiều so với một vụ ngã vì buồn ngủ. Luật giao thông hiện hành cũng xử phạt việc điều khiển xe sau khi uống rượu bia, và không có ngưỡng an toàn nào để lái xe sau khi đã uống. Nếu lịch trình ngày đó bắt buộc di chuyển, hãy chọn phương tiện khác và để xe nghỉ, đó cũng là một cách bảo quản kỳ thuê dài hạn.
+Có những ngày cơ thể không thuộc về chiếc xe: sốt, mất ngủ đêm trước, uống rượu bia ở bữa trưa. Cản trở lớn nhất của người thuê dài hạn là tâm lý xe đã trả tiền theo tháng, nên buộc phải dùng mỗi ngày cho đáng. Suy nghĩ này bỏ qua phép tính thật: một ngày nghỉ đi taxi hoặc đi xe ôm công nghệ rẻ hơn nhiều so với một vụ ngã vì buồn ngủ. Luật giao thông hiện hành cũng xử phạt việc [điều khiển xe sau khi uống rượu bia](/an-toan-phap-ly/noi-do-cong/), và không có ngưỡng an toàn nào để lái xe sau khi đã uống. Nếu lịch trình ngày đó bắt buộc di chuyển, hãy chọn phương tiện khác và để xe nghỉ, đó cũng là một cách bảo quản kỳ thuê dài hạn.
 
 
 ## Hai bài tập nhỏ cho người đi xe hằng ngày
@@ -54,7 +54,7 @@ Không cần phòng gym, chỉ cần vài phút mỗi tối để hai nhóm cơ 
 
 ## Mũ bảo hiểm và sức khỏe da đầu
 
-Mũ bảo hiểm là trang bị gần da đầu nhất và cũng là thứ ít được vệ sinh nhất. Sau những tuần đi xe dưới nắng, lớp lót trong mũ thấm mồ hôi và trở thành nơi vi sinh phát triển, gây ngứa và viêm nang tóc nếu dùng liên tục. Với người thuê xe dài hạn, nên có một chiếc mũ bảo hiểm riêng của mình, thay vì phụ thuộc mũ của người khác, và vệ sinh lớp lót bằng khăn ẩm pha chút xà phòng loãng mỗi hai ba tuần, phơi nơi râm cho khô hẳn. Trước khi quyết định mũ có sẵn hay không, hãy hỏi trực tiếp cửa hàng, vì chính sách về mũ bảo hiểm chỉ nên dựa trên câu trả lời của họ chứ không nên giả định.
+Mũ bảo hiểm là trang bị gần da đầu nhất và cũng là thứ ít được vệ sinh nhất. Sau những tuần đi xe dưới nắng, lớp lót trong mũ thấm mồ hôi và trở thành nơi vi sinh phát triển, gây ngứa và viêm nang tóc nếu dùng liên tục. Với người thuê xe dài hạn, nên có một chiếc mũ bảo hiểm riêng của mình, thay vì phụ thuộc mũ của người khác, và [vệ sinh lớp lót bằng khăn ẩm](/chia%20s%E1%BA%BB/2026/09/19/ve-sinh-mu-bao-hiem-khi-thue-xe/) pha chút xà phòng loãng mỗi hai ba tuần, phơi nơi râm cho khô hẳn. Trước khi quyết định mũ có sẵn hay không, hãy hỏi trực tiếp cửa hàng, vì chính sách về mũ bảo hiểm chỉ nên dựa trên câu trả lời của họ chứ không nên giả định.
 
 
 ## Tư thế là một phần của chi phí thuê xe

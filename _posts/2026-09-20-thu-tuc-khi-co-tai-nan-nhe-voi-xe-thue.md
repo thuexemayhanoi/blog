@@ -29,7 +29,7 @@ Tai nạn nhẹ là trầy xước, cong gương, vỡ đèn, móp vỏ xe, khô
 
 ## Trao đổi với bên liên quan
 
-Giữ trao đổi ngắn, đi vào sự việc: ai đi hướng nào, ở đâu va chạm, ai bị hư gì. Đừng nhận lỗi vội vàng giữa đường khi chưa nhìn rõ toàn cảnh, cũng đừng đổ lỗi để giải tỏa căng thẳng. Nếu bên kia nóng nảy, hạ giọng và giữ khoảng cách, có người qua lại xung quanh thường đủ để tình hình không leo thang. Nếu hai bên thống nhất giải quyết trên tinh thần tự nguyện, hãy ghi lại thỏa thuận bằng văn bản tin nhắn hoặc giấy viết có chữ ký hai bên, nêu rõ thời gian, sự việc và nội dung đã thống nhất. Nếu không thống nhất được, hoặc nghi ngờ bên kia vi phạm rõ ràng, giữ hiện trường và liên hệ cơ quan chức năng để làm rõ.
+Giữ trao đổi ngắn, đi vào sự việc: ai đi hướng nào, ở đâu va chạm, ai bị hư gì. Đừng nhận lỗi vội vàng giữa đường khi chưa nhìn rõ toàn cảnh, cũng đừng đổ lỗi để giải tỏa căng thẳng. Nếu bên kia nóng nảy, hạ giọng và giữ khoảng cách, có người qua lại xung quanh thường đủ để tình hình không leo thang. Nếu hai bên [thống nhất giải quyết trên tinh thần tự nguyện](/hoi-dap/2026/10/24/va-cham-xe-may-chi-hu-hong-nhe-khong-ai-bi-thuong-don-yeu-cau-giai-quyet-thoa-th/), hãy ghi lại thỏa thuận bằng văn bản tin nhắn hoặc giấy viết có chữ ký hai bên, nêu rõ thời gian, sự việc và nội dung đã thống nhất. Nếu không thống nhất được, hoặc nghi ngờ bên kia vi phạm rõ ràng, giữ hiện trường và liên hệ cơ quan chức năng để làm rõ.
 
 ## Thông báo cho nơi cho thuê xe
 
@@ -37,7 +37,7 @@ Giữ trao đổi ngắn, đi vào sự việc: ai đi hướng nào, ở đâu 
 
 ## Về phía hư hỏng của xe thuê
 
-Với vết trầy xước nhẹ, chụp lại và báo trước khi trả xe là đủ. Với hư hỏng ảnh hưởng an toàn như cong tay lái, vỡ đèn chiếu sáng, phanh kêu bất thường, đừng cố chạy tiếp chặng dài, hãy hỏi nơi cho thuê phương án xử lý. Việc tự mang xe đi sửa ngoài mà không báo trước thường làm phức tạp trách nhiệm về sau. Nếu buộc phải chạy thêm một quãng ngắn về điểm hẹn, đi chậm, tránh đoạn đông và tự đánh giá cảm giác tay lái liên tục.
+Với vết trầy xước nhẹ, chụp lại và báo trước khi trả xe là đủ. Với hư hỏng ảnh hưởng an toàn như cong tay lái, vỡ đèn chiếu sáng, phanh kêu bất thường, đừng cố chạy tiếp chặng dài, hãy [hỏi nơi cho thuê phương án xử lý](/thue-xe/su-co/). Việc tự mang xe đi sửa ngoài mà không báo trước thường làm phức tạp trách nhiệm về sau. Nếu buộc phải chạy thêm một quãng ngắn về điểm hẹn, đi chậm, tránh đoạn đông và tự đánh giá cảm giác tay lái liên tục.
 
 ## Tai nạn có người bị thương
 

@@ -15,7 +15,7 @@ Thấy vệt loang dưới xe thuê, điều đầu tiên cần làm không ph�
 
 ## Tại sao việc xác định đúng loại dầu lại quan trọng
 
-Xe máy có ít nhất năm loại chất lỏng có thể đọng xuống nền: nhớt máy, dầu phanh, nhớt hộp số với xe tay ga, nước làm mát với xe ga làm mát bằng chất lỏng, và nước ngưng từ cục điều hòa. Mỗi loại rò rỉ có mức nghiêm trọng khác nhau và có bộ xử lý khác nhau. Nước điều hòa nhỏ giọt là bình thường ở ngày nóng ẩm, cứ sau mỗi chuyến đi sẽ có vệt nước nhỏ dưới máy, khô tự nhiên, không cần quan tâm. Nước làm mát rò nhẹ cần theo dõi và châm, rò mạnh là quá nhiệt. Nhớt máy rò là nguy hiểm nhất vì máy xe máy dùng nhớt tắm chung, lượng nhớt có hạn, rò được vài ngày là máy chạy thiếu nhớt, mài hỏng piston và trục.
+Xe máy có ít nhất [năm loại chất lỏng có thể đọng xuống nền](/xe-may/2026/10/15/vet-chat-long-duoi-gam-xe-sau-khi-do-phan-biet-nhot-xang-nuoc-lam-mat-va-dau-pha/): nhớt máy, dầu phanh, nhớt hộp số với xe tay ga, nước làm mát với xe ga làm mát bằng chất lỏng, và nước ngưng từ cục điều hòa. Mỗi loại rò rỉ có mức nghiêm trọng khác nhau và có bộ xử lý khác nhau. Nước điều hòa nhỏ giọt là bình thường ở ngày nóng ẩm, cứ sau mỗi chuyến đi sẽ có vệt nước nhỏ dưới máy, khô tự nhiên, không cần quan tâm. Nước làm mát rò nhẹ cần theo dõi và châm, rò mạnh là quá nhiệt. Nhớt máy rò là nguy hiểm nhất vì máy xe máy dùng nhớt tắm chung, lượng nhớt có hạn, rò được vài ngày là máy chạy thiếu nhớt, mài hỏng piston và trục.
 
 Dầu phanh rò tuy hiếm nhưng nghiêm trọng bậc nhất: dầu phanh cạn thì phanh mất tác dụng đột ngột, không như phanh mòn mất dần. May là dầu phanh không bay hơi và rò rất chậm, vệt thường xuất hiện quanh bầu dầu hoặc dọc dây dầu trước bánh, và tay bóp phanh sẽ êm sâu bất thường trước khi mất hẳn.
 
@@ -33,7 +33,7 @@ Bước bốn: ước lượng tốc độ rò. Vệt to bằng bàn tay và ư�
 
 Gọi điện ngay khi xác định là nhớt máy, dầu phanh, hoặc nước làm mát rò nhanh. Trong cuộc gọi, cung cấp đủ bốn thông tin: xe số mấy của cửa hàng hoặc màu biển nhận xe, vị trí vệt, kết quả kiểm tra que (màu, độ đặc), và tình trạng xe hiện tại có chạy được không. Chụp vài tấm ảnh: vệt trên nền, điểm ướt trên xe, và đồng hồ cây số hiện tại. Cả bộ ảnh này là bằng chứng trạng thái xe tại thời điểm phát hiện, bảo vệ bạn nếu có tranh cãi trách nhiệm sau này.
 
-Ghi lại thời gian gọi và nội dung tư vấn của cửa hàng. Nếu cửa hàng bảo tiếp tục chạy, hỏi rõ chạy được bao xa và về bằng đường nào, rồi tuân theo đúng. Nếu xe không nên chạy tiếp, thương lượng phương án: cửa hàng cử người ra xem, đổi xe tại chỗ, hoặc xe taxi chở bạn về còn xe được xử lý sau.
+Ghi lại thời gian gọi và nội dung tư vấn của cửa hàng. Nếu cửa hàng bảo tiếp tục chạy, hỏi rõ chạy được bao xa và về bằng đường nào, rồi tuân theo đúng. Nếu xe không nên chạy tiếp, thương lượng phương án: cửa hàng cử người ra xem, [đổi xe tại chỗ](/thue-xe/su-co/), hoặc xe taxi chở bạn về còn xe được xử lý sau.
 
 Điều không nên làm: chờ xem mai thế nào. Rò rỉ nhớt máy tiến triển theo cấp số khi xe chạy, vệt đồng xu hôm nay có thể thành vũng vào chiều mai, và hỏng máy vì thiếu nhớt là thiệt hại thuộc về người đang giữ xe trong hợp đồng thuê.
 

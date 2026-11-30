@@ -14,7 +14,9 @@ article_id: BLG-02171
 writer: W1
 ---
 
-Bạn vừa vặn ga ra khỏi ngõ thì thấy tiếng máy to và gắt hơn hẳn chiếc xe vẫn đi hằng ngày. Hoặc đang dừng đèn đỏ ở ngã tư đông người, một mùi khí thải nồng xộc thẳng lên chân. Rất có thể ống xả xe máy bị thủng, bị rỉ hoặc cổ pô đã lỏng, chứ chưa chắc động cơ có chuyện gì nặng. Bài này giúp bạn nhận ra sớm bằng tai, mũi và mắt, hiểu vì sao không nên cố chạy tiếp khi pô hỏng nặng, và biết phải làm gì nếu đang đi xe thuê. Bài nằm trong mục [bảo dưỡng xe máy](/xe-may/bao-duong-xe/) dành cho người đi xe thuê.
+Ống xả xe máy bị thủng hoặc rỉ thường lộ ra qua ba dấu hiệu: tiếng pô to và gắt hơn khi vặn ga, mùi khí thải nồng bốc lên chân, vệt muội đen hay mảng rỉ trên thân pô. Pô hỏng nặng thì dừng xe, để nguội và gọi cửa hàng cho thuê.
+
+Bạn vừa vặn ga ra khỏi ngõ thì thấy tiếng máy to và gắt hơn hẳn chiếc xe vẫn đi hằng ngày. Hoặc đang dừng đèn đỏ ở ngã tư đông người, một mùi khí thải nồng xộc thẳng lên chân. Rất có thể pô đã thủng, rỉ hoặc lỏng cổ pô, chứ chưa chắc động cơ có chuyện gì nặng. Phần dưới chỉ cách nhận ra sớm bằng tai, mũi và mắt, kèm việc cần làm khi đang đi xe thuê. Bài nằm trong mục [bảo dưỡng xe máy](/xe-may/bao-duong-xe/) dành cho người đi xe thuê.
 
 ## Ống xả, cổ pô, bầu giảm thanh: gọi đúng tên từng phần
 

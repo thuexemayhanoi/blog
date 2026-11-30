@@ -27,9 +27,9 @@ Bốn món phụ đáng cân nhắc thêm tùy nhu cầu: băng dín điện lo�
 
 ## Những món không nên có, và vì sao
 
-Danh mục cấm ngược quan trọng không kém danh mục chính. Không mang tuốc vít lớn và búa: chúng tạo cảm giác có thể tháo được những thứ không nên tháo, như nắp máy, bộ hòa khí, hoặc hệ thống phanh. Không mang đồ nghề sửa dây điện phức tạp như đồng hồ đo và kìm định hình: sự cố điện nên được mô tả và chụp ảnh rồi trao đổi với cửa hàng, như đã bàn trong bài về đèn báo và tiếng kêu bất thường. Không mang can xăng dự phòng: xăng dự phòng trên xe máy là rủi ro cháy và tràn lớn hơn lợi ích của nó, và cách đúng với việc lo nhiên liệu là đổ đầy trước các chuyến xa. Cuối cùng, không mang theo những món bạn chưa từng cầm: đồ nghề không quen dùng trong tay người đang vội là công cụ của vết xước mới.
+Danh mục cấm ngược quan trọng không kém danh mục chính. Không mang tuốc vít lớn và búa: chúng tạo cảm giác có thể tháo được những thứ không nên tháo, như nắp máy, bộ hòa khí, hoặc hệ thống phanh. Không mang đồ nghề sửa dây điện phức tạp như đồng hồ đo và kìm định hình: sự cố điện nên được mô tả và chụp ảnh rồi trao đổi với cửa hàng, như đã bàn trong bài về [đèn báo và tiếng kêu bất thường](/kinh%20nghi%E1%BB%87m/2026/09/19/den-bao-va-tieng-keu-bat-thuong-tren-xe-tay-ga-thue/). Không mang can xăng dự phòng: xăng dự phòng trên xe máy là rủi ro cháy và tràn lớn hơn lợi ích của nó, và cách đúng với việc lo nhiên liệu là đổ đầy trước các chuyến xa. Cuối cùng, không mang theo những món bạn chưa từng cầm: đồ nghề không quen dùng trong tay người đang vội là công cụ của vết xước mới.
 
-Cũng cần nói rõ về ranh giới trách nhiệm: mọi hư hỏng phát sinh do tự ý tháo lắp, sửa chữa kết cấu xe đều thuộc phần người thuê chịu, và việc tự sửa trước khi báo cũng làm mờ hiện trạng gốc khiến cửa hàng khó hỗ trợ đúng. Quy tắc vàng lặp lại: quan sát và siết nhẹ thì được, tháo và thay thì không.
+Cũng cần nói rõ về ranh giới trách nhiệm: mọi hư hỏng phát sinh do [tự ý tháo lắp, sửa chữa kết cấu xe](/xe-may/2026/10/15/bo-do-nghe-nho-theo-xe-duoi-yen-xe-so-nhan-ra-tung-mon-va-viec-nao-nguoi-thue-kh/) đều thuộc phần người thuê chịu, và việc tự sửa trước khi báo cũng làm mờ hiện trạng gốc khiến cửa hàng khó hỗ trợ đúng. Quy tắc vàng lặp lại: quan sát và siết nhẹ thì được, tháo và thay thì không.
 
 ## Thói quen kiểm tra túi đồ theo tháng
 

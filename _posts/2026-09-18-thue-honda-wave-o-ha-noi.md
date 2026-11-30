@@ -43,7 +43,7 @@ So với Honda Vision khoảng 200.000đ mỗi ngày: Vision có cốp rộng, k
 
 So với Honda Click hoặc Yamaha Mio khoảng 150.000đ mỗi ngày: cùng mức giá với Wave, hai dòng này cho trải nghiệm xe ga dễ lái, còn Wave cho chi phí vận hành tổng thấp hơn và sự bền bỉ. Khách ở lại vài ngày, đi ít: chọn theo thói quen lái là đủ. Khách thuê theo tuần, tháng, đi nhiều: tổng chi phí nghiêng về Wave.
 
-So với Honda Air Blade khoảng 200.000đ mỗi ngày: Air Blade mạnh, đầm, dáng thể thao, hợp khách thích cảm giác chắc chắn. Wave nhường về sức mạnh nhưng thắng về giá và chi phí xăng. Nếu hành trình của bạn chủ yếu trong phố với tốc độ thấp, sự khác biệt sức mạnh hiếm khi được tận dụng.
+So với [Honda Air Blade khoảng 200.000đ mỗi ngày](/xe-may/2026/10/11/honda-wave-150000d-hay-air-blade-200000d-chenh-50000d-doi-lai-gi/): Air Blade mạnh, đầm, dáng thể thao, hợp khách thích cảm giác chắc chắn. Wave nhường về sức mạnh nhưng thắng về giá và chi phí xăng. Nếu hành trình của bạn chủ yếu trong phố với tốc độ thấp, sự khác biệt sức mạnh hiếm khi được tận dụng.
 
 ## Hạn chế của Wave cần biết
 
@@ -61,13 +61,13 @@ Kiểm tra xích: xe số truyền động bằng xích, sau vài ngày đi nhi�
 
 Gửi xe: Wave nhẹ và phổ biến, bãi gửi nào cũng quen loại xe này, không có thao tác đặc biệt. Chỉ cần nhớ khóa cổ xe và rút chìa khóa mỗi lần rời xe, xe số phổ thông là mục tiêu di chuyển dễ hơn xe có khóa từ.
 
-Trời mưa: hạ tốc độ, tránh phanh gấp trên vệt bánh xe cũ đang ướt, và không chạy vào đoạn ngập sâu. Nguyên tắc này đúng với mọi dòng xe, nhưng với xe số bạn còn thêm một lưu ý nhỏ là tránh để nước tràn vào hộp gió khi đi qua vũng lớn.
+Trời mưa: hạ tốc độ, tránh phanh gấp trên vệt bánh xe cũ đang ướt, và [không chạy vào đoạn ngập sâu](/xe-may/2026/10/15/mua-mua-ngap-o-ha-noi-xe-may-dien-xe-so-hay-xe-ga-it-rui-ro-hon-khi-buoc-phai-di/). Nguyên tắc này đúng với mọi dòng xe, nhưng với xe số bạn còn thêm một lưu ý nhỏ là tránh để nước tràn vào hộp gió khi đi qua vũng lớn.
 
 Vài mẹo nhỏ cho Wave trong phố: về số thấp sớm khi vào cua hẹp, tận dụng độ bốc của máy số để vượt nhanh ở đoạn ngắn, và giữ vòng tua vừa phải thay vì ép ga liên tục. Wave nhẹ nên rất dễ luồn lách, nhưng chính độ nhẹ này cũng khiến xe dễ bị gió giật khi chạy qua cầu lớn, hãy giữ tay lái chắc ở những đoạn đó.
 
 ## Giấy tờ khi thuê Wave
 
-Wave là xe số trên 50cc, vì vậy người thuê cần giấy phép lái xe hợp lệ, bên cạnh CCCD hoặc hộ chiếu và đủ 18 tuổi. Khách nước ngoài lưu ý về giấy phép lái xe quốc tế và quy định chuyển đổi, chi tiết đã có trong bài viết về thuê xe cho người nước ngoài. Mức đặt cọc tham khảo từ 2.000.000đ đến 5.000.000đ tùy dòng xe, được hoàn khi trả xe đúng tình trạng.
+Wave là xe số trên 50cc, vì vậy người thuê cần giấy phép lái xe hợp lệ, bên cạnh CCCD hoặc hộ chiếu và đủ 18 tuổi. Khách nước ngoài lưu ý về giấy phép lái xe quốc tế và quy định chuyển đổi, chi tiết đã có trong bài viết về [thuê xe cho người nước ngoài](/thue-xe/khach-quoc-te/). Mức đặt cọc tham khảo từ 2.000.000đ đến 5.000.000đ tùy dòng xe, được hoàn khi trả xe đúng tình trạng.
 
 Nếu bạn muốn xem các dòng xe số khác hoặc so sánh chi tiết giá theo tuần, tháng, trang [bảng giá thuê xe số]( {{ '/bang-gia-xe-so/' | relative_url }} ) có thông tin đầy đủ.
 

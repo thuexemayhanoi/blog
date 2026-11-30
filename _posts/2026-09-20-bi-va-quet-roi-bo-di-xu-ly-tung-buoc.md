@@ -19,7 +19,7 @@ Phản xạ tự nhiên của đa số người bị va quẹt là chửi tục 
 
 ## Ghi biển số đúng cách
 
-Biển số là chứng cứ quan trọng nhất khi bên gây việc đã rời đi. Cố nhớ nhẩm lại ngay, và nếu có người đi cùng nhờ họ ghi ra điện thoại luôn. Nếu không kịp nhớ đủ, đừng bịa phần thiếu, vì thông tin sai làm việc tra cứu của cơ quan chức năng chậm đi rất nhiều. Thay vào đó, ghi lại những gì nhớ được: chữ cái đầu, nhóm số cuối, màu xe, loại xe, dấu hiệu riêng như cốp hộp, áo mưa, số người trên xe. Camera hành trình nếu có là nguồn tốt nhất. Gần đây ở Hà Nội, nhiều đoạn đường có camera giao thông và camera an ninh của phường, đó là lý do vị trí và thời gian chính xác rất quan trọng.
+Biển số là chứng cứ quan trọng nhất khi bên gây việc đã rời đi. Cố nhớ nhẩm lại ngay, và nếu có người đi cùng nhờ họ ghi ra điện thoại luôn. Nếu không kịp nhớ đủ, đừng bịa phần thiếu, vì thông tin sai làm việc tra cứu của cơ quan chức năng chậm đi rất nhiều. Thay vào đó, ghi lại những gì nhớ được: chữ cái đầu, nhóm số cuối, màu xe, loại xe, dấu hiệu riêng như cốp hộp, áo mưa, số người trên xe. Camera hành trình nếu có là nguồn tốt nhất. Gần đây ở Hà Nội, nhiều đoạn đường có camera giao thông và [camera an ninh của phường](/thue-xe/2026/10/14/nguoi-gay-va-cham-voi-xe-thue-bo-chay-ghi-nhan-bien-so-nhan-chung-va-camera-quan/), đó là lý do vị trí và thời gian chính xác rất quan trọng.
 
 ## Kiểm tra người trước, xe sau
 
@@ -35,7 +35,7 @@ Không phải va quẹt nào cũng cần lên phường. Nếu không ai bị th
 
 ## Va quẹt với xe thuê: báo cửa hàng ngay
 
-Đây là điểm khác biệt quan trọng khi bạn đang đi xe thuê. Chiếc xe không thuộc sở hữu của bạn, nên mọi tổn thất đều liên quan đến thỏa thuận thuê. Ngay sau khi an toàn, hãy gọi cửa hàng để báo tình huống, mô tả mức độ hư hỏng và hỏi cách xử lý tiếp theo, ví dụ có cần đưa xe về kiểm tra hay tiếp tục dùng và báo khi trả. Nói thật, có ảnh kèm theo, luôn thuận lợi hơn nhiều so với để cửa hàng tự phát hiện vết xước mới lúc nhận lại xe. Nhiều tranh cãi khi trả xe chỉ xuất phát từ việc khách không chủ động thông tin sớm.
+Đây là điểm khác biệt quan trọng khi bạn đang đi xe thuê. Chiếc xe không thuộc sở hữu của bạn, nên mọi tổn thất đều liên quan đến thỏa thuận thuê. Ngay sau khi an toàn, hãy [gọi cửa hàng để báo tình huống](/thue-xe/su-co/), mô tả mức độ hư hỏng và hỏi cách xử lý tiếp theo, ví dụ có cần đưa xe về kiểm tra hay tiếp tục dùng và báo khi trả. Nói thật, có ảnh kèm theo, luôn thuận lợi hơn nhiều so với để cửa hàng tự phát hiện vết xước mới lúc nhận lại xe. Nhiều tranh cãi khi trả xe chỉ xuất phát từ việc khách không chủ động thông tin sớm.
 
 ## Không tự xử lý kiểu cà khịa
 
@@ -51,7 +51,7 @@ Tâm trạng bực bội sau khi bị va quẹt rồi bỏ đi là phản ứng 
 
 ## Phòng tránh cho các lần sau
 
-Va quẹt bỏ đi khó tránh tuyệt đối, nhưng tần suất gặp giảm hẳn với vài thói quen. Giữ khoảng cách với xe chạy lệch làn phía trước, đặc biệt xe buýt và xe tải vào điểm dừng. Không chạy song song dài với xe khác ở khu ngõ chật. Quan sát xe có dấu hiệu say bia hoặc người cầm điện thoại lái xe để nới rộng khoảng cách. Camera hành trình nhỏ gắn trên mũ bảo hiểm đang là khoản đầu tư được nhiều người đi xe máy thường xuyên đánh giá cao, vì nó biến mọi tranh cãi thành chuyện có ảnh làm chứng. Cuối cùng, số điện thoại cửa hàng cho thuê nên lưu sẵn trong máy để gọi ngay khi cần.
+Va quẹt bỏ đi khó tránh tuyệt đối, nhưng tần suất gặp giảm hẳn với vài thói quen. Giữ khoảng cách với xe chạy lệch làn phía trước, đặc biệt xe buýt và xe tải vào điểm dừng. Không chạy song song dài với xe khác ở khu ngõ chật. Quan sát xe có dấu hiệu say bia hoặc người cầm điện thoại lái xe để nới rộng khoảng cách. [Camera hành trình nhỏ gắn trên mũ bảo hiểm](/thue-xe/2026/10/15/gan-camera-hanh-trinh-khi-di-lam-bang-xe-thue-thang-gan-mu-hay-gan-xe-va-giu-doa/) đang là khoản đầu tư được nhiều người đi xe máy thường xuyên đánh giá cao, vì nó biến mọi tranh cãi thành chuyện có ảnh làm chứng. Cuối cùng, số điện thoại cửa hàng cho thuê nên lưu sẵn trong máy để gọi ngay khi cần.
 
 ## Tóm lại từng bước
 

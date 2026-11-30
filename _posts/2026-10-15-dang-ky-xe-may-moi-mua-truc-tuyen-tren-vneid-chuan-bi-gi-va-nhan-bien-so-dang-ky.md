@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đăng ký xe máy online VNeID là cách nộp hồ sơ đăng ký lần đầu cho chiếc xe vừa mua ngay trên điện thoại, không phải xếp hàng ở nơi đăng ký. Với người mới nhận xe ở Hà Nội, câu hỏi thường là: cần tài khoản gì, chuẩn bị giấy tờ nào, biển số và chứng nhận đăng ký đến tay bằng cách nào. Bài trả lời theo Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 và các hướng dẫn thủ tục đã công bố.
+Đăng ký xe máy online VNeID là cách nộp hồ sơ đăng ký lần đầu cho chiếc xe vừa mua ngay trên điện thoại, không phải xếp hàng ở nơi đăng ký. Theo các hướng dẫn đã công bố, chủ xe dùng tài khoản định danh điện tử mức 2 của chính mình, kê khai trên ứng dụng VNeID hoặc Cổng Dịch vụ công Bộ Công an, bấm biển số, nộp lệ phí trực tuyến, rồi nhận chứng nhận đăng ký xe và biển số qua bưu chính công ích hoặc tại cơ quan đăng ký xe.
+
+Với người mới nhận xe ở Hà Nội, câu hỏi thường là: cần tài khoản gì, chuẩn bị giấy tờ nào, biển số và chứng nhận đăng ký đến tay bằng cách nào. Bài trả lời theo Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 và các hướng dẫn thủ tục đã công bố.
 
 Điều luật được đọc nguyên văn từ văn bản hợp nhất số 55/VBHN-VPQH. Phần quy trình trực tuyến lấy từ trang thủ tục và hướng dẫn giai đoạn 2024 đến 2025, theo tóm tắt, chưa đối chiếu Công báo; giao diện và thủ tục có thể đã đổi, nên bài không nêu lệ phí, thời gian xử lý hay số bước.
 
@@ -41,7 +43,7 @@ Theo trang thủ tục trên Cổng Dịch vụ công của Bộ Công an và nh
 
 ## Các bước kê khai và bấm biển số: mô tả chung
 
-Theo các hướng dẫn nêu trên, chủ xe thường đi qua những chặng sau; thứ tự có thể khác tùy giai đoạn và màn hình:
+Để đăng ký biển số xe máy online cho xe mới, theo các hướng dẫn nêu trên, chủ xe thường đi qua những chặng sau; thứ tự có thể khác tùy giai đoạn và màn hình:
 
 - Đăng nhập bằng tài khoản mức 2, chọn thủ tục đăng ký xe lần đầu đúng loại xe.
 

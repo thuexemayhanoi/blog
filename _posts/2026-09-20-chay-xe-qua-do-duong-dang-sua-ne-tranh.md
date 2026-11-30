@@ -21,7 +21,7 @@ Dấu hiệu sớm nhất của công trường phía trước là dòng xe ch�
 
 ## Ba rủi ro chính trong đoạn thi công
 
-Thứ nhất là tầm nhìn bị rào tôn che: bạn không thấy dòng ngược chiều, và họ cũng không thấy bạn, nên mỗi khoảng hở giữa hai tấm rào là một điểm giao cắt mù. Thứ hai là mặt đường tạm: đá dăm rải chưa nén lỏm chỏm, bánh xe nhỏ dễ trợt khi đổi hướng, và mưa một trận là đá dăm lẫn bùn thành hỗn hợp trơn nhất trong mọi bề mặt. Thứ ba là xe ra vào công trường: xe ben, xe lu và xe tải vật liệu có tầm nhìn hạn chế, tiếng động ồn át tiếng còi của bạn, và họ đang tập trung vào công việc chứ không phải dòng xe máy.
+Thứ nhất là tầm nhìn bị rào tôn che: bạn không thấy dòng ngược chiều, và họ cũng không thấy bạn, nên mỗi khoảng hở giữa hai tấm rào là một điểm giao cắt mù. Thứ hai là mặt đường tạm: đá dăm rải chưa nén lỏm chỏm, bánh xe nhỏ dễ trợt khi đổi hướng, và mưa một trận là đá dăm lẫn bùn thành hỗn hợp trơn nhất trong mọi bề mặt. Thứ ba là [xe ra vào công trường](/ky-nang/2026/10/15/quanh-cong-cong-truong-lon-xe-ben-ra-vao-bun-dat-keo-ra-mat-duong-va-bui-mu-khi/): xe ben, xe lu và xe tải vật liệu có tầm nhìn hạn chế, tiếng động ồn át tiếng còi của bạn, và họ đang tập trung vào công việc chứ không phải dòng xe máy.
 
 ## Kỹ thuật đi trên đá dăm và mặt đường tạm
 
@@ -55,7 +55,7 @@ Bụi xi măng và đá dăm bám vào xe sau mỗi lần qua công trường t�
 
 Nhiều người nghĩ rào tôn chỉ che một bên nên bám sát mép kia là an toàn. Thực tế mép kia thường là nơi xe máy đổ ra từ các khe hở, và người đi ở mép này không nhìn thấy họ. Một hiểu lầm khác là đi sát sau xe lớn để nhờ họ mở đường, nhưng xe ben có điểm mù rất rộng và có thể lùi đột ngột. Cách nghĩ đúng hơn: trong công trường, mọi phương tiện đều đang di chuyển trong trạng thái bán mù, kể cả bạn, nên tốc độ thấp và khoảng cách xa là ngôn ngữ chung để mọi bên sống sót.
 
-Ngoài ra hãy để ý biển báo tạm bằng vải hoặc gỗ cắm trong công trường, chúng thường báo luồng đổi hướng mà không có trên ứng dụng bản đồ, và không đọc chúng là tự đưa mình vào ngõ cụt giữa dãy rào tôn.
+Ngoài ra hãy để ý [biển báo tạm bằng vải hoặc gỗ](/ky-nang/2026/10/10/chay-xe-qua-khu-vuc-thi-cong-ne-ranh-va-doc-bien-tam/) cắm trong công trường, chúng thường báo luồng đổi hướng mà không có trên ứng dụng bản đồ, và không đọc chúng là tự đưa mình vào ngõ cụt giữa dãy rào tôn.
 
 ## Tóm lại
 

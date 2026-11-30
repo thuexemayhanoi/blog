@@ -39,7 +39,7 @@ Với người mới đi sau trên xe, vài phút tập trước chuyến đi đ
 
 ## Dùng bản đồ hai người một cách thông minh
 
-Ngày nay người sau thường cầm điện thoại mở ứng dụng chỉ đường. Điều này tốt hơn nhiều so với thời bản đồ giấy, nhưng có cách dùng đúng cách sai. Sai: người sau nhìn chằm chằm màn hình suốt chuyến đi và đọc liên tục mỗi dòng chỉ dẫn, khiến người lái nghe một dòng thông tin mỗi ba giây và không phân biệt được cái nào quan trọng. Đúng: người sau nắm lộ trình tổng thể trước khi lên xe, trên đường chỉ mở màn hình ở các điểm rẽ, và dịch chỉ dẫn của ứng dụng thành câu lệnh ngắn theo quy ước của hai người. Ứng dụng nói rẽ trái tại ba trăm mét sau ngã tư, người sau truyền tới người lái thành qua ngã tư tới thì rẽ trái.
+Ngày nay người sau thường [cầm điện thoại mở ứng dụng chỉ đường](/kinh%20nghi%E1%BB%87m/2026/09/19/dung-ban-do-an-toan-tren-xe-may/). Điều này tốt hơn nhiều so với thời bản đồ giấy, nhưng có cách dùng đúng cách sai. Sai: người sau nhìn chằm chằm màn hình suốt chuyến đi và đọc liên tục mỗi dòng chỉ dẫn, khiến người lái nghe một dòng thông tin mỗi ba giây và không phân biệt được cái nào quan trọng. Đúng: người sau nắm lộ trình tổng thể trước khi lên xe, trên đường chỉ mở màn hình ở các điểm rẽ, và dịch chỉ dẫn của ứng dụng thành câu lệnh ngắn theo quy ước của hai người. Ứng dụng nói rẽ trái tại ba trăm mét sau ngã tư, người sau truyền tới người lái thành qua ngã tư tới thì rẽ trái.
 
 Một lưu ý kỹ thuật nhỏ: điện thoại người sau nên để chế độ không làm phiền, vì một cuộc gọi tới giữa lúc đang tìm ngã rẽ sẽ nuốt mất màn hình chỉ đường đúng lúc cần nhất. Nếu hai người có tai nghe, người lái chỉ nên đeo một bên tai, để bên còn lại nghe giao thông, và đây chỉ phù hợp với người lái đã quen; với người lái mới, không đeo gì là chuẩn nhất.
 

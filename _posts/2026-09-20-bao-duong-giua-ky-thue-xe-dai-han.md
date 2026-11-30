@@ -23,7 +23,7 @@ Ranh giới này không phải để đẩy việc cho nhau, mà vì nó hiệu 
 
 ## Ba hạng mục định kỳ và cách theo dõi
 
-Nhớt máy với xe số và xe ga xăng là hạng mục theo thời gian hoặc cây số. Với xe thuê, cách thực dụng nhất là hỏi cửa hàng khi nhận xe: lần nhớt gần nhất là khi nào, và với cường độ đi của bạn, dự kiến bao lâu nữa tới hạn. Ghi lại ngày dự kiến trong ghi chú của bạn, và đến gần ngày, chủ động nhắn cửa hàng để đặt lịch, thay vì chờ ai nhắc.
+Nhớt máy với xe số và xe ga xăng là hạng mục theo thời gian hoặc cây số. Với xe thuê, cách thực dụng nhất là hỏi cửa hàng khi nhận xe: [lần nhớt gần nhất là khi nào](/thue-xe/2026/10/15/truoc-khi-ky-thue-xe-may-theo-thang-xin-xem-lan-bao-duong-thay-nhot-gan-nhat-va/), và với cường độ đi của bạn, dự kiến bao lâu nữa tới hạn. Ghi lại ngày dự kiến trong ghi chú của bạn, và đến gần ngày, chủ động nhắn cửa hàng để đặt lịch, thay vì chờ ai nhắc.
 
 Xích với xe số cần để ý độ giãn và độ sạch. Kiểm tra đơn giản hằng tuần: với tay khô sạch, kẹp nhẹ xích lên một hai phân, nếu nó nhấc thoải mái và không chạm cứng là độ căng còn ổn; nhìn vào mắt xích, bụi khô đỏ nghĩa là xích cần lau và tra dầu. Xích quá giãn khiến máy giật khi sang số và ăn mòn nhông, nên báo sớm khi thấy dấu hiệu. Câu hỏi về việc ai chịu chi phí nếu xích cần thay giữa kỳ dài là câu hỏi đáng đặt ngay từ đầu, cùng với câu về lốp mòn.
 

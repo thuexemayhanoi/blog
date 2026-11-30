@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Chiếc Honda Vision tự tắt máy đúng lúc bạn đang băng qua ngã tư đông xe là cảm giác khó chịu nhất với người mới thuê: tiếng máy im bặt, xe trôi chậm dần, phía sau còi inh ỏi. Bài này viết riêng cho người đang đi Vision thuê trong phố Hà Nội. Nó đi theo đúng trình tự nên làm: đưa xe ra khỏi dòng xe an toàn, rồi kiểm tra những nguyên nhân hay gặp nhất trên chính dòng Vision, khởi động lại cho đúng cách, và biết lúc nào nên dừng tự xử lý để gọi tiệm.
+Honda Vision tự tắt máy khi đang chạy thì nhả ga, bật xi nhan phải và tấp vào lề; đang ở nút giao thì để xe trôi qua hết rồi mới dừng. Sau đó kiểm tra xăng, chân chống bên, công tắc tắt máy khẩn cấp và remote khóa thông minh, đề lại đúng cách; vẫn không nổ thì gọi tiệm.
+
+Chiếc Vision chết máy giữa đường đúng lúc bạn đang băng qua ngã tư đông xe là cảm giác khó chịu nhất với người mới thuê: tiếng máy im bặt, xe trôi chậm dần, phía sau còi inh ỏi. Bài này viết riêng cho người đang đi Vision thuê trong phố Hà Nội. Nó đi theo đúng trình tự nên làm: đưa xe ra khỏi dòng xe an toàn, rồi kiểm tra những nguyên nhân hay gặp nhất trên chính dòng Vision, khởi động lại cho đúng cách, và biết lúc nào nên dừng tự xử lý để gọi tiệm.
 
 ## Honda Vision tự tắt máy giữa phố: ba mươi giây đầu tiên
 
@@ -73,7 +75,7 @@ Xe nổ lại và chạy êm thì đi tiếp với tốc độ vừa phải, đ�
 
 ## Khi nào dừng tự xử lý và gọi tiệm
 
-Gọi tiệm theo số 0942467674 khi gặp một trong các trường hợp:
+Gọi tiệm Nguyễn Tú theo số 0942467674 khi gặp một trong các trường hợp:
 
 - Đã kiểm tra xăng, chân chống, công tắc, remote mà xe vẫn không nổ.
 - Xe nổ lại được nhưng đi một đoạn lại tắt, lặp đi lặp lại.

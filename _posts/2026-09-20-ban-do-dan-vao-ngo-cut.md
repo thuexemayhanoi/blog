@@ -19,11 +19,11 @@ Trước khi rẽ vào một ngõ lạ, hạ tốc từ trước, nhìn sâu và
 
 ## Ước lượng độ rộng và chỗ né nhau
 
-Ngõ Hà Nội có đủ mọi cỡ: ngõ ba mét hai xe né nhau thoải mái, ngõ hai mét phải thồ bánh lên bậu cửa, và ngõ một mét rưỡi chỉ đi được khi một bên đứng yên. Kỹ năng quan trọng là ước lượng sớm xem ngõ có chỗ né không: các hố rộng trước cổng nhà, các đoạn trước cửa ngõ rẽ nhánh, hoặc khoảng trống trước sân chung. Khi gặp xe ngược chiều trong ngõ hẹp, người nào gần chỗ né hơn thì nhường trước, và tín hiệu mời bằng cách tấp nhẹ vào và hạ chân xuống. Đừng cố lách qua nhau khi hai bên chỉ còn gang tay, vì gương xe va gương xe là chuyện nhỏ nhưng kéo theo xe nghiêng là chuyện lớn giữa không gian không có gì để chống.
+Ngõ Hà Nội có đủ mọi cỡ: ngõ ba mét hai xe né nhau thoải mái, ngõ hai mét phải thồ bánh lên bậu cửa, và ngõ một mét rưỡi chỉ đi được khi một bên đứng yên. Kỹ năng quan trọng là ước lượng sớm xem ngõ có chỗ né không: các hố rộng trước cổng nhà, các đoạn trước cửa ngõ rẽ nhánh, hoặc khoảng trống trước sân chung. Khi [gặp xe ngược chiều trong ngõ hẹp](/ky-nang/2026/10/04/tinh-huong-xe-di-nguoc-chieu-trong-ngo-xu-ly-the-nao/), người nào gần chỗ né hơn thì nhường trước, và tín hiệu mời bằng cách tấp nhẹ vào và hạ chân xuống. Đừng cố lách qua nhau khi hai bên chỉ còn gang tay, vì gương xe va gương xe là chuyện nhỏ nhưng kéo theo xe nghiêng là chuyện lớn giữa không gian không có gì để chống.
 
 ## Quay đầu trong ngõ cụt
 
-Khi phát hiện ngõ cụt, đừng đợi tới sát tường mới quay. Nhìn trước các khoảng rộng: cổng nhà cao rộng, khoảng trống trước một bậc thềm, hoặc ngõ rẽ phụ. Quay đầu trong hẹp có công thức: tiến sát về phía một bên, đánh lái hết cỡ về phía kia, tiến, rồi lùi bẻ thêm nửa vòng. Nếu xe có số lùi, tận dụng nó; nếu là xe tay ga, nhớ phanh để lùi nhẹ nhàng theo trọng lực. Với các ngõ dốc lên cụt, tuyệt đối không quay đầu giữa dốc nếu chưa chắc kỹ năng; tốt nhất là dắt xe xuống đoạn phẳng rồi quay. Và nếu phía sau đã có xe nối vào, xuống xe dắt luôn cho nhanh: giữa các dân đi ngõ, việc dắt xe quay đầu không ai chê ai cả, mà chỉ có người cố gồng tay ga quay đầu mới làm cả ngõ chờ.
+Khi phát hiện ngõ cụt, đừng đợi tới sát tường mới quay. Nhìn trước các khoảng rộng: cổng nhà cao rộng, khoảng trống trước một bậc thềm, hoặc ngõ rẽ phụ. [Quay đầu trong hẹp](/ky-nang/2026/10/10/quay-dau-xe-may-trong-ngo-cut-ky-nang-it-nguoi-lam-dung/) có công thức: tiến sát về phía một bên, đánh lái hết cỡ về phía kia, tiến, rồi lùi bẻ thêm nửa vòng. Nếu xe có số lùi, tận dụng nó; nếu là xe tay ga, nhớ phanh để lùi nhẹ nhàng theo trọng lực. Với các ngõ dốc lên cụt, tuyệt đối không quay đầu giữa dốc nếu chưa chắc kỹ năng; tốt nhất là dắt xe xuống đoạn phẳng rồi quay. Và nếu phía sau đã có xe nối vào, xuống xe dắt luôn cho nhanh: giữa các dân đi ngõ, việc dắt xe quay đầu không ai chê ai cả, mà chỉ có người cố gồng tay ga quay đầu mới làm cả ngõ chờ.
 
 ## Dắt xe: biết lúc nào nên xuống
 
@@ -35,7 +35,7 @@ Ngõ nhỏ là không gian sinh hoạt: chậu cây, ghế nhựa, xe của hàn
 
 ## Đưa xe máy thuê vào ngõ lần đầu
 
-Với xe thuê, việc đưa xe vào một ngõ lạ có thêm một tầng cân nhắc: bạn chưa quen chiều rộng thân xe của nó. Một chiếc xe ga to hơn xe số quen thuộc của bạn dễ va gương ở chính đoạn ngõ bạn vẫn đi thoải mái mỗi ngày. Cách xử lý là đi chậm hơn thói quen một nấc trong ngày đầu, và thử độ rộng bằng cách né một vật cố định bên phải trong ngõ để cảm nhận khoảng cách. Ghi lại các đoạn hẹp khó đi để hôm sau biết chỗ nào cần dắt. Nếu nhà bạn nằm trong ngõ rất hẹp và phải thuê xe dài hạn, nói rõ điều đó với nơi cho thuê để nhận tư vấn loại xe có thân hẹp và gương gập được, vì đúng loại xe sẽ giúp mỗi buổi sáng ra vào ngõ của bạn nhẹ nhàng hơn thay vì là một màn thử thách lặp lại đều đặn.
+Với xe thuê, việc đưa xe vào một ngõ lạ có thêm một tầng cân nhắc: bạn chưa quen chiều rộng thân xe của nó. Một chiếc xe ga to hơn xe số quen thuộc của bạn dễ va gương ở chính đoạn ngõ bạn vẫn đi thoải mái mỗi ngày. Cách xử lý là đi chậm hơn thói quen một nấc trong ngày đầu, và thử độ rộng bằng cách né một vật cố định bên phải trong ngõ để cảm nhận khoảng cách. Ghi lại các đoạn hẹp khó đi để hôm sau biết chỗ nào cần dắt. Nếu nhà bạn nằm trong ngõ rất hẹp và phải [thuê xe dài hạn](/thue-xe/thue-thang/), nói rõ điều đó với nơi cho thuê để nhận tư vấn loại xe có thân hẹp và gương gập được, vì đúng loại xe sẽ giúp mỗi buổi sáng ra vào ngõ của bạn nhẹ nhàng hơn thay vì là một màn thử thách lặp lại đều đặn.
 
 ## Giao hàng và đón người trong ngõ cụt
 

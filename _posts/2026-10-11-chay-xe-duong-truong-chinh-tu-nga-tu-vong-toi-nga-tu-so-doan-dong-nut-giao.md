@@ -14,7 +14,9 @@ article_id: BLG-02676
 writer: W2
 ---
 
-Lần đầu chạy xe đường Trường Chinh Hà Nội, nhiều người thấy bản đồ chỉ một đường thẳng từ khu Giải Phóng sang Đống Đa, Thanh Xuân nên nghĩ là dễ. Thực tế, hai đầu đoạn này là Ngã Tư Vọng và Ngã Tư Sở, hai nút giao mà người đi lâu năm cũng phải tập trung. Dưới đây là cách tôi chạy đoạn ấy hằng tuần: chỗ nào hay dồn xe, chỗ nào cần vào làn sớm.
+Chạy xe đường Trường Chinh Hà Nội từ Ngã Tư Vọng tới Ngã Tư Sở, khó nhất là hai nút giao đầu tuyến: Ngã Tư Vọng, tức ngã tư Trường Chinh – Giải Phóng, và Ngã Tư Sở, nơi giao với Láng, Tây Sơn, Nguyễn Trãi.
+
+Lần đầu đi, nhiều người thấy bản đồ chỉ một đường thẳng từ khu Giải Phóng sang Đống Đa, Thanh Xuân nên nghĩ là dễ. Thực tế, đây là hai nút giao mà người đi lâu năm cũng phải tập trung. Dưới đây là cách tôi chạy đoạn ấy hằng tuần: chỗ nào hay dồn xe, chỗ nào cần vào làn sớm.
 
 ## Chạy xe đường Trường Chinh Hà Nội: vì sao đoạn này hay đông
 
@@ -26,7 +28,7 @@ Hai bên đường lại có rất nhiều ngõ nhỏ dẫn vào khu dân cư v�
 
 ## Ngã Tư Vọng đi xe máy: vào trục Trường Chinh từ phía Giải Phóng
 
-Ngã Tư Vọng là nơi trục Giải Phóng cắt trục Đại La – Trường Chinh. Quanh đây có Bệnh viện Bạch Mai, Đại học Kinh tế Quốc dân và nhiều trường học, nên giờ cao điểm có thêm sinh viên, người nhà bệnh nhân và xe cứu thương. Đi từ phía bến xe Giáp Bát lên, đây là nút lớn bạn phải xử lý để vào Trường Chinh.
+Ngã Tư Vọng là nơi trục Giải Phóng cắt trục Đại La – Trường Chinh, nên cũng hay được gọi là ngã tư Giải Phóng – Trường Chinh. Quanh đây có Bệnh viện Bạch Mai, Đại học Kinh tế Quốc dân và nhiều trường học, nên giờ cao điểm có thêm sinh viên, người nhà bệnh nhân và xe cứu thương. Đi từ phía bến xe Giáp Bát lên, đây là nút lớn bạn phải xử lý để vào Trường Chinh.
 
 ### Muốn rẽ trái vào Trường Chinh
 
@@ -76,7 +78,7 @@ Về chiều đi, mỗi chiều đông vào một khung giờ khác nhau, nên h
 - Mang áo mưa gọn trong cốp; trú mưa dưới chân cầu cạn dễ gây ách tắc.
 - Gắn điện thoại vào giá đỡ chắc, dùng chỉ dẫn bằng giọng nói.
 
-Nếu bạn vừa từ bến xe về, bài [đi từ bến xe Giáp Bát vào phố cổ](/cung-duong/2026/10/09/tu-ben-xe-giap-bat-ve-pho-co-chay-xe-may-duong-nao/) mô tả trục Giải Phóng khá kỹ, đọc trước sẽ dễ hình dung đoạn dẫn tới Ngã Tư Vọng. Còn nếu thuê xe ở Long Biên, hãy hỏi Nguyễn Tú dòng xe nào hợp đường phố đông trước khi nhận xe.
+Nếu bạn vừa từ bến xe về, bài [đi từ bến xe Giáp Bát vào phố cổ](/cung-duong/2026/10/09/tu-ben-xe-giap-bat-ve-pho-co-chay-xe-may-duong-nao/) mô tả trục Giải Phóng khá kỹ, đọc trước sẽ dễ hình dung đoạn dẫn tới Ngã Tư Vọng. Còn nếu thuê xe ở tiệm Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên (mở cửa 09:00–21:00), hãy hỏi dòng xe nào hợp đường phố đông trước khi nhận xe.
 
 ## Đi vài lần là quen
 

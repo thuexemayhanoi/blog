@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Chùa Bằng Linh Tiên tự ở phường Hoàng Liệt là ngôi chùa cổ mà cư dân phía nam Hà Nội đi lễ quanh năm, nhất là người ở Linh Đàm, Định Công, Giải Phóng. Chùa nằm sát khu đô thị nhưng lối vào đi qua phố làng, khu quanh hồ Linh Đàm lại hay đổi phân luồng, nên người chưa quen dễ vòng vèo. Bài này chỉ đường xe máy từ Linh Đàm và từ Giải Phóng, chỗ để xe, cùng những điều nên giữ khi vào chùa.
+Chùa Bằng Linh Tiên tự ở số 63 phố Bằng Liệt, phường Hoàng Liệt, sát khu đô thị Linh Đàm, nên hay được tìm với tên chùa Bằng Linh Đàm. Từ bán đảo Linh Đàm, đi phố Nguyễn Phan Chánh tới cầu Bắc Linh Đàm rồi theo phố Bằng Liệt là tới.
+
+Đây là ngôi chùa cổ mà cư dân phía nam Hà Nội đi lễ quanh năm, nhất là người ở Linh Đàm, Định Công, Giải Phóng. Chùa nằm sát khu đô thị nhưng lối vào đi qua phố làng, khu quanh hồ Linh Đàm lại hay đổi phân luồng, nên người chưa quen dễ vòng vèo. Bài này chỉ đường xe máy từ Linh Đàm và từ Giải Phóng, chỗ để xe, cùng những điều nên giữ khi vào chùa.
 
 ## Chùa Bằng Linh Tiên tự nằm ở đâu, có gì đáng xem
 
@@ -92,6 +94,6 @@ Kinh nghiệm đi lễ ngày đông đã có trong bài [Phủ Tây Hồ và ch�
 
 ## Lưu ý cho người thuê xe máy
 
-Tiệm mở cửa từ 09:00 đến 21:00, nên ai định đi lễ từ sáng sớm ngày rằm, mùng một hãy nhận xe từ hôm trước. Đường từ Long Biên xuống Hoàng Liệt khá xa, kiểm tra xăng và đèn trước khi đi. Nếu xe có trục trặc dọc đường, tấp hẳn vào lề an toàn rồi gọi tiệm theo số 0942 467 674 để được hướng dẫn.
+Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên mở cửa từ 09:00 đến 21:00, nên ai định đi lễ từ sáng sớm ngày rằm, mùng một hãy nhận xe từ hôm trước. Đường từ Long Biên xuống Hoàng Liệt khá xa, kiểm tra xăng và đèn trước khi đi. Nếu xe có trục trặc dọc đường, tấp hẳn vào lề an toàn rồi gọi tiệm theo số 0942 467 674 để được hướng dẫn.
 
 Tìm thêm chỗ đi khác trong thành phố, xem chuyên mục [điểm đến Hà Nội](/du-lich/diem-den/) hoặc trang tổng [du lịch Hà Nội bằng xe máy](/du-lich/).

@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Nộp tiền xong, cầm biên lai trong tay, tra lại biển số chiếc xe đang thuê thì dòng vi phạm vẫn ghi "chưa xử phạt". Tình huống đã nộp phạt nguội vẫn còn hiện trên trang tra cứu khá hay gặp, và càng sốt ruột khi ngày trả xe ở Long Biên đã cận kề. Bài này giải thích vì sao dữ liệu chưa cập nhật và bạn cần làm gì, theo thứ tự.
+Đã nộp phạt nguội vẫn còn hiện "chưa xử phạt" trên trang tra cứu thường vì nộp tiền và đổi trạng thái hồ sơ là hai khâu riêng: tiền vào Kho bạc, ngân hàng hoặc cổng thanh toán, còn dòng trạng thái là dữ liệu của cơ quan công an, có thể chưa đổi ngay. Việc cần làm là đối chiếu biên lai với đúng dòng vi phạm, liên hệ đơn vị giải quyết ghi trên thông báo và không nộp lại lần nữa.
+
+Tình huống này càng sốt ruột khi bạn đang giữ xe thuê và ngày trả xe ở Long Biên đã cận kề. Các phần dưới đi lần lượt từng nguyên nhân và từng bước xử lý.
 
 Đây là thông tin tham khảo, quy định và quy trình có thể thay đổi. Bài không nêu mức phạt và không thay thế hướng dẫn của đơn vị đã ra quyết định xử phạt.
 

@@ -15,7 +15,7 @@ Trong bộ đồ đi xe máy, mũ bảo hiểm là món duy nhất mà sai lầm
 
 ## Tại sao mũ là điểm không nên thỏa hiệp
 
-Số liệu an toàn giao thông trên khắp thế giới đều hội tụ về một điểm: trong các tai nạn xe máy, chấn thương đầu là nguyên nhân gây tử vong và di chứng nặng nhất, và mũ bảo hiểm đạt chuẩn là thiết bị giảm thiểu rõ rệt mức độ chấn thương đó. Cơ thể bạn có thể chịu các vết trầy và gãy xương hồi phục được; não thì khác. Đây là lý do việc đội mũ là quy định bắt buộc cho cả người lái và người ngồi sau, và cũng là lý do phần này xứng đáng được đọc kỹ nhất trong mọi bài viết về thuê xe.
+Số liệu an toàn giao thông trên khắp thế giới đều hội tụ về một điểm: trong các tai nạn xe máy, chấn thương đầu là nguyên nhân gây tử vong và di chứng nặng nhất, và [mũ bảo hiểm đạt chuẩn](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/) là thiết bị giảm thiểu rõ rệt mức độ chấn thương đó. Cơ thể bạn có thể chịu các vết trầy và gãy xương hồi phục được; não thì khác. Đây là lý do việc đội mũ là quy định bắt buộc cho cả người lái và người ngồi sau, và cũng là lý do phần này xứng đáng được đọc kỹ nhất trong mọi bài viết về thuê xe.
 
 Với xe thuê, có một thực tế cần nói thẳng: mũ đi kèm xe là mũ đã qua nhiều người dùng, và tình trạng của nó bạn không kiểm soát được theo thời gian. Một chiếc mũ từng bị rơi nhiều lần có thể trông nguyên vẹn nhưng đã suy giảm khả năng hấp thụ xung kích bên trong, bởi lớp xốp bảo vệ chỉ chịu được một lần va chạm lớn. Bạn không thể biết lịch sử của chiếc mũ đó, và đây không phải lỗi của cửa hàng, mà là giới hạn tự nhiên của mọi đồ dùng chung.
 
@@ -35,7 +35,7 @@ Bốn tiêu chí chọn mũ, theo thứ tự quan trọng. Thứ nhất, đạt 
 
 Thứ tư, tình trạng mới: mũ mới nguyên, chưa từng bị va đập mạnh. Mũ là món đồ không nên mua cũ, vì bạn không thể nhìn bằng mắt thường để biết lớp xốp bên trong còn nguyên hay không. Khoản chi cho một chiếc mũ đạt chuẩn mới nằm ở mức mà hầu hết người thuê xe thấy hợp lý so với chi phí của cả kỳ thuê, và nó dùng được cho nhiều năm nếu bạn trông giữ tử tế.
 
-Với mũ của trẻ em đi cùng, tiêu chí vừa vặn càng nghiêm ngặt hơn: không dùng mũ người lớn đội lỏng cho trẻ, vì mũ lỏng gần như vô dụng. Các loại mũ trẻ em đạt chuẩn có bán rộng rãi, và nếu gia đình bạn hay cho con đi cùng trên xe thuê, một chiếc mũ riêng cho con là khoản đáng chi trước cả xe thuê đầu tiên. Chi tiết chở trẻ an toàn trên xe máy đã được bàn riêng trong bài dành cho phụ huynh.
+Với mũ của trẻ em đi cùng, tiêu chí vừa vặn càng nghiêm ngặt hơn: không dùng mũ người lớn đội lỏng cho trẻ, vì mũ lỏng gần như vô dụng. Các loại mũ trẻ em đạt chuẩn có bán rộng rãi, và nếu gia đình bạn hay cho con đi cùng trên xe thuê, một chiếc mũ riêng cho con là khoản đáng chi trước cả xe thuê đầu tiên. Chi tiết [chở trẻ an toàn trên xe máy](/chia%20s%E1%BA%BB/2026/09/19/cho-tre-em-di-xe-may-thue-o-ha-noi/) đã được bàn riêng trong bài dành cho phụ huynh.
 
 ## Những điều nên hỏi cửa hàng về mũ
 

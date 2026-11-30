@@ -79,6 +79,6 @@ Vào đình chùa nên mặc kín vai, kín gối. Ai mê làng cổ có thể d
 
 Thử phanh, đèn, còi trước khi đi và đổ xăng trước khi vào khu ven hồ. Xe trục trặc giữa đường thì dắt vào chỗ an toàn rồi gọi cửa hàng, đừng tự tháo.
 
-Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, điện thoại 0942 467 674. Honda Wave 150.000 đ/ngày, Honda Vision hoặc Air Blade 200.000 đ/ngày. Cửa hàng mở từ 9 giờ, nên muốn đi Võng Thị lúc sớm thì nhận xe từ chiều hôm trước. Tiền cọc, việc có kèm mũ bảo hiểm hay không và các điều kiện khác, bạn hỏi cửa hàng khi đặt xe để được xác nhận trực tiếp.
+Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, điện thoại 0942 467 674. Honda Wave 150.000 đ/ngày, Honda Vision hoặc Air Blade 200.000 đ/ngày. Cửa hàng mở từ 9 giờ, nên muốn đi Võng Thị lúc sớm thì nhận xe từ chiều hôm trước. Mũ bảo hiểm đi kèm xe khi nhận. Tiền cọc từ 2.000.000 đ đến 5.000.000 đ tùy dòng xe; mức cụ thể và các điều kiện khác, bạn hỏi cửa hàng khi đặt xe để được xác nhận trực tiếp.
 
 Muốn ghép thêm điểm quanh hồ cho hôm sau, mở chuyên mục [Hồ Tây và lân cận](/du-lich/ho-tay/) hoặc trang [du lịch Hà Nội bằng xe máy](/du-lich/) để chọn tiếp.

@@ -19,7 +19,7 @@ Sau chuyến mưa, trực giác của đa số người là lau toàn thân xe c
 
 Về việc rửa xe, một điều trái trực giác: xe vừa đi mưa về không nên xịt rửa ngay bằng vòi mạnh. Nước mưa đã vào các khe hở, và xịt thêm chỉ đẩy nước vào sâu hơn, đặc biệt vào phần điện phía dưới yên và cụm mặt trước. Cách đúng là để xe ráo bớt trong chỗ thoáng, lau các bộ phận quan trọng, và nếu muốn rửa sạch bùn thì rửa vào hôm sau khi xe đã khô ráo. Chi phí rửa xe thay đổi theo thời điểm và địa điểm, nên đây không phải việc cần gấp.
 
-Với mặt đường ướt thì bùn là chuyện thường, nhưng bùn khô trên bánh xe và che chắn khác bùn trên dây xích. Bùn trên thân xe chỉ mất thẩm mỹ; bùn bám dây xích trộn với dầu nhớt tạo thành lớp mài mòn. Nếu đi mưa nhiều ngày, hãy hỏi cửa hàng liệu có nên tra thêm dầu xích trong kỳ thuê, vì đây là việc bảo dưỡng nhỏ mà nhiều nơi hướng dẫn khách làm được luôn.
+Với mặt đường ướt thì bùn là chuyện thường, nhưng bùn khô trên bánh xe và che chắn khác bùn trên dây xích. Bùn trên thân xe chỉ mất thẩm mỹ; bùn bám dây xích trộn với dầu nhớt tạo thành lớp mài mòn. Nếu đi mưa nhiều ngày, hãy hỏi cửa hàng liệu có nên [tra thêm dầu xích trong kỳ thuê](/xe-may/2026/10/11/tieng-keu-o-xich-xe-so-thue-chinh-va-boi-tron-dung-luc/), vì đây là việc bảo dưỡng nhỏ mà nhiều nơi hướng dẫn khách làm được luôn.
 
 ## Kiểm tra phanh, đèn và lốp sau mỗi chuyến ướt
 
@@ -43,7 +43,7 @@ Một việc tránh nữa liên quan trách nhiệm: không tháo ắc quy hay c
 
 Một câu hỏi thực tế: đi mưa có làm hỏng xe thuê và bị tính khi trả không? Câu trả lời mang tính an tâm: đi mưa là sử dụng xe trong điều kiện bình thường của khí hậu Hà Nội, và tình trạng ướt trên bề mặt không phải thiệt hại. Điều có thể thành thiệt hại là hậu quả của việc không chăm sóc: rỉ sét ở vị trí lạ do để ẩm kín nhiều đêm, cụm điện hỏng do tự ý xử lý sai, hoặc dây xích khô dầu vì không bao giờ được để ý suốt kỳ mưa. Ranh giới nằm ở cách xử lý sau mưa chứ không ở cơn mưa, và đó là lý do bài viết này tồn tại.
 
-Về đối chiếu khi trả xe, hãy nhớ chụp lại bộ ảnh tình trạng sau cơn mưa lớn đầu tiên của kỳ thuê nếu cơn đó để lại vết: nước bùn bắn, vệt cát trên che chắn. Đây không phải để đổ lỗi cho thời tiết, mà để ghi dấu mốc: các vết có sẵn từ mưa sẽ không bị hiểu nhầm là va chạm khi đối chiếu cuối kỳ.
+Về [đối chiếu khi trả xe](/thue-xe/nhan-tra-xe/), hãy nhớ chụp lại bộ ảnh tình trạng sau cơn mưa lớn đầu tiên của kỳ thuê nếu cơn đó để lại vết: nước bùn bắn, vệt cát trên che chắn. Đây không phải để đổ lỗi cho thời tiết, mà để ghi dấu mốc: các vết có sẵn từ mưa sẽ không bị hiểu nhầm là va chạm khi đối chiếu cuối kỳ.
 
 Với khách thuê theo tháng qua cả mùa mưa, các việc nhỏ này còn nhân giá trị lên: một dây xích được tra dầu đúng lúc và một ổ khóa được lau khô đều đặn sẽ ổn định suốt nhiều tuần, trong khi cùng hai việc bị bỏ qua có thể tạo ra hai lần phải liên hệ hỗ trợ giữa chừng trong tháng.
 

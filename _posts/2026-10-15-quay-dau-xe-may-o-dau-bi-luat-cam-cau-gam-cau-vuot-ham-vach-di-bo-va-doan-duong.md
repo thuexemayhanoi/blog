@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đi xe máy thuê ở Hà Nội, chỉ cần lỡ một lối rẽ là bạn bị cuốn lên cầu, chui xuống hầm hay đi hết một dãy phố một chiều. Lúc đó câu hỏi thực tế nhất là: đâu là nơi cấm quay đầu xe máy, và chỗ nào mới được vòng lại? Luật có hẳn một danh sách vị trí cấm, áp dụng cả khi không có biển. Bài này đi qua từng vị trí, cách nhận ra chúng trên phố Hà Nội và cách xử lý khi lỡ đi quá.
+Nơi cấm quay đầu xe máy gồm mười hai vị trí ở khoản 4 Điều 15 Luật 36/2024/QH15, tiêu biểu là trên cầu, đầu cầu, gầm cầu vượt, hầm đường bộ, phần đường dành cho người đi bộ qua đường và đường một chiều. Lệnh cấm áp dụng cả khi không có biển, trừ khi người điều khiển giao thông hoặc biển báo hiệu tạm thời chỉ dẫn khác.
+
+Đi xe máy thuê ở Hà Nội, chỉ cần lỡ một lối rẽ là bạn bị cuốn lên cầu, chui xuống hầm hay đi hết một dãy phố một chiều. Bài này đi qua từng vị trí, cách nhận ra chúng trên phố Hà Nội và cách xử lý khi lỡ đi quá.
 
 Đây là thông tin tham khảo, quy định có thể thay đổi. Bài không nêu mức phạt; hành vi vi phạm có thể bị xử phạt theo Nghị định 168/2024/NĐ-CP.
 
@@ -50,7 +52,7 @@ Phần khó là nhận ra mình đang ở loại vị trí nào khi xe còn đan
 
 Các cầu qua sông Hồng mà xe máy được đi như Long Biên, Chương Dương, Vĩnh Tuy, Nhật Tân đều thuộc mục "trên cầu". Lỡ lên cầu Chương Dương từ phía Nguyễn Văn Cừ mà định đi hướng khác, bạn vẫn phải đi hết cầu, xuống khỏi khu vực đầu cầu rồi mới tính chuyện vòng lại. Cách đọc vùng vạch sơn dày đặc ở đầu cầu có trong bài [vạch kênh hóa ở đầu cầu và nút giao](/an-toan-phap-ly/2026/10/16/vach-kenh-hoa-dong-xe-o-dau-cau-va-nut-giao-xe-may-co-duoc-chay-de-len-vung-gach/).
 
-Gầm cầu vượt là chỗ nhiều người tưởng được phép nhất, vì mặt đường bên dưới rộng. Luật thì ghi thẳng "gầm cầu vượt" trong danh sách. Ở dưới gầm các cầu vượt tại nút giao lớn như Ngã Tư Sở hay Mai Dịch, coi như không được quay, trừ khi có người điều khiển giao thông ra hiệu hoặc biển báo hiệu tạm thời chỉ dẫn.
+Gầm cầu vượt là chỗ nhiều người tưởng được phép nhất, vì mặt đường bên dưới rộng. Quay đầu ở gầm cầu vượt vẫn bị cấm: luật ghi thẳng "gầm cầu vượt" trong danh sách. Ở dưới gầm các cầu vượt tại nút giao lớn như Ngã Tư Sở hay Mai Dịch, coi như không được quay, trừ khi có người điều khiển giao thông ra hiệu hoặc biển báo hiệu tạm thời chỉ dẫn.
 
 ### Hầm đường bộ và ngầm
 

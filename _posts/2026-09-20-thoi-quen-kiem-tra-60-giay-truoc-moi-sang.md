@@ -15,7 +15,7 @@ campaign: hanoi-seo-480
 
 ## Vì sao 60 giây là đủ
 
-Sáu mươi giây không đủ để kiểm tra mọi thứ, nhưng đủ để kiểm tra đúng những thứ gây sự cố lớn nhất. Xe máy hỏng giữa đường theo thống kê cửa hàng sửa xe rơi vào vài nhóm chính: lốp non và thủng, phanh yếu, đèn còi không hoạt động khi trời tối, xăng cạn, và các bu lông lỏng sau thời gian xóc. Sáu nhóm này quan sát được bằng mắt và vài cử động tay trong một phút, không cần dụng cụ. Các vấn đề sâu hơn như nhớt, bugi, vòng bi, thuộc về bảo dưỡng định kỳ, không phải việc mỗi sáng. Vòng 60 giây vì vậy không thay bảo dưỡng, nó là lớp lọc bắt các vấn đề có thể thấy trước khi chúng bắn mình giữa trưa giờ làm.
+Sáu mươi giây không đủ để kiểm tra mọi thứ, nhưng đủ để kiểm tra đúng những thứ gây sự cố lớn nhất. Xe máy hỏng giữa đường theo thống kê cửa hàng sửa xe rơi vào vài nhóm chính: lốp non và thủng, phanh yếu, đèn còi không hoạt động khi trời tối, xăng cạn, và các bu lông lỏng sau thời gian xóc. Sáu nhóm này quan sát được bằng mắt và vài cử động tay trong một phút, không cần dụng cụ. Các vấn đề sâu hơn như nhớt, bugi, vòng bi, thuộc về [bảo dưỡng định kỳ](/xe-may/bao-duong-xe/), không phải việc mỗi sáng. Vòng 60 giây vì vậy không thay bảo dưỡng, nó là lớp lọc bắt các vấn đề có thể thấy trước khi chúng bắn mình giữa trưa giờ làm.
 
 Cách biến nó thành thói quen: chọn một trình tự cố định và luôn đi theo trình tự đó, vòng quanh xe theo một chiều, mắt và tay làm việc theo cùng thứ tự mỗi sáng. Não người học thói quen bằng lặp lại cùng chuỗi, sau hai tuần, tay tự chạm vào các điểm kiểm tra trước khi kịp nghĩ.
 
@@ -37,7 +37,7 @@ Mười giây cuối, xăng và đồ đạc: liếc kim xăng hoặc thanh pin 
 
 Thói quen kiểm tra dễ chết sau tuần đầu hứng khởi, vài cách giữ nó sống. Gắn nó vào một hành động đã có sẵn: vòng 60 giây bắt đầu ngay khi tay vừa hạ chân chống xe, trước khi cất đồ vào cốp, để nó thành một khối với trình tự lên xe vốn có. Không đòi hỏi hoàn hảo: hôm vội, làm gấp vòng ba mươi giây với lốp, phanh, đèn thôi vẫn hơn bỏ hẳn, thói quen sống sót nhờ được phép co giãn. Kiểm tra cùng con hoặc cùng người yêu nếu có người đi cùng buổi sáng, biến nó thành trò thi xem ai phát hiện ra vấn đề trước, trẻ nhỏ đặc biệt thích trò này và trở thành người nhắc bố mẹ nghiêm túc nhất.
 
-Với người thuê xe, vòng 60 giây có thêm một ý nghĩa: đây là lúc chụp nhanh hai ba tấm ảnh hiện trạng xe mỗi sáng đầu kỳ thuê, vừa là kiểm tra vừa là ghi nhận đối chiếu, và nó biến mọi thắc mắc về vết trầy lúc trả xe thành việc xem lại ảnh thay vì tranh luận.
+Với người thuê xe, vòng 60 giây có thêm một ý nghĩa: đây là lúc chụp nhanh hai ba tấm ảnh hiện trạng xe mỗi sáng đầu kỳ thuê, vừa là kiểm tra vừa là ghi nhận đối chiếu, và nó biến mọi thắc mắc về [vết trầy lúc trả xe](/thue-xe/nhan-tra-xe/) thành việc xem lại ảnh thay vì tranh luận.
 
 ## Khi vòng 60 giây bắt được vấn đề
 
@@ -45,7 +45,7 @@ Chín mươi phần trăm các phát hiện của vòng sáng là vấn đề nh
 
 ## Những câu hỏi thường gặp về vòng kiểm tra
 
-Người mới tập thói quen này hay hỏi vài câu. Kiểm tra buổi sáng hay buổi tối trước: sáng là chuẩn, vì các phát hiện quyết định ngay việc hôm nay đi xe này hay không, nhưng người về khuya và sáng vội có thể dời vòng kiểm tra sang tối hôm trước, đổi lại chấp nhận rủi ro nhỏ là chó mèo hoặc ai đó chạm vào xe qua đêm. Mưa thì sao: vòng 60 giây không phụ trợ thời tiết, nhưng hôm mưa đáng thêm mười giây lau kính gương và thử độ bám của phanh ngay trong mấy mét đầu, vì mặt phanh ẩm qua đêm ăn yếu hơn. Xe mới mua, xe mới thuê có cần không: càng mới càng cần, vì mình chưa có cảm giác quen của xe để so sánh, và các phát hiện sớm nhất về một chiếc xe lạ đều đến từ những vòng kiểm đầu tiên. Kiểm tra thay được bảo dưỡng định kỳ không: không, hai lớp việc khác nhau, vòng 60 giây bắt các dấu hiệu, bảo dưỡng định kỳ xử lý các bộ phận tới hạn, xe đi nhiều thì cả hai đều phải có, bỏ lớp nào cũng để lại lỗ hổng mà sớm muộn gì đường cũng nhắc.
+Người mới tập thói quen này hay hỏi vài câu. Kiểm tra buổi sáng hay buổi tối trước: sáng là chuẩn, vì các phát hiện quyết định ngay việc hôm nay đi xe này hay không, nhưng người về khuya và sáng vội có thể dời vòng kiểm tra sang tối hôm trước, đổi lại chấp nhận rủi ro nhỏ là chó mèo hoặc ai đó chạm vào xe qua đêm. Mưa thì sao: vòng 60 giây không phụ trợ thời tiết, nhưng hôm mưa đáng thêm mười giây lau kính gương và thử độ bám của phanh ngay trong mấy mét đầu, vì mặt phanh ẩm qua đêm ăn yếu hơn. Xe mới mua, xe mới thuê có cần không: càng mới càng cần, vì mình chưa có [cảm giác quen của xe để so sánh](/xe-may/2026/10/15/ngay-dau-nhan-xe-nghe-tieng-may-cam-nhan-tay-phanh-va-tay-ga-roi-ghi-vai-dong-la/), và các phát hiện sớm nhất về một chiếc xe lạ đều đến từ những vòng kiểm đầu tiên. Kiểm tra thay được bảo dưỡng định kỳ không: không, hai lớp việc khác nhau, vòng 60 giây bắt các dấu hiệu, bảo dưỡng định kỳ xử lý các bộ phận tới hạn, xe đi nhiều thì cả hai đều phải có, bỏ lớp nào cũng để lại lỗ hổng mà sớm muộn gì đường cũng nhắc.
 
 ## Vòng 60 giây cho xe máy điện
 

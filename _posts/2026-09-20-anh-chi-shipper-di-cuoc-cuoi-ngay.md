@@ -17,7 +17,7 @@ Sự thật cần thừa nhận trước: mệt tích lũy là yếu tố nguy h
 
 ## Đọc cơ thể mình trong ca cuối
 
-Các dấu hiệu mệt nguy hiểm cần nhận biết: mắt khô và chớp nhiều, tư thế ngồi ngả về sau khiến vai phải kéo tay lái, và hiện tượng quãng đường trôi qua mà không nhớ rõ các nút giao đã qua. Đây là các dấu hiệu cơ thể báo tài nguyên phản xạ cạn, và người chạy cước lâu năm coi chúng như đèn báo xăng: còn chạy được, nhưng phải đổi cách chạy. Hạ tốc một mức, tăng khoảng cách với xe trước, và từ chối các đơn yêu cầu vượt qua quãng quá xa.
+[Các dấu hiệu mệt nguy hiểm](/ky-nang/2026/10/04/met-va-buon-ngu-khi-chay-xe-chieu-muon-xu-ly-dung-cach/) cần nhận biết: mắt khô và chớp nhiều, tư thế ngồi ngả về sau khiến vai phải kéo tay lái, và hiện tượng quãng đường trôi qua mà không nhớ rõ các nút giao đã qua. Đây là các dấu hiệu cơ thể báo tài nguyên phản xạ cạn, và người chạy cước lâu năm coi chúng như đèn báo xăng: còn chạy được, nhưng phải đổi cách chạy. Hạ tốc một mức, tăng khoảng cách với xe trước, và từ chối các đơn yêu cầu vượt qua quãng quá xa.
 
 Một kỹ thuật nhỏ của người chạy nhiều ca dài: chia ca cuối thành các đợt bốn mươi lăm phút, giữa các đợt dừng năm phút nơi có ánh sáng và nước uống. Dừng ngắn đều đặn giữ sự tỉnh táo tốt hơn một bữa ăn no giữa ca, và tiền cước mất vì dừng ít hơn giá trị của một cú ngã tránh được.
 
@@ -27,13 +27,13 @@ Một kỹ thuật nhỏ của người chạy nhiều ca dài: chia ca cuối t
 
 Đơn đồ ăn giờ cao điểm có đặc thù riêng: hàng nóng phải nhanh, hàng dễ đổ phải êm, và khách đói thì không vui khi trễ. Mâu thuẫn nhanh và êm giải quyết bằng tuyến chứ không bằng tay ga: chọn đường dài hơn nhưng ít đèn đỏ và ít ổ gà nhiều khi về tổng thời gian nhanh hơn đường ngắn xóc, và hàng đến nơi còn nguyên hình dạng. Người chạy cước giỏi cuối ngày là người nhìn đơn và hình dung được tuyến trước khi bấm nhận.
 
-Xếp hàng đồ ăn có nghệ thuật riêng: các hộp nước súp đặt đứng trong túi chịu nhiệt kèm chặn, các túi bánh ngói giòn đặt trên cùng, và tuyệt đối không chất hàng lên nắp các hộp canh. Cốp xe shipper giờ tối nhiều khi như một bàn cờ, và mỗi đơn vào đúng ô của nó thì mười km đường xóc không làm đảo trật tự.
+[Xếp hàng đồ ăn](/xe-may/2026/10/15/chay-giao-do-an-buoi-toi-bang-honda-vision-thue-thang-hoi-tiem-truoc-xep-tui-giu/) có nghệ thuật riêng: các hộp nước súp đặt đứng trong túi chịu nhiệt kèm chặn, các túi bánh ngói giòn đặt trên cùng, và tuyệt đối không chất hàng lên nắp các hộp canh. Cốp xe shipper giờ tối nhiều khi như một bàn cờ, và mỗi đơn vào đúng ô của nó thì mười km đường xóc không làm đảo trật tự.
 
 Giao hàng tối tại các khu nhà tập thể là bài toán riêng: thang máy chờ lâu, thang bộ tối, và khách gọi lúc đang họp. Người chạy quen dặn khách trước bằng tin nhắn đang tới dưới sảnh, và thỏa thuận điểm giao ở tầng trệt khi khung giờ cao điểm, hai tin nhắn trước đó tiết kiệm cho cả hai bên.
 
 ## Đèn và tầm nhìn khi trời tối hẳn
 
-Khung giờ cuối ngày trải qua quá trình chuyển từ chạng vạng sang tối, và đây là lúc nguy hiểm về tầm nhìn cao điểm: nắng chiều thấp làm chói mọi mặt kính, rồi mười lăm phút sau trời tối phải bật đèn mà mắt chưa quen. Người chạy cước chuẩn bị cho cả hai trạng thái: kính mũ che nắng cho khung chạng vạng, và kiểm tra đèn pha trước khi ca bắt đầu. Đèn của xe chạy cước hao nhanh hơn xe thường vì tổng số giờ chạy lớn, và kiểm tra đèn nên là nghi thức đầu ca.
+Khung giờ cuối ngày trải qua quá trình [chuyển từ chạng vạng sang tối](/kinh%20nghi%E1%BB%87m/2026/09/19/gio-chang-vang-tam-nhin-kho-khi-di-xe-may/), và đây là lúc nguy hiểm về tầm nhìn cao điểm: nắng chiều thấp làm chói mọi mặt kính, rồi mười lăm phút sau trời tối phải bật đèn mà mắt chưa quen. Người chạy cước chuẩn bị cho cả hai trạng thái: kính mũ che nắng cho khung chạng vạng, và kiểm tra đèn pha trước khi ca bắt đầu. Đèn của xe chạy cước hao nhanh hơn xe thường vì tổng số giờ chạy lớn, và kiểm tra đèn nên là nghi thức đầu ca.
 
 Tối hẳn, người chạy hàng cần phát hiện được sớm và được thấy sớm: áo phản quang, các miếng dán phản chiếu trên cốp hàng, và đèn hậu sáng. Rất nhiều va chạm với xe cước xảy ra vì xe tải không thấy xe máy chở hàng khuya ở góc chết. Phần phản quang trên bản thân và hàng hóa rẻ hơn bất kỳ ca chạy nào, và hiệu quả ngay lần đầu đi đoạn đường không đèn đường.
 

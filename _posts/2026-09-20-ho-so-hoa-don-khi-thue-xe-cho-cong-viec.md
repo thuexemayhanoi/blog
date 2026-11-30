@@ -24,7 +24,7 @@ Mỗi cửa hàng có cách hỗ trợ giấy tờ khác nhau, nên đừng mặ
 Một hồ sơ chi tiêu rõ ràng thường gồm các dòng: ngày nhận xe, ngày trả xe, loại xe, giá
  thuê theo thỏa thuận, tiền đặt cọc, các khoản phát sinh nếu có như phụ trễ trả xe, và các thay đổi giữa kỳ như đổi xe hay gia hạn. Với mỗi dòng, giấy tờ tương ứng là biên nhận, tin nhắn xác nhận giá, hoặc xác nhận đặt cọc. Ngay ngày nhận xe, bạn nên có sẵn tin nhắn hoặc giấy ghi rõ loại xe, kỳ thuê và giá đã thống nhất.
 
-Đặt cọc là khoản cần lưu ý riêng: ghi rõ số tiền, ngày giao, ngày nhận lại và tình trạng hoàn trả. Việc ghi chép này không phải vì thiếu tin tưởng, mà vì số tiền đặt cọc không nhỏ, và một dòng ghi rõ giúp cả hai bên nhẹ đầu khi tất toán cuối kỳ. Nếu có trừ lại phần nào do sự cố, yêu cầu ghi rõ lý do vào bản tất toán.
+Đặt cọc là khoản cần lưu ý riêng: ghi rõ số tiền, ngày giao, ngày nhận lại và tình trạng hoàn trả. Việc ghi chép này không phải vì thiếu tin tưởng, mà vì [số tiền đặt cọc](/thue-xe/dat-coc/) không nhỏ, và một dòng ghi rõ giúp cả hai bên nhẹ đầu khi tất toán cuối kỳ. Nếu có trừ lại phần nào do sự cố, yêu cầu ghi rõ lý do vào bản tất toán.
 
 ## Thói quen ghi chép hằng ngày phục vụ báo cáo
 
@@ -34,7 +34,7 @@ Với các đơn vị yêu cầu nhật ký sử dụng xe, nhờ cửa hàng x�
 
 ## Giữ gìn giấy tờ trong điều kiện đi lại bằng xe máy
 
-Đi lại nhiều bằng xe máy nghĩa là giấy tờ gặp đủ loại rủi ro: mưa, đổ cà phê, bỏ quên trong cốp xe. Chuyên mục bảo vệ giấy tờ khỏi mưa khi đi xe máy đã bàn kỹ về túi niêm và cách xếp cốp; với giấy tờ phục vụ công việc, hãy áp dụng nghiêm hơn một mức: mỗi giấy tờ quan trọng chụp lưu một bản trên điện thoại ngay khi nhận, để bản vật lý chỉ là bản trình bày còn bản số luôn có sẵn.
+Đi lại nhiều bằng xe máy nghĩa là giấy tờ gặp đủ loại rủi ro: mưa, đổ cà phê, bỏ quên trong cốp xe. Chuyên mục [bảo vệ giấy tờ khỏi mưa](/kinh%20nghi%E1%BB%87m/2026/09/19/bao-ve-giay-to-khoi-mua-khi-di-xe-may/) khi đi xe máy đã bàn kỹ về túi niêm và cách xếp cốp; với giấy tờ phục vụ công việc, hãy áp dụng nghiêm hơn một mức: mỗi giấy tờ quan trọng chụp lưu một bản trên điện thoại ngay khi nhận, để bản vật lý chỉ là bản trình bày còn bản số luôn có sẵn.
 
 Không đựng giấy tờ công việc lẫn vé gửi xe, vé xăng trong cùng một túi rộng: các mẩu giấy nhỏ sẽ trộn lẫn và mất phần nhiều. Một phong bì hoặc túi nhỏ ri
 êng cho kỳ thuê, dán nhãn theo tháng, là cách phân loại rẻ nhất và hiệu quả nhất mà dân văn phòng đi nhiều đều dùng.

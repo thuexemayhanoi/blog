@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách thuê xe dài ngày ở tiệm tôi hay hỏi: biển cấm có hiệu lực đến đâu, đi qua một cái ngõ đã hết chưa, hay phải chạy tới ngã tư, hay phải gặp biển hết cấm. Đỗ nhầm hay chạy quá tốc độ trên đoạn phố tưởng đã hết cấm đều là lỗi thật, và quy chuẩn hiện hành trả lời khá rõ.
+Biển cấm có hiệu lực đến đâu? Theo Điều 26 QCVN 41:2024/BGTVT, lệnh cấm bắt đầu từ vị trí đặt biển, hoặc từ điểm ghi trên biển phụ S.502 nếu có. Các biển cấm vượt, hạn chế tốc độ tối đa, cấm dừng xe và đỗ xe, cấm đỗ xe hết hiệu lực ở nút giao tiếp theo hoặc ở biển hết cấm tương ứng; đi qua ngõ nhỏ thì lệnh cấm vẫn còn.
+
+Khách thuê xe dài ngày ở tiệm tôi hay hỏi đúng chuyện này: đi qua một cái ngõ đã hết cấm chưa, hay phải chạy tới ngã tư, hay phải gặp biển hết cấm. Đỗ nhầm hay chạy quá tốc độ trên đoạn phố tưởng đã hết cấm đều là lỗi thật, và quy chuẩn hiện hành trả lời khá rõ.
 
 ## Biển cấm có hiệu lực đến đâu: nguyên tắc của Điều 26
 

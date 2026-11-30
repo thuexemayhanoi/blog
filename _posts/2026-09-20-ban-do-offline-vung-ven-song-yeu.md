@@ -35,7 +35,7 @@ Sóng yếu không giết hẳn định vị: điện thoại có nhận tín hi
 
 Kỹ năng chính bị bỏ quên là đọc hướng bắc. Bản đồ số có la bàn tích hợp; xoay điện thoại theo hướng đang đứng, mũi la bàn chỉ hướng, và so với hướng tuyến cần đi trên bản đồ. Người tập thói quen này vài lần trong phố sẽ dùng được trơn tru giữa đồng, và nó là kỹ năng sống còn của mọi tình huống bản đồ không chỉ dẫn.
 
-Kỹ năng thứ hai là dùng địa mạo lớn: sông ở phía nào, dãy núi ở hướng nào, đường điện cao thế chạy theo trục nào. Vùng ven Hà Nội có hai địa mạo vàng là sông Hồng với hệ đê, và các trục đường lớn chạy theo hướng kim chỉ nam rõ ràng. Bám một địa mạo lớn và giữ nó về một phía xác định, bạn không thể lạc xa trục chính, kể cả khi mọi con đường nhỏ đều giống nhau.
+Kỹ năng thứ hai là dùng địa mạo lớn: sông ở phía nào, dãy núi ở hướng nào, đường điện cao thế chạy theo trục nào. Vùng ven Hà Nội có hai địa mạo vàng là [sông Hồng với hệ đê](/du-lich/2026/09/28/duong-de-song-hong-chay-xe-ngoai-thanh/), và các trục đường lớn chạy theo hướng kim chỉ nam rõ ràng. Bám một địa mạo lớn và giữ nó về một phía xác định, bạn không thể lạc xa trục chính, kể cả khi mọi con đường nhỏ đều giống nhau.
 
 Kỹ năng thứ ba là hỏi. Dân vùng ven định hướng bằng quen thuộc của họ: cây đa, đình, bến đò, km đường; nghe những chỉ dẫn kiểu đó và xin tên của các mốc tiếp theo trước khi rời khỏi người được hỏi. Một câu hỏi đặt đúng ở ngã ba: bên này có cây xăng hay chợ gì không, đáng giá hơn mười phút chạy thử theo cảm tính.
 
@@ -49,13 +49,13 @@ Trời tối cộng sóng yếu là tình huống đáng chấm dứt việc mò
 
 ## Pin và các dự phòng nhỏ
 
-Bản đồ offline ăn pin ít hơn bản đồ trực tuyến, nhưng màn hình bật liên tục vẫn là kẻ thù số một của pin giữa đồng. Thói quen tốt: tra bản đồ theo đợt trước mỗi đoạn dài, tắt màn hình khi chạy, và giảm độ sáng màn hình vào ban ngày; ban đêm, độ sáng thấp giúp giữ thị lực đêm. Một sạc dự phòng đầy là món đồ không bao giờ thừa ở vùng sóng yếu, vì điện thoại ở chế độ tìm sóng liên tục còn tốn pin hơn khi có sóng ổn định.
+Bản đồ offline ăn pin ít hơn bản đồ trực tuyến, nhưng màn hình bật liên tục vẫn là kẻ thù số một của pin giữa đồng. Thói quen tốt: tra bản đồ theo đợt trước mỗi đoạn dài, tắt màn hình khi chạy, và giảm độ sáng màn hình vào ban ngày; ban đêm, [độ sáng thấp giúp giữ thị lực đêm](/ky-nang/2026/10/15/man-hinh-dien-thoai-dan-duong-choi-mat-khi-chay-xe-dem-chinh-do-sang-va-che-do-t/). Một sạc dự phòng đầy là món đồ không bao giờ thừa ở vùng sóng yếu, vì điện thoại ở chế độ tìm sóng liên tục còn tốn pin hơn khi có sóng ổn định.
 
 Chế độ máy bay là bạn của chuyến đi vùng ven: tắt sóng di động, giữ định vị vệ tinh và bản đồ offline, điện thoại dùng được cả ngày với một lần sạc. Nhiều người không biết chế độ này vẫn cho phép định vị hoạt động, và đó là cấu hình vàng của mọi chuyến đi vùng sóng yếu.
 
 ## Những sai lầm thường gặp với bản đồ số ở vùng ven
 
-Sai lầm thứ nhất: tin tuyến màu xám. Nhiều con đường nhỏ vùng ven xuất hiện trên bản đồ số nhưng thực tế là lối đi bê tông hẹp chưa hoàn thiện, đường công trường, hoặc lối mòn nông nghiệp. Ở vùng ven, quy tắc đọc bản đồ nên là: đường càng nhỏ càng cần hoài nghi, và các trục lớn màu đậm là thứ đáng tin. Khi chọn tuyến, ưu tiên các đường có tên và có lịch sử đi lại, thay vì cắt ngang qua các vệt mảnh nhìn ngắn hơn.
+Sai lầm thứ nhất: tin tuyến màu xám. Nhiều con đường nhỏ vùng ven xuất hiện trên bản đồ số nhưng thực tế là lối đi bê tông hẹp chưa hoàn thiện, đường công trường, hoặc lối mòn nông nghiệp. Ở vùng ven, quy tắc đọc bản đồ nên là: [đường càng nhỏ càng cần hoài nghi](/du-lich/2026/10/13/ban-do-chi-duong-tat-qua-duong-lang-khi-nao-nen-tin-khi-nao-quay-ra-duong-lon/), và các trục lớn màu đậm là thứ đáng tin. Khi chọn tuyến, ưu tiên các đường có tên và có lịch sử đi lại, thay vì cắt ngang qua các vệt mảnh nhìn ngắn hơn.
 
 Sai lầm thứ hai: chỉ dẫn của ứng dụng lên tiếng khi hết sóng. Chế độ dẫn đường nói tiếng đòi dữ liệu trực tuyến ở nhiều ứng dụng, và ở vùng sóng yếu, giọng chỉ dẫn im bặt giữa chừng trong khi bản đồ vẫn chạy. Ai quen dựa vào giọng nói nên tập thói quen nhìn chớp màn hình theo đợt, để việc dẫn đường không phụ thuộc vào một lớp dịch vụ duy nhất.
 

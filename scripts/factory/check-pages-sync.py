@@ -10,7 +10,7 @@ Cách làm (không ghi gì, không gọi dịch vụ ngoài GitHub, không tốn
      GET /repos/{repo}/deployments?environment=github-pages&per_page=1 (trường `sha`).
   2. commit đầu `main`: GET /repos/{repo}/commits/main (`sha`, `commit.committer.date`).
   3. Phán quyết (hàm `decide`, thuần, có test):
-       SYNC     production = đầu main.
+       SYNC     lượt build/deploy mới nhất THÀNH CÔNG và đúng đầu main (build lỗi trên đầu main không tính là SYNC).
        PENDING  khác commit nhưng còn trong thời gian ân hạn (đầu main mới hơn GRACE phút) hoặc Pages đang build.
        STALE    khác commit và đầu main đã cũ hơn GRACE phút: production tụt sau main -> thoát 1 (run đỏ = cảnh báo).
        UNKNOWN  không đọc được API -> thoát 0 kèm ::warning (không báo động giả khi API lỗi tạm thời).
@@ -29,6 +29,7 @@ import urllib.request
 
 GRACE_MINUTES = 60
 BUILDING = ('building', 'queued', 'in_progress', 'pending')
+FAILED = ('errored', 'error', 'failure', 'failed', 'inactive')   # build/deployment không thành công: commit đó KHÔNG đang chạy
 
 
 def parse_time(s):
@@ -41,15 +42,20 @@ def decide(deployed_sha, build_status, main_sha, main_date, now, grace_minutes=G
     """Trả về (verdict, message). Thuần: không mạng, không đồng hồ hệ thống."""
     if not deployed_sha or not main_sha:
         return 'UNKNOWN', 'không đọc được commit đã deploy hoặc đầu main'
-    if deployed_sha == main_sha:
+    status = (build_status or '').lower()
+    if status in BUILDING:
+        return 'PENDING', 'Pages đang build (%s); lượt build nhắm %s, main %s' % (build_status, deployed_sha[:8], main_sha[:8])
+    failed = status in FAILED
+    if deployed_sha == main_sha and not failed:
         return 'SYNC', 'production chạy đúng đầu main %s' % main_sha[:8]
-    if (build_status or '').lower() in BUILDING:
-        return 'PENDING', 'Pages đang build (%s); production %s, main %s' % (build_status, deployed_sha[:8], main_sha[:8])
     if main_date is None:
         return 'UNKNOWN', 'không đọc được thời điểm commit đầu main'
     age = (now - main_date).total_seconds() / 60.0
     if age < grace_minutes:
         return 'PENDING', 'main %s mới %.0f phút (< %d); production còn ở %s' % (main_sha[:8], age, grace_minutes, deployed_sha[:8])
+    if failed:
+        return 'STALE', ('lượt build Pages mới nhất (%s) THẤT BẠI (%s); đầu main %s đã %.0f phút (> %d) mà chưa được deploy'
+                         % (deployed_sha[:8], build_status, main_sha[:8], age, grace_minutes))
     return 'STALE', ('production tụt sau main: đang chạy %s, đầu main %s đã %.0f phút (> %d) mà chưa được deploy'
                      % (deployed_sha[:8], main_sha[:8], age, grace_minutes))
 
@@ -73,7 +79,10 @@ def fetch_live(repo, token, base):
         try:
             d = api('/repos/%s/deployments?environment=github-pages&per_page=1' % repo, token, base)
             if d:
-                out.update(deployed_sha=d[0].get('sha'), source='deployments(github-pages)')
+                st = api('/repos/%s/deployments/%s/statuses?per_page=1' % (repo, d[0].get('id')), token, base)
+                state = (st[0].get('state') if st else None) or 'pending'
+                out.update(deployed_sha=d[0].get('sha'), build_status='built' if state == 'success' else state,
+                           source='deployments(github-pages)')
         except (urllib.error.URLError, ValueError, OSError) as e:
             out['errors'].append('deployments: %s' % e)
     try:

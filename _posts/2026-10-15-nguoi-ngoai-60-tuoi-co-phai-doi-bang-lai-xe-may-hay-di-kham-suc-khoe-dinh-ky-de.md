@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bố mẹ vừa qua tuổi 60, vẫn chạy xe máy đi chợ, đi lễ chùa, và cả nhà bắt đầu băn khoăn: người cao tuổi đổi bằng lái có bắt buộc không, có phải đi khám sức khỏe định kỳ mới được lái tiếp không. Bài này đọc đúng điều luật hiện hành, tách phần luật bắt buộc với phần gia đình nên tự trao đổi, để không ai phải lo vì tin đồn.
+Người cao tuổi đổi bằng lái xe máy không phải việc bắt buộc, vì luật không gắn việc đổi bằng với tuổi tác. Theo Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, bằng A1, A, B1 không thời hạn, người lái xe máy không bị giới hạn tuổi tối đa, còn khám sức khỏe định kỳ chỉ được luật nhắc với người hành nghề lái xe ô tô.
+
+Bố mẹ vừa qua tuổi 60, vẫn chạy xe máy đi chợ, đi lễ chùa, và cả nhà bắt đầu băn khoăn: có phải đi đổi bằng, có phải đi khám sức khỏe định kỳ mới được lái tiếp không. Bài này đọc đúng điều luật hiện hành, tách phần luật bắt buộc với phần gia đình nên tự trao đổi, để không ai phải lo vì tin đồn.
 
 ## Người cao tuổi đổi bằng lái: luật có bắt buộc không
 
@@ -27,7 +29,7 @@ Khoản 2 Điều 62 liệt kê các trường hợp được đổi, cấp lạ
 
 ## Bằng A1 có thời hạn không, 60 tuổi có được lái xe máy
 
-Điểm b khoản 1 Điều 59 cho người đủ 18 tuổi trở lên được cấp hạng A1, A, B1. Tuổi tối đa trong luật chỉ xuất hiện ở điểm e cùng khoản, dành cho người lái xe ô tô chở người trên 29 chỗ và xe giường nằm: đủ 57 tuổi với nam, đủ 55 tuổi với nữ.
+Bằng A1 không có thời hạn, theo điểm a khoản 5 Điều 57 đã dẫn ở trên. Về tuổi, điểm b khoản 1 Điều 59 cho người đủ 18 tuổi trở lên được cấp hạng A1, A, B1. Tuổi tối đa trong luật chỉ xuất hiện ở điểm e cùng khoản, dành cho người lái xe ô tô chở người trên 29 chỗ và xe giường nằm: đủ 57 tuổi với nam, đủ 55 tuổi với nữ.
 
 Vậy với xe máy, luật không đặt tuổi tối đa. Người 60, 70 tuổi vẫn được lái nếu giữ bằng phù hợp, còn điểm, còn hiệu lực và đủ sức khỏe theo khoản 1 Điều 56.
 

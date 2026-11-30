@@ -27,13 +27,13 @@ Nếu có nguy cơ trễ do lịch trình, báo sớm bằng tin nhắn: một t
 
 ## Buổi kiểm xe cùng nhau
 
-Trình tự chuẩn của buổi kiểm xe: hai bên cùng xem xe, từ tổng thể đến chi tiết. Đưa xe ra nơi sáng, đủ ánh sáng để vết xước hiện rõ. Soát lại cùng lúc các điểm đã chụp ảnh khi nhận xe: vết cũ có còn nguyên trạng, có thêm vết mới không. Với xe máy, các điểm hay bị xước trong kỳ thuê gồm hai bên hông, đầu chắn bùn, gương và yên. Nếu bạn đã chụp ảnh khi nhận xe, đây là lúc hai bộ ảnh đối chiếu nhau nhanh nhất.
+Trình tự chuẩn của buổi kiểm xe: hai bên cùng xem xe, từ tổng thể đến chi tiết. Đưa xe ra nơi sáng, đủ ánh sáng để vết xước hiện rõ. Soát lại cùng lúc các điểm đã chụp ảnh khi nhận xe: vết cũ có còn nguyên trạng, có thêm vết mới không. Với xe máy, các điểm hay bị xước trong kỳ thuê gồm hai bên hông, đầu chắn bùn, gương và yên. Nếu bạn [đã chụp ảnh khi nhận xe](/thue-xe/2026/10/14/nhan-xe-thue-theo-ngay-kiem-tra-phanh-den-lop-xang-va-chup-anh-tinh-trang-xe-tro/), đây là lúc hai bộ ảnh đối chiếu nhau nhanh nhất.
 
 Nếu có vết mới, mô tả thẳng thắn tình huống: đi đường nào, va vào cái gì. Phần lớn các vết nhỏ xử lý nhanh và các mức trách nhiệm cụ thể tùy tình huống, nên cách tốt nhất là trình bày trung thực và cùng cửa hàng đánh giá. Che giấu vết xước rồi để cửa hàng phát hiện sau là cách biến một vấn đề nhỏ thành vấn đề lớn về niềm tin.
 
 ## Tất toán các khoản
 
-Buổi tất toán thường gồm các dòng: tiền thuê theo kỳ đã thống nhất, phần đặt cọc hoàn trả, các khoản phát sinh nếu có như phụ trễ, hư hỏng đã thống nhất cách xử lý. Yêu cầu ghi rõ các khoản vào một bản ghi hoặc tin nhắn xác nhận cuối cùng, có ngày tháng. Với phần cọc nhận lại, đếm và kiểm lại tại chỗ trước khi rời cửa hàng, cũng như kiểm tra các giấy tờ cá nhân của mình đã nhận đủ.
+Buổi tất toán thường gồm các dòng: tiền thuê theo kỳ đã thống nhất, [phần đặt cọc hoàn trả](/thue-xe/dat-coc/), các khoản phát sinh nếu có như phụ trễ, hư hỏng đã thống nhất cách xử lý. Yêu cầu ghi rõ các khoản vào một bản ghi hoặc tin nhắn xác nhận cuối cùng, có ngày tháng. Với phần cọc nhận lại, đếm và kiểm lại tại chỗ trước khi rời cửa hàng, cũng như kiểm tra các giấy tờ cá nhân của mình đã nhận đủ.
 
 Nếu trong kỳ thuê có thay đổi gì so với thỏa thuận ban đầu, như đổi xe giữa kỳ, gia hạn, hoặc điều chỉnh giá theo thời gian thuê dài hơn, bản tất toán là nơi tổng hợp lại toàn bộ để hai bên cùng xác nhận một lần. Một bản tất toán rõ ràng là điểm kết đẹp của kỳ thuê và là tài liệu cho lần thuê sau.
 

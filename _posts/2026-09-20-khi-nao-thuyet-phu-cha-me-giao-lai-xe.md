@@ -29,7 +29,7 @@ Nguyên tắc thứ hai: không nói một mình. Nếu có nhiều anh chị em
 
 ## Chuẩn bị phương án trước khi nói
 
-Nói cha mẹ bớt lái xe mà không có phương án đi lại là nói một câu bỏ lửng, và gần như chắc chắn thất bại. Trước cuộc nói chuyện, con cái cần tự trả lời được các câu hỏi thiết thực: chợ sáng thì đi bằng gì, buổi họp lớp thì ai chở, những buổi khám bệnh định kỳ thì sắp xếp ra sao. Các phương án thật: anh chị em luân phiên chở theo lịch cụ thể, xe ôm công nghệ gọi giúp từ điện thoại của cha mẹ với tài khoản do con nạp sẵn, đi bộ đoạn ngắn nếu sức khỏe cho phép kèm theo quan điểm của bác sĩ về vận động, và với các chặng xa, taxi đặt trước.
+Nói cha mẹ bớt lái xe mà không có phương án đi lại là nói một câu bỏ lửng, và gần như chắc chắn thất bại. Trước cuộc nói chuyện, con cái cần tự trả lời được các câu hỏi thiết thực: chợ sáng thì đi bằng gì, buổi họp lớp thì ai chở, [những buổi khám bệnh định kỳ](/chia%20s%E1%BA%BB/2026/09/19/cho-nguoi-lon-tuoi-di-kham-benh-dinh-ky/) thì sắp xếp ra sao. Các phương án thật: anh chị em luân phiên chở theo lịch cụ thể, xe ôm công nghệ gọi giúp từ điện thoại của cha mẹ với tài khoản do con nạp sẵn, đi bộ đoạn ngắn nếu sức khỏe cho phép kèm theo quan điểm của bác sĩ về vận động, và với các chặng xa, taxi đặt trước.
 
 Chuẩn bị cả công nghệ nhỏ: cài sẵn ứng dụng gọi xe trên điện thoại cha mẹ với giao diện đơn giản, hoặc dạy cha mẹ cách gọi một số lưu sẵn, nhiều cha mẹ háo hức học cách gọi xe hơn là con cái tưởng, vì đó là dạng tự do mới. Có gia đình còn thống nhất mức chi phí đi lại hàng tháng do con cái đóng góp, biến sự phụ thuộc thành một khoản chu cấp trọn gói mà cha mẹ không phải ngại từng lần.
 

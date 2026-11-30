@@ -31,7 +31,7 @@ Một nguyên tắc của đường làng: khi đường đê hoặc ngõ chật
 
 ## Kỹ thuật điều khiển trên nền nhầy
 
-Khác với đường đá dăm nơi bánh xe rung và giật, đường rêu êm và lặng, và đó chính là bẫy: mọi thứ diễn ra im lặng cho tới khoảnh khắc trượt. Trên rêu, tốc độ giảm xuống mức đi trong hẻm, tay lái giữ thẳng tuyệt đối khi có thể, và mọi cú đánh lái đều thực hiện bằng cách nghiêng người chậm, không xoay tay lái.
+Khác với [đường đá dăm](/ky-nang/2026-09-29/duong-da-dam-va-duong-vung-nui/) nơi bánh xe rung và giật, đường rêu êm và lặng, và đó chính là bẫy: mọi thứ diễn ra im lặng cho tới khoảnh khắc trượt. Trên rêu, tốc độ giảm xuống mức đi trong hẻm, tay lái giữ thẳng tuyệt đối khi có thể, và mọi cú đánh lái đều thực hiện bằng cách nghiêng người chậm, không xoay tay lái.
 
 Phanh trên rêu tuân theo quy tắc của mọi mặt trơn: phanh sau dần, phanh trước không dùng. Nhưng có một khác biệt quan trọng: trên rêu, ngay cả phanh sau cũng dễ làm bánh sau trượt dài nếu đường đang dốc nhẹ. Trong những đoạn dốc rêu, cách dân làng đi là thả trôi với chân chạm đất sẵn, hai bàn chân làm phanh phụ, chạm nhẹ từng nhịp. Trông không thanh lịch, nhưng đó là kỹ thuật đúng cho mặt đường này.
 
@@ -43,11 +43,11 @@ Với các cú lên dốc bê tông rêu: lấy đà từ trước, giữ đều
 
 Ngõ làng rêu phủ hẹp chỉ vừa một xe: gặp xe ngược chiều, đừng ghé vào mép tường nơi rêu dày; cách xử lý là dừng hẳn tại đoạn sạch nhất gần mình, đặt một chân xuống, và nhường toàn bộ mặt đường bám cho người kia. Ai đến đoạn sạch trước thì nhường, đó là phép lịch sự và cũng là phép an toàn của đường làng.
 
-Đường đê sau mưa có thêm một lớp bùn phù sa phủ rêu, hỗn hợp trơn bậc nhất của vùng ven. Nếu không có việc gấp, đợi nắng nửa ngày; bùn phù sa khô nhanh và bám trở lại rất nhanh. Nếu buộc phải đi, giữ tốc độ xe đạp, hai chân sẵn sàng, và tuyệt đối không phanh trên dốc dài đê.
+[Đường đê sau mưa](/du%20l%E1%BB%8Bch/2026/09/19/ky-nang-di-xe-tren-duong-de-va-duong-ven-song/) có thêm một lớp bùn phù sa phủ rêu, hỗn hợp trơn bậc nhất của vùng ven. Nếu không có việc gấp, đợi nắng nửa ngày; bùn phù sa khô nhanh và bám trở lại rất nhanh. Nếu buộc phải đi, giữ tốc độ xe đạp, hai chân sẵn sàng, và tuyệt đối không phanh trên dốc dài đê.
 
 Chân cầu nhỏ qua mương, cầu bê tông hẹp một xe, thường là tụ điểm rêu vì gần nước và ít nắng. Qua cầu hẹp rêu: nhìn trước từ đầu cầu, chọn vệt đi thẳng tắp từ đầu tới cuối, rồi một mạch qua với tốc độ chậm đều, không chỉnh hướng giữa cầu. Muốn chỉnh, chờ hết cầu.
 
-Với người thuê xe đi thăm quê, khu công nghiệp hoặc tuyến ven trong ngày: nói rõ lộ trình với cửa hàng để chọn dòng xe phù hợp, và kiểm tra hai lốp kỹ hơn thường lệ. Lốp còn gai tốt là bảo hiểm chính của bạn trên mọi nền rêu; phần còn lại thuộc về tay lái chậm và kiên nhẫn.
+Với [người thuê xe đi thăm quê](/thue-xe/thue-ngay/), khu công nghiệp hoặc tuyến ven trong ngày: nói rõ lộ trình với cửa hàng để chọn dòng xe phù hợp, và kiểm tra hai lốp kỹ hơn thường lệ. Lốp còn gai tốt là bảo hiểm chính của bạn trên mọi nền rêu; phần còn lại thuộc về tay lái chậm và kiên nhẫn.
 
 ## Tập thói quen đọc đường làng
 

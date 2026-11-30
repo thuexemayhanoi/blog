@@ -95,6 +95,6 @@ Bước cuối là đối chiếu với chiếc xe thật. Khi đến cửa hàn
 4. Cốp có vừa mũ bảo hiểm cửa hàng đưa kèm không?
 5. Nếu là xe làm mát bằng chất lỏng, lần kiểm tra dung dịch gần nhất là khi nào?
 
-Mọi điều kiện thuê, giá và đặt cọc đều được xác nhận trực tiếp; số liên hệ chính thức là 0942467674. Bảng giá tham khảo theo từng dòng xe có ở trang [bảng giá](/bang-gia/).
+Theo bảng giá của Nguyễn Tú, thuê Honda Vision hoặc Honda Air Blade là 200.000 đồng/ngày, Honda Click 150.000 đồng/ngày; tiền đặt cọc từ 2.000.000 đến 5.000.000 đồng tùy dòng xe. Giá, cọc và tình trạng xe được xác nhận trước khi ký hợp đồng; số liên hệ chính thức là 0942467674. Bảng giá tham khảo theo từng dòng xe có ở trang [bảng giá](/bang-gia/).
 
 Muốn so sánh thêm các dòng xe ga đang cho thuê, xem chuyên mục [xe tay ga](/xe-may/xe-ga/) hoặc trang tổng hợp [xe máy cho thuê](/xe-may/).

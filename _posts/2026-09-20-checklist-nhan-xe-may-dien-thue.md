@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Xe máy điện ngày càng phổ biến trong các cửa hàng cho thuê nhờ chi phí vận hành thấp và cách vận hành nhẹ nhàng trong phố. Nhưng nhận một chiếc xe điện thuê khác với nhận xe xăng: có những mục kiểm tra riêng về pin, sạc, đèn báo và chế độ vận hành mà nếu bỏ qua, bạn có thể gặp rắc rối giữa kỳ thuê. Bài viết này lập trình tự kiểm tra khi nhận xe máy điện thuê, từ khung thân đến bộ sạc, để ngày đầu tiên đi xe điện của bạn suôn sẻ.
+Xe máy điện ngày càng phổ biến trong các cửa hàng cho thuê nhờ chi phí vận hành thấp và cách vận hành nhẹ nhàng trong phố. Nhưng [nhận một chiếc xe điện thuê](/thue-xe/nhan-tra-xe/) khác với nhận xe xăng: có những mục kiểm tra riêng về pin, sạc, đèn báo và chế độ vận hành mà nếu bỏ qua, bạn có thể gặp rắc rối giữa kỳ thuê. Bài viết này lập trình tự kiểm tra khi nhận xe máy điện thuê, từ khung thân đến bộ sạc, để ngày đầu tiên đi xe điện của bạn suôn sẻ.
 
 ## Khác biệt lớn nhất: bạn thuê cả bộ pin
 
@@ -21,7 +21,7 @@ Hỏi thêm về cách hiểu đồng hồ hiển thị của đúng mẫu xe đ
 
 ## Kiểm tra bộ sạc và điểm sạc của bạn
 
-Nhận xe điện thuê nghĩa là bạn nhận thêm một vật dụng quan trọng: bộ sạc. Kiểm tra bộ sạc tại cửa hàng: dây bọc còn nguyên, đầu cắm không rơ le, đèn báo sạc sáng khi cắm thử nếu có ổ gần đó. Hỏi rõ bộ sạc dùng cho điện áp nhà hay cần thêm biến đổi, và thời gian sạc đầy của bộ pin theo thông tin cửa hàng cung cấp. Nếu bạn định sạc ở nơi ở, kiểm tra trước ổ cắm tại chỗ đó ngay ngày đầu, đừng đợi pin cạn mới phát hiện ổ hỏng.
+Nhận xe điện thuê nghĩa là bạn nhận thêm một vật dụng quan trọng: bộ sạc. [Kiểm tra bộ sạc tại cửa hàng](/xe-may/2026/10/14/bo-sac-di-kem-xe-may-dien-thue-kiem-tra-day-den-bao-dau-cam-va-vi-sao-khong-dung/): dây bọc còn nguyên, đầu cắm không rơ le, đèn báo sạc sáng khi cắm thử nếu có ổ gần đó. Hỏi rõ bộ sạc dùng cho điện áp nhà hay cần thêm biến đổi, và thời gian sạc đầy của bộ pin theo thông tin cửa hàng cung cấp. Nếu bạn định sạc ở nơi ở, kiểm tra trước ổ cắm tại chỗ đó ngay ngày đầu, đừng đợi pin cạn mới phát hiện ổ hỏng.
 
 Với các xe có pin tháo rời được, một câu hỏi đáng giá là cửa hàng có kèm theo bộ sạc thứ hai hay không, và nếu không, bạn nên sạc theo kiểu nào: mang pin lên phòng sạc hay xuống kéo dây. Sạc pin dưới tầng hầm nhà trọ với dây phơi qua lan can là các cách làm tiềm ẩn rủi ro cháy và trộm, nên hãy chọn điểm sạc kín đáo, khô ráo, có người qua lại.
 
@@ -47,7 +47,7 @@ Với các xe có thể sạc tại trạm đổi pin, hỏi cửa hàng mẫu x
 
 Với xe điện thuê, một thói quen trao đổi đáng thiết lập ngay từ đầu: báo cho cửa hàng khi có bất thường về pin hoặc sạc, kèm ảnh và thời điểm. Các vấn đề như pin tụt nhanh bất thường, sạc không vào, màn hình báo lỗi đều xử lý tốt khi được báo sớm, và việc báo sớm cũng giữ cho bạn không phải chịu trách nhiệm về hư hỏng nặng hơn phát triển từ sự cố nhỏ.
 
-Chủ đề sạc và gửi xe máy điện ở nơi công cộng đã có bài riêng bàn về các điểm chú ý khi sạc ngoài nhà, và phần kiểm tra khi nhận xe ở đây là mảnh ghép đầu tiên của chuỗi đó. Làm tốt phần đầu, các phần sau đơn giản hơn nhiều.
+Chủ đề [sạc và gửi xe máy điện](/kinh%20nghi%E1%BB%87m/2026/09/19/sac-va-gui-xe-dien-noi-cong-cong/) ở nơi công cộng đã có bài riêng bàn về các điểm chú ý khi sạc ngoài nhà, và phần kiểm tra khi nhận xe ở đây là mảnh ghép đầu tiên của chuỗi đó. Làm tốt phần đầu, các phần sau đơn giản hơn nhiều.
 
 ## Quãng đường thực tế và cách lập kế hoạch sạc
 

@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1317,
+  "word_count": 1363,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-da-nop-phat-nguoi-nhung-tra-cuu-van-bao-chua-xu-ly-vi-sao-du-lieu-chua-cap-nhat.md",
-  "content_sha256": "63c32f77000cf50cf2565fec9b0f0a2b59b9eab3ae1f49e161c5c7ee76c946d2",
+  "content_sha256": "9eb285630bf4c2635614fef742444a37405d564f708b6969e94f17d1878a653b",
   "matrix_row_sha256": "bb7b2d4d341fb72d9933c036ee2bd775865cb40225f689ebb5cc2767e330d851",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T03:08:17+00:00"
+  "published_at": "2026-10-16T03:08:17+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O2",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o2",
+    "revised_at": "2026-11-30T03:21:52+00:00",
+    "previous_evidence_sha256": "10effcf8b4136ab96f38d8fc5eabbd2e24658d9b5ff47d7db7f7169188f3e7ca",
+    "previous_content_sha256": "63c32f77000cf50cf2565fec9b0f0a2b59b9eab3ae1f49e161c5c7ee76c946d2",
+    "previous_matrix_row_sha256": "bb7b2d4d341fb72d9933c036ee2bd775865cb40225f689ebb5cc2767e330d851",
+    "new_content_sha256": "9eb285630bf4c2635614fef742444a37405d564f708b6969e94f17d1878a653b",
+    "edit_count": 1,
+    "edits_sha256": "56905adc279646da2262ca5475ee79a3927380b5f4761cbeef44117aa2213082",
+    "chars_changed": 859,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

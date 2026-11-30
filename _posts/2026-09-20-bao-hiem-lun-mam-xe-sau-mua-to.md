@@ -17,7 +17,7 @@ Nói trước kết luận: xe lún mềm sau mưa thường rơi vào ba nhóm 
 
 ## Lốp: kiểm tra trước vì rẻ nhất
 
-Nhiệt độ thấp của ngày mưa làm áp suất khí trong lốp giảm nhẹ một cách vật lý, cộng với các lốp đang rò chậm sẵn thì qua một đêm mưa có thể tụt tới mức cảm nhận được. Lốp non làm xe lún ở mức độ rõ nhất khi ngồi lên, và yếu kém cả phanh lẫn bám đường. Cách kiểm là bóp lốp bằng tay hoặc đo bằng đồng hồ áp suất nếu có: bóp mép lốp phía dưới, lốp đủ căng thì mép gần như không xẹp dưới ngón tay cái đè mạnh.
+Nhiệt độ thấp của ngày mưa làm áp suất khí trong lốp giảm nhẹ một cách vật lý, cộng với các lốp đang rò chậm sẵn thì qua một đêm mưa có thể tụt tới mức cảm nhận được. Lốp non làm xe lún ở mức độ rõ nhất khi ngồi lên, và yếu kém cả phanh lẫn bám đường. Cách kiểm là bóp lốp bằng tay hoặc [đo bằng đồng hồ áp suất](/chia%20s%E1%BA%BB/2026/09/18/ap-suat-lop-xe-may-kiem-tra-the-nao/) nếu có: bóp mép lốp phía dưới, lốp đủ căng thì mép gần như không xẹp dưới ngón tay cái đè mạnh.
 
 Lốp non kèm đường ướt là tổ hợp xấu: bánh xe đang cần độ bám thì lại bị biến dạng nhiều hơn, và quãng đường phanh dài ra chừng đáng kể. Bơm lại đúng áp suất ghi trên tay lái hoặc sách hướng dẫn là việc làm ngay được tại các cây xăng, và nếu lốp rò nhanh thì tìm đinh vít nằm trong rãnh, loại này mút nam châm quanh bánh trước sau cơn mưa hay tìm ra.
 
@@ -25,7 +25,7 @@ Cần phân biệt lốp non với lốp mềm do cao su già: lốp trên bốn
 
 ## Giảm xóc mòn: thủ phạm của cảm giác nhún mềm
 
-Giảm xóc khỏe giữ xe đứng ổn sau mỗi cú va chạm, giảm xóc mòn thì xe nhún thêm một hai nhịp dư. Mưa to không làm hỏng giảm xóc ngay, nhưng mặt đường ướt buộc người lái cảm nhận chính xác hơn từng cú va, và giảm xóc yếu đang tồn tại bỗng trở nên hiển nhiên. Kiểm tra thô: ép mạnh phần yên phía trước rồi buông tay, xe nhún thêm quá một nhịp là dấu hiệu giảm xóc trước yếu, làm tương tự với phần sau bằng tay nhấn càng xe.
+Giảm xóc khỏe giữ xe đứng ổn sau mỗi cú va chạm, giảm xóc mòn thì xe nhún thêm một hai nhịp dư. Mưa to không làm hỏng giảm xóc ngay, nhưng mặt đường ướt buộc người lái cảm nhận chính xác hơn từng cú va, và giảm xóc yếu đang tồn tại bỗng trở nên hiển nhiên. Kiểm tra thô: ép mạnh phần yên phía trước rồi buông tay, xe nhún thêm quá một nhịp là [dấu hiệu giảm xóc trước yếu](/xe-may/2026/10/11/giam-xoc-xe-may-yeu-hoac-chay-dau-cach-tu-nhan-biet-truoc-khi-di-duong-xau/), làm tương tự với phần sau bằng tay nhấn càng xe.
 
 Giảm xóc yếu ảnh hưởng an toàn thật sự: bánh xe nhún dư mất độ bám từng khoảnh khắc, và trên mặt đường ướt những khoảnh khắc đó dài thêm. Phanh trên đường gồ ghề ướt với giảm xóc mòn là một trong các tình huống mất bóng kinh điển. Vì vậy, cảm giác lún rõ sau mưa cùng nhún dư khi ép thử là lý do đủ để mang xe kiểm giảm xóc, không phải chờ tới tiếng rò rỉ dầu nhìn thấy ở thân giảm xóc.
 
@@ -59,7 +59,7 @@ Tự kiểm thô sau khi ngã: nhìn thẳng đầu xe từ phía trước xem t
 
 Nước mưa còn tác động lên hệ thống phanh theo một cách riêng: má phanh hoặc bố guốc ướt làm lực phanh giảm trong những mét đầu tiên, và người lái quen lực phanh cũ sẽ cảm giác xe lún về trước nhiều hơn khi ép phanh vì phải bóp sâu hơn. Hiện tượng này tự hết khi ma sát làm khô bố phanh sau vài lần bóp, nhưng nó dễ bị nhầm với giảm xóc yếu. Phân biệt: lún do phanh ướt giảm dần theo từng lần bóp trong cùng chuyến đi, lún do giảm xóc thì không đổi.
 
-Vài lần bóp nhấp phanh nhẹ khi mới khởi hành sau mưa là thói quen của người đi lâu năm, vừa làm khô bố phanh vừa cho tay quen lại lực phanh thực tế của ngày ướt. Đây là một trong những nghi thức khởi hành đáng giữ nhất của mùa mưa.
+Vài lần [bóp nhấp phanh nhẹ](/ky-nang/2026/10/11/phanh-xe-may-khi-ma-phanh-con-uot-bop-som-bop-nhe-de-phanh-kho-dan/) khi mới khởi hành sau mưa là thói quen của người đi lâu năm, vừa làm khô bố phanh vừa cho tay quen lại lực phanh thực tế của ngày ướt. Đây là một trong những nghi thức khởi hành đáng giữ nhất của mùa mưa.
 
 ## Tóm lại
 

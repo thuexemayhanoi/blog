@@ -15,11 +15,13 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Sáng mùa đông ở Hà Nội, bạn bấm nút đề mà chỉ nghe tiếng "tạch tạch" yếu ớt, đèn xi nhan nháy chậm, máy không chịu quay. Lúc đó, nếu chiếc xe bạn đang thuê có cần khởi động bằng chân, cách đạp nổ xe tay ga là đường thoát nhanh nhất để kịp giờ đi làm. Nhưng xe ga khác xe số: không có cần số, cần đạp nằm ở chỗ lạ, và đạp sai tư thế rất dễ trượt chân hoặc đập mắt cá vào ống xả. Bài này chỉ tập trung vào thao tác: nhận ra xe có cần đạp hay không, dựng xe, đứng ở đâu và dồn lực thế nào.
+Cách đạp nổ xe tay ga có cần khởi động: dựng xe trên chân chống giữa, bật khóa điện, bóp phanh sau, để tay ga đóng, đứng bên trái xe rồi đạp một nhịp dứt khoát bằng lòng bàn chân phải.
+
+Sáng mùa đông ở Hà Nội, bạn bấm nút đề mà chỉ nghe tiếng "tạch tạch" yếu ớt, đèn xi nhan nháy chậm, máy không chịu quay. Lúc đó, nếu chiếc xe bạn đang thuê có cần khởi động bằng chân, đạp nổ là đường thoát nhanh nhất để kịp giờ đi làm. Nhưng xe ga khác xe số: không có cần số, cần đạp nằm ở chỗ lạ, và đạp sai tư thế rất dễ trượt chân hoặc đập mắt cá vào ống xả.
 
 ## Trước khi đạp nổ xe tay ga: xe của bạn có cần đạp không?
 
-Không phải xe tay ga nào cũng có cần khởi động bằng chân. Một số dòng vẫn giữ cần đạp như phương án dự phòng, trong khi nhiều dòng khác chỉ có đề điện. Vì vậy, đừng mặc định rằng chiếc xe nào cũng đạp được, và đừng cố bẩy hay cạy bất cứ chi tiết nào trông giống cần đạp.
+Không phải xe tay ga nào cũng có cần khởi động bằng chân. Một số dòng vẫn giữ cần đạp như phương án dự phòng, trong khi nhiều dòng khác chỉ có đề điện. Vì vậy, đừng mặc định rằng chiếc xe nào cũng đạp được, và đừng cố bẩy hay cạy bất cứ chi tiết nào trông giống cần đạp. Muốn đạp nổ xe Air Blade cũng vậy: trước hết xem chiếc xe đang thuê có cần đạp không.
 
 Cách kiểm tra đơn giản:
 

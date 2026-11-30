@@ -14,13 +14,13 @@ article_id: BLG-01324
 writer: W2
 ---
 
-Nơi hội tụ tranh sơn mài, lụa, khắc gỗ và điêu khắc của các thế hệ họa sĩ Việt Nam, Bảo tàng Mỹ thuật Việt Nam là điểm hẹn quen của người mê nghệ thuật giữa lòng Hà Nội. Bảo tàng mỹ thuật đi xe máy rất thuận tiện, vì địa điểm nằm ngay khu phố phía nam hồ Gươm, dễ kết hợp một vòng dạo hồ trước hoặc sau khi thăm. Bài viết này hướng dẫn đường đi, chuyện gửi xe bảo tàng Mỹ thuật và cách xếp một buổi tham quan cho trọn vẹn.
+Nơi hội tụ tranh sơn mài, lụa, khắc gỗ và điêu khắc của các thế hệ họa sĩ Việt Nam, Bảo tàng Mỹ thuật Việt Nam là điểm hẹn quen của người mê nghệ thuật giữa lòng Hà Nội. Bảo tàng mỹ thuật đi xe máy rất thuận tiện, vì bảo tàng ở số 66 Nguyễn Thái Học, Ba Đình, phía tây hồ Gươm; khách gửi xe theo hướng dẫn của nhân viên bảo tàng và dễ kết hợp một vòng dạo hồ trước hoặc sau khi thăm. Bài viết này hướng dẫn đường đi, chuyện gửi xe bảo tàng Mỹ thuật và cách xếp một buổi tham quan cho trọn vẹn.
 
 ## Vị trí và hướng đi xe máy
 
-Bảo tàng nằm trên phố Nguyễn Thái Học, đoạn gần trường Đại học Luật và ga Hà Nội, cách hồ Gươm khoảng một km về phía tây nam. Từ hồ Gươm, bạn chạy theo hướng Bà Triệu, rẽ vào phố Trần Hưng Đạo hoặc Hàng Bài rồi nối qua Nguyễn Thái Học, đoạn đường này toàn phố rộng, dễ chạy. Khu vực quanh bảo tàng là cụm trường đại học và văn phòng, buổi sáng giờ đi làm hơi đông xe, nên ai mới lái nên chọn khung giữa trưa hoặc đầu giờ chiều.
+Bảo tàng nằm trên phố Nguyễn Thái Học, đoạn gần ga Hà Nội, ở phía tây hồ Gươm. Từ hồ Gươm, bạn chạy theo hướng Bà Triệu, rẽ vào phố Trần Hưng Đạo hoặc Hàng Bài rồi nối qua Nguyễn Thái Học, đoạn đường này toàn phố rộng, dễ chạy. Khu vực quanh bảo tàng là cụm trường đại học và văn phòng, buổi sáng giờ đi làm hơi đông xe, nên ai mới lái nên chọn khung giữa trưa hoặc đầu giờ chiều.
 
-Điểm thú vị của vị trí này là nó nằm giữa cụm di tích đi bộ được: đền Bà Kiệu, chùa Trấn Vũ, hồ Gươm, phố đi bộ cuối tuần. Một buổi xe máy có thể ghé hai ba điểm, bảo tàng là trạm giữa đáng giá để nghỉ chân ngắm tranh giữa trời.
+Điểm thú vị của vị trí này là nó nằm giữa cụm di tích đi bộ được: đền Bà Kiệu, chùa Trấn Vũ, hồ Gươm, phố đi bộ cuối tuần. Một buổi xe máy có thể ghé hai ba điểm, bảo tàng là trạm giữa đáng giá để nghỉ chân ngắm tranh trong nhà.
 
 ## Gửi xe bảo tàng Mỹ thuật ở khu vực nào
 
@@ -30,13 +30,13 @@ Nếu bãi trong khuôn viên kín, phương án dự phòng là các bãi gửi
 
 ## Khung giờ và ngày nên ghé
 
-Các bảo tàng ở Hà Nội nhìn chung mở cửa các ngày trong tuần trừ một ngày nghỉ định kỳ, nên trước khi đi, bạn nên kiểm tra thông báo chính thức của bảo tàng về lịch mở, vì thỉnh thoảng có điều chỉnh theo sự kiện, bảo trì, hoặc dịp lễ. Về khung giờ trong ngày, sáng sớm có đoàn học sinh đông, khoảng giữa trưa và đầu chiều không gian yên tĩnh hơn, hợp với người muốn chậm rãi ngắm từng phòng tranh. Ai mê nhiếp ảnh, ánh sáng trong các phòng trưng bày buổi sáng thường dịu, dễ quan sát màu sắc tranh.
+Theo trang chính thức, bảo tàng mở 8h30–17h00 từ thứ Ba đến Chủ nhật, nghỉ thứ Hai; dù vậy trước khi đi, bạn nên kiểm tra thông báo chính thức của bảo tàng về lịch mở, vì thỉnh thoảng có điều chỉnh theo sự kiện, bảo trì, hoặc dịp lễ. Về khung giờ trong ngày, sáng sớm có đoàn học sinh đông, khoảng giữa trưa và đầu chiều không gian yên tĩnh hơn, hợp với người muốn chậm rãi ngắm từng phòng tranh. Ai mê nhiếp ảnh, ánh sáng trong các phòng trưng bày buổi sáng thường dịu, dễ quan sát màu sắc tranh.
 
 Một mẹo nhỏ: kiểm tra xem bảo tàng có triển lãm đặc biệt đang diễn ra không, vì các triển lãm theo chủ đề thường là phần đáng xem nhất, kéo dài vài tuần. Xem trước trên trang thông tin chính thức giúp bạn chọn đúng đợt có nội dung mình thích.
 
 ## Điểm đặc biệt khi tham quan bảo tàng
 
-Không gian bảo tàng là tòa nhà cổ từng là trường trung học thời thuộc địa, tự thân là một tác phẩm kiến trúc đáng ngắm, với hành lang rộng, cửa vòm và khoảng sân trong thoáng. Bộ sưu tập trải qua các thời kỳ: tranh khắc gỗ đậm chất dân gian, sơn mài mạ vàng truyền thống, lụa vẽ phong cảnh đất nước, và các tác phẩm hiện đại. Đi theo tầng, từ dưới lên trên, như đi ngược dòng lịch sử hội họa Việt Nam.
+Không gian bảo tàng là tòa nhà thời Pháp thuộc, nguyên là nơi ăn ở cho con gái các quan chức Pháp về học tại Hà Nội, tự thân là một tác phẩm kiến trúc đáng ngắm, với hành lang rộng, cửa vòm và khoảng sân trong thoáng. Bộ sưu tập trải qua các thời kỳ: tranh khắc gỗ đậm chất dân gian, sơn mài mạ vàng truyền thống, lụa vẽ phong cảnh đất nước, và các tác phẩm hiện đại. Đi theo tầng, từ dưới lên trên, như đi ngược dòng lịch sử hội họa Việt Nam.
 
 Trong bảo tàng, giữ yên tĩnh, không chạm vào hiện vật, hạn chế đèn flash khi chụp nếu được phép chụp. Trẻ nhỏ nên đưa lên các phòng có tranh kích cỡ lớn, dễ kể chuyện, bé dễ hứng thú hơn là các phòng hiện vật nhỏ dễ vỡ.
 

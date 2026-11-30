@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Vạch vàng một liền một đứt là loại vạch tim đường nhiều người đi xe máy ở Hà Nội thấy mà không chắc cách hiểu: hai nét vàng song song, một nét liền, một nét đứt, chạy dọc giữa đường. Người đi xe hay hỏi nét nào dành cho bên nào, bên nào được vượt xe, rẽ trái vào ngõ, và bên nào tuyệt đối không được đè vạch. Bài đọc Điều 14 và Điều 15 của Luật Trật tự, an toàn giao thông đường bộ cùng phần vạch kẻ đường của quy chuẩn QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý cách đọc vạch. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Vạch vàng một liền một đứt, QCVN 41:2024/BGTVT gọi là vạch 1.4, gồm hai nét vàng song song chạy dọc giữa đường. Xe ở làn sát nét đứt được cắt qua vạch khi cần thiết; xe ở làn sát nét liền không được lấn làn hay đè vạch. Vượt xe, rẽ trái hay quay đầu vẫn phải theo điều kiện ở Điều 14 và Điều 15.
+
+Nhiều người đi xe máy ở Hà Nội thấy loại vạch này mà không chắc nét nào dành cho bên nào. Bài đọc Điều 14 và Điều 15 của Luật Trật tự, an toàn giao thông đường bộ cùng phần vạch kẻ đường của quy chuẩn QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý cách đọc vạch. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu mức xử phạt, không biết đoạn đường cụ thể bạn gặp được kẻ vạch thế nào và không đánh giá hành vi của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -45,7 +47,7 @@ Như vậy nét đứt chỉ nói bạn không bị cấm cắt qua vạch, còn
 
 Điều 15 khoản 2 yêu cầu trước khi chuyển hướng quan sát, giảm tốc, có tín hiệu báo hướng rẽ và chỉ chuyển hướng khi bảo đảm an toàn, không gây trở ngại cho người và phương tiện khác. Khoản 3 yêu cầu nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều. Khoản 4 liệt kê chỗ không được quay đầu xe.
 
-Vì vậy nét đứt cho phép bạn cắt qua vạch để rẽ nhưng không miễn các bước này. Bài không biết ngõ hay chỗ rẽ bạn gặp có biển cấm rẽ hay không. Bài [vạch vàng liền giữa đường hai chiều: xe máy có được đè vạch để vượt, rẽ trái hay quay đầu](/an-toan-phap-ly/2026/10/16/vach-vang-lien-giua-duong-hai-chieu-xe-may-co-duoc-de-vach-de-vuot-re-trai-hay-q/) nói về vạch liền.
+Vì vậy nét đứt cho phép bạn cắt qua vạch để rẽ trái hay quay đầu nhưng không miễn các bước này. Bài không biết ngõ hay chỗ rẽ bạn gặp có biển cấm rẽ hay không. Bài [vạch vàng liền giữa đường hai chiều: xe máy có được đè vạch để vượt, rẽ trái hay quay đầu](/an-toan-phap-ly/2026/10/16/vach-vang-lien-giua-duong-hai-chieu-xe-may-co-duoc-de-vach-de-vuot-re-trai-hay-q/) nói về vạch liền.
 
 ## Khi bên bạn là nét liền: không đè vạch, không lấn làn
 
