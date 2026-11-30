@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Điểm giấy phép lái xe máy tối đa là 12 điểm. Theo Điều 58 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, mỗi giấy phép lái xe, kể cả bằng lái xe máy, có 12 điểm; điểm bị trừ khi quyết định xử phạt có hiệu lực, và bằng chưa bị trừ hết điểm thì tự phục hồi đủ 12 điểm sau 12 tháng không bị trừ thêm.
+
 Người đi xe máy ở Hà Nội nghe nhiều về chuyện bằng lái bị trừ điểm, nhưng ít ai đọc kỹ điều luật gốc. Bài này giải thích điểm giấy phép lái xe máy vận hành ra sao: có bao nhiêu điểm, bị trừ lúc nào, khi nào phục hồi đủ, và hết điểm thì làm gì, theo đúng Điều 58 của luật.
 
 ## Điểm giấy phép lái xe máy là gì
@@ -23,7 +25,7 @@ Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 có hi
 
 > "Điểm của giấy phép lái xe được dùng để quản lý việc chấp hành pháp luật về trật tự, an toàn giao thông đường bộ của người lái xe trên hệ thống cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ, bao gồm 12 điểm. Số điểm trừ mỗi lần vi phạm tùy thuộc tính chất, mức độ của hành vi vi phạm pháp luật về trật tự, an toàn giao thông đường bộ. Dữ liệu về điểm trừ giấy phép lái xe của người vi phạm sẽ được cập nhật vào hệ thống cơ sở dữ liệu ngay sau khi quyết định xử phạt có hiệu lực thi hành và thông báo cho người bị trừ điểm giấy phép lái xe biết."
 
-Tóm lại: mỗi giấy phép lái xe có 12 điểm, quản lý trên hệ thống dữ liệu chứ không in trên thẻ, và mức trừ tùy tính chất, mức độ vi phạm.
+Tóm lại: điểm bằng lái xe máy tối đa là 12, được quản lý trên hệ thống dữ liệu chứ không in trên thẻ, và số điểm bị trừ mỗi lần tùy tính chất, mức độ vi phạm.
 
 ## Khi nào bằng lái bị trừ điểm
 

@@ -13,6 +13,8 @@ child_id: C-XE-LUA-CHON
 article_id: BLG-00917
 ---
 
+Chọn xe máy theo chiều cao không cần thuộc số đo yên: yên vừa là khi ngồi lên, giữ xe thẳng, bạn đặt được cả hai bàn chân xuống đường. Chỉ mũi chân chạm thì vẫn lái được nhưng dễ chông chênh khi dừng gấp; chỉ chạm được một chân thì nên đổi xe.
+
 Nhiều người đến nhận xe và chọn theo màu hoặc theo mẫu quen thuộc, trong khi tiêu chí nên đặt lên hàng đầu lại là chọn xe máy theo chiều cao của chính mình: chiếc xe mà bạn đặt chân xuống chắc chắn mới là chiếc xe cho bạn phản xạ tốt khi dừng đèn, rẽ ngõ hoặc chống xe. Bài này nói cách đánh giá nhanh một chiếc xe có vừa tầm với bạn không, nhóm xe nào hợp với người thấp và người cao, và vì sao chuyện này quan trọng hơn với xe thuê.
 
 ## Chọn xe máy theo chiều cao: thử yên xe trong ba mươi giây
@@ -38,8 +40,8 @@ Cặp đôi thường hỏi nên chọn yên rộng cho hai người, nhưng th�
 
 ## Thuê dài ngày: chọn theo tư thế, không theo mẫu
 
-Nếu bạn thuê theo tuần hoặc theo tháng, yếu tố chiều cao còn hệ trọng hơn, vì những bất tiện nhỏ ban đầu cộng dồn thành mỏi lưng, tê tay sau nhiều ngày. Cách chọn của người thuê lâu là ưu tiên tư thế: lưng thẳng, khuỷu tay hơi cong, hai chân đặt tự nhiên; mọi kiểu ngồi phải vươn vai hoặc gập gềnh đều là tín hiệu đổi xe. Cửa hàng có nhiều dòng để đổi trong lần thuê, nên đừng cố giữ một chiếc không hợp chỉ vì quen rồi.
+Nếu bạn thuê theo tuần hoặc theo tháng, yếu tố chiều cao còn hệ trọng hơn, vì những bất tiện nhỏ ban đầu cộng dồn thành mỏi lưng, tê tay sau nhiều ngày. Cách chọn của người thuê lâu là ưu tiên tư thế: lưng thẳng, khuỷu tay hơi cong, hai chân đặt tự nhiên; mọi kiểu ngồi phải vươn vai hoặc gập gềnh đều là tín hiệu đổi xe. Hãy hỏi cửa hàng việc đổi sang dòng khác, đừng cố giữ một chiếc không hợp chỉ vì quen rồi.
 
-Trước khi chốt, nên rà nhanh phanh và đèn như trình tự trong bài [kiểm tra xe trước mỗi chuyến đi](/kinh%20nghi%E1%BB%87m/2026/09/18/kiem-tra-xe-truoc-moi-chuyen-di/), vì chiếc xe vừa tầm nhưng phanh yếu vẫn chưa phải chiếc xe đáng đi. Mức cọc của từng dòng cần xác nhận trực tiếp với cửa hàng, thường dòng ga cỡ lớn cọc nhỉnh hơn dòng số phổ thông, một điểm đáng cân nhắc nếu bạn chọn theo đúng tư thế.
+Trước khi chốt, nên rà nhanh phanh và đèn như trình tự trong bài [kiểm tra xe trước mỗi chuyến đi](/kinh%20nghi%E1%BB%87m/2026/09/18/kiem-tra-xe-truoc-moi-chuyen-di/), vì chiếc xe vừa tầm nhưng phanh yếu vẫn chưa phải chiếc xe đáng đi. Mức cọc của từng dòng cần xác nhận trực tiếp với cửa hàng; tại Nguyễn Tú, Honda Wave cọc từ 2.000.000 đến 3.000.000 đồng còn Honda Vision từ 4.000.000 đến 5.000.000 đồng, một điểm đáng cân nhắc nếu bạn chọn theo đúng tư thế.
 
 Tóm lại, không có khái niệm yên xe bao nhiêu là vừa cho mọi người, chỉ có yên xe vừa với bạn hay không. Ba mươi giây thử chân tại quầy nhận xe đáng giá hơn mọi bảng thông số, và trong trang [xe máy và dòng xe](/xe-may/) bạn có thể đọc thêm về đặc tính từng dòng để rút ngắn thời gian lựa chọn khi đến cửa hàng.

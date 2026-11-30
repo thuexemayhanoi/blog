@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Nhiều khách vừa nhận chiếc Click ở tiệm đã hỏi ngay: xe này là Honda Click Thái hay Click lắp ráp trong nước? Câu hỏi không thừa. Hai bản thuộc những đời xe khác nhau, nên cảm giác ga, cốp và cách mở khóa có thể không giống nhau. Bài này chỉ cách tự nhận ra trong vài phút, nhìn đèn, đồng hồ, tem và số khung ngay lúc nhận xe.
+Honda Click Thái là bản Click nhập từ Thái Lan. Cách chắc nhất để nhận ra là đọc ba ký tự đầu của số khung: MLH là xe Honda sản xuất tại Thái Lan, RLH là xe sản xuất tại Việt Nam; đèn LED, đồng hồ màn hình số và tem chữ Thái là các dấu hiệu nhanh đi kèm.
+
+Nhiều khách vừa nhận chiếc Click ở tiệm đã hỏi ngay: đây là dòng xe gì, Honda Click Thái hay Click lắp ráp trong nước? Câu hỏi không thừa. Hai bản thuộc những đời xe khác nhau, nên cảm giác ga, cốp và cách mở khóa có thể không giống nhau. Bài này chỉ cách tự nhận ra trong vài phút, nhìn đèn, đồng hồ, tem và số khung ngay lúc nhận xe.
 
 ## Honda Click Thái và Click lắp ráp trong nước: hai thế hệ khác nhau
 
@@ -90,6 +92,6 @@ Một tình huống khác: xe gặp trục trặc ở xa, thợ ven đường h�
 
 ## Hỏi tiệm khi đặt xe
 
-Giá thuê Honda Click ở tiệm là 150.000 đ/ngày, theo tuần 700.000 đ, theo tháng 900.000–1.200.000 đ. Nếu bạn quan tâm xe là bản nào, đời nào, dùng chìa cơ hay Smart Key, cứ hỏi lúc đặt xe qua số 0942 467 674 trong giờ mở cửa 09:00–21:00. Khi giao xe, tiệm sẽ chỉ tận tay những điểm khác biệt.
+Giá thuê Honda Click ở tiệm Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, là 150.000 đ/ngày, theo tuần 700.000 đ, theo tháng 900.000–1.200.000 đ. Tiền đặt cọc cho Honda Click là 2.000.000 đ, tính riêng, không cộng vào giá thuê. Nếu bạn quan tâm xe là bản nào, đời nào, dùng chìa cơ hay Smart Key, cứ hỏi lúc đặt xe qua số 0942 467 674 trong giờ mở cửa 09:00–21:00. Khi giao xe, tiệm sẽ chỉ tận tay những điểm khác biệt.
 
 Muốn so Click với một dòng xe ga nhỏ khác, xem bài [Honda Click hay Vision khi thuê](/xe-may/2026/10/13/honda-click-hay-vision-khi-thue-hai-xe-ga-nho-khac-nhau-o-diem-nao/). Các bài khác về dòng xe này nằm ở trang [Honda Click](/xe-may/honda-click/), còn chuyên mục [xe máy](/xe-may/) giúp bạn chọn giữa các dòng xe tiệm cho thuê.

@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Phanh chân xe số là phanh sau: trên phần lớn xe số phổ thông, bàn đạp nằm ngay trước gác chân bên phải, còn tay phanh bên phải là phanh trước. Khi phải dừng gấp, đạp chân một nhịp ngắn với lực vừa để ghìm đuôi xe, rồi bóp phanh trước tăng dần để dừng hẳn.
+
 Người quen xe ga có hai tay phanh, bóp cả hai gần như theo phản xạ. Thuê một chiếc xe số, tay trái trống trơn, còn phanh sau chuyển xuống bàn đạp dưới chân phải. Phanh chân xe số không khó dùng, nhưng khi một chiếc xe phía trước dừng đột ngột trên phố đông, chân phải thường đạp quá mạnh hoặc quên đạp hẳn. Bài này chỉ cách đặt chân, chia lực giữa chân và tay phải để dừng gấp mà xe vẫn thẳng, bánh sau không bị khóa.
 
 ## Phanh chân xe số nằm ở đâu và khác gì tay phanh trái
@@ -90,7 +92,7 @@ Mục tiêu là chân biết "lực vừa" trước khi thật sự cần. Nếu
 
 Lúc nhận xe, đạp thử khi xe đứng yên: hành trình không quá sâu, nhả ra bàn đạp tự trở về, đèn phanh sau sáng. Dắt xe vài bước và đạp để chắc bánh sau ăn. Các bước chi tiết có trong bài [thử phanh trước và phanh sau khi nhận xe thuê](/thue-xe/2026/10/12/thu-phanh-truoc-va-phanh-sau-khi-nhan-xe-thue-bop-thu-the-nao/).
 
-Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở 09:00–21:00. Nếu bạn quen xe ga, hãy nói trước để được chỉ vị trí bàn đạp và loại phanh trên chiếc xe số mình nhận. Thấy bàn đạp quá cao, quá thấp so với cỡ giày, hoặc phanh sau yếu, báo ngay để tiệm kiểm tra, đừng tự chỉnh trên đường.
+Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở 09:00–21:00; xe số Honda Wave thuê 150.000 đồng/ngày, mũ bảo hiểm đi kèm xe khi nhận. Nếu bạn quen xe ga, hãy nói trước để được chỉ vị trí bàn đạp và loại phanh trên chiếc xe số mình nhận. Thấy bàn đạp quá cao, quá thấp so với cỡ giày, hoặc phanh sau yếu, báo ngay để tiệm kiểm tra, đừng tự chỉnh trên đường.
 
 ## Tóm lại
 

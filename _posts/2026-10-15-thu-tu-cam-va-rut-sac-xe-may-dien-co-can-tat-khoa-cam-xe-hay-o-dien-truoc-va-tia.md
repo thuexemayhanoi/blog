@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Thứ tự cắm sạc xe máy điện là câu hỏi nhỏ nhưng người mới thuê hay băn khoăn: cắm vào xe trước hay vào ổ điện trước, có cần tắt khóa không, và tia lửa nhỏ lóe lên lúc cắm có đáng lo không. Mỗi xe và mỗi bộ sạc có thể có hướng dẫn riêng, nên bài không đưa một thứ tự duy nhất. Bài nói điều khuyến cáo phòng cháy nêu, một trình tự thường gặp chỉ để tham khảo, cách nhìn tia lửa và cách rút sạc, rồi gợi ý hỏi tiệm. Đây là mô tả chung, không thay lời của tiệm.
+Thứ tự cắm sạc xe máy điện cần theo tờ hướng dẫn của từng xe hoặc lời xác nhận của tiệm. Trình tự thường gặp, chỉ để tham khảo: tắt nguồn xe, cắm đầu sạc vào xe cho khít rồi mới cắm vào ổ điện; khi rút phích cắm thì rút ở ổ điện trước, sau đó rút ở xe.
+
+Có cần tắt khóa khi sạc xe điện không? Có: khuyến cáo của Cục Cảnh sát PCCC và CNCH dặn ngắt khóa điện nguồn khi sạc. Tia lửa khi cắm sạc xe điện mà lớn, kéo dài hoặc kèm mùi khét là lúc phải dừng sạc và báo tiệm. Mỗi xe và mỗi bộ sạc có thể có hướng dẫn riêng, nên bài không đưa một thứ tự duy nhất. Đây là mô tả chung, không thay lời của tiệm.
 
 Bài không biết xe và bộ sạc của bạn thuộc loại nào, không có tờ hướng dẫn của xe và không thay lời của chủ xe. Bài không đưa lời khuyên kỹ thuật điện. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

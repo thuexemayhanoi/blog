@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Dừng xe máy ở trạm xe buýt là thói quen nhiều người ở Hà Nội thấy vô hại: tấp vào sát điểm dừng để đón bạn, trả người nhà hoặc chờ vài phút, vì chỗ đó quen thuộc và có bóng râm. Nhưng quanh trạm có biển và vạch sơn riêng, và xe buýt cần chỗ để vào sát lề. Bài đọc Điều 18 của Luật Trật tự, an toàn giao thông đường bộ cùng phần vạch kẻ đường của quy chuẩn QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý chỗ dừng đón người hợp lý hơn. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Dừng xe máy ở trạm xe buýt để đón, trả người là việc nên tránh. Vạch dừng xe buýt là vạch 9.2 màu vàng hình chữ M trong QCVN 41:2024/BGTVT: xe khác không được dừng, đỗ trong vạch và 15 mét hai phía; Điều 18 khoản 4 Luật 36/2024/QH15 cũng không cho dừng, đỗ ở điểm đón, trả khách.
+
+Nhiều người ở Hà Nội vẫn quen tấp vào sát điểm dừng để đón bạn, trả người nhà hoặc chờ vài phút, vì chỗ đó quen thuộc và có bóng râm, trong khi xe buýt cần chỗ để vào sát lề. Bài đọc Điều 18 của Luật Trật tự, an toàn giao thông đường bộ cùng phần vạch kẻ đường của quy chuẩn QCVN 41:2024/BGTVT, nói điều bài không kết luận và gợi ý chỗ dừng đón người hợp lý hơn. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu mức xử phạt, không biết trạm cụ thể bạn gặp được kẻ vạch thế nào và không đánh giá hành vi của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -23,7 +25,7 @@ Bài không nêu mức xử phạt, không biết trạm cụ thể bạn gặp 
 
 Theo QCVN 41:2024/BGTVT, ban hành kèm Thông tư 51/2024/TT-BGTVT ngày 15/11/2024, vạch 9.2 là vạch quy định vị trí dừng đỗ của phương tiện giao thông công cộng trên đường. Bài đọc phần ý nghĩa sử dụng và quy cách qua bản quy chuẩn đăng lại trên trang tra cứu văn bản. Theo cách bài đọc, vạch quy định vị trí dừng xe của các phương tiện vận tải hành khách công cộng như xe buýt, xe tắc xi; các loại phương tiện khác và người đi bộ không được dừng, đỗ trong phạm vi kẻ vạch và trong khoảng cách 15 mét từ vị trí vạch về hai phía theo phương dọc đường. Bài diễn đạt lại, không trích nguyên văn.
 
-Quy cách nêu vạch 9.2 là vạch đơn liền, màu vàng, vẽ dạng gãy khúc có hình chữ M. Bài chỉ nêu để bạn nhận ra vạch.
+Quy cách nêu vạch 9.2 là vạch đơn liền, màu vàng, vẽ dạng gãy khúc có hình chữ M. Bài chỉ nêu để bạn nhận ra vạch xe buýt này trên mặt đường.
 
 ## Luật nói gì về điểm đón, trả khách: Điều 18 khoản 4 điểm i
 

@@ -15,7 +15,9 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Khu đô thị Smart City ở Tây Mỗ nằm sát hành lang Đại lộ Thăng Long, nhưng cách đi tới đó bằng xe máy không giống ô tô: phần trục trên cao cấm xe hai bánh, nên người đi phải biết dùng đường gom bên dưới và các nhánh nối vào khu. Từ trung tâm về Smart City Tây Mỗ bằng xe máy vì vậy luôn là bài toán chọn trục: Phạm Hùng rộng nhưng giờ tan tầm ùn kéo dài, Lê Văn Lương ngắn hơn nhưng đông đường nhỏ, và mỗi khung giờ lại có lời giải khác. Bài viết này so sánh ba hướng chính, chỉ các nút hay kẹt và cách bám đường gom cho đúng.
+Từ trung tâm về Smart City Tây Mỗ bằng xe máy có ba hướng chính: trục Phạm Hùng hợp người đi từ Mỹ Đình, trục Lê Văn Lương hợp người đi từ Trung Hòa, còn vòng theo trục Tố Hữu hợp người đi từ phía Hà Đông.
+
+Khu đô thị Vinhomes Smart City ở Tây Mỗ nằm sát hành lang Đại lộ Thăng Long, nhưng cách đi tới đó bằng xe máy không giống ô tô: phần trục trên cao cấm xe hai bánh, nên người đi phải biết dùng đường gom bên dưới và các nhánh nối vào khu. Từ trung tâm về Smart City Tây Mỗ bằng xe máy vì vậy luôn là bài toán chọn trục: Phạm Hùng rộng nhưng giờ tan tầm ùn kéo dài, Lê Văn Lương ngắn hơn nhưng đông đường nhỏ, và mỗi khung giờ lại có lời giải khác. Bài viết này so sánh ba hướng chính, chỉ các nút hay kẹt và cách bám đường gom cho đúng.
 
 ## Từ trung tâm về Smart City Tây Mỗ: ba hướng chính
 
@@ -49,4 +51,4 @@ Một buổi tối mẫu cho người về khu sau giờ làm: sáu giờ rời 
 
 Người mới tới khu có thể xem trước [từ phố cổ ra khu Mỹ Đình bằng xe máy](/cung-duong/2026/10/11/tu-pho-co-ra-khu-my-dinh-bang-xe-may-cac-huong-di-va-nen-chon-huong-nao/) vì Mỹ Đình là điểm rẽ quen lên các trục phía nam, hoặc [từ phố cổ sang Cầu Giấy bằng xe máy](/cung-duong/2026/10/11/tu-pho-co-sang-cau-giay-bang-xe-may-truc-kim-ma-hay-truc-lang/) cho nửa đầu hành trình. Ai ở hướng Hà Đông sẽ khớp với [từ Hà Đông lên trung tâm bằng xe máy](/cung-duong/2026/10/11/tu-ha-dong-len-trung-tam-bang-xe-may-quang-trung-nguyen-trai-hay-to-huu/). Danh sách các cung nội thành gom trong trang [Cung đường nội thành](/cung-duong/cung-duong-noi-thanh/), còn mọi lộ trình quanh Hà Nội nằm trong mục [cung đường](/cung-duong/).
 
-Nếu bạn cần thuê xe máy cho chặng về khu tây nam, Thuê Xe Máy Hà Nội Nguyễn Tú đặt tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00 hằng ngày, gọi 0942 467 674 để được tư vấn dòng xe gọn cho đường gom chen giờ đông.
+Nếu bạn cần thuê xe máy cho chặng về khu tây nam, Thuê Xe Máy Hà Nội Nguyễn Tú đặt tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, không giao xe ngoài giờ này; Honda Wave giá 150.000 đồng/ngày, Honda Vision 200.000 đồng/ngày. Gọi 0942 467 674 để được tư vấn dòng xe gọn cho đường gom chen giờ đông.

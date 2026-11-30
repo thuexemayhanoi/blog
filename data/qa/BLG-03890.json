@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1225,
+  "word_count": 1288,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-honda-vision-dang-chay-bong-tat-may-tap-vao-le-an-toan-kiem-tra-xang-chan-chong.md",
-  "content_sha256": "6385333d48f2437325930e6503d3cf157ec8091af0c5e0f2281cffa57904d325",
+  "content_sha256": "bedfd61951e392b8ed08484d402e92b4bd0ffc5879a308aa6d662d630c35663b",
   "matrix_row_sha256": "83bdc657aa83b8a6de9c6e0c640500e3b672503df40acb2a098317206bd7c270",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-15T15:10:16+00:00"
+  "published_at": "2026-10-15T15:10:16+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O2",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console thật (vị trí 5–20): đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261130-seo-o2",
+    "revised_at": "2026-11-30T03:21:49+00:00",
+    "previous_evidence_sha256": "60b010adb72b19c1ceea253c6be106ae9f02aa9adac70cbe7a42a77e4ac3cbb8",
+    "previous_content_sha256": "6385333d48f2437325930e6503d3cf157ec8091af0c5e0f2281cffa57904d325",
+    "previous_matrix_row_sha256": "83bdc657aa83b8a6de9c6e0c640500e3b672503df40acb2a098317206bd7c270",
+    "new_content_sha256": "bedfd61951e392b8ed08484d402e92b4bd0ffc5879a308aa6d662d630c35663b",
+    "edit_count": 2,
+    "edits_sha256": "e21e3e2990340b88795295033bf53305f9328afd7302ef3f66d44d408006a45b",
+    "chars_changed": 497,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

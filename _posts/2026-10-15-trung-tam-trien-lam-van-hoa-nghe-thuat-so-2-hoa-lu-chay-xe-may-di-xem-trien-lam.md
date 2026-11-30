@@ -15,11 +15,13 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Nhiều khách thuê xe ở tiệm tôi hỏi đường tới triển lãm số 2 Hoa Lư sau khi thấy tấm áp phích một cuộc trưng bày tranh hay ảnh trên mạng. Chỗ này không khó tìm, nhưng hay bị nhầm tên, ngày đông thì gửi xe mất thời gian, và không phải lúc nào cũng có triển lãm mở cửa. Bài dưới đây là cách tôi vẫn dặn khách: kiểm tra lịch trước, chọn đường hợp lý, gửi xe đúng chỗ rồi mới thong thả vào xem.
+Triển lãm số 2 Hoa Lư, hay trung tâm triển lãm Vân Hồ, là Trung tâm Triển lãm Văn hóa Nghệ thuật Việt Nam ở số 2 phố Hoa Lư, Hai Bà Trưng, Hà Nội, phía nam Hồ Gươm. Từ phố cổ, chạy xe máy theo Bà Triệu hoặc Phố Huế xuống, buổi sáng ngày thường mất chừng mười lăm tới hai mươi phút.
+
+Nhiều khách thuê xe ở tiệm tôi hỏi đường tới đây sau khi thấy tấm áp phích một cuộc trưng bày tranh hay ảnh trên mạng. Chỗ này không khó tìm, nhưng hay bị nhầm tên, ngày đông thì gửi xe mất thời gian, và không phải lúc nào cũng có triển lãm mở cửa. Bài dưới đây là cách tôi vẫn dặn khách: kiểm tra lịch trước, chọn đường hợp lý, gửi xe đúng chỗ rồi mới thong thả vào xem.
 
 ## Triển lãm số 2 Hoa Lư là chỗ nào, đừng nhầm địa chỉ
 
-Tên đầy đủ là Trung tâm Triển lãm Văn hóa Nghệ thuật Việt Nam, người Hà Nội quen gọi là triển lãm Vân Hồ vì nó nằm ở số 2 phố Hoa Lư, khu Vân Hồ, quận Hai Bà Trưng. Khuôn viên không quá rộng, thường dùng cho triển lãm tranh, ảnh, trưng bày chuyên đề văn hóa và các cuộc giới thiệu nghệ thuật của nước bạn.
+Tên đầy đủ là Trung tâm Triển lãm Văn hóa Nghệ thuật Việt Nam, người Hà Nội quen gọi là triển lãm Vân Hồ vì nó nằm ở số 2 phố Hoa Lư, khu Vân Hồ, Hai Bà Trưng. Khuôn viên không quá rộng, thường dùng cho triển lãm tranh, ảnh, trưng bày chuyên đề văn hóa và các cuộc giới thiệu nghệ thuật của nước bạn.
 
 Có hai cái tên hay làm khách đi lạc:
 

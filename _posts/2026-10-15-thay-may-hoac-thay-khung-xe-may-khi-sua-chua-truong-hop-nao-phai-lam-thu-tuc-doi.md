@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Thay máy xe máy đổi đăng ký hay không là câu hỏi của người đang tính đại tu chiếc xe nhiều năm tuổi: máy yếu, khung gỉ, thợ gợi ý thay hẳn cụm mới. Bài đọc các điều luật liên quan, nói chỗ nguồn chưa khớp, rồi chỉ ra rủi ro khi lắp máy không rõ nguồn gốc.
+Thay máy xe máy đổi đăng ký hay không tùy việc thay đó có được coi là cải tạo xe: Luật 36/2024/QH15 gắn việc đổi chứng nhận đăng ký với cải tạo, tức thay đổi dẫn đến đổi kiểu loại xe, do cơ quan có thẩm quyền xác định. Chỉ đại tu, giữ nguyên máy và khung thì bài chưa thấy nguồn nào buộc đổi giấy; thay cả cụm máy hoặc khung thì nên giữ giấy nguồn gốc của cụm mới và hỏi cơ quan đăng ký xe trước.
+
+Câu hỏi này hay đến khi xe cũ máy yếu, khung gỉ, thợ gợi ý thay hẳn cụm mới. Bài đọc các điều luật liên quan, nói chỗ nguồn chưa khớp, rồi chỉ ra rủi ro khi lắp máy không rõ nguồn gốc.
 
 Điều luật trích nguyên văn Luật số 36/2024/QH15, đối chiếu qua văn bản hợp nhất số 55/VBHN-VPQH. Phần thủ tục chỉ theo tóm tắt, chưa đối chiếu Công báo. Bài không nêu lệ phí, số ngày hay mức phạt, và không hướng dẫn thao tác nào lên số khung, số máy.
 

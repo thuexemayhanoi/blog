@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Lần đầu mở một thông báo phạt nguội VNeTraffic, nhiều người chỉ nhìn dòng hành vi vi phạm rồi vội đi tìm chỗ nộp tiền, bỏ qua các mục quan trọng không kém như thời gian, địa điểm hay đơn vị giải quyết. Bài này dành cho người đi xe máy ở Hà Nội mới dùng ứng dụng lần đầu: cài đúng ứng dụng, đăng nhập an toàn, tìm phần vi phạm và đọc hiểu từng dòng trước khi làm bước tiếp theo.
+Muốn xem thông báo phạt nguội VNeTraffic, bạn cài ứng dụng VNeTraffic từ App Store hoặc Google Play, đăng nhập bằng tài khoản VNeID mức định danh 2, rồi mở mục thông báo hoặc mục tra cứu vi phạm theo biển số.
+
+Lần đầu mở một thông báo vi phạm giao thông trên VNeTraffic, nhiều người chỉ nhìn dòng hành vi vi phạm rồi vội đi tìm chỗ nộp tiền, bỏ qua các mục quan trọng không kém như thời gian, địa điểm hay đơn vị giải quyết. Hướng dẫn dưới đây dành cho người đi xe máy ở Hà Nội mới dùng ứng dụng lần đầu.
 
 Đây là thông tin tham khảo. Giao diện ứng dụng có thể thay đổi theo từng phiên bản, quy định cũng có thể thay đổi. Bài không nêu mức phạt.
 
@@ -49,7 +51,7 @@ Trình tự chung, theo các hướng dẫn đã đăng:
 3. Đọc nội dung xin chia sẻ thông tin rồi bấm xác nhận nếu đồng ý.
 4. Xác nhận bằng mã passcode của VNeID, sau đó thiết lập passcode cho VNeTraffic nếu ứng dụng yêu cầu.
 
-Các nguồn mô tả số bước hơi khác nhau, và giao diện có thể thay đổi, nên hãy làm theo đúng chỉ dẫn hiện trên màn hình. Mật khẩu, passcode và mã OTP chỉ để chính bạn nhập trên ứng dụng chính thức trên máy mình. Không đọc hay gửi cho bất kỳ ai, kể cả người tự xưng là cán bộ.
+Các nguồn mô tả số bước hơi khác nhau, và giao diện có thể thay đổi, nên hãy làm theo đúng chỉ dẫn hiện trên màn hình. Đăng nhập VNeTraffic bị lỗi thì kiểm tra lại: VNeID đã ở mức định danh 2 chưa, hai ứng dụng đã cập nhật bản mới nhất chưa. Mật khẩu, passcode và mã OTP chỉ để chính bạn nhập trên ứng dụng chính thức trên máy mình. Không đọc hay gửi cho bất kỳ ai, kể cả người tự xưng là cán bộ.
 
 ## Xem thông báo phạt nguội VNeTraffic ở mục nào
 

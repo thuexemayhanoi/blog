@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bằng lái quân sự đi xe dân sự có được hay không là câu hỏi của quân nhân sắp ra quân, người vừa xuất ngũ ở Hà Nội muốn thuê xe máy đi lại. Bài đọc các điều liên quan trong Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, chỉ ra chỗ luật giao cho Bộ Quốc phòng và Bộ Công an quy định, rồi nói rõ chỗ các nguồn về thủ tục đổi chưa khớp nhau. Bài không đưa ra kết luận.
+Bằng lái quân sự đi xe dân sự có được không? Luật số 36/2024/QH15 không trả lời thẳng mà giao Bộ Quốc phòng, Bộ Công an quy định việc sử dụng giấy phép lái xe của lực lượng quân đội, công an (Điều 57 khoản 9).
+
+Bằng lái xe quân đội có được lái xe dân sự không là câu hỏi của quân nhân sắp ra quân, người vừa xuất ngũ ở Hà Nội muốn thuê xe máy đi lại. Bài đọc các điều liên quan trong Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, chỉ ra chỗ luật giao cho Bộ Quốc phòng và Bộ Công an quy định, rồi nói rõ chỗ các nguồn về thủ tục đổi chưa khớp nhau. Bài không đưa ra kết luận.
 
 Điều luật trích từ văn bản hợp nhất 55/VBHN-VPQH. Phần thủ tục chỉ theo tóm tắt các trang pháp luật và báo, chưa đối chiếu Công báo. Đây là thông tin chung, không thay tư vấn pháp lý riêng cho từng trường hợp, và thông tư hướng dẫn có thể thay đổi.
 

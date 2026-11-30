@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Mới đến Hà Nội, nhiều khách thuê xe của tôi gặp hai kiểu biển báo vòng xuyến trên cùng một tuyến: một biển tròn nền xanh có ba mũi tên trắng, một biển tam giác nền vàng viền đỏ có mũi tên đen chạy vòng. Hình vẽ na ná nhưng ý nghĩa khác nhau. Biển tam giác báo trước có nút vòng xuyến phía trước, còn biển tròn là mệnh lệnh phải đi vòng quanh đảo. Hiểu đúng hai biển và quy tắc nhường đường đi kèm, bạn vào nút sẽ bình tĩnh hơn hẳn.
+Biển báo vòng xuyến có hai loại dễ nhầm: biển tam giác vàng W.206 báo trước sắp đến nút vòng xuyến, còn biển tròn xanh R.303 là biển hiệu lệnh đi theo vòng xuyến, buộc xe chạy vòng quanh đảo theo chiều mũi tên. Ở nút có báo hiệu vòng xuyến, xe máy phải nhường xe đi đến từ bên trái.
+
+Mới đến Hà Nội, nhiều khách thuê xe của tôi gặp hai kiểu biển báo vòng xuyến trên cùng một tuyến: một biển tròn nền xanh có ba mũi tên trắng, một biển tam giác nền vàng viền đỏ có mũi tên đen chạy vòng. Hình vẽ na ná nhưng ý nghĩa khác nhau. Hiểu đúng hai biển và quy tắc nhường đường đi kèm, bạn vào nút sẽ bình tĩnh hơn hẳn.
 
 ## Hai biển báo vòng xuyến thuộc hai nhóm khác nhau
 
@@ -39,7 +41,7 @@ Lỗi tôi gặp nhiều nhất ở khách mới là rẽ trái tắt sát bên 
 
 ## Biển W206 giao nhau vòng xuyến: chuẩn bị từ xa
 
-Biển W.206 thường đứng trước nút một khoảng để người lái có thời gian giảm tốc. Thấy biển này, hãy nhả ga, đi dần về bên phải và xác định trước nhánh mình định ra. Trên đường ngoại thành, xe chạy nhanh hơn nên biển cảnh báo đặc biệt hữu ích. Trong phố, biển này có thể không có, nên hình dáng nút và biển R.303 tại chỗ mới là tín hiệu chính.
+Biển W.206, tức biển vòng xuyến tam giác nền vàng, thường đứng trước nút một khoảng để người lái có thời gian giảm tốc. Thấy biển này, hãy nhả ga, đi dần về bên phải và xác định trước nhánh mình định ra. Trên đường ngoại thành, xe chạy nhanh hơn nên biển cảnh báo đặc biệt hữu ích. Trong phố, biển này có thể không có, nên hình dáng nút và biển R.303 tại chỗ mới là tín hiệu chính.
 
 ## Quy tắc nhường đường khi xe máy vào nút
 

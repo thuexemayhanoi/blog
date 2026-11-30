@@ -15,6 +15,8 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
+Làng bún Phú Đô là làng nghề làm bún truyền thống ở phía tây nam Hà Nội, trước đợt sắp xếp đơn vị hành chính năm 2025 thuộc phường Phú Đô, quận Nam Từ Liêm; các lò bắt đầu ép bún từ khoảng hai giờ sáng để kịp giao cho hàng quán ăn sáng.
+
 Mỗi sáng, phần lớn những bát bún chả, bún riêu, bún thang bạn ăn ở Hà Nội cần một lượng bún tươi khổng lồ, và làng bún Phú Đô là một trong những nơi cung cấp nhiều bún nhất cho thành phố. Giữa khu đô thị mới phía tây, làng vẫn giữ nghề hàng trăm năm, với những lò bún đỏ lửa từ lúc thành phố còn ngủ. Bài này dành cho người muốn đi xe máy tới xem làm bún: giờ nào làng làm việc, đi đường nào vào làng, dừng xe ở đâu để không cản lối, và cư xử thế nào cho phải phép.
 
 ## Làng bún Phú Đô ở đâu, nghề có từ bao giờ

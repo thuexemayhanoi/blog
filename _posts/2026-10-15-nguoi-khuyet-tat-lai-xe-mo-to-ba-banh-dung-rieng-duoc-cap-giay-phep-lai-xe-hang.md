@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Với nhiều người khuyết tật vận động, chiếc xe mô tô ba bánh là cách tự đi làm, đi chợ, đi khám mà không phải chờ ai chở. Câu hỏi người khuyết tật thi bằng lái hạng nào thường nhận được nhiều câu trả lời khác nhau, vì luật đã thay đổi từ năm 2025. Bài này đọc đúng điều luật hiện hành, tách phần đã rõ với phần bạn cần hỏi trực tiếp cơ quan có thẩm quyền.
+Người khuyết tật thi bằng lái để điều khiển xe mô tô ba bánh dùng cho người khuyết tật được cấp giấy phép lái xe hạng A1, theo khoản 2 Điều 57 Luật số 36/2024/QH15; hạng A1 không thời hạn, cấp cho người đủ 18 tuổi trở lên.
+
+Với nhiều người khuyết tật vận động, chiếc xe mô tô ba bánh là cách tự đi làm, đi chợ, đi khám mà không phải chờ ai chở. Câu hỏi hạng bằng nào thường có nhiều câu trả lời khác nhau vì luật đã đổi từ năm 2025, nên bài này tách phần đã rõ với phần cần hỏi cơ quan có thẩm quyền.
 
 ## Người khuyết tật thi bằng lái xe ba bánh: luật mới ghi gì
 

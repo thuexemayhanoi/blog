@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Tất toán trả góp lấy cà vạt là bước cuối của khoản vay mua xe máy: trả xong nợ rồi nhận lại giấy chứng nhận đăng ký bản gốc, thứ dân gian gọi là cà vạt (nhiều người viết cà vẹt). Bài này nói nên hỏi bên cho vay những gì, kiểm gì khi nhận lại giấy, khi nào thôi mang bản sao chứng thực đi đường và phần xóa thế chấp mà nguồn chưa nói rõ. Bài không nêu số ngày, phí, lãi hay tên bên cho vay.
+Tất toán trả góp lấy cà vạt là bước cuối của khoản vay mua xe máy: trả xong nợ rồi nhận lại giấy chứng nhận đăng ký bản gốc, thứ dân gian gọi là cà vạt (nhiều người viết cà vẹt). Việc cần làm gồm ba bước: trước khi trả khoản cuối, hỏi bên cho vay khoản tất toán gồm những gì, bản gốc được trả ra sao và ai làm thủ tục xóa thế chấp nếu có; khi nhận giấy, soát ngay biển số, số khung, số máy; sau đó giữ văn bản xác nhận tất toán và xác nhận đã xóa thế chấp.
+
+Phần dưới cũng nói khi nào thôi mang bản sao chứng thực đi đường và phần xóa thế chấp mà nguồn chưa nói rõ. Bài không nêu số ngày, phí, lãi hay tên bên cho vay.
 
 ## Tất toán trả góp lấy cà vạt: trước hết hỏi ai đang giữ bản gốc
 
@@ -68,7 +70,7 @@ Một người ở Gia Lâm đi làm qua cầu Chương Dương, trả khoản c
 
 ## Xe thuê trong lúc chờ giấy tờ
 
-Nếu bạn đang chờ làm giấy tờ cho xe và cần xe đi lại tạm thời, có thể hỏi thuê xe ngắn ngày. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, không nhận hay giao xe ngoài giờ. Giá, đặt cọc và giấy tờ cần mang khi thuê hãy hỏi và xác nhận trực tiếp qua số 0942467674. Các tình huống khác khi thuê xe xem ở mục [sự cố khi thuê xe](/thue-xe/su-co/), tổng quan ở mục [thuê xe](/thue-xe/) và trang [liên hệ](/lien-he/).
+Nếu bạn đang chờ làm giấy tờ cho xe và cần xe đi lại tạm thời, có thể hỏi thuê xe ngắn ngày. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, không giao xe ngoài giờ hoạt động. Ví dụ, Honda Wave thuê 150.000 đồng/ngày, Honda Vision 200.000 đồng/ngày; tiền cọc từ 2.000.000 đến 5.000.000 đồng tùy dòng xe và là khoản riêng, không cộng vào giá thuê. Mức cọc của từng xe và giấy tờ cần mang khi thuê hãy hỏi và xác nhận trực tiếp qua số 0942467674. Các tình huống khác khi thuê xe xem ở mục [sự cố khi thuê xe](/thue-xe/su-co/), tổng quan ở mục [thuê xe](/thue-xe/) và trang [liên hệ](/lien-he/).
 
 ## Nguồn tham khảo và điểm chưa kiểm chứng
 

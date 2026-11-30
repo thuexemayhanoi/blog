@@ -13,13 +13,15 @@ child_id: C-HD-GIA
 article_id: BLG-00858
 ---
 
-Trả lời nhanh câu hỏi giá thuê theo ngày: thuê xe máy Hà Nội bao nhiêu tiền 1 ngày phụ thuộc trước hết vào loại xe, thời gian thuê và thời điểm bạn đặt xe. Trong bài này, tôi tóm tắt mức giá theo ngày của các dòng xe phổ biến đang niêm yết, những khoản cần hỏi rõ trước khi đặt cọc, và thời điểm nào nên chuyển sang thuê theo tuần cho gọn.
+Thuê xe máy Hà Nội bao nhiêu tiền 1 ngày? Tại Nguyễn Tú, giá thuê xe máy Hà Nội là 150.000 đồng một ngày với Honda Wave, Honda Click, Yamaha Mio và 200.000 đồng một ngày với Honda Vision, Honda Air Blade, xe tay ga 50cc.
+
+Thuê xe máy bao nhiêu tiền 1 ngày phụ thuộc trước hết vào loại xe, thời gian thuê và thời điểm bạn đặt xe. Trong bài này, tôi tóm tắt mức giá theo ngày của các dòng xe phổ biến đang niêm yết, những khoản cần hỏi rõ trước khi đặt cọc, và thời điểm nào nên chuyển sang thuê theo tuần cho gọn.
 
 ## Thuê xe máy ở Hà Nội giá bao nhiêu một ngày theo từng loại xe
 
 Mức giá một ngày hiện niêm yết như sau: Honda Wave 150.000 đồng một ngày; Honda Vision 200.000 đồng một ngày; Honda Air Blade 200.000 đồng một ngày; Honda Click hoặc Yamaha Mio 150.000 đồng một ngày. Xe máy điện và xe đạp điện hiện chưa niêm yết giá cố định theo ngày, nên gọi điện hỏi giá hiện tại trước khi cần xe.
 
-Mức đặt cọc khi nhận xe được xác nhận trực tiếp khi bạn liên hệ, và giá có thể thay đổi theo thời điểm, nên con số trên chỉ nên coi là mốc tham khảo lúc gọi hỏi. Cách hỏi chuẩn là đọc rõ loại xe mình cần, số ngày thuê dự kiến và ngày nhận xe, để người cho thuê báo giá trọn gói luôn một lần.
+Tiền đặt cọc là khoản riêng, từ 2.000.000 đến 5.000.000 đồng tùy dòng xe; mức cụ thể được xác nhận trực tiếp khi bạn liên hệ, và giá có thể thay đổi theo thời điểm, nên con số trên chỉ nên coi là mốc tham khảo lúc gọi hỏi. Cách hỏi chuẩn là đọc rõ loại xe mình cần, số ngày thuê dự kiến và ngày nhận xe, để người cho thuê báo giá trọn gói luôn một lần.
 
 ## Giá thuê mỗi ngày thường bao gồm những gì
 
@@ -31,7 +33,7 @@ Nên hỏi luôn về giấy tờ cần mang khi nhận xe và hình thức hợ
 
 ## Trả lời nhanh câu hỏi giá thuê theo ngày: hỏi gì trước khi đặt cọc
 
-Gọi hỏi giá trước ngày nhận xe luôn khéo hơn là đến rồi mới hỏi. Cuối tuần và các dịp lễ, xe đẹp thường hết sớm, nên đặt trước qua điện thoại giúp bạn giữ được dòng xe mình muốn. Cửa hàng mở từ 09:00 đến 21:00, bạn gọi bất cứ lúc nào trong khung giờ này đều có người trả lời.
+Gọi hỏi giá trước ngày nhận xe luôn khéo hơn là đến rồi mới hỏi. Cuối tuần và các dịp lễ, xe đẹp thường hết sớm, nên đặt trước qua điện thoại giúp bạn giữ được dòng xe mình muốn. Cửa hàng mở từ 09:00 đến 21:00, bạn gọi bất cứ lúc nào trong khung giờ này để hỏi giá và giữ xe.
 
 Khi gọi, nên hỏi kèm mức đặt cọc hiện hành và cách thanh toán. Những câu hỏi ngắn như vậy không mất của ai thời gian, nhưng giúp bạn hình dung rõ tổng chi trước khi cam kết thuê.
 
@@ -43,7 +45,7 @@ Thời điểm thuê cũng ảnh hưởng: các dịp cuối tuần, dịp lễ,
 
 ## Nhận xe giờ nào trong ngày là tiện
 
-Nếu tính thuê theo ngày, nên nhận xe vào khung giờ bạn thực sự cần dùng, tránh nhận sáng sớm mà đến tối mới chạy. Hỏi rõ giờ nhận và giờ trả được tính thế nào trong gói ngày, vì có nơi tính đủ 24 tiếng, có nơi tính theo ngày lịch.
+Nếu tính thuê theo ngày, nên nhận xe vào khung giờ bạn thực sự cần dùng, tránh nhận sáng sớm mà đến tối mới chạy. Hỏi rõ giờ nhận và giờ trả được tính thế nào trong gói ngày, vì có nơi tính đủ 24 tiếng, có nơi tính theo ngày lịch. Tại Nguyễn Tú, một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe.
 
 Nếu bạn bay vào Nội Bài hoặc đi tàu đến ga, tính luôn giờ di chuyển đến cửa hàng để khỏi mất nửa ngày thuê oan. Chuẩn bị giờ giấc rõ ràng như vậy giúp gói ngày của bạn gọn hơn trông thấy.
 

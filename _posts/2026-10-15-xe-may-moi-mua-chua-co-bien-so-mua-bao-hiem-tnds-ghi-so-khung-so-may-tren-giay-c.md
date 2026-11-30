@@ -15,11 +15,13 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Xe chưa biển số mua bảo hiểm bắt buộc trách nhiệm dân sự vẫn được cấp giấy trên thực tế: doanh nghiệp bảo hiểm dùng số khung, số máy để định danh xe, nên hai số này phải khớp từng ký tự. Giấy bảo hiểm không thay đăng ký xe.
+
 Bạn vừa mua một chiếc xe tay ga mới ở đại lý, xe chưa có biển. Nhân viên hỏi có lấy luôn bảo hiểm bắt buộc không, rồi điền số khung, số máy vào chỗ lẽ ra ghi biển số. Xe chưa biển số mua bảo hiểm như vậy có đúng không, giấy ghi thế có dùng được không, và khi có biển rồi thì phải làm gì?
 
 ## Xe chưa biển số mua bảo hiểm được không
 
-Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới được quy định tại Nghị định 67/2023/NĐ-CP (ban hành ngày 06/9/2023), thay thế Nghị định 03/2021/NĐ-CP. Nghị định 67 đã được sửa đổi, bổ sung một số điều bởi Nghị định 220/2026/NĐ-CP, hiệu lực từ ngày 01/7/2026; chúng tôi chưa đọc được toàn văn phần sửa đổi.
+Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới được quy định tại Nghị định 67/2023/NĐ-CP (ban hành ngày 06/9/2023), thay thế Nghị định 03/2021/NĐ-CP. Nghị định 67 đã được sửa đổi, bổ sung một số điều bởi Nghị định 220/2026/NĐ-CP, hiệu lực từ ngày 01/7/2026. Theo toàn văn, phần sửa chủ yếu về bảo hiểm công trình xây dựng; ở phần xe cơ giới, kể cả Điều 10, nghị định chỉ đổi cụm từ "người thứ ba" thành "bên thứ ba".
 
 Theo văn bản Nghị định 67/2023 đăng trên các cơ sở dữ liệu pháp luật (chưa đối chiếu Công báo), Điều 10 quy định:
 
@@ -31,7 +33,7 @@ Một bản tổng hợp điểm mới trên trang của cơ quan tư pháp đ�
 
 ## Đối chiếu số khung, số máy trên giấy chứng nhận
 
-Lúc chưa có biển, số khung, số máy là thứ gắn giấy với chiếc xe, nên phải khớp tuyệt đối.
+Khi bảo hiểm xe máy ghi số khung, số máy thay cho biển số, hai số này là thứ gắn giấy với chiếc xe, nên phải khớp tuyệt đối.
 
 ### Lấy số ở đâu
 
@@ -72,7 +74,7 @@ Khi đã có chứng nhận đăng ký và biển số:
 
 ## Xe máy mới mua cần bảo hiểm gì
 
-Bắt buộc theo luật là bảo hiểm trách nhiệm dân sự của chủ xe cơ giới. Các gói tự nguyện như bảo hiểm người ngồi trên xe hay thân xe là lựa chọn thêm, không phải điều kiện để lưu thông. Cân nhắc có nên mua thêm có ở bài [bảo hiểm tự nguyện xe máy có đáng mua thêm không](/an-toan-phap-ly/2026/10/10/bao-hiem-tu-nguyen-xe-may-co-dang-mua-them-khong/); nơi mua và cách xem hiệu lực có ở bài [mua bảo hiểm xe máy ở đâu và hiệu lực ra sao](/an-toan-phap-ly/2026/09/28/mua-bao-hiem-xe-may-o-dau-va-hieu-luc-ra-sao/).
+Với xe máy mới mua, loại bảo hiểm bắt buộc theo luật là bảo hiểm trách nhiệm dân sự của chủ xe cơ giới. Các gói tự nguyện như bảo hiểm người ngồi trên xe hay thân xe là lựa chọn thêm, không phải điều kiện để lưu thông. Cân nhắc có nên mua thêm có ở bài [bảo hiểm tự nguyện xe máy có đáng mua thêm không](/an-toan-phap-ly/2026/10/10/bao-hiem-tu-nguyen-xe-may-co-dang-mua-them-khong/); nơi mua và cách xem hiệu lực có ở bài [mua bảo hiểm xe máy ở đâu và hiệu lực ra sao](/an-toan-phap-ly/2026/09/28/mua-bao-hiem-xe-may-o-dau-va-hieu-luc-ra-sao/).
 
 ## Một tình huống ở Hà Nội
 

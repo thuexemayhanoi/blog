@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Xe 50cc có bị phạt nồng độ cồn không? Có. Quy định về xe 50cc nồng độ cồn không khác xe máy lớn: luật cấm điều khiển mọi phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, và Nghị định 168/2024/NĐ-CP xử phạt người lái xe gắn máy, gồm xe 50cc, chung nhóm với xe mô tô.
+
 Cuối tuần, bạn đi xe 50cc tới một quán bia hơi ở Tạ Hiện, nâng vài cốc với bạn bè, rồi tự nhủ xe nhỏ, chạy chậm, chắc không ai để ý. Câu hỏi về xe 50cc nồng độ cồn nghe có vẻ là chuyện kẽ hở pháp lý, nhưng câu trả lời ngắn gọn là không có kẽ hở nào. Bài này giải thích vì sao xe 50cc không được đối xử nhẹ hơn khi có cồn, và quan trọng hơn, cách lên kế hoạch để tối liên hoan kết thúc an toàn.
 
 ## Xe 50cc nồng độ cồn: luật không chia theo phân khối
@@ -59,7 +61,7 @@ Câu hỏi tìm chỗ gửi xe qua đêm ở khu phố cổ đã có bài riêng
 
 ## Nếu chiếc xe 50cc là xe thuê
 
-Với xe thuê, gửi xe lại một đêm hoàn toàn được, nhưng bạn nên nhắn cho tiệm biết xe đang gửi ở đâu, nhất là khi sáng hôm sau là ngày trả xe. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên mở cửa từ 09:00 đến 21:00, nên nếu cần thay đổi lịch trả hay hỏi cách lấy xe, hãy gọi số 0942467674 trong khung giờ này. Thời gian và chi phí nếu cần hỗ trợ giao nhận phải được xác nhận trước, không có giao nhận ngoài giờ hoạt động.
+Với xe thuê, gửi xe lại một đêm hoàn toàn được, nhưng bạn nên nhắn cho tiệm biết xe đang gửi ở đâu, nhất là khi sáng hôm sau là ngày trả xe. Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên mở cửa từ 09:00 đến 21:00, nên nếu cần thay đổi lịch trả hay hỏi cách lấy xe, hãy gọi số 0942467674 trong khung giờ này. Thời gian và chi phí nếu cần hỗ trợ giao nhận phải được xác nhận trước, không có giao nhận ngoài giờ hoạt động.
 
 Đừng lấy xe quá sớm vào sáng hôm sau chỉ vì vội trả. Cồn có thể còn trong hơi thở sau một đêm uống nhiều, chuyện này được phân tích kỹ trong bài [đêm trước uống nhiều, sáng sau có bị xử lý nồng độ cồn không](/an-toan-phap-ly/2026/10/07/dem-truoc-uong-nhieu-sang-sau-co-bi-xu-ly-nong-do-con-khong/). Còn nếu đã lỡ bị lập biên bản khi đang đi xe thuê, các bước cần báo cửa hàng nằm ở bài [trình chủ xe thuê khi bị xử lý nồng độ cồn](/an-toan-phap-ly/2026/09/28/trinh-chu-xe-thue-khi-bi-xu-ly-nong-do-con/).
 

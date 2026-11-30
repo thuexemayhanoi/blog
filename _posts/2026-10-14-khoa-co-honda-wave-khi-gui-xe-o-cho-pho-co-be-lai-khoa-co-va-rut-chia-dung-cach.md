@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Khóa cổ xe Wave là việc chỉ mất vài giây, nhưng lại hay bị bỏ qua đúng vào lúc cần nhất: khi bạn ghé chợ Đồng Xuân mua ít đồ khô, tạt vào chợ Long Biên lúc sáng sớm hay dừng trước một quán bún trên vỉa hè phố cổ "chỉ năm phút thôi". Chiếc Wave thuê nhẹ, dễ dắt, lại giống hệt hàng chục chiếc khác đang đỗ quanh đó, nên một chiếc xe không khóa cổ là mục tiêu rất dễ. Bài này không giảng lại cơ chế ổ khóa xe số, mà đi theo đúng những tình huống dừng xe ở chợ và phố cổ Hoàn Kiếm: khi nào khóa, khóa thế nào cho chắc, làm gì với chìa và vé gửi xe.
+Cách khóa cổ xe Wave gồm năm bước: tắt máy, bẻ lái hết sang trái, ấn chìa rồi xoay sang nấc khóa cổ, lắc thử thấy tay lái cứng là đã khóa, cuối cùng rút chìa mang theo. Toàn bộ chỉ mất vài giây.
+
+Thế nhưng thao tác này hay bị bỏ qua đúng vào lúc cần nhất: khi bạn ghé chợ Đồng Xuân mua ít đồ khô, tạt vào chợ Long Biên lúc sáng sớm hay dừng trước một quán bún trên vỉa hè phố cổ "chỉ năm phút thôi". Chiếc Wave thuê nhẹ, dễ dắt, lại giống hệt hàng chục chiếc khác đang đỗ quanh đó, nên một chiếc xe không khóa cổ là mục tiêu rất dễ. Bài này không giảng lại cơ chế ổ khóa xe số, mà đi theo đúng những tình huống dừng xe ở chợ và phố cổ Hoàn Kiếm: khi nào khóa, khóa thế nào cho chắc, làm gì với chìa và vé gửi xe.
 
 ## Ba kiểu dừng xe và lúc nào phải khóa cổ xe Wave
 
@@ -79,7 +81,7 @@ Khi dùng khóa đĩa, lưu ý:
 
 Khi quay lại bãi, đưa vé trước rồi mới dắt xe, để người trông xe đối chiếu. Mở khóa theo chiều ngược lại: cắm chìa, xoay ra khỏi nấc khóa cổ, đánh tay lái về giữa. Nếu chìa hơi kẹt do tay lái đang tì vào chốt, nhúc nhích nhẹ tay lái trong khi xoay chìa, đừng dùng sức bẻ.
 
-Trước khi nổ máy, nhìn nhanh: gương đúng góc, khóa đĩa đã tháo. Lỡ mất vé hoặc làm rơi chìa, hãy báo người trông xe và gọi cửa hàng cho thuê xe để được hướng dẫn, đừng tự xử lý ổ khóa. Bài [chìa khóa xe thuê: hỏi chìa phụ và cách báo khi lỡ làm mất](/thue-xe/2026/10/11/chia-khoa-xe-thue-hoi-chia-phu-va-cach-bao-khi-lo-lam-mat/) nói rõ nên làm gì trong trường hợp này.
+Trước khi nổ máy, nhìn nhanh: gương đúng góc, khóa đĩa đã tháo. Lỡ mất vé hoặc làm rơi chìa, hãy báo người trông xe và gọi cửa hàng cho thuê xe để được hướng dẫn, đừng tự xử lý ổ khóa. Xe thuê ở Nguyễn Tú thì gọi số 0942 467 674. Bài [chìa khóa xe thuê: hỏi chìa phụ và cách báo khi lỡ làm mất](/thue-xe/2026/10/11/chia-khoa-xe-thue-hoi-chia-phu-va-cach-bao-khi-lo-lam-mat/) nói rõ nên làm gì trong trường hợp này.
 
 ## Tóm lại
 

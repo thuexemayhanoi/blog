@@ -14,7 +14,9 @@ article_id: BLG-02097
 writer: W1
 ---
 
-Chiều thứ Sáu bạn ghé cửa hàng đồ nhựa, mua sáu chiếc ghế cho buổi giỗ sáng Chủ nhật. Trả tiền thì nhanh, nhưng chở ghế nhựa gập trên xe máy về tới nhà mà không rụng chiếc nào mới là chuyện khó. Ghế nhẹ nên ai cũng chủ quan, song cả chồng ghế vừa to bản vừa bắt gió, gặp đoạn xóc là trượt khỏi yên.
+Cách chở ghế nhựa gập trên xe máy cho chắc: gập từng chiếc cho khớp vào nấc, chồng cùng chiều thành một khối, bó hai vòng dây chun, đặt dọc trên giá sau rồi buộc hai dây chéo và một dây dọc vào khung sắt.
+
+Chiều thứ Sáu bạn ghé cửa hàng đồ nhựa, mua sáu chiếc ghế cho buổi giỗ sáng Chủ nhật. Trả tiền thì nhanh, còn chở ghế bằng xe máy về tới nhà mà không rụng chiếc nào mới khó. Ghế nhẹ nên ai cũng chủ quan, song cả chồng ghế vừa to bản vừa bắt gió, gặp đoạn xóc là trượt khỏi yên.
 
 ## Chở ghế nhựa gập trên xe máy: một chuyến được mấy chiếc
 

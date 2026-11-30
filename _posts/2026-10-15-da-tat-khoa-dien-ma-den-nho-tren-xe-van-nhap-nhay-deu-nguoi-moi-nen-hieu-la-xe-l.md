@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đèn nháy khi tắt khóa xe ga là điều làm nhiều người mới lo: vừa khóa xe, dựng xe ở nhà trọ hoặc khách sạn thì một chiếc đèn nhỏ trên đồng hồ vẫn nhấp nháy đều, và bạn không biết đó là xe lỗi, sắp hết điện hay chỉ là đèn báo chống trộm. Bài nói điều các hãng xe mô tả về loại đèn này, cách phân biệt đèn nháy khi khóa điện tắt với đèn nháy khi khóa điện bật, ba điều nên quan sát, cách quay video gửi tiệm và khi nào cần hỏi. Đây là mô tả chung, không thay sách hướng dẫn của xe.
+Đèn nháy khi tắt khóa xe ga thường không phải lỗi: ở nhiều xe, đó là đèn báo hệ thống chống trộm đang hoạt động; theo tài liệu Honda và Yamaha dẫn bên dưới, đèn nháy đều sau khi tắt khóa điện và thôi nháy sau khoảng 24 giờ. Đèn nháy khi khóa điện đang bật, hoặc khi xe không đề được, mới là dấu hiệu cần hỏi tiệm.
+
+Chuyện này làm nhiều người mới lo: vừa khóa xe, dựng xe ở nhà trọ hoặc khách sạn thì một chiếc đèn nhỏ trên đồng hồ vẫn nhấp nháy đều, và bạn không biết đó là xe lỗi, sắp hết điện hay chỉ là đèn báo chống trộm. Bài nói điều các hãng xe mô tả về loại đèn này, cách phân biệt đèn nháy khi khóa điện tắt với đèn nháy khi khóa điện bật, ba điều nên quan sát, cách quay video gửi tiệm và khi nào cần hỏi. Đây là mô tả chung, không thay sách hướng dẫn của xe.
 
 Bài không biết xe ga bạn thuê là dòng nào, có hệ thống chống trộm hay không, và không chẩn đoán lỗi. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -23,7 +25,7 @@ Bài không biết xe ga bạn thuê là dòng nào, có hệ thống chống tr
 
 Nhiều xe có hệ thống chống khởi động bằng mã chìa, thường gọi là immobilizer. Trang giới thiệu hệ thống H.I.S.S. của Honda toàn cầu mô tả một đèn LED đỏ trên đồng hồ nháy mỗi hai giây trong 24 giờ đầu sau khi đỗ xe, để báo hệ thống chống trộm đang hoạt động. Sách hướng dẫn của một mẫu xe ga Yamaha (YP250R) viết rằng sau khi vặn khóa về OFF và qua 30 giây, đèn bắt đầu nháy để cho biết hệ thống đã bật; sau 24 giờ đèn thôi nháy nhưng hệ thống vẫn hoạt động. Nguồn: [Honda Global, Tech Views Vol.4](https://global.honda/en/tech/Tech_Views_Vol4_Honda_Ignition_security_system_HISS/) và [sách hướng dẫn Yamaha YP250R](https://www.bike-parts-yam.com/thumbs/y/pdf/37p-f819d-e1.pdf).
 
-Hiểu đơn giản: một đèn nhỏ nháy đều khi khóa điện đã tắt thường là dấu hiệu hệ thống chống trộm đang hoạt động ở nhiều xe, và đó là điều bình thường. Nhưng cách nháy và thời gian nháy khác nhau tùy hãng và đời xe, nên bài chỉ nêu cách hiểu chung, không khẳng định cho xe bạn.
+Tắt khóa rồi đèn vẫn nháy có sao không? Hiểu đơn giản: một đèn nhỏ nháy đều khi khóa điện đã tắt thường là dấu hiệu hệ thống chống trộm đang hoạt động ở nhiều xe, và đó là điều bình thường. Nhưng cách nháy và thời gian nháy khác nhau tùy hãng và đời xe, nên bài chỉ nêu cách hiểu chung, không khẳng định cho xe bạn.
 
 ## Đèn nháy khi khóa điện bật là chuyện khác: xem sách hướng dẫn hoặc hỏi tiệm
 

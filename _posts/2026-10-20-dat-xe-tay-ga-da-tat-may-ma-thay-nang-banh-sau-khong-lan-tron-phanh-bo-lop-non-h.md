@@ -14,7 +14,9 @@ article_id: BLG-05658
 writer: W2
 writer_session: s-claudeb-w2
 ---
-Bạn tắt máy, xuống dắt xe vào ngõ thì thấy xe ì như kéo bao cát, vừa buông tay là xe đứng khựng lại. Dắt xe ga bị nặng kiểu đó gần như luôn có nguyên nhân cụ thể: lốp non, phanh bó, nồi sau dính, hoặc còn vướng thứ gì ở bánh. Dưới đây là cách tôi vẫn hướng dẫn khách thuê xe tự phân biệt trong vài phút, và biết lúc nào phải dừng hẳn để gọi tiệm.
+Dắt xe ga bị nặng khi đã tắt máy, bánh sau không lăn trơn, thường do một trong bốn nguyên nhân: lốp non, phanh sau bó, nồi sau dính, hoặc còn vướng khóa đĩa, vật lạ ở bánh. Bánh sau nóng, có mùi khét hoặc xe tự nhích khi chưa vặn ga là lúc phải dừng hẳn và gọi tiệm.
+
+Bạn tắt máy, xuống dắt xe vào ngõ thì thấy xe ì như kéo bao cát, vừa buông tay là xe đứng khựng lại. Dắt xe bị nặng kiểu đó gần như luôn có nguyên nhân cụ thể, khác với độ đầm tay vốn có của xe ga. Dưới đây là cách tôi vẫn hướng dẫn khách thuê xe tự phân biệt trong vài phút, và biết lúc nào phải dừng hẳn để gọi tiệm.
 
 ## Dắt xe ga bị nặng đến mức nào thì là bất thường
 
