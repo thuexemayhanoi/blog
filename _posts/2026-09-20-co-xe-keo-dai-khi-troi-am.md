@@ -39,7 +39,7 @@ Thời điểm nổ xe cũng đáng chú ý: ngày nồm thường trưa chiều
 
 ## Khi nào là hỏng thật sự
 
-Ranh giới giữa ẩm tạm thời và hỏng thật sự nằm ở các dấu hiệu sau: xe khó nổ cả những ngày khô ráo, đề có tiếng nhưng máy không hề hụt hơi, bugi tháo ra thấy điện cực mòn hoặc muội đen ướt, hoặc nổ xong chạy bị giật cục như thiếu lửa. Các dấu hiệu đó báo bugi hết tuổi, dây cao áp nứt, hoặc cuộn đánh lửa yếu, và việc cần làm là mang xe tới thợ chứ không phải chờ trời nắng.
+Ranh giới giữa ẩm tạm thời và hỏng thật sự nằm ở các dấu hiệu sau: xe khó nổ cả những ngày khô ráo, đề có tiếng nhưng máy không hề hụt hơi, bugi tháo ra thấy điện cực mòn hoặc muội đen ướt, hoặc nổ xong chạy bị giật cục như thiếu lửa. Các dấu hiệu đó báo [bugi hết tuổi](/xe-may/2026/10/29/bugi-yeu-tren-xe-thue-dai-ngay-dau-hieu-kho-no-may-rung-khi-de-khong-tai-hut-ga/), dây cao áp nứt, hoặc cuộn đánh lửa yếu, và việc cần làm là mang xe tới thợ chứ không phải chờ trời nắng.
 
 Một cách tự kiểm tra thô với người có que bugi: tháo bugi gắn lại vào mũ, đặt thân bugi chạm khung kim loại, đề máy và nhìn khe điện cực. Tia lửa xanh mạnh đều là hệ đánh lửa khỏe, tia lửa đỏ yếu hoặc không có là đã tìm ra thủ phạm. Làm việc này ở nơi thoáng, không có xăng đổ, và cẩn thận vì vẫn là điện cao áp.
 

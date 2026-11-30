@@ -23,11 +23,11 @@ Không nên đưa ra con số chính xác áp dụng cho mọi trường hợp, 
 
 ## Vật lạ cắm trong gai lốp: xử lý thế nào
 
-Đinh, đinh ốc, mảnh kim loại nhỏ cắm trong gai lốp là phát hiện phổ biến khi kiểm tra. Quy tắc xử lý: nếu vật cắm còn nằm nguyên và lốp chưa xẹp, đừng rút ra ở giữa đường, bởi vật cắm có thể đang bịt kín lỗ thủng; hãy đi chậm tới điểm sửa lốp gần nhất hoặc gọi cửa hàng. Nếu lốp đã xẹp dần, dừng ở nơi an toàn thay vì cố đi tiếp, vì bánh lốp non chạy thêm chỉ vài trăm mét cũng đủ hỏng luôn vỏ lốp. Kiểm tra vật lạ nên thành thói quen mỗi lần lau xe hoặc đổ xăng: một vòng quanh xe, mắt quét bề mặt lốp trước sau, mất chưa tới một phút.
+Đinh, đinh ốc, mảnh kim loại nhỏ cắm trong gai lốp là phát hiện phổ biến khi kiểm tra. Quy tắc xử lý: nếu vật cắm còn nằm nguyên và lốp chưa xẹp, đừng rút ra ở giữa đường, bởi vật cắm có thể đang bịt kín lỗ thủng; hãy [đi chậm tới điểm sửa lốp gần nhất](/kinh%20nghi%E1%BB%87m/2026/09/19/xu-ly-thung-lop-khi-di-xe-thue/) hoặc gọi cửa hàng. Nếu lốp đã xẹp dần, dừng ở nơi an toàn thay vì cố đi tiếp, vì bánh lốp non chạy thêm chỉ vài trăm mét cũng đủ hỏng luôn vỏ lốp. Kiểm tra vật lạ nên thành thói quen mỗi lần lau xe hoặc đổ xăng: một vòng quanh xe, mắt quét bề mặt lốp trước sau, mất chưa tới một phút.
 
 ## Lốp non hơi: kẻ thù âm thầm
 
-Lốp non nhẹ không nhìn ra bằng mắt nhưng cảm nhận được: xe đầm tay lái hơn, cua nặng hơn, và ăn xăng tăng lên. Với xe máy thuê, áp suất đúng thường ghi trên tem dán gần cổ lọc gió hoặc khung xe, còn chuẩn phổ biến của các dòng xe số nhỏ nằm quanh ngưỡng bơm thông thường; khi không chắc, nhân viên trạm xăng hoặc tiệm sửa gần nhà có thể kiểm tra và bơm giúp trong vài phút. Việc bơm đúng áp suất đều đặn, khoảng mỗi tuần một lần hoặc sau mỗi chặng dài, giúp lốp mòn đều, xe ăn ít xăng hơn, và quan trọng nhất là phanh và bám đường hoạt động đúng thiết kế.
+Lốp non nhẹ không nhìn ra bằng mắt nhưng cảm nhận được: xe đầm tay lái hơn, cua nặng hơn, và ăn xăng tăng lên. Với xe máy thuê, [áp suất đúng thường ghi trên tem dán](/xe-may/2026/10/14/bom-lop-xe-tay-ga-o-hang-sua-ven-duong-doc-tem-ap-suat-va-tranh-bom-qua-cang-hoa/) gần cổ lọc gió hoặc khung xe, còn chuẩn phổ biến của các dòng xe số nhỏ nằm quanh ngưỡng bơm thông thường; khi không chắc, nhân viên trạm xăng hoặc tiệm sửa gần nhà có thể kiểm tra và bơm giúp trong vài phút. Việc bơm đúng áp suất đều đặn, khoảng mỗi tuần một lần hoặc sau mỗi chặng dài, giúp lốp mòn đều, xe ăn ít xăng hơn, và quan trọng nhất là phanh và bám đường hoạt động đúng thiết kế.
 
 Cẩn thận với thái độ bơm càng căng càng tốt: lốp căng quá làm mặt lốp phồng, giảm diện tích bám, và làm xe nảy mạnh qua ổ gà, dễ gây trượt khi vào cua hoặc phanh trên đường ẩm.
 

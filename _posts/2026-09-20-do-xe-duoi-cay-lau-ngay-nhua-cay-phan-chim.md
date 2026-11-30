@@ -35,7 +35,7 @@ Khi lịch trình buộc phải để xe dưới cây nhiều giờ, một tấm
 
 ## Vệ sinh vết nhựa cây an toàn
 
-Với vết nhựa cây đã dính, nguyên tắc là làm mềm trước, không cào. Nước ấm và xà phòng dịu nhẹ làm mềm được các vệt mỏng mới. Với vệt dày hơn, nhúng khăn ấm đắp lên một lúc rồi lau theo chiều tròn nhẹ. Tránh các dung môi mạnh, dung dịch tẩy rửa công nghiệp hoặc các mẹo pha chế tại nhà lên bề mặt sơn và nhựa của xe, vì bạn không biết chất đó tác động thế nào với lớp sơn của dòng xe đang thuê. Nếu vết cứng đầu không ra, đây là việc đáng mang xe tới nơi cho thuê hỏi cách xử lý, vì họ quen với các vết này trên xe của mình.
+Với vết nhựa cây đã dính, nguyên tắc là làm mềm trước, không cào. [Nước ấm và xà phòng dịu nhẹ](/chia%20s%E1%BA%BB/2026/09/19/rua-xe-thue-khi-nao-va-nhu-the-nao/) làm mềm được các vệt mỏng mới. Với vệt dày hơn, nhúng khăn ấm đắp lên một lúc rồi lau theo chiều tròn nhẹ. Tránh các dung môi mạnh, dung dịch tẩy rửa công nghiệp hoặc các mẹo pha chế tại nhà lên bề mặt sơn và nhựa của xe, vì bạn không biết chất đó tác động thế nào với lớp sơn của dòng xe đang thuê. Nếu vết cứng đầu không ra, đây là việc đáng mang xe tới nơi cho thuê hỏi cách xử lý, vì họ quen với các vết này trên xe của mình.
 
 ## Cẩn thận với kính visor và các bề mặt nhựa
 
@@ -43,11 +43,11 @@ Kính visor của mũ bị dính nhựa cây cần được đối xử còn nh�
 
 ## Khi trả xe có vết ố từ cây
 
-Trước ngày trả, đi một vòng quanh xe dưới ánh sáng tốt và nhìn các vết ố còn lại. Lau những gì làm được bằng nước và khăn mềm, chụp ảnh hiện trạng xe để có tư liệu so sánh nếu cần. Nếu có vết ố mà bạn lo là ảnh hưởng, chủ động nhắc tới với nơi cho thuê lúc trả xe kèm giải thích: đỗ dưới cây, vệt nhựa đã lau nhưng còn bóng mờ nhẹ. Sự chủ động này luôn tạo ra cuộc trao đổi dễ chịu hơn việc im lặng rồi để bên cho thuê phát hiện. Với các vết ố nhẹ chưa ảnh hưởng lớp sơn, đa số các bên cho thuê không lấy làm chuyện lớn.
+Trước ngày trả, đi một vòng quanh xe dưới ánh sáng tốt và nhìn các vết ố còn lại. Lau những gì làm được bằng nước và khăn mềm, [chụp ảnh hiện trạng xe](/thue-xe/nhan-tra-xe/) để có tư liệu so sánh nếu cần. Nếu có vết ố mà bạn lo là ảnh hưởng, chủ động nhắc tới với nơi cho thuê lúc trả xe kèm giải thích: đỗ dưới cây, vệt nhựa đã lau nhưng còn bóng mờ nhẹ. Sự chủ động này luôn tạo ra cuộc trao đổi dễ chịu hơn việc im lặng rồi để bên cho thuê phát hiện. Với các vết ố nhẹ chưa ảnh hưởng lớp sơn, đa số các bên cho thuê không lấy làm chuyện lớn.
 
 ## Đỗ dưới cây so với các lựa chọn khác
 
-Cuối cùng, hãy đặt chỗ đỗ dưới cây vào bức tranh chung. Bãi gửi có mái che vẫn là lựa chọn ưu tiên cho các lần đỗ lâu, từ chi phí gửi nhỏ so với rủi ro. Chỗ nắng gắt giữa trưa tốt hơn chỗ cây rỉ nhựa. Chỗ dưới cây đẹp nhất là cây cho bóng mát, ít rụng, không tiết nhựa, và bạn chỉ đỗ vài giờ. Với người đi hằng ngày, việc ghi nhớ vài gốc cây tốt và vài gốc cây cần tránh trên tuyến của mình là kiến thức nhỏ nhưng dùng mỗi ngày. Biết chỗ đỗ của mình cũng là một phần của việc biết đường.
+Cuối cùng, hãy đặt chỗ đỗ dưới cây vào bức tranh chung. [Bãi gửi có mái che](/ky-nang/gui-xe-va-giu-xe/) vẫn là lựa chọn ưu tiên cho các lần đỗ lâu, từ chi phí gửi nhỏ so với rủi ro. Chỗ nắng gắt giữa trưa tốt hơn chỗ cây rỉ nhựa. Chỗ dưới cây đẹp nhất là cây cho bóng mát, ít rụng, không tiết nhựa, và bạn chỉ đỗ vài giờ. Với người đi hằng ngày, việc ghi nhớ vài gốc cây tốt và vài gốc cây cần tránh trên tuyến của mình là kiến thức nhỏ nhưng dùng mỗi ngày. Biết chỗ đỗ của mình cũng là một phần của việc biết đường.
 
 
 

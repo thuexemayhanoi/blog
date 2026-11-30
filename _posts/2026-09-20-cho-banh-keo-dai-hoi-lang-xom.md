@@ -25,9 +25,9 @@ Dán một mảnh băng keo nhỏ qua nắp hộp và thân hộp của từng h
 
 ## Treo và buộc lên xe
 
-Hai túi hai bên hông treo vào móc cốp sau hoặc quấn dây qua yên sau, quai túi buộc kép để không tuột khi xe rung. Hai túi phải nằm ở vị trí mà chân người ngồi sau vẫn đặt được lên bàn đạp, không treo quá thấp lết mặt đường, không quá cao che đèn hậu. Đèn hậu bị hàng che là lỗi thường gặp của chuyến đi hội và là lý do các xe theo sau không thấy mình phanh.
+[Hai túi hai bên hông](/ky-nang/2026/10/15/tui-treo-hong-hai-ben-xe-may-cho-chuyen-dai-lap-sao-khong-cham-ong-xa-banh-sau-v/) treo vào móc cốp sau hoặc quấn dây qua yên sau, quai túi buộc kép để không tuột khi xe rung. Hai túi phải nằm ở vị trí mà chân người ngồi sau vẫn đặt được lên bàn đạp, không treo quá thấp lết mặt đường, không quá cao che đèn hậu. Đèn hậu bị hàng che là lỗi thường gặp của chuyến đi hội và là lý do các xe theo sau không thấy mình phanh.
 
-Các hộp lớn hơn gói trên nóc cốp, chồng không quá hai lớp, và toàn bộ chồng hàng buộc bằng hai vòng dây chéo. Chồng hàng trên cốp làm trọng tâm cao, nên tốc độ vào cua phải hạ tương ứng, nghiêng xe ít hơn bình thường và chấp nhận quỹ đạo rộng.
+Các hộp lớn hơn gói trên nóc cốp, chồng không quá hai lớp, và toàn bộ chồng hàng [buộc bằng hai vòng dây chéo](/ky-nang/2026/10/15/nut-that-day-du-khi-cho-do-bang-xe-may-nut-siet-tang-do-nut-chot-va-nut-go-nhanh/). Chồng hàng trên cốp làm trọng tâm cao, nên tốc độ vào cua phải hạ tương ứng, nghiêng xe ít hơn bình thường và chấp nhận quỹ đạo rộng.
 
 Trà, rượu, nước mắm các chai lọ đóng riêng vào thùng thấp cứng, để ở vị trí thấp nhất của xe (sàn trước nếu vừa, hoặc đáy của túi hông), vì các chai là phần nặng nhất và đặt cao làm xe lắc. Chai đậy nắp kép bằng nilon buộc cổ, chống rò rọc khi xe nghiêng qua đường gập.
 
@@ -57,7 +57,7 @@ Cuối ngày hội, hàng hồi kèm theo các quà nông sản mới: bó rau, 
 
 Các món chế biến sẵn đồ hội như giò chả mua tại hội, xin người bán bọc kín hai lớp và để chúng ở vị trí tách biệt với các hộp bánh khô, vì dầu mỡ thấm qua giấy là làm hỏng luôn bao bì của hàng kề bên.
 
-Với người thuê xe để đi hội: chọn loại xe có móc treo chắc và cốp sâu, và thông báo trước với nơi cho thuê về việc chở hàng nhẹ cồng kềnh để được tư vấn loại phù hợp. Trả xe đúng giờ hẹn sau ngày hội cũng là phép lịch sự giữ cho mối quan hệ thuê mướn lâu dài được dễ dàng, vì ngày hội là ngày mọi người cùng cần xe.
+Với người thuê xe để đi hội: chọn loại xe có móc treo chắc và cốp sâu, và thông báo trước với nơi cho thuê về việc chở hàng nhẹ cồng kềnh để được tư vấn loại phù hợp. [Trả xe đúng giờ hẹn](/thue-xe/nhan-tra-xe/) sau ngày hội cũng là phép lịch sự giữ cho mối quan hệ thuê mướn lâu dài được dễ dàng, vì ngày hội là ngày mọi người cùng cần xe.
 
 Cũng nên nhớ số điện thoại của vài người trong làng sẽ gặp, vì đường làng nhỏ có thể bị cắt đoạn vì rước kiệu hay bày hội, và một cuộc gọi hỏi lối vòng từ người trong cuộc tiết kiệm cả tiếng mò mẫm với hai túi hàng trên xe.
 

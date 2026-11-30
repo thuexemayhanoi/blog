@@ -15,7 +15,7 @@ Gầm cầu và hầm chui là những đoạn đường có không gian giao th
 
 ## Ánh sáng thay đổi đột ngột: cú sốc thị giác ngắn nhưng nguy hiểm
 
-Yếu tố rủi ro lớn nhất khi vào gầm cầu ban ngày là cú chuyển sáng tối: từ nắng gắt ngoài đường bước vào bóng râm dưới gầm cầu, mắt cần vài giây để thích nghi, và trong vài giây đó, mắt bạn gần như không thấy chi tiết: ổ gà, vũng nước, xe máy dừng, người đi bộ. Cách xử lý là chủ động giảm tốc trước khi vào gầm, không phải vì đường xấu mà để mua cho mắt khoảng thời gian thích nghi ở tốc độ thấp. Khi ra khỏi gầm, cú chuyển tối sáng diễn ra nhanh hơn và nhẹ hơn, nhưng vẫn đáng để ý với những ai mắt nhạy cảm với ánh sáng.
+Yếu tố rủi ro lớn nhất khi vào gầm cầu ban ngày là cú chuyển sáng tối: từ nắng gắt ngoài đường bước vào bóng râm dưới gầm cầu, mắt cần vài giây để thích nghi, và trong vài giây đó, mắt bạn gần như không thấy chi tiết: ổ gà, vũng nước, xe máy dừng, người đi bộ. Cách xử lý là [chủ động giảm tốc trước khi vào gầm](/ky-nang/2026/10/10/di-xe-may-qua-ham-chui-vao-dung-lan-va-mo-den-som/), không phải vì đường xấu mà để mua cho mắt khoảng thời gian thích nghi ở tốc độ thấp. Khi ra khỏi gầm, cú chuyển tối sáng diễn ra nhanh hơn và nhẹ hơn, nhưng vẫn đáng để ý với những ai mắt nhạy cảm với ánh sáng.
 
 Ngược lại, ban đêm vấn đề đảo ngược: gầm cầu có đèn vàng muối hoặc đèn led màu, làm màu sắc của đồ vật méo mó so với ngoài đường, và các vệt ẩm trên mặt đường gần như vô hình cho tới khi bánh xe lướt qua. Đi đêm qua gầm cầu cần tốc độ thấp hơn và khoảng cách dài hơn với xe trước.
 
@@ -43,11 +43,11 @@ Một số hầm chui có biển cấm xe tải hoặc cấm theo giờ, và m�
 
 ## Bảo dưỡng và kiểm tra xe khi hay đi gầm cầu
 
-Các tuyến thường xuyên qua gầm cầu và hầm chui có một đặc điểm: xe liên tục trải qua chu kỳ ướt khô, bụi ẩm, và phanh nhiều. Nếu kỳ thuê của bạn chủ yếu đi các tuyến kiểu này, đáng để ý hai việc. Một là lốp: mặt đường trơn gầm cầu làm nhiệm vụ của gai lốp trở nên quan trọng hơn; nếu thấy gai lốp mòn phẳng, báo cửa hàng để kiểm tra. Hai là phanh: phanh đĩa ngâm ẩm lâu ngày có thể kêu hoặc ăn nhẹ hơn thường lệ; một vòng thử phanh ở chỗ vắng mỗi sáng trước khi vào tuyến chính là cách theo dõi đơn giản mà hiệu quả. Phát hiện sớm các thay đổi nhỏ này giúp bạn trao đổi với cửa hàng kịp thời, trước khi chúng trở thành sự cố giữa gầm cầu đông người.
+Các tuyến thường xuyên qua gầm cầu và hầm chui có một đặc điểm: xe liên tục trải qua chu kỳ ướt khô, bụi ẩm, và phanh nhiều. Nếu kỳ thuê của bạn chủ yếu đi các tuyến kiểu này, đáng để ý hai việc. Một là lốp: mặt đường trơn gầm cầu làm nhiệm vụ của gai lốp trở nên quan trọng hơn; nếu thấy gai lốp mòn phẳng, báo cửa hàng để kiểm tra. Hai là phanh: phanh đĩa ngâm ẩm lâu ngày có thể kêu hoặc ăn nhẹ hơn thường lệ; một vòng thử phanh ở chỗ vắng mỗi sáng trước khi vào tuyến chính là cách theo dõi đơn giản mà hiệu quả. Phát hiện sớm các thay đổi nhỏ này giúp bạn [trao đổi với cửa hàng kịp thời](/thue-xe/su-co/), trước khi chúng trở thành sự cố giữa gầm cầu đông người.
 
 ## Trời mưa to: gầm cầu và thời điểm khó nhất
 
-Ngày mưa to là lúc gầm cầu thể hiện đầy đủ tính cách của mình: dòng xe từ mọi hướng đổ về tránh ngập, người đi bộ dồn xuống gầm vì vỉa hè trên bị ngập, và phần trũng của hầm bắt đầu giữ nước. Nếu bạn vào gầm trong lúc mưa vừa dồn, hãy chuẩn bị tinh thần rằng đoạn trũng có thể đã thành vũng: giảm tốc thật sâu trước đoạn trũng, đi theo vệt bánh xe cũ, giữ ga đều và tuyệt đối không dừng giữa vũng. Nếu vũng quá sâu hoặc không nhìn rõ đáy, chấp nhận chờ ở đầu hầm theo hàng xe đang chờ cũng an toàn hơn liều mình băng qua. Nước bắn từ bánh xe trước trong hầm kín làm tầm nhìn của bạn giảm mạnh, nên khoảng cách với xe trước trong mưa phải nhân đôi.
+Ngày mưa to là lúc gầm cầu thể hiện đầy đủ tính cách của mình: dòng xe từ mọi hướng đổ về tránh ngập, người đi bộ dồn xuống gầm vì vỉa hè trên bị ngập, và phần trũng của hầm bắt đầu giữ nước. Nếu bạn vào gầm trong lúc mưa vừa dồn, hãy chuẩn bị tinh thần rằng đoạn trũng có thể đã thành vũng: giảm tốc thật sâu trước đoạn trũng, đi theo vệt bánh xe cũ, giữ ga đều và tuyệt đối không dừng giữa vũng. Nếu [vũng quá sâu hoặc không nhìn rõ đáy](/kinh%20nghi%E1%BB%87m/2026/09/19/di-xe-thue-qua-duong-ngap-nuoc-sau-mua/), chấp nhận chờ ở đầu hầm theo hàng xe đang chờ cũng an toàn hơn liều mình băng qua. Nước bắn từ bánh xe trước trong hầm kín làm tầm nhìn của bạn giảm mạnh, nên khoảng cách với xe trước trong mưa phải nhân đôi.
 
 ## Gầm cầu là bài học đi chậm
 

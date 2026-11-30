@@ -32,7 +32,7 @@ Nếu điều kiện cho phép, giữ số cũ thêm một khoảng thời gian 
 
 ## Những tình huống giữa kỳ bị ảnh hưởng
 
-Hãy hình dung các tình huống thường gặp giữa kỳ: nơi cho thuê nhắn xác nhận giờ giao xe thêm lần, bạn cần báo sự cố nhỏ, hoặc bạn muốn hỏi về gia hạn. Nếu số đổi mà chưa báo, cuộc gọi từ số mới có thể bị nghi là số lạ, và tin nhắn của bạn có thể không được đối chiếu với kỳ thuê đang diễn ra. Về phía bạn, nếu nơi cho thuê gọi tới số cũ trong một sự cố, cuộc gọi đó chẳ
+Hãy hình dung các tình huống thường gặp giữa kỳ: nơi cho thuê nhắn xác nhận giờ giao xe thêm lần, bạn cần [báo sự cố nhỏ](/thue-xe/su-co/), hoặc bạn muốn hỏi về gia hạn. Nếu số đổi mà chưa báo, cuộc gọi từ số mới có thể bị nghi là số lạ, và tin nhắn của bạn có thể không được đối chiếu với kỳ thuê đang diễn ra. Về phía bạn, nếu nơi cho thuê gọi tới số cũ trong một sự cố, cuộc gọi đó chẳ
 ng tới được ai. Mất vài phút xác minh danh tính trong tình huống gấp là phiền toái có thể tránh hoàn toàn bằng một tin nhắn báo trước. Đây là lý do các bước trong bài này nên làm trong ngày bạn quyết định đổi số, không phải cuối tuần sau.
 
 ## Cập nhật trong ghi chú cá nhân của kỳ thuê
@@ -50,7 +50,7 @@ n của bạn với đúng kỳ thuê đang mở, đặc biệt khi nơi cho thu
 
 ## Cẩn trọng với tin nhắn mạo danh sau khi đổi số
 
-Khoảng thời gian quanh việc đổi số cũng là lúc nên đề cao cảnh giác với tin nhắn lạ. Khi bạn vừa thông báo số mới cho nhiều người, bạn dễ có thói quen tin rằng mọi tin nhắn tới số mới đều liên quan đến việc này. Nếu nhận được tin nhắn nhắc thanh toán, đổi thông tin hợp đồng hoặc yêu cầu chuyển khoản từ một số lạ xưng là nơi cho thuê, hãy chủ động gọi lại số đã lưu từ trước để xác nhận, thay vì trả lời ngay trong cuộc trò chuyện. Nguyên tắc chung là các thay đổi về tiền bạc và hợp đồng luôn nên được xác nhận qua kênh bạn đã dùng từ đầu kỳ, chứ không chỉ qua một số mới xuất hiện.
+Khoảng thời gian quanh việc đổi số cũng là lúc nên đề cao cảnh giác với tin nhắn lạ. Khi bạn vừa thông báo số mới cho nhiều người, bạn dễ có thói quen tin rằng mọi tin nhắn tới số mới đều liên quan đến việc này. Nếu nhận được tin nhắn nhắc thanh toán, đổi thông tin hợp đồng hoặc yêu cầu chuyển khoản từ một số lạ xưng là nơi cho thuê, hãy chủ động [gọi lại số đã lưu từ trước](/thue-xe/2026/10/15/tiem-bat-ngo-nhan-doi-so-tai-khoan-nhan-coc-dau-hieu-zalo-bi-chiem-va-cach-xac-m/) để xác nhận, thay vì trả lời ngay trong cuộc trò chuyện. Nguyên tắc chung là các thay đổi về tiền bạc và hợp đồng luôn nên được xác nhận qua kênh bạn đã dùng từ đầu kỳ, chứ không chỉ qua một số mới xuất hiện.
 
 ## Kết lại
 

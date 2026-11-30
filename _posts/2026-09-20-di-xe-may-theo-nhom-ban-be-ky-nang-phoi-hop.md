@@ -27,7 +27,7 @@ Khoảng cách giữa các xe trong nhóm nên giữ ở mức nhìn thấy rõ 
 
 ## Liên lạc khi di chuyển
 
-Liên lạc trong nhóm chỉ nên dùng hai kênh: tín hiệu bằng tay trước khi đến ngã rẽ, và dừng hẳn khi cần nói chuyện. Dùng điện thoại, tai nghe hay nói chuyện trực tiếp khi đang chạy đều là nguồn phân tán nguy hiểm, và hành vi sử dụng thiết bị âm thanh khi lái xe cũng nằm trong những gì pháp luật không cho phép. Trước khi xuất phát, thống nhất bộ hiệu tay tối giản: chỉ tay trái sang trái là đoàn rẽ trái, giơ cao là phanh gấp phía trước, vỗ nhẹ lên nón là có vấn đề cần dừng. Càng ít hiệu lệnh, càng dễ nhớ khi cần.
+Liên lạc trong nhóm chỉ nên dùng hai kênh: tín hiệu bằng tay trước khi đến ngã rẽ, và dừng hẳn khi cần nói chuyện. Dùng điện thoại, tai nghe hay nói chuyện trực tiếp khi đang chạy đều là nguồn phân tán nguy hiểm, và hành vi [sử dụng thiết bị âm thanh khi lái xe](/an-toan-phap-ly/2026/10/16/deo-tai-nghe-mo-loa-bluetooth-nghe-chi-duong-khi-chay-xe-may-o-ha-noi-luat-cam-t/) cũng nằm trong những gì pháp luật không cho phép. Trước khi xuất phát, thống nhất bộ hiệu tay tối giản: chỉ tay trái sang trái là đoàn rẽ trái, giơ cao là phanh gấp phía trước, vỗ nhẹ lên nón là có vấn đề cần dừng. Càng ít hiệu lệnh, càng dễ nhớ khi cần.
 
 Với các chặng dài, thống nhất trước điểm dừng kế tiếp: trạm xăng, quán nước, ngã tư lớn. Như vậy kể cả khi đoàn bị cắt bởi đèn đỏ, người tụt sau biết rõ đích để tự đi tới thay vì cố đuổi kịp bằng cách chạy nhanh hoặc vượt ẩu. Mỗi điểm dừng cũng là lúc kiểm tra đoàn đủ người chưa, xăng còn bao nhiêu, và có ai mệt hay không.
 
@@ -35,7 +35,7 @@ Với các chặng dài, thống nhất trước điểm dừng kế tiếp: tr�
 
 Kịch bản nên bàn trước: nếu một xe thủng lốp, hết xăng hoặc hỏng máy giữa đường, cả nhóm làm gì? Quy trình gợi ý như sau: xe gặp sự cố bật xi nhan, giảm tốc và tấp vào lề an toàn; xe phía sau đi cùng hỗ trợ; phần còn lại của đoàn đi chậm về điểm dừng kế tiếp đã thống nhất và đợi ở đó, thay vì cả nhóm dừng ngay giữa đường gây tắc và nguy hiểm. Người dẫn đường nên nhớ vị trí dừng của xe sự cố để quay lại nếu cần.
 
-Với xe thuê, sự cố giữa đường nên được báo cho cửa hàng qua điện thoại càng sớm càng tốt, vì cửa hàng biết xe của mình và có hướng dẫn xử lý phù hợp. Ghi lại tình huống bằng vài tấm ảnh cũng giúp phần giao dịch về sau rõ ràng. Không tháo dỡ linh kiện của xe thuê để tự sửa chữa vặt, vì ranh giới trách nhiệm sẽ mờ đi ngay khi bạn mở tua vít.
+Với xe thuê, sự cố giữa đường nên được [báo cho cửa hàng qua điện thoại](/thue-xe/su-co/) càng sớm càng tốt, vì cửa hàng biết xe của mình và có hướng dẫn xử lý phù hợp. Ghi lại tình huống bằng vài tấm ảnh cũng giúp phần giao dịch về sau rõ ràng. Không tháo dỡ linh kiện của xe thuê để tự sửa chữa vặt, vì ranh giới trách nhiệm sẽ mờ đi ngay khi bạn mở tua vít.
 
 ## Kích thước nhóm và lúc nên tách đoàn
 
@@ -49,7 +49,7 @@ Trước khi cả nhóm xuất phát, một vòng kiểm tra nhanh từng xe: x�
 
 ## Tốc độ, đường và thời tiết thay đổi tính toán của đoàn
 
-Mọi nguyên tắc trên đều phải nới rộng khi điều kiện đường xấu đi. Trời mưa, mặt đường trơn và tầm nhìn giảm, khoảng cách giữa các xe cần nới thêm, tốc độ chung hạ xuống, và các điểm dừng nên dày hơn bình thường. Đường đèo hoặc đường đê có nhiều khúc khuất thì đoàn nên kéo về đội hình một hàng sát hơn, mỗi xe theo đúng vết bánh của xe trước. Ngược lại, khi vào đoạn đường trường thẳng vắng, đoàn có thể nới thoải mái hơn, nhưng người dẫn đường vẫn phải giữ vai trò điều tiết, vì đường thoáng chính là lúc người ta dễ mở ga quá đà rồi mất liên lạc với phần đoàn phía sau. Gió lớn cũng là yếu tố ít ai tính trước: gió ngang thổi mạnh trên các cây cầu và đoạn lộ thiên khiến xe rung lắc, đi hai xe cạnh nhau càng nguy hiểm. Đoàn biết đọc điều kiện và tự điều chỉnh là đoàn đi được xa. Người dẫn đường nên chủ động hô rõ mỗi lần thay đổi tốc độ hoặc đội hình, để cả nhóm cùng biết và không ai bị bỏ lại sau một cú phanh bất ngờ của xe phía trước.
+Mọi nguyên tắc trên đều phải nới rộng khi điều kiện đường xấu đi. [Trời mưa, mặt đường trơn và tầm nhìn giảm](/ky-nang/2026/10/11/di-xe-may-theo-nhom-ban-thi-gap-mua-giu-doi-hinh-va-diem-hen-lai-the-nao/), khoảng cách giữa các xe cần nới thêm, tốc độ chung hạ xuống, và các điểm dừng nên dày hơn bình thường. Đường đèo hoặc đường đê có nhiều khúc khuất thì đoàn nên kéo về đội hình một hàng sát hơn, mỗi xe theo đúng vết bánh của xe trước. Ngược lại, khi vào đoạn đường trường thẳng vắng, đoàn có thể nới thoải mái hơn, nhưng người dẫn đường vẫn phải giữ vai trò điều tiết, vì đường thoáng chính là lúc người ta dễ mở ga quá đà rồi mất liên lạc với phần đoàn phía sau. Gió lớn cũng là yếu tố ít ai tính trước: gió ngang thổi mạnh trên các cây cầu và đoạn lộ thiên khiến xe rung lắc, đi hai xe cạnh nhau càng nguy hiểm. Đoàn biết đọc điều kiện và tự điều chỉnh là đoàn đi được xa. Người dẫn đường nên chủ động hô rõ mỗi lần thay đổi tốc độ hoặc đội hình, để cả nhóm cùng biết và không ai bị bỏ lại sau một cú phanh bất ngờ của xe phía trước.
 
 ## Đoàn đến cùng nhau mới là đến
 

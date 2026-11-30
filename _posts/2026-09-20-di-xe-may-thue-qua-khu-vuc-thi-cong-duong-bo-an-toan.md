@@ -19,7 +19,7 @@ Hà Nội đang mở rộng và nâng cấp đường sá liên tục, nên chuy
 
 ## Đọc biển báo và rào chắn trước khi vào đoạn thi công
 
-Trước mỗi đoạn thi công thường có biển cảnh báo, biển chỉ dẫn đi tạm và hàng rào định hướng. Hãy đọc biển ngay từ khi nhìn thấy, chứ không đợi đến sát rào mới xử lý, bởi lúc đó bạn đã mất khoảng cách để đổi làn. Biển thường cho biết bên nào đang mở, bên nào bị chặn, xe máy được dẫn về làn nào. Nếu biển chỉ dẫn mâu thuẫn với đèn tín hiệu của người điều phối, ưu tiên theo người điều phối trực tiếp, vì bố trí thi công thay đổi theo ngày thậm chí theo ca.
+Trước mỗi đoạn thi công thường có biển cảnh báo, biển chỉ dẫn đi tạm và hàng rào định hướng. Hãy đọc biển ngay từ khi nhìn thấy, chứ không đợi đến sát rào mới xử lý, bởi lúc đó bạn đã mất khoảng cách để đổi làn. Biển thường cho biết bên nào đang mở, bên nào bị chặn, xe máy được dẫn về làn nào. Nếu [biển chỉ dẫn mâu thuẫn với đèn tín hiệu](/an-toan-phap-ly/2026/10/16/bien-bao-den-tin-hieu-va-nguoi-dieu-khien-giao-thong-chi-dan-khac-nhau-xe-may-ph/) của người điều phối, ưu tiên theo người điều phối trực tiếp, vì bố trí thi công thay đổi theo ngày thậm chí theo ca.
 
 Một chi tiết đáng chú ý: nhiều đoạn thi công ban đêm rào chắn được dời, ban sáng dựng lại theo hình khác với hôm trước. Đừng dựa vào trí nhớ của lần đi trước; cứ coi mỗi lần qua khu thi công là một lần mới.
 
@@ -31,7 +31,7 @@ Với xe máy thuê, cần nhớ thêm một điểm: lốp xe thuê thường k
 
 ## Giữ khoảng cách với xe tải và máy thi công
 
-Xe tải chở vật liệu trong khu thi công ra vào liên tục, gầm cao, điểm mù lớn, và tài xế đang chú ý vào cổng bãi chứ không phải vào xe máy nhỏ phía sau. Đừng bám sát hông xe tải chờ vượt trong khu thi công: xe có thể quay đầu đột ngột hoặc lùi vào bãi mà không đoán trước được. Khi vượt, hãy quan sát thật rõ phía trước có đủ khoảng trống và báo hiệu cho tài xế biết bằng còi ngắn trước khi tiến lên.
+[Xe tải chở vật liệu trong khu thi công](/ky-nang/2026/10/15/quanh-cong-cong-truong-lon-xe-ben-ra-vao-bun-dat-keo-ra-mat-duong-va-bui-mu-khi/) ra vào liên tục, gầm cao, điểm mù lớn, và tài xế đang chú ý vào cổng bãi chứ không phải vào xe máy nhỏ phía sau. Đừng bám sát hông xe tải chờ vượt trong khu thi công: xe có thể quay đầu đột ngột hoặc lùi vào bãi mà không đoán trước được. Khi vượt, hãy quan sát thật rõ phía trước có đủ khoảng trống và báo hiệu cho tài xế biết bằng còi ngắn trước khi tiến lên.
 
 Máy ủi, máy trải nhựa, máy đầm khi đang hoạt động thường di chuyển chậm và bất ngờ. Chúng có quyền đi giữa đường theo hướng công việc, và chiếc xe máy bên cạnh chỉ có một lựa chọn an toàn: giảm tốc thật sâu hoặc dừng nhường. Đừng cố len khe giữa máy thi công và rào chắn, vì khe đó có thể đóng lại bất cứ lúc nào khi máy dịch chuyển.
 
@@ -49,7 +49,7 @@ Ban đêm, rủi ro của khu thi công tăng lên nhiều: biển báo khó đ�
 
 ## Trả xe sau ngày đi qua nhiều khu thi công
 
-Cuối ngày, nếu chặng đường của bạn đã đi qua vài khu thi công, xe thuê thường bám nhiều bụi bẩn hơn ngày thường: bụi đất ken vào các khe hông xe, bánh xe dính bùn khô, lưới lọc gió trước bị che một lớp mỏng. Đây là lúc đáng dành năm phút cuối ngày lau nhanh các phần dễ thấy, không phải để xe đẹp mà để bạn và cửa hàng dễ nhận diện các vết trầy xước mới nếu có, tránh tranh cãi lúc trả xe. Nước bùn khô trên bánh và che chắn sau cũng nên được lau, vì để lâu nó cứng lại, rơi vào lúc chạy tạo tiếng kêu lạ khiến bạn lo lắng không cần thiết.
+Cuối ngày, nếu chặng đường của bạn đã đi qua vài khu thi công, xe thuê thường bám nhiều bụi bẩn hơn ngày thường: bụi đất ken vào các khe hông xe, bánh xe dính bùn khô, lưới lọc gió trước bị che một lớp mỏng. Đây là lúc đáng dành năm phút cuối ngày lau nhanh các phần dễ thấy, không phải để xe đẹp mà để bạn và cửa hàng dễ nhận diện các vết trầy xước mới nếu có, [tránh tranh cãi lúc trả xe](/thue-xe/nhan-tra-xe/). Nước bùn khô trên bánh và che chắn sau cũng nên được lau, vì để lâu nó cứng lại, rơi vào lúc chạy tạo tiếng kêu lạ khiến bạn lo lắng không cần thiết.
 
 Ngoài ra, khi đi qua khu thi công, hãy để ý tiếng của xe trong chặng về: nếu có tiếng lạch cạch đều hoặc cảm giác bánh trước đập nhẹ, khả năng có đá dăm hoặc que sắt nhỏ vướng vào vành. Dừng kiểm tra bánh khi an toàn, dùng tay hoặc que nhỏ gỡ dị vật ra khỏi gai lốp trước khi tiếp tục. Đá nhỏ kẹt lâu trong gai lốp có thể xuyên dần vào trong ruột, và đó là loại hỏng hóc không ai muốn gặp với xe thuê.
 

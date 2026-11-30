@@ -39,7 +39,7 @@ Nếu balo để trên bậu chân sau, dùng dây chun hai vòng và luôn đ�
 
 ## Kịch bản quay ở bãi xe và lề đường
 
-Điểm dừng xe cũng là điểm rủi ro. Khi quay tại các khu đông người như chợ đêm, phố đi bộ, việc để nguyên balo máy ảnh trên yên xe dù chỉ vài phút là mời gọi rủi ro. Mang balo theo người, hoặc nếu cả ekip phải để đồ, phân công một người trông. Bãi gửi xe có người trông giữ an toàn hơn lề đường, nhưng balo máy ảnh vẫn nên được lấy ra trước khi giao xe cho bãi, vì bãi gửi không chịu trách nhiệm về đồ để trong cốp.
+Điểm dừng xe cũng là điểm rủi ro. Khi quay tại các khu đông người như chợ đêm, phố đi bộ, việc để nguyên balo máy ảnh trên yên xe dù chỉ vài phút là mời gọi rủi ro. Mang balo theo người, hoặc nếu cả ekip phải để đồ, phân công một người trông. [Bãi gửi xe có người trông](/ky-nang/gui-xe-va-giu-xe/) giữ an toàn hơn lề đường, nhưng balo máy ảnh vẫn nên được lấy ra trước khi giao xe cho bãi, vì bãi gửi không chịu trách nhiệm về đồ để trong cốp.
 
 Trước khi giao xe cho bãi, một lượt kiểm nhanh: chốt nắp balo, khóa kéo kéo hết chiều, các ngăn nhỏ đã đóng. Thói quen này mất ba mươi giây và ngăn đúng các tình huống quen thuộc của người quay phim: filter rơi tại bãi xe, thẻ nhớ bỏ quên trong ngăn phụ, thân máy để lên nóc cốp rồi lên đường.
 

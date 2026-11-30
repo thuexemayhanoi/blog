@@ -19,7 +19,7 @@ Nếu khu trọ có nhiều người chung chỗ để xe, vị trí không ph�
 
 ## Đêm mưa và bài toán che chắn
 
-Mùa mưa, một chiếc xe để qua đêm ngoài trời có thể ướt sũng mà chủ nhân chỉ biết vào sáng ra. Với xe thuê, các thiệt hại tích tụ của nhiều đêm mưa không lớn nhưng đủ nhận ra: yên thấm nước, gương mờ, cảm biến và ổ khóa ẩm gây khó nổ hoặc khó mở. Cách phòng đơn giản là một tấm bạt hoặc áo trùm xe, loại có thể gấp gọn vào cốp khi không dùng. Khi phủ, che kỹ phần đầu xe nơi tập trung điện và khóa, buộc đáy thoáng để hơi ẩm thoát ra, và cẩn thận không che kín hoàn toàn trong thời gian dài vì hơi đọng cũng hại. Nếu không có mái che nào, việc sắm một tấm bạt riêng cho kỳ thuê là khoản chi nhỏ đáng giá.
+Mùa mưa, một chiếc xe để qua đêm ngoài trời có thể ướt sũng mà chủ nhân chỉ biết vào sáng ra. Với xe thuê, các thiệt hại tích tụ của nhiều đêm mưa không lớn nhưng đủ nhận ra: yên thấm nước, gương mờ, cảm biến và ổ khóa ẩm gây khó nổ hoặc khó mở. Cách phòng đơn giản là [một tấm bạt hoặc áo trùm xe](/thue-xe/2026/10/15/xe-thue-thang-phai-do-ngoai-troi-ca-thang-ao-trum-che-yen-va-giu-dan-nhua-dong-h/), loại có thể gấp gọn vào cốp khi không dùng. Khi phủ, che kỹ phần đầu xe nơi tập trung điện và khóa, buộc đáy thoáng để hơi ẩm thoát ra, và cẩn thận không che kín hoàn toàn trong thời gian dài vì hơi đọng cũng hại. Nếu không có mái che nào, việc sắm một tấm bạt riêng cho kỳ thuê là khoản chi nhỏ đáng giá.
 
 ## Ổ khóa, chìa khóa và phòng mất cắp
 
@@ -31,11 +31,11 @@ Buổi sáng đi làm là lúc mọi sơ hở đêm qua hiện ra: xe bị xe kh
 
 ## Chuột, mèo và các vị khách đêm
 
-Một điều ít ai nói khi để xe qua đêm ngoài trời ở khu trọ: các vị khách không mời mà đến. Chuột có thể cắn các dây điện mềm, làm nghẽn lọc gió hoặc làm tổ trong các khe kín, mèo có thể nằm lên yên ấm và để lại vết bẩn, và côn trùng làm tổ trong ống xả. Các dấu hiệu buổi sáng như tiếng khởi động khác thường, vết cắn trên dây, hay ổ rác nhỏ trong gầm xe đều đáng báo cho nơi cho thuê sớm kèm ảnh. Phòng ngừa thì đơn giản: đỗ xa các bãi rác, các bụi cây rậm, và các ống cống mở, những chỗ các vị khách này yêu thích.
+Một điều ít ai nói khi để xe qua đêm ngoài trời ở khu trọ: các vị khách không mời mà đến. [Chuột có thể cắn các dây điện mềm](/thue-xe/2026/10/15/chuot-can-day-dien-xe-may-de-qua-dem-o-nha-tro-dau-hieu-nhan-biet-va-cach-phong/), làm nghẽn lọc gió hoặc làm tổ trong các khe kín, mèo có thể nằm lên yên ấm và để lại vết bẩn, và côn trùng làm tổ trong ống xả. Các dấu hiệu buổi sáng như tiếng khởi động khác thường, vết cắn trên dây, hay ổ rác nhỏ trong gầm xe đều đáng báo cho nơi cho thuê sớm kèm ảnh. Phòng ngừa thì đơn giản: đỗ xa các bãi rác, các bụi cây rậm, và các ống cống mở, những chỗ các vị khách này yêu thích.
 
 ## Làm việc với chủ trọ về chỗ để xe
 
-Mỗi khu trọ một quy định: có nơi có bãi riêng, có nơi thu phí giữ xe, có nơi để tự do và tự chịu. Ngày đầu nhận trọ, hãy hỏi rõ chỗ để xe được phép, giờ đóng cổng nếu có, và có ai trông đêm không. Nếu bạn đang thuê xe máy theo tháng, các thông tin này thậm chí đáng cân nhắc ngay từ lúc chọn trọ, vì một chỗ để xe an toàn khiến cả kỳ thuê yên tâm bớt một nửa. Khi có sự cố mất cắp hoặc hư hỏng trong khu, báo chủ trọ trước tiên để họ nắm và có thể hỗ trợ xem camera nếu khu có.
+Mỗi khu trọ một quy định: có nơi có bãi riêng, có nơi thu phí giữ xe, có nơi để tự do và tự chịu. Ngày đầu nhận trọ, hãy hỏi rõ chỗ để xe được phép, giờ đóng cổng nếu có, và có ai trông đêm không. Nếu bạn đang [thuê xe máy theo tháng](/thue-xe/thue-thang/), các thông tin này thậm chí đáng cân nhắc ngay từ lúc chọn trọ, vì một chỗ để xe an toàn khiến cả kỳ thuê yên tâm bớt một nửa. Khi có sự cố mất cắp hoặc hư hỏng trong khu, báo chủ trọ trước tiên để họ nắm và có thể hỗ trợ xem camera nếu khu có.
 
 ## Với hàng xóm cùng để xe
 

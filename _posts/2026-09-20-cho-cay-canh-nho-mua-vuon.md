@@ -47,7 +47,7 @@ Cây mới chở về trải qua sốc vận chuyển, biểu hiện vài ngày 
 
 ## Chở nhiều chậu trong một chuyến
 
-Người ghiền cây thường mua một lúc vài chậu nhỏ, và cách xếp quyết định cả chuyến. Nguyên tắc xếp: chậu nặng nhất ở dưới cùng ngay trên bệ cốp, các chậu nhẹ chồng lên với lớp báo hoặc xốp giữa các tầng, và toàn bộ khối được buộc thành một đơn vị liền chứ không từng chậu riêng lẻ. Khối liền chia sẻ lực sốc cho nhau, còn chậu rời thì từng cái tự đập vào khung xe theo nhịp đường.
+Người ghiền cây thường mua một lúc vài chậu nhỏ, và cách xếp quyết định cả chuyến. Nguyên tắc xếp: [chậu nặng nhất ở dưới cùng](/ky-nang/2026/10/07/cho-chau-cay-tren-xe-may-sao-khong-do/) ngay trên bệ cốp, các chậu nhẹ chồng lên với lớp báo hoặc xốp giữa các tầng, và toàn bộ khối được buộc thành một đơn vị liền chứ không từng chậu riêng lẻ. Khối liền chia sẻ lực sốc cho nhau, còn chậu rời thì từng cái tự đập vào khung xe theo nhịp đường.
 
 Với các chậu đặt trong khay nhựa hoặc thùng xốp, lấp khoảng trống bằng rơm, bã dừa hoặc vỏ trấu xin ở vườn: vật liệu lấp giữ bầu không xê dịch, đồng thời giữ ẩm cho rễ trên đường dài. Thùng xốp đục lỗ thoát nước nhỏ ở đáy là container chở cây lý tưởng của dân chơi cây, và người bán vườn nhiều khi cho mượn hoặc bán giá rẻ.
 

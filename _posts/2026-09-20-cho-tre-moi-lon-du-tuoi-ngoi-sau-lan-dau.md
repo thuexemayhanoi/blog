@@ -15,11 +15,11 @@ Có một cột mốc ít ai nói tới nhưng ai cũng trải qua: buổi đầ
 
 ## Đánh giá con đã sẵn sàng chưa
 
-Độ tuổi là điều kiện cần chứ không phải đủ. Bên cạnh quy định về tuổi được chở trên xe máy, hãy nhìn thể chất và tâm lý của con: chân với chắc tới bậc chống hoặc điểm tựa hai bên, đủ lực bám giữ liên tục mười lăm phút, và quan trọng nhất là khả năng nghe và làm theo một quy tắc. Một đứa trẻ vung tay nói chuyện không ngừng khi đi bộ thì chưa thể ngồi sau yên tĩnh. Bài test đơn giản cho cả nhà: cho con đội mũ, ngồi lên yên xe đang dựng đứng trong nhà, giữ tay nắm hai phút mà không lộn xộn. Nếu con ngồi im được, con sẵn sàng bước tiếp. Nếu chưa, chờ thêm vài tháng không sao.
+Độ tuổi là điều kiện cần chứ không phải đủ. Bên cạnh [quy định về tuổi được chở trên xe máy](/an-toan-phap-ly/2026/10/07/tre-em-ngoi-tren-xe-may-can-dieu-kien-gi/), hãy nhìn thể chất và tâm lý của con: chân với chắc tới bậc chống hoặc điểm tựa hai bên, đủ lực bám giữ liên tục mười lăm phút, và quan trọng nhất là khả năng nghe và làm theo một quy tắc. Một đứa trẻ vung tay nói chuyện không ngừng khi đi bộ thì chưa thể ngồi sau yên tĩnh. Bài test đơn giản cho cả nhà: cho con đội mũ, ngồi lên yên xe đang dựng đứng trong nhà, giữ tay nắm hai phút mà không lộn xộn. Nếu con ngồi im được, con sẵn sàng bước tiếp. Nếu chưa, chờ thêm vài tháng không sao.
 
 ## Chọn mũ bảo hiểm đúng cho lần đầu
 
-Mũ của trẻ mới lớn là khoản đáng đầu tư, vì đầu trẻ lớn nhanh và cái mũ cũ của ba năm trước gần như chắc chắn đã chật. Mũ phải ôm vòng đầu, buộc chặt hai tua, không lệch khi lắc đầu. Trẻ thường chọn mũ theo màu và hình in, hãy lợi dụng điều đó: để con chọn màu con thích trong nhóm mũ đạt chuẩn, con sẽ thích đội hơn và ít vùng vằng mỗi sáng. Trước buổi chạy đầu tiên, cho con đội mũ ở nhà mười lăm phút để quen cảm giác, điều chỉnh dây trước gương. Một lỗi của cha mẹ là cài dây lỏng cho con dễ chịu, nhưng dây lỏng làm mũ tuột khỏi đúng vị trí khi cần đến nó nhất.
+Mũ của trẻ mới lớn là khoản đáng đầu tư, vì đầu trẻ lớn nhanh và cái mũ cũ của ba năm trước gần như chắc chắn đã chật. Mũ phải ôm vòng đầu, buộc chặt hai tua, không lệch khi lắc đầu. Trẻ thường chọn mũ theo màu và hình in, hãy lợi dụng điều đó: để con chọn màu con thích trong [nhóm mũ đạt chuẩn](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/), con sẽ thích đội hơn và ít vùng vằng mỗi sáng. Trước buổi chạy đầu tiên, cho con đội mũ ở nhà mười lăm phút để quen cảm giác, điều chỉnh dây trước gương. Một lỗi của cha mẹ là cài dây lỏng cho con dễ chịu, nhưng dây lỏng làm mũ tuột khỏi đúng vị trí khi cần đến nó nhất.
 
 ## Ba quy tắc phải thống nhất trước khi lên xe
 
@@ -31,7 +31,7 @@ Trước buổi chạy đầu, ngồi xuống với con và thống nhất ba qu
 
 ## Nâng độ khó chuyến đi theo bậc
 
-Sau buổi tập, hãy nâng độ khó từng bậc thay vì nhảy vọt. Tuần đầu chỉ chạy quãng gần, đường quen, tránh giờ cao điểm. Tuần sau thêm đoạn đường đông hơn nhưng vẫn quen thuộc. Sau đó mới tới quãng đường đi học với giờ cao điểm, khi con đã có vài chục chuyến nền tảng. Với các chuyến xa về quê hoặc đi chơi cuối tuần, chỉ cho con đi khi con đã quen chặng trong phố. Mỗi bậc nâng lên đều là một lần bạn quan sát: con còn đang ngọ nguậy sau mười phút không, con có tự nhiên buông một tay khi mệt không. Nghi ngờ thì hạ bậc, không phải đẩy bậc.
+Sau buổi tập, hãy nâng độ khó từng bậc thay vì nhảy vọt. Tuần đầu chỉ chạy quãng gần, đường quen, tránh giờ cao điểm. Tuần sau thêm đoạn đường đông hơn nhưng vẫn quen thuộc. Sau đó mới tới [quãng đường đi học với giờ cao điểm](/thue-xe/2026/10/14/cho-con-di-hoc-bang-xe-may-thue-thang-mu-tre-em-cach-ngoi-va-gio-don-o-cong-truo/), khi con đã có vài chục chuyến nền tảng. Với các chuyến xa về quê hoặc đi chơi cuối tuần, chỉ cho con đi khi con đã quen chặng trong phố. Mỗi bậc nâng lên đều là một lần bạn quan sát: con còn đang ngọ nguậy sau mười phút không, con có tự nhiên buông một tay khi mệt không. Nghi ngờ thì hạ bậc, không phải đẩy bậc.
 
 ## Cách xử lý khi con buồn ngủ hoặc mệt trên đường
 

@@ -35,7 +35,7 @@ Khi nhắn cho nơi cho thuê, mô tả theo cấu trúc: tình trạng đèn c�
 
 ## Không tự khắc phục bằng cách chế đèn
 
-Một số người nghĩ đến việc gắn đèn pin cầm tay hoặc đèn gắn ngoài mua vội. Với xe thuê, các phương án tự chế này không đáng làm: đèn gắn bằng dây thun rơi ra giữa đường, đèn pin cầm tay chiếm một tay, và các phụ kiện gắn tạm có thể làm xước hoặc hỏng chi tiết xe. Hơn nữa ánh sáng không đúng vị trí và góc chiếu còn gây chói cho người ngược chiều. Chi phí của một tối đi taxi hoặc xe công nghệ luôn nhỏ hơn rủi ro của một hệ thống chiếu sáng tự chế không đáng tin.
+Một số người nghĩ đến việc gắn đèn pin cầm tay hoặc [đèn gắn ngoài mua vội](/hoi-dap/2026/10/15/gan-them-den-tro-sang-den-led-hay-coi-to-len-xe-may-thue-di-phuot-co-bi-coi-la-s/). Với xe thuê, các phương án tự chế này không đáng làm: đèn gắn bằng dây thun rơi ra giữa đường, đèn pin cầm tay chiếm một tay, và các phụ kiện gắn tạm có thể làm xước hoặc hỏng chi tiết xe. Hơn nữa ánh sáng không đúng vị trí và góc chiếu còn gây chói cho người ngược chiều. Chi phí của một tối đi taxi hoặc xe công nghệ luôn nhỏ hơn rủi ro của một hệ thống chiếu sáng tự chế không đáng tin.
 
 ## Đèn có vấn đề lúc đang đi giữa đêm
 
@@ -47,7 +47,7 @@ Thói quen tốt với người hay đi tối là kiểm tra đèn trước khi 
 
 ## Đèn của xe thuê khác gì xe nhà
 
-Với xe nhà, bạn biết lịch sử của mỗi bóng đèn và tự quyết định khi nào thay. Với xe thuê, bạn không biết đèn đã được kiểm tra gần đây nhất lúc nào, và người trước bạn có thể đã để lại một tiếp xúc lỏng mà không ai biết. Đây là lý do việc kiểm tra đèn khi nhận xe quan trọng, và nếu nhận xe vào ban ngày cho kỳ thuê sẽ có nhiều chuyến tối, hãy yêu cầu kiểm tra đèn cùng với phanh và còi ngay tại cửa hàng. Một phút đứng ở cổng cửa hàng lúc nhận xe thay cho nhiều tin nhắn vội vàng về sau.
+Với xe nhà, bạn biết lịch sử của mỗi bóng đèn và tự quyết định khi nào thay. Với xe thuê, bạn không biết đèn đã được kiểm tra gần đây nhất lúc nào, và người trước bạn có thể đã để lại một tiếp xúc lỏng mà không ai biết. Đây là lý do việc [kiểm tra đèn khi nhận xe](/thue-xe/nhan-tra-xe/) quan trọng, và nếu nhận xe vào ban ngày cho kỳ thuê sẽ có nhiều chuyến tối, hãy yêu cầu kiểm tra đèn cùng với phanh và còi ngay tại cửa hàng. Một phút đứng ở cổng cửa hàng lúc nhận xe thay cho nhiều tin nhắn vội vàng về sau.
 
 
 

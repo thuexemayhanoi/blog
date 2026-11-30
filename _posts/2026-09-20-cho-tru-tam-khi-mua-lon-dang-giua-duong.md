@@ -17,7 +17,7 @@ Không cơn mưa nào báo trước đủ sớm ở Hà Nội, và tình huống
 
 Tiêu chí đầu tiên của chỗ trú mưa không phải là khô mà là an toàn. Tránh các chỗ trú ngay mép đường lớn: phần lề ướt trơn, các xe qua lại văng nước và các tình huống trượt va xảy ra nhiều nhất ở đúng các đoạn này. Chọn các chỗ lùi sâu vào hè phố, có mái hiên rộng, hoặc các không gian công cộng như hiên ngân hàng, mái vảy trước cửa hàng lớn, bãi gửi xe có mái. Cây to là chỗ trú tệ: nước chảy thành dòng theo tán, sét gió kèm theo, và cành gãy là rủi ro thật.
 
-Tuyệt đối không trú dưới các cầu vượt, gầm cầu gần lòng đường, hoặc các đoạn đường ngập đang chảy: nước ngập qua đường có thể đẩy xe và người. Nếu bắt buộc phải dừng giữa đường vì mưa quá lớn không thấy đường, bật đèn khẩn nếu có, lùi sát lề nhất có thể và đứng cạnh xe phía lề, không ngồi trên yên giữa dòng nước chảy.
+Tuyệt đối không trú dưới các cầu vượt, gầm cầu gần lòng đường, hoặc [các đoạn đường ngập đang chảy](/ky-nang/2026/10/04/chay-xe-qua-ngap-nuoc-sau-mua-to-o-ha-noi-vuot-hay-cho/): nước ngập qua đường có thể đẩy xe và người. Nếu bắt buộc phải dừng giữa đường vì mưa quá lớn không thấy đường, bật đèn khẩn nếu có, lùi sát lề nhất có thể và đứng cạnh xe phía lề, không ngồi trên yên giữa dòng nước chảy.
 
 ## Giữ xe trong lúc trú
 
@@ -29,7 +29,7 @@ Nếu trú ở hiên nhà dân hoặc cửa hàng, hỏi phép một câu rồi 
 
 Khi mưa đổ giữa chặng, thứ quý nhất không phải là bạn mà là đồ đạc, đặc biệt điện thoại, giấy tờ và các vật không được ướt. Nguyên tắc ba lớp: điện thoại và giấy tờ trong túi zip nhỏ, túi zip trong túi niêm, túi niêm đặt trong cốp hoặc trong cùng của balo. Ba lớp nghe thừa, nhưng mỗi lớp là một lần bảo hiểm, và chi phí của cả ba lớp rẻ hơn rất nhiều một điện thoại bị ngấm nước.
 
-Với áo mưa và đồ bảo hộ đang mặc ướt, khi trú lâu thì dỡ lớp ướt ngoài ra, đặc biệt nếu chờ hơn nửa tiếng: mặc áo ướt bó lâu làm mất nhiệt và khó chịu hơn nhiều so với thời gian tiết kiệm được. Vắt lớp ngoài lên tai xe hoặc móc gần đó cho ráo bớt, và giữ thân người khô để sẵn sàng đi tiếp khi mưa nhỏ.
+Với áo mưa và đồ bảo hộ đang mặc ướt, khi trú lâu thì dỡ lớp ướt ngoài ra, đặc biệt nếu chờ hơn nửa tiếng: [mặc áo ướt bó lâu làm mất nhiệt](/ky-nang/2026/10/15/bi-uot-mua-giua-duong-roi-lanh-run-thay-do-kho-giu-am-va-khi-nao-moi-chay-tiep/) và khó chịu hơn nhiều so với thời gian tiết kiệm được. Vắt lớp ngoài lên tai xe hoặc móc gần đó cho ráo bớt, và giữ thân người khô để sẵn sàng đi tiếp khi mưa nhỏ.
 
 ## Quyết định đi tiếp: đọc tín hiệu mưa
 
@@ -41,7 +41,7 @@ Các trường hợp không nên đi tiếp dù mưa đã nhỏ: sấm sét vẫ
 
 Về đến nơi sau chuyến mưa, đừng cất xe ngay vào chỗ kín: lau khô yên, tay lái, gương và khóa cổ, mở cốp ráo bớt nếu nước lọt vào. Các khe khóa và công tắc được lau khô ngay hôm đó hoạt động tốt hôm sau, còn để ẩm qua đêm là lúc rỉ sét bắt đầu. Với đồ đạc, lấy hết ra và phơi theo đúng trình tự đã bàn trong bài xử lý đồ bảo hộ ướt, ưu tiên giấy tờ và điện thoại trước khi thấm sâu.
 
-Nếu mưa hôm đó có mưa đá hoặc giông gió lớn và xe có dấu hiệu bất thường sau chuyến đi, như đèn chập chờn hay còi kêu đục, chụp ảnh các dấu hiệu và nhắn cửa hàng ngay tối hôm đó: báo sớm luôn giúp xử lý sớm, và cửa hàng kịp kiểm tra trước sáng hôm sau khi bạn còn cần xe đi làm.
+Nếu mưa hôm đó có mưa đá hoặc giông gió lớn và xe có dấu hiệu bất thường sau chuyến đi, như đèn chập chờn hay còi kêu đục, [chụp ảnh các dấu hiệu và nhắn cửa hàng](/thue-xe/su-co/) ngay tối hôm đó: báo sớm luôn giúp xử lý sớm, và cửa hàng kịp kiểm tra trước sáng hôm sau khi bạn còn cần xe đi làm.
 
 ## Các tình huống đặc biệt khi trú mưa
 

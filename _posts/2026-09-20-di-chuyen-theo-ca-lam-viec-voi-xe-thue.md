@@ -33,15 +33,15 @@ Về mặt pháp lý, điều khiển xe khi quá mệt mỏi, mất ngủ kéo 
 
 ## Gửi xe hai đầu cho người theo ca
 
-Ở nơi làm việc, người theo ca cần hỏi ban quản lý về chỗ đỗ ca đêm: nhiều khu công nghiệp và tòa nhà có bãi có người trực đêm, và đó là lựa chọn tốt hơn vỉa hè. Nếu bãi ca đêm không có, hỏi đồng nghiệp ca trước về chỗ hay đỗ nhất gần cửa, và chọn nơi có đèn. Ở đầu nhà, nguyên tắc cho người về khuya là chỗ đỗ phải cho phép bạn ra vào lúc nửa đêm mà không cần đánh thức ai hoặc mở cổng phức tạp; bãi có khóa cổng giờ giấu cứng nhắc tạo ra động lực đỗ tạm ngoài rìa, và đó chính là điểm rủi ro. Chủ đề chọn bãi gửi hai đầu nhà và công sở đã có bài riêng, nên ở đây chỉ nhấn một điều: với người theo ca, tiêu chí khung giờ mở của bãi ngang hàng với tiêu chí an toàn.
+Ở nơi làm việc, người theo ca cần hỏi ban quản lý về chỗ đỗ ca đêm: nhiều khu công nghiệp và tòa nhà có bãi có người trực đêm, và đó là lựa chọn tốt hơn vỉa hè. Nếu bãi ca đêm không có, hỏi đồng nghiệp ca trước về chỗ hay đỗ nhất gần cửa, và chọn nơi có đèn. Ở đầu nhà, nguyên tắc cho người về khuya là chỗ đỗ phải cho phép bạn ra vào lúc nửa đêm mà không cần đánh thức ai hoặc mở cổng phức tạp; bãi có khóa cổng giờ giấu cứng nhắc tạo ra động lực đỗ tạm ngoài rìa, và đó chính là điểm rủi ro. Chủ đề [chọn bãi gửi hai đầu nhà và công sở](/kinh%20nghi%E1%BB%87m/2026/09/19/gui-xe-dai-han-o-noi-o-va-noi-lam-viec/) đã có bài riêng, nên ở đây chỉ nhấn một điều: với người theo ca, tiêu chí khung giờ mở của bãi ngang hàng với tiêu chí an toàn.
 
 Một chi tiết nhỏ: giữ vé gửi xe loại có mốc thời gian, vì nó còn là bằng chứng xe của bạn đã về đến đâu vào lúc mấy giờ, thứ hữu ích nếu có bất kỳ câu chuyện nào về chiếc xe trong đêm.
 
 ## Giao nhận và các thủ tục giữa kỳ: xếp vào ban ngày
 
-Người theo ca thường nghỉ vào ngày thường, và đó chính là khoảng thời gian vàng cho mọi thủ tục với cửa hàng: nhận xe đầu kỳ, gia hạn tháng, bảo dưỡng giữa kỳ, kiểm tra lốp và nhớt, hoặc chụp lại hồ sơ xe. Cửa hàng làm việc từ chín giờ sáng đến chín giờ tối mỗi ngày, trùng rất khít với ngày nghỉ giữa hai ca của người lao động. Nguyên tắc lên lịch: mọi cuộc hẹn liên quan đến xe xếp vào khung giữa sáng hoặc giữa chiều của ngày nghỉ, tránh dựng sát giờ phải vào ca tiếp theo, vì mọi cuộc kiểm tra xe đều có thể kéo dài hơn dự kiến.
+Người theo ca thường nghỉ vào ngày thường, và đó chính là khoảng thời gian vàng cho mọi thủ tục với cửa hàng: nhận xe đầu kỳ, [gia hạn tháng](/thue-xe/thue-thang/), bảo dưỡng giữa kỳ, kiểm tra lốp và nhớt, hoặc chụp lại hồ sơ xe. Cửa hàng làm việc từ chín giờ sáng đến chín giờ tối mỗi ngày, trùng rất khít với ngày nghỉ giữa hai ca của người lao động. Nguyên tắc lên lịch: mọi cuộc hẹn liên quan đến xe xếp vào khung giữa sáng hoặc giữa chiều của ngày nghỉ, tránh dựng sát giờ phải vào ca tiếp theo, vì mọi cuộc kiểm tra xe đều có thể kéo dài hơn dự kiến.
 
-Với những đợt tăng ca dồn dập khiến bạn không thể đến trực tiếp, hãy trao đổi trước về phương án nhờ người nhà, và chuẩn bị cho họ đúng bộ thông tin đã được bàn trong bài về nhờ người thân nhận trả xe thuê hộ. Người làm ca đêm hay dùng cách này vào tháng cao điểm, và cách dùng an toàn là thông báo trước với cửa hàng thay vì tạo bất ngờ.
+Với những đợt tăng ca dồn dập khiến bạn không thể đến trực tiếp, hãy trao đổi trước về phương án nhờ người nhà, và chuẩn bị cho họ đúng bộ thông tin đã được bàn trong bài về [nhờ người thân nhận trả xe thuê hộ](/chia%20s%E1%BA%BB/2026/09/19/nho-nguoi-than-nhan-tra-xe-thue-ho/). Người làm ca đêm hay dùng cách này vào tháng cao điểm, và cách dùng an toàn là thông báo trước với cửa hàng thay vì tạo bất ngờ.
 
 
 ## Ăn uống và giữ nhiệt giữa các chuyến đêm

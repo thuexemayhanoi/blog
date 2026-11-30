@@ -23,7 +23,7 @@ Người mới đi xe máy ở Hà Nội thường nhìn xe phía trước. Ngư
 
 ## Vệt dầu, rêu và mặt đường trơn không rõ nguyên nhân
 
-Một nhóm cạm bẫy nguy hiểm hơn ổ gà vì không nhìn thấy được: vệt dầu nhỏ giọt từ các xe tải tại điểm dừng đèn đỏ, rêu mỏng mọc ở đoạn ít đi qua và luôn ẩm, và các mảng vá nhựa đường mới còn mềm khi trời nắng to. Chúng đều có chung một đặc điểm nhận dạng gián tiếp: mặt đường tối màu hơn vùng xung quanh một cách bất thường, hoặc bóng loáng khác thường so với lớp mặt đường chung quanh. Gặp các vệt này, mọi động tác cần nhẹ hơn: giảm ga từ từ, không nghiêng xe, không phanh mạnh, và tuyệt đối không tăng tốc. Với người đi xe thuê chưa quen xe, các mảng trơn này còn nguy hiểm gấp đôi vì phản ứng của bạn có thể mạnh hơn cần thiết.
+Một nhóm cạm bẫy nguy hiểm hơn ổ gà vì không nhìn thấy được: vệt dầu nhỏ giọt từ các xe tải tại điểm dừng đèn đỏ, rêu mỏng mọc ở đoạn ít đi qua và luôn ẩm, và các [mảng vá nhựa đường mới còn mềm](/ky-nang/2026/10/16/mat-duong-nhua-mem-va-bong-nhua-giua-trua-nang-gat-vi-sao-banh-xe-may-bam-kem-va/) khi trời nắng to. Chúng đều có chung một đặc điểm nhận dạng gián tiếp: mặt đường tối màu hơn vùng xung quanh một cách bất thường, hoặc bóng loáng khác thường so với lớp mặt đường chung quanh. Gặp các vệt này, mọi động tác cần nhẹ hơn: giảm ga từ từ, không nghiêng xe, không phanh mạnh, và tuyệt đối không tăng tốc. Với người đi xe thuê chưa quen xe, các mảng trơn này còn nguy hiểm gấp đôi vì phản ứng của bạn có thể mạnh hơn cần thiết.
 
 ## Vật rơi và chướng ngại di động
 
@@ -44,7 +44,7 @@ Một số loại vị trí tập trung bất thường mặt đường nhiều 
 
 ## Khi không thể né: xử lý đè lên ổ gà đúng cách
 
-Có những khoảnh khắc bạn phát hiện ổ gà ở khoảng cách không còn cho phép né, và lúc đó cách xử lý quan trọng hơn bản thân cái hố. Giảm ga ngay, giữ thẳng hướng bánh xe, nhấc nhẹ người lên khỏi yên để trọng lượng không dồn xuống bánh sau, và hai khuỷu tay chùng để tay lái tự dao động theo mặt đường. Tuyệt đối không phanh mạnh hoặc xoay tay lái giữa chừng, vì hai động tác này là nguyên nhân chính của các cú ngã khi đè lên hố. Xe đi qua hố với tư thế này thường chỉ xóc mạnh chứ không mất thăng bằng. Sau khi qua, dành vài giây cảm nhận xe có rung bất thường ở bánh trước hay sau không, vì lốp non hoặc mâm cong sau cú xóc lớn cần được xử lý sớm, nhất là khi bạn đang đi xe thuê và có trách nhiệm báo cho nơi cho thuê.
+Có những khoảnh khắc bạn phát hiện ổ gà ở khoảng cách không còn cho phép né, và lúc đó cách xử lý quan trọng hơn bản thân cái hố. Giảm ga ngay, giữ thẳng hướng bánh xe, nhấc nhẹ người lên khỏi yên để trọng lượng không dồn xuống bánh sau, và hai khuỷu tay chùng để tay lái tự dao động theo mặt đường. Tuyệt đối không phanh mạnh hoặc xoay tay lái giữa chừng, vì hai động tác này là nguyên nhân chính của các cú ngã khi đè lên hố. Xe đi qua hố với tư thế này thường chỉ xóc mạnh chứ không mất thăng bằng. Sau khi qua, dành vài giây cảm nhận xe có rung bất thường ở bánh trước hay sau không, vì lốp non hoặc mâm cong sau cú xóc lớn cần được xử lý sớm, nhất là khi bạn đang đi xe thuê và có trách nhiệm [báo cho nơi cho thuê](/thue-xe/su-co/).
 
 ## Luyện bằng cách nhận xét lại mỗi chuyến đi
 

@@ -17,7 +17,7 @@ Khác với mưa to, mưa dầm ít gây nguy hiểm tức thời nhưng gây t�
 
 ## Trang phục qua đợt mưa kéo dài
 
-Nguyên tắc số một của mưa dầm là phân biệt đồ đi mưa và đồ trong nhà, và không bao giờ trộn lẫn hai hệ thống này. Áo mưa đã ướt thì treo nơi thoáng, không nhét vào túi rồi mang theo hôm sau trong tình trạng ẩm, vì mặc áo mưa ẩm lên người khô là công thức bị cảm nhanh nhất. Nếu đi lại hằng ngày, nên có hai bộ áo mưa xoay vòng: một bộ đang phơi, một bộ mang theo. Chi phí không lớn nhưng đổi lại việc cả đợt mưa không phải mặc đồ ẩm lên người.
+Nguyên tắc số một của mưa dầm là phân biệt đồ đi mưa và đồ trong nhà, và không bao giờ trộn lẫn hai hệ thống này. [Áo mưa đã ướt thì treo nơi thoáng](/kinh%20nghi%E1%BB%87m/2026/09/19/xu-ly-ao-mua-va-do-bao-ho-uot/), không nhét vào túi rồi mang theo hôm sau trong tình trạng ẩm, vì mặc áo mưa ẩm lên người khô là công thức bị cảm nhanh nhất. Nếu đi lại hằng ngày, nên có hai bộ áo mưa xoay vòng: một bộ đang phơi, một bộ mang theo. Chi phí không lớn nhưng đổi lại việc cả đợt mưa không phải mặc đồ ẩm lên người.
 
 Găng tay và giày là hai điểm yếu kinh điển. Găng vải thấm nước rồi khô rất chậm, nên trong đợt mưa dầm nên chuyển hẳn sang găng nhựa hoặc găng có lớp chống nước, dù cầm lái kém nhạy hơn một chút. Giày thì đừng cố giữ khô tuyệt đối, điều đó bất khả thi trong tuần mưa liên tục; thay vào đó mang giày nhựa hoặc dép có quai hậu cho quãng đường đi mưa, và để đôi giày da hoặc vải đẹp ở công ty để thay vào lúc làm việc. Người khéo thì chuẩn bị sẵn một cặp tất dự phòng trong cốp, vì bàn chân ngâm ẩm cả ngày mới là nguyên nhân ốm phổ biến hơn mưa tạt vào mặt.
 
@@ -27,13 +27,13 @@ Khăn giấy, túi ni lông nhỏ, và một chiếc khăn lau mặt nên có m�
 
 Mưa dầm tạo ra thứ mặt đường đặc trưng: một lớp nhớp mỏng nước trộn bụi bẩn trơn như xà phòng, tồn tại liên tục chứ không chỉ lúc mưa rơi. Đi trong điều kiện này, tốc độ nên hạ xuống một mức và giữ ổn định, tránh tăng ga bất chợt và phanh gấp, vì bánh xe rất dễ mất độ bám trên lớp nhớp đó. Khoảng cách với xe phía trước cũng nên kéo dài hơn ngày thường, đặc biệt theo sau xe container hoặc xe tải, vì bụi nước từ bánh chúng bay vào mắt làm ta gần như mù trong một hai giây.
 
-Vạch kẻ đường sơn trắng, nắp cống, miếng vá nhựa đường là ba vị trí trơn nhất trên mặt đường ẩm, và chúng xuất hiện dày đặc ở nội thành. Tập thói quen nhìn trước ba bốn mét để tránh đặt bánh đúng vào các mảng đó, đặc biệt khi vào cua. Đây là kỹ năng nhỏ nhưng đi mưa dầm nhiều ngày thì nó trở thành phản xạ cứu người không biết bao nhiêu lần.
+[Vạch kẻ đường sơn trắng, nắp cống](/ky-nang/2026/10/15/vach-son-va-nap-cong-tron-sau-mua-dat-banh-xe-may-o-dau-de-khong-truot/), miếng vá nhựa đường là ba vị trí trơn nhất trên mặt đường ẩm, và chúng xuất hiện dày đặc ở nội thành. Tập thói quen nhìn trước ba bốn mét để tránh đặt bánh đúng vào các mảng đó, đặc biệt khi vào cua. Đây là kỹ năng nhỏ nhưng đi mưa dầm nhiều ngày thì nó trở thành phản xạ cứu người không biết bao nhiêu lần.
 
 Đồng thời cần chấp nhận một sự thật: trong tuần mưa, người và xe xung quanh đều ướt, đều vội, đều khó chịu. Xe buýt phun nước, taxi dừng đón khách không né, người đi bộ lách qua đường trong hiên nhà. Sự kiên nhẫn trong đợt mưa dầm vì thế là trang bị quan trọng không kém áo mưa, và giữ tâm thái bình thản giúp ta ra quyết định đúng hơn những người đang cáu.
 
 ## Xe máy bị ẩm: những hỏng nhỏ tích tụ
 
-Mưa dầm làm xe hỏng theo kiểu âm thầm. Còi, đèn, cúc đề, các phím bấm điện là những chỗ đầu tiên báo hiệu ẩm: khi nào bấm còi nghe rè rè, đề máy phải bấm hai ba lần, thì đó là hơi ẩm đã len vào các tiếp điểm. Với xe thuê, việc cần làm là báo lại cửa hàng để họ biết, chớ không nên tự tháo lắp hay xịt dung dịch tùy tiện. Với xe của mình thì lau khô sau mỗi ngày mưa, nhất là quanh khu ổ khóa và bảng điều khiển, là đủ để giảm phần lớn các trục trặc nhỏ.
+Mưa dầm làm xe hỏng theo kiểu âm thầm. Còi, đèn, cúc đề, các phím bấm điện là những chỗ đầu tiên báo hiệu ẩm: khi nào bấm còi nghe rè rè, đề máy phải bấm hai ba lần, thì đó là hơi ẩm đã len vào các tiếp điểm. Với xe thuê, việc cần làm là [báo lại cửa hàng để họ biết](/thue-xe/su-co/), chớ không nên tự tháo lắp hay xịt dung dịch tùy tiện. Với xe của mình thì lau khô sau mỗi ngày mưa, nhất là quanh khu ổ khóa và bảng điều khiển, là đủ để giảm phần lớn các trục trặc nhỏ.
 
 Dây côn và cáp ga cũng se kẹt hơn trong không khí ẩm, thể hiện ở cảm giác giật nhẹ khi vào số hoặc vòng tua không đều. Nhớt xích trong mưa dầm bị nước rửa trôi liên tục, nên chu kỳ xịt nhớt xích cần ngắn lại, có thể mỗi vài ngày một lần thay vì mỗi tuần. Người hay bỏ qua khâu này sẽ nghe xích kêu lạo xạo trước khi hỏng hóc thật.
 

@@ -15,7 +15,7 @@ Có những món đồ không nặng nhưng dài: một cây nhỏ mua về tr�
 
 ## Đánh giá vật dài trước khi chở
 
-Trước khi buộc bất cứ thứ gì, hãy nhìn vật đó theo ba phép đo: dài bao nhiêu so với thân xe, nặng bao nhiêu, và cồng kềnh thế nào. Một vật dài ngang thân xe cộng thêm hai đầu vừa đủ là ngưỡng dễ xử lý nhất. Vật dài gấp rưỡi thân xe trở lên thì hai đầu vươn quá xa khỏi tầm với, và mọi rung động nhỏ ở thân xe đều bị khuyếch đại thành vung vẩy lớn ở đầu vật. Trọng lượng phân bố cũng quan trọng: vật nặng nhất ở một đầu sẽ xoay thân xe theo nó mỗi khi bạn nghiêng. Với các vật vừa dài vừa nặng, hoặc dài gấp đôi xe, câu hỏi đúng không phải là buộc kiểu gì mà là có nên chở bằng xe máy hay không.
+Trước khi buộc bất cứ thứ gì, hãy nhìn vật đó theo ba phép đo: dài bao nhiêu so với thân xe, nặng bao nhiêu, và cồng kềnh thế nào. Một vật dài ngang thân xe cộng thêm hai đầu vừa đủ là ngưỡng dễ xử lý nhất. Vật dài gấp rưỡi thân xe trở lên thì hai đầu vươn quá xa khỏi tầm với, và mọi rung động nhỏ ở thân xe đều bị khuyếch đại thành vung vẩy lớn ở đầu vật. Trọng lượng phân bố cũng quan trọng: vật nặng nhất ở một đầu sẽ xoay thân xe theo nó mỗi khi bạn nghiêng. Với [các vật vừa dài vừa nặng](/kinh%20nghi%E1%BB%87m/2026/09/19/cho-qua-tai-tren-xe-thue/), hoặc dài gấp đôi xe, câu hỏi đúng không phải là buộc kiểu gì mà là có nên chở bằng xe máy hay không.
 
 ## Nguyên tắc buộc vật dài vào xe
 
@@ -43,7 +43,7 @@ Một số vật đơn giản không nên chở bằng xe máy, và nhận ra đ
 
 ## Xe máy thuê và việc chở vật dài
 
-Nếu bạn đang đi xe thuê, có thêm một lớp cân nhắc: mối buộc và va chạm của vật dài có thể để lại dấu trên xe không phải của bạn. Tránh buộc trực tiếp dây kim loại sắc hoặc vật có cạnh vào phần sơn, chèn khăn lót ở các điểm tiếp xúc. Nếu bạn có nhu cầu chở vật dài thường xuyên trong kỳ thuê, hãy trao đổi trước với nơi cho thuê để chọn loại xe phù hợp và thống nhất về tình trạng xe khi nhận và khi trả. Một vài dòng trao đổi trước luôn tốt hơn một vết xước được phát hiện lúc giao xe. Người cho thuê thường có kinh nghiệm về các tình huống chở đồ và có thể gợi ý cách chở hợp lý cho loại xe cụ thể bạn đang đi.
+Nếu bạn đang đi xe thuê, có thêm một lớp cân nhắc: mối buộc và va chạm của vật dài có thể để lại dấu trên xe không phải của bạn. Tránh buộc trực tiếp dây kim loại sắc hoặc vật có cạnh vào phần sơn, chèn khăn lót ở các điểm tiếp xúc. Nếu bạn có nhu cầu chở vật dài thường xuyên trong kỳ thuê, hãy trao đổi trước với nơi cho thuê để chọn loại xe phù hợp và thống nhất về [tình trạng xe khi nhận và khi trả](/thue-xe/nhan-tra-xe/). Một vài dòng trao đổi trước luôn tốt hơn một vết xước được phát hiện lúc giao xe. Người cho thuê thường có kinh nghiệm về các tình huống chở đồ và có thể gợi ý cách chở hợp lý cho loại xe cụ thể bạn đang đi.
 
 ## Chở vật dài cùng người ngồi sau
 

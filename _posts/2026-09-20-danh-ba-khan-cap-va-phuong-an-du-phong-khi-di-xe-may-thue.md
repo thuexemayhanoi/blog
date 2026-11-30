@@ -17,17 +17,17 @@ Thuê một chiếc xe máy để đi lại ở Hà Nội trong nhiều tuần �
 
 Nhóm thứ nhất là các số phục vụ công việc, gồm số của cửa hàng thuê xe và số của một vài cửa hàng sửa xe gần nơi bạn ở hoặc gần tuyến đi làm. Nhóm thứ hai là các dịch vụ công cộng: số tổng đài báo cứu y tế, số công an địa phương nơi bạn ở, và số đường dây nóng báo mất thẻ ngân hàng. Nhóm thứ ba là các số cá nhân: một người bạn hoặc người thân ở Hà Nội nếu có, người cùng phòng trọ, đồng nghiệp thân trong cơ quan. Danh bạ này nên được lưu trong điện thoại và đồng thời ghi ra một mảnh giấy nhỏ cất trong ví, vì chính chiếc điện thoại đôi khi lại là thứ bị mất hoặc hết pin đầu tiên.
 
-Với nhóm công việc, một lưu ý nhỏ: lưu số cửa hàng thuê xe kèm địa chỉ và giờ làm việc. Khi cần gọi giữa chừng, bạn sẽ không phải lục lại tin nhắn tìm số, và cũng biết trước giờ nào gọi được người thật.
+Với nhóm công việc, một lưu ý nhỏ: [lưu số cửa hàng thuê xe](/thue-xe/2026/10/15/luu-gi-vao-dien-thoai-ngay-sau-khi-ky-thue-xe-may-bien-so-anh-hop-dong-so-cua-ha/) kèm địa chỉ và giờ làm việc. Khi cần gọi giữa chừng, bạn sẽ không phải lục lại tin nhắn tìm số, và cũng biết trước giờ nào gọi được người thật.
 
 ## Phân khúc tình huống: gọi ai khi việc gì xảy ra
 
-Sự chuẩn bị chỉ hữu ích khi bạn đã hình dung trước kịch bản. Nếu xe không nổ máy được giữa đường: đầu tiên đẩy xe vào lề an toàn, gọi cửa hàng thuê để xin hướng dẫn sơ bộ; nếu xe hỏng rõ ràng về máy móc, hỏi ý kiến cửa hàng trước khi tự đem đến tiệm sửa, vì mỗi cửa hàng có cách xử lý sự cố trong kỳ thuê khác nhau. Nếu va chạm giao thông: dừng xe đúng vị trí, không di chuyển phương tiện nếu có tranh chấp, gọi công an và gọi cửa hàng thuê để báo tin. Nếu mất trộm xe hoặc đồ đạc: gọi công an khu vực, rồi gọi cửa hàng để báo theo đúng quy trình của hợp đồng. Nếu sức khỏe có vấn đề: ưu tiên y tế trước mọi chuyện xe cộ.
+Sự chuẩn bị chỉ hữu ích khi bạn đã hình dung trước kịch bản. Nếu xe không nổ máy được giữa đường: đầu tiên đẩy xe vào lề an toàn, gọi cửa hàng thuê để xin hướng dẫn sơ bộ; nếu xe hỏng rõ ràng về máy móc, hỏi ý kiến cửa hàng trước khi tự đem đến tiệm sửa, vì mỗi cửa hàng có [cách xử lý sự cố trong kỳ thuê](/thue-xe/su-co/) khác nhau. Nếu va chạm giao thông: dừng xe đúng vị trí, không di chuyển phương tiện nếu có tranh chấp, gọi công an và gọi cửa hàng thuê để báo tin. Nếu mất trộm xe hoặc đồ đạc: gọi công an khu vực, rồi gọi cửa hàng để báo theo đúng quy trình của hợp đồng. Nếu sức khỏe có vấn đề: ưu tiên y tế trước mọi chuyện xe cộ.
 
 Bảng phân khúc này không cần học thuộc; chỉ cần đã nghĩ qua một lần, khi sự việc xảy ra bạn sẽ không mất ba năm phút quý giá để hoang mang.
 
 ## Giấy tờ và bản sao: phần nền tảng của mọi phương án
 
-Trong kỳ thuê xe, hai bộ giấy tờ quan trọng nhất là giấy tờ tùy thân và hồ sơ thuê xe. Nguyên tắc an toàn là giữ bản chính bên mình khi cần, nhưng luôn có sẵn bản sao hoặc ảnh chụp lưu trong thư mục kín của điện thoại. Hồ sơ thuê xe gồm hợp đồng, biên nhận tiền cọc, và số điện thoại cửa hàng; bộ này nên để nguyên trong cốp hoặc túi đeo thường xuyên, vì bất kỳ tình huống kiểm tra nào cũng sẽ cần đến nó. Với giấy tờ tùy thân, không để bản chính qua đêm trong cốp xe: cốp tiện trong ngày nhưng không phải nơi an toàn qua đêm.
+Trong kỳ thuê xe, hai bộ giấy tờ quan trọng nhất là [giấy tờ tùy thân](/an-toan-phap-ly/giay-to/) và hồ sơ thuê xe. Nguyên tắc an toàn là giữ bản chính bên mình khi cần, nhưng luôn có sẵn bản sao hoặc ảnh chụp lưu trong thư mục kín của điện thoại. Hồ sơ thuê xe gồm hợp đồng, biên nhận tiền cọc, và số điện thoại cửa hàng; bộ này nên để nguyên trong cốp hoặc túi đeo thường xuyên, vì bất kỳ tình huống kiểm tra nào cũng sẽ cần đến nó. Với giấy tờ tùy thân, không để bản chính qua đêm trong cốp xe: cốp tiện trong ngày nhưng không phải nơi an toàn qua đêm.
 
 Một thói quen đáng hình thành: cuối mỗi tuần, rà lại nhanh xem các giấy tờ này còn nguyên trong đúng vị trí không. Việc rà soát định kỳ giúp bạn phát hiện thiếu sớm thay vì phát hiện đúng lúc cần nhất.
 

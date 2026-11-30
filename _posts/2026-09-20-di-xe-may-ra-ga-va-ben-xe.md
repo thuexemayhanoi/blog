@@ -23,11 +23,11 @@ Các ga lớn có nhiều lối vào, và đi sai lối đồng nghĩa với vá
 
 ## Chở hành lý bằng xe máy ra ga
 
-Với vali nhỏ hoặc balo, xe máy đáp ứng tốt: balo đeo lưng, vali nhỏ kẹp giữa hai chân hoặc để trên sàn trước nếu là xe ga. Với vali cỡ lớn, cân nhắc gọi xe ôm chở đồ hoặc taxi, vì vali to kê trên chân lái khiến bạn không kịp bấm phanh trong tình huống gấp. Nếu vẫn đi bằng xe máy, buộc vali ngang bằng dây chéo qua yên sau, và kiểm tra sau mỗi lần qua gờ giảm tốc. Túi nilon đựng đồ dễ rách nên cho vào balo hoặc túi vải bền. Mang theo hành lý trên xe máy cũng thay đổi cách phanh của bạn, nên chạy chậm hơn và phanh sớm hơn bình thường trong suốt đoạn đường ra ga.
+Với vali nhỏ hoặc balo, xe máy đáp ứng tốt: balo đeo lưng, vali nhỏ kẹp giữa hai chân hoặc để trên sàn trước nếu là xe ga. Với vali cỡ lớn, cân nhắc gọi xe ôm chở đồ hoặc taxi, vì vali to kê trên chân lái khiến bạn không kịp bấm phanh trong tình huống gấp. Nếu vẫn đi bằng xe máy, [buộc vali ngang bằng dây chéo qua yên sau](/kinh%20nghi%E1%BB%87m/2026/09/19/cho-hanh-ly-vali-tren-xe-may-thue/), và kiểm tra sau mỗi lần qua gờ giảm tốc. Túi nilon đựng đồ dễ rách nên cho vào balo hoặc túi vải bền. Mang theo hành lý trên xe máy cũng thay đổi cách phanh của bạn, nên chạy chậm hơn và phanh sớm hơn bình thường trong suốt đoạn đường ra ga.
 
 ## Gửi xe dài ngày ở ga và bến
 
-Điểm khác biệt lớn nhất khi gửi xe ở ga so với bãi thường là thời gian gửi: người ta gửi từ hai ba ngày đến cả tuần. Khi gửi dài ngày, ghi nhớ ba việc. Thứ nhất, chụp biển số và vị trí xe, vì sau một tuần bãi xe đầy rồi vãn, trí nhớ vị trí không đáng tin. Thứ hai, hỏi giá gửi qua đêm và qua nhiều ngày trước khi gửi, vì cách tính mỗi bãi khác nhau và không nên phỏng đoán. Thứ ba, với xe thuê, cân nhắc kỹ có đáng mang xe thuê đi tàu rồi quay lại tiếp tục dùng, hay trả xe trước khi lên tàu và thuê xe khác khi về, tùy vào thời gian vắng mặt và chi phí tích lũy của từng phương án. Việc cân nhắc này đôi khi tiết kiệm được đáng kể cho cả chuyến đi.
+Điểm khác biệt lớn nhất khi gửi xe ở ga so với bãi thường là thời gian gửi: người ta gửi từ hai ba ngày đến cả tuần. Khi gửi dài ngày, ghi nhớ ba việc. Thứ nhất, chụp biển số và vị trí xe, vì sau một tuần bãi xe đầy rồi vãn, trí nhớ vị trí không đáng tin. Thứ hai, hỏi giá gửi qua đêm và qua nhiều ngày trước khi gửi, vì cách tính mỗi bãi khác nhau và không nên phỏng đoán. Thứ ba, với xe thuê, cân nhắc kỹ có đáng mang xe thuê đi tàu rồi quay lại tiếp tục dùng, hay [trả xe trước khi lên tàu](/thue-xe/nhan-tra-xe/) và thuê xe khác khi về, tùy vào thời gian vắng mặt và chi phí tích lũy của từng phương án. Việc cân nhắc này đôi khi tiết kiệm được đáng kể cho cả chuyến đi.
 
 ## Quy trình gửi và lấy xe ở ga khi đông
 

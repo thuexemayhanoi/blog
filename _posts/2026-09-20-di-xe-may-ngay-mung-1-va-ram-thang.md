@@ -27,7 +27,7 @@ Một chi tiết nhỏ về đèn nến: nếu mua nến đèn cầy, chở đ�
 
 ## Đường quanh đền chùa ngày vía
 
-Buổi sáng ngày mùng một và rằm, các trục đường dẫn tới đình, đền, chùa nổi tiếng đông gấp nhiều lần ngày thường, và đặc điểm nguy hiểm của nó khác hẳn giờ tan tầm: xe máy chạy chậm khít nhau, người bộ hành băng ngang liên tục tay xách tay nách mâm lễ, xe hàng rong dừng bán tràn xuống lòng đường. Nguyên tắc đi trong khu vực này: chấp nhận tốc độ bằng người đi bộ, không bấm còi giục, vì tiếng còi trong khu lễ vừa vô ích vừa phản cảm, và quan sát trước cua vì tầm nhìn bị hàng rong che. Chỗ để xe quanh đền chùa ngày vía thường do các cụ giữ, xếp dài theo lề, hãy gửi đúng nơi trông coi và giữ vé, dù chỉ vào nhanh một lễ.
+Buổi sáng ngày mùng một và rằm, các trục đường dẫn tới [đình, đền, chùa nổi tiếng](/du-lich/2026/10/11/phu-tay-ho-va-chua-kim-lien-ngay-ram-mung-mot-di-xe-may-the-nao-cho-do-dong/) đông gấp nhiều lần ngày thường, và đặc điểm nguy hiểm của nó khác hẳn giờ tan tầm: xe máy chạy chậm khít nhau, người bộ hành băng ngang liên tục tay xách tay nách mâm lễ, xe hàng rong dừng bán tràn xuống lòng đường. Nguyên tắc đi trong khu vực này: chấp nhận tốc độ bằng người đi bộ, không bấm còi giục, vì tiếng còi trong khu lễ vừa vô ích vừa phản cảm, và quan sát trước cua vì tầm nhìn bị hàng rong che. Chỗ để xe quanh đền chùa ngày vía thường do các cụ giữ, xếp dài theo lề, hãy gửi đúng nơi trông coi và giữ vé, dù chỉ vào nhanh một lễ.
 
 Về phần lễ phép nơi tôn nghiêm: gửi mũ bảo hiểm cầm theo vào trong thay vì để trên xe, giữ điện thoại im lặng, và nếu chở trẻ nhỏ thì dặn trước con về sự yên tĩnh. Sau lễ, đoạn đường ra khỏi khu đền chùa dễ sai nhất: mọi người vừa làm xong việc chính, tâm trạng nhẹ, và buồn nôn nhất là tư thế tay còn ôm mâm lễ đã dùng, chấp nhận đi chậm thêm vài trăm mét tới chỗ thoáng mới treo túi lên giá xe đúng cách.
 
@@ -41,7 +41,7 @@ Một kiểu ngày vía đặc biệt nữa là các kỳ trùng với lễ lớ
 
 Người chuyên đi lễ mỗi kỳ via có vài thói quen đáng học. Mua sắm trọn từ chiều hôm trước, sáng ngày chỉ việc xếp xe lên đi, tránh cảnh chợ sớm vội vàng. Chuẩn bị sẵn một chiếc túi vải lớn có quai đeo chéo cho toàn bộ đồ lễ nhỏ, một túi duy nhất đeo qua vai giữ hai tay tự do lái xe, thay vì năm ba túi nilon lủng lẳng. Chọn giờ lễ sớm tinh mơ, vừa kịp không khí thiêng của sáng sớm, vừa đi đường vắng, vừa về trước khi trưa nắng và đường đông. Và với các đền chùa xa nhà, tính trước điểm dừng chân: một quãng mười lăm cây số với mâm lễ trên xe không nên đi không nghỉ.
 
-Với nhà thờ họ xa, đi vào ngày vía đông, người quen chở nhau theo nhóm hai ba xe cùng đi, vừa có người trông đồ khi từng người vào lễ, vừa có phương án nếu một xe hỏng giữa chặng. Đây cũng là dịp nhiều gia đình trẻ thuê xe máy thêm cho con cháu cùng đi lễ họ, và với nhu cầu này nên đặt xe trước một hai ngày vì kỳ vía cầu kỳ hơn ngày thường về số lượng.
+Với nhà thờ họ xa, đi vào ngày vía đông, người quen chở nhau theo nhóm hai ba xe cùng đi, vừa có người trông đồ khi từng người vào lễ, vừa có phương án nếu một xe hỏng giữa chặng. Đây cũng là dịp nhiều gia đình trẻ [thuê xe máy thêm cho con cháu](/thue-xe/thue-ngay/) cùng đi lễ họ, và với nhu cầu này nên đặt xe trước một hai ngày vì kỳ vía cầu kỳ hơn ngày thường về số lượng.
 
 ## Sau buổi lễ: vài việc nhỏ
 

@@ -17,7 +17,7 @@ Vali, túi lớn, thùng đồ: những thứ này thường xuất hiện đún
 
 Mọi vấn đề của việc chở hành lý quy về một điểm: trọng tâm. Vali để sau yên làm xe nặng phần sau, phanh trước kém hiệu quả hơn và bánh sau dễ trượt khi đường ướt. Túi cao dựng trên bậu chân chắn tầm nhìn xuống mặt đường và làm thao tác đặt chân trở nên vụng. Nguyên tắc chung: đồ nặng đặt thấp nhất có thể và gần khung xe nhất có thể, đồ nhẹ và mềm có thể cao hơn.
 
-Với vali có bánh xe, tuyệt đối không chở vali đứng bằng cách ôm giữa hai chân trên bậu: vali cứng tròn dễ lăn, một cú phanh là vali trượt ra khỏi chân kẹp. Vali nằm ngang trên bậu sau, buộc hai vòng dây chun qua thân xe, phần khóa kéo hướng lên trên, là cách ổn nhất cho vali nhỏ. Với vali lớn cỡ đi máy bay, cân nhắc nghiêm túc việc chia sang hai túi mềm: hai túi mềm dễ cố định an toàn hơn hẳn một vali cứng to.
+Với vali có bánh xe, tuyệt đối không chở vali đứng bằng cách ôm giữa hai chân trên bậu: vali cứng tròn dễ lăn, một cú phanh là vali trượt ra khỏi chân kẹp. Vali nằm ngang trên bậu sau, buộc hai vòng dây chun qua thân xe, phần khóa kéo hướng lên trên, là [cách ổn nhất cho vali nhỏ](/thue-xe/2026/10/11/mang-vali-nho-va-ba-lo-khi-di-xe-may-o-ha-noi-buoc-do-sao-cho-an-toan/). Với vali lớn cỡ đi máy bay, cân nhắc nghiêm túc việc chia sang hai túi mềm: hai túi mềm dễ cố định an toàn hơn hẳn một vali cứng to.
 
 ## Túi mềm lớn: chia nhỏ và buộc đúng cách
 
@@ -47,7 +47,7 @@ Với các món cồng kềnh đặc biệt như nệm, khung sắt, tủ nhựa
 
 Các chuyến ra ga, bến với vali cần thêm một lớp tính toán: giờ cao điểm quanh ga chật và bãi gửi thường đầy, nên đi sớm hơn bình thường một khoảng dự phòng. Trước khi rời xe ở ga, dọn mọi túi nhỏ khỏi người xe, kể cả túi niêm rỗng, vì một túi nhẹ có thể bị gió hoặc xe khác hất khỏi yên. Rửa tay sau khi buộc dây xong, và nhớ mang theo đầy đủ chìa khóa cùng giấy tờ gửi xe để cuối ngày đón xe về suôn sẻ.
 
-Nếu kỳ thuê của bạn kết thúc đúng hôm chuyển đồ, sắp lịch trả xe sao cho còn kịp đón xe chở đồ về cửa hàng trong giờ mở cửa, và trao đổi trước với cửa hàng về tình huống này để hai bên cùng chủ động.
+Nếu kỳ thuê của bạn kết thúc đúng hôm chuyển đồ, [sắp lịch trả xe](/thue-xe/nhan-tra-xe/) sao cho còn kịp đón xe chở đồ về cửa hàng trong giờ mở cửa, và trao đổi trước với cửa hàng về tình huống này để hai bên cùng chủ động.
 
 ## Kiểm tra tổng thể trước khi lăn bánh
 

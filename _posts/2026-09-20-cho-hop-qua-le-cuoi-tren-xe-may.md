@@ -29,7 +29,7 @@ Kẻ thù số một của hộp quà trên đường là mồ hôi tay và hơi
 
 Kẻ thù thứ hai là mưa bất chợt: một cơn mưa nhỏ đã đủ làm nát giấy gói loại thường. Luôn mang theo túi nilon lớn đủ trùm cả hộp, gấp gọn dưới yên. Khi mưa tới, dừng vào hiên nhà trùm hộp trước khi mặc áo mưa, vì các thao tác ngược lại làm hộp ướt trong lúc mình vội. Túi trùm quấn mép lên trên chứ không để đọng nước đầu hộp.
 
-Kẻ thù thứ ba là bản thân đường đi: các đoạn đường đá dăm, hố nông, gờ giảm tốc đều truyền sốc trực tiếp lên dây buộc. Đi chậm qua các đoạn này, và nếu hộp buộc vào cốp thì xuống xe dắt qua đoạn xóc nặng, mất một phút nhưng bảo toàn toàn bộ hình thức.
+Kẻ thù thứ ba là bản thân đường đi: các đoạn [đường đá dăm](/ky-nang/2026-09-29/duong-da-dam-va-duong-vung-nui/), hố nông, gờ giảm tốc đều truyền sốc trực tiếp lên dây buộc. Đi chậm qua các đoạn này, và nếu hộp buộc vào cốp thì xuống xe dắt qua đoạn xóc nặng, mất một phút nhưng bảo toàn toàn bộ hình thức.
 
 ## Giao quà tại tiệc
 

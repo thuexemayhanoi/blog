@@ -17,7 +17,7 @@ Trả lời ngắn gọn: sau nhiều giờ ngồi máy tính, cổ vai gáy c�
 
 ## Cơ thể thay đổi gì sau ngày ngồi máy tính
 
-Ngồi lâu làm ba việc với cơ thể: các cơ cổ, vai và lưng cứng vì giữ một tư thế, nhóm cơ hông và đùi ngắn lại, và hệ tuần hoàn chậm khiến đầu óc uể oải. Mắt thì chịu một ngày nhìn vật gần trong ánh sáng nhân tạo, khả năng điều tiết nhìn xa và đánh giá khoảng cách giảm. Tất cả những thay đổi này vô hại khi bạn đứng dậy đi bộ trong văn phòng, nhưng trở thành rủi ro thật khi bạn ngồi lên yên xe và tham gia dòng xe tốc độ cao với hàng chục quyết định mỗi phút.
+Ngồi lâu làm ba việc với cơ thể: các cơ cổ, vai và lưng cứng vì giữ một tư thế, nhóm cơ hông và đùi ngắn lại, và hệ tuần hoàn chậm khiến đầu óc uể oải. [Mắt thì chịu một ngày nhìn vật gần](/ky-nang/2026/10/15/lam-viec-truoc-man-hinh-ca-ngay-mat-moi-roi-chay-xe-ve-toi-nhin-mo-cay-mat-va-kh/) trong ánh sáng nhân tạo, khả năng điều tiết nhìn xa và đánh giá khoảng cách giảm. Tất cả những thay đổi này vô hại khi bạn đứng dậy đi bộ trong văn phòng, nhưng trở thành rủi ro thật khi bạn ngồi lên yên xe và tham gia dòng xe tốc độ cao với hàng chục quyết định mỗi phút.
 
 ## Ba phút khởi động đáng giá
 
@@ -33,7 +33,7 @@ Một cú sốc ánh sáng ít ai để ý: từ phòng máy lạnh với màn h
 
 ## Tư thế trên xe sau ngày ngồi sai
 
-Tư thế xấu trong ngày kéo theo tư thế xấu trên yên: vai cao lên, cằm thò ra, lưng cong. Tư thế này vừa làm mỏi nhanh hơn khi lái, vừa giảm tầm quan sát vì đầu không xoay thoải mái. Khi mới lên xe, chỉnh lại mình một lần có chủ đích: hạ vai, kéo cằm nhẹ, ngồi thẳng lưng, hai tay giữ tay lái ở vị trí khuỷu cong. Thỉnh thoảng ở đèn đỏ dài, dùng vài giây để xoay cổ và hạ vai trở lại. Với quãng về dài, đây là những lần khởi động giữa chặng quý giá.
+Tư thế xấu trong ngày kéo theo tư thế xấu trên yên: vai cao lên, cằm thò ra, lưng cong. Tư thế này vừa làm mỏi nhanh hơn khi lái, vừa giảm tầm quan sát vì [đầu không xoay thoải mái](/ky-nang/2026/10/15/ngu-sai-tu-the-bi-veo-co-cung-co-hoac-dau-lung-kho-xoay-nguoi-quay-dau-nhin-guon/). Khi mới lên xe, chỉnh lại mình một lần có chủ đích: hạ vai, kéo cằm nhẹ, ngồi thẳng lưng, hai tay giữ tay lái ở vị trí khuỷu cong. Thỉnh thoảng ở đèn đỏ dài, dùng vài giây để xoay cổ và hạ vai trở lại. Với quãng về dài, đây là những lần khởi động giữa chặng quý giá.
 
 ## Mệt mỏi tích lũy và quyết định về nhà
 

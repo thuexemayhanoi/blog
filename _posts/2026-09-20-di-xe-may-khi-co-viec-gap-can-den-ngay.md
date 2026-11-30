@@ -23,7 +23,7 @@ Người đi gấp giỏi mua thời gian ở các khâu trước và sau đoạ
 
 ## Những lỗi của người vội cần tuyệt đối tránh
 
-Dù vội tới mức nào, một số lỗi không được phép xảy ra, vì chúng là các cú đánh đổi rủi ro quá lớn. Không vượt phải, không vượt trên cầu và trong hầm, không lách qua khe giữa xe tải và container, không rẽ không đèn báo, không chạy làn ngược chiều, và không phanh gấp sau lưng xe buýt đang dừng. Mỗi lỗi trong số này chỉ tiết kiệm vài giây đồng hồ, trong khi cái giá của một lần sai là thứ không thể hoàn tác, cho cả bạn và cho người khác không liên quan gì tới việc gấp của bạn. Nguyên tắc tự nhắc khi vội: mọi vị trí chết quanh xe tải, xe buýt và các khúc khuất đều phải được xử lý bằng cách chờ, và chờ trong mười giây an toàn hơn cả đời hối tiếc.
+Dù vội tới mức nào, một số lỗi không được phép xảy ra, vì chúng là các cú đánh đổi rủi ro quá lớn. Không vượt phải, không vượt trên cầu và trong hầm, không lách qua khe giữa xe tải và container, không rẽ không đèn báo, không chạy làn ngược chiều, và không phanh gấp sau lưng xe buýt đang dừng. Mỗi lỗi trong số này chỉ tiết kiệm vài giây đồng hồ, trong khi cái giá của một lần sai là thứ không thể hoàn tác, cho cả bạn và cho người khác không liên quan gì tới việc gấp của bạn. Nguyên tắc tự nhắc khi vội: mọi [vị trí chết quanh xe tải, xe buýt](/thue-xe/2026/10/11/chay-xe-may-canh-xe-buyt-xe-tai-va-taxi-o-ha-noi-giu-khoang-cach-the-nao/) và các khúc khuất đều phải được xử lý bằng cách chờ, và chờ trong mười giây an toàn hơn cả đời hối tiếc.
 
 ## Nói chuyện với người chờ ở đầu bên kia
 
@@ -35,11 +35,11 @@ Tâm trí người đi gấp hay chạy trước xe một km, tưởng tượng 
 
 ## Khi việc gấp liên quan tới sức khỏe người thân
 
-Với các tình huống y khoa, cú sốc cảm xúc làm người lái mất ổn định còn hơn cả vội thông thường. Nếu vừa nhận tin nặng, và cảm thấy tay chân run hoặc đầu óc trống rỗng, hãy để người khác lái nếu có thể, hoặc dành một phút ngồi trên xe thở trước khi nổ máy. Trên đường, chấp nhận chậm hơn mức tối đa của bản thân, vì tới nơi sớm hơn vài phút không quan trọng bằng tới nơi an toàn. Gọi người thân khác cùng tới để không một mình gánh cả việc lái lẫn việc lo. Với các ca cần chở người bệnh đi ngay, xem kỹ hướng dẫn riêng về việc chở người không khỏe trên xe máy, từ tư thế ngồi đến đường đi chọn đường bằng ít gờ giảm tốc nhất.
+Với các tình huống y khoa, cú sốc cảm xúc làm người lái mất ổn định còn hơn cả vội thông thường. Nếu vừa nhận tin nặng, và cảm thấy tay chân run hoặc đầu óc trống rỗng, hãy để người khác lái nếu có thể, hoặc dành một phút ngồi trên xe thở trước khi nổ máy. Trên đường, chấp nhận chậm hơn mức tối đa của bản thân, vì tới nơi sớm hơn vài phút không quan trọng bằng tới nơi an toàn. Gọi người thân khác cùng tới để không một mình gánh cả việc lái lẫn việc lo. Với các ca cần [chở người bệnh đi ngay](/an-toan-phap-ly/2026/10/16/cho-nguoi-benh-di-cap-cuu-bang-xe-may-co-duoc-coi-la-xe-uu-tien-va-duoc-cho-may/), xem kỹ hướng dẫn riêng về việc chở người không khỏe trên xe máy, từ tư thế ngồi đến đường đi chọn đường bằng ít gờ giảm tốc nhất.
 
 ## Bài toán chọn giờ đi khi lịch dồn
 
-Nhiều việc gấp thực ra là việc bị dồn lịch chứ không phải việc tồn tại đúng một khung giờ. Nếu bài toán cho phép, dịch các việc phụ của chính mình: dời cuộc họp nhỏ, xin dời giờ nhận trả xe thuê nếu đang giữa kỳ, nhờ người đón con hộ. Sắp xếp lại như vậy thường tạo ra một khoảng trống đủ để chuyến đi gấp bớt gấp. Người quen xáo trộn lịch linh hoạt luôn tới nơi sớm hơn người chỉ biết tăng ga, vì chiếc xe nhanh nhất trên đường phố luôn là chiếc xe được lên kế hoạch, chứ không phải chiếc xe được vặn ga mạnh nhất trong lúc hoảng.
+Nhiều việc gấp thực ra là việc bị dồn lịch chứ không phải việc tồn tại đúng một khung giờ. Nếu bài toán cho phép, dịch các việc phụ của chính mình: dời cuộc họp nhỏ, xin [dời giờ nhận trả xe thuê](/thue-xe/nhan-tra-xe/) nếu đang giữa kỳ, nhờ người đón con hộ. Sắp xếp lại như vậy thường tạo ra một khoảng trống đủ để chuyến đi gấp bớt gấp. Người quen xáo trộn lịch linh hoạt luôn tới nơi sớm hơn người chỉ biết tăng ga, vì chiếc xe nhanh nhất trên đường phố luôn là chiếc xe được lên kế hoạch, chứ không phải chiếc xe được vặn ga mạnh nhất trong lúc hoảng.
 
 ## Luyện tập trước cho các tình huống gấp
 

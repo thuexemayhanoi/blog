@@ -50,7 +50,7 @@ Với người trẻ mới nhập hội, việc chở lồng đi dạo sáng cũ
 
 Người chơi chim không nhất thiết đã có xe máy riêng, và đây là chỗ xe thuê chợt có một vai trò rất đời. Người về Hà Nội thăm cha mẹ già vài tuần, muốn duy trì thói quen dạo chim mà nhà không còn xe, hoặc người mới chuyển tới ở trọ quanh khu công viên quen thuộc, thuê một chiếc xe số tay cầm chắc trong một tháng mỗi sáng chở lồng, là cách giữ nhịp sống cũ ở nơi ở mới. Khi thuê cho mục đích này, nói rõ với cửa hàng để chọn chiếc có móc treo hoặc thanh ngang, và hỏi lịch bảo dưỡng để tránh giữa tháng xe phải nghỉ đúng mùa chim căng giọng.
 
-Có nhóm bạn chơi chim còn đi thuê xe theo buổi cho những chuyến chợ chim cuối tuần ở vùng ven, mỗi người chở hai lồng, đoàn ba bốn xe chạy nối đuôi nhau trên đường tỉnh, trông không khác gì một đoàn xe có nhiệm vụ riêng. Chi phí chia đầu người thường rẻ hơn thuê xe ôm hai chặng, và quan trọng hơn, lồng chim ở trên tay người trong cuộc chứ không phải trên tay người chạy hộ.
+Có nhóm bạn chơi chim còn [đi thuê xe theo buổi](/thue-xe/thue-ngay/) cho những chuyến chợ chim cuối tuần ở vùng ven, mỗi người chở hai lồng, đoàn ba bốn xe chạy nối đuôi nhau trên đường tỉnh, trông không khác gì một đoàn xe có nhiệm vụ riêng. Chi phí chia đầu người thường rẻ hơn thuê xe ôm hai chặng, và quan trọng hơn, lồng chim ở trên tay người trong cuộc chứ không phải trên tay người chạy hộ.
 
 ## Vài điều nhỏ người mới hay hỏi
 

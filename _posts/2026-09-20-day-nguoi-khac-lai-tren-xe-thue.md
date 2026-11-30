@@ -19,7 +19,7 @@ Việc đầu tiên không phải là kỹ năng mà là quy trình: chiếc xe 
 
 ## Người chưa có bằng lái thì đừng tập trên đường
 
-Câu quan trọng nhất của bài viết này: nếu người muốn học chưa có giấy phép lái xe, việc tập trên đường công cộng là vi phạm pháp luật, không phải là một vùng xám. Các sân tập lái có thue khu vực riêng, có giáo viên và xe tập chuyên dụng cho đúng mục đích này. Xe thuê và đường phố Hà Nội không phải nơi để một người cầm lái lần đầu làm quen, vì lợi ích của vài buổi tự tập không bao giờ cân nổi rủi ro cho người tập, cho bạn và cho người đi đường. Nếu người đó đã có bằng nhưng lâu không lái, tình huống khác hẳn: việc ôn lại kỹ năng với một người đã biết lái là hợp lý, và các phần sau của bài viết dành cho trường hợp này.
+Câu quan trọng nhất của bài viết này: nếu người muốn học [chưa có giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/), việc tập trên đường công cộng là vi phạm pháp luật, không phải là một vùng xám. Các sân tập lái có thue khu vực riêng, có giáo viên và xe tập chuyên dụng cho đúng mục đích này. Xe thuê và đường phố Hà Nội không phải nơi để một người cầm lái lần đầu làm quen, vì lợi ích của vài buổi tự tập không bao giờ cân nổi rủi ro cho người tập, cho bạn và cho người đi đường. Nếu người đó đã có bằng nhưng lâu không lái, tình huống khác hẳn: việc ôn lại kỹ năng với một người đã biết lái là hợp lý, và các phần sau của bài viết dành cho trường hợp này.
 
 ## Chọn địa điểm và thời điểm ôn tập
 

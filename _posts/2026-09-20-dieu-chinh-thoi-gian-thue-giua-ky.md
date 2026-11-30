@@ -23,9 +23,9 @@ Thời điểm vàng để báo là ngay khi bạn biết khả năng thay đổ
 
 ## Kéo dài kỳ thuê: những gì cần hỏi
 
-Khi cần giữ xe thêm, có bốn điều đáng hỏi trong một lần trao đổi. Một, ngày trả mới chính xác là ngày nào. Hai, mức giá tính cho phần thời gian thêm: tiếp tục theo đơn giá cũ, hay chuyển sang tính theo gói lớn hơn nếu phần thêm đủ dài, ví dụ phần thêm mười ngày có thể rẻ hơn khi tính theo giá tuần. Ba, tiền đặt cọc giữ nguyên hay cần bổ sung gì. Bốn, có cần ký lại hợp đồng hoặc phụ lục gì không.
+Khi cần giữ xe thêm, có bốn điều đáng hỏi trong một lần trao đổi. Một, ngày trả mới chính xác là ngày nào. Hai, mức giá tính cho phần thời gian thêm: tiếp tục theo đơn giá cũ, hay chuyển sang tính theo gói lớn hơn nếu phần thêm đủ dài, ví dụ phần thêm mười ngày có thể rẻ hơn khi tính theo giá tuần. Ba, tiền đặt cọc giữ nguyên hay cần bổ sung gì. Bốn, có cần [ký lại hợp đồng hoặc phụ lục](/hoi-dap/2026/10/15/gia-han-thue-xe-may-co-phai-ky-lai-hop-dong-khong-tin-nhan-xac-nhan-phu-luc-hay/) gì không.
 
-Điểm đáng chú ý thứ hai là cấu trúc giá theo thời gian. Với các dòng xe có giá theo tuần và theo tháng, thuê ba mươi ngày lẻ theo giá ngày luôn đắt hơn một gói tháng. Nếu kỳ thuê của bạn biến dạng từ bảy ngày mười ngày thành hơn một tháng, việc hỏi chuyển sang gói tháng thường mang lại khoản chênh đáng kể. Ngược lại, kéo dài thêm một hai ngày thường cứ tính theo đơn giá ngày là hợp lý.
+Điểm đáng chú ý thứ hai là cấu trúc giá theo thời gian. Với các dòng xe có giá theo tuần và theo tháng, thuê ba mươi ngày lẻ theo giá ngày luôn đắt hơn một gói tháng. Nếu kỳ thuê của bạn biến dạng từ bảy ngày mười ngày thành hơn một tháng, việc hỏi [chuyển sang gói tháng](/thue-xe/thue-thang/) thường mang lại khoản chênh đáng kể. Ngược lại, kéo dài thêm một hai ngày thường cứ tính theo đơn giá ngày là hợp lý.
 
 Điều cần tránh: tự quyết định giữ xe thêm mà không báo. Với xe thuê, việc giữ quá hạn mà không thông báo không chỉ là vấn đề hợp đồng mà còn khiến cửa hàng không thể chốt lịch với khách khác, và một số hợp đồng có quy định phí cho giờ hoặc ngày trả trễ. Nếu thật sự không liên hệ được kịp ngày hết hạn, hãy gọi càng sớm càng tốt và giải thích thẳng thắn; hầu hết mọi tình huống đều có lời giải khi được nói ra sớm.
 
@@ -47,7 +47,7 @@ Một điểm khác của thuê dài hạn cần tính tới: kỳ càng dài, t
 
 ## Đổi loại xe cùng lúc đổi thời gian
 
-Nhiều khi thay đổi thời gian đi kèm thay đổi nhu cầu: hợp đồng công việc kéo dài nên muốn chuyển từ xe số sang xe ga cho thoải mái, hoặc ngược lại muốn tiết kiệm nên đổi dòng rẻ hơn cho phần dài hạn. Việc đổi xe giữa kỳ là điều các cửa hàng thường hỗ trợ được, nhưng cần hỏi rõ điều kiện: chênh lệch tiền cọc giữa hai dòng, cách tính giá cho đoạn đã đi và đoạn còn lại, và việc lập lại hồ sơ bàn giao cho xe mới.
+Nhiều khi thay đổi thời gian đi kèm thay đổi nhu cầu: hợp đồng công việc kéo dài nên muốn chuyển từ xe số sang xe ga cho thoải mái, hoặc ngược lại muốn tiết kiệm nên đổi dòng rẻ hơn cho phần dài hạn. Việc đổi xe giữa kỳ là điều các cửa hàng thường hỗ trợ được, nhưng cần hỏi rõ điều kiện: [chênh lệch tiền cọc giữa hai dòng](/thue-xe/2026/10/29/dang-thue-honda-wave-theo-thang-muon-chuyen-sang-vision-tinh-tien-chenh-cho-nhun/), cách tính giá cho đoạn đã đi và đoạn còn lại, và việc lập lại hồ sơ bàn giao cho xe mới.
 
 Lưu ý nhỏ với người đổi xe: hồ sơ bàn giao của bạn phải lập lại từ đầu cho chiếc xe mới, kể cả khi bạn tin tưởng cửa hàng. Bộ ảnh và ghi chú về chiếc xe cũ nên được hoàn tất trước khi nó rời khỏi tầm mắt, vì sau thời điểm đó, mọi phát hiện mới đều khó quy về trách nhiệm của ai.
 
