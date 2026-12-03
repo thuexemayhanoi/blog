@@ -1,63 +1,23 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-03T14:10:04Z",
+  "updated_at": "2026-12-03T15:52:02Z",
   "leases": {
-    "W7": {
+    "W10": {
       "ids": [
-        "BLG-06321",
-        "BLG-06322",
-        "BLG-06323",
-        "BLG-06334",
-        "BLG-06338",
-        "BLG-06339",
-        "BLG-06342",
-        "BLG-06343"
+        "BLG-06333",
+        "BLG-06335",
+        "BLG-06340",
+        "BLG-06345",
+        "BLG-06362",
+        "BLG-06373"
       ],
-      "session": "s-dot-pub-20261203-w7",
+      "session": "s-dot-pub-20261203-w10",
       "epoch": 1,
-      "claimed_at": "2026-12-03T14:09:55Z",
-      "heartbeat_at": "2026-12-03T14:09:59Z",
+      "claimed_at": "2026-12-03T15:52:02Z",
+      "heartbeat_at": "2026-12-03T15:52:02Z",
       "ttl_hours": 12.0,
-      "expires_at": "2026-12-04T02:09:59Z",
-      "label": "dot-approved-30"
-    },
-    "W8": {
-      "ids": [
-        "BLG-06344",
-        "BLG-06346",
-        "BLG-06347",
-        "BLG-06348",
-        "BLG-06352",
-        "BLG-06372",
-        "BLG-06375",
-        "BLG-06378"
-      ],
-      "session": "s-dot-pub-20261203-w8",
-      "epoch": 1,
-      "claimed_at": "2026-12-03T14:09:56Z",
-      "heartbeat_at": "2026-12-03T14:10:02Z",
-      "ttl_hours": 12.0,
-      "expires_at": "2026-12-04T02:10:02Z",
-      "label": "dot-approved-30"
-    },
-    "W9": {
-      "ids": [
-        "BLG-06405",
-        "BLG-06406",
-        "BLG-06407",
-        "BLG-06411",
-        "BLG-06415",
-        "BLG-06417",
-        "BLG-06418",
-        "BLG-06420"
-      ],
-      "session": "s-dot-pub-20261203-w9",
-      "epoch": 1,
-      "claimed_at": "2026-12-03T14:09:56Z",
-      "heartbeat_at": "2026-12-03T14:10:04Z",
-      "ttl_hours": 12.0,
-      "expires_at": "2026-12-04T02:10:04Z",
-      "label": "dot-approved-30"
+      "expires_at": "2026-12-04T03:52:02Z",
+      "label": "dot-6-approved"
     }
   }
 }
