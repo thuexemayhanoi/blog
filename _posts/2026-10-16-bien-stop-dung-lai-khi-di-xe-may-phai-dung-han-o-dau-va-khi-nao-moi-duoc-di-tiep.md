@@ -15,13 +15,13 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách thuê xe ở tiệm tôi chạy về các vùng ngoại thành Hà Nội hay hỏi: gặp biển STOP dừng lại ở đầu đường nhánh thì giảm ga nhìn qua là đủ, hay phải dừng hẳn? Câu trả lời ngắn: phải dừng hẳn, đúng vị trí, rồi chỉ đi tiếp khi đường chính đã an toàn. Bài này nói rõ dừng ở đâu, dừng thế nào và lúc nào mới được cho xe chạy.
+Khách thuê xe ở tiệm tôi chạy về các vùng ngoại thành Hà Nội hay hỏi: gặp biển STOP dừng lại ở đầu đường nhánh thì giảm ga nhìn qua là đủ, hay phải dừng hẳn? Câu trả lời ngắn: phải dừng hẳn, đúng vị trí, rồi chỉ đi tiếp khi được phép đi và tình huống thực tế an toàn. Bài này nói rõ dừng ở đâu, dừng thế nào và lúc nào mới được cho xe chạy.
 
 ## Biển STOP dừng lại là biển gì, hiệu lực ra sao
 
 Biển STOP mang số hiệu R.122 "Dừng lại", thuộc nhóm biển hiệu lệnh trong QCVN 41:2024/BGTVT, quy chuẩn về báo hiệu đường bộ ban hành kèm Thông tư 51/2024/TT-BGTVT và áp dụng từ 01/01/2025. Biển hình tám cạnh, nền đỏ, chữ STOP màu trắng ở giữa, nên dù bám bụi hay phai màu bạn vẫn nhận ra từ xa.
 
-Hiệu lực của biển là bắt buộc. Xe cơ giới và xe thô sơ, kể cả xe được quyền ưu tiên, phải dừng lại trước vạch dừng, hoặc trước biển nếu mặt đường không có vạch. Xe chỉ được đi tiếp khi có tín hiệu cho phép của người điều khiển giao thông hoặc đèn tín hiệu; nơi không có người điều khiển, không có đèn hoặc đèn không hoạt động thì chỉ được đi khi trên đường không còn nguy cơ mất an toàn giao thông.
+Hiệu lực của biển là bắt buộc. Xe cơ giới và xe thô sơ, kể cả xe được quyền ưu tiên, phải dừng lại ở trước biển hoặc trước vạch ngang theo vị trí dừng được bố trí. Xe chỉ được đi tiếp khi có tín hiệu cho phép của người điều khiển giao thông hoặc đèn tín hiệu; nơi không có người điều khiển, không có đèn hoặc đèn không hoạt động thì chỉ được đi khi trên đường không còn nguy cơ mất an toàn giao thông.
 
 Đừng nhầm với biển tam giác đỉnh quay xuống báo giao nhau với đường ưu tiên: biển đó yêu cầu giảm tốc và nhường đường. Biển R.122 đòi bánh xe đứng yên, dù đường chính lúc ấy hoàn toàn vắng.
 
@@ -37,17 +37,17 @@ Nhiều nút giao đặt biển STOP kèm một vạch liền màu trắng kẻ 
 
 ### Dừng rồi mà vẫn chưa nhìn rõ
 
-Có ngã ba mà từ vạch dừng bạn không thấy hết đường chính vì tường rào, hàng quán hoặc xe tải đỗ sát góc. Hãy dừng hẳn ở vạch trước để chấp hành biển, sau đó nhích thật chậm tới chỗ nhìn được cả hai phía, tay giữ phanh, rồi dừng thêm một nhịp để quan sát. Lần dừng thứ hai không thay cho lần dừng tại vạch.
+Có ngã ba mà từ vạch dừng bạn không thấy hết đường chính vì tường rào, hàng quán hoặc xe tải đỗ sát góc. Hãy dừng hẳn ở vạch trước để chấp hành biển, chờ tín hiệu cho phép nếu có. Chỉ tiến chậm thêm để quan sát khi phần đường phía trước an toàn, không lấn vào dòng xe đang chạy. Lần dừng thứ hai không thay cho lần dừng tại vạch.
 
 ## Dừng hẳn nghĩa là gì với người đi xe máy
 
-Dừng hẳn là bánh xe đứng yên hoàn toàn, không phải chạy chậm như người đi bộ rồi lướt qua. Dấu hiệu dễ tự kiểm tra nhất là bạn đặt được chân xuống đất. Nếu hai chân vẫn trên gác chân mà xe đã qua vạch, gần như chắc chắn bạn chưa dừng.
+Dừng hẳn là bánh xe đứng yên hoàn toàn, không phải chạy chậm như người đi bộ rồi lướt qua. Chống chân giúp giữ thăng bằng; dấu hiệu dừng hẳn là bánh không còn quay, không phải chỉ chạm chân xuống đất.
 
 Các bước tôi dặn khách khi giao xe:
 
 1. Còn cách nút giao một quãng, nhả ga, bóp đều phanh trước và phanh sau, bật xi nhan nếu định rẽ.
 2. Dừng hẳn trước vạch hoặc trước cột biển, chống một chân xuống.
-3. Nhìn trái, nhìn phải, rồi nhìn lại bên trái, vì xe trên làn gần mình nhất tới từ phía trái.
+3. Nhìn trái, nhìn phải, rồi nhìn lại bên trái, và kiểm tra người đi bộ, xe đang rẽ hoặc phương tiện đến từ hướng khuất.
 4. Chỉ đi khi có khoảng trống đủ để ra hẳn làn và tăng tốc, không bắt xe trên đường chính phải phanh vì mình.
 5. Xe số về số 1 trước khi dừng để khỏi chết máy lúc đề pa; xe ga giữ phanh sau, nhả ga từ từ.
 
@@ -67,7 +67,7 @@ Bạn nhận xe ở Nguyễn Văn Cừ, Long Biên, rồi chạy về các làng
 
 ### Đường nhánh nhập vào quốc lộ
 
-Trên các hướng ra Đông Anh, Sóc Sơn, nhiều đường nhánh và đường gom đổ thẳng vào quốc lộ. Gặp biển STOP ở đầu nhánh thì đừng vừa lăn bánh vừa ngó. Dừng, đợi một khoảng trống rõ ràng, rồi ra hẳn làn bên phải dành cho xe máy. Quyền ưu tiên của xe trên trục chính có trong bài [đường ưu tiên và xe máy thuê đi đúng làn nào](/an-toan-phap-ly/2026/10/09/duong-uu-tien-va-xe-may-thue-di-dung-lan-nao/).
+Trên các hướng ra Đông Anh, Sóc Sơn, nhiều đường nhánh và đường gom đổ thẳng vào quốc lộ. Gặp biển STOP ở đầu nhánh thì đừng vừa lăn bánh vừa ngó. Dừng, đợi một khoảng trống rõ ràng, rồi nhập làn được phép theo biển và vạch tại chỗ. Quyền ưu tiên của xe trên trục chính có trong bài [đường ưu tiên và xe máy thuê đi đúng làn nào](/an-toan-phap-ly/2026/10/09/duong-uu-tien-va-xe-may-thue-di-dung-lan-nao/).
 
 ### Ngã ba lạ trong đêm
 
@@ -83,7 +83,7 @@ Trước chuyến ra ngoại thành, ôn lại các [biển báo hiệu lệnh c
 
 ## Nguồn tham khảo
 
-- QCVN 41:2024/BGTVT về báo hiệu đường bộ: [toàn văn trên LuatVietnam](https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-412024-bgtvt-bao-hieu-duong-bo-376856-d3.html).
+- QCVN 41:2024/BGTVT, Phụ lục D mục D.1, đối chiếu bản Công báo; bản tra cứu: [toàn văn trên LuatVietnam](https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-412024-bgtvt-bao-hieu-duong-bo-376856-d3.html).
 - Nghị định 168/2024/NĐ-CP: [văn bản trên LuatVietnam](https://luatvietnam.vn/giao-thong/tai-nghi-dinh-168-nd-cp-2024-pdf-xu-phat-hanh-chinh-ve-giao-thong-863-103957-article.html).
 - Luật số 36/2024/QH15: tra cứu tại [Cơ sở dữ liệu văn bản của Chính phủ](https://vanban.chinhphu.vn/).
 - Biển tại từng nút giao và mức xử phạt có thể thay đổi; luôn chấp hành biển tại hiện trường.

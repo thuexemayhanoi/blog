@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1414,
+  "word_count": 1425,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-dang-ky-xe-may-dien-mua-moi-o-ha-noi-giay-to-nguon-goc-hoa-don-va-cac-buoc-de-du.md",
-  "content_sha256": "698fe1d21571926c1e7c205e44fffd6f1208b47804912f30e609882b8389211e",
+  "content_sha256": "e42834753d95cfa82469c9c330a276dad1e5d1d2510e6187a8ecc73bc47a9fd6",
   "matrix_row_sha256": "e6039b1146b319028de525c5b60fc53f6dc7fed3cbe631055af7f663f3cfdaf0",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T11:58:51+00:00"
+  "published_at": "2026-10-17T11:58:51+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Đối chiếu hồ sơ xe điện, lệ phí trước bạ và biển R.122",
+    "reason": "FINAL SEO AUTOPILOT ULTRA PR #233; chỉ sửa thân bài, không đổi tiêu đề/meta/homepage/URL.",
+    "approval_ref": "ChatGPT owner 2026-12-03 20:02 ICT FINAL SEO AUTOPILOT ULTRA; PR #233",
+    "batch_id": "20261203-p1-law-road-09",
+    "revised_at": "2026-12-03T15:36:51+00:00",
+    "previous_evidence_sha256": "b976938042f0ccaa227991ca17abc2de8e5b2cb8e0f019d0075f49a01763e939",
+    "previous_content_sha256": "698fe1d21571926c1e7c205e44fffd6f1208b47804912f30e609882b8389211e",
+    "previous_matrix_row_sha256": "e6039b1146b319028de525c5b60fc53f6dc7fed3cbe631055af7f663f3cfdaf0",
+    "new_content_sha256": "e42834753d95cfa82469c9c330a276dad1e5d1d2510e6187a8ecc73bc47a9fd6",
+    "edit_count": 6,
+    "edits_sha256": "cbb13e54b2ef4ebbad1c112b05cdcf325de54d4e92c14d8c8d49ef2801b30c86",
+    "chars_changed": 1271,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "caed740a4fbec7464deae769dc1905e5ac32cd83",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }
