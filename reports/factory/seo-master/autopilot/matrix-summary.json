@@ -3,18 +3,18 @@
   "classification": {
    "BLOCKED": 14,
    "CONTENT_UPGRADE": 1,
-   "DUPLICATE_REVIEW": 85,
-   "KEEP": 7687,
-   "LEGAL_REVIEW": 111,
-   "OPTIMIZE": 108,
-   "QA_PASS": 521
+   "DUPLICATE_REVIEW": 67,
+   "KEEP": 7705,
+   "LEGAL_REVIEW": 106,
+   "OPTIMIZE": 92,
+   "QA_PASS": 542
   },
   "execution_status": {
    "BLOCKED": 14,
    "DEPLOYED": 166,
-   "MONITORING": 7687,
-   "QA_PASS": 355,
-   "TODO": 305
+   "MONITORING": 7767,
+   "QA_PASS": 376,
+   "TODO": 204
   },
   "findings": {
    "CANNIBALIZATION_LEAD": 50,
@@ -61,5 +61,6 @@
  "schema": "seo-master-matrix-summary/1",
  "urls": 8527,
  "urls_no_gsc_data": 3862,
- "urls_with_gsc_rows": 4665
+ "urls_with_gsc_rows": 4665,
+ "refresh_scope": "Editorial status/provenance from P1/duplicate batch evidence; technical, rendered and GSC fields remain last verified full build 499b85e0 until rerun"
 }

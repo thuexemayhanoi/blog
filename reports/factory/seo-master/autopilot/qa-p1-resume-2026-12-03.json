@@ -1,0 +1,36 @@
+{
+ "validate-full.log": "=== VALIDATE FOUNDATION (scope=full) ===\nPhạm vi đã chạy: required_files,taxonomy,inventory_structure,inventory_legacy_urls,live_sitemap,layout_data,hubs,state_report,matrix_structure,slug_policy,matrix_legacy_inventory,matrix_published_files,qa_evidence,writer_registry\nTaxonomy: 7 parent / 56 child | Inventory: 483 bài legacy | Matrix: CÓ\nTrạng thái matrix: {'EXISTING': 473, 'REVIEW': 10, 'PUBLISHED': 5837, 'BLOCKED': 1, 'PLANNED': 102}\nSUMMARY_JSON: {\"scope\": \"full\", \"sections_run\": [\"required_files\", \"taxonomy\", \"inventory_structure\", \"inventory_legacy_urls\", \"live_sitemap\", \"layout_data\", \"hubs\", \"state_report\", \"matrix_structure\", \"slug_policy\", \"matrix_legacy_inventory\", \"matrix_published_files\", \"qa_evidence\", \"writer_registry\"], \"errors\": 0, \"warnings\": 0, \"blocked\": 0, \"expect_txn_phase\": null}\nKẾT QUẢ: PASS (0 cảnh báo)",
+ "post-modified.log": "OK: _data/post-modified.json khớp nguồn",
+ "price-notices.log": "OK: /workspace/scratch/b3acbffe5419/seo-tmp/next-p1/_data/price-notices.json",
+ "invariants.log": "27 existing posts changed; protected fields byte-identical; no intersection with prior 27; no overlinked changed paragraph",
+ "soak.log": "/workspace/scratch/b3acbffe5419/seo-tmp/next-p1/scripts/factory/tests/test_qa_modes.py:334: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/qa-modes-kngg23ak/repo/_drafts/2026-09-28-ho-ngheo-o-ha-noi-doi-xe-may-xang-sang-xe-dien-theo-nghi-quyet-682026-dieu-kien.md' mode='w' encoding='utf-8'>\n  encoding='utf-8').write(text)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/workspace/scratch/b3acbffe5419/seo-tmp/next-p1/scripts/factory/tests/test_qa_modes.py:334: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/qa-modes-kngg23ak/repo/_drafts/2026-09-28-nghi-nha-nghi-doc-duong-khi-di-xe-may-xa-tu-15112026-giay-to-tuy-than-duoc-chap.md' mode='w' encoding='utf-8'>\n  encoding='utf-8').write(text)\nResourceWarning: Enable tracemalloc to get the object allocation traceback",
+ "secret_findings": 0,
+ "current_github_quality_gate": "Not verified on new GitHub HEAD at time of local report",
+ "production": "No new production deployment triggered; confirm Page SHA after eventual merge",
+ "counts_by_priority": {
+  "P0": {
+   "TODO": 0,
+   "BLOCKED": 0
+  },
+  "P1": {
+   "TODO": 112,
+   "BLOCKED": 1
+  },
+  "P2": {
+   "TODO": 92,
+   "BLOCKED": 13
+  },
+  "P3": {
+   "TODO": 0,
+   "BLOCKED": 0
+  },
+  "P4": {
+   "TODO": 0,
+   "BLOCKED": 0
+  }
+ },
+ "batch_revised": 27,
+ "duplicate_dispositions": 80,
+ "locked_owner": "BLG-05025 and BLG-04637 added to workbook owner appendix",
+ "sheet_sha256": "522bcad093f4fb151c3eeb3ce5664b8fd89143ed87a060604d2099654d5900f0"
+}
