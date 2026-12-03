@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-03T14:09:56Z",
+  "updated_at": "2026-12-03T14:09:59Z",
   "leases": {
     "W7": {
       "ids": [
@@ -16,9 +16,9 @@
       "session": "s-dot-pub-20261203-w7",
       "epoch": 1,
       "claimed_at": "2026-12-03T14:09:55Z",
-      "heartbeat_at": "2026-12-03T14:09:55Z",
+      "heartbeat_at": "2026-12-03T14:09:59Z",
       "ttl_hours": 12.0,
-      "expires_at": "2026-12-04T02:09:55Z",
+      "expires_at": "2026-12-04T02:09:59Z",
       "label": "dot-approved-30"
     },
     "W8": {
