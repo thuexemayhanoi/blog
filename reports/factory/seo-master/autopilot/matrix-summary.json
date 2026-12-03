@@ -6,15 +6,15 @@
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
       "LEGAL_REVIEW": 102,
-      "OPTIMIZE": 74,
-      "QA_PASS": 566
+      "OPTIMIZE": 71,
+      "QA_PASS": 569
     },
     "execution_status": {
       "BLOCKED": 12,
       "DEPLOYED": 166,
       "MONITORING": 7772,
-      "QA_PASS": 400,
-      "TODO": 177
+      "QA_PASS": 403,
+      "TODO": 174
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,

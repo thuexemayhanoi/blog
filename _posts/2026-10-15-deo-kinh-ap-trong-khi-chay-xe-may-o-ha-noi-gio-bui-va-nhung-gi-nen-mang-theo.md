@@ -63,13 +63,13 @@ Cốp xe ga mùa hè có thể rất nóng. Nếu được, để túi đồ nà
 
 Đây là quy tắc quan trọng nhất của bài: **không dụi mắt khi đang lái**, không cố mở to mắt chịu đựng để chạy nốt đoạn đường. Khi thấy mắt cộm, chảy nước hay nhìn mờ, làm theo thứ tự:
 
-1. **Giảm ga, bật xi nhan, ép dần vào lề phải.** Nhìn bằng mắt còn lại nếu cần, chạy chậm.
+1. **Giảm ga, bật xi nhan, ép dần vào lề phải.** Không cố lái nếu tầm nhìn đã giảm; dừng ngay khi có thể làm vậy an toàn.
 2. **Chọn chỗ dừng an toàn.** Lối vào cây xăng, bãi gửi xe, vỉa hè rộng hay một quán nước ven đường đều được. Tránh dừng trên cầu, trong hầm, ngay sau khúc cua hay giữa dòng xe đông.
 3. **Tắt máy, dựng chân chống, tháo mũ.** Rửa hoặc lau tay sạch trước khi chạm vào mắt.
 4. **Xử lý theo cách bạn đã được hướng dẫn**, dùng dung dịch đúng loại. Nếu không chắc, tháo lens cất vào hộp và chuyển sang kính gọng.
-5. **Chỉ chạy tiếp khi đã nhìn rõ.** Nếu mắt vẫn mờ, cứ ngồi nghỉ thêm hoặc gọi người đến đón.
+5. **Chỉ chạy tiếp khi đã nhìn rõ.** Nếu mắt chưa nhìn rõ, không tự lái; nhờ người đến đón hoặc dùng phương tiện khác.
 
-Nếu sau đó mắt vẫn đỏ, đau, nhìn mờ kéo dài hay nhạy cảm với ánh sáng, đừng tự xử lý tiếp và đừng tiếp tục lái. Hãy hỏi bác sĩ hoặc chuyên gia mắt càng sớm càng tốt.
+Nếu bị đỏ mắt khi đang dùng kính áp tròng, ngừng đeo và đi khám mắt khẩn, không chờ xem có tự hết không. Nếu đỏ mắt kèm thay đổi tầm nhìn hoặc đau khi nhìn ánh sáng, đến cơ sở cấp cứu ngay và nhờ người đưa đi.
 
 ## Thói quen nhỏ giúp chuyến đi dễ chịu hơn
 
