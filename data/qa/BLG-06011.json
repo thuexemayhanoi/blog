@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1237,
+  "word_count": 1254,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-dung-xe-may-len-nap-cong-nap-ham-cap-hay-chan-cho-xe-chua-chay-lay-nuoc-nhung-vi.md",
-  "content_sha256": "24e12dec55454a735dd306911b9fce8dd4169b42316ffad2753c1b8039ca800e",
+  "content_sha256": "9ad1d424e703cfbe14a40bac42bab85165222f2797ec5890363dff23ee384cce",
   "matrix_row_sha256": "79afaf4796ebbcd7330f8f0345ec7b833e6280668db537658d18189379750c0b",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-21T04:37:34+00:00"
+  "published_at": "2026-10-21T04:37:34+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Đối chiếu nguồn P1 pháp lý, điểm đến, 50cc và thao tác Wave",
+    "reason": "Tiếp tục P1, không thay đổi trường khóa.",
+    "approval_ref": "Chủ website duyệt FINAL SEO AUTOPILOT ULTRA 03/12/2026 20:02 ICT, PR #233; giữ nguyên trường khóa",
+    "batch_id": "20261203-p1-legal-travel-07",
+    "revised_at": "2026-12-03T13:10:13+00:00",
+    "previous_evidence_sha256": "8b1a65b52bdfbf8cf357fd0a0837a2f5ba11056aae36fcc3e8774f33490ae8f7",
+    "previous_content_sha256": "24e12dec55454a735dd306911b9fce8dd4169b42316ffad2753c1b8039ca800e",
+    "previous_matrix_row_sha256": "79afaf4796ebbcd7330f8f0345ec7b833e6280668db537658d18189379750c0b",
+    "new_content_sha256": "9ad1d424e703cfbe14a40bac42bab85165222f2797ec5890363dff23ee384cce",
+    "edit_count": 2,
+    "edits_sha256": "e6dfb3733d5091b3f28d324b14b450c7113db1cf00101938a3d2c0bad42d6fb8",
+    "chars_changed": 387,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "3ef2f9fb3c34a032439634aca4269ae2ea6e36bf",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

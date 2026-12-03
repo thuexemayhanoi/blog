@@ -19,7 +19,7 @@ Nhiều khách vừa nhận chiếc Wave thuê đã hỏi ngay: đi Wave số m�
 
 ## Wave có mấy số và cần biết gì trước khi chọn
 
-Đa số đời Wave phổ thông, trong đó có Wave Alpha mà các tiệm hay cho thuê, có 4 số tiến và một số mo (số không). Một vài đời xe hoặc bản khác có thể khác đôi chút, nên lúc nhận xe hãy hỏi cửa hàng chiếc của mình có mấy số và cần số sắp xếp ra sao. Nếu chưa chắc mình đang đi bản nào, bài [nhận biết Wave Alpha hay Wave RSX qua phanh và vành](/xe-may/2026/10/11/wave-alpha-hay-wave-rsx-nhan-biet-ban-xe-dang-thue-qua-phanh-va-vanh/) giúp bạn nhìn ra trong vài phút.
+Sổ tay Honda Wave Alpha mô tả bốn số tiến và một số mo. Một số bản có thể chuyển từ số 4 về số mo khi đã dừng, không thử thao tác này khi xe đang chạy. Một vài đời xe hoặc bản khác có thể khác đôi chút, nên lúc nhận xe hãy hỏi cửa hàng chiếc của mình có mấy số và cần số sắp xếp ra sao. Nếu chưa chắc mình đang đi bản nào, bài [nhận biết Wave Alpha hay Wave RSX qua phanh và vành](/xe-may/2026/10/11/wave-alpha-hay-wave-rsx-nhan-biet-ban-xe-dang-thue-qua-phanh-va-vanh/) giúp bạn nhìn ra trong vài phút.
 
 Ba điều nên nắm trước:
 
@@ -35,7 +35,7 @@ Giờ cao điểm trên Xuân Thủy, Nguyễn Trãi hay đoạn Ngã Tư Sở, 
 
 Cách chọn số khi tắc:
 
-1. **Nhích từng đoạn ngắn: số 1.** Khi khoảng trống trước mặt chỉ vài thân xe, cứ để số 1, vê ga nhẹ và rà phanh sau. Xe đi chậm mà chắc, dễ dừng.
+1. **Nhích từng đoạn ngắn: số 1.** Khi chỉ nhích vài mét, dùng số 1 và ga nhẹ; khi cần dừng, nhả ga rồi phanh êm. Xe đi chậm mà chắc, dễ dừng.
 2. **Dòng xe chạy chậm đều: số 2.** Khi xe phía trước đã chuyển động đều nhưng chưa thoáng hẳn, lên số 2. Đây là số hợp nhất cho cảnh đường đông mà chưa đứng hẳn.
 3. **Đừng vội lên số 3.** Chỉ cần thấy phía trước lại đỏ đèn phanh, cứ giữ số 2. Lên số 3 rồi phải về lại ngay chỉ làm bạn mỏi chân và xe giật.
 
@@ -79,11 +79,11 @@ Chiếc Wave tự báo lúc cần đổi số qua tiếng máy và cảm giác �
 - Tiếng máy trầm, lục bục, đôi khi kèm rung ở tay lái.
 - Vặn ga mà xe chậm phản ứng, như bị ghì lại.
 
-Mỗi chiếc xe, mỗi tải trọng một khác, nên đừng bám vào một con số tốc độ cụ thể để đổi số. Chở thêm người thì giữ số thấp lâu hơn một chút. Sau vài buổi, tai bạn sẽ quen nhịp máy của chiếc xe đang thuê.
+Tải và độ dốc ảnh hưởng lúc sang số; giảm ga trước khi sang và không về số thấp khi xe còn quá nhanh. Tra giới hạn trong sổ tay đúng đời xe. Chở thêm người thì giữ số thấp lâu hơn một chút. Sau vài buổi, tai bạn sẽ quen nhịp máy của chiếc xe đang thuê.
 
 ## Ba lỗi chọn số hay gặp ở người mới thuê Wave
 
-**Đi số cao lúc tắc.** Xe ì, dễ chết máy khi nhả phanh, phải bù ga mạnh nên xe giật. Hãy ở yên số 1 hoặc 2.
+**Đi số cao lúc tắc.** Xe ì, dễ chết máy khi nhả phanh, phải bù ga mạnh nên xe giật. Chọn số thấp phù hợp tốc độ thực tế, không cố giữ một số nếu xe đã chậm đến mức ì máy.
 
 **Đi số thấp lúc đường thoáng.** Để số 2 trên Phạm Văn Đồng làm máy gào, nóng nhanh và tốn xăng.
 

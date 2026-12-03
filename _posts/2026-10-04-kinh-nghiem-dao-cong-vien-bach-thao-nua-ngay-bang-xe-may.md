@@ -38,7 +38,7 @@ Về mùa, Bách Thảo mỗi thời điểm một vẻ: xuân cây đâm chồi
 
 ## Chạy xe máy từ trung tâm và gửi xe
 
-Từ khu Hồ Hoàn Kiếm, hai hướng quen là theo Kim Mã lên Hào Nam rồi rẽ sang Hoàng Hoa Thám, hoặc theo tuyến phía tây qua Đội Cấn, chừng mười lăm phút khi đường thông. Gửi xe ở bãi ven đường trước cổng hoặc các bãi trong ngõ lân cận phố Nguyễn Văn Huyên. Cuối tuần đến sớm để bãi gần cổng còn chỗ, hoặc chấp nhận đi bộ thêm vài phút.
+Đặt điểm đến là Vườn Bách Thảo trên phố Hoàng Hoa Thám, gần Ngọc Hà. Đọc biển phân luồng quanh khu Ba Đình và hỏi ở cổng về điểm giữ xe máy đang hoạt động. Ưu tiên điểm có niêm yết, có vé; không mặc định lòng đường hoặc vỉa hè trước cổng là chỗ đỗ. Nếu cổng đông hoặc có rào phân luồng, đi tiếp đến nơi được phép dừng rồi mới tra đường và hỏi chỗ giữ. Hỏi rõ giờ đóng bãi, chụp vị trí cổng khi xe đã đỗ và chừa thời gian đi bộ trở lại; cốp xe không phải chỗ để giấy tờ gốc hoặc đồ có giá trị.
 
 Với khách thuê xe máy, chụp biển giá bãi, không để giấy tờ trên xe, và thử đề máy trước khi rời khu gửi xe. Các trục đường quanh Ba Đình vào giờ tan tầm đông, nên cộng thêm thời gian dự phòng nếu về buổi chiều. Khi về, men qua đoạn ven hồ một chút rồi mới lên tuyến lớn là kết thúc nhẹ nhàng.
 
@@ -50,4 +50,4 @@ Một kinh nghiệm nữa là đừng xếp lịch quá kín: Bách Thảo hợp
 
 Bạn có thể xem thêm các điểm đến quanh thành phố trong trang [điểm đến](/du-lich/diem-den/), tổng quan du lịch trong trang [du lịch](/du-lich/), nhóm bài về [Hồ Tây](/du-lich/ho-tay/), và các kinh nghiệm đi thực tế trong mục [kinh nghiệm](/kinh-nghiem/).
 
-Tóm lại, dạo Công viên Bách Thảo nửa ngày hợp nhất vào sáng sớm hoặc chiều muộn: vườn cây cổ dễ chịu, có hồ nhỏ và ghế nghỉ, và quanh cổng đủ chỗ ăn nhẹ. Đi bằng xe máy từ trung tâm chỉ mất một quãng ngắn, gửi xe nơi có người trông và giữ phi. Tra giờ mở cửa mới nhất, và để dành chút thời gian cho đoạn ven Hồ Tây nếu buổi đi còn dư.
+Tóm lại, dạo Công viên Bách Thảo nửa ngày hợp nhất vào sáng sớm hoặc chiều muộn: vườn cây cổ dễ chịu, có hồ nhỏ và ghế nghỉ, và quanh cổng đủ chỗ ăn nhẹ. Đi bằng xe máy từ trung tâm chỉ mất một quãng ngắn, gửi xe nơi có người trông và giữ vé. Tra giờ mở cửa mới nhất, và để dành chút thời gian cho đoạn ven Hồ Tây nếu buổi đi còn dư.

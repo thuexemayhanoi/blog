@@ -31,15 +31,15 @@ Theo các tài liệu phổ biến, người Pháp xây tháp năm 1894 để ch
 
 Khách thuê xe ở tiệm tôi bên Bồ Đề có đường đi gần như thẳng:
 
-1. Từ Nguyễn Văn Cừ chạy lên cầu Long Biên. Trên cầu xe máy đi bên trái, giữ làn, tuyệt đối không dừng giữa cầu để chụp.
+1. Từ Nguyễn Văn Cừ chạy lên cầu Long Biên. Chỉ qua khi hướng này đang mở; làm theo biển phân luồng và không dừng trên cầu để chụp.
 2. Xuống cầu phía Hoàn Kiếm là khu Trần Nhật Duật và đầu phố Hàng Đậu.
 3. Đi theo Hàng Đậu thêm một quãng ngắn là tới nút giao có tháp nước.
 
-Ngại cầu cũ hẹp thì đi cầu Chương Dương, xuống cầu theo Trần Nhật Duật lên phía bắc rồi vào Hàng Đậu.
+Nếu cầu Long Biên hạn chế chiều đi hoặc bạn muốn tránh cầu hẹp, kiểm tra lối qua cầu Chương Dương và đi theo biển khi xuống cầu.
 
 ### Từ Hồ Gươm hoặc trong phố cổ
 
-Từ phía bắc Hồ Gươm có thể đi trục Hàng Đào, Hàng Ngang, Hàng Đường lên chợ Đồng Xuân rồi ra Hàng Đậu. Phố cổ nhiều phố một chiều, tối cuối tuần có tuyến thành phố đi bộ, nên người chưa quen đi vòng ven sông qua Trần Quang Khải, Trần Nhật Duật.
+Từ phía bắc Hồ Gươm có thể đi trục Hàng Đào, Hàng Ngang, Hàng Đường lên chợ Đồng Xuân rồi ra Hàng Đậu. Phố cổ nhiều phố một chiều, cuối tuần có hạn chế theo từng tuyến và giờ. Nếu vào vùng lõi Hoàn Kiếm, kiểm tra phân luồng và giờ hạn chế trước rồi chọn nơi gửi xe để đi bộ.
 
 ### Từ Ba Đình hoặc Hồ Tây
 
@@ -50,7 +50,7 @@ Từ khu Lăng Bác hay Hồ Tây, chạy theo Phan Đình Phùng hoặc Quán T
 Nút giao sáu ngả lúc nào cũng đông, nhất là giờ tan tầm khi dòng xe từ cầu Long Biên và Yên Phụ đổ về. Nguyên tắc số một: không dừng xe sát mép nút giao hay trên đảo giao thông để chụp nhanh. Cách làm tôi hay chỉ cho khách:
 
 1. **Qua hẳn nút giao rồi mới tìm chỗ.** Đi chậm vào một phố nhánh như đầu Phan Đình Phùng, Hàng Than hoặc Quán Thánh, ra khỏi vùng xe rẽ.
-2. **Tìm điểm trông giữ xe có người trông, có vé.** Quanh vườn hoa Hàng Đậu và các phố lân cận thường có chỗ giữ xe; hỏi giá trước, cất vé kỹ. Không có người trông, không có vé thì đừng để xe.
+2. **Tìm điểm trông giữ xe có người trông, có vé.** Chỉ gửi ở điểm đang hoạt động và được phép; hỏi giá trước, cất vé kỹ. Không có người trông, không có vé thì đừng để xe.
 3. **Không dựng xe chắn cửa hàng, cửa nhà dân hay lối lên vỉa hè.** Đầu Hàng Than nhiều cửa hàng bánh cốm, khách dừng mua liên tục.
 4. **Khóa cổ, rút chìa, mang theo đồ có giá trị.** Mũ bảo hiểm cất cốp hoặc khóa vào xe.
 

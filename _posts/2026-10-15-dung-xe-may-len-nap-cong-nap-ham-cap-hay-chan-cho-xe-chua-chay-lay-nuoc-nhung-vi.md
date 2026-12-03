@@ -51,9 +51,9 @@ Bài [đi gần nơi đang chữa cháy trong phố: vòi chữa cháy vắt nga
 
 ## Chọn chỗ đỗ khác: sát lề phải, chỗ phẳng, hoặc gửi xe
 
-Hãy chọn chỗ phẳng, không có nắp, không có vạch sơn lạ, sát lề phải theo chiều đi. Điều 18 khoản 3 điểm b yêu cầu không làm ảnh hưởng đến người đi bộ và phương tiện khác; bài diễn đạt lại. Nếu phố chật không còn chỗ, hãy gửi xe có người trông thay vì đỗ lên nắp.
+Hãy chọn chỗ được phép đỗ, không chắn lối đi bộ, công trình hạ tầng hay lối tiếp cận của xe chữa cháy. Không có biển cấm không đồng nghĩa với được đỗ. Điều 18 khoản 3 điểm b yêu cầu không làm ảnh hưởng đến người đi bộ và phương tiện khác; bài diễn đạt lại. Nếu phố chật không còn chỗ, hãy gửi xe có người trông thay vì đỗ lên nắp.
 
-Hãy giữ khoảng cách với miệng cống vài chục phân để chân chống không chạm nắp. Bài không biết phố của bạn có chỗ gửi xe không. Nếu xe bị đổ vì chân chống trượt khỏi nắp, hãy chụp ảnh và báo tiệm.
+Không có một khoảng cách chung tính từ nắp cống để kết luận chỗ đỗ là hợp lệ. Bài không biết phố của bạn có chỗ gửi xe không. Nếu xe bị đổ vì chân chống trượt khỏi nắp, hãy chụp ảnh và báo tiệm.
 
 ## Xe thuê: thông báo vi phạm có thể gửi về sau
 
