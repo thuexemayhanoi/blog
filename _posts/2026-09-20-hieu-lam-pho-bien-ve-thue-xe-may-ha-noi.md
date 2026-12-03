@@ -28,7 +28,7 @@ Hiểu lầm thứ tư: mọi cửa hàng đều giao xe tận nơi và không t
 
 Hiểu lầm thứ năm: xe thuê chắc gì đã có mũ bảo hiểm, hay mũ nào cũng như mũ nào. Với mũ, câu hỏi đáng hỏi là mũ đi kèm xe ở tình trạng nào, và nếu bạn có đầu nhạy cảm hoặc lịch trình dài, mang mũ riêng của mình luôn là lựa chọn tốt hơn. Bài về mũ bảo hiểm riêng khi đi xe thuê phân tích chi tiết lý do.
 
-Hiểu lầm thứ sáu: cửa hàng cho thuê sẽ lo hết nếu có sự cố. Thực tế, trách nhiệm phân theo lỗi: lỗi kỹ thuật của xe là việc cửa hàng xử lý, còn hỏng hóc do va chạm, đổ xe hay mất xe thuộc trách nhiệm người thuê theo hợp đồng. Đây không phải điều khoản khắc nghiệt, mà là cấu trúc chung của mọi hợp đồng thuê tài sản. Người thuê hiểu cấu trúc này sẽ dùng xe cẩn thận hơn và mua bảo hiểm du lịch cá nhân nếu muốn thêm lớp an tâm. Lưu ý rằng bảo hiểm cá nhân là việc bạn tự thu xếp; cửa hàng cho thuê không cung cấp gói bảo hiểm cho người thuê.
+Hiểu lầm thứ sáu: cửa hàng cho thuê sẽ lo hết nếu có sự cố. Thực tế, trách nhiệm phân theo lỗi: lỗi kỹ thuật của xe là việc cửa hàng xử lý, còn hỏng hóc do va chạm, đổ xe hay mất xe thuộc trách nhiệm người thuê theo hợp đồng. Đây không phải điều khoản khắc nghiệt, mà là cấu trúc chung của mọi [hợp đồng thuê tài sản](/kinh%20nghi%E1%BB%87m/2026/09/19/doc-hieu-dieu-khoan-hop-dong-thue-xe/). Người thuê hiểu cấu trúc này sẽ dùng xe cẩn thận hơn và mua bảo hiểm du lịch cá nhân nếu muốn thêm lớp an tâm. Lưu ý rằng bảo hiểm cá nhân là việc bạn tự thu xếp; cửa hàng cho thuê không cung cấp gói bảo hiểm cho người thuê.
 
 ## Hiểu lầm về giá và chi phí
 

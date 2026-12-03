@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1318,
+  "word_count": 1222,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-20-nguoi-khiem-thinh-nghe-kem-co-thi-duoc-bang-lai-xe-may-a1-khong-doc-dung-tieu-ch.md",
-  "content_sha256": "1dbe77096d8da9950af111a7c03b7d56661be3ed66b8aa2b2a9331836577a412",
+  "content_sha256": "3ad716d8d0e6981be2ea9c4d8db693e82ba001835dab18c042c94b4782e0995f",
   "matrix_row_sha256": "e91556aa7c775b21aa10b5d1ddf7163814370665cf5857a351632fca60f5b569",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-20T10:30:42+00:00"
+  "published_at": "2026-10-20T10:30:42+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Gỡ hai tuyên bố pháp lý/sức khỏe sai trên bài đã xuất bản",
+    "reason": "Thông tư 36/2024/TT-BYT Phụ lục I; 55/VBHN-VPQH Điều 56",
+    "approval_ref": "Chủ website 03/12/2026 FINAL SEO COMPLETION: LEGAL_REVIEW từ văn bản chính thức; giữ nguyên title/meta/URL",
+    "batch_id": "revise-20261203-legal-high-01",
+    "revised_at": "2026-12-03T08:26:31+00:00",
+    "previous_evidence_sha256": "a95a863ee805f6da3d9afd81362b5eceedb7781aea6b202889e5b54d935c8644",
+    "previous_content_sha256": "1dbe77096d8da9950af111a7c03b7d56661be3ed66b8aa2b2a9331836577a412",
+    "previous_matrix_row_sha256": "e91556aa7c775b21aa10b5d1ddf7163814370665cf5857a351632fca60f5b569",
+    "new_content_sha256": "3ad716d8d0e6981be2ea9c4d8db693e82ba001835dab18c042c94b4782e0995f",
+    "edit_count": 47,
+    "edits_sha256": "54e94d83f332407eb7c37ee5872da1b1aba2bbe8cad23bfcceefafb55f8f9f5c",
+    "chars_changed": 1316,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "836ea9bef55b6976f80008538ad0cbab777a459c",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

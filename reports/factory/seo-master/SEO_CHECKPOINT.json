@@ -4,7 +4,7 @@
  "updated_at": "2026-12-03T15:22:56+07:00",
  "branch": "dot/seo-backlog-20261203 (draft PR #233)",
  "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
- "last_commit_sha": "5521b0033eff71d3d9e7fabbb3acc76ab540e127 (first independently rescored draft PR #233 batch)",
+ "last_commit_sha": "836ea9bef55b6976f80008538ad0cbab777a459c (last durable checkpoint parent before this report)",
  "read_first": [
   "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
   "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -55,7 +55,9 @@
    "impressions": 155555
   },
   "files": "reports/factory/seo-master/gsc/ (import-gsc-snapshot.py)",
-  "note": "Finalized Web, totals from daily property rows. Rows grouped by pages can differ from property totals. No indexing conclusion."
+  "note": "Finalized Web, totals from daily property rows. Rows grouped by pages can differ from property totals. No indexing conclusion.",
+  "urls_with_rows": 4665,
+  "urls_no_gsc_data": 3862
  },
  "audit_coverage": {
   "auto_audited_urls": 8527,
@@ -67,13 +69,13 @@
   "secret_scan": "gitleaks 8.21.2 trên mọi ref: 0 phát hiện (29/11)"
  },
  "classification_counts": {
-  "BLOCKED": 18,
-  "CONTENT_UPGRADE": 8,
-  "DUPLICATE_REVIEW": 127,
-  "KEEP": 8030,
+  "BLOCKED": 14,
+  "CONTENT_UPGRADE": 1,
+  "DUPLICATE_REVIEW": 85,
+  "KEEP": 7695,
   "LEGAL_REVIEW": 111,
-  "OPTIMIZE": 169,
-  "QA_PASS": 64
+  "OPTIMIZE": 108,
+  "QA_PASS": 513
  },
  "counters": {
   "urls_fixed": 64,
@@ -189,9 +191,21 @@
    "status": "QA_PASS_LOCAL_AWAITING_RELEASE_GATES",
    "scope": "6 revised, 6 canonical verify PASS. Draft PR #233; approval to change locked meta not inferred.",
    "backup": "reports/qa-audit/revise/revise-20261203-seo-close-01.json"
+  },
+  {
+   "id": "SEO-L2E",
+   "status": "SOURCE_QA_PASS_AWAITING_RELEASE",
+   "scope": "18 distinct legacy posts, 18 added links; exact canonical targets checked against UTC Jekyll build.",
+   "backup": "reports/factory/seo-master/autopilot/links-20261203-l2e.json"
+  },
+  {
+   "id": "SEO-LEGAL-HIGH",
+   "status": "CLAIM_FIX_QA_PASS_AWAITING_RELEASE",
+   "scope": "BLG-04583 BLG-04610 BLG-05606: 3 claim fixes independently rescored; does not mean all legal claims verified.",
+   "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
   }
  ],
- "next_batch": "PR #233: add reconciled reports/GSC, checkpoint, and L2 candidate patches after checker against real built site; regenerate Master Matrix, cross-browser, secret scan, soak/publish verify and confirm exact Quality Gate head. Keep legal review and other unchecked open; no 10K, no PLANNED publishing. Merge only after agreed gates; verify Pages production SHA and watchdog.",
+ "next_batch": "Continue exact draft PR #233 head, rerun release gates and do not merge with unverified/failed required checks. Backlog-by-ID and B02 reconstruction are the resume queues. Legal review is claim-level only; continue official-source checks. No 10K/PLANNED actions, URL, homepage, permissions, paid actions, or branch deletion.",
  "owner_gates": [
   "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
  ],
@@ -228,15 +242,22 @@
  "latest_pass": {
   "reviewed_baseline_urls": 8527,
   "reviewed_baseline_articles": 6320,
-  "new_articles_revised": 6,
-  "new_article_canonical_pass": 6,
+  "new_articles_revised": 9,
+  "new_article_canonical_pass": 9,
   "duplicate_distinct_intent_keep": 39,
   "content_fix_historical_flagged_ids_resolved": 78,
   "content_upgrade_historical_ids_with_evidence": 8,
   "artifact": "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
   "quality_gate_pr_233": "Not yet verified",
   "workbook_regeneration": "Not yet verified",
-  "new_legacy_link_articles": 10,
-  "new_internal_links": 10
+  "new_legacy_link_articles": 18,
+  "new_internal_links": 18,
+  "local_full_validation": "PASS, 0 errors and 0 warnings, live sitemap compared",
+  "local_soak": "PASS: 20 rounds, 1 hermetic suite",
+  "working_tree_secret_scan": "PASS, 0 findings; latest changes must be rescanned before release",
+  "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
+  "gsc_snapshot_urls": 4665,
+  "release_verified": false,
+  "pr": "https://github.com/thuexemayhanoi/blog/pull/233"
  }
 }

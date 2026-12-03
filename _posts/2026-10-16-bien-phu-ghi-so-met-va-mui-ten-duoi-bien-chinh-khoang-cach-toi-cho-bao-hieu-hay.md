@@ -31,7 +31,7 @@ Biển phụ không đứng một mình, nên luôn đọc cả cột biển cù
 
 ### Nhìn ký hiệu cạnh con số
 
-Theo hình vẽ mẫu trong quy chuẩn, biển phạm vi tác dụng có mũi tên thẳng đứng hai đầu nằm cạnh con số, gợi ý một đoạn có điểm đầu và điểm cuối. Biển khoảng cách thường chỉ ghi con số, có nơi làm thêm chữ "Cách" phía trước. Biển lắp thực tế có thể khác mẫu đôi chút, nên đừng chỉ dựa vào một chi tiết.
+Theo hình vẽ mẫu trong quy chuẩn, mẫu S.501 có hai mũi tên thẳng đứng cùng hướng lên, mỗi bên một mũi tên cạnh số mét. Mẫu S.502 chỉ ghi số mét, không có hai mũi tên hai bên. Biển lắp thực tế có thể khác mẫu đôi chút, nên đừng chỉ dựa vào một chi tiết.
 
 ### Nhìn biển chính và quang cảnh phía trước
 

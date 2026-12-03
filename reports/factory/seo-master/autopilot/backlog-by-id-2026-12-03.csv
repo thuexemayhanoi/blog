@@ -136,6 +136,7 @@ P1,BLG-04552,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/16/bien-tre-
 P1,BLG-04561,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/16/cot-kilomet-va-coc-h-tren-quoc-lo-doc-vi-tri-de-bao-dung-cho-khi-xe-may-thue-gap/,SEO-O1
 P1,BLG-04563,LEGAL_REVIEW,TODO,/an-toan-phap-ly/2026/10/16/bien-toc-do-toi-thieu-nen-xanh-khac-bien-toc-do-toi-da-the-nao-khi-nao-xe-may-ch/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P1,BLG-04580,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/16/vach-trang-lien-giua-cac-lan-cung-chieu-xe-may-co-duoc-chuyen-lan-de-vach-khi-sa/,SEO-O1
+P1,BLG-04583,LEGAL_CLAIM_FIX,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/16/bien-phu-ghi-so-met-va-mui-ten-duoi-bien-chinh-khoang-cach-toi-cho-bao-hieu-hay/,revise-20261203-legal-high-02.json; Mô tả đúng ký hiệu S.501/S.502 theo Phụ lục F
 P1,BLG-04583,LEGAL_REVIEW,TODO,/an-toan-phap-ly/2026/10/16/bien-phu-ghi-so-met-va-mui-ten-duoi-bien-chinh-khoang-cach-toi-cho-bao-hieu-hay/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P1,BLG-04586,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/16/bien-duong-danh-cho-xe-tho-so-va-bien-cam-xe-dap-nguoi-di-xe-may-gap-phai-hieu-v/,PR232-O3A
 P1,BLG-04591,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/giay-phep-lai-xe-con-ghi-so-chung-minh-nhan-dan-cu-co-bat-buoc-doi-khi-da-co-the/,PR232-O3A
@@ -145,6 +146,7 @@ P1,BLG-04597,LEGAL_REVIEW,TODO,/an-toan-phap-ly/2026/10/15/xe-dap-dien-co-phai-d
 P1,BLG-04598,OPTIMIZE,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/15/gui-xe-may-theo-tau-hoa-tu-ga-ha-noi-can-dang-ky-xe-va-giay-to-gi-khi-lam-thu-tu/,SEO-CLOSE-01
 P1,BLG-04598,SEO-CLOSE-01,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/15/gui-xe-may-theo-tau-hoa-tu-ga-ha-noi-can-dang-ky-xe-va-giay-to-gi-khi-lam-thu-tu/,revise-20261203-seo-close-01.json; draft #233
 P1,BLG-04605,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/16/giay-dang-ky-xe-may-co-thoi-han-khong-nhung-truong-hop-dang-ky-bi-thu-hoi-va-het/,SEO-O1
+P1,BLG-04610,LEGAL_CLAIM_FIX,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/16/xe-may-moi-bam-bien-chua-nhan-giay-dang-ky-di-duong-mang-giay-hen-co-duoc-khong/,revise-20261203-legal-high-02.json; Giấy hẹn không thay chứng nhận đăng ký hợp lệ
 P1,BLG-04610,LEGAL_REVIEW,TODO,/an-toan-phap-ly/2026/10/16/xe-may-moi-bam-bien-chua-nhan-giay-dang-ky-di-duong-mang-giay-hen-co-duoc-khong/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P1,BLG-04619,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/quay-dau-xe-may-o-dau-bi-luat-cam-cau-gam-cau-vuot-ham-vach-di-bo-va-doan-duong/,SEO-O2
 P1,BLG-04624,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/khi-nao-xe-may-duoc-vuot-ben-phai-va-nhung-noi-luat-cam-vuot-xe-tren-duong-ha-no/,PR232-O3A
@@ -173,6 +175,7 @@ P1,BLG-05406,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/chu-oil-change-hoa
 P1,BLG-05537,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/15/vua-xuat-vien-sau-phau-thuat-nho-khi-nao-tu-lai-xe-may-lai-dau-vet-mo-thuoc-giam/,SEO-O1
 P1,BLG-05570,LEGAL_REVIEW,TODO,/hoi-dap/2026/10/15/hai-nguoi-di-chung-mot-xe-dap-dien-thue-o-ha-noi-luat-cho-cho-may-nguoi-khi-nao/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P1,BLG-05579,OPTIMIZE,DEPLOYED_OR_REVIEWED,/hoi-dap/2026/10/15/da-tat-khoa-dien-ma-den-nho-tren-xe-van-nhap-nhay-deu-nguoi-moi-nen-hieu-la-xe-l/,SEO-O2
+P1,BLG-05606,LEGAL_CLAIM_FIX,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/20/nguoi-khiem-thinh-nghe-kem-co-thi-duoc-bang-lai-xe-may-a1-khong-doc-dung-tieu-ch/,"revise-20261203-legal-high-01.json; Nhóm 1 A1 không dùng ngưỡng 4 m/0,4 m Nhóm 3"
 P1,BLG-05606,LEGAL_REVIEW,TODO,/an-toan-phap-ly/2026/10/20/nguoi-khiem-thinh-nghe-kem-co-thi-duoc-bang-lai-xe-may-a1-khong-doc-dung-tieu-ch/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P1,BLG-05607,LEGAL_REVIEW,TODO,/an-toan-phap-ly/2026/10/20/cut-mot-dot-ngon-tay-hay-yeu-mot-ben-chan-co-thi-bang-a1-lai-xe-hai-banh-duoc-kh/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P1,BLG-05609,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/20/doi-cap-lai-bang-lai-xe-may-mat-nhung-khoan-phi-nao-le-phi-theo-bieu-phi-hien-ha/,PR232-O3B
@@ -550,15 +553,23 @@ P4,BLG-00226,L2D,DEPLOYED,/chia sẻ/2026/09/19/doi-so-dien-thoai-giua-ky-thue/,
 P4,BLG-00227,LEGACY_REVIEW,OWNER_REVIEW,/kinh nghiệm/2026/09/19/doi-xe-giua-ky-thue-khi-co-viec-doi/,reports/factory/review-pairs.md
 P4,BLG-00228,LEGACY_REVIEW,OWNER_REVIEW,/kinh nghiệm/2026/09/19/doi-xe-giua-ky-thue-o-ha-noi/,reports/factory/review-pairs.md
 P4,BLG-00246,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/gan-phu-kien-them-len-xe-thue-nen-hay-khong/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00248,L2E,QA_PASS_LOCAL,/chia sẻ/2026/09/19/ghi-gio-nhan-xe-va-tra-xe-thoi-quen-nho/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00250,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/giai-quyet-tranh-chap-hu-hong-khi-tra-xe-thue/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00251,L2E,QA_PASS_LOCAL,/chia sẻ/2026/09/19/giao-nhan-xe-ngay-mua/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00254,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/giay-to-can-mang-khi-di-xe-may-thuong-ngay/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00258,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/giu-chia-khoa-xe-thue-kho-va-an-toan/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00270,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/gui-xe-tam-khi-vao-lam-viec-lat-vat/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00271,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/gui-xe-thue-tai-chung-cu-va-toa-nha-van-phong/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00275,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/het-xang-va-do-nham-loai-xang-khi-di-xe-thue/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00276,L2E,QA_PASS_LOCAL,/chia sẻ/2026/09/19/hieu-lam-pho-bien-ve-thue-xe-may-ha-noi/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00278,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/ho-so-ban-giao-va-phan-loai-tray-xuoc/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00283,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/khi-nao-chon-xe-dien-thay-xe-xang/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00290,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/kiem-tra-ga-de-may-coi-va-xi-nhan-khi-nhan-xe-thue/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00291,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/kiem-tra-xe-sau-khi-bi-nguoi-khac-dich-chuyen/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00296,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/ky-nang-phanh-gap-an-toan-tren-xe-may/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00297,L2E,QA_PASS_LOCAL,/kinh nghiệm/2026/09/19/ky-nang-qua-cau-o-ha-noi-khi-di-xe-may-thue/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00307,L2E,QA_PASS_LOCAL,/du lịch/2026/09/19/lang-gom-bat-trang-bang-xe-may/,links-20261203-l2e.json; checker apply PASS; chưa deploy
+P4,BLG-00320,L2E,QA_PASS_LOCAL,/chia sẻ/2026/09/19/mat-mu-bao-hiem-giua-ky-thue-xe/,links-20261203-l2e.json; checker apply PASS; chưa deploy
 P4,BLG-00410,LEGACY_REVIEW,OWNER_REVIEW,/du lịch/2026/09/19/thue-xe-may-di-chup-anh-cuoi-da-ngoai/,reports/factory/review-pairs.md
 P4,BLG-00411,LEGACY_REVIEW,OWNER_REVIEW,/du lịch/2026/09/19/thue-xe-may-di-chup-anh-ky-yeu-nhom-ban/,reports/factory/review-pairs.md
 P4,BLG-00423,LEGACY_REVIEW,OWNER_REVIEW,/kinh nghiệm/2026/09/19/thue-xe-may-o-ha-noi-cho-nhom-va-gia-dinh/,reports/factory/review-pairs.md

@@ -5,7 +5,7 @@
 ## Bằng chứng theo phạm vi
 
 - Đọc 8.527 hàng Matrix (6.320 BLG-ID thật), 21 issue, batch-log và hai báo cáo đóng đợt 29/11. Phân biệt PASS cũ với lô mới và hành động khác trên cùng ID.
-- #230/#231: 47 + 47 bài OPTIMIZE; 179 bài legacy, 445 liên kết, ISS-16/17 đã xử lý. Giữ lịch sử, không mở lại khi chưa thấy hồi quy.
+- #230/#231: 47 + 47 bài OPTIMIZE; 179 bài legacy, 445 liên kết; ISS-16/17 đã xử lý.
 - #232: N1 25, O3a 35, O3b 32, BF1 5, U1 7. Tái chấm canonical 104 lượt, không lỗi. GitHub Quality Gate [46425235233](https://github.com/thuexemayhanoi/blog/actions/runs/46425235233) và [Pages 46425234418](https://github.com/thuexemayhanoi/blog/actions/runs/46425234418) SUCCESS cho đúng baseline; deployment 8166752032 success. Kiểm tra ví dụ 5/5 nội dung đã lên live.
 - CONTENT_FIX_UNBLOCKED: 78/78 ID gắn cờ lịch sử có biên nhận trong sổ resolved; sổ có 83 ID tổng. Không mở lại chỉ vì Matrix cũ còn nhãn.
 - CONTENT_UPGRADE: 8/8 lịch sử có bằng chứng (7 U1 + BLG-00625 N1). ISS-04 đã sửa 4 bài; hiệu quả tìm kiếm vẫn theo dõi.
@@ -19,9 +19,11 @@
 
 ## QA lô đang chạy
 
-- 6 bài revise QA lại độc lập; 10 bài legacy được thêm 10 liên kết qua công cụ chuẩn (đích có trong build, tối đa một liên kết ở đoạn sửa). 8 đề xuất URL legacy chưa áp dụng; cần đối chiếu bản build UTC với production.
-- Full validation: 0 lỗi, 0 cảnh báo (đã bật đối chiếu sitemap live); soak 20 round failure-injection PASS cục bộ; secret scan working tree 0 kết quả.
-- Bảng `backlog-by-id-2026-12-03.csv`: mỗi cặp ID/hạng mục chỉ 1 lần; các việc owner, TODO không tính là PASS. Draft #233 chưa merge; release gate và xác nhận production mới chưa thay thế được baseline.
+- 9 bài revise QA lại độc lập; 18 bài legacy được thêm 18 liên kết qua công cụ chuẩn trên bản build UTC. 27 bài duy nhất thay đổi; không đổi front matter.
+- Full validation 0 lỗi/0 cảnh báo với sitemap live; soak cục bộ 20 round PASS. Không dùng QA hoặc deploy baseline để đóng checkpoint mới.
+
+- LEGAL_REVIEW đợt này: đã đọc nguồn chính thức cho 10 ID ưu tiên, sửa chắc 3 ID BLG-04583, BLG-04610 và BLG-05606. Giữ mở phần còn lại và các tuyên bố không thuộc phạm vi đã sửa; xem `legal-review-2026-12-03.csv`.
+- B02 tái lập hàng đợi 30 ID từ snapshot mới, không phải danh sách cũ. PageRank nội bộ dùng đồ thị Jekyll và hệ số 0,85 (không phải điểm Google), loại stub/URL noindex; xem CSV trong thư mục này.
 
 ## Chủ website quyết định / ngoại lệ khóa
 
@@ -45,3 +47,4 @@
 - **BLG-03939**: BLOCKED_TITLE
 - **BLG-03940**: BLOCKED_TITLE
 - **BLG-04893**: BLOCKED_TITLE
+- **BLG-05606**: meta mô tả thuật ngữ “ngưỡng thính lực”; đã sửa phần thân phân biệt đúng Nhóm 1 và Nhóm 3, giữ meta bất biến.

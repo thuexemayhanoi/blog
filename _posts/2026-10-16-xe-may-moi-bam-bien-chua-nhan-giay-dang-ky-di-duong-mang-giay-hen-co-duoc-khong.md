@@ -43,7 +43,7 @@ Xe mới mua chưa đăng ký, chưa gắn biển thì không được chạy ng
 
 3. **Mở ứng dụng VNeID.** Khoản 3 Điều 56 cho phép xuất trình giấy tờ đã tích hợp vào tài khoản định danh điện tử. Nếu dữ liệu đăng ký xe đã hiện trong ứng dụng, bạn có thêm một cách xuất trình; nếu chưa hiện, đừng trông vào cách này.
 
-4. **Hạn chế đi xa.** Dùng xe cho quãng ngắn quen đường, chưa nên chạy tỉnh hay đi phượt cho đến khi cầm giấy trong tay.
+4. **Chưa có giấy tờ hợp lệ thì không đi xe.** Giấy hẹn không thay chứng nhận đăng ký, kể cả khi chỉ đi quãng ngắn.
 
 5. **Theo dõi bưu tá.** Để đúng số điện thoại, có người nhận ở địa chỉ đã khai, nhận được giấy thì kiểm tra ngay.
 
@@ -66,12 +66,12 @@ Mua trả góp thì bản gốc chứng nhận đăng ký thường do bên cho 
 
 Giả sử bạn mua chiếc Honda Vision ở Cầu Giấy hôm thứ Sáu, chiều bấm biển, giấy hẹn ghi thứ Ba tuần sau. Cuối tuần cả nhà rủ đi Ba Vì. Chuyến đó vừa xa, vừa qua quốc lộ, vừa phải gửi xe ở nơi lạ, trong khi bạn chưa có tờ giấy luật yêu cầu.
 
-Lời khuyên của mình: dùng xe mới để đi làm quanh phố vài hôm, còn chuyến xa thì lùi lịch hoặc thuê một chiếc xe đã đủ giấy tờ. Nếu thuê, tham khảo [bảng giá](/bang-gia/): Honda Vision 200.000 đ/ngày, Honda Wave 150.000 đ/ngày. Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674; giấy tờ khi thuê và đặt cọc xác nhận trực tiếp với cửa hàng.
+Nếu chưa xuất trình được chứng nhận đăng ký hợp lệ, hãy lùi lịch hoặc thuê xe đủ giấy tờ. Nếu thuê, tham khảo [bảng giá](/bang-gia/): Honda Vision 200.000 đ/ngày, Honda Wave 150.000 đ/ngày. Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674; giấy tờ khi thuê và đặt cọc xác nhận trực tiếp với cửa hàng.
 
 ## Khi đã nhận chứng nhận đăng ký xe
 
 - Đối chiếu tên chủ xe, biển số, số khung, số máy với chiếc xe thật; sai một ký tự cũng báo lại nơi cấp ngay.
-- Chụp hai mặt lưu trong điện thoại để tham khảo, nhưng bản gốc vẫn phải mang theo khi đi xe.
+- Có thể lưu ảnh để tham khảo; ảnh chụp không thay bản giấy hoặc giấy tờ đã tích hợp trong tài khoản định danh điện tử.
 - Cất giấy trong ví hoặc túi chống nước, đừng để trong cốp xe.
 
 Muốn hiểu các ký hiệu trên biển mới bấm, đọc bài [cách đọc biển số xe máy ở Hà Nội](/an-toan-phap-ly/2026/10/15/cach-doc-bien-so-xe-may-o-ha-noi-ky-hieu-dia-phuong-seri-dang-ky-va-mau-nen-bien/).
@@ -84,4 +84,6 @@ Muốn hiểu các ký hiệu trên biển mới bấm, đọc bài [cách đọ
 
 Đây là thông tin tham khảo; quy định về đăng ký xe, giấy tờ mang theo và mức xử phạt có thể thay đổi, hãy kiểm tra văn bản mới nhất và hỏi cơ quan đăng ký nơi bạn làm thủ tục.
 
-Nhận được giấy rồi hãy chạy xa, còn mấy ngày chờ thì giữ giấy hẹn bên mình. Các bài khác nằm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Giữ giấy hẹn để nhận kết quả, không dùng thay chứng nhận đăng ký. Đọc thêm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/).
+
+Xem thêm chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

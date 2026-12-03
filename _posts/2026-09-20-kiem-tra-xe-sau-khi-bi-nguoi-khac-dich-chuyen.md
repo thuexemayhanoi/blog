@@ -35,7 +35,7 @@ Sau khi bị dời, hãy thử khoá cổ, mở cốp và kiểm tra đồ đạ
 
 ## Khi phát hiện vết xước hoặc móp mới
 
-Nếu vòng kiểm tra phát hiện vết xước mới, việc đầu tiên là chụp ảnh: cận vết và toàn cảnh vị trí trên xe, kèm bối cảnh chỗ đỗ. Sau đó nhắn cho nơi cho thuê ngay, mô tả ngắn gọn chuyện xe bị người khác dịch chuyển khi vắng mặt và vết xước xuất hiện sau đó. Trả thông tin sớm và trung thực luôn tốt hơn để dành, vì nơi cho thuê có thể đánh giá vết xước khác với bạn nghĩ, có thể là vết cũ đã có từ trước, và có ảnh nhận xe ban đầu để đối chiếu thì mọi thứ càng nhanh. Đừng tự ý sửa chữa hay sơn phủ vết xước trên xe thuê, vì việc xử lý là quyền của nơi cho thuê.
+Nếu vòng kiểm tra phát hiện [vết xước mới](/kinh%20nghi%E1%BB%87m/2026/09/19/ho-so-ban-giao-va-phan-loai-tray-xuoc/), việc đầu tiên là chụp ảnh: cận vết và toàn cảnh vị trí trên xe, kèm bối cảnh chỗ đỗ. Sau đó nhắn cho nơi cho thuê ngay, mô tả ngắn gọn chuyện xe bị người khác dịch chuyển khi vắng mặt và vết xước xuất hiện sau đó. Trả thông tin sớm và trung thực luôn tốt hơn để dành, vì nơi cho thuê có thể đánh giá vết xước khác với bạn nghĩ, có thể là vết cũ đã có từ trước, và có ảnh nhận xe ban đầu để đối chiếu thì mọi thứ càng nhanh. Đừng tự ý sửa chữa hay sơn phủ vết xước trên xe thuê, vì việc xử lý là quyền của nơi cho thuê.
 
 ## Nếu xe đã bị ngã sau khi bị dời
 
