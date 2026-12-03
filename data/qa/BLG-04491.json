@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1321,
+  "word_count": 1318,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-re-phai-khi-den-do-bang-xe-may-o-ha-noi-nhan-biet-bien-phu-va-den-mui-ten-xanh-t.md",
-  "content_sha256": "98fcbc456e7747eef46604adc4c59816af084ccb82f44ec1aabd95d1d0702d1c",
+  "content_sha256": "8e60b7b22c2a40ab6c477371ff592523f3ad56f60467640de56245aa4c002bd2",
   "matrix_row_sha256": "6218723e8072415bc0d870ae1db73b24e54d01b0861e074b2f09e6986a59a382",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T02:33:50+00:00"
+  "published_at": "2026-10-16T02:33:50+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Đèn rẽ phải và chọn làn đi thẳng ở nút giao",
+    "reason": "FINAL SEO AUTOPILOT ULTRA PR #233; thân bài, giữ nguyên tiêu đề, meta, trang chủ và URL.",
+    "approval_ref": "Owner chat approval Sentinel_46b15af825d08191bc1c83cb99c5f7f1; AUTOPILOT Sentinel_2bf8357ff1d081918ccfe5d67177eb25",
+    "batch_id": "20261203-p1-road-10",
+    "revised_at": "2026-12-03T16:59:26+00:00",
+    "previous_evidence_sha256": "c05d237f8a573c6cf77d5fffbe7a6dca1cd4abd41c5ccdaf7d3f6a7e7a9dc98b",
+    "previous_content_sha256": "98fcbc456e7747eef46604adc4c59816af084ccb82f44ec1aabd95d1d0702d1c",
+    "previous_matrix_row_sha256": "6218723e8072415bc0d870ae1db73b24e54d01b0861e074b2f09e6986a59a382",
+    "new_content_sha256": "8e60b7b22c2a40ab6c477371ff592523f3ad56f60467640de56245aa4c002bd2",
+    "edit_count": 8,
+    "edits_sha256": "1af43d88c221d6c71e796ebe55282d1f199fbc3f8cf3c58ba9505d8c4056e9be",
+    "chars_changed": 841,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "dc037d03a5fb3910cf89f1f2cc1304b096ce6d62",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

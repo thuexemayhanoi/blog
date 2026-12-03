@@ -139,3 +139,7 @@ Hai bài qua canonical QA. Còn 165 TODO (78 P1, 87 P2) và 12 BLOCKED. Xem [bá
 ## Lô P1 hồ sơ, lệ phí và biển STOP (03/12/2026)
 
 Ba bài qua canonical QA. Còn 162 TODO (75 P1, 87 P2) và 12 BLOCKED. Xem [báo cáo lô](autopilot/p1-law-road-09-2026-12-03.md). Chưa phát hành.
+
+## Lô P1 đèn mũi tên và làn đi thẳng (03/12/2026 UTC)
+
+Hai bài qua canonical QA; còn 160 TODO (73 P1, 87 P2), 12 BLOCKED. Đã rà lại từng blocker, xác định 3 ứng viên thử sửa thân. [Báo cáo và nguồn](autopilot/p1-road-10-2026-12-03.md). Chưa phát hành.

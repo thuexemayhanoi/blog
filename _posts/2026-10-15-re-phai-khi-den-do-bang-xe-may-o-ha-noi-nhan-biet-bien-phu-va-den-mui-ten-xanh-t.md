@@ -25,17 +25,17 @@ Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệ
 
 > "Tín hiệu đèn màu đỏ là cấm đi."
 
-Câu này không có ngoại lệ dành riêng cho hướng rẽ phải. Khoản 2 cùng điều xếp thứ tự ưu tiên khi chấp hành báo hiệu: hiệu lệnh của người điều khiển giao thông, rồi đến tín hiệu đèn, rồi biển báo hiệu, sau đó mới đến vạch kẻ đường và các dấu hiệu khác. Khoản 5 nêu biển phụ dùng "để thuyết minh bổ sung" cho các nhóm biển khác. Khoản 13 giao Bộ trưởng Bộ Xây dựng ban hành quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ.
+Câu này không có ngoại lệ dành riêng cho hướng rẽ phải. Khoản 2 cùng điều xếp thứ tự ưu tiên khi chấp hành báo hiệu: hiệu lệnh của người điều khiển giao thông, rồi đến tín hiệu đèn, rồi biển báo hiệu, sau đó mới đến vạch kẻ đường và các dấu hiệu khác. Khoản 5 nêu biển phụ dùng "để thuyết minh bổ sung" cho các nhóm biển khác; mục 16.1 QCVN 41 cũng cho phép bổ sung cho đèn. Khoản 13 giao Bộ trưởng Bộ Xây dựng ban hành quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ.
 
 Đọc ghép lại, nguyên tắc rất gọn: đèn đỏ thì dừng trước vạch. Hướng rẽ phải chỉ được đi khi tại chỗ có tín hiệu riêng cho hướng đó, hoặc có người điều khiển giao thông cho đi.
 
 ## Đèn mũi tên xanh: sáng cùng đèn đỏ thì hiểu thế nào
 
-Nhiều nút giao lớn có thêm đèn hình mũi tên bên cạnh đèn tròn. Theo tóm tắt Quy chuẩn QCVN 41:2024/BGTVT về báo hiệu đường bộ từ nhiều nguồn tổng hợp pháp luật (chúng tôi chưa đối chiếu được bản gốc), cách hiểu như sau:
+Nhiều nút giao lớn có thêm đèn hình mũi tên bên cạnh đèn tròn. Theo mục 6.4 QCVN 41:2024/BGTVT về báo hiệu đường bộ, cách hiểu như sau:
 
 - **Mũi tên xanh sáng cùng lúc với đèn đỏ:** được đi theo hướng mũi tên chỉ, nhưng phải nhường đường cho người và xe ở hướng khác đang được đi.
 - **Mũi tên đỏ sáng:** không được đi theo hướng mũi tên, kể cả khi đèn tròn đi thẳng đang xanh.
-- **Đèn mũi tên tắt:** coi như không có tín hiệu riêng, quay về đèn tròn.
+- **Mũi tên xanh riêng chưa bật:** không coi đèn tròn xanh là tín hiệu cho hướng đã có mũi tên điều khiển riêng.
 
 Hãy nhìn đúng hình mũi tên, đúng màu, rồi mới nhả ga.
 
@@ -69,7 +69,7 @@ Vì vậy, nếu mặt đường vẽ mũi tên rẽ phải ở làn sát lề, 
 
 Khoản 1 Điều 67 của Luật cho phép vận hành "hệ thống camera trên tuyến giao thông, trong đô thị" để phát hiện vi phạm, khoản 4 cho phép khai thác thông tin trong cơ sở dữ liệu về trật tự, an toàn giao thông đường bộ. Một cú rẽ vội khi đèn đỏ ở nút không có cho phép có thể bị ghi lại dù lúc đó không ai dừng xe bạn.
 
-Theo tóm tắt Thông tư 73/2024/TT-BCA từ nhiều nguồn (chưa đối chiếu Công báo), thông báo vi phạm ghi phương tiện, biển số, thời gian, địa điểm, hành vi và đơn vị giải quyết, có thể gửi bằng giấy hoặc qua kênh điện tử. Cách đọc thông báo trên ứng dụng của Cục Cảnh sát giao thông có trong bài [xem thông báo vi phạm trên VNeTraffic](/an-toan-phap-ly/2026/10/15/xem-thong-bao-vi-pham-tren-ung-dung-vnetraffic-cai-dat-dang-nhap-va-doc-dung-tun/).
+Theo Điều 24 Thông tư 73/2024/TT-BCA (đã sửa đổi), thông báo vi phạm ghi phương tiện, biển số, thời gian, địa điểm, hành vi và đơn vị giải quyết, có thể gửi bằng văn bản hoặc qua VNeTraffic khi đủ điều kiện. Cách đọc thông báo trên ứng dụng của Cục Cảnh sát giao thông có trong bài [xem thông báo vi phạm trên VNeTraffic](/an-toan-phap-ly/2026/10/15/xem-thong-bao-vi-pham-tren-ung-dung-vnetraffic-cai-dat-dang-nhap-va-doc-dung-tun/).
 
 Với xe thuê, thông báo đi theo biển số xe nên thường về phía chủ xe. Nếu bạn nghi mình đã rẽ sai trong kỳ thuê, hãy nói trước với cửa hàng qua số 0942467674 để cùng xác nhận trực tiếp. Bài [xe thuê theo tháng bị phạt nguội](/thue-xe/2026/10/14/xe-thue-theo-thang-bi-phat-nguoi-tra-cuu-theo-bien-so-va-phoi-hop-voi-cua-hang/) nói kỹ cách phối hợp.
 
@@ -88,6 +88,8 @@ Khi được phép rẽ, vẫn bật xi nhan phải, giảm tốc, nhường ng�
 Đây là thông tin tham khảo, quy định có thể thay đổi, không thay cho giải đáp của cơ quan có thẩm quyền. Bài không nêu mức phạt. Báo hiệu tại chỗ luôn là căn cứ trực tiếp.
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 11 khoản 2, 4, 5, 6, 13; Điều 13 khoản 2; Điều 15 khoản 2; Điều 67 khoản 1, 4.
-- QCVN 41:2024/BGTVT về báo hiệu đường bộ: phần đèn mũi tên chỉ qua tóm tắt thứ cấp, chưa đối chiếu bản gốc.
+- QCVN 41:2024/BGTVT về báo hiệu đường bộ: mục 6.4 và 16.1, bản Công báo số 1359 + 1360.
 
-Tóm lại, đèn đỏ mặc định là dừng, chỉ rẽ khi có mũi tên xanh, biển phụ cho phép hoặc hiệu lệnh. Đọc thêm trong mục [phạt nguội](/an-toan-phap-ly/phat-nguoi/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Tóm lại, đèn đỏ mặc định là dừng, chỉ rẽ khi có mũi tên xanh, biển phụ cho phép hoặc hiệu lệnh. Đọc thêm trong mục [phạt nguội](/an-toan-phap-ly/phat-nguoi/).
+
+Xem thêm chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

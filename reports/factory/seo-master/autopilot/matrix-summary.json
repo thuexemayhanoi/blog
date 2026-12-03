@@ -6,15 +6,15 @@
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
       "LEGAL_REVIEW": 99,
-      "OPTIMIZE": 62,
-      "QA_PASS": 581
+      "OPTIMIZE": 60,
+      "QA_PASS": 583
     },
     "execution_status": {
       "BLOCKED": 12,
       "DEPLOYED": 166,
       "MONITORING": 7772,
-      "QA_PASS": 415,
-      "TODO": 162
+      "QA_PASS": 417,
+      "TODO": 160
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "Bằng chứng lô pháp lý đăng ký và biển báo; dữ liệu GSC không tái đo."
+  "refresh_scope": "Đèn mũi tên, làn đi thẳng và rà 12 blocker; không tái đo GSC."
 }

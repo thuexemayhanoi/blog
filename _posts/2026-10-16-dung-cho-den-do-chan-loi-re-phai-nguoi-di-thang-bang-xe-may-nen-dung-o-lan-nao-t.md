@@ -34,7 +34,7 @@ Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệ
 3. **Khoản 2 Điều 13**: trên đường có vạch phân làn, đi trong một làn, chỉ chuyển làn ở nơi cho phép và có tín hiệu báo trước.
 4. **Khoản 2 Điều 15**: trước khi chuyển hướng phải chuyển dần sang làn gần nhất với hướng rẽ.
 
-Đọc ghép lại: ở nút có tổ chức rẽ phải, làn sát lề phải là chỗ của người rẽ phải. Người đi thẳng nên vào làn đi thẳng từ sớm.
+Đọc ghép lại: chỉ làn có báo hiệu riêng cho hướng rẽ phải mới dành riêng để rẽ. Người đi thẳng nên vào làn đi thẳng từ sớm.
 
 Nghị định 168/2024/NĐ-CP, Điều 7, xử phạt người điều khiển xe mô tô, xe gắn máy với các nhóm hành vi không chấp hành chỉ dẫn của vạch kẻ đường và đi không đúng phần đường, làn đường quy định. Đi thẳng từ làn chỉ vẽ mũi tên rẽ phải có thể rơi vào nhóm này. Bài không nêu mức phạt và không khẳng định việc đứng chờ chắn lối bị xử lý theo điểm nào. Các nhóm lỗi xe máy được tóm lược ở bài [nghị định xử phạt vi phạm giao thông xe máy](/an-toan-phap-ly/2026/09/28/nghi-dinh-xu-phat-vi-pham-giao-thong-xe-may/).
 
@@ -45,24 +45,24 @@ Chọn sai làn thường do nhìn quá muộn: sát vạch dừng, vạch chia 
 ### Mũi tên sơn trên mặt đường
 
 - **Chỉ mũi tên rẽ phải**: làn dành cho người rẽ phải. Đi thẳng thì đừng vào.
-- **Mũi tên kép đi thẳng và rẽ phải**: làn dùng chung. Đi thẳng ở đây không sai vạch, nhưng nếu nút cho rẽ phải khi đèn đỏ thì đừng đứng chắn mép phải.
+- **Mũi tên kép đi thẳng và rẽ phải**: làn dùng chung. Đi thẳng ở đây không sai vạch, hãy chờ đúng đèn đi thẳng.
 - **Chỉ mũi tên đi thẳng**: chỗ đứng chờ đúng cho bạn.
 
 ### Biển phụ, đèn mũi tên và đảo phân luồng
 
-Biển phụ cho phép rẽ phải thường là tấm nhỏ dưới cụm đèn hoặc trên cột bên lề phải. Một số nút có ô đèn mũi tên rẽ phải riêng, hoặc đảo nhỏ tách một nhánh rẽ phải. Thấy một trong ba thứ này, hãy hiểu mép phải sẽ còn xe chạy trong lúc bạn chờ. Cách đọc từng loại có trong bài [đèn đỏ có được rẽ phải bằng xe máy không](/an-toan-phap-ly/2026/10/16/den-do-co-duoc-re-phai-bang-xe-may-khong-mui-ten-xanh-bien-phu-va-vach-mat-vong/).
+Biển phụ cho phép rẽ phải thường là tấm nhỏ dưới cụm đèn hoặc trên cột bên lề phải. Một số nút có ô đèn mũi tên rẽ phải riêng, hoặc đảo nhỏ tách một nhánh rẽ phải. Tiểu đảo không tự cho phép rẽ khi đèn đỏ; đọc báo hiệu của nhánh. Cách đọc từng loại có trong bài [đèn đỏ có được rẽ phải bằng xe máy không](/an-toan-phap-ly/2026/10/16/den-do-co-duoc-re-phai-bang-xe-may-khong-mui-ten-xanh-bien-phu-va-vach-mat-vong/).
 
 ### Ngã tư không vẽ mũi tên
 
-Nhiều nút nhỏ ở Hoàn Kiếm, Ba Đình không có mũi tên mặt đường hay biển cho rẽ khi đèn đỏ, nên mọi hướng đều dừng. Đi thẳng thì đứng giữa phần đường xe máy, không ép sát lề, để lúc đèn xanh người rẽ phải không cắt ngang đầu xe bạn.
+Ở nút không có mũi tên mặt đường hay biển cho rẽ lúc đèn đỏ, vẫn phải đọc đèn của hướng mình. Đi thẳng thì chờ trước vạch trong phần đường dành cho xe của mình.
 
 ## Đứng chờ đèn đỏ đúng làn khi đi thẳng: năm bước
 
 1. **Đọc nút từ xa.** Thấy cụm đèn là nhìn mũi tên mặt đường và tìm biển phụ trên cột bên phải.
 2. **Chuyển làn sớm.** Khi vạch chia làn còn là vạch đứt, bật xi nhan, quan sát gương, sang từng làn liền kề một.
 3. **Dừng trước vạch dừng**, không trườn bánh lên vạch người đi bộ. Thế nào là đã qua vạch, xem bài [đèn chuyển đỏ khi bánh xe vừa chạm vạch dừng](/an-toan-phap-ly/2026/10/16/den-chuyen-do-khi-banh-xe-vua-cham-vach-dung-the-nao-moi-bi-coi-la-vuot-den-do-k/).
-4. **Chừa mép phải ở làn dùng chung.** Nút cho rẽ phải khi đèn đỏ thì đứng lệch về phía trái của làn, chừa đủ chỗ cho một xe máy đi qua.
-5. **Chỉ nhìn đèn của hướng mình.** Mũi tên rẽ phải bật xanh không phải tín hiệu cho bạn. Tay rời tay ga cho tới khi đèn tròn chuyển xanh.
+4. **Ở yên trong làn dùng chung.** Không vượt vạch hay nhích theo xe rẽ phải.
+5. **Chỉ nhìn đèn của hướng mình.** Mũi tên rẽ phải bật xanh không phải tín hiệu cho bạn. Chờ tín hiệu cho phép đi thẳng.
 
 Khách nhận xe ở tiệm chạy trên Nguyễn Văn Cừ về phía cầu Chương Dương, hay đi trục Xuân Thủy ở Cầu Giấy, sẽ gặp nhiều nút đèn sát nhau, mỗi nút tổ chức làn một kiểu. Đừng nhớ theo nút trước, hãy đọc lại từng nút. Cách đi qua nút nhiều làn có ở bài [đúng làn xe máy khi qua nút giao lớn](/an-toan-phap-ly/2026/10/10/dung-lan-xe-may-khi-qua-nut-giao-lon/).
 
@@ -73,7 +73,7 @@ Ai mới chạy phố cũng có lúc vào nhầm. Đừng sửa sai bằng một
 - **Không lùi xe** giữa dòng xe đang dồn phía sau.
 - **Không vượt vạch dừng** để né, không cắt qua vạch liền sang làn đi thẳng.
 - **Làn chỉ có mũi tên rẽ phải**: khi tín hiệu cho hướng rẽ phải, bật xi nhan, rẽ gọn, rồi tìm chỗ quay đầu được phép hoặc vòng qua phố khác. Mất vài phút nhưng đúng luật.
-- **Làn dùng chung**: còn chỗ thì nhích về phía trái trong chính làn đó.
+- **Làn dùng chung**: chờ tín hiệu đi thẳng.
 
 ## Lưu ý riêng khi chạy xe máy thuê
 
@@ -84,6 +84,7 @@ Khoản 1 Điều 67 Luật 36/2024 cho phép dùng camera trên tuyến giao th
 ## Nguồn tham khảo
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 11 khoản 4, 6; Điều 13 khoản 2; Điều 15 khoản 2; Điều 67 khoản 1.
+- QCVN 41:2024/BGTVT, mục 6.4.
 - [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ.
 
 Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất và luôn làm theo báo hiệu, hiệu lệnh tại chỗ.

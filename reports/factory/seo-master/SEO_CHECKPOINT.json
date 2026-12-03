@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-03T22:39:04+07:00",
+  "updated_at": "2026-12-04T00:01:40+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
-  "base_main_sha": "9b344b9fbd23f1e2b10002577e8052cc8ac963ac",
-  "last_commit_sha": "9ecbf1c711006ea1aecac8dc3adc3495fc7a85e7 (sha cha; lấy HEAD thật của PR #233 để nối)",
+  "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
+  "last_commit_sha": "68bfe3cf19fd25a94ea23318f8a9f13a6e46926b (sha cha; đọc HEAD thật của PR #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -74,8 +74,8 @@
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
     "LEGAL_REVIEW": 99,
-    "OPTIMIZE": 62,
-    "QA_PASS": 581
+    "OPTIMIZE": 60,
+    "QA_PASS": 583
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "162 TODO theo BLG-ID; ưu tiên BLG-01888 đang sai mã biển và rà nhóm pháp lý. Chưa phát hành.",
+  "next_batch": "160 TODO theo BLG-ID; tiếp tục pháp lý/OPTIMIZE, B02 trên chứng cứ gốc và lập plan hẹp cho 3 ứng viên BLOCKED. Chưa phát hành.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
   ],
@@ -513,7 +513,7 @@
   },
   "main_sync_09": "24 bài được phát hành ở công việc riêng; chỉ đồng bộ base, không sửa hay đếm backlog.",
   "p1_law_road_09": {
-    "todo": 165,
+    "todo": 162,
     "blocked": 12,
     "by_priority": {
       "P0": {
@@ -536,5 +536,37 @@
     "total_distinct_articles_revised": 97,
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-law-road-09-2026-12-03.json",
     "report": "reports/factory/seo-master/autopilot/p1-law-road-09-2026-12-03.md"
+  },
+  "p1_road_10": {
+    "todo": 160,
+    "blocked": 12,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 73,
+        "BLOCKED": 1
+      },
+      "P2": {
+        "TODO": 87,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 99,
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-road-10-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-road-10-2026-12-03.md",
+    "blocked_recheck": "reports/factory/seo-master/autopilot/blocked-recheck-2026-12-03.csv",
+    "base_sync": "Đồng bộ 6 bài cuối từ đợt xuất bản 30 bài độc lập, không sửa hay cộng vào backlog.",
+    "blocker_preflight": {
+      "BLG-02227": "CHANGE_TOO_LARGE",
+      "BLG-02386": "CHANGE_TOO_LARGE",
+      "BLG-02840": "Initially FRESH_QA_NOT_ELIGIBLE/business_amounts; refined CHANGE_TOO_LARGE (1647), not applied."
+    }
   }
 }
