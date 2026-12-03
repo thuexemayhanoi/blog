@@ -77,7 +77,7 @@ Cặp tiêu đề gần trùng trong cùng cụm (INFERRED): **82** dòng.
 - **URL chủ lực đề xuất** — Còi xe thuê tự kêu liên tục không tắt được: tấp vào lề, tắt khóa điện và báo cửa hàng (cụm `C-THUE-SU-CO`, 1063 từ, `/thue-xe/2026/10/15/coi-xe-thue-tu-keu-lien-tuc-khong-tat-duoc-tap-vao-le-tat-khoa-dien-va-bao-cua-h/`)
 
 ### `cop xe ga khong mo uoc` (2 bài)
-- **URL chủ lực đề xuất** — Cốp xe ga không mở được hoặc yên bị kẹt: nguyên nhân thường gặp và cách xử lý không làm hỏng khóa (cụm `C-BAO-DUONG`, 1243 từ, `/xe-may/2026/10/15/cop-xe-ga-khong-mo-duoc-hoac-yen-bi-ket-nguyen-nhan-thuong-gap-va-cach-xu-ly-kho/`)
+- **URL chủ lực đề xuất** — Cốp xe ga không mở được hoặc yên bị kẹt: nguyên nhân thường gặp và cách xử lý không làm hỏng khóa (cụm `C-BAO-DUONG`, 1308 từ, `/xe-may/2026/10/15/cop-xe-ga-khong-mo-duoc-hoac-yen-bi-ket-nguyen-nhan-thuong-gap-va-cach-xu-ly-kho/`)
 - bổ trợ — Cốp xe ga không mở được lúc trả xe (cụm `C-THUE-SU-CO`, 1121 từ, `/thue-xe/2026/10/03/cop-xe-ga-khong-mo-duoc-luc-tra-xe/`)
 
 ### `en ba chua kho bang xe may` (2 bài)
@@ -98,7 +98,7 @@ Cặp tiêu đề gần trùng trong cùng cụm (INFERRED): **82** dòng.
 
 ### `gui xe pho i bo ho guom` (2 bài)
 - bổ trợ — Thuê xe máy buổi tối cuối tuần đi phố đi bộ Hồ Gươm: gửi xe ở đâu và tránh các tuyến cấm (cụm `C-THUE-NGAY`, 1256 từ, `/thue-xe/2026/10/14/thue-xe-may-buoi-toi-cuoi-tuan-di-pho-di-bo-ho-guom-gui-xe-o-dau-va-tranh-cac-tu/`)
-- **URL chủ lực đề xuất** — Phố đi bộ Hồ Gươm cuối tuần xe máy gửi ở đâu (cụm `C-PHO-CO`, 1151 từ, `/du-lich/2026/10/09/pho-di-bo-ho-guom-cuoi-tuan-xe-may-gui-o-dau/`)
+- **URL chủ lực đề xuất** — Phố đi bộ Hồ Gươm cuối tuần xe máy gửi ở đâu (cụm `C-PHO-CO`, 1201 từ, `/du-lich/2026/10/09/pho-di-bo-ho-guom-cuoi-tuan-xe-may-gui-o-dau/`)
 
 ### `i ba vi bang xe may` (2 bài)
 - **URL chủ lực đề xuất** — Ba Vì bằng xe máy: đèo lên cao và điểm nghỉ (cụm `C-DIEM-DEN`, 1115 từ, `/du-lich/2026/10/01/ba-vi-bang-xe-may-deo-len-cao-va-diem-nghi/`)

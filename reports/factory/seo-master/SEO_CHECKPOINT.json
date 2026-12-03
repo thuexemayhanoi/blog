@@ -72,10 +72,10 @@
   "BLOCKED": 14,
   "CONTENT_UPGRADE": 1,
   "DUPLICATE_REVIEW": 85,
-  "KEEP": 7695,
+  "KEEP": 7687,
   "LEGAL_REVIEW": 111,
   "OPTIMIZE": 108,
-  "QA_PASS": 513
+  "QA_PASS": 521
  },
  "counters": {
   "urls_fixed": 64,

@@ -1,5 +1,5 @@
 {
-  "body_internal_links_resolved_to_post": 13359,
+  "body_internal_links_resolved_to_post": 13803,
   "broken_internal_targets": 0,
   "dup_cannibalization_key_groups": 50,
   "dup_description_groups": 0,
@@ -10,17 +10,17 @@
       "BLOCKED_URL_CONTRACT": 2,
       "DEFERRED_OWNER_PLAN": 121,
       "EXPECTED": 1,
-      "NONE": 7950,
-      "OPEN": 453
+      "NONE": 7933,
+      "OPEN": 470
     },
     "fix_priority": {
       "P2": 61,
-      "P3": 515,
-      "P4": 7951
+      "P3": 532,
+      "P4": 7934
     },
     "needs_action": {
       "CANNIBALIZATION_SUPPORT": 59,
-      "FRESHNESS_REVIEW": 455,
+      "FRESHNESS_REVIEW": 472,
       "NEAR_TITLE_PAIR": 64,
       "NOINDEX_INTENTIONAL": 1,
       "SLUG_D_STRIPPED": 2
@@ -38,9 +38,9 @@
       "TOPIC_POST": 7417
     },
     "staleness_risk": {
-      "HIGH": 455,
-      "LOW": 3171,
-      "MEDIUM": 2694
+      "HIGH": 472,
+      "LOW": 3100,
+      "MEDIUM": 2748
     }
   },
   "generated_by": "scripts/seo/build-inventory.py",
@@ -61,8 +61,8 @@
   },
   "phase_html": true,
   "post_inbound_distribution": {
-    "10+": 2596,
-    "5-9": 3724
+    "10+": 2663,
+    "5-9": 3657
   },
   "posts_total": 6320,
   "posts_with_url": 6320,

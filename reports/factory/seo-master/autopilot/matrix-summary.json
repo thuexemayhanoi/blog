@@ -1,44 +1,43 @@
 {
  "counts": {
   "classification": {
-   "BLOCKED": 18,
-   "CONTENT_UPGRADE": 8,
-   "DUPLICATE_REVIEW": 127,
-   "KEEP": 8030,
+   "BLOCKED": 14,
+   "CONTENT_UPGRADE": 1,
+   "DUPLICATE_REVIEW": 85,
+   "KEEP": 7687,
    "LEGAL_REVIEW": 111,
-   "OPTIMIZE": 169,
-   "QA_PASS": 64
+   "OPTIMIZE": 108,
+   "QA_PASS": 521
   },
   "execution_status": {
-   "BLOCKED": 18,
-   "MONITORING": 8030,
-   "QA_PASS": 64,
-   "TODO": 415
+   "BLOCKED": 14,
+   "DEPLOYED": 166,
+   "MONITORING": 7687,
+   "QA_PASS": 355,
+   "TODO": 305
   },
   "findings": {
    "CANNIBALIZATION_LEAD": 50,
    "CANNIBALIZATION_NEAR_TITLE": 64,
    "CANNIBALIZATION_SUPPORT": 59,
-   "CONTENT_FIX_UNBLOCKED": 78,
-   "FRESHNESS_REVIEW_HIGH": 455,
+   "FRESHNESS_REVIEW_HIGH": 472,
    "FROZEN_HOMEPAGE": 1,
-   "HAS_LEGAL_NOTICE_LAYER": 25,
    "HAS_PRICE_NOTICE_LAYER": 9,
    "META_GT_170_CHARS": 132,
-   "NO_BODY_INTERNAL_LINK": 463,
+   "NO_BODY_INTERNAL_LINK": 194,
    "NO_CONTENT_IMAGE": 5034,
    "THIN_LT_800_WORDS": 1,
    "TITLE_GT_70_CHARS": 3843
   },
   "issues": {
-   "CANNIBALIZATION_NEAR_TITLE": 61,
-   "CANNIBALIZATION_SUPPORT": 56,
-   "CONTENT_FIX_BLOCKED": 19,
-   "GSC_IMPRESSIONS_POS_GT_20": 10,
-   "GSC_QUERY_OVERLAP": 39,
-   "GSC_STRIKING_DISTANCE_5_20": 189,
-   "LEGAL_CLAIMS_UNVERIFIED": 113,
-   "OLD_URL_STUB_STILL_IN_GOOGLE": 756,
+   "CANNIBALIZATION_NEAR_TITLE": 60,
+   "CANNIBALIZATION_SUPPORT": 54,
+   "CONTENT_FIX_BLOCKED": 14,
+   "GSC_IMPRESSIONS_POS_GT_20": 11,
+   "GSC_QUERY_OVERLAP": 53,
+   "GSC_STRIKING_DISTANCE_5_20": 296,
+   "LEGAL_CLAIMS_UNVERIFIED": 115,
+   "OLD_URL_STUB_STILL_IN_GOOGLE": 766,
    "THIN_CONTENT": 1
   },
   "page_type": {
@@ -51,16 +50,16 @@
    "RedirectStub": 1408
   },
   "priority": {
-   "P1": 248,
-   "P2": 937,
-   "P3": 642,
-   "P4": 6700
+   "P1": 382,
+   "P2": 1077,
+   "P3": 874,
+   "P4": 6194
   }
  },
- "gsc_window": "GSC 2026-10-08..2026-11-15 (lấy 2026-11-17)",
+ "gsc_window": "GSC 2026-10-08..2026-11-30 (lấy 2026-12-03)",
  "posts": 6320,
  "schema": "seo-master-matrix-summary/1",
  "urls": 8527,
- "urls_no_gsc_data": 4499,
- "urls_with_gsc_rows": 4028
+ "urls_no_gsc_data": 3862,
+ "urls_with_gsc_rows": 4665
 }
