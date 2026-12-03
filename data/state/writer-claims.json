@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-03T14:09:55Z",
+  "updated_at": "2026-12-03T14:09:56Z",
   "leases": {
     "W7": {
       "ids": [
@@ -19,6 +19,25 @@
       "heartbeat_at": "2026-12-03T14:09:55Z",
       "ttl_hours": 12.0,
       "expires_at": "2026-12-04T02:09:55Z",
+      "label": "dot-approved-30"
+    },
+    "W8": {
+      "ids": [
+        "BLG-06344",
+        "BLG-06346",
+        "BLG-06347",
+        "BLG-06348",
+        "BLG-06352",
+        "BLG-06372",
+        "BLG-06375",
+        "BLG-06378"
+      ],
+      "session": "s-dot-pub-20261203-w8",
+      "epoch": 1,
+      "claimed_at": "2026-12-03T14:09:56Z",
+      "heartbeat_at": "2026-12-03T14:09:56Z",
+      "ttl_hours": 12.0,
+      "expires_at": "2026-12-04T02:09:56Z",
       "label": "dot-approved-30"
     }
   }
