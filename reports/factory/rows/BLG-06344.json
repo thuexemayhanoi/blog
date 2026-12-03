@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06344",
+  "status": "WRITING",
+  "title": "Hầm chui Kim Đồng – Giải Phóng: xe máy có được đi hầm không, từ Định Công sang Kim Đồng và quay đầu trên Giải Phóng",
+  "intent": "Người dùng hỏi: «Hầm chui Kim Đồng – Giải Phóng thông xe rồi thì xe máy có được chui hầm không, từ Định Công sang Kim Đồng đi lối nào, đang trên Giải Phóng muốn vào Kim Đồng quay đầu ở đâu?». Bài dựa trên phương án tổ chức giao thông của Sở Xây dựng Hà Nội khi hầm thông xe kỹ thuật ngày 10/2/2026: phương tiện đi hai chiều dưới hầm theo hướng Kim Đồng – khu đô thị Định Công, hầm cấm xe thô sơ, người đi bộ và xe cao quá 4,75 m; trên Giải Phóng, hướng từ cầu Ngã Tư Vọng đi thẳng, quay đầu tại trung tâm nút hoặc rẽ phải vào Kim Đồng, hướng từ bến xe Giáp Bát quay đầu tại trung tâm nút hoặc hai điểm mở dải phân cách để rẽ trái vào Kim Đồng; hầm dài khoảng 460 m, bốn làn. Bài nhắc bật đèn, giữ làn trong hầm và kiểm tra biển vì tổ chức giao thông có thể điều chỉnh. Người đọc là người đi lại giữa Hoàng Mai, Định Công và Giải Phóng bằng xe máy thuê, khác bài BLG-04776 (đường Trương Định, chỉ nhắc Kim Đồng như lối thoát) ở chỗ hướng dẫn riêng nút hầm chui.",
+  "primary_keyword": "hầm chui Kim Đồng xe máy",
+  "secondary_keywords": [
+    "hầm chui kim đồng giải phóng",
+    "từ định công sang kim đồng",
+    "quay đầu giải phóng vào kim đồng",
+    "hầm chui vành đai 2,5"
+  ],
+  "group": "CUNG-DUONG",
+  "taxonomy": {
+    "parent_id": "P-CUNG-DUONG",
+    "parent_hub": "Cung đường & hành trình",
+    "parent_hub_url": "/cung-duong/",
+    "child_id": "C-CD-NOI-THANH",
+    "child_hub": "Cung đường nội thành",
+    "child_hub_url": "/cung-duong/cung-duong-noi-thanh/"
+  },
+  "expected_url": "/cung-duong/2026/12/03/ham-chui-kim-dong-giai-phong-xe-may-co-duoc-di-ham-khong-tu-dinh-cong-sang-kim-d/",
+  "output_path": "_posts/{date}-ham-chui-kim-dong-giai-phong-xe-may-co-duoc-di-ham-khong-tu-dinh-cong-sang-kim-d.md",
+  "draft_path": "_drafts/2026-12-03-ham-chui-kim-dong-giai-phong-xe-may-co-duoc-di-ham-khong-tu-dinh-cong-sang-kim-d.md",
+  "canonical_url": "/cung-duong/2026/12/03/ham-chui-kim-dong-giai-phong-xe-may-co-duoc-di-ham-khong-tu-dinh-cong-sang-kim-d/",
+  "internal_links_matrix": [
+    "/cung-duong/cung-duong-noi-thanh/",
+    "/cung-duong/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "ham chui kim ong xe may",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "none",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00008",
+      "title": "Cầu Long Biên và khu Long Biên bằng xe máy: trải nghiệm đáng đi ở Hà Nội",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/cau-long-bien-va-khu-long-bien-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00030",
+      "title": "Lên kế hoạch chuyến cuối tuần bằng xe máy: sắp xếp hai ngày gọn gàng",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/len-ke-hoach-chuyen-cuoi-tuan-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00055",
+      "title": "Bà mẹ đi chợ cuối tuần cho cả nhà",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/ba-me-di-cho-cuoi-tuan-cho-ca-nha/"
+    },
+    {
+      "id": "BLG-00171",
+      "title": "Đi hồ Núi Cốc Thái Nguyên bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/di-ho-nui-coc-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00176",
+      "title": "Đi Tam Đảo bằng xe máy từ Hà Nội",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/di-tam-dao-bang-xe-may-tu-ha-noi/"
+    },
+    {
+      "id": "BLG-00307",
+      "title": "Làng gốm Bát Tràng bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/lang-gom-bat-trang-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00358",
+      "title": "Núi Trầm chùa Thầy bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/nui-tram-chua-thay-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00392",
+      "title": "Thành Cổ Loa bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/thanh-co-loa-bang-xe-may/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "5f130d323f54ff5a498f70dbf0d611546c180ca2e689f2fd8e805946966aa831",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
