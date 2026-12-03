@@ -155,3 +155,7 @@ Hai bài hồi quy đã qua QA, một bài xe đạp điện được đối chi
 ## Lô P1 đăng ký, tạm giữ và thiết bị âm thanh (03/12/2026 UTC)
 
 Ba lỗi nội dung đã sửa và qua QA trong PR nháp; một bài tiêu chuẩn A1 đối chiếu nguồn chính, giữ nguyên. Còn 152 TODO (65 P1, 87 P2), 13 BLOCKED. [Báo cáo lô](autopilot/p1-legal-road-13-2026-12-03.md). Chưa phát hành.
+
+## Lô P1 14: biển phụ và cầu Thăng Long (04/12/2026)
+
+Sửa hai hồi quy, giữ nguyên metadata/URL. Còn 150 TODO (63 P1, 87 P2) và 13 BLOCKED. Xem [báo cáo lô](autopilot/p1-legal-road-14-2026-12-04.md). Chưa phát hành.

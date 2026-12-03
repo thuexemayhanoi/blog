@@ -5,16 +5,16 @@
       "CONTENT_UPGRADE": 1,
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
-      "LEGAL_REVIEW": 92,
+      "LEGAL_REVIEW": 90,
       "OPTIMIZE": 59,
-      "QA_PASS": 590
+      "QA_PASS": 592
     },
     "execution_status": {
       "BLOCKED": 13,
       "DEPLOYED": 166,
       "MONITORING": 7772,
-      "QA_PASS": 424,
-      "TODO": 152
+      "QA_PASS": 426,
+      "TODO": 150
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "Ba bài sửa hồi quy theo nguồn pháp lý; không tái đo GSC."
+  "refresh_scope": "Cập nhật xử lý hai hồi quy pháp lý; không tái đo GSC."
 }

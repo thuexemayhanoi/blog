@@ -1,0 +1,45 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 · Đối chiếu thủ tục BLG-05134",
+  "reason": "Giữ nguyên trường khóa, sửa các mốc và điều kiện theo văn bản gốc.",
+  "patches": {
+    "BLG-05134": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "với nồng độ cồn khi lái xe máy, hai trường hợp bị tước là:",
+          "note": "Điều 7 NĐ 168: phạm vi bài về nồng độ cồn, không tuyên bố hai trường hợp cho mọi vi phạm; https://vanban.chinhphu.vn/?docid=212167&pageid=27160",
+          "old": "với người đi xe máy chỉ có hai trường hợp bị tước giấy phép lái xe:"
+        },
+        {
+          "count": 1,
+          "new": "Khoản 1 Điều 71 cho chuyển quyết định về cơ quan cùng cấp nơi cư trú khi không thể chấp hành tại nơi cơ quan ra quyết định đặt trụ sở. Chỉ chuyển về UBND xã nếu nơi cư trú không có cơ quan cùng cấp.",
+          "note": "Khoản 1 Điều 71 VBHN 171 và cơ chế trả giấy tờ tại Điều 23 TT 73; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/171-vbhn-vpqh.signed.pdf ; https://congbao.chinhphu.vn/tai-ve-van-ban-so-73-2024-tt-bca-43336-53041?format=pdf",
+          "old": "Nếu không có điều kiện chấp hành quyết định tại nơi bị xử phạt, Luật Xử lý vi phạm hành chính, Điều 71 khoản 1, cho phép chuyển quyết định về cơ quan cùng cấp nơi bạn cư trú, hoặc Ủy ban nhân dân cấp xã."
+        },
+        {
+          "count": 1,
+          "new": "Điều 74 quy định thời hiệu thi hành thường là một năm từ ngày ra quyết định; cố tình trốn tránh hoặc trì hoãn thì tính lại. Đây không phải thời hạn tước bằng.",
+          "note": "Điều 74 khoản 1–2, Điều 25 khoản 3, Điều 80 khoản 1, và điểm c khoản 5 Điều 62; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/171-vbhn-vpqh.signed.pdf ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "Thời hiệu thi hành quyết định xử phạt là một năm (Điều 74)."
+        },
+        {
+          "count": 1,
+          "new": "Luật Xử lý vi phạm hành chính (Văn bản hợp nhất 171/2026/VBHN-LQ-VPQH),",
+          "note": "Chính phủ công bố VBHN 171 ngày 30/9/2026; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/171-vbhn-vpqh.signed.pdf",
+          "old": "Luật Xử lý vi phạm hành chính (văn bản hợp nhất năm 2026),"
+        },
+        {
+          "old": "Nói cách khác, chưa nộp bằng thì đồng hồ 22 tới 24 tháng chưa chạy.",
+          "new": "Đừng lấy ngày bị lập biên bản làm mốc; đối chiếu ngày hiệu lực và hình thức tạm giữ trong hồ sơ.",
+          "note": "Điểm b,c khoản 3 Điều 5 NĐ 168: không suy diễn luôn phải nộp bản cứng. https://bocongan.gov.vn/KND/vb/vbqp/Lists/VBQP/Attachments/2808/168_2024_N%C4%90-CP_26122024.pdf#page=7"
+        },
+        {
+          "old": "Với giấy phép lái xe điện tử, việc tạm giữ, tước được thực hiện trên môi trường điện tử và cập nhật trạng thái trên cơ sở dữ liệu, tài khoản định danh điện tử VNeID (Điều 5 khoản 7).",
+          "new": "Giấy phép điện tử có thể được tạm giữ, tước trên hệ thống khi đủ điều kiện theo khoản 7 Điều 5. Kiểm tra quyết định và trạng thái VNeID; không mặc định phải nộp thẻ nhựa để bắt đầu tính hạn.",
+          "note": "Khoản 7 Điều 5 và Điều 23 TT 73, phân biệt quy tắc của hồ sơ giấy và điện tử. https://bocongan.gov.vn/KND/vb/vbqp/Lists/VBQP/Attachments/2808/168_2024_N%C4%90-CP_26122024.pdf#page=7"
+        }
+      ]
+    }
+  }
+}
