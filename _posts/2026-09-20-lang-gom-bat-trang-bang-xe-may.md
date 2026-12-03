@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Bát Tràng là chuyến đi nửa ngày lý tưởng phía đông Hà Nội: gần, rẻ về công sức, và có phần trải nghiệm tay cho cả người lớn lẫn trẻ nhỏ. Trả lời ngắn gọn: từ khu trung tâm, qua cầu sang bờ bắc sông Hồng, quãng đường mười lăm đến hai mươi cây số tùy điểm xuất phát, đi buổi sáng hoặc buổi chiều đều được, và việc đáng chuẩn bị nhất không phải lộ trình mà là cách chở đồ gốm dễ vỡ về. Ai đi lần đầu thường mua nhiều hơn dự kiến, và cốp xe chật là vấn đề phổ biến nhất của chuyến này.
+Bát Tràng là chuyến đi nửa ngày lý tưởng phía đông Hà Nội: gần, rẻ về công sức, và có phần trải nghiệm tay cho cả người lớn lẫn trẻ nhỏ. Trả lời ngắn gọn: từ khu trung tâm, qua cầu sang bờ bắc sông Hồng, quãng đường mười lăm đến hai mươi cây số tùy điểm xuất phát, đi buổi sáng hoặc buổi chiều đều được, và việc đáng chuẩn bị nhất không phải lộ trình mà là cách [chở đồ gốm dễ vỡ](/du-lich/2026/10/11/cho-do-gom-bat-trang-ve-bang-xe-may-cach-dong-goi-va-buoc-do/) về. Ai đi lần đầu thường mua nhiều hơn dự kiến, và cốp xe chật là vấn đề phổ biến nhất của chuyến này.
 
 ## Tuyến đi và thời điểm
 

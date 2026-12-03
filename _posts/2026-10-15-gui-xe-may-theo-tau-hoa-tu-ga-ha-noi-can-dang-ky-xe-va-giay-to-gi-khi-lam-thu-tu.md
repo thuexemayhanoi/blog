@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Nếu định gửi xe máy theo tàu hỏa từ Ga Hà Nội, hãy chuẩn bị giấy đăng ký xe và giấy tờ tùy thân, rồi hỏi quầy ký gửi trước khi mang xe ra ga. Xác nhận quầy có nhận xe cho chặng bạn đi không, cần giấy tờ gì nếu bạn không đứng tên xe, và cần mang giấy gì khi nhận xe ở ga đến.
+Bạn định gửi xe máy theo tàu hỏa từ Ga Hà Nội để có xe chạy khi về quê ở miền Trung hay lên vùng núi phía Bắc. Câu hỏi đầu tiên thường là: mang giấy gì ra ga thì không bị trả về? Bài này tách rõ hai phần: điều luật giao thông nói chắc về giấy đăng ký xe, và những điều về thủ tục ở ga mà bạn nên hỏi trực tiếp trước khi đi.
 
 ## Gửi xe máy theo tàu hỏa: điều gì chắc, điều gì phải hỏi ga
 
@@ -89,4 +89,6 @@ Bài [muốn gửi xe máy thuê theo tàu hỏa đi tỉnh](/thue-xe/2026/10/15
 
 ## Tóm lại
 
-Nên chuẩn bị giấy đăng ký xe và giấy tờ tùy thân trước khi ra ga; hãy xác nhận với quầy loại giấy được chấp nhận cho chặng bạn đi. Mọi chi tiết còn lại, từ cước, giờ nhận đến giấy ủy quyền, hãy hỏi ga trước. Đọc thêm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Nên chuẩn bị giấy đăng ký xe và giấy tờ tùy thân trước khi ra ga; hãy xác nhận với quầy loại giấy được chấp nhận cho chặng bạn đi. Mọi chi tiết còn lại, từ cước, giờ nhận đến giấy ủy quyền, hãy hỏi ga trước. Đọc thêm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/).
+
+Các hướng dẫn khác được tổng hợp trong chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

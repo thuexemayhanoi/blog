@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Nhận xe thuê là khoảnh khắc hào hứng, và cũng là khoảnh khắc dễ bỏ qua nhất các bước kiểm tra nhỏ. Xe đã được cửa hàng chuẩn bị, đèn báo sáng, người nhận thì đang nghĩ đến lịch trình đầu tiên, và mọi thứ trông có vẻ sẵn sàng. Nhưng chính ba phút thử chức năng trước khi rời cửa hàng lại là ba phút có giá trị nhất của cả kỳ thuê: mọi lỗi phát hiện tại thời điểm này đều có người chứng kiến, có thể đổi xe hoặc ghi nhận ngay, thay vì trở thành tranh chấp lúc trả. Bài viết này đi qua vòng kiểm tra chức năng cơ bản: ga, đề máy, còi, xi nhan và đèn, cùng cách ghi nhận kết quả cho minh bạch.
+[Nhận xe thuê](/kinh%20nghi%E1%BB%87m/2026/09/18/checklist-kiem-tra-xe-khi-nhan-xe-thue/) là khoảnh khắc hào hứng, và cũng là khoảnh khắc dễ bỏ qua nhất các bước kiểm tra nhỏ. Xe đã được cửa hàng chuẩn bị, đèn báo sáng, người nhận thì đang nghĩ đến lịch trình đầu tiên, và mọi thứ trông có vẻ sẵn sàng. Nhưng chính ba phút thử chức năng trước khi rời cửa hàng lại là ba phút có giá trị nhất của cả kỳ thuê: mọi lỗi phát hiện tại thời điểm này đều có người chứng kiến, có thể đổi xe hoặc ghi nhận ngay, thay vì trở thành tranh chấp lúc trả. Bài viết này đi qua vòng kiểm tra chức năng cơ bản: ga, đề máy, còi, xi nhan và đèn, cùng cách ghi nhận kết quả cho minh bạch.
 
 ## Vì sao thử chức năng phải làm tại cửa hàng
 

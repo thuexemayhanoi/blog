@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Ngày mưa không hoãn được việc bạn cần xe, và cũng không hoãn được việc giao nhận giữa hai bên. Tuy nhiên, mưa làm mọi bước kiểm tra trở nên khó hơn: mặt xe ướt khiến vết trầy khó thấy, đèn phím bị nước che, và cả hai bên đều có xu hướng làm nhanh để khỏi ướt. Chính vì vậy, ngày mưa là lúc cần làm chậm lại chứ không phải làm nhanh hơn. Bài viết này tóm lại những điều nên chuẩn bị khi lịch giao nhận xe rơi vào lúc trời không đẹp.
+Ngày mưa không hoãn được việc bạn cần xe, và cũng không hoãn được việc giao nhận giữa hai bên. Tuy nhiên, mưa làm [mọi bước kiểm tra](/kinh%20nghi%E1%BB%87m/2026/09/18/checklist-kiem-tra-xe-khi-nhan-xe-thue/) trở nên khó hơn: mặt xe ướt khiến vết trầy khó thấy, đèn phím bị nước che, và cả hai bên đều có xu hướng làm nhanh để khỏi ướt. Chính vì vậy, ngày mưa là lúc cần làm chậm lại chứ không phải làm nhanh hơn. Bài viết này tóm lại những điều nên chuẩn bị khi lịch giao nhận xe rơi vào lúc trời không đẹp.
 
 ## Chọn khung giờ giao nhận hợp lý
 

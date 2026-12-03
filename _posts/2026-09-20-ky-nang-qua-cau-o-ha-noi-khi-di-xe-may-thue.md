@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Người đi xe máy ở Hà Nội mỗi ngày thường qua ít nhất một hai cây cầu: cầu Chương Dương, Long Biên, Vĩnh Tuy, Nhật Tân, hoặc các cầu vượt nhỏ rải rác trong phố. Với người thuê xe mới đến thành phố, cầu vừa là phao cứu sinh kết nối các khu, vừa là đoạn đường có tính chất riêng biệt: dốc dài, dòng xe trộn lẫn nhiều loại, và tốc độ cao hơn hẳn đường phố. Bài viết này đi qua từng phần của một lần qua cầu, từ lúc nhập làn đến lúc xuống cầu về đường phố.
+Người đi xe máy ở Hà Nội mỗi ngày thường qua ít nhất một hai cây cầu: cầu Chương Dương, Long Biên, [Vĩnh Tuy, Nhật Tân](/ky-nang/2026/10/15/gio-ngang-khi-di-xe-may-qua-cau-lon-giu-lai-tren-cau-nhat-tan-va-vinh-tuy/), hoặc các cầu vượt nhỏ rải rác trong phố. Với người thuê xe mới đến thành phố, cầu vừa là phao cứu sinh kết nối các khu, vừa là đoạn đường có tính chất riêng biệt: dốc dài, dòng xe trộn lẫn nhiều loại, và tốc độ cao hơn hẳn đường phố. Bài viết này đi qua từng phần của một lần qua cầu, từ lúc nhập làn đến lúc xuống cầu về đường phố.
 
 ## Trước cầu: chọn làn và nhịp độ ngay từ chân cầu
 

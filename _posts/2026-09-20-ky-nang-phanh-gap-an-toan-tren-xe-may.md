@@ -35,7 +35,7 @@ Luyện định kỳ còn quan hơn luyện một lần. Cứ mỗi vài tuần,
 
 Tình huống số một: người đi bộ hoặc xe đạp băng ngang từ vỉa hè mà không nhìn. Phòng tránh bằng cách giảm tốc mỗi khi đi sát hàng quán đông, dải vỉa hè có người đứng nói chuyện, hoặc các đoạn ngõ nhỏ chờ đổ ra đường lớn. Tình huống số hai: xe phía trước phanh gấp vì ô tô tạt đầu. Khoảng cách hai ba giây với xe trước là bảo hiểm rẻ nhất của bạn. Tình huống số ba: cửa xe ô tô đậu ven đường mở ra bất chợt. Khi lướt qua dải xe đậu, giữ khoảng cách một cánh cửa mở về phía làn của mình và quan sát dấu hiệu người trong xe sắp xuống.
 
-Tình huống số bốn đặc thù mùa mưa: vệt dầu và sơn trên mặt đường ướt trơn như băng, và phanh gấp trên các vệt ấy gần như chắc chắn ngã. Chọn lằn đường khô, giảm tốc sớm và tránh phanh trên vạch sơn khi qua ngã tư ướt. Trong mọi tình huống, điều đáng nhớ là phanh giỏi không phải phanh được nhanh nhất, mà là tránh được việc phải phanh gấp.
+Tình huống số bốn đặc thù mùa mưa: vệt dầu và sơn trên [mặt đường ướt](/xe-may/2026/10/14/xe-tay-ga-co-abs-va-khong-co-abs-khac-biet-khi-phanh-gap-tren-mat-duong-uot-o-ha/) trơn như băng, và phanh gấp trên các vệt ấy gần như chắc chắn ngã. Chọn lằn đường khô, giảm tốc sớm và tránh phanh trên vạch sơn khi qua ngã tư ướt. Trong mọi tình huống, điều đáng nhớ là phanh giỏi không phải phanh được nhanh nhất, mà là tránh được việc phải phanh gấp.
 
 ## Với xe số và xe tay ga khác nhau thế nào
 

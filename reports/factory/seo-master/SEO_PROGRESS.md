@@ -1,5 +1,9 @@
 # SEO PROGRESS — SEO Autopilot (đợt 5, 6)
 
+## Hiện hành — 03/12/2026: PARTIAL_BLOCKED
+
+[PR nháp #233](https://github.com/thuexemayhanoi/blog/pull/233): 6 bài sửa, canonical QA 6/6. Production đã xác minh ở baseline `0a8c4c01` (PR #232), chưa có deploy mới. Xem `autopilot/final-backlog-2026-12-03.md` và `SEO_CHECKPOINT.json` để nối việc mà không làm lại. GSC finalized đã cập nhật đến 30/11; 39 quyết định phân biệt intent có bằng chứng. Các phần dưới giữ nguyên làm lịch sử.
+
 Cập nhật: 29/11/2026 (mục 0). Các mục 1–6 là ảnh chụp 18/11/2026, giữ làm lịch sử. Nguồn số liệu: `SEO_CHECKPOINT.json`, `MASTER_SEO_MATRIX.csv`, `autopilot/batch-log.csv`, `gsc/`.
 Nhãn: **ĐÃ THỰC HIỆN** (có commit), **ĐÃ XÁC MINH** (có kiểm tra chạy được), **MỚI ĐỀ XUẤT**, **CHỜ DUYỆT**, **KHÔNG THỂ THỰC HIỆN**.
 

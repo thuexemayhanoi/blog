@@ -38,7 +38,7 @@ Nghệ thuật dừng ngắn còn nằm ở khâu chuẩn bị trước khi vào
 
 ## Gửi xe có vé ở các lần dừng ngắn
 
-Nhiều nơi đông như chợ có người trông xe rải rác hoặc bãi gửi nhỏ, và khi có người trông, hãy gửi đúng cách: hỏi giá trước khi giao nếu chưa quen mức ở khu đó, lấy vé, và đưa xe vào vị trí được chỉ. Với các lần dừng hai ba phút ở quán nước ven đường, thói quen dân dã là dựng xe trước quán; nếu quán có chỗ để riêng thì dùng, còn nếu chỉ được dựng sát mép đường, hãy để nghiêng xe về phía trong vỉa hè, ép sát mép, và không thò ra phần đường xe chạy. Hỏi giá trước nghe thừa cho lần gửi năm phút, nhưng đúng ở những khu có nhiều bãi cạnh nhau với mức khác nhau, và câu hỏi mười giây đó đỡ cho cả bạn và người trông xe một đoạn cãi vã không cần thiết. Giá gửi xe thực tế thay đổi theo thời điểm, địa điểm, quãng đường và mức sử dụng, nên không có một mốc chung nào đáng nhớ.
+Nhiều nơi đông như chợ có người trông xe rải rác hoặc bãi gửi nhỏ, và khi có người trông, hãy gửi đúng cách: hỏi giá trước khi giao nếu chưa quen mức ở khu đó, lấy vé, và đưa xe vào vị trí được chỉ. Với các lần dừng hai ba phút ở quán nước ven đường, thói quen dân dã là dựng xe trước quán; nếu quán có chỗ để riêng thì dùng, còn nếu chỉ được dựng sát mép đường, hãy để nghiêng xe về phía trong vỉa hè, ép sát mép, và không thò ra phần đường xe chạy. Hỏi giá trước nghe thừa cho lần gửi năm phút, nhưng đúng ở những khu có nhiều bãi cạnh nhau với mức khác nhau, và câu hỏi mười giây đó đỡ cho cả bạn và người trông xe một đoạn cãi vã không cần thiết. [Giá gửi xe](/kinh%20nghi%E1%BB%87m/2026/09/18/gui-xe-o-ha-noi-meo-thuc-te/) thực tế thay đổi theo thời điểm, địa điểm, quãng đường và mức sử dụng, nên không có một mốc chung nào đáng nhớ.
 
 ## Khi buộc phải để xe lâu hơn dự kiến
 

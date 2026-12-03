@@ -41,7 +41,7 @@ Mọi phát hiện lúc kiểm tra nên ghi thẳng vào hồ sơ và báo ngư�
 
 ## Cập nhật giữa kỳ: ba mươi giây mỗi tuần
 
-Hồ sơ không phải việc làm một lần. Với kỳ thuê dài, thói quen đáng giá là mỗi tuần một lần, khi gửi xe hoặc về nhà, đi vòng quanh xe ba mươi giây: nhìn nhanh bốn góc, lốp, đèn và chuỗi xích. Phát hiện sớm vết xước mới, con ốc lỏng, hoặc vết dầu rỉ dưới xe giúp bạn xử lý khi sự việc còn nhỏ và còn nhớ rõ nguyên nhân.
+Hồ sơ không phải việc làm một lần. Với kỳ thuê dài, thói quen đáng giá là mỗi tuần một lần, khi gửi xe hoặc về nhà, đi vòng quanh xe ba mươi giây: nhìn nhanh bốn góc, lốp, đèn và chuỗi xích. Phát hiện sớm [vết xước mới](/thue-xe/2026/10/12/nhung-cho-xe-may-hay-tray-xuoc-nhat-soi-ky-khi-nhan-va-khi-tra/), con ốc lỏng, hoặc vết dầu rỉ dưới xe giúp bạn xử lý khi sự việc còn nhỏ và còn nhớ rõ nguyên nhân.
 
 Những sự kiện đáng ghi ngay vào hồ sơ: mọi lần xe ngã hoặc bị đổ, mọi lần sửa chữa dù nhỏ, mọi lần cho người khác mượn xe, và những cú va quệt nhẹ không để lại dấu vết. Nghe có vẻ cầu kỳ, nhưng mỗi dòng như thế là một mảnh ghép giúp ngày trả xe suôn sẻ, và trong trường hợp bất trắc, là dữ liệu bảo vệ bạn.
 
