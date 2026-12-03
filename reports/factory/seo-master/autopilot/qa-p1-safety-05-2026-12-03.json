@@ -1,0 +1,76 @@
+{
+  "parent_sha": "06a82152b6ac5cd40955622e664100aa1dcc8e1d",
+  "canonical_verify": {
+    "ok": true,
+    "checked": 5,
+    "problems": []
+  },
+  "pr_wide_backups": {
+    "passed": 8,
+    "article_checks": 64
+  },
+  "validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "secret_findings": 0,
+  "prior_revisions_reopened": 0,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 90,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "new_sha_ci": "Chưa kiểm",
+  "deployment": "Chưa phát hành",
+  "jekyll": "PASS, 300.523 seconds.",
+  "browsers": {
+    "chromium": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "firefox": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "webkit": {
+      "PASS": 133,
+      "FAIL": 0
+    }
+  },
+  "rendered_title_meta_canonical": "PASS 5/5; each factual correction rendered.",
+  "built_links_faq_and_urls": "PASS",
+  "frontmatter_unchanged": 5
+}

@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đội mũ bảo hiểm xe 50cc khi chỉ chạy vài phút trong phố có bắt buộc không? Câu hỏi này hay nảy ra đúng lúc bạn vừa nhận chiếc xe nhỏ ở Long Biên, định ghé quán đầu ngõ rồi quay về, mũ còn nằm trong cốp hoặc treo lủng lẳng ở tay lái. Bài này đọc đúng câu chữ của khoản 2 Điều 33 Luật Trật tự, an toàn giao thông đường bộ, nói rõ ai phải đội, mũ ra sao và cách kiểm tra mũ trước khi lăn bánh.
+Đội mũ bảo hiểm xe 50cc là bắt buộc với cả người lái và người ngồi sau khi tham gia giao thông đường bộ, kể cả chỉ chạy một quãng ngắn. Khoản 2 Điều 33 yêu cầu mũ đúng quy chuẩn và cài quai đúng cách. Nếu bạn vừa nhận xe ở Long Biên, kiểm tra mũ của cả hai người trước khi nổ máy thay vì chờ đến đường lớn.
 
 ## Đội mũ bảo hiểm xe 50cc: khoản 2 Điều 33 nói gì
 
@@ -65,7 +65,7 @@ Trên cầu Chương Dương hay cầu Vĩnh Tuy, gió ngang có thể nâng và
 
 Luật chỉ yêu cầu mũ "theo đúng quy chuẩn kỹ thuật quốc gia", không nêu kiểu mũ, nên bài không xếp loại mũ nào hợp pháp hơn loại nào. Những điều bạn tự kiểm tra được trước khi chạy:
 
-- **Nhãn và dấu hợp quy.** Theo thông tin phổ biến, mũ đạt chuẩn có nhãn ghi thông tin sản phẩm và dấu hợp quy. Mũ không nhãn hoặc mũ thời trang mỏng nhẹ thì hỏi lại người bán xem có đúng quy chuẩn không.
+- **Nhãn và dấu hợp quy.** QCVN 2:2021/BKHCN quy định về nhãn và dấu hợp quy cho mũ đi mô tô, xe máy. Mũ không nhãn hoặc mũ thời trang mỏng nhẹ thì hỏi lại người bán xem có đúng quy chuẩn không.
 - **Vỏ và lớp xốp bên trong.** Vỏ không nứt, không móp; lớp xốp không vỡ vụn hay lõm. Mũ từng rơi mạnh nên thay.
 - **Quai và khóa.** Dây không sờn, lẫy khóa cài chắc. Khóa nứt hoặc không bắt thì đừng dùng.
 - **Độ vừa đầu.** Đội thẳng, vành trước nằm trên lông mày. Lắc đầu sang hai bên, mũ phải đi theo đầu chứ không xoay riêng. Cài quai rồi đẩy nhẹ từ sau gáy, mũ không được lật khỏi trán.

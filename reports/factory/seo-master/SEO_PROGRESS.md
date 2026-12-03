@@ -119,3 +119,7 @@ Việc mở, theo thứ tự (chi tiết và cổng chủ ở `SEO_ISSUES.csv`):
 ## P1 + bảng giá website chính (03/12/2026)
 
 8 bài sửa, 5 TODO và 2 BLOCKED đóng. Còn 182 TODO và 12 BLOCKED. Xem [báo cáo](autopilot/p1-price-04-2026-12-03.md). Chưa deploy.
+
+## Lô P1 an toàn và giấy tờ (03/12/2026)
+
+5 bài qua đối soát; còn 177 TODO và 12 BLOCKED. Xem [báo cáo](autopilot/p1-safety-05-2026-12-03.md). Chưa deploy.

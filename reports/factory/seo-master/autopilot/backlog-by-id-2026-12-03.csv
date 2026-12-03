@@ -42,6 +42,7 @@ P1,BLG-01381,SEO-CLOSE-01,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/05/thi-bang-a1-
 P1,BLG-01385,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/05/di-vuon-quoc-gia-ba-vi-bang-xe-may-mot-ngay/,PR232-O3B
 P1,BLG-01401,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/05/quet-the-gui-xe-tu-dong-loi-khi-ra-bai-lam-sao/,PR232-O3B
 P1,BLG-01435,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/05/tham-van-mieu-bang-xe-may-thue-cho-gui-xe-o-dau/,PR232-O3B
+P1,BLG-01485,SEO-P1-SAFETY-05,QA_PASS_LOCAL,/an-toan-phap-ly/2026/10/07/chup-cong-chung-giay-to-thue-xe-co-can-ban-goc-khong/,"Làm rõ căn cước/hộ chiếu chỉ đối chiếu, không dùng thay tiền cọc; phân biệt ảnh chụp với bản sao chứng thực và giấy tờ lái xe. · https://thuexemaynguyentu.com/bo-suu-tap/bang-gia/ ; https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=165958&Keyword= ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf#page=45 ; https://vanban.chinhphu.vn/?docid=215722&pageid=27160"
 P1,BLG-01490,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/07/tham-hoang-thanh-thang-long-bang-xe-may-gui-xe-gan-nhat/,SEO-O1
 P1,BLG-01581,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/07/cho-cay-canh-tren-xe-may-sao-cho-an-toan/,PR232-O3A
 P1,BLG-01713,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/09/pho-di-bo-ho-guom-cuoi-tuan-xe-may-gui-o-dau/,SEO-O1
@@ -93,6 +94,7 @@ P1,BLG-03315,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/14/sirius-kho-no-buoi
 P1,BLG-03324,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/bang-dong-ho-sirius-doc-kim-xang-den-bao-so-va-den-xi-nhan-khi-dang-chay/,SEO-O1
 P1,BLG-03343,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/chan-chong-xe-may-long-lo-xo-yeu-hoac-khong-tu-bat-kiem-tra-khi-nhan-xe-va-luc-d/,PR232-O3A
 P1,BLG-03344,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/cop-xe-ga-khong-mo-duoc-hoac-yen-bi-ket-nguyen-nhan-thuong-gap-va-cach-xu-ly-kho/,PR232-O3A
+P1,BLG-03349,SEO-P1-SAFETY-05,QA_PASS_LOCAL,/xe-may/2026/10/15/ngui-thay-mui-xang-nong-quanh-xe-may-nap-binh-ong-dan-xang-va-vi-sao-phai-dung-x/,"Loại bỏ hướng dẫn bật đèn, rút thiết bị điện hoặc tiến sát nơi nghi rò xăng; chỉ báo và quan sát từ chỗ an toàn. · https://mps.gov.vn/bai-viet/bo-cong-an-khuyen-cao-nguoi-dan-cac-bien-phap-phong-ngua-xu-ly-khi-xay-ra-chay-xe-o-to-xe-may-d22-t35178 ; https://www.ccohs.ca/oshanswers/chemicals/chem_profiles/gasoline.html"
 P1,BLG-03368,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/15/trung-tam-trien-lam-van-hoa-nghe-thuat-so-2-hoa-lu-chay-xe-may-di-xem-trien-lam/,SEO-O2
 P1,BLG-03389,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/15/pho-am-thuc-tong-duy-tan-buoi-toi-bang-xe-may-den-dau-pho-nao-va-de-xe-ra-sao/,SEO-O2
 P1,BLG-03408,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/15/nha-tho-lon-ha-noi-ngay-thuong-bang-xe-may-pho-nha-tho-au-trieu-va-cho-de-xe/,SEO-O2
@@ -110,6 +112,7 @@ P1,BLG-03872,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/kiem-tra-nhot-hond
 P1,BLG-03885,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/doc-dong-ho-honda-vision-thue-kim-toc-do-vach-bao-xang-so-km-tong-va-y-nghia-cac/,SEO-O1
 P1,BLG-03890,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/honda-vision-dang-chay-bong-tat-may-tap-vao-le-an-toan-kiem-tra-xang-chan-chong/,SEO-O2
 P1,BLG-03908,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/hoc-do-phia-truoc-va-cong-sac-tren-honda-vision-doi-moi-sac-dien-thoai-de-ve-gui/,SEO-O1
+P1,BLG-03913,SEO-P1-SAFETY-05,QA_PASS_LOCAL,/xe-may/2026/10/15/air-blade-160-co-abs-banh-truoc-van-phai-dung-phanh-sau-va-cam-giac-rung-tay-pha/,Ghi đúng trang bị ABS bánh trước Air Blade 160 đời 2026 và bỏ hướng dẫn cố phanh mạnh để kích hoạt ABS. · https://cdn.honda.com.vn/motorbikes-version-new/November2025/PG8OfohuPvK0pDnZ2aZl.pdf#page=2
 P1,BLG-03934,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/honda-click-thai-hay-click-lap-rap-trong-nuoc-nhan-biet-ban-xe-dang-thue-qua-den/,SEO-O2
 P1,BLG-03937,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/15/yamaha-mio-classico-ultimo-hay-maximo-nhan-biet-doi-mio-khi-thue-va-nhung-khac-b/,SEO-O2
 P1,BLG-03958,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/15/chua-ha-o-cau-giay-bang-xe-may-duong-vao-pho-chua-ha-gio-dong-khach-va-cho-dung/,PR232-O3A
@@ -186,6 +189,8 @@ P1,BLG-04637,P1_RESUME,QA_PASS_LOCAL_SCOPE_ONLY,/an-toan-phap-ly/2026/10/16/deo-
 P1,BLG-04679,OPTIMIZE,DEPLOYED_OR_REVIEWED,/du-lich/2026/10/15/tim-nha-ve-sinh-cong-cong-khi-dao-pho-co-va-ho-guom-diem-quen-thuoc-va-cach-ghe/,SEO-O1
 P1,BLG-04717,P1_RESUME,QA_PASS_LOCAL,/du-lich/2026/10/16/khu-cau-chui-o-long-bien-chon-lan-xe-may-qua-nut-giao-nguyen-van-cu-ngo-gia-tu-n/,reports/qa-audit/revise/revise-20261203-p1-resume-01.json
 P1,BLG-04770,OPTIMIZE,DEPLOYED_OR_REVIEWED,/cung-duong/2026/10/15/di-aeon-mall-ha-dong-bang-xe-may-tu-trung-tam-theo-to-huu-re-ngo-thi-nham-hay-va/,SEO-O1
+P1,BLG-04833,SEO-P1-SAFETY-05,QA_PASS_LOCAL,/ky-nang/2026/10/15/mang-hang-ra-ben-xe-my-dinh-giap-bat-gui-xe-khach-ve-que-dong-goi-buoc-cho-va-ch/,"Đưa điều kiện hỏi nhà xe, giới hạn chở hàng và nơi dừng an toàn lên đầu; giữ phiếu cùng các chứng cứ khác. · https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf#page=24"
+P1,BLG-04981,SEO-P1-SAFETY-05,QA_PASS_LOCAL,/xe-may/2026/10/15/di-xe-50cc-quang-ngan-co-phai-doi-mu-bao-hiem-khong-quy-dinh-cho-nguoi-lai-va-ng/,Trả lời ngay quy định mũ cho cả hai người dù quãng đường ngắn; xác định quy chuẩn mũ. · https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf#page=24 ; https://quacert.gov.vn/static/string/2025/02/21/QCVN%2002%202021%20BKHCN%20%20ve%20mu%20bao%20hiem.pdf
 P1,BLG-04994,P1_RESUME,QA_PASS_LOCAL,/xe-may/2026/10/15/lam-quen-cac-nut-tren-tay-lai-xe-50cc-thue-nut-de-coi-xi-nhan-den-pha-cos-truoc/,reports/qa-audit/revise/revise-20261203-p1-resume-01.json
 P1,BLG-05006,OPTIMIZE,DEPLOYED_OR_REVIEWED,/xe-may/2026/10/16/bop-nhe-tay-phanh-la-xe-may-dien-mat-ga-cong-tac-ngat-dong-co-o-tay-phanh-hoat-d/,PR232-O3A
 P1,BLG-05007,P1_RESUME_02,QA_PASS_LOCAL,/xe-may/2026/10/16/xe-may-dien-tu-chay-hoac-tu-giu-ga-phan-biet-che-do-ga-tu-dong-voi-loi-tay-ga-va/,Phân biệt trôi theo quán tính với xe tiếp tục kéo; không coi đèn báo Cruise là phép thử chẩn đoán. · Khuyến cáo vận hành; không khẳng định trang bị hoặc một quy trình dùng chung cho mọi mẫu xe

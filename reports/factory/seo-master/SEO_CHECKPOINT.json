@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-03T18:05:03+07:00",
+  "updated_at": "2026-12-03T18:33:28+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-  "last_commit_sha": "6aeaa11444026f6cbaea87be4fd87dba354b3945 (cha lô P1 PRICE 04; xem HEAD PR #233)",
+  "last_commit_sha": "06a82152b6ac5cd40955622e664100aa1dcc8e1d (cha của lô an toàn; xem HEAD PR #233 để tiếp tục)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -69,13 +69,13 @@
     "secret_scan": "gitleaks 8.21.2 trên mọi ref: 0 phát hiện (29/11)"
   },
   "classification_counts": {
-    "QA_PASS": 561,
-    "KEEP": 7708,
-    "LEGAL_REVIEW": 102,
-    "OPTIMIZE": 79,
     "BLOCKED": 12,
     "CONTENT_UPGRADE": 1,
-    "DUPLICATE_REVIEW": 64
+    "DUPLICATE_REVIEW": 64,
+    "KEEP": 7708,
+    "LEGAL_REVIEW": 102,
+    "OPTIMIZE": 74,
+    "QA_PASS": 566
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "Continue 182 TODO on exact PR #233 head. Use main site prices; do not infer missing values or change shared homepage config. Verify all new backup artifacts on PR-wide diff before push. Wait for exact-SHA CI and full acceptance before release.",
+  "next_batch": "Use exact PR #233 HEAD and next-todo-2026-12-03.csv. 177 TODO, prioritize P1. Verify the scope locally and all PR-wide backups before push; preserve protected metadata and wait for exact SHA acceptance before a release.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
   ],
@@ -393,5 +393,30 @@
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-price-04-2026-12-03.json",
     "source": "https://thuexemaynguyentu.com/",
     "url_and_frontmatter_locked": true
+  },
+  "p1_safety_05": {
+    "todo": 177,
+    "blocked": 12,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 90,
+        "BLOCKED": 1
+      },
+      "P2": {
+        "TODO": 87,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 82,
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-safety-05-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-safety-05-2026-12-03.md"
   }
 }
