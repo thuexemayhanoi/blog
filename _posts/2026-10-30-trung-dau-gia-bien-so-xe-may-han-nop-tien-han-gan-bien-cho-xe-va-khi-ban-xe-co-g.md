@@ -37,9 +37,9 @@ Nộp đủ rồi, bạn được cấp quyết định xác nhận biển số 
 
 Điểm b khoản 2 Điều 38 cho 12 tháng, tính từ ngày được cấp quyết định xác nhận, để đăng ký xe gắn biển. Gặp sự kiện bất khả kháng hoặc trở ngại khách quan, thời hạn được kéo dài thêm tối đa 06 tháng. Quá hạn thì biển bị đấu giá lại hoặc chuyển vào hệ thống, và tiền trúng đấu giá đã nộp không được hoàn.
 
-Điều 28 Thông tư 79 yêu cầu quyết định xác nhận "còn thời hạn sử dụng"; quá hạn thì hồ sơ phải có thêm quyết định gia hạn do Cục Cảnh sát giao thông cấp. Cách xin gia hạn bài chưa tìm được hướng dẫn chính thức, nên hỏi cơ quan đăng ký xe từ sớm.
+Điều 28 Thông tư 79 yêu cầu quyết định xác nhận "còn thời hạn sử dụng"; nếu được gia hạn thì nộp quyết định gia hạn của Cục Cảnh sát giao thông; hỏi cơ quan đăng ký sớm.
 
-Theo điểm d và đ khoản 1 Điều 38, người trúng qua đời trước khi có quyết định xác nhận hoặc trước khi kịp đăng ký xe thì kết quả bị hủy, người thừa kế nhận lại đủ tiền đã nộp.
+Theo điểm d và đ khoản 1 Điều 38, người trúng qua đời khi chưa có quyết định (trong 30 ngày từ thông báo) hoặc chưa đăng ký xe (trong 12 tháng từ quyết định) thì người thừa kế nhận lại số tiền đã nộp.
 
 ### Gắn biển cho xe nào, nộp ở đâu tại Hà Nội
 
@@ -49,7 +49,7 @@ Theo điểm d và đ khoản 1 Điều 38, người trúng qua đời trước 
 2. **Xe đang đứng tên bạn:** giấy khai, chứng nhận đăng ký và biển hiện tại, quyết định xác nhận; khác cơ quan quản lý hồ sơ thì thêm giấy xác nhận hồ sơ xe.
 3. **Xe vừa mua lại:** giấy khai, chứng từ chuyển quyền sở hữu, chứng từ lệ phí trước bạ, chứng nhận thu hồi của chủ cũ và quyết định xác nhận.
 
-Khoản 8 Điều 3 Thông tư 79 cho nộp tại cơ quan đăng ký xe trong tỉnh, thành phố nơi bạn cư trú, hoặc Phòng Cảnh sát giao thông quản lý biển đó. Người ở Long Biên có thể đến Phòng Cảnh sát giao thông Công an Hà Nội hoặc hỏi trước công an phường. Điểm b khoản 2 Điều 7 đặt thời hạn cấp biển trúng đấu giá không quá 07 ngày làm việc từ khi đủ hồ sơ hợp lệ.
+Khoản 8 Điều 3 Thông tư 79 cho nộp tại cơ quan đăng ký xe trong tỉnh, thành phố nơi bạn cư trú, hoặc Phòng Cảnh sát giao thông quản lý biển đó. Người ở Long Biên có thể đến Phòng Cảnh sát giao thông Công an Hà Nội hoặc hỏi trước công an phường. Thời hạn cấp biển trúng đấu giá không quá 07 ngày làm việc từ khi đủ hồ sơ hợp lệ theo hướng dẫn của Bộ Công an.
 
 Nếu xe mới phải chờ thủ tục mà ngày nào cũng đi làm từ Gia Lâm sang Cầu Giấy, tham khảo bài [mới mua xe máy đang chờ đăng ký, thuê xe tạm vài ngày](/hoi-dap/2026/10/16/moi-mua-xe-may-dang-cho-lam-dang-ky-bien-so-thue-xe-tam-vai-ngay-tinh-theo-ngay/).
 

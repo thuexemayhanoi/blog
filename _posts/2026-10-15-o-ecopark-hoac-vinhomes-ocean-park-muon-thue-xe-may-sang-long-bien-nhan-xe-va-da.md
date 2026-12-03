@@ -15,11 +15,11 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Sống ở Ecopark hay Vinhomes Ocean Park, sớm muộn bạn sẽ cần một chiếc xe máy để đi chợ, đưa con đi học hay sang nội thành làm việc. Muốn thuê xe máy ở Ecopark hoặc Ocean Park từ cửa hàng chúng tôi, cách gọn nhất thường là sang Long Biên nhận xe một lần, rồi lo nốt việc gửi xe trong khu đô thị. Bài này giúp bạn lên lịch trọn vẹn: chọn giờ đi, mang giấy tờ gì, về đến nơi đăng ký chỗ để xe ra sao.
+Nếu muốn thuê xe máy ở Ecopark hoặc Vinhomes Ocean Park, có thể hẹn nhận xe tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên. Trước khi đi, hỏi cửa hàng còn xe phù hợp không và hỏi ban quản lý tòa nhà có nhận xe thuê vào hầm không, cần hợp đồng hay ảnh giấy đăng ký. Khi hỏi giao xe, gửi đúng tên phân khu và địa chỉ, không chỉ ghi Ocean Park.
 
 ## Thuê xe máy ở Ecopark hay Ocean Park: nhận xe ở đâu
 
-Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, tức là cùng phía bờ đông sông Hồng với hai khu đô thị này. Vinhomes Ocean Park nằm ở Gia Lâm, còn Ecopark thuộc Văn Giang, Hưng Yên, sát ranh Hà Nội. Đi sang cửa hàng không phải qua cầu lớn nào, nhưng vẫn là một chuyến đi cần tính trước.
+Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, tức là cùng phía bờ đông sông Hồng với hai khu đô thị này. Vinhomes Ocean Park ở Gia Lâm, còn Ecopark ở khu Văn Giang, Hưng Yên. Hãy kiểm tra địa chỉ và phân khu trên bản đồ trước khi hẹn nhận xe; lộ trình cụ thể phụ thuộc điểm xuất phát.
 
 Có hai cách nhận xe:
 

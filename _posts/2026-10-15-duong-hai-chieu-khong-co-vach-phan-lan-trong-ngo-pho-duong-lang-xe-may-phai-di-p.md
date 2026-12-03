@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đường không có vạch phân làn là cảnh quen trong nhiều ngõ phố và đường làng quanh Hà Nội: mặt đường trống, không vạch, không dải phân cách, hai xe ngược chiều gặp nhau giữa đoạn hẹp. Người đi xe máy thường hỏi phần đường nào dành cho xe máy và hai xe gặp nhau thì ai nhường ai. Câu trả lời ngắn theo luật là đi bên phải theo chiều đi; ngoài ra bài không tìm thấy điều nào gán riêng một phần đường cho xe máy ở nơi không vạch. Phần dưới đọc nguyên văn từng điều liên quan và nói rõ chỗ luật không viết.
+Đường không có vạch phân làn và không có dải phân cách, nếu lưu thông hai chiều, vẫn phải đi bên phải theo chiều đi. Khi gặp xe ngược chiều trên đường không tách riêng hai chiều, giảm tốc và đi về bên phải. Nếu đoạn hẹp chỉ đủ một xe và có chỗ tránh, xe gần chỗ tránh hơn phải vào đó nhường. Biển báo và hiệu lệnh tại chỗ vẫn phải chấp hành.
 
 Điều luật trích từ văn bản hợp nhất Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Đây là thông tin chung, không thay tư vấn pháp lý riêng cho từng trường hợp, và quy định có thể thay đổi. Bài không dùng con số tốc độ hay khoảng cách và không kết luận ai có lỗi trong một vụ va chạm.
 

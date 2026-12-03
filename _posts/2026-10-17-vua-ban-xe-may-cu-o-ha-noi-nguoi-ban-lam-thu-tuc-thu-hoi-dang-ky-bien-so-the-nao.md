@@ -19,7 +19,7 @@ Bán chiếc xe máy cũ, nhận tiền, giao chìa khóa là xong? Theo quy đ�
 
 ## Thu hồi đăng ký khi bán xe: vì sao người bán phải làm
 
-Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 39, quy định chứng nhận đăng ký xe và biển số bị thu hồi khi chuyển quyền sở hữu xe. Người mua chỉ được đăng ký khi đã có chứng nhận thu hồi. Quan trọng hơn, Điều 43 khoản 2 quy định người đứng tên trong giấy đăng ký **tiếp tục chịu trách nhiệm của chủ xe** khi chưa làm thủ tục thu hồi. Thông tư 79/2024/TT-BCA, Điều 6 khoản 7, nhắc lại quy định này.
+Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 39, quy định thu hồi đăng ký và biển số khi chuyển quyền sở hữu xe; nếu chuyển quyền sở hữu xe kèm biển trúng đấu giá thì chỉ thu hồi chứng nhận đăng ký. Người mua chỉ được đăng ký khi đã có chứng nhận thu hồi. Quan trọng hơn, Điều 43 khoản 2 quy định người đứng tên trong giấy đăng ký **tiếp tục chịu trách nhiệm của chủ xe** khi chưa làm thủ tục thu hồi. Thông tư 79/2024/TT-BCA, Điều 6 khoản 7, nhắc lại quy định này.
 
 Thông tư 79, Điều 6 khoản 5, đặt ra ba điểm cho người bán:
 
@@ -57,12 +57,12 @@ Thông tư 37/2026/TT-BCA, có hiệu lực từ 08/6/2026, quy định dữ li�
 
 ## Biển số định danh: số biển được giữ 5 năm
 
-Thông tư 79, Điều 3, quản lý biển số theo mã định danh của chủ xe. Khi bán xe, biển số định danh bị thu hồi và số biển được giữ lại cho chủ xe trong 5 năm, để cấp lại khi người đó đăng ký xe khác của mình. Biển 5 số đăng ký trước 01/01/2025 chưa thu hồi được coi là biển định danh. Biển 3 số, 4 số sẽ đổi sang biển định danh khi sang tên. Người mua vì vậy sẽ nhận một số biển mới. Cách hiểu biển định danh có ở bài [biển số định danh xe máy là gì](/an-toan-phap-ly/2026/10/15/bien-so-dinh-danh-xe-may-la-gi-bien-di-theo-chu-xe-hay-theo-xe-va-khi-nao-bien-4/ "Biển số định danh xe máy là gì").
+Thông tư 79, Điều 3, quản lý biển số theo mã định danh của chủ xe. Khi bán xe, biển số định danh bị thu hồi và số biển được giữ lại cho chủ xe trong 5 năm, để cấp lại khi người đó đăng ký xe khác của mình. Biển 5 số đăng ký trước 01/01/2025 chưa thu hồi được coi là biển định danh. Biển 3 số, 4 số sẽ đổi sang biển định danh khi sang tên. Người mua có thể được cấp lại số biển định danh đang được giữ cho mình. Bán xe kèm biển trúng đấu giá là ngoại lệ. Cách hiểu biển định danh có ở bài [biển số định danh xe máy là gì](/an-toan-phap-ly/2026/10/15/bien-so-dinh-danh-xe-may-la-gi-bien-di-theo-chu-xe-hay-theo-xe-va-khi-nao-bien-4/ "Biển số định danh xe máy là gì").
 
 ## Chậm thu hồi thì sao
 
 - **Bị xử phạt:** Nghị định 168/2024/NĐ-CP, Điều 32, xử phạt chủ xe máy không làm thủ tục thu hồi đăng ký, biển số theo quy định, và buộc làm thủ tục.
-- **Nhận phạt nguội thay người mua:** Thông tư 73/2024/TT-BCA, Điều 24, quy định cơ quan công an xác định chủ phương tiện qua cơ quan đăng ký xe để gửi thông báo vi phạm. Cho tới khi thu hồi, người được xác định là bạn.
+- **Có thể nhận thông báo phạt nguội:** Thông tư 73/2024/TT-BCA, Điều 24, quy định cơ quan công an xác định chủ phương tiện qua cơ quan đăng ký xe để gửi thông báo vi phạm. Bạn có thể được liên hệ để xác minh, không mặc nhiên phải nộp phạt thay người điều khiển.
 - **Vẫn bị xử lý về sau:** nếu xe qua nhiều đời chủ, Thông tư 79, Điều 32, cho phép người đang sử dụng làm thủ tục thu hồi, và người đứng tên vẫn có thể bị lập biên bản xử phạt. Tình huống này có ở bài [xe máy mua lại đã qua nhiều đời chủ](/an-toan-phap-ly/2026/10/15/xe-may-mua-lai-da-qua-nhieu-doi-chu-khong-tim-duoc-chu-cu-lam-thu-tuc-sang-ten-r/ "Xe máy mua lại đã qua nhiều đời chủ").
 
 Ngoài ra, Thông tư 79, Điều 3 khoản 10, quy định người còn vi phạm giao thông chưa giải quyết xong thì chưa được giải quyết việc đăng ký phương tiện vi phạm. Hãy tra phạt nguội của xe và nộp xong trước khi bán.

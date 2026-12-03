@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Chiều đi chợ Đồng Xuân về, bạn phát hiện ví đã rơi đâu đó trên phố Hàng Chiếu, và tờ giấy bảo hiểm xe máy kẹp trong ví cũng mất theo. Mất giấy bảo hiểm xe máy bản giấy không có nghĩa là xe hết bảo hiểm: hợp đồng vẫn còn, chỉ là bạn mất thứ để chứng minh. Bài này giúp bạn chọn giữa xin cấp lại bản giấy và dùng bản điện tử, cùng những việc nên làm trước khi đi tiếp.
+Mất giấy bảo hiểm xe máy bản giấy không tự làm hợp đồng còn hiệu lực hết hạn. Tìm bản điện tử do doanh nghiệp bảo hiểm cấp; nếu không có, chủ xe liên hệ nơi phát hành để đề nghị cấp lại. Ảnh chụp bản giấy cũ có ích để tìm số chứng nhận, nhưng không phải bản điện tử do doanh nghiệp cấp.
 
 ## Mất giấy bảo hiểm xe máy: hợp đồng còn, giấy thì cần thay
 
@@ -65,7 +65,7 @@ Nên gửi đề nghị bằng email hoặc tin nhắn để có lưu vết, đ�
 
 ## Trong lúc chờ: nên đi xe hay không
 
-Nếu đã có bản điện tử hợp lệ, bạn có thể dùng nó trong lúc chờ bản giấy. Nếu chưa có gì ngoài hóa đơn hay ảnh chụp, cách thận trọng là hạn chế đi xa cho tới khi doanh nghiệp gửi bản chính thức. Hóa đơn và tin nhắn đề nghị cấp lại vẫn nên giữ để chứng minh bạn đã mua bảo hiểm và đã làm thủ tục.
+Nếu đã có bản điện tử hợp lệ, bạn có thể dùng bản đó theo quy định trong lúc chờ bản giấy. Nếu chỉ còn hóa đơn hoặc ảnh chụp bản giấy, hãy xin chứng nhận chính thức trước khi tự lái xe ra đường, không chỉ tránh đi xa. Giữ lại hóa đơn và thông tin mua để doanh nghiệp tra cứu hồ sơ.
 
 Ví rơi thường kéo theo nhiều giấy tờ khác. Nếu mất cả bằng lái, xem thêm bài [mất bằng lái xe máy: xin cấp lại thế nào](/an-toan-phap-ly/2026/09/28/mat-bang-lai-xe-may-xin-cap-lai-the-nao/). Nếu nghi bị móc túi ở chỗ đông như chợ Long Biên, nên trình báo tại cơ quan công an nơi gần nhất; trường hợp khẩn cấp gọi 113.
 

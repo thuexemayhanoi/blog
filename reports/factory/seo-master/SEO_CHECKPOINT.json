@@ -1,305 +1,334 @@
 {
- "schema": "seo-autopilot-checkpoint/1",
- "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
- "updated_at": "2026-12-03T16:11:35+07:00",
- "branch": "dot/seo-backlog-20261203 (draft PR #233)",
- "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
- "last_commit_sha": "499b85e0db192c1b8e8bc9a2a3382b1d3b3211d5 (parent of SEO-P1-RESUME-01; look at HEAD for latest)",
- "read_first": [
-  "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
-  "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
-  "reports/factory/seo-master/SEO_CHECKPOINT.json (tệp này)",
-  "reports/factory/seo-master/SEO_PROGRESS.md",
-  "reports/factory/seo-master/SEO_ISSUES.csv",
-  "reports/factory/seo-master/total-cleanup-2026-11-29/FINAL-CHECKPOINT-CLOSURE.md",
-  "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md",
-  "reports/factory/seo-master/autopilot/batch-log.csv",
-  "reports/factory/seo-master/checkpoint.json (wave 1-4: hạng mục DONE/BLOCKED, không làm lại)"
- ],
- "inventory": {
-  "urls_inventoried": 8527,
-  "by_type": {
-   "Home": 1,
-   "Hub": 56,
-   "Listing": 721,
-   "Page": 14,
-   "Pillar": 7,
-   "Post": 6320,
-   "RedirectStub": 1408
+  "schema": "seo-autopilot-checkpoint/1",
+  "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
+  "updated_at": "2026-12-03T16:41:59+07:00",
+  "branch": "dot/seo-backlog-20261203 (draft PR #233)",
+  "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
+  "last_commit_sha": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455 (mốc cha; HEAD #233 là mốc mới nhất)",
+  "read_first": [
+    "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
+    "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
+    "reports/factory/seo-master/SEO_CHECKPOINT.json (tệp này)",
+    "reports/factory/seo-master/SEO_PROGRESS.md",
+    "reports/factory/seo-master/SEO_ISSUES.csv",
+    "reports/factory/seo-master/total-cleanup-2026-11-29/FINAL-CHECKPOINT-CLOSURE.md",
+    "reports/factory/seo-master/total-cleanup-2026-11-29/TOTAL-CLEANUP-FINAL-REPORT.md",
+    "reports/factory/seo-master/autopilot/batch-log.csv",
+    "reports/factory/seo-master/checkpoint.json (wave 1-4: hạng mục DONE/BLOCKED, không làm lại)"
+  ],
+  "inventory": {
+    "urls_inventoried": 8527,
+    "by_type": {
+      "Home": 1,
+      "Hub": 56,
+      "Listing": 721,
+      "Page": 14,
+      "Pillar": 7,
+      "Post": 6320,
+      "RedirectStub": 1408
+    },
+    "html_pages": 8528,
+    "sitemap_urls": 7118,
+    "drafts_in__drafts": 0,
+    "matrix_status": {
+      "EXISTING": 473,
+      "REVIEW": 10,
+      "PUBLISHED": 5837,
+      "BLOCKED": 1,
+      "PLANNED": 102
+    },
+    "published_evidence": {
+      "INTACT": 5837,
+      "HASH_DRIFT": 0,
+      "ROW_HASH_DRIFT": 0,
+      "note": "validate.py --scope full PASS trên main 18617b10 (0 lỗi)"
+    },
+    "source": "Historical inventory preserved until regenerated build; source counts reconciled against baseline Matrix. See latest_pass."
   },
-  "html_pages": 8528,
-  "sitemap_urls": 7118,
-  "drafts_in__drafts": 0,
-  "matrix_status": {
-   "EXISTING": 473,
-   "REVIEW": 10,
-   "PUBLISHED": 5837,
-   "BLOCKED": 1,
-   "PLANNED": 102
+  "gsc": {
+    "property": "https://blog.thuexemaynguyentu.com/ (URL-prefix, quyền siteOwner)",
+    "connector": "OpenSEO (existing project; no credits)",
+    "window": "2026-10-08..2026-11-30",
+    "fetched_on": "2026-12-03",
+    "totals": {
+      "clicks": 2979,
+      "impressions": 155555
+    },
+    "files": "reports/factory/seo-master/gsc/ (import-gsc-snapshot.py)",
+    "note": "Finalized Web, totals from daily property rows. Rows grouped by pages can differ from property totals. No indexing conclusion.",
+    "urls_with_rows": 4665,
+    "urls_no_gsc_data": 3862
   },
-  "published_evidence": {
-   "INTACT": 5837,
-   "HASH_DRIFT": 0,
-   "ROW_HASH_DRIFT": 0,
-   "note": "validate.py --scope full PASS trên main 18617b10 (0 lỗi)"
+  "audit_coverage": {
+    "auto_audited_urls": 8527,
+    "auto_audit_method": "build-seo-master-matrix.py (HTML build + kiểm kê + evidence + GSC) và scripts/qa/seo_audit.py trên toàn bộ 8.528 HTML",
+    "browser_qa": "scripts/qa/batch_qa.cjs: 7.120 trang thật x 3 bề rộng (Chromium); functional 133 kiểm trên Chromium, Firefox 155 và WebKit 26.6; axe-core 308 lượt",
+    "deep_audited_urls": 58,
+    "deep_audit_method": "đọc toàn bài + đối chiếu nguồn: B01 20 bài, L1 30 bài (đợt 5); 8 bài pháp lý đợt 6",
+    "deep_audited_note": "B02 (30 bài) của đợt 5 chỉ có kết quả trong phiên cũ, không lưu trong repo: làm lại từ MASTER_SEO_MATRIX khi cần",
+    "secret_scan": "gitleaks 8.21.2 trên mọi ref: 0 phát hiện (29/11)"
   },
-  "source": "Historical inventory preserved until regenerated build; source counts reconciled against baseline Matrix. See latest_pass."
- },
- "gsc": {
-  "property": "https://blog.thuexemaynguyentu.com/ (URL-prefix, quyền siteOwner)",
-  "connector": "OpenSEO (existing project; no credits)",
-  "window": "2026-10-08..2026-11-30",
-  "fetched_on": "2026-12-03",
-  "totals": {
-   "clicks": 2979,
-   "impressions": 155555
+  "classification_counts": {
+    "BLOCKED": 14,
+    "CONTENT_UPGRADE": 1,
+    "DUPLICATE_REVIEW": 67,
+    "KEEP": 7705,
+    "LEGAL_REVIEW": 103,
+    "OPTIMIZE": 85,
+    "QA_PASS": 552
   },
-  "files": "reports/factory/seo-master/gsc/ (import-gsc-snapshot.py)",
-  "note": "Finalized Web, totals from daily property rows. Rows grouped by pages can differ from property totals. No indexing conclusion.",
-  "urls_with_rows": 4665,
-  "urls_no_gsc_data": 3862
- },
- "audit_coverage": {
-  "auto_audited_urls": 8527,
-  "auto_audit_method": "build-seo-master-matrix.py (HTML build + kiểm kê + evidence + GSC) và scripts/qa/seo_audit.py trên toàn bộ 8.528 HTML",
-  "browser_qa": "scripts/qa/batch_qa.cjs: 7.120 trang thật x 3 bề rộng (Chromium); functional 133 kiểm trên Chromium, Firefox 155 và WebKit 26.6; axe-core 308 lượt",
-  "deep_audited_urls": 58,
-  "deep_audit_method": "đọc toàn bài + đối chiếu nguồn: B01 20 bài, L1 30 bài (đợt 5); 8 bài pháp lý đợt 6",
-  "deep_audited_note": "B02 (30 bài) của đợt 5 chỉ có kết quả trong phiên cũ, không lưu trong repo: làm lại từ MASTER_SEO_MATRIX khi cần",
-  "secret_scan": "gitleaks 8.21.2 trên mọi ref: 0 phát hiện (29/11)"
- },
- "classification_counts": {
-  "QA_PASS": 542,
-  "KEEP": 7705,
-  "LEGAL_REVIEW": 106,
-  "OPTIMIZE": 92,
-  "BLOCKED": 14,
-  "DUPLICATE_REVIEW": 67,
-  "CONTENT_UPGRADE": 1
- },
- "counters": {
-  "urls_fixed": 64,
-  "urls_qa_pass": 64,
-  "urls_deployed": 64,
-  "urls_keep_deep": 0,
-  "urls_blocked_in_batches": 0,
-  "note": "64 = 18 bài nội dung (B01) + 30 bài liên kết (L1) + 8 bài pháp lý (TC-LEGAL) + 3 bài sửa liên kết (TC-LINKS) + 5 bài viết lại có chủ duyệt (TC-REWRITE); tất cả đã vào main và deploy 29/11/2026"
- },
- "batches": [
-  {
-   "id": "L1",
-   "status": "DEPLOYED",
-   "commit": "b689bb61 -> main 487b21f1",
-   "scope": "30 bài legacy, 75 liên kết nội bộ mới (git diff)"
+  "counters": {
+    "urls_fixed": 64,
+    "urls_qa_pass": 64,
+    "urls_deployed": 64,
+    "urls_keep_deep": 0,
+    "urls_blocked_in_batches": 0,
+    "note": "64 = 18 bài nội dung (B01) + 30 bài liên kết (L1) + 8 bài pháp lý (TC-LEGAL) + 3 bài sửa liên kết (TC-LINKS) + 5 bài viết lại có chủ duyệt (TC-REWRITE); tất cả đã vào main và deploy 29/11/2026"
   },
-  {
-   "id": "B01",
-   "status": "DEPLOYED",
-   "commit": "068599c5 -> main 487b21f1",
-   "scope": "18 bài sửa nội dung",
-   "backup": "reports/qa-audit/revise/revise-20261118-seo-b01.json",
-   "findings": "reports/factory/seo-master/autopilot/B01-findings.json"
+  "batches": [
+    {
+      "id": "L1",
+      "status": "DEPLOYED",
+      "commit": "b689bb61 -> main 487b21f1",
+      "scope": "30 bài legacy, 75 liên kết nội bộ mới (git diff)"
+    },
+    {
+      "id": "B01",
+      "status": "DEPLOYED",
+      "commit": "068599c5 -> main 487b21f1",
+      "scope": "18 bài sửa nội dung",
+      "backup": "reports/qa-audit/revise/revise-20261118-seo-b01.json",
+      "findings": "reports/factory/seo-master/autopilot/B01-findings.json"
+    },
+    {
+      "id": "TC-LEGAL",
+      "status": "DEPLOYED",
+      "commit": "1c1c0b38",
+      "scope": "8 bài: BLG-00614, 00615, 00621, 01480, 01548, 00870, 00639, 00872",
+      "backup": "reports/qa-audit/revise/revise-20261129-legal-*.json"
+    },
+    {
+      "id": "TC-LINKS",
+      "status": "DEPLOYED",
+      "commit": "487b21f1",
+      "scope": "3 bài: BLG-00518, 00522, 02846",
+      "backup": "reports/qa-audit/links/links-20261129-p48.json"
+    },
+    {
+      "id": "TC-REWRITE",
+      "status": "DEPLOYED",
+      "commit": "18617b10",
+      "scope": "5 bài: BLG-00484, BLG-00485, BLG-00493, BLG-01478, BLG-01479",
+      "backup": "reports/qa-audit/revise/revise-20261129-owner-rewrite.json"
+    },
+    {
+      "id": "REFILL-INFO",
+      "status": "DONE",
+      "commit": "e628bd2b",
+      "scope": "10 chủ đề thông tin -> BLG-06414…BLG-06423 (PLANNED 102)"
+    },
+    {
+      "id": "REATTEST-R18-R19",
+      "status": "DONE",
+      "commit": "487b21f1",
+      "scope": "294 ID evidence",
+      "backup": "reports/qa-audit/reattest/reattest-20261129-R18.json, reattest-20261129-R19.json"
+    },
+    {
+      "id": "B02",
+      "status": "UNVERIFIED_HISTORICAL_MANIFEST",
+      "scope": "History says 30; exact manifest and full review unavailable. Reconcile fresh candidates against evidence; no implied PASS."
+    },
+    {
+      "id": "L2",
+      "status": "PARTIAL",
+      "scope": "L2a–d deployed (251 legacy ID); remaining require contextual review. Old Liquid spacing is not proof of absent links."
+    },
+    {
+      "id": "PR230-O1",
+      "status": "DEPLOYED",
+      "scope": "47 previously verified",
+      "commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451"
+    },
+    {
+      "id": "PR231-O2",
+      "status": "DEPLOYED",
+      "scope": "47 previously verified",
+      "commit": "56e752bbc524fc000cc60e9810cf4f09a5fc8888"
+    },
+    {
+      "id": "PR232",
+      "status": "DEPLOYED",
+      "scope": "104 canonical rescores across 5 editorial batches; L2d 72 IDs/180 links",
+      "commit": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb"
+    },
+    {
+      "id": "SEO-CLOSE-01",
+      "status": "QA_PASS_LOCAL_AWAITING_RELEASE_GATES",
+      "scope": "6 revised, 6 canonical verify PASS. Draft PR #233; approval to change locked meta not inferred.",
+      "backup": "reports/qa-audit/revise/revise-20261203-seo-close-01.json"
+    },
+    {
+      "id": "PR230-O1",
+      "status": "DEPLOYED",
+      "scope": "47 previously verified",
+      "commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451"
+    },
+    {
+      "id": "PR231-O2",
+      "status": "DEPLOYED",
+      "scope": "47 previously verified",
+      "commit": "56e752bbc524fc000cc60e9810cf4f09a5fc8888"
+    },
+    {
+      "id": "PR232",
+      "status": "DEPLOYED",
+      "scope": "104 canonical rescores across 5 editorial batches; L2d 72 IDs/180 links",
+      "commit": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb"
+    },
+    {
+      "id": "SEO-CLOSE-01",
+      "status": "QA_PASS_LOCAL_AWAITING_RELEASE_GATES",
+      "scope": "6 revised, 6 canonical verify PASS. Draft PR #233; approval to change locked meta not inferred.",
+      "backup": "reports/qa-audit/revise/revise-20261203-seo-close-01.json"
+    },
+    {
+      "id": "SEO-L2E",
+      "status": "SOURCE_QA_PASS_AWAITING_RELEASE",
+      "scope": "18 distinct legacy posts, 18 added links; exact canonical targets checked against UTC Jekyll build.",
+      "backup": "reports/factory/seo-master/autopilot/links-20261203-l2e.json"
+    },
+    {
+      "id": "SEO-LEGAL-HIGH",
+      "status": "CLAIM_FIX_QA_PASS_AWAITING_RELEASE",
+      "scope": "BLG-04583 BLG-04610 BLG-05606: 3 claim fixes independently rescored; does not mean all legal claims verified.",
+      "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
+    }
+  ],
+  "next_batch": "Use the latest PR #233 HEAD and the sorted next-todo-2026-12-03.csv (194 TODO). Do not redo revised content unless regression or remaining partial legal scope. Verify exact-SHA CI and production separately; do not deploy while required gates or allowed backlog remain open.",
+  "owner_gates": [
+    "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
+  ],
+  "do_not": [
+    "đổi title/meta description/trang chủ (quy tắc chủ)",
+    "đổi URL/permalink/canonical, gộp/xóa/redirect bài",
+    "chạy retire-slug-stubs.py apply: đã khóa bằng data/factory/slug-stub-policy.json (quyết định chủ 21/11/2026); không merge lại nhánh feat/slug-retire-r01..r03",
+    "sửa tay _posts, data/qa, matrix, checkpoint nhà máy — chỉ revise-published.py / reattest-legacy-qa.py",
+    "gọi trang chuyển hướng meta refresh là HTTP 301",
+    "bịa giá, cọc, chính sách, trải nghiệm; số liệu kinh doanh chỉ từ data/business-facts.json",
+    "tự sinh số liệu Search Console; URL không có hàng ghi NO_GSC_DATA"
+  ],
+  "resume": [
+    "git fetch origin main; đọc SEO_ISSUES.csv và autopilot/batch-log.csv để biết bài đã xử lý",
+    "jekyll build --destination <site> (Jekyll 3.10.0 + minima 2.5.1 + jekyll-sitemap + jekyll-feed + jekyll-include-cache + kramdown-parser-gfm; ~5–7 phút)",
+    "python3 scripts/seo/build-inventory.py --site <site> --graph-out <graph.json> && python3 scripts/seo/build-matrix.py --graph <graph.json> && python3 scripts/seo/enrich-inventory.py (KHÔNG chạy build-leads.py khi chưa có quyết định ISS-17)",
+    "python3 scripts/seo/build-cannibalization-classification.py && python3 scripts/seo/build-seo-master-matrix.py --site <site> && python3 scripts/seo/build-master-xlsx.py --as-of <YYYY-MM-DD>",
+    "kiểm toán: python3 scripts/qa/site_index.py <site> <jsonl> && python3 scripts/qa/seo_audit.py; python3 scripts/seo/check-regressions.py --site <site>",
+    "GSC mới: lưu JSON thô của connector vào một thư mục rồi python3 scripts/seo/import-gsc-snapshot.py --raw-dir <dir> --fetched-on <YYYY-MM-DD>",
+    "production: dispatch factory-liveness.yml với live_audit=true, stub_check=all (chỉ đọc); container agent không gọi thẳng được production"
+  ],
+  "production": {
+    "head_deployed": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
+    "pages_run": "46425234418 success on main; deployment 8166752032 status success",
+    "quality_gate": "46425235233 success (baseline, not PR #233)",
+    "watchdog": "46932052820 success (baseline)",
+    "head_note": "PR #233 is draft; no merge/deployment for this backlog pass."
   },
-  {
-   "id": "TC-LEGAL",
-   "status": "DEPLOYED",
-   "commit": "1c1c0b38",
-   "scope": "8 bài: BLG-00614, 00615, 00621, 01480, 01548, 00870, 00639, 00872",
-   "backup": "reports/qa-audit/revise/revise-20261129-legal-*.json"
+  "status": "PARTIAL_BLOCKED",
+  "approved_exceptions": [
+    "ISS-21: BLG-00485 và BLG-00576 giữ nguyên URL, không di trú đ->d (docs/SLUG-URL-POLICY.md)",
+    "URL cũ là trang HTTP 200 + meta refresh 0s + canonical, không phải HTTP 301 (GitHub Pages không có 301)"
+  ],
+  "latest_pass": {
+    "reviewed_baseline_urls": 8527,
+    "reviewed_baseline_articles": 6320,
+    "new_articles_revised": 9,
+    "new_article_canonical_pass": 9,
+    "duplicate_distinct_intent_keep": 39,
+    "content_fix_historical_flagged_ids_resolved": 78,
+    "content_upgrade_historical_ids_with_evidence": 8,
+    "artifact": "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
+    "quality_gate_pr_233": "Awaiting required checks on exact latest head",
+    "workbook_regeneration": "25 sheets; opens successfully; owner decisions last",
+    "new_legacy_link_articles": 18,
+    "new_internal_links": 18,
+    "local_full_validation": "PASS, 0 errors and 0 warnings, live sitemap compared",
+    "local_soak": "PASS: 20 rounds, 1 hermetic suite",
+    "working_tree_secret_scan": "PASS, 0 findings; latest changes must be rescanned before release",
+    "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
+    "gsc_snapshot_urls": 4665,
+    "release_verified": false,
+    "pr": "https://github.com/thuexemayhanoi/blog/pull/233",
+    "browser_qa": {
+      "chromium": "133/133 PASS",
+      "firefox": "133/133 PASS",
+      "webkit": "133/133 PASS"
+    },
+    "technical_regression": "10/10 built PASS; fixed 1 false positive in UTC lastmod audit",
+    "publish_verify": "Full rerun pending with PYTHONDONTWRITEBYTECODE=1",
+    "latest_evidence": "reports/factory/seo-master/autopilot/qa-2026-12-03.json"
   },
-  {
-   "id": "TC-LINKS",
-   "status": "DEPLOYED",
-   "commit": "487b21f1",
-   "scope": "3 bài: BLG-00518, 00522, 02846",
-   "backup": "reports/qa-audit/links/links-20261129-p48.json"
+  "resumed_p1": {
+    "todo": 204,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 112,
+        "BLOCKED": 1
+      },
+      "P2": {
+        "TODO": 92,
+        "BLOCKED": 13
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P4": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "new_articles_revised": 27,
+    "new_article_QA_scope_pass": 27,
+    "duplicate_dispositions": 80,
+    "latest_evidence": "reports/factory/seo-master/autopilot/qa-p1-resume-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-resume-2026-12-03.md",
+    "queue": "reports/factory/seo-master/autopilot/next-todo-2026-12-03.csv",
+    "new_github_gate": "pending verification",
+    "no_draft_or_PLANNED_writes": true,
+    "matrix_scope": "Chỉ cập nhật trạng thái và bằng chứng biên tập. Các trường đo bản render giữ từ build đã xác minh mốc 499b85e0, chưa nghiệm thu build mới."
   },
-  {
-   "id": "TC-REWRITE",
-   "status": "DEPLOYED",
-   "commit": "18617b10",
-   "scope": "5 bài: BLG-00484, BLG-00485, BLG-00493, BLG-01478, BLG-01479",
-   "backup": "reports/qa-audit/revise/revise-20261129-owner-rewrite.json"
-  },
-  {
-   "id": "REFILL-INFO",
-   "status": "DONE",
-   "commit": "e628bd2b",
-   "scope": "10 chủ đề thông tin -> BLG-06414…BLG-06423 (PLANNED 102)"
-  },
-  {
-   "id": "REATTEST-R18-R19",
-   "status": "DONE",
-   "commit": "487b21f1",
-   "scope": "294 ID evidence",
-   "backup": "reports/qa-audit/reattest/reattest-20261129-R18.json, reattest-20261129-R19.json"
-  },
-  {
-   "id": "B02",
-   "status": "UNVERIFIED_HISTORICAL_MANIFEST",
-   "scope": "History says 30; exact manifest and full review unavailable. Reconcile fresh candidates against evidence; no implied PASS."
-  },
-  {
-   "id": "L2",
-   "status": "PARTIAL",
-   "scope": "L2a–d deployed (251 legacy ID); remaining require contextual review. Old Liquid spacing is not proof of absent links."
-  },
-  {
-   "id": "PR230-O1",
-   "status": "DEPLOYED",
-   "scope": "47 previously verified",
-   "commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451"
-  },
-  {
-   "id": "PR231-O2",
-   "status": "DEPLOYED",
-   "scope": "47 previously verified",
-   "commit": "56e752bbc524fc000cc60e9810cf4f09a5fc8888"
-  },
-  {
-   "id": "PR232",
-   "status": "DEPLOYED",
-   "scope": "104 canonical rescores across 5 editorial batches; L2d 72 IDs/180 links",
-   "commit": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb"
-  },
-  {
-   "id": "SEO-CLOSE-01",
-   "status": "QA_PASS_LOCAL_AWAITING_RELEASE_GATES",
-   "scope": "6 revised, 6 canonical verify PASS. Draft PR #233; approval to change locked meta not inferred.",
-   "backup": "reports/qa-audit/revise/revise-20261203-seo-close-01.json"
-  },
-  {
-   "id": "PR230-O1",
-   "status": "DEPLOYED",
-   "scope": "47 previously verified",
-   "commit": "8039626c7ebe60ea411c8eb8ccb3ad9f197bd451"
-  },
-  {
-   "id": "PR231-O2",
-   "status": "DEPLOYED",
-   "scope": "47 previously verified",
-   "commit": "56e752bbc524fc000cc60e9810cf4f09a5fc8888"
-  },
-  {
-   "id": "PR232",
-   "status": "DEPLOYED",
-   "scope": "104 canonical rescores across 5 editorial batches; L2d 72 IDs/180 links",
-   "commit": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb"
-  },
-  {
-   "id": "SEO-CLOSE-01",
-   "status": "QA_PASS_LOCAL_AWAITING_RELEASE_GATES",
-   "scope": "6 revised, 6 canonical verify PASS. Draft PR #233; approval to change locked meta not inferred.",
-   "backup": "reports/qa-audit/revise/revise-20261203-seo-close-01.json"
-  },
-  {
-   "id": "SEO-L2E",
-   "status": "SOURCE_QA_PASS_AWAITING_RELEASE",
-   "scope": "18 distinct legacy posts, 18 added links; exact canonical targets checked against UTC Jekyll build.",
-   "backup": "reports/factory/seo-master/autopilot/links-20261203-l2e.json"
-  },
-  {
-   "id": "SEO-LEGAL-HIGH",
-   "status": "CLAIM_FIX_QA_PASS_AWAITING_RELEASE",
-   "scope": "BLG-04583 BLG-04610 BLG-05606: 3 claim fixes independently rescored; does not mean all legal claims verified.",
-   "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
+  "resumed_p1_02": {
+    "todo": 194,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 102,
+        "BLOCKED": 1
+      },
+      "P2": {
+        "TODO": 92,
+        "BLOCKED": 13
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "revised": 13,
+    "scoped_qa_pass": 13,
+    "todo_closed": 10,
+    "total_distinct_articles_revised": 67,
+    "owner_review_unchanged": true,
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-resume-02-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-resume-02-2026-12-03.md",
+    "queue": "reports/factory/seo-master/autopilot/next-todo-2026-12-03.csv"
   }
- ],
- "next_batch": "Start with next-todo-2026-12-03.csv and build latest PR #233. Read p1-resume-2026-12-03.md. Preserve already verified changes; verify hard gates prior to merge; audit remaining priorities P1, P2, P3. Do not treat a narrow legal fix or MONITORING duplicate result as comprehensive legal clearance.",
- "owner_gates": [
-  "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
- ],
- "do_not": [
-  "đổi title/meta description/trang chủ (quy tắc chủ)",
-  "đổi URL/permalink/canonical, gộp/xóa/redirect bài",
-  "chạy retire-slug-stubs.py apply: đã khóa bằng data/factory/slug-stub-policy.json (quyết định chủ 21/11/2026); không merge lại nhánh feat/slug-retire-r01..r03",
-  "sửa tay _posts, data/qa, matrix, checkpoint nhà máy — chỉ revise-published.py / reattest-legacy-qa.py",
-  "gọi trang chuyển hướng meta refresh là HTTP 301",
-  "bịa giá, cọc, chính sách, trải nghiệm; số liệu kinh doanh chỉ từ data/business-facts.json",
-  "tự sinh số liệu Search Console; URL không có hàng ghi NO_GSC_DATA"
- ],
- "resume": [
-  "git fetch origin main; đọc SEO_ISSUES.csv và autopilot/batch-log.csv để biết bài đã xử lý",
-  "jekyll build --destination <site> (Jekyll 3.10.0 + minima 2.5.1 + jekyll-sitemap + jekyll-feed + jekyll-include-cache + kramdown-parser-gfm; ~5–7 phút)",
-  "python3 scripts/seo/build-inventory.py --site <site> --graph-out <graph.json> && python3 scripts/seo/build-matrix.py --graph <graph.json> && python3 scripts/seo/enrich-inventory.py (KHÔNG chạy build-leads.py khi chưa có quyết định ISS-17)",
-  "python3 scripts/seo/build-cannibalization-classification.py && python3 scripts/seo/build-seo-master-matrix.py --site <site> && python3 scripts/seo/build-master-xlsx.py --as-of <YYYY-MM-DD>",
-  "kiểm toán: python3 scripts/qa/site_index.py <site> <jsonl> && python3 scripts/qa/seo_audit.py; python3 scripts/seo/check-regressions.py --site <site>",
-  "GSC mới: lưu JSON thô của connector vào một thư mục rồi python3 scripts/seo/import-gsc-snapshot.py --raw-dir <dir> --fetched-on <YYYY-MM-DD>",
-  "production: dispatch factory-liveness.yml với live_audit=true, stub_check=all (chỉ đọc); container agent không gọi thẳng được production"
- ],
- "production": {
-  "head_deployed": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-  "pages_run": "46425234418 success on main; deployment 8166752032 status success",
-  "quality_gate": "46425235233 success (baseline, not PR #233)",
-  "watchdog": "46932052820 success (baseline)",
-  "head_note": "PR #233 is draft; no merge/deployment for this backlog pass."
- },
- "status": "PARTIAL_BLOCKED",
- "approved_exceptions": [
-  "ISS-21: BLG-00485 và BLG-00576 giữ nguyên URL, không di trú đ->d (docs/SLUG-URL-POLICY.md)",
-  "URL cũ là trang HTTP 200 + meta refresh 0s + canonical, không phải HTTP 301 (GitHub Pages không có 301)"
- ],
- "latest_pass": {
-  "reviewed_baseline_urls": 8527,
-  "reviewed_baseline_articles": 6320,
-  "new_articles_revised": 9,
-  "new_article_canonical_pass": 9,
-  "duplicate_distinct_intent_keep": 39,
-  "content_fix_historical_flagged_ids_resolved": 78,
-  "content_upgrade_historical_ids_with_evidence": 8,
-  "artifact": "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
-  "quality_gate_pr_233": "Awaiting required checks on exact latest head",
-  "workbook_regeneration": "25 sheets; opens successfully; owner decisions last",
-  "new_legacy_link_articles": 18,
-  "new_internal_links": 18,
-  "local_full_validation": "PASS, 0 errors and 0 warnings, live sitemap compared",
-  "local_soak": "PASS: 20 rounds, 1 hermetic suite",
-  "working_tree_secret_scan": "PASS, 0 findings; latest changes must be rescanned before release",
-  "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
-  "gsc_snapshot_urls": 4665,
-  "release_verified": false,
-  "pr": "https://github.com/thuexemayhanoi/blog/pull/233",
-  "browser_qa": {
-   "chromium": "133/133 PASS",
-   "firefox": "133/133 PASS",
-   "webkit": "133/133 PASS"
-  },
-  "technical_regression": "10/10 built PASS; fixed 1 false positive in UTC lastmod audit",
-  "publish_verify": "Full rerun pending with PYTHONDONTWRITEBYTECODE=1",
-  "latest_evidence": "reports/factory/seo-master/autopilot/qa-2026-12-03.json"
- },
- "resumed_p1": {
-  "todo": 204,
-  "by_priority": {
-   "P0": {
-    "TODO": 0,
-    "BLOCKED": 0
-   },
-   "P1": {
-    "TODO": 112,
-    "BLOCKED": 1
-   },
-   "P2": {
-    "TODO": 92,
-    "BLOCKED": 13
-   },
-   "P3": {
-    "TODO": 0,
-    "BLOCKED": 0
-   },
-   "P4": {
-    "TODO": 0,
-    "BLOCKED": 0
-   }
-  },
-  "new_articles_revised": 27,
-  "new_article_QA_scope_pass": 27,
-  "duplicate_dispositions": 80,
-  "latest_evidence": "reports/factory/seo-master/autopilot/qa-p1-resume-2026-12-03.json",
-  "report": "reports/factory/seo-master/autopilot/p1-resume-2026-12-03.md",
-  "queue": "reports/factory/seo-master/autopilot/next-todo-2026-12-03.csv",
-  "new_github_gate": "pending verification",
-  "no_draft_or_PLANNED_writes": true,
-  "matrix_scope": "Chỉ cập nhật trạng thái và bằng chứng biên tập. Các trường đo bản render giữ từ build đã xác minh mốc 499b85e0, chưa nghiệm thu build mới."
- }
 }

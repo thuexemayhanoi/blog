@@ -1,0 +1,57 @@
+{
+  "canonical_verify": {
+    "ok": true,
+    "checked": 13,
+    "problems": []
+  },
+  "validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "secret_findings": 0,
+  "protected_fields": "13/13 exact",
+  "article_overlap_with_prior_batches": 0,
+  "added_internal_links": 0,
+  "previous_sha": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455",
+  "previous_github_content_job": "PASS at 49c4b45f, run 47073732331, job 144146453405; recorded separately from new SHA",
+  "new_sha_quality_gate": "Pending, not same as prior CI",
+  "remaining": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 102,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 92,
+      "BLOCKED": 13
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "publish_and_deploy": "Not verified for this change; keep draft PR",
+  "link_regression": "PASS 21/21, scripts/factory/tests/test_link_integrity.py"
+}

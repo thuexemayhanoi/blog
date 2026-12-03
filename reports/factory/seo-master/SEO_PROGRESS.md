@@ -107,3 +107,7 @@ Việc mở, theo thứ tự (chi tiết và cổng chủ ở `SEO_ISSUES.csv`):
 2. ISS-02 — duyệt reattest 28 bài ELIGIBLE (có BLG-00614, BLG-00870 — hai bài nhiều lượt hiển thị nhất, vị trí 16,7 và 21,9).
 3. Đưa nhánh vào `main` để deploy (PR + Quality gate).
 4. ISS-07 seo_title ngắn (quy tắc cấm đổi title), ISS-08 công cụ thêm liên kết cho bài có evidence, ISS-11 ảnh thật.
+
+## P1 tiếp nối 02 (03/12/2026)
+
+13 bài sửa và QA canonical; 10 mục đóng, còn 194 TODO và 14 BLOCKED. Xem [lô P1 tiếp nối 02](autopilot/p1-resume-02-2026-12-03.md). Chưa merge hoặc deploy.

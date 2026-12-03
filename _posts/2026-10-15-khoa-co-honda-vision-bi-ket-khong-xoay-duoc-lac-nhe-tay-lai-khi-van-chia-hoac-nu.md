@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Khóa cổ Honda Vision bị kẹt thường lộ ra lúc bạn đã đứng cạnh xe ngoài phố: chìa hoặc núm không chịu xoay, tay lái cứng về một bên. Với xe thuê, phản xạ đầu tiên là vặn mạnh hơn, và đó là việc nên tránh nhất vì ổ khóa là của tiệm. Bài này chỉ nói những việc nhẹ tay, chỗ phải dừng lại và lúc gọi 0942467674.
+Nếu khóa cổ Honda Vision bị kẹt, đừng bẻ chìa hay vặn mạnh núm. Đặt xe đứng vững, thử giảm lực tì lên tay lái bằng một chuyển động nhẹ, rồi nhờ cửa hàng hướng dẫn nếu khóa không nhả. Với Smart Key, lỗi nhận thiết bị điều khiển và chốt khóa kẹt cơ là hai việc khác nhau.
 
 ## Khóa cổ Honda Vision bị kẹt: thường do lực ép lên chốt, bụi hoặc ẩm
 
@@ -27,7 +27,7 @@ Xe tiệm đưa là chìa cơ hay núm khóa thông minh thì tùy xe, hãy hỏ
 
 ## Việc nhẹ tay duy nhất được thử: lắc nhẹ tay lái khi vặn
 
-Nhiều hướng dẫn cho xe máy nói chung, từ xe số đến mô tô lớn, gặp nhau ở một mẹo: giữ lực xoay thật nhẹ trên chìa hoặc núm, tay kia lắc tay lái một khoảng nhỏ để chốt bớt bị ép. Đây là mô tả chung, chưa có tài liệu riêng cho Vision. Nếu thử, hãy làm đúng thứ tự:
+Sổ Honda Vision mã 4FK44A20 có hướng dẫn lắc nhẹ tay lái khi chốt không vào hết lúc khóa. Đó là hướng dẫn lúc khóa, không phải quy trình xử lý ổ bị hỏng khi mở. Khi mở khóa bị nặng, chỉ thử bỏ lực ép trên tay lái một cách nhẹ nhàng; không cố vặn khi cơ cấu vẫn cứng.
 
 1. Dừng xe ở chỗ phẳng, vững, không chắn lối đi.
 2. Nhìn chìa: cong, nứt hay dính bẩn thì dừng, đừng thử.

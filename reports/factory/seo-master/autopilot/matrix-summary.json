@@ -1,66 +1,66 @@
 {
- "counts": {
-  "classification": {
-   "BLOCKED": 14,
-   "CONTENT_UPGRADE": 1,
-   "DUPLICATE_REVIEW": 67,
-   "KEEP": 7705,
-   "LEGAL_REVIEW": 106,
-   "OPTIMIZE": 92,
-   "QA_PASS": 542
+  "counts": {
+    "classification": {
+      "BLOCKED": 14,
+      "CONTENT_UPGRADE": 1,
+      "DUPLICATE_REVIEW": 67,
+      "KEEP": 7705,
+      "LEGAL_REVIEW": 103,
+      "OPTIMIZE": 85,
+      "QA_PASS": 552
+    },
+    "execution_status": {
+      "BLOCKED": 14,
+      "DEPLOYED": 166,
+      "MONITORING": 7767,
+      "QA_PASS": 386,
+      "TODO": 194
+    },
+    "findings": {
+      "CANNIBALIZATION_LEAD": 50,
+      "CANNIBALIZATION_NEAR_TITLE": 64,
+      "CANNIBALIZATION_SUPPORT": 59,
+      "FRESHNESS_REVIEW_HIGH": 472,
+      "FROZEN_HOMEPAGE": 1,
+      "HAS_PRICE_NOTICE_LAYER": 9,
+      "META_GT_170_CHARS": 132,
+      "NO_BODY_INTERNAL_LINK": 194,
+      "NO_CONTENT_IMAGE": 5034,
+      "THIN_LT_800_WORDS": 1,
+      "TITLE_GT_70_CHARS": 3843
+    },
+    "issues": {
+      "CANNIBALIZATION_NEAR_TITLE": 60,
+      "CANNIBALIZATION_SUPPORT": 54,
+      "CONTENT_FIX_BLOCKED": 14,
+      "GSC_IMPRESSIONS_POS_GT_20": 11,
+      "GSC_QUERY_OVERLAP": 53,
+      "GSC_STRIKING_DISTANCE_5_20": 296,
+      "LEGAL_CLAIMS_UNVERIFIED": 115,
+      "OLD_URL_STUB_STILL_IN_GOOGLE": 766,
+      "THIN_CONTENT": 1
+    },
+    "page_type": {
+      "Home": 1,
+      "Hub": 56,
+      "Listing": 721,
+      "Page": 14,
+      "Pillar": 7,
+      "Post": 6320,
+      "RedirectStub": 1408
+    },
+    "priority": {
+      "P1": 382,
+      "P2": 1077,
+      "P3": 874,
+      "P4": 6194
+    }
   },
-  "execution_status": {
-   "BLOCKED": 14,
-   "DEPLOYED": 166,
-   "MONITORING": 7767,
-   "QA_PASS": 376,
-   "TODO": 204
-  },
-  "findings": {
-   "CANNIBALIZATION_LEAD": 50,
-   "CANNIBALIZATION_NEAR_TITLE": 64,
-   "CANNIBALIZATION_SUPPORT": 59,
-   "FRESHNESS_REVIEW_HIGH": 472,
-   "FROZEN_HOMEPAGE": 1,
-   "HAS_PRICE_NOTICE_LAYER": 9,
-   "META_GT_170_CHARS": 132,
-   "NO_BODY_INTERNAL_LINK": 194,
-   "NO_CONTENT_IMAGE": 5034,
-   "THIN_LT_800_WORDS": 1,
-   "TITLE_GT_70_CHARS": 3843
-  },
-  "issues": {
-   "CANNIBALIZATION_NEAR_TITLE": 60,
-   "CANNIBALIZATION_SUPPORT": 54,
-   "CONTENT_FIX_BLOCKED": 14,
-   "GSC_IMPRESSIONS_POS_GT_20": 11,
-   "GSC_QUERY_OVERLAP": 53,
-   "GSC_STRIKING_DISTANCE_5_20": 296,
-   "LEGAL_CLAIMS_UNVERIFIED": 115,
-   "OLD_URL_STUB_STILL_IN_GOOGLE": 766,
-   "THIN_CONTENT": 1
-  },
-  "page_type": {
-   "Home": 1,
-   "Hub": 56,
-   "Listing": 721,
-   "Page": 14,
-   "Pillar": 7,
-   "Post": 6320,
-   "RedirectStub": 1408
-  },
-  "priority": {
-   "P1": 382,
-   "P2": 1077,
-   "P3": 874,
-   "P4": 6194
-  }
- },
- "gsc_window": "GSC 2026-10-08..2026-11-30 (lấy 2026-12-03)",
- "posts": 6320,
- "schema": "seo-master-matrix-summary/1",
- "urls": 8527,
- "urls_no_gsc_data": 3862,
- "urls_with_gsc_rows": 4665,
- "refresh_scope": "Editorial status/provenance from P1/duplicate batch evidence; technical, rendered and GSC fields remain last verified full build 499b85e0 until rerun"
+  "gsc_window": "GSC 2026-10-08..2026-11-30 (lấy 2026-12-03)",
+  "posts": 6320,
+  "schema": "seo-master-matrix-summary/1",
+  "urls": 8527,
+  "urls_no_gsc_data": 3862,
+  "urls_with_gsc_rows": 4665,
+  "refresh_scope": "Cập nhật 13 bản ghi P1 theo nội dung và đối soát; không cập nhật phép đo HTML/GSC bằng dữ liệu chưa xác minh."
 }

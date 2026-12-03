@@ -37,7 +37,7 @@ Khi đèn đổi màu, xe máy của bạn chỉ có thể ở một trong ba v�
 
 1. **Còn ở trước vạch dừng.** Đèn vàng hay đỏ đều phải dừng trước vạch. Đèn đã đỏ mà vẫn đi qua vạch là không chấp hành tín hiệu đèn, tức vượt đèn đỏ.
 2. **Đang ở trên vạch hoặc đã qua vạch khi đèn chuyển vàng.** Luật cho đi tiếp, vì dừng giữa lòng nút giao mới nguy hiểm.
-3. **Qua vạch lúc đèn còn xanh hoặc vàng, đèn chuyển đỏ khi đang giữa nút.** Đây không phải vượt đèn đỏ; việc cần làm là thoát khỏi nút gọn gàng.
+3. **Đã qua vạch đúng hiệu lệnh khi đèn xanh, hoặc được đi tiếp khi đèn vàng vì đang trên hay đã qua vạch; sau đó đèn chuyển đỏ khi xe ở giữa nút.** Đây không phải vượt đèn đỏ; việc cần làm là thoát khỏi nút gọn gàng.
 
 Nói ngắn gọn, vượt đèn đỏ là đi qua vạch dừng khi đèn đã đỏ, không phải chuyện có mặt trong nút giao lúc đèn đỏ.
 
@@ -45,7 +45,7 @@ Nói ngắn gọn, vượt đèn đỏ là đi qua vạch dừng khi đèn đã 
 
 Đây là vùng xám. Chúng tôi không có tài liệu chính thức nào cho biết lực lượng chức năng hay camera xét theo bánh trước hay cả thân xe; hình ảnh cụ thể bị xác định là lỗi gì do cơ quan có thẩm quyền quyết định.
 
-Điều chắc chắn hơn: trước pha đỏ luôn có pha vàng. Đèn chuyển đỏ đúng lúc bánh mới chạm vạch nghĩa là suốt pha vàng xe bạn vẫn ở trước vạch, và theo điểm b, lúc đó luật đã yêu cầu dừng. Vì vậy đừng coi khoảnh khắc chạm vạch là chỗ dựa để đi tiếp; muốn chắc không bị ghi lỗi, hãy để cả xe dừng trước vạch.
+Nếu đèn chuyển vàng khi xe còn trước vạch, điểm b yêu cầu dừng trước vạch. Khi đèn đã đỏ, không lấy việc bánh xe vừa chạm vạch làm căn cứ để đi tiếp. Luật không đặt chuẩn riêng cho bánh trước; nếu có thông báo vi phạm, hãy đối chiếu chuỗi hình ảnh và hiệu lệnh tại nút giao.
 
 ## Đèn vàng được đi tiếp khác đèn đỏ ở chỗ nào
 
@@ -59,7 +59,7 @@ Riêng đèn vàng nhấp nháy, điểm b cho đi nhưng phải quan sát, gi�
 
 ## Căn khoảng cách khi tới gần ngã tư để dừng kịp
 
-Phần lớn tình huống đèn chuyển đỏ khi qua vạch sinh ra từ việc vào nút quá nhanh. Ở 40 km/h, xe đi khoảng 11 m mỗi giây; riêng lúc mắt thấy đèn đổi màu tới khi tay bóp phanh, xe đã trôi chừng ấy, chưa kể quãng phanh.
+Phần lớn tình huống đèn chuyển đỏ khi qua vạch sinh ra từ việc vào nút quá nhanh. Ở 40 km/h, xe đi khoảng 11 m mỗi giây; đó là quãng đường trong một giây, không phải thời gian phản ứng cố định. Còn phải tính thêm quãng phanh.
 
 Cách tôi dặn khách mới nhận xe:
 

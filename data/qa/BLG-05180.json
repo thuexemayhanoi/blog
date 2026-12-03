@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1305,
+  "word_count": 1325,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-17-kiem-tra-xe-may-cu-co-dang-the-chap-ngan-hang-khong-truoc-khi-mua-tra-cuu-theo-s.md",
-  "content_sha256": "5706d899d04066767a150cb219eb1c903b0c6457238e1666c93038145914a7a7",
+  "content_sha256": "a81d1931010d5e73b09c1cd54ca600631d8161395adaa1559a30b00890bcaae9",
   "matrix_row_sha256": "1c8acf6eccddba93286b7632500721afbb3b55e072e5b4fb36031e94fd6815f1",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T12:37:24+00:00"
+  "published_at": "2026-10-17T12:37:24+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "P1 follow-on, official sourced",
+    "reason": "Tiếp nối TODO P1; không đổi nội dung bị khóa; chờ lô độc lập",
+    "approval_ref": "Tuấn Tú Nguyễn, 03/12/2026 15:45 ICT: DUYỆT — TIẾP TỤC AUTOPILOT ULTRA; tiếp tục toàn bộ TODO P0–P3 trong phạm vi",
+    "batch_id": "revise-20261203-p1-resume-02",
+    "revised_at": "2026-12-03T09:40:03+00:00",
+    "previous_evidence_sha256": "57a9800ae835203b0262e75d04e4865eafb408388b1022affd4f4df7399c2e77",
+    "previous_content_sha256": "5706d899d04066767a150cb219eb1c903b0c6457238e1666c93038145914a7a7",
+    "previous_matrix_row_sha256": "1c8acf6eccddba93286b7632500721afbb3b55e072e5b4fb36031e94fd6815f1",
+    "new_content_sha256": "a81d1931010d5e73b09c1cd54ca600631d8161395adaa1559a30b00890bcaae9",
+    "edit_count": 4,
+    "edits_sha256": "223c0f65cb522ec45c838eb131de6f81a36d75180aa4c6a69b70fe2ba527bd4f",
+    "chars_changed": 818,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }
