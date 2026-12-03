@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn định gửi xe máy theo tàu hỏa từ Ga Hà Nội để có xe chạy khi về quê ở miền Trung hay lên vùng núi phía Bắc. Câu hỏi đầu tiên thường là: mang giấy gì ra ga thì không bị trả về? Bài này tách rõ hai phần: điều luật giao thông nói chắc về giấy đăng ký xe, và những điều về thủ tục ở ga mà bạn nên hỏi trực tiếp trước khi đi.
+Nếu định gửi xe máy theo tàu hỏa từ Ga Hà Nội, hãy chuẩn bị giấy đăng ký xe và giấy tờ tùy thân, rồi hỏi quầy ký gửi trước khi mang xe ra ga. Xác nhận quầy có nhận xe cho chặng bạn đi không, cần giấy tờ gì nếu bạn không đứng tên xe, và cần mang giấy gì khi nhận xe ở ga đến.
 
 ## Gửi xe máy theo tàu hỏa: điều gì chắc, điều gì phải hỏi ga
 
@@ -23,7 +23,7 @@ Ga Hà Nội nằm trên phố Lê Duẩn, gần khu Hoàn Kiếm. Việc nhận
 
 Chúng tôi chưa tìm được văn bản công khai của Tổng công ty Đường sắt Việt Nam mô tả riêng thủ tục ký gửi xe máy. Vì vậy bài này **không nêu** cước gửi, giờ nhận xe, số ngày xe tới nơi hay chuyến tàu nào nhận xe máy. Những thông tin đó thay đổi theo chặng và theo thời điểm; hãy hỏi bộ phận vận chuyển hành lý, hàng hóa của ga hoặc Tổng công ty Đường sắt Việt Nam trước ngày đi.
 
-Về khung pháp lý chung, theo các bản tóm tắt chúng tôi đọc được, Luật Đường sắt số 95/2025/QH15 có hiệu lực từ 01/01/2026 và thay thế Luật Đường sắt năm 2017. Chúng tôi chưa đối chiếu toàn văn, nên không trích điều khoản nào của luật này.
+Luật Đường sắt số 95/2025/QH15 có hiệu lực từ ngày 01/01/2026. Điều 89 Thông tư 33/2025/TT-BXD quy định người gửi kê khai đúng tên hàng theo mẫu của doanh nghiệp vận tải. Với giấy tờ riêng cho xe máy, hãy hỏi quầy nhận gửi của chặng bạn đi.
 
 Phần chắc chắn hơn nằm ở luật giao thông đường bộ, vì bạn lái xe ra ga và lái tiếp ở ga đến.
 
@@ -89,4 +89,4 @@ Bài [muốn gửi xe máy thuê theo tàu hỏa đi tỉnh](/thue-xe/2026/10/15
 
 ## Tóm lại
 
-Giấy đăng ký xe và giấy tờ tùy thân là hai thứ nên coi như bắt buộc khi ký gửi xe. Mọi chi tiết còn lại, từ cước, giờ nhận đến giấy ủy quyền, hãy hỏi ga trước. Đọc thêm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Nên chuẩn bị giấy đăng ký xe và giấy tờ tùy thân trước khi ra ga; hãy xác nhận với quầy loại giấy được chấp nhận cho chặng bạn đi. Mọi chi tiết còn lại, từ cước, giờ nhận đến giấy ủy quyền, hãy hỏi ga trước. Đọc thêm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

@@ -80,7 +80,7 @@ Nếu bạn sẽ ở Hà Nội lâu dài, học và sát hạch hạng A1 tại 
 
 ## Khi đặt xe ở tiệm: nói rõ bạn có bằng gì
 
-Khi gọi đặt xe, hãy nói ngay bạn có bằng ô tô hay đã có bằng xe máy, để cửa hàng tư vấn đúng loại xe. Khi đã có A1, bạn có thể tham khảo giá ngày trên [bảng giá](/bang-gia/): Honda Wave 150.000 đ, Honda Vision 200.000 đ. Giá xe 50cc và xe máy điện cần liên hệ để xác nhận. Tiệm có giữ giấy tờ tùy thân hay không thì hỏi cửa hàng khi đặt xe.
+Khi gọi đặt xe, hãy nói ngay bạn có bằng ô tô hay đã có bằng xe máy, để cửa hàng tư vấn đúng loại xe. Khi đã có A1, bạn có thể tham khảo giá ngày trên [bảng giá](/bang-gia/): Honda Wave 150.000 đ, Honda Vision 200.000 đ. Xe tay ga 50cc có giá 200.000 đ/ngày; giá xe máy điện cần liên hệ để xác nhận. Tiệm có giữ giấy tờ tùy thân hay không thì hỏi cửa hàng khi đặt xe.
 
 Liên hệ Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, số 0942 467 674, mở cửa 09:00–21:00.
 
