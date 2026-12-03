@@ -131,3 +131,7 @@ Việc mở, theo thứ tự (chi tiết và cổng chủ ở `SEO_ISSUES.csv`):
 ## Lô P1 pháp lý, điểm đến và thao tác xe (03/12/2026)
 
 7 bài qua đối soát; còn 167 TODO và 12 BLOCKED. Xem [báo cáo](autopilot/p1-legal-travel-07-2026-12-03.md). Chưa deploy.
+
+## Lô P1 đăng ký và bảo hiểm (03/12/2026)
+
+Hai bài qua canonical QA. Còn 165 TODO (78 P1, 87 P2) và 12 BLOCKED. Xem [báo cáo lô](autopilot/p1-registration-insurance-08-2026-12-03.md). Chưa phát hành.

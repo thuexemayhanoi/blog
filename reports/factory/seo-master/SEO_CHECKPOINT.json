@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-03T20:16:59+07:00",
+  "updated_at": "2026-12-03T20:42:44+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-  "last_commit_sha": "3ef2f9fb3c34a032439634aca4269ae2ea6e36bf (cha của lô an toàn; xem HEAD PR #233 để tiếp tục)",
+  "last_commit_sha": "f5e73c2debe8bbf71ab869e04a2301561dd42344 (sha cha; lấy HEAD thật của PR #233 để nối)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -73,9 +73,9 @@
     "CONTENT_UPGRADE": 1,
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
-    "LEGAL_REVIEW": 102,
-    "OPTIMIZE": 64,
-    "QA_PASS": 576
+    "LEGAL_REVIEW": 101,
+    "OPTIMIZE": 63,
+    "QA_PASS": 578
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "Use exact PR #233 HEAD and next-todo-2026-12-03.csv. 167 TODO, prioritize P1. Verify the scope locally and all PR-wide backups before push; preserve protected metadata and wait for exact SHA acceptance before a release.",
+  "next_batch": "165 TODO theo BLG-ID; ưu tiên BLG-01888 đang sai mã biển và rà nhóm pháp lý. Chưa phát hành.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
   ],
@@ -485,5 +485,30 @@
       "no_double_count": true
     }
   },
-  "release_preflight": "Verify exact draft-PR HEAD Quality Gate and Factory publish verify; check merge will not auto-delete the branch. After merge, verify successful GitHub Pages deployment SHA equals main, production checks pass, and watchdog reports real sync (not grace/skipped). Do not mark COMPLETE until evidence is attached."
+  "release_preflight": "Verify exact draft-PR HEAD Quality Gate and Factory publish verify; check merge will not auto-delete the branch. After merge, verify successful GitHub Pages deployment SHA equals main, production checks pass, and watchdog reports real sync (not grace/skipped). Do not mark COMPLETE until evidence is attached.",
+  "p1_registration_insurance_08": {
+    "todo": 165,
+    "blocked": 12,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 78,
+        "BLOCKED": 1
+      },
+      "P2": {
+        "TODO": 87,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 94,
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-registration-insurance-08-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-registration-insurance-08-2026-12-03.md"
+  }
 }

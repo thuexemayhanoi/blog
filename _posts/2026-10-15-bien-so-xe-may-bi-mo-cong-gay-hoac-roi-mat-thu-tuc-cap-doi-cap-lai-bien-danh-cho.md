@@ -15,9 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Sau nhiều mùa mưa nắng ở Hà Nội, tấm biển sau xe máy có thể mờ chữ, bong sơn, cong mép, thậm chí rơi mất giữa đường. Chủ xe lúc đó hỏi hai câu: đổi biển ra sao, và cấp lại biển số xe máy cần giấy tờ gì, nộp ở đâu. Bài này đọc điều luật liên quan, nêu hồ sơ theo tóm tắt rồi chỉ ra những việc không nên tự làm.
+Sau nhiều mùa mưa nắng ở Hà Nội, tấm biển sau xe máy có thể mờ chữ, bong sơn, cong mép, thậm chí rơi mất giữa đường. Chủ xe lúc đó hỏi hai câu: đổi biển ra sao, và cấp lại biển số xe máy cần giấy tờ gì, nộp ở đâu. Bài này đọc điều luật liên quan, đối chiếu hồ sơ và chỉ ra những việc không nên tự làm.
 
-Điều luật dưới đây trích nguyên văn Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15; văn bản khác chỉ nêu theo tóm tắt, chưa đối chiếu Công báo.
+Điều luật dưới đây trích nguyên văn Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15; thủ tục đối chiếu Điều 18 đến Điều 21 của Thông tư 79/2024/TT-BCA và các sửa đổi.
 
 ## Biển mờ hoặc hỏng thì đổi, biển mất thì cấp lại
 
@@ -43,7 +43,7 @@ Biển có thể rơi khi xe qua đoạn đường xóc, và người lái có t
 
 > "Được cấp chứng nhận đăng ký xe và gắn biển số xe theo quy định của pháp luật"
 
-Bài không nêu hậu quả khi xe thiếu biển; mức xử lý nằm ở Nghị định 168/2024/NĐ-CP. Từ điều kiện trên, lời khuyên chung là không chạy tiếp quãng dài khi xe không còn biển. Cần đưa xe về thì nhờ xe chở hoặc hỏi cơ quan đăng ký xe.
+Bài không nêu hậu quả khi xe thiếu biển; mức xử lý nằm ở Nghị định 168/2024/NĐ-CP. Từ điều kiện trên, lời khuyên chung là không tiếp tục lưu thông khi xe không còn biển. Cần đưa xe về thì nhờ xe chở hoặc hỏi cơ quan đăng ký xe.
 
 ## Biển mờ, cong gãy: đổi biển, không tự sửa
 
@@ -60,21 +60,21 @@ Bài không kết luận biển cong sau va chạm hay mờ theo năm tháng có
 
 Biển bị túi đồ hay áo mưa che thì xếp lại, xem bài [biển số xe máy thuê bị bẩn, cong hoặc bị đồ treo che khuất](/an-toan-phap-ly/2026/10/15/bien-so-xe-may-thue-bi-ban-cong-hoac-bi-do-treo-che-khuat-kiem-tra-truoc-khi-cha/).
 
-## Hồ sơ và nơi nộp theo tóm tắt các nguồn
+## Hồ sơ và nơi nộp theo quy định
 
-Khoản 7 Điều 39 giao Bộ trưởng Bộ Công an quy định trình tự, thủ tục; văn bản hướng dẫn là Thông tư 79/2024/TT-BCA. Một số trang tra cứu nhắc đến các thông tư sửa đổi, nhưng số hiệu và ngày hiệu lực ghi không thống nhất, nên bài không nêu số điều và không kết luận điểm nào đã đổi.
+Khoản 7 Điều 39 giao Bộ trưởng Bộ Công an quy định trình tự, thủ tục; văn bản hướng dẫn là Thông tư 79/2024/TT-BCA.
 
-Theo tóm tắt từ nhiều nguồn, chưa đối chiếu Công báo:
+Hồ sơ và cách nộp khác nhau giữa hai trường hợp:
 
 - **Đổi biển mờ, hỏng:** hồ sơ gồm giấy khai đăng ký xe, giấy tờ của chủ xe và chính tấm biển cần đổi.
 
-- **Cấp lại biển mất:** hồ sơ gồm giấy khai đăng ký xe và giấy tờ của chủ xe. Cần thêm giấy nào khác hay không, hãy hỏi cơ quan đăng ký xe.
+- **Cấp lại biển mất:** hồ sơ gồm giấy khai đăng ký xe và giấy tờ của chủ xe.
 
-- **Cách nộp:** kê khai qua cổng dịch vụ công trực tuyến rồi đến cơ quan đăng ký xe, hoặc làm trực tiếp tại đó. Cách nhận kết quả được các nguồn mô tả khác nhau.
+- **Cách nộp:** Đổi biển: trực tuyến một phần hoặc trực tiếp. Cấp lại biển mất: trực tuyến toàn trình, trừ biển 3 hoặc 4 số.
 
 Thời hạn và lệ phí được các nguồn nêu không giống nhau, nhiều nguồn còn lẫn số liệu của thông tư cũ, nên bài không nêu con số nào. Hà Nội đã bỏ cấp huyện từ ngày 01/7/2025, nơi tiếp nhận hồ sơ có thể thay đổi theo thông báo, nên hãy tra cổng dịch vụ công hoặc hỏi cơ quan công an nơi cư trú trước khi đi.
 
-Dù ở Gia Lâm, Đông Anh hay nội thành, chủ xe nên mang sẵn giấy tờ tùy thân, ảnh chụp giấy đăng ký, số khung số máy đối chiếu với xe thật. Giấy đăng ký cũng mờ cùng lúc thì hỏi luôn một lần; bài [giấy đăng ký xe máy bị rách, mờ chữ hoặc bong lớp ép](/an-toan-phap-ly/2026/10/15/giay-dang-ky-xe-may-bi-rach-mo-chu-hoac-bong-lop-ep-con-dung-di-duong-duoc-khong/) nói rõ hơn. Hãy giữ giấy hẹn và hỏi trong thời gian chờ nhận biển thì xe được lưu thông thế nào.
+Dù ở Gia Lâm, Đông Anh hay nội thành, chủ xe nên mang sẵn giấy tờ tùy thân, ảnh chụp giấy đăng ký, số khung số máy đối chiếu với xe thật. Giấy đăng ký cũng mờ cùng lúc thì hỏi luôn một lần; bài [giấy đăng ký xe máy bị rách, mờ chữ hoặc bong lớp ép](/an-toan-phap-ly/2026/10/15/giay-dang-ky-xe-may-bi-rach-mo-chu-hoac-bong-lop-ep-con-dung-di-duong-duoc-khong/) nói rõ hơn. Giữ giấy hẹn, nhưng đừng dùng giấy đó thay biển số.
 
 ## Xe đang thuê: biển mờ, cong hoặc rơi mất thì ai làm
 
@@ -90,7 +90,7 @@ Bài không có thông tin về chính sách của tiệm ở các mục này: c
 
 - [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 9 khoản 17, Điều 35 khoản 1, Điều 36 khoản 1, Điều 39 khoản 3, 4, 7; đã đọc nguyên văn.
 
-- Thông tư 79/2024/TT-BCA: theo tóm tắt, chưa đối chiếu Công báo; văn bản sửa đổi chưa xác minh. Nghị định 168/2024/NĐ-CP: chỉ nêu tên.
+- Thông tư 79/2024/TT-BCA: Điều 18–21, đọc cùng văn bản hợp nhất 41/VBHN-BCA và Thông tư 37/2026/TT-BCA.
 
 Tóm lại, biển mờ, hỏng thì đổi, biển mất thì cấp lại, còn hồ sơ và nơi nộp cần xác nhận với cơ quan đăng ký xe trước khi đi. Các bài khác nằm trong mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
 

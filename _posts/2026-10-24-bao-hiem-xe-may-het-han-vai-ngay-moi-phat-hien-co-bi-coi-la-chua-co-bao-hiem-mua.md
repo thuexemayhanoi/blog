@@ -21,7 +21,7 @@ Bài là thông tin chung, không phải tư vấn pháp lý, và quy định c�
 
 ## Bảo hiểm xe máy hết hạn bị phạt hay không: hiệu lực tính theo thời hạn trên giấy
 
-Nghị định 67/2023 yêu cầu giấy chứng nhận bảo hiểm ghi thời hạn bảo hiểm, phí bảo hiểm và ngày, tháng, năm cấp. Luật Kinh doanh bảo hiểm cũng yêu cầu hợp đồng bảo hiểm ghi thời hạn bảo hiểm và thời điểm có hiệu lực của hợp đồng. Nghĩa là câu hỏi "còn hiệu lực hay không" được trả lời bằng thời hạn in trên giấy của bạn, không phải bằng ước chừng.
+Điều 10 Văn bản hợp nhất 64/VBHN-BTC yêu cầu giấy chứng nhận ghi thời hạn bảo hiểm, phí, thời hạn thanh toán phí và ngày cấp. Luật Kinh doanh bảo hiểm cũng yêu cầu hợp đồng bảo hiểm ghi thời hạn bảo hiểm và thời điểm có hiệu lực của hợp đồng. Nghĩa là câu hỏi "còn hiệu lực hay không" được trả lời bằng thời hạn in trên giấy của bạn, không phải bằng ước chừng.
 
 Thời hạn bảo hiểm bắt buộc của xe máy theo nghị định tối thiểu là 1 năm và tối đa là 3 năm, trừ một số trường hợp thời hạn dưới 1 năm như xe nước ngoài tạm nhập hoặc xe đăng ký tạm thời. Vì vậy đừng mặc định mọi giấy đều là một năm. Bài [mua bảo hiểm TNDS xe máy theo từng năm hay nhiều năm một lần](/an-toan-phap-ly/2026/10/15/mua-bao-hiem-tnds-xe-may-theo-tung-nam-hay-nhieu-nam-mot-lan-chon-thoi-han-va-th/) nói về cách chọn thời hạn.
 
@@ -33,15 +33,15 @@ Vì vậy bài không viết có thời gian ân hạn sau khi hết hạn, cũn
 
 ## Nếu gặp tai nạn trong những ngày hết hạn
 
-Theo Luật Kinh doanh bảo hiểm, trách nhiệm của doanh nghiệp bảo hiểm đối với bảo hiểm trách nhiệm chỉ phát sinh nếu người thứ ba yêu cầu người được bảo hiểm bồi thường do hành vi gây thiệt hại trong thời hạn bảo hiểm. Nghị định 67/2023 nêu trách nhiệm bồi thường bắt buộc chỉ phát sinh theo một hợp đồng bảo hiểm duy nhất. Hiểu đơn giản: nếu sự việc xảy ra ngoài thời hạn bảo hiểm thì không có hợp đồng nào để doanh nghiệp bảo hiểm bồi thường.
+Theo Luật Kinh doanh bảo hiểm, trách nhiệm của doanh nghiệp bảo hiểm đối với bảo hiểm trách nhiệm chỉ phát sinh nếu người thứ ba yêu cầu người được bảo hiểm bồi thường do hành vi gây thiệt hại trong thời hạn bảo hiểm. Nghị định 67/2023 nêu trách nhiệm bồi thường bắt buộc chỉ phát sinh theo một hợp đồng bảo hiểm duy nhất. Hợp đồng mua lại không mặc nhiên bồi thường cho tai nạn đã xảy ra trong khoảng trống bảo hiểm.
 
-Bài không khẳng định ai sẽ bồi thường khi tai nạn xảy ra lúc giấy đã hết hạn, vì phần trách nhiệm dân sự của người gây tai nạn bài chưa đối chiếu đầy đủ. Nghị định có quy định Quỹ bảo hiểm xe cơ giới hỗ trợ nhân đạo trong một số trường hợp, trong đó có xe không tham gia bảo hiểm, nhưng mức hỗ trợ bị giới hạn theo quy định và điều kiện cụ thể bài không đọc hết. Nếu xảy ra tình huống thật, hãy hỏi người có chuyên môn và doanh nghiệp bảo hiểm.
+Bài không khẳng định ai sẽ bồi thường khi tai nạn xảy ra lúc giấy đã hết hạn, vì phần trách nhiệm dân sự của người gây tai nạn bài chưa đối chiếu đầy đủ. Nghị định có quy định Quỹ bảo hiểm xe cơ giới hỗ trợ nhân đạo trong một số trường hợp, trong đó có xe không tham gia bảo hiểm, nhưng mức hỗ trợ bị giới hạn theo quy định và điều kiện ở Điều 17 Văn bản hợp nhất 64/VBHN-BTC. Nếu xảy ra tình huống thật, hãy hỏi người có chuyên môn và doanh nghiệp bảo hiểm.
 
 ## Mua lại bảo hiểm: hiệu lực từ lúc nào
 
 Khi mua bảo hiểm, chủ xe được cấp một giấy chứng nhận cho mỗi xe. Luật quy định doanh nghiệp bảo hiểm không được từ chối bán bảo hiểm bắt buộc khi người mua đáp ứng đủ điều kiện; nghị định nêu một ngoại lệ là xe đã hết niên hạn sử dụng theo quy định. Hãy mua tại doanh nghiệp bảo hiểm được phép hoạt động.
 
-Về thời điểm bắt đầu hiệu lực, bài không tìm thấy quy định riêng trong nghị định cho xe máy, và cũng không thấy yêu cầu bắt buộc ghi "giờ" bắt đầu. Vì vậy khi mua, hãy đọc kỹ ngày, và giờ nếu có, ghi trên giấy hoặc hợp đồng, rồi hỏi doanh nghiệp bảo hiểm khi chưa rõ. Chụp lại giấy mới và lưu bản điện tử. Bài [cách đọc giấy chứng nhận bảo hiểm TNDS xe máy](/an-toan-phap-ly/2026/10/15/cach-doc-giay-chung-nhan-bao-hiem-tnds-xe-may-so-seri-thoi-han-muc-trach-nhiem-v/) hướng dẫn soát từng dòng.
+Ngày cấp và thời điểm bắt đầu hiệu lực không nhất thiết giống nhau. Khi mua, đọc ngày và giờ bắt đầu ghi trong hợp đồng hoặc giấy chứng nhận. Nếu chưa rõ hiệu lực trong ngày mua, hỏi doanh nghiệp bảo hiểm trước khi chạy xe. Chụp lại giấy mới và lưu bản điện tử. Bài [cách đọc giấy chứng nhận bảo hiểm TNDS xe máy](/an-toan-phap-ly/2026/10/15/cach-doc-giay-chung-nhan-bao-hiem-tnds-xe-may-so-seri-thoi-han-muc-trach-nhiem-v/) hướng dẫn soát từng dòng.
 
 ## Nhắc hết hạn, tra cứu hiệu lực và tránh mua trùng
 
@@ -61,4 +61,4 @@ Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đ�
 
 ## Tóm lại
 
-Hiệu lực bảo hiểm xe máy tính theo thời hạn ghi trên giấy chứng nhận, tối thiểu 1 năm và tối đa 3 năm. Giấy đã hết hạn không đáp ứng yêu cầu "còn hiệu lực" theo câu chữ, và văn bản không có thời gian ân hạn. Hãy mua lại ngay, đọc kỹ ngày hiệu lực trên giấy mới và tra cứu trước khi mua để khỏi trùng; quy định có thể thay đổi.
+Thời hạn bảo hiểm xe máy thường từ 1 đến 3 năm, trừ các trường hợp được phép ngắn hơn. Giấy đã hết hạn không đáp ứng yêu cầu "còn hiệu lực" theo câu chữ, và văn bản không có thời gian ân hạn. Hãy mua lại ngay, đọc kỹ ngày hiệu lực trên giấy mới và tra cứu trước khi mua để khỏi trùng; quy định có thể thay đổi.
