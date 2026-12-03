@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Người khiếm thính thi bằng lái xe máy hạng A1 được không là câu tôi hay nghe ở tiệm, thường từ phụ huynh có con nghe kém sắp đủ 18 tuổi. Trả lời ngắn: mục Tai - Mũi - Họng của Phụ lục I không đặt ngưỡng nghe cho hạng A1. Điều đó không có nghĩa là tự động đủ điều kiện: cơ sở khám còn đối chiếu các tiêu chuẩn sức khỏe khác của Nhóm 1.
+Người khiếm thính thi bằng lái xe máy hạng A1 được không là câu tôi hay nghe ở tiệm, thường từ phụ huynh có con nghe kém sắp đủ 18 tuổi. Trả lời ngắn: luật không loại ai chỉ vì hai chữ "khiếm thính", nhưng ai cũng phải qua buổi khám theo tiêu chuẩn của Bộ Y tế. Mục Tai - Mũi - Họng không đặt ngưỡng nghe riêng cho hạng A1.
 
 Đây là thông tin tham khảo, không thay tư vấn pháp lý hay lời khuyên y tế cho từng người. Quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi nộp hồ sơ.
 

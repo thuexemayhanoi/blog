@@ -1,0 +1,11 @@
+{
+  "source_sha": "7f69c51a5ca10da1b990bbff1b309a7c0cff0a1f",
+  "failed_run": 47080889202,
+  "blocker": "BLG-05606: revised twice on one draft PR; earlier backup still required by PR-wide changed-files CI gate.",
+  "repair": "Regenerated both batches through revise-published from their verified base commits. BLG-05606 is now attested by its first PR batch only. Preserved the punctuation fix; did not modify other articles, front matter, URLs, or the gate.",
+  "canonical_backups_verified_locally": 6,
+  "article_checks_in_backups": 51,
+  "remaining_todo": 187,
+  "blocked": 14,
+  "production": "Not deployed. Check the new SHA Quality Gate before merge."
+}

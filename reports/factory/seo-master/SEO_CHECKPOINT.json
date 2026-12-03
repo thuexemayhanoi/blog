@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-03T16:54:16+07:00",
+  "updated_at": "2026-12-03T17:55:15+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-  "last_commit_sha": "4f617dba4a1c70e197855840818eb29804f05af4 (cha lô 03; lấy HEAD #233 để tiếp tục)",
+  "last_commit_sha": "7f69c51a5ca10da1b990bbff1b309a7c0cff0a1f (cha của bản sửa bằng chứng; xem HEAD PR #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -360,5 +360,11 @@
     "dup_dispositions": 5,
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-resume-03-2026-12-03.json",
     "report": "reports/factory/seo-master/autopilot/p1-resume-03-2026-12-03.md"
+  },
+  "quality_gate_rebind": {
+    "failed_run": 47080889202,
+    "id": "BLG-05606",
+    "report": "reports/factory/seo-master/autopilot/qa-revision-rebind-2026-12-03.json",
+    "status": "Local backup replay PASS; new GitHub result pending"
   }
 }
