@@ -4,7 +4,7 @@
   "updated_at": "2026-12-03T16:41:59+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-  "last_commit_sha": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455 (mốc cha; HEAD #233 là mốc mới nhất)",
+  "last_commit_sha": "3c957f6f399767d9fbba263ea8b1c6c6a7375afa (mốc nội dung; xem PR #233 cho HEAD)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -326,9 +326,13 @@
     "scoped_qa_pass": 13,
     "todo_closed": 10,
     "total_distinct_articles_revised": 67,
-    "owner_review_unchanged": true,
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-resume-02-2026-12-03.json",
     "report": "reports/factory/seo-master/autopilot/p1-resume-02-2026-12-03.md",
-    "queue": "reports/factory/seo-master/autopilot/next-todo-2026-12-03.csv"
+    "queue": "reports/factory/seo-master/autopilot/next-todo-2026-12-03.csv",
+    "owner_review_new": {
+      "id": "BLG-01040",
+      "scope": "Meta khóa; thân bài vẫn là TODO",
+      "source": "https://btlsqsvn.mod.gov.vn/gioi-thieu"
+    }
   }
 }
