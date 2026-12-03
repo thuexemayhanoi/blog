@@ -39,6 +39,25 @@
       "ttl_hours": 12.0,
       "expires_at": "2026-12-04T02:09:56Z",
       "label": "dot-approved-30"
+    },
+    "W9": {
+      "ids": [
+        "BLG-06405",
+        "BLG-06406",
+        "BLG-06407",
+        "BLG-06411",
+        "BLG-06415",
+        "BLG-06417",
+        "BLG-06418",
+        "BLG-06420"
+      ],
+      "session": "s-dot-pub-20261203-w9",
+      "epoch": 1,
+      "claimed_at": "2026-12-03T14:09:56Z",
+      "heartbeat_at": "2026-12-03T14:09:56Z",
+      "ttl_hours": 12.0,
+      "expires_at": "2026-12-04T02:09:56Z",
+      "label": "dot-approved-30"
     }
   }
 }
