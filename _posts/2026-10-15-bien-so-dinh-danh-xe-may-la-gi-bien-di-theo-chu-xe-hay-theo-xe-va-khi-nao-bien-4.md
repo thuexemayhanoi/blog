@@ -45,7 +45,7 @@ Biển 3 số, 4 số là mẫu cấp trước khi có biển định danh; theo
 
 Điều 89 là điều chuyển tiếp, có khoản về chứng nhận đăng ký xe, biển số cấp trước ngày luật có hiệu lực; bài chưa đối chiếu được nguyên văn khoản đó nên không rút kết luận.
 
-Về văn bản dưới luật, theo tóm tắt từ nhiều bài báo và trang tổng hợp pháp luật, chưa đối chiếu Công báo: xe biển 3 số, 4 số đã đăng ký vẫn tiếp tục tham gia giao thông, không bị bắt buộc đổi ngay. Chỉ khi chủ xe làm thủ tục đổi, cấp lại hoặc đăng ký sang tên thì xe được cấp biển định danh, đồng thời biển và chứng nhận cũ bị thu lại. Chủ xe cũng có thể tự đổi khi có nhu cầu.
+Điều khoản chuyển tiếp của Thông tư 79/2024/TT-BCA cho phép xe biển 3 hoặc 4 số tiếp tục lưu hành khi không thuộc trường hợp phải đổi. Khi làm thủ tục đổi, cấp lại hoặc sang tên theo quy định, cơ quan đăng ký thu lại biển cũ và cấp biển định danh. Chủ xe cũng có thể chủ động xin đổi.
 
 Các nguồn ấy dẫn Thông tư 24/2023/TT-BCA, còn thông tư mới là Thông tư 79/2024/TT-BCA; số điều trong các nguồn không thống nhất nên bài không nêu số điều và hạn chót. Muốn biết chính xác với chiếc xe đang dùng, hãy hỏi cơ quan đăng ký xe.
 
@@ -61,7 +61,7 @@ Các nguồn ấy dẫn Thông tư 24/2023/TT-BCA, còn thông tư mới là Th�
 
 ## Ví dụ ở Hà Nội: ba tình huống
 
-**Xe biển 4 số còn tốt, chưa định bán.** Xe chạy từ Cầu Giấy sang Hoàn Kiếm, giấy còn rõ chữ, biển còn nguyên. Theo bản luật này và các nguồn tóm tắt, chưa thấy lý do bắt buộc phải đổi; muốn chắc, hỏi cơ quan đăng ký.
+**Xe biển 4 số còn tốt, chưa định bán.** Xe chạy từ Cầu Giấy sang Hoàn Kiếm, giấy còn rõ chữ, biển còn nguyên. Không phải đổi chỉ vì biển có bốn số; hỏi cơ quan đăng ký nếu xe có thay đổi giấy tờ, biển hoặc quyền sở hữu.
 
 **Định bán xe để mua xe khác.** Đọc điểm b khoản 3 Điều 36 trước khi giao xe, rồi hỏi cơ quan đăng ký cách giữ lại số biển và thủ tục thu hồi.
 

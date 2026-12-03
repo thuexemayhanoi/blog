@@ -1,4 +1,5 @@
 priority,content_id,lane,status,url,evidence
+P1,BLG-00514,SEO-P1-PRICE-04,QA_PASS,/thue-xe/2026/09/27/thoi-gian-tinh-mot-ngay-thue-xe-tinh-tu-khi-nao/,"Tóm tắt ba cách tính ngày, dùng ví dụ hỏi giờ trả và tổng tiền; không gán phụ thu nửa ngày. · https://thuexemaynguyentu.com/"
 P1,BLG-00614,CONTENT_FIX_UNBLOCKED,RESOLVED,/an-toan-phap-ly/2026/09/27/cac-hang-bang-lai-xe-may-tai-viet-nam/,content-fix-resolved.csv
 P1,BLG-00615,CONTENT_FIX_UNBLOCKED,RESOLVED,/an-toan-phap-ly/2026/09/28/thi-bang-lai-a1-quy-trinh-hien-hanh/,content-fix-resolved.csv
 P1,BLG-00643,CONTENT_FIX_UNBLOCKED,RESOLVED,/an-toan-phap-ly/2026/09/28/bien-chi-dan-va-bien-phu-hieu-the-nao/,content-fix-resolved.csv
@@ -51,7 +52,9 @@ P1,BLG-01843,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/10/phanh-truoc-va-ph
 P1,BLG-01848,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/10/cho-man-hinh-tv-tren-xe-may-sao-cho-khong-vo/,PR232-O3A
 P1,BLG-01861,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/10/gui-xe-o-san-van-dong-ngay-co-tran-dau-kinh-nghiem-chon-cho/,PR232-O3B
 P1,BLG-01869,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/10/cho-may-giat-tren-xe-may-chen-boc-va-buoc-dung-cach/,PR232-O3B
+P1,BLG-01872,SEO-P1-PRICE-04,QA_PASS,/ky-nang/2026/10/10/gui-xe-o-ben-xe-khach-phan-biet-bai-trong-va-bai-lan-can/,"Đưa lựa chọn bãi, giờ lấy xe và cách tính phí qua đêm lên đầu; không gán mức phí. · Lời khuyên đối chiếu, không khẳng định về bãi cụ thể"
 P1,BLG-01873,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/10/gui-xe-o-rap-chieu-phim-cuoi-tuan-chon-gio-va-cho/,SEO-O2
+P1,BLG-01883,SEO-P1-PRICE-04,QA_PASS,/ky-nang/2026/10/10/cho-man-hinh-may-tinh-tren-xe-may-boc-va-giu-huong/,Đưa điều kiện cố định và bảo vệ mặt kính lên đầu; chọn xe chở hàng khi kiện cản điều khiển hoặc không buộc chắc. · https://vanban.chinhphu.vn/?docid=217295&pageid=27160
 P1,BLG-01903,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/10/bang-lai-a1-chay-duoc-nhung-xe-nao/,SEO-O1
 P1,BLG-01908,OPTIMIZE,DEPLOYED_OR_REVIEWED,/ky-nang/2026/10/10/gui-xe-o-chung-cu-qua-dem-diem-giu-xe-va-ve-thang/,SEO-O1
 P1,BLG-01984,P1_RESUME,QA_PASS_LOCAL,/xe-may/2026/10/10/xe-ga-de-khong-no-khi-troi-lanh-nguyen-nhan-va-cach-khac-phuc/,reports/qa-audit/revise/revise-20261203-p1-resume-01.json
@@ -193,6 +196,7 @@ P1,BLG-05132,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/lap-bien-
 P1,BLG-05134,P1_RESUME,QA_PASS_LOCAL_SCOPE_ONLY,/an-toan-phap-ly/2026/10/17/het-thoi-han-bi-tuoc-bang-lai-vi-nong-do-con-nhan-lai-giay-phep-lai-xe-may-o-dau/,reports/qa-audit/revise/revise-20261203-p1-resume-01.json
 P1,BLG-05157,P1_RESUME_02,QA_PASS_LOCAL_SCOPE_ONLY,/an-toan-phap-ly/2026/10/17/vua-ban-xe-may-cu-o-ha-noi-nguoi-ban-lam-thu-tuc-thu-hoi-dang-ky-bien-so-the-nao/,Tách biển đấu giá khỏi biển định danh khi chuyển sở hữu; nhận thông báo không phải mặc nhiên nộp phạt thay. · https://vanban.chinhphu.vn/?docid=217295&pageid=27160 ; https://dichvucong.bocongan.gov.vn/public/link-to/chi-tiet-thu-tuc?ma-thu-tuc=64208 ; https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2024-tt-bca-43336.htm
 P1,BLG-05160,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/tat-toan-khoan-vay-mua-xe-may-tra-gop-nhan-lai-giay-dang-ky-goc-va-xoa-the-chap/,SEO-O2
+P1,BLG-05161,SEO-P1-PRICE-04,QA_PASS,/an-toan-phap-ly/2026/10/15/bien-so-dinh-danh-xe-may-la-gi-bien-di-theo-chu-xe-hay-theo-xe-va-khi-nao-bien-4/,Đối chiếu Điều 39(3) và thủ tục cấp đổi/cấp lại: không đổi chỉ vì biển có 3/4 số. · https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm ; https://dichvucong.bocongan.gov.vn/public/link-to/chi-tiet-thu-tuc?ma-thu-tuc=43479
 P1,BLG-05162,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/dang-ky-xe-may-moi-mua-truc-tuyen-tren-vneid-chuan-bi-gi-va-nhan-bien-so-dang-ky/,SEO-O2
 P1,BLG-05165,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/cach-doc-giay-chung-nhan-dang-ky-xe-may-ten-chu-xe-so-khung-so-may-dung-tich-va/,SEO-O1
 P1,BLG-05166,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/so-khung-so-may-xe-may-bi-mo-hoac-hoen-gi-khi-nao-duoc-dong-lai-so-va-can-giay-t/,SEO-O1
@@ -237,6 +241,7 @@ P1,BLG-05972,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/giay-dang
 P1,BLG-05980,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/mua-xe-may-thanh-ly-tu-tai-san-tich-thu-qua-dau-gia-giay-to-can-nhan-de-dang-ky/,PR232-O3A
 P1,BLG-05987,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/mat-hoa-don-hoac-phieu-xuat-xuong-khi-chua-kip-dang-ky-xe-may-moi-xin-lai-o-dau/,SEO-O1
 P1,BLG-06001,OPTIMIZE,DEPLOYED_OR_REVIEWED,/an-toan-phap-ly/2026/10/15/quay-dau-xe-may-o-nga-tu-co-den-tin-hieu-tai-ha-noi-di-theo-den-re-trai-dung-lan/,SEO-O1
+P1,BLG-06006,SEO-P1-PRICE-04,QA_PASS,/an-toan-phap-ly/2026/10/15/nga-tu-khong-ke-vach-dung-cot-den-dat-ben-kia-duong-xe-may-phai-dung-o-vi-tri-na/,Làm rõ vị trí dừng trước đèn gần nhất theo chiều đi; sửa diễn đạt mâu thuẫn với phần quy chuẩn. · https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf#page=10
 P1,BLG-06201,P1_RESUME_02,QA_PASS_LOCAL_SCOPE_ONLY,/an-toan-phap-ly/2026/10/30/trung-dau-gia-bien-so-xe-may-han-nop-tien-han-gan-bien-cho-xe-va-khi-ban-xe-co-g/,Làm rõ hai mốc khi người trúng đấu giá qua đời và quyết định gia hạn; kiểm thời hạn xử lý trên cổng Bộ Công an. · https://vanban.chinhphu.vn/?docid=217295&pageid=27160 ; https://dichvucong.bocongan.gov.vn/public/link-to/chi-tiet-thu-tuc?ma-thu-tuc=56952
 P2,BLG-00499,CONTENT_FIX_UNBLOCKED,RESOLVED,/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-dau/,content-fix-resolved.csv
 P2,BLG-00499,DUPLICATE_REVIEW,TODO,/thue-xe/2026/09/27/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-lan-dau/,
@@ -322,8 +327,11 @@ P2,BLG-03557,LEGAL_REVIEW,TODO,/ky-nang/2026/10/15/deo-may-tro-thinh-khi-lai-xe-
 P2,BLG-03558,LEGAL_REVIEW,TODO,/ky-nang/2026/10/15/nguoi-mu-mau-lai-xe-may-o-ha-noi-doc-den-giao-thong-theo-vi-tri-va-den-dem-nguoc/,Không suy diễn QA pháp lý từ PASS của lô khác.
 P2,BLG-03561,OWNER_GATES,OWNER_REVIEW,/thue-xe/2026/10/15/honda-wave-chi-niem-yet-gia-ngay-150000d-muon-thue-wave-ca-tuan-hoac-ca-thang-th/,autopilot/final-backlog-2026-12-03.md (mục cuối)
 P2,BLG-03562,OWNER_GATES,OWNER_REVIEW,/thue-xe/2026/10/15/vision-va-air-blade-cung-200000d-mot-ngay-vi-sao-gia-tuan-gia-thang-lai-khac-nha/,autopilot/final-backlog-2026-12-03.md (mục cuối)
+P2,BLG-03562,SEO-P1-PRICE-04,BLOCKED,/thue-xe/2026/10/15/vision-va-air-blade-cung-200000d-mot-ngay-vi-sao-gia-tuan-gia-thang-lai-khac-nha/,"Giá Vision và Air Blade cùng 1.000.000 đ/tuần. Tháng Air Blade 1.500.000 đ, Vision 1.800.000–2.000.000 đ. Thân đã sửa; meta khóa còn nói giá tuần khác nhau. · https://thuexemaynguyentu.com/"
 P2,BLG-03574,OWNER_GATES,OWNER_REVIEW,/thue-xe/2026/10/15/tinh-tien-lan-cuoi-khi-tra-xe-may-thue-doi-chieu-so-ngay-goi-gia-va-khoan-da-tra/,autopilot/final-backlog-2026-12-03.md (mục cuối)
+P2,BLG-03574,SEO-P1-PRICE-04,QA_PASS,/thue-xe/2026/10/15/tinh-tien-lan-cuoi-khi-tra-xe-may-thue-doi-chieu-so-ngay-goi-gia-va-khoan-da-tra/,Bổ sung Wave tuần/tháng từ bảng giá và làm rõ ví dụ giờ chỉ áp dụng khi đã thỏa thuận kỳ 24 giờ. · https://thuexemaynguyentu.com/
 P2,BLG-03581,OWNER_GATES,OWNER_REVIEW,/thue-xe/2026/10/15/ban-hoa-dip-2010-83-thue-them-xe-may-vai-ngay-cao-diem-giao-hang-tinh-theo-ngay/,autopilot/final-backlog-2026-12-03.md (mục cuối)
+P2,BLG-03581,SEO-P1-PRICE-04,QA_PASS,/thue-xe/2026/10/15/ban-hoa-dip-2010-83-thue-them-xe-may-vai-ngay-cao-diem-giao-hang-tinh-theo-ngay/,Giá ngày/tuần đã đúng; bỏ mốc ngày trong tuần cố định và không mặc định cách tính giờ trả gói tuần. · https://thuexemaynguyentu.com/
 P2,BLG-03784,CONTENT_UPGRADE,DEPLOYED,/xe-may/2026/10/15/xe-50cc-duoc-chay-toi-da-bao-nhieu-kmh-quy-dinh-toc-do-cua-xe-gan-may-va-cach-gi/,"BLG-00625 N1; 7 ID U1, xem batch log."
 P2,BLG-03939,OWNER_GATES,OWNER_REVIEW,/xe-may/2026/10/15/o-ha-noi-4-den-6-ngay-thue-honda-click-theo-ngay-150000d-hay-lay-goi-tuan-600000/,autopilot/final-backlog-2026-12-03.md (mục cuối)
 P2,BLG-03940,OWNER_GATES,OWNER_REVIEW,/xe-may/2026/10/15/o-ha-noi-2-den-3-tuan-ghep-goi-tuan-honda-click-hay-chuyen-sang-goi-thang-100000/,autopilot/final-backlog-2026-12-03.md (mục cuối)

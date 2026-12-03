@@ -1,0 +1,82 @@
+{
+  "baseline": "6aeaa11444026f6cbaea87be4fd87dba354b3945",
+  "prior_github_run": "https://github.com/thuexemayhanoi/blog/actions/runs/47090933425",
+  "local_canonical": {
+    "ok": true,
+    "checked": 8,
+    "problems": []
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "pricing_contract": [
+    "PASS pricing data (owner table, business-facts sync) + calculator (day/week/month, deposit separate, quote notes)"
+  ],
+  "secret_findings": 0,
+  "distinct_articles_revised": 8,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 95,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "checkout": "PASS protected front matter; no overlap other batches",
+  "new_sha_quality_gate": "Not yet verified",
+  "deployment": "Not requested by this batch and not deployed",
+  "pr_wide_revision_backups": {
+    "passed": 7,
+    "checks": 59
+  },
+  "official_price_compare_4_models_3_periods": "12/12 exact live main-site rate cells compared to owner-approved blog YAML. No shared pricing or homepage change.",
+  "official_public_price_page": "https://thuexemaynguyentu.com/bo-suu-tap/bang-gia/",
+  "jekyll": "PASS, 306.751 seconds.",
+  "browsers": {
+    "chromium": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "firefox": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "webkit": {
+      "PASS": 133,
+      "FAIL": 0
+    }
+  },
+  "rendered_title_meta_canonical": "PASS 8/8; new Vision/Air Blade table values verified.",
+  "built_links_faq_and_urls": "PASS"
+}

@@ -13,7 +13,7 @@ child_id: C-THUE-THUE-NGAY
 article_id: BLG-00514
 ---
 
-Khách thuê xe hay mặc định rằng một ngày thuê là hai mươi bốn giờ tròn, từ lúc nhận tới lúc trả. Thực tế, cách tính ngày thuê xe khác nhau giữa các cửa hàng, và chính giả định sai này gây ra phần lớn các cuộc tranh luận cuối kỳ: nhận hai giờ chiều, trả mười giờ sáng hôm sau là một ngày hay hai ngày. Bài này đi qua các kiểu tính phổ biến, cách hỏi đúng để biết quy ước của nơi bạn thuê, và cách ghi mốc thời gian để hai bên cùng nhìn một con số.
+Cách tính ngày thuê xe có thể theo 24 giờ từ lúc nhận, theo ngày lịch hoặc theo khung giờ đã hẹn. Trước khi đặt, hỏi bằng một ví dụ cụ thể: nhận lúc 14 giờ hôm nay và trả lúc 10 giờ mai thì tổng tiền là bao nhiêu, hạn trả chính xác lúc nào? Bảng giá tham khảo không thay mốc giờ đã chốt. Ghi cả ngày, giờ nhận và giờ trả vào tin nhắn hoặc biên nhận. Nếu lịch còn thay đổi, hỏi luôn cách tính khi trả sớm, trả muộn hoặc kéo dài thêm một ngày.
 
 ## Ba kiểu tính một ngày thuê phổ biến
 
@@ -51,7 +51,7 @@ Cách chốt cuối kỳ tương tự: đến đúng giờ, cùng chụp ảnh �
 
 ## Tính trễ giờ khi trả xe
 
-Trả trễ là vùng xám dễ phát sinh chi phí nhất. Các quy ước thường gặp: trễ trong một khoảng nhỏ có thể được thông cảm nếu xe chưa được hẹn cho khách sau; trễ vượt ngưỡng, thường vào cỡ nửa ngày, sẽ bị tính thêm theo nửa ngày hoặc trọn ngày mới; trễ qua giờ đóng cửa có khi đẩy việc trả sang sáng hôm sau và ăn thêm một ngày tính phí. Tất cả các ngưỡng này phụ thuộc thỏa thuận từng nơi, nên hỏi trước quy ước trễ cùng lúc hỏi cách tính ngày, ghi lại chung một tin nhắn.
+Trả trễ là vùng xám dễ phát sinh chi phí nhất. Các quy ước thường gặp: trễ trong một khoảng nhỏ có thể được thông cảm nếu xe chưa được hẹn cho khách sau; trễ quá mốc hai bên đã chốt, sẽ bị tính thêm theo nửa ngày hoặc trọn ngày mới; trễ qua giờ đóng cửa có khi đẩy việc trả sang sáng hôm sau và ăn thêm một ngày tính phí. Tất cả các ngưỡng này phụ thuộc thỏa thuận từng nơi, nên hỏi trước quy ước trễ cùng lúc hỏi cách tính ngày, ghi lại chung một tin nhắn.
 
 Nếu lịch trình của bạn hay trễ đường đi, ví dụ chạy về từ ngoại ô Hà Nội giờ tan tầm, hãy chủ động đặt khung trả rộng hơn: thuê tới thứ Hai sáng thay vì Chủ Nhật tối, để phần dư đó là khoảng đệm. Chi phí một buổi đệm thường nhỏ hơn nhiều so với một lần tính trễ ngoài dự kiến.
 

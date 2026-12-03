@@ -14,7 +14,7 @@ article_id: BLG-01872
 writer: W1
 ---
 
-Gửi xe ở bến xe khách khác hẳn gửi xe ở phố: bến lớn nhiều cổng, nhiều bãi, dòng người với va li và thùng hàng ra vào suốt ngày, và giá giữ tính theo giờ hoặc theo ngày tùy bãi. Ai chỉ quen gửi xe ở bãi trong ngõ dễ bị bỡ ngỡ lần đầu ra bến đi tỉnh hoặc đón tiễn. Bài viết tóm tắt cách phân biệt bãi trong và bãi lân cận, hỏi giá, giữ vé, và vài lưu ý để lúc ra tìm xe nhanh gọn.
+Gửi xe ở bến xe khách qua đêm: hỏi bãi có giữ tới giờ bạn về không, tổng phí tính theo kỳ nào, và lấy xe ở cổng nào. Bãi trong bến tiện đi bộ; bãi lân cận có thể tiện hơn nếu giờ nhận lại phù hợp. Đừng lấy giá gửi theo lượt để đoán phí qua đêm. Nếu đi xe khách đường dài, hỏi thêm bãi có trả xe ngoài giờ không. Giữ vé và ghi lại tên bãi, lối vào để không mất thời gian tìm khi về muộn.
 
 ## Bãi trong bến xe và bãi lân cận khác nhau chỗ nào
 
