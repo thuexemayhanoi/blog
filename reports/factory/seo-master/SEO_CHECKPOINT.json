@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-03T16:41:59+07:00",
+  "updated_at": "2026-12-03T16:54:16+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-  "last_commit_sha": "3c957f6f399767d9fbba263ea8b1c6c6a7375afa (mốc nội dung; xem PR #233 cho HEAD)",
+  "last_commit_sha": "4f617dba4a1c70e197855840818eb29804f05af4 (cha lô 03; lấy HEAD #233 để tiếp tục)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -71,11 +71,11 @@
   "classification_counts": {
     "BLOCKED": 14,
     "CONTENT_UPGRADE": 1,
-    "DUPLICATE_REVIEW": 67,
-    "KEEP": 7705,
-    "LEGAL_REVIEW": 103,
-    "OPTIMIZE": 85,
-    "QA_PASS": 552
+    "DUPLICATE_REVIEW": 64,
+    "KEEP": 7708,
+    "LEGAL_REVIEW": 102,
+    "OPTIMIZE": 84,
+    "QA_PASS": 554
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "Use the latest PR #233 HEAD and the sorted next-todo-2026-12-03.csv (194 TODO). Do not redo revised content unless regression or remaining partial legal scope. Verify exact-SHA CI and production separately; do not deploy while required gates or allowed backlog remain open.",
+  "next_batch": "Read latest PR #233 and next-todo-2026-12-03.csv. Verify exact SHA; 187 TODO remain. Continue P1 first, preserve no-new-content guard. Keep all existing owner approval rules.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions."
   ],
@@ -334,5 +334,31 @@
       "scope": "Meta khóa; thân bài vẫn là TODO",
       "source": "https://btlsqsvn.mod.gov.vn/gioi-thieu"
     }
+  },
+  "resumed_p1_03": {
+    "todo": 187,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 100,
+        "BLOCKED": 1
+      },
+      "P2": {
+        "TODO": 87,
+        "BLOCKED": 13
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "revised": 3,
+    "total_distinct_articles_revised": 69,
+    "dup_dispositions": 5,
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-resume-03-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-resume-03-2026-12-03.md"
   }
 }

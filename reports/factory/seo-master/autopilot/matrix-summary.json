@@ -3,18 +3,18 @@
     "classification": {
       "BLOCKED": 14,
       "CONTENT_UPGRADE": 1,
-      "DUPLICATE_REVIEW": 67,
-      "KEEP": 7705,
-      "LEGAL_REVIEW": 103,
-      "OPTIMIZE": 85,
-      "QA_PASS": 552
+      "DUPLICATE_REVIEW": 64,
+      "KEEP": 7708,
+      "LEGAL_REVIEW": 102,
+      "OPTIMIZE": 84,
+      "QA_PASS": 554
     },
     "execution_status": {
       "BLOCKED": 14,
       "DEPLOYED": 166,
-      "MONITORING": 7767,
-      "QA_PASS": 386,
-      "TODO": 194
+      "MONITORING": 7772,
+      "QA_PASS": 388,
+      "TODO": 187
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "Cập nhật 13 bản ghi P1 theo nội dung và đối soát; không cập nhật phép đo HTML/GSC bằng dữ liệu chưa xác minh."
+  "refresh_scope": "Overlay theo bằng chứng biên tập và trùng truy vấn; giữ snapshot HTML/GSC chưa chạy mới."
 }

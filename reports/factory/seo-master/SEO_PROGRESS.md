@@ -111,3 +111,7 @@ Việc mở, theo thứ tự (chi tiết và cổng chủ ở `SEO_ISSUES.csv`):
 ## P1 tiếp nối 02 (03/12/2026)
 
 13 bài sửa và QA canonical; 10 mục đóng, còn 194 TODO và 14 BLOCKED. Xem [lô P1 tiếp nối 02](autopilot/p1-resume-02-2026-12-03.md). Chưa merge hoặc deploy.
+
+## P1 tiếp nối 03 (03/12/2026)
+
+3 bài QA canonical, 5 kết luận trùng; còn 187 TODO và 14 BLOCKED. Xem [báo cáo lô](autopilot/p1-resume-03-2026-12-03.md). Chưa deploy.
