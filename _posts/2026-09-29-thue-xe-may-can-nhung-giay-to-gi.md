@@ -17,9 +17,9 @@ Trả lời nhanh giấy tờ thuê xe luôn là phần nên hỏi đầu tiên 
 
 ## Thuê xe máy cần những giấy tờ gì?
 
-Về phía người thuê, giấy tờ thường được yêu cầu là một loại giấy tờ cá nhân có ảnh để xác nhận danh tính và làm hợp đồng, chẳng hạn chứng minh nhân dân, căn cước hoặc hộ chiếu tùy bạn là khách trong nước hay quốc tế. Mỗi bên yêu cầu khác nhau, có nơi chỉ cần bản photo, có nơi muốn xem bản gốc, nên hỏi trước một câu cho chắc.
+Về phía người thuê, giấy tờ thường được yêu cầu là một loại giấy tờ cá nhân có ảnh để xác nhận danh tính và làm hợp đồng, chẳng hạn căn cước còn hiệu lực hoặc hộ chiếu tùy bạn là khách trong nước hay quốc tế. Mỗi bên yêu cầu khác nhau, có nơi chỉ cần bản photo, có nơi muốn xem bản gốc, nên hỏi trước một câu cho chắc.
 
-Về phía chiếc xe, bạn cần kiểm tra giấy tờ xe khi nhận: đăng ký xe khớp với biển số trước mắt, và tem kiểm định còn thời hạn nếu xe thuộc diện phải kiểm định. Đây là phần bạn nên tự nhìn tận mắt thay vì chỉ nghe mô tả.
+Về phía chiếc xe, bạn cần kiểm tra giấy tờ xe khi nhận: chứng nhận đăng ký khớp biển số, chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự và chứng nhận kiểm định nếu xe thuộc diện luật yêu cầu. Đây là phần bạn nên tự nhìn tận mắt thay vì chỉ nghe mô tả.
 
 Tóm lại, bộ giấy tờ tối giản gồm: giấy tờ cá nhân của người thuê, giấy phép lái xe của người trực tiếp lái, và phần kiểm tra giấy tờ xe khi nhận. Chuẩn bị đủ ba phần này giúp buổi nhận xe diễn ra trong vòng vài phút.
 
@@ -47,13 +47,13 @@ Trường hợp cho bạn mượn tên để thuê là chuyện nên tránh hẳ
 
 ## Kiểm tra giấy tờ xe trước khi rời cửa hàng
 
-Việc kiểm tra giấy tờ xe tuy thuộc về bên cho thuê nhưng bạn vẫn nên nhìn qua khi nhận: đăng ký xe khớp biển, không bị tẩy xóa; tem kiểm định còn hạn; và nếu xe có tem bảo hiểm bắt buộc thì tem còn dán. Chụp lại đăng ký xe kèm biển số là thói quen khéo của khách thuê kỹ tính.
+Việc kiểm tra giấy tờ xe tuy thuộc về bên cho thuê nhưng bạn vẫn nên nhìn qua khi nhận: chứng nhận đăng ký và chứng nhận bảo hiểm bắt buộc phải khớp với xe; kiểm tra chứng nhận kiểm định nếu pháp luật yêu cầu. Ảnh chụp chỉ để đối chiếu, không thay cách xuất trình giấy tờ hợp lệ.
 
 Nếu phát hiện giấy tờ xe có điểm chưa ổn, đừng ngại hỏi lại ngay, vì đổi xe tại cửa hàng luôn dễ hơn nhiều so với bị dừng giữa đường vì giấy tờ không trọn vẹn. Điểm nhỏ này nhiều khi quyết định cả chất lượng chuyến đi.
 
 ## Mất giấy tờ khi đang thuê xe thì sao
 
-Nếu bạn đánh mất giấy tờ cá nhân giữa kỳ thuê, báo ngay cho bên cho thuê qua điện thoại để cùng bàn cách xử lý, thay vì chờ đến lúc trả xe. Nếu bên cho thuê trao kèm bản photo đăng ký xe để đi các tuyến có trạm kiểm soát, hãy giữ gìn cẩn thận và báo ngay khi có vấn đề.
+Nếu bạn đánh mất giấy tờ cá nhân giữa kỳ thuê, báo ngay cho bên cho thuê qua điện thoại để cùng bàn cách xử lý, thay vì chờ đến lúc trả xe. Mất giấy tờ xe thì báo bên cho thuê trước khi đi tiếp. Bản photo thường không thay chứng nhận đăng ký; có thể xuất trình qua tài khoản định danh điện tử nếu giấy tờ đã tích hợp.
 
 Kinh nghiệm đơn giản: ngay khi nhận xe, bỏ hết giấy tờ quan trọng vào một ngăn riêng của ví, tách khỏi tiền lẻ và vé. Giấy tờ nằm cố định một chỗ thì khả năng rơi mất nhỏ hơn nhiều so với việc để lẫn trong nhiều túi áo.
 

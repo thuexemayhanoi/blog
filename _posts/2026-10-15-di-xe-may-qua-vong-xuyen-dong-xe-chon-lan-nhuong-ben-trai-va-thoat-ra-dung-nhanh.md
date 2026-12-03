@@ -44,7 +44,7 @@ Với vòng xuyến bốn nhánh cân đối, có một mẹo đếm dễ nhớ:
 
 ### Bước 2: Đi vòng ở làn ngoài
 
-Xe máy nên đi phía ngoài vòng, tức là bên phải, gần mép nhưng không ép sát lề. Ở làn ngoài, bạn ra nhánh nào cũng chỉ cần nghiêng nhẹ sang phải, không phải cắt ngang dòng xe. Lấn sâu vào phía trong để đi tắt là cách nhanh nhất để bị kẹt giữa ô tô mà không có đường ra.
+Chọn làn theo biển báo, vạch kẻ và nhánh bạn cần ra. Làn ngoài không phải lúc nào cũng đi tiếp được. Khi cần đổi làn, nhìn gương, quan sát điểm mù, báo hiệu và chỉ chuyển ở nơi vạch kẻ cho phép, khi đủ khoảng trống.
 
 Giữ tốc độ đều, ngang dòng xe. Để ý ô tô và xe buýt ở phía trong: khi chuẩn bị ra nhánh, họ sẽ cắt chéo qua làn ngoài, nên đừng đi song song sát thân xe lớn. Biết đọc [dấu hiệu người đi xe xung quanh sắp rẽ hay sắp tạt đầu](/ky-nang/2026/10/11/doc-y-dinh-nguoi-di-xe-xung-quanh-dau-hieu-sap-re-sap-tat-dau-hay-sap-phanh/) giúp bạn nhường đúng lúc.
 
@@ -60,7 +60,7 @@ Nếu không chắc đã đúng nhánh, cứ ra nhánh thuận nhất, tìm ch�
 
 ## Những tình huống hay gặp ở vòng xuyến Hà Nội
 
-Giờ tan tầm ở những vòng xuyến đông xe như khu vực Bưởi – Hoàng Quốc Việt, dòng xe gần như liền mạch. Khi đó đừng chờ một khoảng trống thật rộng, hãy theo nhịp xe phía trước cùng làn, giữ khoảng cách đủ để phanh, nhập vào khi dòng bên trái chậm lại. Mắt nhìn vào khoảng trống, không nhìn vào chiếc xe bạn sợ va.
+Giờ tan tầm ở những vòng xuyến đông xe như khu vực Bưởi – Hoàng Quốc Việt, dòng xe gần như liền mạch. Đừng bám theo xe trước để nhập. Giữ khoảng cách, nhường xe từ bên trái nếu có báo hiệu vòng xuyến, chỉ vào khi có khoảng trống an toàn. Mắt nhìn vào khoảng trống, không nhìn vào chiếc xe bạn sợ va.
 
 Ở vòng xuyến có đèn tín hiệu, đôi khi ngay trong vòng còn có vạch dừng và cột đèn trước mỗi nhánh. Xe đang đi vòng cũng phải dừng khi gặp đèn đỏ ở vị trí đó, đừng nghĩ đã vào trong vòng là được đi luôn. Đèn xanh vừa bật, nhìn trái một nhịp rồi mới đi, vì vẫn có người cố vượt đèn vàng.
 

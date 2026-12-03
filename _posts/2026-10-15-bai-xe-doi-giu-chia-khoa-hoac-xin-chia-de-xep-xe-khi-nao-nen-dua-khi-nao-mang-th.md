@@ -39,7 +39,7 @@ Nếu bãi chỉ là một khoảng lề đường hay sân tạm mà không có
 
 ## Nếu buộc phải đưa chìa: tháo các chìa khác và chỉ đưa chìa xe
 
-Nếu không có cách nào khác, hãy chuẩn bị trước khi đưa. Tháo chìa xe ra khỏi chùm chìa nếu có thể, để bạn không đưa luôn chìa nhà hay chìa phòng khách sạn. Chỉ đưa chìa xe, và nếu chìa có móc kèm giấy tờ hay thẻ, hãy lấy ra.
+Với xe thuê, ưu tiên hỏi cửa hàng trước hoặc đổi bãi nếu không được tự giữ chìa. Nếu được phép giao, chỉ đưa chìa hoặc thiết bị điều khiển của xe; tháo chìa nhà, chìa phòng và các thẻ đi kèm. Không để chìa cắm trên xe hay để thiết bị điều khiển trong hộc xe rồi rời đi.
 
 Hỏi người nhận tên hoặc xem thẻ nếu có, và xem họ ghi vé hay ghi biển số thế nào. Với xe thuê, hãy chụp ảnh chìa trước khi đưa. Bài không khuyến khích đưa chìa nếu bạn thấy không yên tâm; một chút khó chịu khi từ chối vẫn nhẹ hơn rắc rối khi mất xe.
 

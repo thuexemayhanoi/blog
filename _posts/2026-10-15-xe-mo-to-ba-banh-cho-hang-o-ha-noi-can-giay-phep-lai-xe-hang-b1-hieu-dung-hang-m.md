@@ -45,7 +45,7 @@ Trước khi học, hãy xem khối lượng bản thân, dung tích hoặc côn
 
 Trước năm 2025, "B1" là bằng lái ô tô. Điểm e khoản 2 Điều 89 nói bằng B1 cũ cấp cho người không hành nghề lái xe được tiếp tục lái xe ô tô chở người đến 08 chỗ, xe ô tô tải và máy kéo trong mức trọng tải luật ghi. Danh sách này không có xe mô tô ba bánh.
 
-Khi đổi, điểm e khoản 3 Điều 89 chuyển bằng B1, B2 cũ sang hạng B hoặc C1, đều là hạng ô tô. Giữ bằng ô tô cũ mà muốn lái xe ba bánh, hãy hỏi cơ quan cấp giấy phép trước. So sánh các hạng hay bị nhầm có ở bài [bằng ô tô hạng B hoặc B2 cũ có được đi xe máy không](/an-toan-phap-ly/2026/10/15/co-bang-lai-o-to-hang-b-hoac-b2-cu-co-duoc-di-xe-may-khong-tranh-nham-voi-hang-b/).
+Khi đổi, B1 số tự động cũ sang hạng B giới hạn số tự động (điểm đ khoản 3 Điều 89). B1, B2 thuộc điểm e đổi sang B hoặc C1; các hạng này không thay B1 mới để lái mô tô ba bánh. Giữ bằng ô tô cũ mà muốn lái xe ba bánh, hãy hỏi cơ quan cấp giấy phép trước. So sánh các hạng hay bị nhầm có ở bài [bằng ô tô hạng B hoặc B2 cũ có được đi xe máy không](/an-toan-phap-ly/2026/10/15/co-bang-lai-o-to-hang-b-hoac-b2-cu-co-duoc-di-xe-may-khong-tranh-nham-voi-hang-b/).
 
 ## Đang có bằng A3 cũ thì sao
 
@@ -65,7 +65,7 @@ Không phải cơ sở đào tạo nào cũng mở lớp hạng B1. Hãy hỏi c
 
 Khoản 1 Điều 35 yêu cầu xe cơ giới được cấp chứng nhận đăng ký xe, gắn biển số và bảo đảm an toàn kỹ thuật. Khoản 1 Điều 56 liệt kê giấy tờ người lái phải mang:
 
-- Chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm giấy xác nhận của ngân hàng nếu xe đang thế chấp.
+- Chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm bản gốc giấy xác nhận còn hiệu lực của bên nhận thế chấp theo Điều 56.
 - Giấy phép lái xe phù hợp loại xe.
 - Chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường theo quy định của pháp luật.
 - Chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới.
@@ -74,7 +74,7 @@ Mua xe cũ thì đối chiếu số khung, số máy và biển số với giấ
 
 ## Chở hàng trong phố Hà Nội
 
-Xe ba bánh đầy hàng rộng và nặng hơn xe hai bánh. Quanh chợ Long Biên hay chợ Đồng Xuân, hãy giữ làn bên phải và đi chậm khi rẽ. Hàng phải gọn, buộc chắc; quy định về hàng cồng kềnh có ở bài [quy định chở hàng cồng kềnh trên xe máy](/an-toan-phap-ly/2026/09/30/quy-dinh-cho-hang-cong-kenh-tren-xe-may/). Cầu Thanh Trì cấm xe máy; sang sông có thể đi cầu Chương Dương hoặc Vĩnh Tuy. Giờ, tuyến hạn chế cho xe chở hàng, hãy hỏi lực lượng chức năng.
+Xe ba bánh đầy hàng rộng và nặng hơn xe hai bánh. Quanh chợ Long Biên hay chợ Đồng Xuân, hãy giữ làn bên phải và đi chậm khi rẽ. Hàng phải gọn, buộc chắc; quy định về hàng cồng kềnh có ở bài [quy định chở hàng cồng kềnh trên xe máy](/an-toan-phap-ly/2026/09/30/quy-dinh-cho-hang-cong-kenh-tren-xe-may/). Qua cầu, chỉ đi phần đường được phép cho loại xe của bạn và theo biển tại chỗ. Giờ, tuyến hạn chế cho xe chở hàng, hãy hỏi lực lượng chức năng.
 
 Cửa hàng Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Chúng tôi không cho thuê xe ba bánh và không làm dịch vụ bằng lái; cần xe hai bánh trong lúc chờ học, bạn hỏi qua số 0942467674.
 

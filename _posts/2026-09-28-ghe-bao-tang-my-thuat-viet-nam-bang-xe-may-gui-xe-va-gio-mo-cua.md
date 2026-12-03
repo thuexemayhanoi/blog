@@ -24,7 +24,7 @@ Các lối quanh khu một chiều và hay đổi theo từng giai đoạn, khá
 
 ## Giờ mở cửa và ngày nên đến
 
-Giờ mở cửa Bảo tàng Mỹ thuật Việt Nam theo các cẩm nang cập nhật gần nhất là khung 8 giờ 30 phút sáng tới 17 giờ chiều, và nhiều nguồn ghi bảo tàng nghỉ ngày thứ Hai trong tuần. Vì các cẩm nang có thể khác nhau theo thời điểm, khách nên tra tin trang chính thức của bảo tàng trước khi đi, nhất là quanh các dịp lễ. Khung đáng đi là sáng sớm: phòng trưng bày vắng, ánh sáng tự nhiên đẹp, và sau buổi xem khách còn nguyên nửa ngày cho khu Văn Miếu.
+Theo trang Tham quan của Bảo tàng Mỹ thuật Việt Nam, cơ sở Hà Nội mở cửa từ 8 giờ 30 sáng đến 17 giờ, từ thứ Ba đến Chủ nhật, đóng cửa thứ Hai. Khi đi quanh dịp lễ hoặc muốn xem một triển lãm riêng, hãy kiểm tra thông báo mới trên trang chính thức trước khi xuất phát. Khung đáng đi là sáng sớm: phòng trưng bày vắng, ánh sáng tự nhiên đẹp, và sau buổi xem khách còn nguyên nửa ngày cho khu Văn Miếu.
 
 Vé vào cửa áp dụng theo quy định của bảo tàng, mua tại quầy khi vào, khách nên hỏi luôn quy định chụp ảnh và các phòng triển lãm đặc biệt đang mở trong tuần. Cuối tuần bảo tàng có nhóm lớp và gia đình hơn, khách muốn xem tranh trong yên tĩnh nên chọn sớm sáng giữa tuần, còn khách mê không khí thì cuối tuần lại vui.
 

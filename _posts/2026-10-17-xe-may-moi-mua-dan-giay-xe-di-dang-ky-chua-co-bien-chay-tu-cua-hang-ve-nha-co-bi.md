@@ -39,13 +39,13 @@ Theo Điều 48 của nghị định, xe có thể bị **tạm giữ ngay** tr�
 
 ## Cách đưa xe mới về đúng luật
 
-**1. Đăng ký xe tạm thời.** Luật Trật tự, an toàn giao thông đường bộ, Điều 39 khoản 5, cho phép cấp đăng ký và biển số tạm thời cho xe di chuyển từ đại lý bán xe **đến nơi đăng ký xe**. Theo Thông tư 79, Điều 22 đến Điều 24:
+**1. Đăng ký xe tạm thời.** Điểm a khoản 5 Điều 39 cho phép cấp đăng ký và biển số tạm cho xe di chuyển từ đại lý bán xe **đến nơi đăng ký xe**. Giấy tạm không tự cho phép bạn chạy về nhà: chỉ đi đúng tuyến, phạm vi và thời hạn đã ghi. Theo Điều 22 đến Điều 24 Thông tư 79:
 
 - Hồ sơ gồm giấy khai đăng ký xe, giấy tờ của chủ xe và phiếu kiểm tra chất lượng xuất xưởng.
 - Có thể làm trực tuyến toàn trình trên Cổng dịch vụ công nếu đã có dữ liệu điện tử phiếu xuất xưởng, rồi tự in chứng nhận tạm thời; hoặc làm tại cơ quan đăng ký xe nơi thuận tiện.
 - Chứng nhận tạm thời có giá trị 15 ngày, gia hạn một lần tối đa 15 ngày, và chỉ được đi theo tuyến đường, phạm vi ghi trong giấy.
 
-Thời gian giải quyết theo Thông tư 62/2026/TT-BCA là không quá 8 giờ làm việc nếu làm trực tuyến toàn trình, hoặc 1 ngày làm việc nếu làm trực tiếp. Có nộp lệ phí theo quy định.
+Khoản 4 Điều 7 Thông tư 79/2024/TT-BCA quy định thời hạn cấp đăng ký tạm: tối đa 8 giờ làm việc khi nộp trực tuyến toàn trình, hoặc 1 ngày làm việc khi nộp trực tuyến một phần hay trực tiếp. Thời hạn tính theo hồ sơ hợp lệ và việc nộp lệ phí nếu thuộc diện phải nộp.
 
 **2. Nhờ cửa hàng chở xe về.** Xe được chở trên xe tải hay xe ba gác là hàng hóa, không phải đang tham gia giao thông. Đừng coi việc dắt bộ xe dọc đường là cách lách luật; chúng tôi không tìm thấy nguồn nào xác nhận điều đó.
 

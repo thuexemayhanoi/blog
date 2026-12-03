@@ -38,7 +38,7 @@ Luật không định nghĩa thiết bị âm thanh, và tôi không khẳng đ�
 - **Tai nghe một bên.** Văn bản không phân biệt số tai.
 - **Tai nghe truyền âm qua xương.** Tai vẫn hở, nhưng thiết bị vẫn phát âm thanh cho người lái.
 - **Tai nghe gắn trong mũ, bộ đàm giữa hai xe.** Nhóm đi phượt hay dùng, vào phố vẫn là thiết bị âm thanh.
-- **Loa bluetooth trên xe máy** kẹp ghi đông. Loa mở to giữa phố cổ còn làm bạn khó nghe còi phía sau.
+- **Loa bluetooth trên xe máy** kẹp ghi đông. Luật không gọi tên từng loại loa, nên đừng coi loa ngoài là ngoại lệ; tắt âm thanh chỉ đường trước khi xe chạy.
 - **Loa ngoài điện thoại** trên giá đỡ hay trong túi áo. Khách hỏi tôi chỗ này nhiều nhất. Câu trả lời thực tế: tắt giọng đọc khi xe lăn bánh, đừng đặt cược vào cách hiểu có lợi cho mình.
 
 ## Thiết bị trợ thính: ngoại lệ dành cho ai
@@ -52,12 +52,12 @@ Máy đời mới thường kết nối bluetooth với điện thoại. Điều
 Không nghe được thì phải chuẩn bị kỹ hơn. Trình tự tôi hướng dẫn khách trước khi rời cửa hàng:
 
 1. **Xem trọn lộ trình trước khi nổ máy.** Chốt ba, bốn mốc: tên cầu, ngã tư lớn, phố phải rẽ. Đi từ Long Biên sang Hoàn Kiếm, mốc đầu là cầu Chương Dương.
-2. **Gắn điện thoại lên giá đỡ chắc, tắt giọng đọc.** Liếc bản đồ ngắn như liếc gương, không chạm tay khi xe chạy.
+2. **Cài lộ trình và tắt giọng đọc trước khi chạy.** Nếu cần nhìn kỹ bản đồ hoặc đổi đường, tìm chỗ được phép dừng rồi mới xem hay thao tác.
 3. **Bật chế độ không làm phiền**, để tin nhắn không che bản đồ.
 
 Bước thứ tư là **nhờ người ngồi sau làm hoa tiêu**. Khoản 4 Điều 33 liệt kê việc người được chở không được làm: mang vác vật cồng kềnh, sử dụng ô, bám kéo đẩy phương tiện khác, đứng trên yên hoặc giá đèo hàng, ngồi trên tay lái và hành vi khác gây mất an toàn. Thiết bị âm thanh không có tên. Người sau nghe chỉ đường rồi nhắc trước, kiểu "qua ngã tư tới thì rẽ phải". Đừng chìa màn hình trước mặt người lái; xem bài [người ngồi sau xe máy che ô, cầm điện thoại](/an-toan-phap-ly/2026/10/16/nguoi-ngoi-sau-xe-may-che-o-cam-dien-thoai-quay-phim-pho-ha-noi-hanh-vi-nao-bi-l/).
 
-Bước thứ năm: **không chắc hướng thì dừng đúng chỗ rồi mới xem**. Khoản 6 Điều 18 cho dừng sát lề đường, vỉa hè bên phải theo chiều đi, không gây cản trở; khoản 4 không cho dừng trên cầu, nơi đường giao nhau và phần đường người đi bộ qua đường. Cách dạt vào lề khi tìm đường có ở bài [chạy xe máy chậm để ngắm phố, tìm địa chỉ](/an-toan-phap-ly/2026/10/16/chay-xe-may-cham-de-ngam-pho-tim-dia-chi-luat-yeu-cau-di-ben-phai-ra-sao-de-khon/).
+Bước thứ năm: **không chắc hướng thì dừng đúng chỗ rồi mới xem**. Trên đường phố, khoản 6 Điều 18 yêu cầu dừng sát lề phải theo chiều đi, không gây cản trở. Khoản 4 còn cấm dừng trên cầu trừ nơi được phép, trong phạm vi 5 m tính từ mép nơi giao nhau và trên phần đường dành cho người đi bộ qua đường. Cách dạt vào lề khi tìm đường có ở bài [chạy xe máy chậm để ngắm phố, tìm địa chỉ](/an-toan-phap-ly/2026/10/16/chay-xe-may-cham-de-ngam-pho-tim-dia-chi-luat-yeu-cau-di-ben-phai-ra-sao-de-khon/).
 
 ## Một chuyến từ Bồ Đề vào phố cổ
 

@@ -19,7 +19,7 @@ Sau gần hai năm không được cầm lái, câu hỏi của nhiều người
 
 ## Ai bị tước bằng lái xe máy vì nồng độ cồn, trong bao lâu
 
-Theo Nghị định 168/2024/NĐ-CP, Điều 7, với người đi xe máy chỉ có hai trường hợp bị tước giấy phép lái xe: nồng độ cồn vượt 80 mg/100 ml máu hoặc vượt 0,4 mg/lít khí thở, và không chấp hành yêu cầu kiểm tra nồng độ cồn. Thời hạn tước là 22 tới 24 tháng. Mức thấp hơn bị trừ điểm: mức một trừ 4 điểm, mức hai trừ 10 điểm, không bị tước. Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168 không thay đổi các điều khoản này.
+Theo Nghị định 168/2024/NĐ-CP, Điều 7, với nồng độ cồn khi lái xe máy, hai trường hợp bị tước là: nồng độ cồn vượt 80 mg/100 ml máu hoặc vượt 0,4 mg/lít khí thở, và không chấp hành yêu cầu kiểm tra nồng độ cồn. Thời hạn tước là 22 tới 24 tháng. Mức thấp hơn bị trừ điểm: mức một trừ 4 điểm, mức hai trừ 10 điểm, không bị tước. Nghị định 238/2026/NĐ-CP sửa đổi Nghị định 168 không thay đổi các điều khoản này.
 
 Các mức tước 10 tới 12 tháng hay 16 tới 18 tháng mà nhiều người còn nhớ là của quy định cũ, không còn áp dụng với xe máy. Mức phạt tiền hiện hành có ở bài [mức phạt nồng độ cồn xe máy mới nhất](/an-toan-phap-ly/2026/09/28/muc-phat-nong-do-con-xe-may-moi-nhat/ "Mức phạt nồng độ cồn xe máy mới nhất").
 
@@ -58,17 +58,17 @@ Thông tư cũng nêu đơn vị xử lý không giải quyết cho người tru
 
 Theo Thông tư 73, Điều 23 khoản 2, nếu đã nộp phạt qua Cổng dịch vụ công, bạn có thể đăng ký nhận lại giấy tờ bị tạm giữ, bị tước qua dịch vụ bưu chính công ích. Giấy phép bị tước sẽ được gửi trả khi hết thời hạn tước. Nghị định 118/2021/NĐ-CP, Điều 20, cho phép nộp phạt qua Cổng Dịch vụ công Quốc gia, qua dịch vụ thanh toán điện tử của ngân hàng hoặc qua bưu điện.
 
-Nếu không có điều kiện chấp hành quyết định tại nơi bị xử phạt, Luật Xử lý vi phạm hành chính, Điều 71 khoản 1, cho phép chuyển quyết định về cơ quan cùng cấp nơi bạn cư trú, hoặc Ủy ban nhân dân cấp xã.
+Khoản 1 Điều 71 cho chuyển quyết định về cơ quan cùng cấp nơi cư trú khi không thể chấp hành tại nơi cơ quan ra quyết định đặt trụ sở. Chỉ chuyển về UBND xã nếu nơi cư trú không có cơ quan cùng cấp.
 
 ## Đừng để quá hạn mà không đến nhận
 
-Luật Xử lý vi phạm hành chính, Điều 126, và Luật Trật tự, an toàn giao thông đường bộ, Điều 62 khoản 5, quy định giấy phép lái xe đã quá thời hạn tạm giữ hoặc hết thời hiệu thi hành quyết định mà người vi phạm không đến nhận, không có lý do chính đáng, thì bị chuyển cho cơ quan cấp để thu hồi. Thời hiệu thi hành quyết định xử phạt là một năm (Điều 74).
+Luật Xử lý vi phạm hành chính, Điều 126, và Luật Trật tự, an toàn giao thông đường bộ, Điều 62 khoản 5, quy định giấy phép lái xe đã quá thời hạn tạm giữ hoặc hết thời hiệu thi hành quyết định mà người vi phạm không đến nhận, không có lý do chính đáng, thì bị chuyển cho cơ quan cấp để thu hồi. Điều 74 quy định thời hiệu thi hành thường là một năm từ ngày ra quyết định; cố tình trốn tránh hoặc trì hoãn thì tính lại. Đây không phải thời hạn tước bằng.
 
 Điều 62 khoản 4 cũng quy định chưa cấp, đổi, cấp lại giấy phép lái xe cho người chưa giải quyết xong vụ việc vi phạm. Vì vậy, hãy nộp phạt đầy đủ trước khi đi nhận bằng. Nếu không đồng ý với quyết định, có quyền khiếu nại hoặc khởi kiện như bài [không đồng ý quyết định xử phạt nồng độ cồn](/an-toan-phap-ly/2026/10/15/khong-dong-y-quyet-dinh-xu-phat-vi-pham-nong-do-con-khieu-nai-hoac-khoi-kien-the/ "Không đồng ý quyết định xử phạt nồng độ cồn") hướng dẫn.
 
 ## Ghi chú về nguồn
 
-Thông tin pháp lý theo Luật Xử lý vi phạm hành chính (văn bản hợp nhất năm 2026), [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) (Điều 58, Điều 62), Nghị định 168/2024/NĐ-CP được sửa đổi bởi Nghị định 238/2026/NĐ-CP, Nghị định 118/2021/NĐ-CP và Thông tư 73/2024/TT-BCA. Quy định và thủ tục có thể thay đổi; hãy hỏi trực tiếp đơn vị đã xử lý vụ việc. Bài không thay cho tư vấn pháp lý.
+Thông tin pháp lý theo Luật Xử lý vi phạm hành chính (Văn bản hợp nhất 171/2026/VBHN-LQ-VPQH), [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) (Điều 58, Điều 62), Nghị định 168/2024/NĐ-CP được sửa đổi bởi Nghị định 238/2026/NĐ-CP, Nghị định 118/2021/NĐ-CP và Thông tư 73/2024/TT-BCA. Quy định và thủ tục có thể thay đổi; hãy hỏi trực tiếp đơn vị đã xử lý vụ việc. Bài không thay cho tư vấn pháp lý.
 
 Cho Thuê Xe Máy Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674. Trên bảng giá, Honda Wave và Honda Click có giá ngày 150.000 đồng, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng; tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt.
 

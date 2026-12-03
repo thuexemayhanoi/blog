@@ -17,7 +17,7 @@ writer_session: s-claude-w3
 
 Đền Quan Đế Hàng Buồm là cách nhiều người gọi ngôi đền ở số 28 phố Hàng Buồm trong phố cổ Hà Nội, nơi một nguồn ghi thờ Quan Thánh Đế. Người chạy xe máy quanh khu Hồ Gươm thường biết các đền lớn hơn, nên ngôi đền này dễ bị bỏ qua dù chỉ cách vài bước chân khỏi lối đi quen thuộc. Bài tổng hợp theo các nguồn: đền nằm ở đâu và đừng nhầm với điểm nào, giờ mở cửa và vé điện tử, chuyện gửi xe ở rìa phố cổ rồi đi bộ vào, những gì có thể thấy trong đền và cách ứng xử nơi thờ tự. Thông tin tham khảo các nguồn tra cứu tháng 10 năm 2026, có thể thay đổi; hãy kiểm tra lại trước chuyến đi.
 
-Bài không xác minh được chỗ gửi xe gần đền, nội quy riêng của đền và mức vé hiện hành, còn giờ mở cửa chỉ có một nguồn. Những điều thuộc về tiệm thuê xe đều là điều xác nhận trực tiếp.
+Bài chưa xác minh bãi gửi xe sát đền, nội quy hay lịch mở cửa từng ngày. Giá tham quan có trong nghị quyết Hà Nội, đối chiếu thông báo tại cổng trước khi đi.
 
 ## Đền Quan Đế Hàng Buồm: ngôi đền ở số 28 phố Hàng Buồm
 
@@ -35,11 +35,11 @@ Vì chỉ có một nguồn cho phần kiến trúc, bài không bình luận th
 
 Một bài báo tháng 1 năm 2026 ghi giờ tham quan mỗi ngày gồm buổi sáng từ 8h đến 12h và buổi chiều từ 13h30 đến 17h30, riêng tối thứ Sáu, thứ Bảy và Chủ nhật có thêm khung từ 19h đến 21h30. Đây là nguồn duy nhất về giờ giấc mà bài tìm được, và giờ có thể thay đổi theo mùa, dịp lễ hoặc đợt sắp xếp lại điểm tham quan.
 
-Một nguồn khác ghi từ tháng 7 năm 2025 một số điểm trong phố cổ tạm dừng đón khách nhưng không nói rõ điểm nào. Vì vậy, nếu đi riêng để ghé đền, hãy xác nhận giờ và việc đón khách trước khi đi, nhất là khi bạn đã thuê xe theo giờ hẹn.
+Thông báo tu bổ năm 2025 của Ban quản lý nêu Đền Quan Đế, 28 Hàng Buồm, trong các điểm tạm dừng đón khách. Thông báo cũ không xác nhận đền đang đóng hay mở hôm nay.
 
 ## Vé điện tử: thu theo lượt và theo điểm
 
-Theo các nguồn, từ giữa tháng 1 năm 2026 thành phố thu phí tham quan một số di tích phố cổ bằng vé điện tử, tính theo lượt và theo từng điểm, và đền Quan Đế thuộc diện ấy. Bài không nêu mức vé vì mức có thể được điều chỉnh. Hãy xem mức hiện hành ở kênh bán vé chính thức hoặc hỏi tại cổng.
+Phụ lục Nghị quyết 66/2025/NQ-HĐND liệt kê Đền Quan Đế, 28 Hàng Buồm, trong biểu thu tham quan di tích. Hãy kiểm tra thông báo tại cổng và trường hợp miễn, giảm trước khi mua vé.
 
 Các nguồn cũng ghi có những ngày lễ lớn thành phố không thu vé ở nhiều điểm, nhưng lịch này đổi theo từng năm; hãy xem thông báo mới nhất và chuẩn bị điện thoại có mạng để mua vé điện tử.
 

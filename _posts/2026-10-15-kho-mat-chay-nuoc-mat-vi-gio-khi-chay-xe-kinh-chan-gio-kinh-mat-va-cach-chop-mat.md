@@ -81,7 +81,7 @@ Chạy dọc đê sông Hồng từ Long Biên lên Tây Hồ chẳng hạn, hã
 
 ## Khi nào nên hỏi bác sĩ hoặc dược sĩ
 
-Bài viết chia sẻ kinh nghiệm đi xe, không phải lời khuyên y khoa và không dùng để chẩn đoán. Cảm giác khô, cay do gió thường dịu đi sau khi nghỉ và ra khỏi chỗ gió. Nếu mắt đỏ, đau, khô hoặc cộm kéo dài nhiều ngày, nhìn mờ không hết sau khi nghỉ, hoặc nghi có dị vật bay vào mắt, hãy đến bác sĩ mắt để được kiểm tra, đừng tự dụi hay tự xử lý.
+Nếu mắt đỏ kèm đau, hoặc đỏ khi đang đeo kính áp tròng, hãy đi khám sớm. Giảm thị lực, đau khi nhìn ánh sáng hoặc dị vật trong mắt cần được đánh giá khẩn. Không tiếp tục lái nếu nhìn không rõ.
 
 Về thuốc nhỏ mắt hay nước mắt nhân tạo, bài này không gợi ý loại nào. Muốn dùng, hãy hỏi dược sĩ hoặc bác sĩ để được tư vấn đúng với tình trạng mắt của bạn.
 

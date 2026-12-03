@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Xe đạp điện có phải đăng ký và gắn biển số không là câu nhiều người hỏi khi thuê một chiếc để đi quanh Hồ Gươm hay sang Long Biên. Câu trả lời phụ thuộc vào việc chiếc xe có thật sự là xe đạp điện theo định nghĩa của luật hay không. Bài này đọc lại vài điều khoản, chỉ ra chỗ dễ nhầm và gợi ý giấy tờ nên mang khi đi phố.
+Xe đạp điện có phải đăng ký không? Xe đạp điện đúng nghĩa xe đạp máy không thuộc nhóm phải đăng ký và gắn biển số theo khoản 1 Điều 35. Xe máy điện thuộc nhóm xe cơ giới thì phải đăng ký, kể cả khi kiểu dáng giống xe đạp điện. Hãy đối chiếu cách động cơ trợ lực và thông tin phân loại trong giấy tờ kỹ thuật, thay vì căn cứ vào tên nơi bán đặt cho xe.
 
 ## Xe đạp điện có phải đăng ký: luật xếp nó vào nhóm nào
 

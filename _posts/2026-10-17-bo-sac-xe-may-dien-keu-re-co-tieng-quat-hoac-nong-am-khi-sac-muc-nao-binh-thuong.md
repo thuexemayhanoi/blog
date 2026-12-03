@@ -15,7 +15,7 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
-Cắm sạc xong, bạn nghe cục sạc phát ra tiếng vù vù, sờ vào thấy ấm, và bắt đầu lo. Bộ sạc xe máy điện kêu hay nóng khi sạc có lúc là bình thường, có lúc là dấu hiệu phải rút điện ngay. Ranh giới giữa hai trường hợp không phải lúc nào cũng rõ, và mỗi loại bộ sạc lại khác nhau. Bài này dựa trên hướng dẫn sử dụng của VinFast, Dat Bike và khuyến cáo của lực lượng phòng cháy để giúp bạn phân biệt.
+Cắm sạc xong, bạn nghe cục sạc phát ra tiếng vù vù, sờ vào thấy ấm, và bắt đầu lo. Bộ sạc xe máy điện kêu hay nóng khi sạc có lúc là bình thường, có lúc là dấu hiệu phải dừng sạc. Không chạm phích đang nóng chảy, tóe tia lửa hoặc có khói. Ranh giới giữa hai trường hợp không phải lúc nào cũng rõ, và mỗi loại bộ sạc lại khác nhau. Bài này dựa trên hướng dẫn sử dụng của VinFast, Dat Bike và khuyến cáo của lực lượng phòng cháy để giúp bạn phân biệt.
 
 ## Bộ sạc xe máy điện kêu: tiếng quạt khác tiếng rè lạ
 
@@ -25,7 +25,7 @@ Nhưng không phải bộ sạc nào cũng có quạt. Dat Bike nói bộ sạc 
 
 - Tiếng quạt đều, nhẹ trên bộ sạc có khe thoát gió: thường không đáng lo.
 - Tiếng quạt kêu to bất thường, lạch cạch: VnExpress coi đây là dấu hiệu cần để ý, có thể quạt bẩn hoặc hỏng.
-- Tiếng rè, rít, lách tách mới xuất hiện, nhất là kèm mùi: rút sạc và báo chủ xe.
+- Tiếng rè, rít, lách tách mới xuất hiện, nhất là kèm mùi: ngừng sạc. Không rút phích bằng tay nếu phích biến dạng, quá nóng, có tia lửa hoặc có khói.
 - Tiếng xì hay lách tách phát ra từ khối pin, không phải bộ sạc: đây là dấu hiệu nguy hiểm, tránh xa và gọi 114.
 
 ## Nóng ấm bao nhiêu là bình thường
@@ -54,7 +54,7 @@ Hướng dẫn VinFast ghi phải ngừng sạc ngay khi thấy mùi hoặc khó
 - Phích cắm, ổ cắm nóng, đổi màu hay chảy nhựa. VnExpress từng đăng trường hợp phích chuyển chảy nhựa chỉ sau vài phút sạc.
 - Bộ sạc nóng rất nhanh ngay sau khi cắm.
 
-Thứ tự rút: tắt xe, rút phích điện khỏi ổ, rồi rút giắc sạc khỏi xe; không cầm khi tay ướt. Nếu đã có khói hay lửa, đừng chạm vào, ngắt cầu dao tổng nếu làm được an toàn, đưa mọi người ra xa và gọi 114. Cổng sạc trên xe cháy xém, lỏng thì xem thêm bài [cổng sạc xe máy điện bị lỏng, cháy xém hoặc dính nước](/xe-may/2026/10/14/cong-sac-xe-may-dien-bi-long-chay-xem-hoac-dinh-nuoc-nhan-biet-va-dung-sac-dung/ "Cổng sạc xe máy điện bị lỏng, cháy xém").
+Chỉ rút sạc theo hướng dẫn khi ổ, phích và dây còn nguyên, không quá nóng, tay khô. Nếu có tia lửa, chảy nhựa hoặc khói, không chạm vào phích; rời xa, cảnh báo người xung quanh và gọi 114 từ nơi an toàn. Cổng sạc trên xe cháy xém, lỏng thì xem thêm bài [cổng sạc xe máy điện bị lỏng, cháy xém hoặc dính nước](/xe-may/2026/10/14/cong-sac-xe-may-dien-bi-long-chay-xem-hoac-dinh-nuoc-nhan-biet-va-dung-sac-dung/ "Cổng sạc xe máy điện bị lỏng, cháy xém").
 
 ## Sau khi rút: báo chủ xe, đừng tự sửa
 

@@ -27,7 +27,7 @@ So với xe số như Wave, Vision có lợi thế là sàn để chân phẳng,
 
 ## Túi nào nên treo, túi nào để sàn hoặc cốp
 
-Móc trước được làm cho đồ nhẹ. Không cần nhớ con số nào, chỉ cần một phép thử: nếu bạn xách túi bằng một ngón tay mà thấy mỏi hoặc quai bắt đầu giãn, túi đó không nên treo.
+Móc trước chỉ dành cho đồ nhẹ, gọn. Sổ hướng dẫn Honda Vision mã 4FK44A20 nêu giới hạn 1,5 kg đối với móc treo và hộc phía trong; hãy kiểm tra nhãn hoặc sổ của đúng đời xe đang thuê. Túi dù nhẹ cũng không nên treo nếu cồng kềnh, vướng chân hoặc chạm tay lái.
 
 **Hợp để treo móc:**
 
@@ -40,7 +40,7 @@ Móc trước được làm cho đồ nhẹ. Không cần nhớ con số nào, c
 
 - Thùng sữa, két nước, bao gạo nhỏ, túi trái cây lớn.
 - Túi có đồ cứng góc cạnh như nồi, chảo, hộp dụng cụ.
-- Đồ nước như canh, phở mang về: đặt đứng trên sàn, kẹp nhẹ giữa hai bàn chân.
+- Đồ nước như canh, phở: đậy kín và xếp chắc; không kẹp giữa hai chân nếu làm mất chỗ đặt chân hoặc che thao tác điều khiển.
 
 **Nên cho vào cốp dưới yên:**
 
@@ -82,7 +82,7 @@ Giả sử bạn ở trọ gần phố Ngọc Lâm, Long Biên, và đi chợ bu
 
 - Túi rau nhẹ: treo móc, quai xoắn ngắn, miệng buộc gọn.
 - Thịt đã gói kín: cho vào cốp, nằm phẳng dưới đáy, tránh để chung với rau.
-- Túi trái cây và chai dầu: đặt đứng trên sàn để chân, đồ nặng sát yếm, hai bàn chân kẹp nhẹ hai bên.
+- Túi trái cây và chai dầu: để trong chỗ chứa phù hợp, xếp chắc và không quá tải; nếu không đủ chỗ, chia chuyến thay vì kẹp bằng bàn chân.
 
 Trên đường về qua cầu Long Biên hay dốc lên cầu Chương Dương, đi đều ga, lên dốc không cần thốc ga, xuống dốc nhả ga sớm. Túi rau trên móc gần như không lắc, còn đồ nặng nằm thấp nên xe không bị kéo lệch.
 

@@ -27,7 +27,7 @@ Báo hiệu đường bộ hiện thực hiện theo QCVN 41:2024/BGTVT, ban hà
 - **ĐT là đường tỉnh**: cũng nền trắng, chữ và viền đen, thường dẫn về làng xã, khu du lịch ngoại thành.
 - **CT là đường cao tốc**, ví dụ CT.01, CT.04: nền vàng huỳnh quang, chữ và viền đen.
 
-Chỉ cần nhớ: ô trắng là đường thông thường, ô vàng là cao tốc. Với người đi xe máy, màu ô mã hiệu quan trọng hơn cả tên tỉnh in to trên biển.
+Ô vàng ghi CT báo hướng liên quan đến cao tốc. Ô trắng cho biết loại đường, không xác nhận xe máy được đi: vẫn phải đọc biển cấm và biển phân làn tại lối rẽ.
 
 ## Đọc một biển chỉ hướng đường từ trên xuống
 
@@ -38,7 +38,7 @@ Khi còn cách nút giao một quãng, hãy đọc theo thứ tự:
 1. **Mũi tên:** đi thẳng, rẽ trái hay rẽ phải.
 2. **Địa danh và cự ly:** tên nơi đến, kèm số km còn lại.
 3. **Ô mã hiệu:** QL, ĐT hay CT, số hiệu tuyến là bao nhiêu.
-4. **Màu ô:** trắng thì đi được, vàng thì bỏ hướng đó.
+4. **Màu ô và biển cấm:** ô trắng không tự cho phép xe máy đi; tránh lối vào cao tốc và kiểm tra biển cấm, biển phân làn ở mọi hướng.
 
 Một biển có thể ghi cùng một địa danh ở hai mũi tên, mỗi mũi tên kèm một mã hiệu khác nhau: đó là hai tuyến song song cùng tới một nơi. Các biển chỉ dẫn khác được giải thích trong bài [biển chỉ dẫn và biển phụ hiểu thế nào](/an-toan-phap-ly/2026/09/28/bien-chi-dan-va-bien-phu-hieu-the-nao/).
 
@@ -46,7 +46,7 @@ Một biển có thể ghi cùng một địa danh ở hai mũi tên, mỗi mũi
 
 Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15) quy định xe mô tô, xe gắn máy không được đi trên đường cao tốc. Xe tay ga hay xe số thuê ở tiệm đều thuộc nhóm này.
 
-Trên cao tốc, biển chỉ dẫn giao thông thường nền xanh lá cây, chữ trắng; biển IE.452 "Bắt đầu đường cao tốc" cũng vậy. Nếu thấy biển này trước mặt, bạn đã đi sai: dừng sát lề phải an toàn, không quay đầu hay lùi giữa dòng xe, rồi gọi cửa hàng để được hướng dẫn.
+Trên cao tốc, biển chỉ dẫn giao thông thường nền xanh lá cây, chữ trắng; biển IE.452 "Bắt đầu đường cao tốc" cũng vậy. Thấy biển này trước mặt thì đừng đi qua để vào cao tốc. Nếu đã lỡ vào, không phanh gấp, quay đầu, lùi xe hoặc tự dừng trong làn đang lưu thông. Điều 25 chỉ cho dừng, đỗ tại nơi quy định, trừ sự cố hoặc tình thế bất khả kháng. Báo Cảnh sát giao thông hoặc đơn vị quản lý tuyến khi có thể liên hệ an toàn.
 
 Lối lên cao tốc thường có biển cấm xe máy, nhưng ô vàng CT ở ngã ba phía trước đã là lời báo sớm hơn. Các biển cấm hay gặp có trong bài [biển báo cấm xe máy thường gặp](/an-toan-phap-ly/2026/09/28/bien-bao-cam-xe-may-thuong-gap/).
 
@@ -72,7 +72,7 @@ Xe máy lên Hòa Bình theo QL.6 qua Hà Đông, Chương Mỹ, Xuân Mai. Trê
 
 ## Ô trắng ghi ĐT: ngã rẽ dễ bỏ sót
 
-Đường tỉnh cho xe máy đi bình thường, nhưng hẹp hơn quốc lộ, đi xuyên làng và nhiều ngã ba nhỏ. Chạy về phía Ba Vì hay Mỹ Đức, bạn sẽ chuyển từ ô QL sang ô ĐT ở một nút giao nào đó; lỡ biển ấy là chạy quá chỗ rẽ vài km mà không biết.
+Ký hiệu ĐT chỉ loại đường, không thay biển cấm xe. Một số đoạn đường tỉnh hẹp, đi xuyên làng và có nhiều ngã ba nhỏ. Chạy về phía Ba Vì hay Mỹ Đức, bạn sẽ chuyển từ ô QL sang ô ĐT ở một nút giao nào đó; lỡ biển ấy là chạy quá chỗ rẽ vài km mà không biết.
 
 Tôi hay dặn khách ghi sẵn chuỗi mã tuyến, ví dụ "QL.6 rồi rẽ ĐT", kèm tên xã nơi phải rẽ. Gặp biển, chỉ cần dò số hiệu có khớp chuỗi đã ghi không. Đường tỉnh vẫn có biển cấm và biển phụ, đọc kỹ để biết lệnh áp dụng cho loại xe nào.
 

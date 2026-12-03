@@ -24,7 +24,7 @@ Cầu Thăng Long là cây cầu hai tầng bắc qua sông Hồng, đưa vào s
 - **Tầng trên:** mặt đường dành cho ô tô, nối liền với hướng đi Nội Bài.
 - **Tầng dưới:** ở giữa là đường sắt, hai bên là hai làn hẹp dành cho xe máy và xe thô sơ, ngăn với đường sắt bằng lan can.
 
-Với người đi xe máy, qua cầu Thăng Long luôn có nghĩa là đi tầng dưới.
+Khi không có phân luồng khác tại chỗ, xe máy đi theo phần đường tầng dưới.
 
 ## Vì sao xe máy không được chạy lên mặt cầu ô tô
 
@@ -62,8 +62,8 @@ Lối rẽ có thể được điều chỉnh tạm thời khi sửa chữa cầ
 
 - **Đi một hàng, không vượt nhau.** Khoản 6 Điều 14 Luật 36/2024 xếp cầu hẹp có một làn đường vào nơi không được vượt; làn xe máy ở đây hẹp, nên cứ bám theo xe trước.
 - **Bật đèn** để người khác dễ nhận ra bạn, vì phần dưới mặt cầu thường tối hơn ngoài trời.
-- **Không dừng, không đỗ trên cầu.** Khoản 4 Điều 18 liệt kê trên cầu là nơi không được dừng, đỗ xe.
-- **Không quay đầu.** Khoản 4 Điều 15 cấm quay đầu xe trên cầu, đầu cầu.
+- **Không dừng, không đỗ trên cầu.** Điểm c khoản 4 Điều 18 cấm dừng, đỗ trên cầu, trừ nơi được phép theo tổ chức giao thông.
+- **Không quay đầu.** Khoản 4 Điều 15 cấm quay đầu trên cầu, đầu cầu, trừ khi có hiệu lệnh hoặc biển báo tạm.
 - **Giữ chắc tay lái khi tàu chạy qua**, nhìn thẳng phía trước, không ngoái sang đường sắt.
 
 Trời mưa thì mặc áo mưa trước khi lên cầu, đừng dừng giữa cầu để mặc.

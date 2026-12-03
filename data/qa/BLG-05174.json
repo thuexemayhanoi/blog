@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1275,
+  "word_count": 1213,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-nguoi-ngoai-tinh-tam-tru-o-ha-noi-mua-xe-may-dang-ky-xe-tai-noi-tam-tru-hay-phai.md",
-  "content_sha256": "c7fdd07300c0192bb10074c74ff782907e0909902abc0dfe51ceb502696d74eb",
+  "content_sha256": "6a4d65ebc8eeb9ed310f3b137880887e661ea28e05b3708bb83806d814a54581",
   "matrix_row_sha256": "cd9e388062d4086a7d6b51d0b7f015c464a3dfe9446627f7147270cab7a199ca",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T12:18:06+00:00"
+  "published_at": "2026-10-17T12:18:06+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "P1 /blog: nguồn luật hiện hành và ý định tìm kiếm",
+    "reason": "Nguồn chính thức và truy vấn Search Console đã đối chiếu; không đổi title, meta, URL, heading hoặc link hiện hành",
+    "approval_ref": "Chủ website duyệt 03/12/2026: tiếp tục từ 499b85e0, tự xử lý P0–P3; giữ title, meta, homepage và URL",
+    "batch_id": "revise-20261203-p1-resume-01",
+    "revised_at": "2026-12-03T08:57:54+00:00",
+    "previous_evidence_sha256": "6fe821f2ef8559db286b096c39856c5ae28bdce4e1d53c3183d5cfeed9bd0caf",
+    "previous_content_sha256": "c7fdd07300c0192bb10074c74ff782907e0909902abc0dfe51ceb502696d74eb",
+    "previous_matrix_row_sha256": "cd9e388062d4086a7d6b51d0b7f015c464a3dfe9446627f7147270cab7a199ca",
+    "new_content_sha256": "6a4d65ebc8eeb9ed310f3b137880887e661ea28e05b3708bb83806d814a54581",
+    "edit_count": 5,
+    "edits_sha256": "3283f6630c96c24f2f367368237d3c09568bb6c0847f91f13b1336c8025060d9",
+    "chars_changed": 1301,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "499b85e0db192c1b8e8bc9a2a3382b1d3b3211d5",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }
