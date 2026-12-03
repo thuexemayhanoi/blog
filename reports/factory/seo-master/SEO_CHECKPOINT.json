@@ -4,7 +4,7 @@
  "updated_at": "2026-12-03T15:22:56+07:00",
  "branch": "dot/seo-backlog-20261203 (draft PR #233)",
  "base_main_sha": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
- "last_commit_sha": "836ea9bef55b6976f80008538ad0cbab777a459c (last durable checkpoint parent before this report)",
+ "last_commit_sha": "ea27f5b868d8501c78085c23b075fd42ac2108bb (Master Matrix/workbook checkpoint; audit-only follow-up adjacent)",
  "read_first": [
   "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
   "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -248,8 +248,8 @@
   "content_fix_historical_flagged_ids_resolved": 78,
   "content_upgrade_historical_ids_with_evidence": 8,
   "artifact": "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
-  "quality_gate_pr_233": "Not yet verified",
-  "workbook_regeneration": "Not yet verified",
+  "quality_gate_pr_233": "Awaiting required checks on exact latest head",
+  "workbook_regeneration": "25 sheets; opens successfully; owner decisions last",
   "new_legacy_link_articles": 18,
   "new_internal_links": 18,
   "local_full_validation": "PASS, 0 errors and 0 warnings, live sitemap compared",
@@ -258,6 +258,14 @@
   "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
   "gsc_snapshot_urls": 4665,
   "release_verified": false,
-  "pr": "https://github.com/thuexemayhanoi/blog/pull/233"
+  "pr": "https://github.com/thuexemayhanoi/blog/pull/233",
+  "browser_qa": {
+   "chromium": "133/133 PASS",
+   "firefox": "133/133 PASS",
+   "webkit": "133/133 PASS"
+  },
+  "technical_regression": "10/10 built PASS; fixed 1 false positive in UTC lastmod audit",
+  "publish_verify": "Full rerun pending with PYTHONDONTWRITEBYTECODE=1",
+  "latest_evidence": "reports/factory/seo-master/autopilot/qa-2026-12-03.json"
  }
 }

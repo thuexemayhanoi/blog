@@ -25,6 +25,13 @@
 - LEGAL_REVIEW đợt này: đã đọc nguồn chính thức cho 10 ID ưu tiên, sửa chắc 3 ID BLG-04583, BLG-04610 và BLG-05606. Giữ mở phần còn lại và các tuyên bố không thuộc phạm vi đã sửa; xem `legal-review-2026-12-03.csv`.
 - B02 tái lập hàng đợi 30 ID từ snapshot mới, không phải danh sách cũ. PageRank nội bộ dùng đồ thị Jekyll và hệ số 0,85 (không phải điểm Google), loại stub/URL noindex; xem CSV trong thư mục này.
 
+## Kết quả kiểm thử bản build cuối
+
+- Jekyll 3.10.0 UTC PASS: 8.528 HTML; regression 10/10; Chromium/Firefox/WebKit mỗi trình duyệt 133/133. Secret scan: 0; soak cục bộ PASS.
+- Đã sửa dương tính giả SITEMAP_LASTMOD_FUTURE của audit (ngày 30/11 ghim cứng); kiểm UTC 6/6 và chạy audit lại 8.528 trang. Không đổi sitemap.
+- Matrix: 305 TODO (P0: 0, P1: 133, P2: 108, P3: 64), 14 BLOCKED (P1: 1, P2: 13). Các số là trạng thái theo URL, không cộng với sổ quyết định theo ID.
+- Xem qa-2026-12-03.json; chưa xác nhận full publish verify và Quality Gate chính xác cho head mới. Không merge/deploy; production vẫn 0a8c4c01.
+
 ## Chủ website quyết định / ngoại lệ khóa
 
 - ISS-07 title/meta; ISS-10 đổi URL; ISS-11 ảnh thật; ISS-18 nhánh (không xóa); 10 REVIEW trên; không khởi động 10K.

@@ -1,0 +1,305 @@
+{
+ "date_utc": "2026-12-03",
+ "source_sha": "f4a0661a22d9db506109b204a0c49c073412b54c",
+ "changed_articles": 27,
+ "revised_rescore_pass": 9,
+ "legacy_link_check_pass": 18,
+ "links_added": 18,
+ "jekyll": "3.10.0; UTC; PASS; 8528 HTML",
+ "full_validation": {
+  "scope": "full",
+  "sections_run": [
+   "required_files",
+   "taxonomy",
+   "inventory_structure",
+   "inventory_legacy_urls",
+   "live_sitemap",
+   "layout_data",
+   "hubs",
+   "state_report",
+   "matrix_structure",
+   "slug_policy",
+   "matrix_legacy_inventory",
+   "matrix_published_files",
+   "qa_evidence",
+   "writer_registry"
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "blocked": 0,
+  "expect_txn_phase": null
+ },
+ "browser_qa": {
+  "chromium": {
+   "PASS": 133,
+   "FAIL": 0
+  },
+  "firefox": {
+   "PASS": 133,
+   "FAIL": 0
+  },
+  "webkit": {
+   "PASS": 133,
+   "FAIL": 0
+  }
+ },
+ "built_checks": {
+  "check-regressions.py": "PASS  H1   trang chủ khớp bản đã duyệt\nPASS  H2   canonical sai/thiếu: 0 []; H1 != 1: 0 []\nPASS  H3   trang có >1 <link rel=icon>: 0 []\nPASS  H4   phân trang > 60 liên kết: 0 []\nPASS  H8   & trần trong head: 0 []\nPASS  H7a  bài thiếu breadcrumb: 0 []\nPASS  H5   hub/pillar mỏng (< 60 từ giới thiệu): 0 []\nPASS  H6   hub có dữ liệu lead nhưng không in khối: 0 []\nPASS  H7b  sitemap chứa noindex/404: []; tổng URL 7118\nPASS  H7c  lastmod != dateModified: 0 []; đã so 6320 URL\n\nKẾT QUẢ: PASS (10/10 bất biến)",
+  "check-built-links.py": "MODE            : site:/workspace/scratch/b3acbffe5419/seo-tmp/final-build\nPAGES_SCANNED   : 8529\nLINKS_SCANNED   : 850789\nINTERNAL_404   : 0\nDOUBLE_BASEURL : 0\nMISSING_BASEURL: 0\nBROKEN_ASSET_INTERNAL: 0\nREDIRECT_LOOP  : 0\nLEGACY_DOMAIN  : 0\nMATRIX_BAD_ROUTE: 0\n\n\nPASS: mọi liên kết nội bộ trên site đã build đều resolve.",
+  "faq_parity_check.py": "pages scanned: 8528, pages with FAQ: 2, errors: 0",
+  "check-slug-redirects.py": "registry=1408 đã_gỡ=0 liên_kết_tới_trang_chuyển_hướng=1 (từ 1 trang) ngưỡng=1 liên_kết_tới_URL_đã_gỡ=0 lỗi=0\nOK: di trú slug — mọi trang cũ = HTTP 200 + meta refresh 0s + canonical mới; trang mới hợp lệ (KHÔNG phải 301)",
+  "check-site-urls.py": "permalink(nguồn)=8045 sitemap=7118 không-ASCII đóng băng=483 (đã rời sitemap: 0) lỗi=0\nOK: URL sạch — permalink không trùng, ASCII; sitemap không trùng, canonical tự trỏ, không chuyển hướng/noindex"
+ },
+ "seo_audit": {
+  "pages_html_total": 8528,
+  "real_pages": 7120,
+  "redirect_stubs": 1408,
+  "page_types": {
+   "404": 1,
+   "article": 6320,
+   "stub": 1408,
+   "hub": 56,
+   "listing": 721,
+   "pillar": 7,
+   "static": 14,
+   "home": 1
+  },
+  "sitemap_urls": 7118,
+  "registry_rows": 1408,
+  "issue_rows_by_priority": {
+   "P3": 5484,
+   "P2": 2472
+  },
+  "urls_with_issue_by_priority": {
+   "P3": 5273,
+   "P2": 1265
+  },
+  "click_depth_distribution": {
+   "0": 1,
+   "1": 85,
+   "2": 1888,
+   "3": 4912,
+   "4": 188,
+   "5": 45
+  },
+  "article_word_count": {
+   "n": 6320,
+   "min": 753,
+   "median": 1255,
+   "max": 2188
+  },
+  "external_hosts_top": [
+   [
+    "zalo.me",
+    34879
+   ],
+   [
+    "wa.me",
+    28487
+   ],
+   [
+    "maps.app.goo.gl",
+    28482
+   ],
+   [
+    "www.facebook.com",
+    7120
+   ],
+   [
+    "www.tripadvisor.com.vn",
+    7120
+   ],
+   [
+    "about.me",
+    7120
+   ],
+   [
+    "www.pinterest.com",
+    7120
+   ],
+   [
+    "vanban.chinhphu.vn",
+    2442
+   ],
+   [
+    "luatvietnam.vn",
+    91
+   ],
+   [
+    "www.csgt.vn",
+    67
+   ],
+   [
+    "datafiles.chinhphu.vn",
+    47
+   ],
+   [
+    "vietnamtourism.gov.vn",
+    45
+   ],
+   [
+    "cdn.honda.com.vn",
+    45
+   ],
+   [
+    "dichvucong.gov.vn",
+    44
+   ],
+   [
+    "congbao.chinhphu.vn",
+    44
+   ]
+  ],
+  "issues": [
+   {
+    "area": "duplicate",
+    "issue": "H1_DUPLICATE",
+    "priority": "P2",
+    "rows": 780,
+    "urls": 780
+   },
+   {
+    "area": "links",
+    "issue": "NO_EDITORIAL_INBOUND_LINK",
+    "priority": "P2",
+    "rows": 722,
+    "urls": 722
+   },
+   {
+    "area": "canonical",
+    "issue": "CANONICAL_NON_ASCII_PATH",
+    "priority": "P2",
+    "rows": 483,
+    "urls": 483
+   },
+   {
+    "area": "url",
+    "issue": "URL_NON_ASCII_OR_SPACE",
+    "priority": "P2",
+    "rows": 483,
+    "urls": 483
+   },
+   {
+    "area": "content",
+    "issue": "ARTICLE_NO_INTERNAL_LINK_IN_BODY",
+    "priority": "P2",
+    "rows": 3,
+    "urls": 3
+   },
+   {
+    "area": "links",
+    "issue": "LINK_TO_REDIRECT_STUB",
+    "priority": "P2",
+    "rows": 1,
+    "urls": 1
+   },
+   {
+    "area": "meta",
+    "issue": "TITLE_TOO_LONG",
+    "priority": "P3",
+    "rows": 4457,
+    "urls": 4457
+   },
+   {
+    "area": "meta",
+    "issue": "DESC_TOO_SHORT",
+    "priority": "P3",
+    "rows": 721,
+    "urls": 721
+   },
+   {
+    "area": "meta",
+    "issue": "DESC_TOO_LONG",
+    "priority": "P3",
+    "rows": 174,
+    "urls": 174
+   },
+   {
+    "area": "schema",
+    "issue": "ARTICLE_HEADLINE_GT_110",
+    "priority": "P3",
+    "rows": 114,
+    "urls": 114
+   },
+   {
+    "area": "links",
+    "issue": "EXTERNAL_HTTP_LINK",
+    "priority": "P3",
+    "rows": 12,
+    "urls": 5
+   },
+   {
+    "area": "images",
+    "issue": "IMG_NO_DIMENSIONS",
+    "priority": "P3",
+    "rows": 5,
+    "urls": 1
+   },
+   {
+    "area": "index",
+    "issue": "NOINDEX_PAGE",
+    "priority": "P3",
+    "rows": 1,
+    "urls": 1
+   }
+  ],
+  "jsonld_types_by_page_type": {
+   "404|BreadcrumbList": 1,
+   "404|LocalBusiness": 1,
+   "404|Organization": 1,
+   "404|WebSite": 1,
+   "article|BlogPosting": 6320,
+   "article|BreadcrumbList": 6320,
+   "article|LocalBusiness": 6320,
+   "article|Organization": 6320,
+   "article|WebSite": 6320,
+   "home|LocalBusiness": 1,
+   "home|Organization": 1,
+   "home|WebSite": 1,
+   "hub|BreadcrumbList": 56,
+   "hub|LocalBusiness": 56,
+   "hub|Organization": 56,
+   "hub|WebSite": 56,
+   "listing|BreadcrumbList": 721,
+   "listing|LocalBusiness": 721,
+   "listing|Organization": 721,
+   "listing|WebSite": 721,
+   "pillar|BreadcrumbList": 7,
+   "pillar|LocalBusiness": 7,
+   "pillar|Organization": 7,
+   "pillar|WebSite": 7,
+   "static|BreadcrumbList": 14,
+   "static|LocalBusiness": 14,
+   "static|Organization": 14,
+   "static|WebSite": 14
+  }
+ },
+ "utc_sitemap_audit_fix": "6/6 cases PASS; P3 false positive removed by correcting audit clock; sitemap unchanged",
+ "secrets": "Working tree and new branch git range through f4a0661: 0 findings",
+ "soak": "20 rounds PASS locally",
+ "publish_verify": "First run without workflow env failed the refill-purity test; isolated retry 21/21 with workflow env. Full rerun pending.",
+ "github_gate": "Required on exact draft head; baseline success is not PR evidence.",
+ "production": "No new deploy; remains 0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
+ "matrix_open": {
+  "P0": {
+   "TODO": 0,
+   "BLOCKED": 0
+  },
+  "P1": {
+   "TODO": 133,
+   "BLOCKED": 1
+  },
+  "P2": {
+   "TODO": 108,
+   "BLOCKED": 13
+  },
+  "P3": {
+   "TODO": 64,
+   "BLOCKED": 0
+  }
+ },
+ "artifact_sha256": {
+  "MASTER_SEO_MATRIX.csv": "078c5f379fcbb97840ad3f4969254ca29b9ed5edaeae781cf73f0c6976bb9c61",
+  "Master-SEO-Matrix.xlsx": "a913e67dea423780ed6bd4a4308446f6e683130861f4dda3a6a30473842a5eab"
+ }
+}

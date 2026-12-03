@@ -7,6 +7,7 @@ Read-only on site and repo.
 """
 import collections
 import csv
+from datetime import date, datetime, timezone
 import json
 import os
 import re
@@ -17,6 +18,7 @@ import xml.etree.ElementTree as ET
 SITE, INDEX, OUT = sys.argv[1].rstrip('/'), sys.argv[2], sys.argv[3]
 REPO = sys.argv[sys.argv.index('--repo') + 1] if '--repo' in sys.argv else os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HOST = 'https://blog.thuexemaynguyentu.com'
+AUDIT_NOW_UTC = datetime.now(timezone.utc)
 os.makedirs(OUT, exist_ok=True)
 
 pages = [json.loads(l) for l in open(INDEX, encoding='utf-8')]
@@ -294,7 +296,18 @@ for name in ('sitemap.xml', 'sitemap-core.xml'):
     lastmods = [(e.text or '').strip() for e in root.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod')]
     for l in locs:
         sm_urls.append((name, l))
-    fut = [x for x in lastmods if x[:10] > '2026-11-30']
+    def is_future_lastmod(value):
+        try:
+            if len(value) == 10:
+                return date.fromisoformat(value) > AUDIT_NOW_UTC.date()
+            stamp = datetime.fromisoformat(value.replace('Z', '+00:00'))
+            if stamp.tzinfo is None:
+                stamp = stamp.replace(tzinfo=timezone.utc)
+            return stamp > AUDIT_NOW_UTC
+        except ValueError:
+            return False
+
+    fut = [x for x in lastmods if is_future_lastmod(x)]
     if fut:
         issues.append(('/' + name, 'file', 'sitemap', 'SITEMAP_LASTMOD_FUTURE', 'P3', '%d mục, vd %s' % (len(fut), fut[0])))
 sm_main = set()
