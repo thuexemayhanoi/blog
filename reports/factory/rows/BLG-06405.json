@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06405",
+  "status": "WRITING",
+  "title": "Xuống bến xe khách Yên Sở mới khai trương: sang Bồ Đề, Long Biên nhận xe máy thuê bằng cách nào và hẹn giờ ra sao",
+  "intent": "Người dùng hỏi: «Đi xe khách từ các tỉnh phía Nam lên, nhà xe báo đỗ ở bến Yên Sở mới chứ không phải Giáp Bát; muốn thuê xe máy ở Long Biên thì sang bằng cách nào?». Bài cập nhật việc bến xe khách Yên Sở (phía Nam Hà Nội, cạnh đường gom Vành đai 3) khai trương tháng 10/2026, tiếp nhận dần các tuyến phía Nam trong khi Giáp Bát, Nước Ngầm dừng nhận tuyến mới; hướng dẫn hỏi nhà xe điểm trả khách thật, các cách sang 112 Nguyễn Văn Cừ, Bồ Đề (taxi, xe công nghệ, xe buýt chỉ nêu khi kiểm chứng được), nhắn tiệm hẹn giờ theo giờ xe đến và giờ mở cửa 09:00–21:00, xe đến đêm thì nghỉ rồi sáng nhận xe, mang hành lý thế nào và sau khi nhận xe quay lại phía Nam bằng cầu nào. Không bịa giá cước, số hiệu tuyến buýt hay khoảng cách chính xác. Người đọc là khách từ Thanh Hóa, Nghệ An, Ninh Bình, Nam Định lên Hà Nội bằng xe khách, khác bài thuê xe gần bến Giáp Bát (BLG-00908, BLG-02115) và bài nhận xe từ Mỹ Đình, Giáp Bát, Nước Ngầm (BLG-03067) ở chỗ áp dụng cho đầu mối mới Yên Sở.",
+  "primary_keyword": "thuê xe máy gần bến xe Yên Sở",
+  "secondary_keywords": [
+    "bến xe Yên Sở mới",
+    "từ bến xe Yên Sở sang Long Biên",
+    "xe khách phía Nam về Yên Sở",
+    "nhận xe máy thuê ở Bồ Đề"
+  ],
+  "group": "THUE",
+  "taxonomy": {
+    "parent_id": "P-THUE-XE",
+    "parent_hub": "Thuê xe máy Hà Nội",
+    "parent_hub_url": "/thue-xe/",
+    "child_id": "C-THUE-DIA-DIEM",
+    "child_hub": "Thuê xe theo địa điểm",
+    "child_hub_url": "/thue-xe/thue-theo-dia-diem/"
+  },
+  "expected_url": "/thue-xe/2026/12/03/xuong-ben-xe-khach-yen-so-moi-khai-truong-sang-bo-de-long-bien-nhan-xe-may-thue/",
+  "output_path": "_posts/{date}-xuong-ben-xe-khach-yen-so-moi-khai-truong-sang-bo-de-long-bien-nhan-xe-may-thue.md",
+  "draft_path": "_drafts/2026-12-03-xuong-ben-xe-khach-yen-so-moi-khai-truong-sang-bo-de-long-bien-nhan-xe-may-thue.md",
+  "canonical_url": "/thue-xe/2026/12/03/xuong-ben-xe-khach-yen-so-moi-khai-truong-sang-bo-de-long-bien-nhan-xe-may-thue/",
+  "internal_links_matrix": [
+    "/thue-xe/thue-theo-dia-diem/",
+    "/thue-xe/"
+  ],
+  "commercial_intent": "high",
+  "cannibalization_key": "thue xe may gan ben xe yen so",
+  "word_target": 1200,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "none",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00004",
+      "title": "Thủ tục thuê xe máy ở Hà Nội: quy trình từng bước cho người lần đầu thuê",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/17/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-moi/"
+    },
+    {
+      "id": "BLG-00007",
+      "title": "Đặt xe máy trước từ xa: cách đặt qua Zalo hoặc điện thoại để chủ động chọn xe",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/cach-dat-xe-may-truoc-tu-xa/"
+    },
+    {
+      "id": "BLG-00009",
+      "title": "Chăm sóc dây xích xe máy: nhận biết xích khô và cách xử lý đúng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/cham-soc-day-xich-xe-may/"
+    },
+    {
+      "id": "BLG-00010",
+      "title": "Danh sách kiểm tra xe khi nhận xe thuê: những điểm cần soi kỹ",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/checklist-kiem-tra-xe-khi-nhan-xe-thue/"
+    },
+    {
+      "id": "BLG-00012",
+      "title": "Chọn loại xe cho chuyến đi dài: xe số hay xe ga hợp với đường trường",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/chon-loai-xe-cho-chuyen-di-dai/"
+    },
+    {
+      "id": "BLG-00014",
+      "title": "Danh sách đồ cho chuyến đi một ngày bằng xe máy: gọn nhẹ nhưng đủ dùng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/danh-sach-do-cho-chuyen-di-1-ngay-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00015",
+      "title": "Dấu hiệu xe thuê cần báo cửa hàng ngay",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/dau-hieu-xe-thue-can-bao-cua-hang-ngay/"
+    },
+    {
+      "id": "BLG-00027",
+      "title": "Kiểm tra xe trước mỗi chuyến đi: quy trình hai phút cho mọi người",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/kiem-tra-xe-truoc-moi-chuyen-di/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "f05f84cf7e3d0fe9a5509d93484be5f312910fd01216398e21f9d4eb57b27b6e",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}

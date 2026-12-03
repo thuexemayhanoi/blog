@@ -1,21 +1,21 @@
 # Sinh bởi scripts/factory/generate-listing-pages.py. Không sửa tay.
 kinh-nghiem:
-  pages: 397
+  pages: 398
   size: 12
-  total: 4762
+  total: 4776
 chia-se:
   pages: 10
   size: 12
   total: 112
 du-lich:
-  pages: 81
+  pages: 82
   size: 12
-  total: 971
+  total: 981
 topic:
   xe-may_bao-duong-xe:
     pages: 7
     size: 24
-    total: 150
+    total: 151
   an-toan-phap-ly_bao-hiem:
     pages: 5
     size: 24
@@ -31,7 +31,7 @@ topic:
   cung-duong_cung-duong-cuoi-tuan:
     pages: 6
     size: 24
-    total: 141
+    total: 142
   cung-duong_ha-giang:
     pages: 3
     size: 24
@@ -47,15 +47,15 @@ topic:
   cung-duong_cung-duong-noi-thanh:
     pages: 4
     size: 24
-    total: 91
+    total: 96
   cung-duong_cung-duong-pho-bac:
     pages: 4
     size: 24
-    total: 74
+    total: 75
   du-lich_diem-den:
     pages: 9
     size: 24
-    total: 196
+    total: 197
   an-toan-phap-ly_giay-to:
     pages: 5
     size: 24
@@ -95,15 +95,15 @@ topic:
   xe-may_honda-air-blade:
     pages: 5
     size: 24
-    total: 103
+    total: 104
   xe-may_honda-click:
     pages: 4
     size: 24
-    total: 87
+    total: 88
   xe-may_honda-vision:
     pages: 5
     size: 24
-    total: 101
+    total: 102
   xe-may_honda-wave:
     pages: 5
     size: 24
@@ -135,7 +135,7 @@ topic:
   du-lich_long-bien:
     pages: 5
     size: 24
-    total: 102
+    total: 104
   du-lich_ngoai-thanh:
     pages: 5
     size: 24
@@ -163,7 +163,7 @@ topic:
   thue-xe_thue-theo-dia-diem:
     pages: 2
     size: 24
-    total: 37
+    total: 40
   thue-xe_thue-theo-doi-tuong:
     pages: 3
     size: 24
@@ -207,11 +207,11 @@ topic:
   xe-may_xe-dap-dien:
     pages: 4
     size: 24
-    total: 73
+    total: 74
   xe-may_xe-dien:
     pages: 8
     size: 24
-    total: 174
+    total: 177
   xe-may_xe-ga:
     pages: 7
     size: 24
@@ -219,7 +219,7 @@ topic:
   xe-may_xu-ly-su-co-xe:
     pages: 3
     size: 24
-    total: 63
+    total: 64
   xe-may_chon-loai-xe:
     pages: 3
     size: 24
@@ -235,4 +235,4 @@ topic:
   xe-may_yamaha-sirius:
     pages: 4
     size: 24
-    total: 76
+    total: 78

@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06348",
+  "status": "WRITING",
+  "title": "Lịch lễ hội tháng Giêng Đinh Mùi 2027 quanh Hà Nội theo dương lịch: hội nào rơi vào cuối tuần để đi xe máy",
+  "intent": "Người dùng hỏi: «Tháng Giêng năm 2027 các hội lớn quanh Hà Nội rơi vào ngày dương lịch nào, hội nào trúng cuối tuần?». Bài quy đổi theo lịch âm 2027 (mùng 1 Tết là thứ Bảy 6/2/2027): hội Gò Đống Đa mùng 5 (thứ Tư 10/2, ngày nghỉ cuối), khai hội chùa Hương, hội đền Sóc, hội Cổ Loa, hội đền Hai Bà Trưng Mê Linh từ mùng 6 (thứ Năm 11/2, ngày đi làm lại), Tịch điền Đọi Sơn mùng 7 (12/2), khai hội Yên Tử mùng 10 (thứ Hai 15/2), hội Lim 12–13 (thứ Tư 17 – thứ Năm 18/2), khai ấn đền Trần đêm 14 (tối thứ Sáu 19/2), rằm tháng Giêng thứ Bảy 20/2; chỉ ra hai cuối tuần 13–14/2 và 20–21/2 sẽ dồn khách, gợi ý chia hướng nam, bắc, đông theo ngày và lưu ý chờ ban tổ chức công bố lịch chính thức. Người đọc là người lên kế hoạch đi hội đầu xuân, khác bài một tuần đi hội tháng Giêng (BLG-03644) ở chỗ đưa đúng ngày dương lịch và thứ trong tuần của năm 2027.",
+  "primary_keyword": "lịch lễ hội tháng giêng 2027",
+  "secondary_keywords": [
+    "lễ hội đầu xuân 2027 quanh hà nội",
+    "đổi ngày âm sang dương 2027",
+    "hội rơi vào cuối tuần",
+    "đi hội tháng giêng bằng xe máy"
+  ],
+  "group": "CUNG-DUONG",
+  "taxonomy": {
+    "parent_id": "P-CUNG-DUONG",
+    "parent_hub": "Cung đường & hành trình",
+    "parent_hub_url": "/cung-duong/",
+    "child_id": "C-CD-CUOI-TUAN",
+    "child_hub": "Cung đường cuối tuần",
+    "child_hub_url": "/cung-duong/cung-duong-cuoi-tuan/"
+  },
+  "expected_url": "/cung-duong/2026/12/03/lich-le-hoi-thang-gieng-dinh-mui-2027-quanh-ha-noi-theo-duong-lich-hoi-nao-roi-v/",
+  "output_path": "_posts/{date}-lich-le-hoi-thang-gieng-dinh-mui-2027-quanh-ha-noi-theo-duong-lich-hoi-nao-roi-v.md",
+  "draft_path": "_drafts/2026-12-03-lich-le-hoi-thang-gieng-dinh-mui-2027-quanh-ha-noi-theo-duong-lich-hoi-nao-roi-v.md",
+  "canonical_url": "/cung-duong/2026/12/03/lich-le-hoi-thang-gieng-dinh-mui-2027-quanh-ha-noi-theo-duong-lich-hoi-nao-roi-v/",
+  "internal_links_matrix": [
+    "/cung-duong/cung-duong-cuoi-tuan/",
+    "/cung-duong/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "lich le hoi thang gieng 2027",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "none",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00008",
+      "title": "Cầu Long Biên và khu Long Biên bằng xe máy: trải nghiệm đáng đi ở Hà Nội",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/cau-long-bien-va-khu-long-bien-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00030",
+      "title": "Lên kế hoạch chuyến cuối tuần bằng xe máy: sắp xếp hai ngày gọn gàng",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/len-ke-hoach-chuyen-cuoi-tuan-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00055",
+      "title": "Bà mẹ đi chợ cuối tuần cho cả nhà",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/ba-me-di-cho-cuoi-tuan-cho-ca-nha/"
+    },
+    {
+      "id": "BLG-00171",
+      "title": "Đi hồ Núi Cốc Thái Nguyên bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/di-ho-nui-coc-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00176",
+      "title": "Đi Tam Đảo bằng xe máy từ Hà Nội",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/di-tam-dao-bang-xe-may-tu-ha-noi/"
+    },
+    {
+      "id": "BLG-00307",
+      "title": "Làng gốm Bát Tràng bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/lang-gom-bat-trang-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00358",
+      "title": "Núi Trầm chùa Thầy bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/nui-tram-chua-thay-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00392",
+      "title": "Thành Cổ Loa bằng xe máy",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/thanh-co-loa-bang-xe-may/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "82b8baede9863990d02c1aea1e9688678a6bb03a620a8a08971df46131ae29ce",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
