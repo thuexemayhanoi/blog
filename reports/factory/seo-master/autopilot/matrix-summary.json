@@ -1,20 +1,20 @@
 {
   "counts": {
     "classification": {
-      "BLOCKED": 12,
+      "BLOCKED": 13,
       "CONTENT_UPGRADE": 1,
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
       "LEGAL_REVIEW": 99,
-      "OPTIMIZE": 60,
+      "OPTIMIZE": 59,
       "QA_PASS": 583
     },
     "execution_status": {
-      "BLOCKED": 12,
+      "BLOCKED": 13,
       "DEPLOYED": 166,
       "MONITORING": 7772,
       "QA_PASS": 417,
-      "TODO": 160
+      "TODO": 159
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "Đèn mũi tên, làn đi thẳng và rà 12 blocker; không tái đo GSC."
+  "refresh_scope": "B02 BLG-05025: sửa hồi quy trong thân; meta còn khóa. Không đo lại GSC."
 }

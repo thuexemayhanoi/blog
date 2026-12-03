@@ -1,0 +1,79 @@
+{
+  "parent": "c10c5503add9a82ccc52561b9e47b7b8261ebfa0",
+  "previous_gate": {
+    "id": 47158782158,
+    "conclusion": "success",
+    "head": "c10c5503add9a82ccc52561b9e47b7b8261ebfa0"
+  },
+  "canonical": {
+    "new": "reports/qa-audit/revise/revise-20261203-b02-05025.json",
+    "path_of_superseded_entry": "reports/qa-audit/revise/revise-20261203-p1-resume-01.json",
+    "before_available_at": "c10c5503add9a82ccc52561b9e47b7b8261ebfa0",
+    "original_unmodified_entries": 26,
+    "all_pr_backups_verified": 14,
+    "distinct_canonical_bindings": 81
+  },
+  "body_revised": [
+    "BLG-05025"
+  ],
+  "new_distinct_articles_revised": 0,
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "rendered": {
+    "ok": true,
+    "id": "BLG-05025",
+    "url": "/xe-may/2026/10/17/bo-sac-xe-may-dien-keu-re-co-tieng-quat-hoac-nong-am-khi-sac-muc-nao-binh-thuong/",
+    "body_has_safety_guidance": true,
+    "locked_meta_conflict": true,
+    "h1": 1,
+    "canonical_self": true,
+    "quality": 100,
+    "seo": 100
+  },
+  "built_links": "PASS",
+  "technical_regressions": "PASS",
+  "faq": "PASS",
+  "release": "PARTIAL_BLOCKED; chưa phát hành",
+  "remaining": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 72,
+      "BLOCKED": 2
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "sources": [
+    "https://mps.gov.vn/bai-viet/khuyen-cao-nguoi-dan-cac-ky-nang-phong-chong-chay-no-khi-sac-xe-dien-d22-t35817"
+  ]
+}

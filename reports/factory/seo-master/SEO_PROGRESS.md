@@ -143,3 +143,7 @@ Ba bài qua canonical QA. Còn 162 TODO (75 P1, 87 P2) và 12 BLOCKED. Xem [báo
 ## Lô P1 đèn mũi tên và làn đi thẳng (03/12/2026 UTC)
 
 Hai bài qua canonical QA; còn 160 TODO (73 P1, 87 P2), 12 BLOCKED. Đã rà lại từng blocker, xác định 3 ứng viên thử sửa thân. [Báo cáo và nguồn](autopilot/p1-road-10-2026-12-03.md). Chưa phát hành.
+
+## Lô P1 B02: an toàn sạc xe điện (03/12/2026 UTC)
+
+BLG-05025 sửa hồi quy thân bài, không cộng trùng. Mô tả gây hiểu lầm vẫn bị khóa. Còn 159 TODO (72 P1, 87 P2), 13 BLOCKED. [Báo cáo lô](autopilot/p1-b02-11-2026-12-03.md). Chưa phát hành.

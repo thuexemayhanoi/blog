@@ -1,0 +1,65 @@
+{
+  "approval_ref": "Chủ website duyệt 03/12/2026 FINAL SEO AUTOPILOT ULTRA: xử lý B02 khi có hồi quy; giữ title, meta, homepage và URL",
+  "batch_id": "revise-20261203-b02-05025",
+  "created_at": "2026-12-03T17:39:07+00:00",
+  "entries": {
+    "BLG-05025": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "- Tiếng rè, rít, lách tách mới xuất hiện, nhất là kèm mùi: ngừng sạc. Không rút phích bằng tay nếu phích biến dạng, quá nóng, có tia lửa hoặc có khói.",
+          "old": "- Tiếng rè, rít, lách tách mới xuất hiện, nhất là kèm mùi: rút sạc và báo chủ xe."
+        },
+        {
+          "count": 1,
+          "new": "Chỉ rút sạc theo hướng dẫn khi ổ, phích và dây còn nguyên, không quá nóng, tay khô. Nếu có tia lửa, chảy nhựa hoặc khói, không chạm vào phích; rời xa, cảnh báo người xung quanh và gọi 114 từ nơi an toàn.",
+          "old": "Thứ tự rút: tắt xe, rút phích điện khỏi ổ, rồi rút giắc sạc khỏi xe; không cầm khi tay ướt. Nếu đã có khói hay lửa, đừng chạm vào, ngắt cầu dao tổng nếu làm được an toàn, đưa mọi người ra xa và gọi 114."
+        },
+        {
+          "count": 1,
+          "new": "có lúc là dấu hiệu phải dừng sạc. Không chạm phích đang nóng chảy, tóe tia lửa hoặc có khói.",
+          "old": "có lúc là dấu hiệu phải rút điện ngay."
+        },
+        {
+          "count": 1,
+          "new": "đọc hướng dẫn đúng mẫu; không thử lại khi có mùi khét, tia lửa hoặc khói",
+          "old": "hãng hướng dẫn rút phích điện rồi cắm lại"
+        },
+        {
+          "count": 1,
+          "new": "## Khi nào phải ngừng sạc ngay",
+          "old": "## Khi nào phải rút ngay"
+        },
+        {
+          "count": 1,
+          "new": "Ngừng sạc và không dùng tiếp khi gặp:",
+          "old": "Rút ngay khi gặp:"
+        },
+        {
+          "count": 1,
+          "new": "Đèn báo lỗi theo hướng dẫn của bộ sạc.",
+          "old": "Đèn đỏ nhấp nháy dù đã rút ra cắm lại."
+        },
+        {
+          "count": 1,
+          "new": "## Khi đã an toàn: báo chủ xe, đừng tự sửa",
+          "old": "## Sau khi rút: báo chủ xe, đừng tự sửa"
+        }
+      ],
+      "edits_sha256": "933fb7ffd8d552ea3a750acb11680d9a7bf344272647c8b5a8c50bb6d0915c1a",
+      "new_evidence_sha256": "ac11772fe8eaa471c48ddceb9e9ea44ee76a5ee0f67357b280c6b8541e07abd9",
+      "new_post_sha256": "56e1da5a660cea4ad5a26a146b7f5bf1f2a0473c1245031d9c0405378fb209aa",
+      "old_evidence_sha256": "0059a04f3da3110fdeef31cbbdccbdb4933d9cbc9db9bbf08463d5d58bea8a4f",
+      "old_evidence_text": "{\n  \"article_id\": \"BLG-05025\",\n  \"title\": \"Bộ sạc xe máy điện kêu rè, có tiếng quạt hoặc nóng ấm khi sạc: mức nào bình thường, mức nào phải rút ngay\",\n  \"scored_at\": \"2026-10-17T05:42:28+00:00\",\n  \"scorer\": \"operator-qa-deterministic-v1\",\n  \"checks\": {\n    \"frontmatter_fields\": true,\n    \"draft_date\": true,\n    \"slug_match\": true,\n    \"permalink_canonical\": true,\n    \"word_count\": true,\n    \"title_match\": true,\n    \"description_length\": true,\n    \"description_keyword\": true,\n    \"h2_min\": true,\n    \"no_h1_in_body\": true,\n    \"headings_intent\": true,\n    \"links_matrix_required\": true,\n    \"links_parent_hub\": true,\n    \"links_count\": true,\n    \"links_routes_valid\": true,\n    \"no_hardcoded_blog\": true,\n    \"cannibalization\": true,\n    \"duplicate_title\": true,\n    \"duplicate_slug\": true,\n    \"intent_unique\": true,\n    \"intent_opening\": true,\n    \"hanoi_example\": true,\n    \"reads_naturally_proxy\": true,\n    \"no_placeholder\": true,\n    \"business_amounts\": true,\n    \"forbidden_claims\": true,\n    \"phone_ok\": true\n  },\n  \"word_count\": 1195,\n  \"word_target\": 1200,\n  \"bad_routes\": [],\n  \"cannibalization_clash\": [],\n  \"duplicate_title_clash\": [],\n  \"duplicate_slug_clash\": [],\n  \"intent_unique_clash\": [],\n  \"non_approved_amounts\": [],\n  \"forbidden_hits\": [],\n  \"quality\": 100,\n  \"seo\": 100,\n  \"business_fact\": \"PASS\",\n  \"legal\": \"NOT_REQUIRED\",\n  \"critical_failure\": false,\n  \"source_path\": \"_posts/2026-10-17-bo-sac-xe-may-dien-keu-re-co-tieng-quat-hoac-nong-am-khi-sac-muc-nao-binh-thuong.md\",\n  \"content_sha256\": \"f1e098a6e723ee3b2a1ca1608753b78c3aa262aff580afb617709ca089521c54\",\n  \"matrix_row_sha256\": \"d44546ad80f81ea76d7933a1c271c69c51d6475145a82515244c4846ef1bec63\",\n  \"result\": \"PASS\",\n  \"grade\": \"EXCELLENT\",\n  \"published_at\": \"2026-10-17T05:42:39+00:00\"\n}",
+      "old_post_sha256": "f1e098a6e723ee3b2a1ca1608753b78c3aa262aff580afb617709ca089521c54",
+      "old_post_text": "---\ndate: 2026-10-17 09:00:00 +0700\nlayout: post\ntitle: \"Bộ sạc xe máy điện kêu rè, có tiếng quạt hoặc nóng ấm khi sạc: mức nào bình thường, mức nào phải rút ngay\"\nauthor: \"Nguyễn Tú\"\ndescription: \"Bộ sạc xe máy điện kêu hay nóng khi sạc: tiếng quạt và ấm dần là bình thường; tiếng rè lạ, mùi khét, đèn đỏ nhấp nháy, phích nóng chảy là phải rút ngay.\"\ncategories: [Kinh nghiệm]\nlang: vi\ntags: [bộ sạc xe máy điện kêu, bộ sạc xe điện bị nóng, tiếng quạt bộ sạc xe điện, xe máy điện]\npermalink: /xe-may/2026/10/17/bo-sac-xe-may-dien-keu-re-co-tieng-quat-hoac-nong-am-khi-sac-muc-nao-binh-thuong/\nparent_id: P-XE-MAY\nchild_id: C-XE-DIEN\narticle_id: BLG-05025\nwriter: W1\nwriter_session: s-claudec-w1\n---\n\nCắm sạc xong, bạn nghe cục sạc phát ra tiếng vù vù, sờ vào thấy ấm, và bắt đầu lo. Bộ sạc xe máy điện kêu hay nóng khi sạc có lúc là bình thường, có lúc là dấu hiệu phải rút điện ngay. Ranh giới giữa hai trường hợp không phải lúc nào cũng rõ, và mỗi loại bộ sạc lại khác nhau. Bài này dựa trên hướng dẫn sử dụng của VinFast, Dat Bike và khuyến cáo của lực lượng phòng cháy để giúp bạn phân biệt.\n\n## Bộ sạc xe máy điện kêu: tiếng quạt khác tiếng rè lạ\n\nBáo VnExpress tháng 7/2025 giải thích một số bộ sạc xe điện có quạt tản nhiệt bên trong để làm mát linh kiện, và ảnh minh họa bộ sạc VinFast Evo200 cho thấy các rãnh tròn là chỗ thoát gió của quạt. Nếu bộ sạc của bạn có quạt, tiếng gió đều đều sau khi sạc một lúc là chuyện được chờ đợi.\n\nNhưng không phải bộ sạc nào cũng có quạt. Dat Bike nói bộ sạc tích hợp trên xe Era không dùng quạt tản nhiệt riêng và không phát ra tiếng ù ù. Chúng tôi cũng không tìm thấy nguồn chính thức nào nói tiếng rè điện là bình thường. Vì vậy:\n\n- Tiếng quạt đều, nhẹ trên bộ sạc có khe thoát gió: thường không đáng lo.\n- Tiếng quạt kêu to bất thường, lạch cạch: VnExpress coi đây là dấu hiệu cần để ý, có thể quạt bẩn hoặc hỏng.\n- Tiếng rè, rít, lách tách mới xuất hiện, nhất là kèm mùi: rút sạc và báo chủ xe.\n- Tiếng xì hay lách tách phát ra từ khối pin, không phải bộ sạc: đây là dấu hiệu nguy hiểm, tránh xa và gọi 114.\n\n## Nóng ấm bao nhiêu là bình thường\n\nMột bài viết năm 2021 trên trang VinFast nói bộ sạc nóng lên sau khi cắm một lúc là bình thường; điều cần để ý là bộ sạc vừa cắm một thời gian ngắn đã nóng. Bài liệt kê các nguyên nhân làm bộ sạc nóng: quạt hỏng, quạt bẩn bít lỗ thông gió, mạch lỗi chạy quá công suất, sạc quá lâu không rút, hoặc cắm nhầm bộ sạc có thông số lớn hơn. Bài cũng nói pin hơi ấm khi sạc là hiện tượng bình thường.\n\nHãng không công bố nhiệt độ bề mặt an toàn cho bộ sạc, nên bạn không cần đo. Hãy so sánh với chính bộ sạc đó những lần trước: nóng nhanh hơn, nóng hơn hẳn hay nóng tới mức không cầm được là bất thường. Về pin, hướng dẫn VinFast Evo nói không nên sạc khi pin từ 45 độ C trở lên, và pin sẽ từ chối sạc nếu quá nóng.\n\n## Cách đặt bộ sạc để bớt nóng\n\nVnExpress chỉ ra một lỗi hay gặp: dựng đứng bộ sạc hoặc ép sát tường, che mất khe thoát gió. Cách đúng là đặt nằm ngang trên bề mặt thoáng, cứng, không cháy, tránh che khe tản nhiệt. Hướng dẫn VinFast nói bộ sạc dùng trong nhà, sạc ở nơi thoáng mát, và không để bộ sạc trong cốp khi đang sạc vì có thể quá nhiệt gây cháy nổ. Không đắp áo mưa, khăn hay túi lên bộ sạc, không đặt trên đệm, chăn.\n\n## Đọc đèn báo trên bộ sạc\n\nTheo hướng dẫn VinFast Evo và Flazz: đèn đỏ sáng là đang sạc, đèn đỏ nhấp nháy là bộ sạc hoặc pin có sự cố, đèn xanh sáng là pin đầy hoặc bộ sạc chưa kết nối với xe. Nếu vừa cắm mà đèn xanh hoặc đỏ nhấp nháy, hãng hướng dẫn rút phích điện rồi cắm lại. Theon, Klara S và Feliz đời cũ chỉ có hai màu: xanh là xong, đỏ là đang sạc.\n\nDat Bike Quantum S có hai phiên bản bộ sạc với quy ước màu khác nhau, nên cùng một màu đèn có thể mang nghĩa khác. Hỏi chủ xe hoặc đọc nhãn trên bộ sạc bạn đang dùng. Nếu đèn báo xanh mà đồng hồ pin chưa đầy, xem bài [sạc mãi không đầy hoặc đèn sạc báo xanh mà đồng hồ pin chưa đầy](/xe-may/2026/10/15/sac-mai-khong-day-hoac-den-sac-bao-xanh-ma-dong-ho-pin-chua-day-nguyen-nhan-va-k/ \"Sạc mãi không đầy hoặc đèn sạc báo xanh\").\n\n## Khi nào phải rút ngay\n\nHướng dẫn VinFast ghi phải ngừng sạc ngay khi thấy mùi hoặc khói. Cảnh sát PCCC và CNCH Công an TP Hà Nội năm 2026 khuyến cáo dừng sạc khi pin quá nóng, phồng, có mùi, dây dẫn hở, cháy xém, hoặc bộ sạc hoạt động không bình thường. Rút ngay khi gặp:\n\n- Mùi khét, mùi nhựa cháy hay khói.\n- Tiếng rè, rít, lách tách lạ từ bộ sạc.\n- Đèn đỏ nhấp nháy dù đã rút ra cắm lại.\n- Phích cắm, ổ cắm nóng, đổi màu hay chảy nhựa. VnExpress từng đăng trường hợp phích chuyển chảy nhựa chỉ sau vài phút sạc.\n- Bộ sạc nóng rất nhanh ngay sau khi cắm.\n\nThứ tự rút: tắt xe, rút phích điện khỏi ổ, rồi rút giắc sạc khỏi xe; không cầm khi tay ướt. Nếu đã có khói hay lửa, đừng chạm vào, ngắt cầu dao tổng nếu làm được an toàn, đưa mọi người ra xa và gọi 114. Cổng sạc trên xe cháy xém, lỏng thì xem thêm bài [cổng sạc xe máy điện bị lỏng, cháy xém hoặc dính nước](/xe-may/2026/10/14/cong-sac-xe-may-dien-bi-long-chay-xem-hoac-dinh-nuoc-nhan-biet-va-dung-sac-dung/ \"Cổng sạc xe máy điện bị lỏng, cháy xém\").\n\n## Sau khi rút: báo chủ xe, đừng tự sửa\n\nĐể bộ sạc nguội trên mặt cứng, không cất vào cốp khi còn nóng. Chụp ảnh nhãn và đèn báo, ghi lại bạn nghe hay ngửi thấy gì, lúc nào, rồi báo chủ xe để đổi bộ sạc. Dat Bike dặn không tự mở hay sửa bộ sạc. Đừng mượn bộ sạc của xe khác dù cùng đầu cắm; hướng dẫn VinFast nói dùng sai bộ sạc có thể hỏng hệ thống điện và gây cháy nổ. Kiểm tra bộ sạc khi nhận xe có ở bài [bộ sạc đi kèm xe máy điện thuê](/xe-may/2026/10/14/bo-sac-di-kem-xe-may-dien-thue-kiem-tra-day-den-bao-dau-cam-va-vi-sao-khong-dung/ \"Bộ sạc đi kèm xe máy điện thuê\"), còn khi lỡ làm hỏng bộ sạc, xem bài [làm mất hoặc làm hỏng bộ sạc đi kèm xe máy điện thuê](/hoi-dap/2026/10/16/lam-mat-hoac-lam-hong-bo-sac-di-kem-xe-may-dien-thue-bao-cua-hang-va-sac-tam-o-d/ \"Làm mất hoặc làm hỏng bộ sạc đi kèm\").\n\nTrên bảng giá của Cho Thuê Xe Máy Nguyễn Tú, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng, Honda Wave và Honda Click có giá ngày 150.000 đồng; xe máy điện chưa có giá ngày cố định nên bạn liên hệ Nguyễn Tú để kiểm tra giá hiện tại, tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674.\n\nCác bài khác về dòng xe này có ở chuyên mục [xe máy điện](/xe-may/xe-dien/ \"Xe máy điện\"), còn thông tin chung về các dòng xe ở mục [xe máy](/xe-may/ \"Xe máy cho thuê ở Hà Nội\").\n",
+      "path": "_posts/2026-10-17-bo-sac-xe-may-dien-keu-re-co-tieng-quat-hoac-nong-am-khi-sac-muc-nao-binh-thuong.md"
+    }
+  },
+  "head_at_apply": "499b85e0db192c1b8e8bc9a2a3382b1d3b3211d5",
+  "manifest_sha256": "ae1bbeee62c5c67f7e68f8c739e1150c088db5d2494ac4228e233aa1680ae0df",
+  "purpose": "Rebind original B02 batch with verified safety regression fix",
+  "reason": "Keep protected metadata; combined changes satisfy canonical revise cap. Verify existing backup proof before any push.",
+  "schema": "revise-backup/1",
+  "tool_commit": "499b85e0db192c1b8e8bc9a2a3382b1d3b3211d5"
+}
