@@ -41,17 +41,17 @@ Theo Thông tư 79, Điều 16, hồ sơ gồm:
 
 1. Giấy khai thu hồi chứng nhận đăng ký xe, biển số xe; khai trực tuyến rồi cung cấp mã hồ sơ, hoặc khai mẫu tại chỗ.
 2. Giấy tờ của chủ xe: tài khoản định danh điện tử mức 2, hoặc thẻ căn cước, hộ chiếu.
-3. Bản chà số máy, số khung; Thông tư 62/2026/TT-BCA cho phép không cần khi làm trên môi trường điện tử và cơ quan đã số hóa dữ liệu số máy, số khung.
+3. Bản chà số máy, số khung; Thông tư 62/2026/TT-BCA cho phép không cần khi làm trên môi trường điện tử và được cấp chứng nhận thu hồi điện tử.
 4. Bản sao chứng từ chuyển quyền sở hữu xe.
 5. Chứng nhận đăng ký xe và biển số.
 
-Trong thời gian chờ kết quả, chủ xe được giữ biển số và nộp lại khi nhận chứng nhận thu hồi. Theo Thông tư 62/2026 sửa Điều 7, chứng nhận thu hồi được cấp trong 8 giờ làm việc nếu làm trực tuyến toàn trình, hoặc 2 ngày làm việc nếu làm trực tuyến một phần hay trực tiếp. Lưu ý: trường hợp bán xe được giải quyết theo hình thức trực tuyến một phần hoặc trực tiếp, chưa phải toàn trình.
+Trong thời gian chờ kết quả, chủ xe được giữ biển số và nộp lại khi nhận chứng nhận thu hồi. Theo Thông tư 62/2026 sửa Điều 7, chứng nhận thu hồi được cấp trong 8 giờ làm việc nếu làm trực tuyến toàn trình, hoặc 2 ngày làm việc nếu làm trực tuyến một phần hay trực tiếp. Kiểm tra hình thức đang mở cho hồ sơ của mình; không mặc định được làm toàn trình.
 
 Nếu nhờ người khác làm, người được ủy quyền phải có văn bản ủy quyền có công chứng hoặc chứng thực (Điều 10).
 
 ## Giấy bán xe có cần công chứng
 
-Văn bản Thông tư 79 hiện hành chỉ nêu chứng từ chuyển nhượng xe theo quy định của pháp luật, không còn ghi rõ "công chứng, chứng thực" như các thông tư cũ. Tuy vậy, hướng dẫn của luật sư và thực tế giải quyết vẫn yêu cầu giấy tờ có công chứng hoặc chứng thực. An toàn nhất là làm hợp đồng mua bán có công chứng, hoặc chứng thực chữ ký tại Ủy ban nhân dân xã, phường.
+Văn bản Thông tư 79 hiện hành chỉ nêu chứng từ chuyển nhượng xe theo quy định của pháp luật, không còn ghi rõ "công chứng, chứng thực" như các thông tư cũ. Hồ sơ thu hồi dùng bản sao chứng từ, còn hồ sơ sang tên cần chứng từ chuyển quyền theo quy định. Hỏi nơi tiếp nhận xem giao dịch của mình cần chứng từ nào.
 
 Thông tư 37/2026/TT-BCA, có hiệu lực từ 08/6/2026, quy định dữ liệu điện tử chuyển quyền sở hữu trên Cổng dịch vụ công có giá trị như chứng từ giấy, khi dữ liệu hôn nhân của chủ xe đã có trên Cơ sở dữ liệu quốc gia về dân cư. Chúng tôi chưa xác minh được dịch vụ này đã áp dụng cho người dân Hà Nội hay chưa; hãy hỏi công an phường.
 
@@ -70,7 +70,7 @@ Ngoài ra, Thông tư 79, Điều 3 khoản 10, quy định người còn vi ph�
 ## Danh sách việc cho người bán
 
 1. Tra và xử lý phạt nguội của xe, nếu có.
-2. Làm hợp đồng mua bán có công chứng hoặc chứng thực, ghi rõ ngày; mốc 30 ngày tính từ đây.
+2. Lập chứng từ chuyển quyền đúng hình thức áp dụng, ghi rõ ngày; mốc 30 ngày tính từ đây.
 3. Giữ lại giấy đăng ký và biển số, không giao cho người mua.
 4. Khai giấy khai thu hồi trên Cổng dịch vụ công hoặc VNeID, rồi nộp hồ sơ tại công an xã, phường hoặc Phòng Cảnh sát giao thông.
 5. Giữ chứng nhận thu hồi để đối chiếu về sau.

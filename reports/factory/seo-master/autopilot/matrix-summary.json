@@ -5,16 +5,16 @@
       "CONTENT_UPGRADE": 1,
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
-      "LEGAL_REVIEW": 99,
+      "LEGAL_REVIEW": 96,
       "OPTIMIZE": 59,
-      "QA_PASS": 583
+      "QA_PASS": 586
     },
     "execution_status": {
       "BLOCKED": 13,
       "DEPLOYED": 166,
       "MONITORING": 7772,
-      "QA_PASS": 417,
-      "TODO": 159
+      "QA_PASS": 420,
+      "TODO": 156
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "B02 BLG-05025: sửa hồi quy trong thân; meta còn khóa. Không đo lại GSC."
+  "refresh_scope": "Sửa hai hồi quy hồ sơ xe đã đăng ký; đối chiếu quy định xe đạp máy không cần sửa bài; không tái đo GSC."
 }

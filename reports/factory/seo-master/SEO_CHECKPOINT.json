@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-04T00:46:57+07:00",
+  "updated_at": "2026-12-04T02:39:00+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
-  "last_commit_sha": "c10c5503add9a82ccc52561b9e47b7b8261ebfa0 (sha cha; xác minh HEAD thật của PR #233)",
+  "last_commit_sha": "40321c94ec34eaebf127c90406a7728b1611718a (sha cha; đọc HEAD thật của PR #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -73,9 +73,9 @@
     "CONTENT_UPGRADE": 1,
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
-    "LEGAL_REVIEW": 99,
+    "LEGAL_REVIEW": 96,
     "OPTIMIZE": 59,
-    "QA_PASS": 583
+    "QA_PASS": 586
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "159 TODO (72 P1, 87 P2), 13 BLOCKED. Ưu tiên BLG-05157, BLG-05180, 05179, 04637; hai ID đầu đã có evidence lô 02, không tạo backup trùng. B02 05025 thân đã qua QA, chờ duyệt meta.",
+  "next_batch": "156 TODO (69 P1, 87 P2), 13 BLOCKED; tiếp tục đối chiếu BLG-05179, BLG-04637 và nhóm pháp lý. Không lặp QA đã qua nếu không hồi quy.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL."
@@ -600,5 +600,34 @@
     ],
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-b02-11-2026-12-03.json",
     "report": "reports/factory/seo-master/autopilot/p1-b02-11-2026-12-03.md"
+  },
+  "p1_legal_transfer_12": {
+    "todo": 156,
+    "blocked": 13,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 69,
+        "BLOCKED": 2
+      },
+      "P2": {
+        "TODO": 87,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 99,
+    "regression_fixed": [
+      "BLG-05157",
+      "BLG-05180"
+    ],
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-legal-transfer-12-2026-12-03.json",
+    "report": "reports/factory/seo-master/autopilot/p1-legal-transfer-12-2026-12-03.md"
   }
 }

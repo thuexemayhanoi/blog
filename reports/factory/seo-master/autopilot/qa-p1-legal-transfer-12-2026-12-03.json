@@ -1,0 +1,90 @@
+{
+  "parent": "40321c94ec34eaebf127c90406a7728b1611718a",
+  "old_quality_gate": {
+    "id": 47166538220,
+    "head": "40321c94ec34eaebf127c90406a7728b1611718a",
+    "conclusion": "success"
+  },
+  "after_replay_base": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455",
+  "canonical_backup": "reports/qa-audit/revise/revise-20261203-legal-transfer-12.json",
+  "backups_verified": 15,
+  "canonical_distinct_ids": 81,
+  "unchanged_entries_in_previous_backup": 11,
+  "revised_regressions": [
+    "BLG-05157",
+    "BLG-05180"
+  ],
+  "review_no_edit": {
+    "BLG-04597": {
+      "source": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/9/469185-1775546423_v1_1775697063_signed.pdf",
+      "note": "Đối chiếu Điều 25, 31, 34–35, 56, 59 VBHN 55/VBHN-VPQH: xe đạp máy trợ lực tự ngắt thuộc xe thô sơ, không thuộc nghĩa vụ đăng ký ở Điều 35(1); xe máy điện cơ giới phải đăng ký. Mốc 25 km/h, mũ bảo hiểm, chở người, tín hiệu sáng và tuổi lái xe gắn máy khớp; không suy luận loại xe theo tên bán. Không cần sửa bài."
+    }
+  },
+  "new_distinct_articles": 0,
+  "live_sitemap_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "built_checks": {
+    "internal_links": "PASS",
+    "urls": "PASS",
+    "faq_parity": "PASS",
+    "technical_regression": "10/10",
+    "rendered": {
+      "BLG-05157": {
+        "url": "/an-toan-phap-ly/2026/10/17/vua-ban-xe-may-cu-o-ha-noi-nguoi-ban-lam-thu-tuc-thu-hoi-dang-ky-bien-so-the-nao/",
+        "body_verified": true,
+        "canonical_self": true,
+        "h1": 1,
+        "quality": 100,
+        "seo": 100
+      },
+      "BLG-05180": {
+        "url": "/an-toan-phap-ly/2026/10/17/kiem-tra-xe-may-cu-co-dang-the-chap-ngan-hang-khong-truoc-khi-mua-tra-cuu-theo-s/",
+        "body_verified": true,
+        "canonical_self": true,
+        "h1": 1,
+        "quality": 100,
+        "seo": 100
+      }
+    }
+  },
+  "remaining": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 69,
+      "BLOCKED": 2
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "production": "DRAFT_PR_ONLY"
+}

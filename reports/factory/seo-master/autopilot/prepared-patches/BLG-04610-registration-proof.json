@@ -1,0 +1,46 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 · Bấm biển, chứng nhận đã cấp và giấy hẹn",
+  "reason": "Nêu đúng Điều 35, 39, 56 VBHN 55/VBHN-VPQH; TT 79 sửa bởi TT 37/2026; phân biệt hành vi ở NĐ 168.",
+  "patches": {
+    "BLG-04610": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "4. **Chưa có giấy tờ hợp lệ thì không đi xe.** Giấy hẹn không thay chứng nhận đăng ký, kể cả khi chỉ đi quãng ngắn.",
+          "old": "4. **Hạn chế đi xa.** Dùng xe cho quãng ngắn quen đường, chưa nên chạy tỉnh hay đi phượt cho đến khi cầm giấy trong tay."
+        },
+        {
+          "count": 1,
+          "new": "Nếu chưa xuất trình được chứng nhận đăng ký hợp lệ, hãy lùi lịch hoặc thuê xe đủ giấy tờ.",
+          "old": "Lời khuyên của mình: dùng xe mới để đi làm quanh phố vài hôm, còn chuyến xa thì lùi lịch hoặc thuê một chiếc xe đã đủ giấy tờ."
+        },
+        {
+          "count": 1,
+          "new": "Có thể lưu ảnh để tham khảo; ảnh chụp không thay bản giấy hoặc giấy tờ đã tích hợp trong tài khoản định danh điện tử.",
+          "old": "Chụp hai mặt lưu trong điện thoại để tham khảo, nhưng bản gốc vẫn phải mang theo khi đi xe."
+        },
+        {
+          "count": 1,
+          "new": "Giữ giấy hẹn để nhận kết quả, không dùng thay chứng nhận đăng ký. Đọc thêm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/).\n\nXem thêm chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).",
+          "old": "Nhận được giấy rồi hãy chạy xa, còn mấy ngày chờ thì giữ giấy hẹn bên mình. Các bài khác nằm ở mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/)."
+        },
+        {
+          "old": "xe đã có biển thì đã đăng ký, nhưng giấy hẹn không nằm trong danh sách giấy tờ luật yêu cầu người lái mang theo.",
+          "new": "việc bấm hoặc nhận biển không chứng minh chứng nhận đăng ký đã được cấp. Giấy hẹn không thay chứng nhận đăng ký.",
+          "count": 1
+        },
+        {
+          "old": "Hành vi không mang theo chứng nhận đăng ký xe bị xử phạt theo Nghị định 168/2024/NĐ-CP; mình không chép mức phạt vì văn bản có thể được sửa.",
+          "new": "Đừng đánh đồng xe chưa được cấp đăng ký với xe đã có chứng nhận nhưng chưa xuất trình; Nghị định 168/2024/NĐ-CP quy định theo hành vi và đối tượng cụ thể.",
+          "count": 1
+        },
+        {
+          "old": "Nếu dữ liệu đăng ký xe đã hiện trong ứng dụng, bạn có thêm một cách xuất trình; nếu chưa hiện, đừng trông vào cách này.",
+          "new": "Chỉ dùng chứng nhận đăng ký xe đã cấp và được tích hợp; trạng thái hồ sơ, thông báo bấm biển hay ảnh chụp không thay chứng nhận.",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

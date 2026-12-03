@@ -1,0 +1,9 @@
+# Lô P1 12 · Chứng từ sang tên và xe phát mại
+
+- **BLG-05157**: Phân biệt bản sao chứng từ dùng khi thu hồi và chứng từ dùng khi sang tên; không nói mọi giao dịch phải công chứng. Trường hợp được miễn bản chà cần làm trên môi trường điện tử và được cấp chứng nhận thu hồi điện tử. [Nguồn 1](https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm) · [Nguồn 2](https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658.htm) · [Nguồn 3](https://chinhphu.vn/?docid=217949&pageid=27160)
+- **BLG-05180**: Tách trường hợp tổ chức tín dụng bán xe thu hồi nợ theo Điều 33(7)(c) khỏi giao dịch cá nhân; văn bản xác nhận của tổ chức tín dụng chỉ thay chứng nhận đăng ký không còn trong trường hợp đó. [Nguồn 1](https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm)
+- **BLG-04597**: Đối chiếu Điều 25, 31, 34–35, 56, 59 VBHN 55/VBHN-VPQH: xe đạp máy trợ lực tự ngắt thuộc xe thô sơ, không thuộc nghĩa vụ đăng ký ở Điều 35(1); xe máy điện cơ giới phải đăng ký. Mốc 25 km/h, mũ bảo hiểm, chở người, tín hiệu sáng và tuổi lái xe gắn máy khớp; không suy luận loại xe theo tên bán. Không cần sửa bài. [Văn bản hợp nhất](https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/9/469185-1775546423_v1_1775697063_signed.pdf).
+
+Hai bản sửa hồi quy được công cụ tạo lại từ cùng gốc của lô 02; giữ nguyên 11 mục còn lại, không tạo chứng cứ chồng lấn. Re-score 2/2 đạt; 15 backup PR/81 ID verify. Full 0/0, render Jekyll UTC, link/URL/FAQ, technical regression 10/10 đều đạt. Không cộng thêm vào tổng 99 bài riêng biệt từng sửa.
+
+Còn 156 TODO (69 P1, 87 P2), 13 BLOCKED. Chưa merge hoặc phát hành.

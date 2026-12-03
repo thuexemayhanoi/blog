@@ -147,3 +147,7 @@ Hai bài qua canonical QA; còn 160 TODO (73 P1, 87 P2), 12 BLOCKED. Đã rà l�
 ## Lô P1 B02: an toàn sạc xe điện (03/12/2026 UTC)
 
 BLG-05025 sửa hồi quy thân bài, không cộng trùng. Mô tả gây hiểu lầm vẫn bị khóa. Còn 159 TODO (72 P1, 87 P2), 13 BLOCKED. [Báo cáo lô](autopilot/p1-b02-11-2026-12-03.md). Chưa phát hành.
+
+## Lô P1 chứng từ thu hồi và xe thế chấp (03/12/2026 UTC)
+
+Hai bài hồi quy đã qua QA, một bài xe đạp điện được đối chiếu pháp lý và giữ nguyên; không cộng trùng. Còn 156 TODO (69 P1, 87 P2), 13 BLOCKED. [Báo cáo lô](autopilot/p1-legal-transfer-12-2026-12-03.md). Chưa phát hành.

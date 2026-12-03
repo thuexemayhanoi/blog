@@ -44,7 +44,7 @@ Các dấu hiệu khác cần cảnh giác:
 - **Giấy đăng ký mới được cấp lại** trên chiếc xe mua trả góp. Nghị định 168/2024/NĐ-CP, Điều 32, xử phạt chủ xe khai báo không đúng sự thật để được cấp lại giấy đăng ký; báo mất giấy trong khi ngân hàng đang giữ bản gốc là một kiểu gian dối cần hỏi rõ.
 - **Đề nghị "trả góp tiếp phần còn lại".** Theo Bộ luật Dân sự, Điều 370, chuyển giao nghĩa vụ trả nợ cần bên cho vay đồng ý. Trả tiếp hộ không biến bạn thành chủ xe; xe vẫn đứng tên người bán.
 
-Bên cạnh đó, Thông tư 79/2024/TT-BCA, Điều 33, yêu cầu xe đã đăng ký thế chấp phải có văn bản xác nhận đã giải chấp khi làm thủ tục sang tên. Không có giải chấp và bản gốc giấy đăng ký thì không làm được thủ tục thu hồi và sang tên.
+Điểm c khoản 7 Điều 33 Thông tư 79/2024/TT-BCA áp dụng khi tổ chức tín dụng bán xe để thu hồi nợ. Xe đã đăng ký mà không còn chứng nhận đăng ký thì cần xác nhận của tổ chức tín dụng. Đừng áp điều này cho mọi giao dịch cá nhân. Nếu bên cho vay giữ giấy tờ, hỏi ai nhận lại bản gốc và khi nào trước khi đặt cọc.
 
 ## Rủi ro pháp lý
 
@@ -56,7 +56,7 @@ Bên cạnh đó, Thông tư 79/2024/TT-BCA, Điều 33, yêu cầu xe đã đă
 2. **Cùng người bán đến ngân hàng hoặc công ty tài chính** để tất toán. Theo Bộ luật Dân sự, Điều 322, khi nghĩa vụ chấm dứt, bên nhận thế chấp phải trả lại giấy tờ.
 3. **Nhận bản gốc giấy đăng ký và văn bản xác nhận giải chấp.**
 4. **Xóa đăng ký biện pháp bảo đảm** nếu đã đăng ký. Theo Nghị định 99, Điều 8, người nhận chuyển nhượng hợp pháp tài sản cũng được yêu cầu xóa. Tra cứu lại để chắc chắn.
-5. **Làm hợp đồng mua bán có công chứng hoặc chứng thực**, rồi người bán làm thủ tục thu hồi trong 30 ngày, người mua đăng ký sau.
+5. **Lập chứng từ chuyển quyền sở hữu đúng hình thức áp dụng**, rồi người bán làm thủ tục thu hồi trong 30 ngày, người mua đăng ký sau.
 
 Xác nhận điều kiện giải chấp và bên nhận tiền trước khi trả.
 
