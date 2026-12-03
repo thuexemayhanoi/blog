@@ -151,3 +151,7 @@ BLG-05025 sửa hồi quy thân bài, không cộng trùng. Mô tả gây hiểu
 ## Lô P1 chứng từ thu hồi và xe thế chấp (03/12/2026 UTC)
 
 Hai bài hồi quy đã qua QA, một bài xe đạp điện được đối chiếu pháp lý và giữ nguyên; không cộng trùng. Còn 156 TODO (69 P1, 87 P2), 13 BLOCKED. [Báo cáo lô](autopilot/p1-legal-transfer-12-2026-12-03.md). Chưa phát hành.
+
+## Lô P1 đăng ký, tạm giữ và thiết bị âm thanh (03/12/2026 UTC)
+
+Ba lỗi nội dung đã sửa và qua QA trong PR nháp; một bài tiêu chuẩn A1 đối chiếu nguồn chính, giữ nguyên. Còn 152 TODO (65 P1, 87 P2), 13 BLOCKED. [Báo cáo lô](autopilot/p1-legal-road-13-2026-12-03.md). Chưa phát hành.

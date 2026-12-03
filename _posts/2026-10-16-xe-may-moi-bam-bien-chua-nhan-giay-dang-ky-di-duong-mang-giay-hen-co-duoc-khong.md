@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Mua xe mới ở Hà Nội, bấm biển chưa có cà vạt, trong tay chỉ có tờ giấy hẹn: câu hỏi đầu tiên là có được dắt xe ra đường luôn không. Câu trả lời của mình là xe đã có biển thì đã đăng ký, nhưng giấy hẹn không nằm trong danh sách giấy tờ luật yêu cầu người lái mang theo. Bài này giải thích từng bước, nên làm gì trong mấy ngày chờ và mang gì nếu bị kiểm tra.
+Mua xe mới ở Hà Nội, bấm biển chưa có cà vạt, trong tay chỉ có tờ giấy hẹn: câu hỏi đầu tiên là có được dắt xe ra đường luôn không. Câu trả lời của mình là có biển không đồng nghĩa đã có chứng nhận đăng ký, nhưng giấy hẹn không nằm trong danh sách giấy tờ luật yêu cầu người lái mang theo. Bài này giải thích từng bước, nên làm gì trong mấy ngày chờ và mang gì nếu bị kiểm tra.
 
 ## Bấm biển chưa có cà vạt: xe đang ở bước nào
 
@@ -29,7 +29,7 @@ Theo cách làm hiện nay, biển số là biển định danh gắn với ch�
 
 Khoản 1 Điều 56 Luật số 36/2024/QH15 liệt kê giấy tờ người lái phải mang theo khi điều khiển xe. Với đăng ký xe, luật nêu chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm giấy xác nhận còn hiệu lực của tổ chức tín dụng khi xe đang thế chấp. Giấy hẹn trả kết quả không có tên trong danh sách đó.
 
-Cách hiểu an toàn nhất vì thế là: giấy hẹn chứng minh xe đang làm thủ tục hợp lệ, nhưng không thay thế chứng nhận đăng ký xe. Lực lượng kiểm tra có thể đối chiếu dữ liệu đăng ký và xem xét tình huống, song đó là chuyện xử lý tại chỗ, không phải quyền bạn mặc nhiên có. Hành vi không mang theo chứng nhận đăng ký xe bị xử phạt theo Nghị định 168/2024/NĐ-CP; mình không chép mức phạt vì văn bản có thể được sửa.
+Cách hiểu an toàn nhất vì thế là: giấy hẹn chứng minh xe đang làm thủ tục hợp lệ, nhưng không thay thế chứng nhận đăng ký xe. Lực lượng kiểm tra có thể đối chiếu dữ liệu đăng ký và xem xét tình huống, song đó là chuyện xử lý tại chỗ, không phải quyền bạn mặc nhiên có. Việc xử phạt phải căn cứ hành vi và đối tượng theo Nghị định 168/2024/NĐ-CP; mình không chép mức phạt vì văn bản có thể được sửa.
 
 ### Xe chưa bấm biển là chuyện khác hẳn
 
@@ -41,7 +41,7 @@ Xe mới mua chưa đăng ký, chưa gắn biển thì không được chạy ng
 
 2. **Hỏi thẳng cán bộ đăng ký.** Trong lúc chờ, giấy hẹn của bạn được dùng thế nào khi bị kiểm tra; câu trả lời từ nơi cấp đáng tin hơn mọi bình luận trên mạng.
 
-3. **Mở ứng dụng VNeID.** Khoản 3 Điều 56 cho phép xuất trình giấy tờ đã tích hợp vào tài khoản định danh điện tử. Nếu dữ liệu đăng ký xe đã hiện trong ứng dụng, bạn có thêm một cách xuất trình; nếu chưa hiện, đừng trông vào cách này.
+3. **Mở ứng dụng VNeID.** Khoản 3 Điều 56 cho phép xuất trình giấy tờ đã tích hợp vào tài khoản định danh điện tử. Nếu chứng nhận đã cấp được tích hợp vào VNeID, bạn có thêm một cách xuất trình; nếu chưa hiện, đừng trông vào cách này.
 
 4. **Chưa có giấy tờ hợp lệ thì không đi xe.** Giấy hẹn không thay chứng nhận đăng ký, kể cả khi chỉ đi quãng ngắn.
 

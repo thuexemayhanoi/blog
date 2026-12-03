@@ -1,0 +1,31 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 · Đọc S.501/S.502 theo biển, không suy diễn từ quang cảnh",
+  "reason": "Công báo QCVN 41:2024/BGTVT, Điều 26 và Phụ lục F; giữ title/meta/link/URL.",
+  "patches": {
+    "BLG-04583": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "mẫu S.501 có hai mũi tên thẳng đứng cùng hướng lên, mỗi bên một mũi tên cạnh số mét. Mẫu S.502 chỉ ghi số mét, không có hai mũi tên hai bên.",
+          "old": "biển phạm vi tác dụng có mũi tên thẳng đứng hai đầu nằm cạnh con số, gợi ý một đoạn có điểm đầu và điểm cuối. Biển khoảng cách thường chỉ ghi con số, có nơi làm thêm chữ \"Cách\" phía trước."
+        },
+        {
+          "old": "Rồi nhìn lên đường. Cách khoảng đó có cầu, cổng trường, đường ngang hay ngã tư thì nhiều khả năng con số báo khoảng cách tới đối tượng ấy. Phía trước là một đoạn phố dài như nhau thì nhiều khả năng đó là chiều dài đoạn áp dụng.",
+          "new": "Đối chiếu hình biển phụ, biển chính và hướng đặt. Không đoán là S.501 hay S.502 chỉ vì phía trước có cầu, cổng trường hay một đoạn phố dài.",
+          "count": 1
+        },
+        {
+          "old": "Ngõ rẽ nằm trước điểm bắt đầu vẫn rẽ bình thường, miễn không có biển khác cấm.",
+          "new": "Trước điểm bắt đầu, chỉ rẽ nếu biển, vạch và quy tắc tại chỗ cho phép.",
+          "count": 1
+        },
+        {
+          "old": "Kèm S.501 thì cả đoạn phía sau biển đều phải đi chậm.",
+          "new": "Kèm S.501 thì số mét cho biết chiều dài đoạn cần chú ý, không phải tốc độ phải chạy.",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

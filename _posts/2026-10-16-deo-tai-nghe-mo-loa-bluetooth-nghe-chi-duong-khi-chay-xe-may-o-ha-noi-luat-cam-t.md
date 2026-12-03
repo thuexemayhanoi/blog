@@ -33,11 +33,11 @@ Mức phạt tiền và trừ điểm giấy phép lái xe nằm ở Nghị đ�
 
 ## Tai nghe một bên, loa bluetooth trên xe máy và loa ngoài điện thoại
 
-Luật không định nghĩa thiết bị âm thanh, và tôi không khẳng định thay cơ quan chức năng từng trường hợp bị xử lý ra sao. Nhưng theo câu chữ, khó tìm lý do coi các kiểu sau là ngoại lệ:
+Điều 33 nêu quy tắc chung, không gọi tên riêng từng kiểu loa hoặc tai nghe. Các ví dụ dưới đây giúp bạn chọn cách đi an toàn, không phải kết luận mọi thiết bị đều bị xử lý giống nhau:
 
 - **Tai nghe một bên.** Văn bản không phân biệt số tai.
 - **Tai nghe truyền âm qua xương.** Tai vẫn hở, nhưng thiết bị vẫn phát âm thanh cho người lái.
-- **Tai nghe gắn trong mũ, bộ đàm giữa hai xe.** Nhóm đi phượt hay dùng, vào phố vẫn là thiết bị âm thanh.
+- **Tai nghe gắn trong mũ, bộ đàm giữa hai xe.** Đừng coi việc giấu loa trong mũ là ngoại lệ. Cần trao đổi dài thì dừng ở nơi được phép.
 - **Loa bluetooth trên xe máy** kẹp ghi đông. Luật không gọi tên từng loại loa, nên đừng coi loa ngoài là ngoại lệ; tắt âm thanh chỉ đường trước khi xe chạy.
 - **Loa ngoài điện thoại** trên giá đỡ hay trong túi áo. Khách hỏi tôi chỗ này nhiều nhất. Câu trả lời thực tế: tắt giọng đọc khi xe lăn bánh, đừng đặt cược vào cách hiểu có lợi cho mình.
 

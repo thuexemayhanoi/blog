@@ -1,0 +1,94 @@
+{
+  "parent": "b6f2d956a50c6bc0fb3e9d8a998c7afb6ffadeb9",
+  "previous_quality_gate": {
+    "id": 47187550742,
+    "head": "b6f2d956a50c6bc0fb3e9d8a998c7afb6ffadeb9",
+    "conclusion": "success"
+  },
+  "revision_backups": 17,
+  "ids_verified": 81,
+  "revised_regressions": [
+    "BLG-04637",
+    "BLG-05179",
+    "BLG-04610"
+  ],
+  "source_review_no_edit": {
+    "BLG-05606": {
+      "note": "Đối chiếu bản ký TT 36/2024/TT-BYT Điều 2 và Phụ lục I, trang 7 PDF: mục Tai-Mũi-Họng ở cột Nhóm 1 (A1) để trống, mốc 4 m/0,4 m nằm ở Nhóm 3. Kiểm Điều 33, 59, 61, 62 theo VBHN 55. Không suy ra kết quả khám cá nhân hoặc bảo đảm được cấp bằng; không cần sửa bài.",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/36-byt.pdf#page=7"
+    }
+  },
+  "new_distinct_revised": 0,
+  "source_content_frontmatter_unchanged": true,
+  "full_validate": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "render": {
+    "BLG-04637": {
+      "h1": 1,
+      "canonical_self": true,
+      "quality": 100,
+      "seo": 100,
+      "url": "/an-toan-phap-ly/2026/10/16/deo-tai-nghe-mo-loa-bluetooth-nghe-chi-duong-khi-chay-xe-may-o-ha-noi-luat-cam-t/"
+    },
+    "BLG-05179": {
+      "h1": 1,
+      "canonical_self": true,
+      "quality": 100,
+      "seo": 100,
+      "url": "/an-toan-phap-ly/2026/10/17/xe-may-moi-mua-dan-giay-xe-di-dang-ky-chua-co-bien-chay-tu-cua-hang-ve-nha-co-bi/"
+    },
+    "BLG-04610": {
+      "h1": 1,
+      "canonical_self": true,
+      "quality": 100,
+      "seo": 100,
+      "url": "/an-toan-phap-ly/2026/10/16/xe-may-moi-bam-bien-chua-nhan-giay-dang-ky-di-duong-mang-giay-hen-co-duoc-khong/"
+    }
+  },
+  "technical": {
+    "links": "PASS",
+    "urls": "PASS",
+    "faq": "PASS",
+    "regression": "10/10"
+  },
+  "remaining": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 65,
+      "BLOCKED": 2
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "production": "DRAFT_PR_ONLY"
+}
