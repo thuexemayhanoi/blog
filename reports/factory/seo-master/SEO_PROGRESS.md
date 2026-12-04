@@ -183,3 +183,16 @@ Sửa 3 TODO P1, khắc phục hồi quy ISS-03 ngoài hàng gốc và xác minh
 ## Lô 20: vận hành xe, cầu Thanh Trì, dừng đỗ và rượu bia
 
 7 mục qua QA, 1 mục chuyển chờ duyệt riêng (không sửa). Còn **113 TODO (39 P1, 74 P2), 16 BLOCKED**, 136 bài khác main; chưa phát hành. [Bằng chứng](autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md).
+
+## Lô 21 (04/12/2026): hoàn tất hàng đợi 113 TODO, DUPLICATE_REVIEW, B02/L2
+
+Tiếp PR #233 từ `f5c41f35`. Mỗi bài chỉ một backup `revise` trong PR; bài đã có backup lô khác không sửa lần hai (gate verify mọi backup).
+
+- **OPTIMIZE 39 + CONTENT_UPGRADE 1 (P1)**: 33 bài sửa theo GSC 08/10–30/11 (`revise-20261204-seo-o4`), 3 bài trong lô DUP; BLG-06181 đạt sẵn; BLG-01703 mọi sửa bị phản biện loại; BLG-00648, BLG-01175 sai sự thật ở luận điểm chính, chờ chủ viết lại.
+- **LEGAL_REVIEW 73 (P2)**: 56 bài sửa theo văn bản chính thức (`revise-20261204-seo-legal-a/b/c`), 15 bài đối chiếu khớp, 2 bài không thấy câu sai.
+- **DUPLICATE_REVIEW 64**: 63 bài tách góc riêng (`revise-20261204-seo-dup-a/b/c/d`, 3 bài legacy sửa trực tiếp), BLG-03119 giữ nguyên; BLG-00714 (trùng hoàn toàn) và BLG-01046 (sai địa chỉ) chờ chủ.
+- **B02**: 29/30 ID có QA_PASS trong batch-log; BLG-05025 chặn ở meta (chủ duyệt). **L2**: đóng theo ISS-08 (6.350/6.350 thân bài có liên kết).
+- **Nối tiếp**: 22 bài có sửa đã phản biện nhưng đã có backup lô khác trong PR, lưu ở `autopilot/followup-after-pr233-2026-12-04.json` cho PR sau merge.
+- **Chủ quyết định**: 44 mục trong `autopilot/owner-review-2026-12-04.csv` (16 BLOCKED, 5 bài sai sự thật, 13 cặp gần trùng, số liệu kinh doanh cần bổ sung, ISS-07/10/11/18).
+
+Hàng đợi TODO trong phạm vi được phép: **0**. Phần còn lại là việc của chủ hoặc PR nối tiếp.
