@@ -15,17 +15,19 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
+Tay phanh xe máy bị mềm ngay khi đang chạy thì nhả ga, bóp nhịp cả hai phanh, tạt dần vào lề, dừng hẳn ở chỗ an toàn rồi gọi cửa hàng cho thuê, không cố chạy tiếp. Đây là tình huống xe thuê đã lăn bánh, khác với việc kiểm tra phanh lúc xe còn đứng yên.
+
 Đang chạy giữa phố đông Hà Nội, bạn bóp phanh và nhận ra đòn bẩy đi xuống sâu bất thường, gần chạm tay lái mà xe vẫn chưa giảm tốc như ý. Khi tay phanh xe máy bị mềm, khoảng đè còn lại của bạn rất ngắn và mọi quyết định đều phải ra trong vài giây. Bài này đi theo đúng trình tự xử lý: hiểu chuyện gì đang xảy ra, giảm tốc bằng cả hai phanh và phanh động cơ, chọn chỗ dừng an toàn, rồi báo cửa hàng thay vì cố chạy tiếp.
 
 ## Tay phanh xe máy bị mềm: chuyện gì đang xảy ra dưới đòn phanh
 
-Đòn phanh bóp sát tay lái vẫn hụt thường có ba nguồn. Một, xì dầu phanh hoặc rỗng đường dầu: bọt khí lọt vào dây dẫn khiến lực bóp bị nén lại như bóp khí, đòn phanh mềm oẹt và xe giảm tốc rất yếu. Hai, má phanh mòn tới giới hạn: lớp má đã hết, lực ép chỉ còn kẹp vào tấm lót mỏng, ăn phanh kém dù bóp gắt. Ba, cốt phanh kẹt nhẹ sau thời gian đỗ lâu: má ép lệch tâm, một bên ăn một bên không. Cả ba đều có chung một điểm: chúng không tự khỏi và càng chạy càng nặng, đặc biệt khi xuống dốc dài hay chở người ngồi sau.
+Giữa đường không cần chẩn đoán chính xác, chỉ cần biết đòn phanh bóp sát tay lái vẫn hụt thường có ba nguồn. Một, xì dầu phanh hoặc rỗng đường dầu: bọt khí lọt vào dây dẫn khiến lực bóp bị nén lại như bóp khí, đòn phanh mềm oẹt và xe giảm tốc rất yếu. Hai, má phanh mòn tới giới hạn: lớp má đã hết, lực ép chỉ còn kẹp vào tấm lót mỏng, ăn phanh kém dù bóp gắt. Ba, cốt phanh kẹt nhẹ sau thời gian đỗ lâu: má ép lệch tâm, một bên ăn một bên không. Cả ba đều có chung một điểm: chúng không tự khỏi và càng chạy càng nặng, đặc biệt khi xuống dốc dài hay chở người ngồi sau.
 
 Điểm nguy hiểm nhất là thói quen bù: tay bóp gắt thêm một lần, xe vẫn giảm, nên nhiều người chủ quan chạy tiếp. Rồi tới một pha cần dừng thật gấp, đòn phanh chạm tay lái mà xe không trừ tốc, thì khoảng thiếu đó tính bằng mét va chạm. Bóp phanh sát tay lái không ăn là tín hiệu rõ nhất rằng bạn cần dừng và kiểm tra ngay, không phải đợi tới cuối ngày.
 
 ## Ba bước giảm tốc khi phanh hụt giữa phố
 
-Bước một: buông ga ngay và về số thấp. Với xe số, bóp ly hợp, về số liền kề dưới, buông ly hợp từ từ để máy hãm lại. Với xe ga không có số để về, nhả ga hoàn toàn là cách duy nhất để gọi phanh động cơ. Giảm ga giúp xe trừ bớt năm đến mười km mỗi giây theo độ phanh động cơ của xe, phần quý giá nhất khi phanh tay đang yếu.
+Bước một: buông ga ngay và về số thấp. Với xe số, bóp ly hợp, về số liền kề dưới, buông ly hợp từ từ để máy hãm lại. Với xe ga không có số để về, nhả ga hoàn toàn là cách duy nhất để gọi phanh động cơ. Nhả ga để phanh động cơ kéo bớt tốc độ, phần quý giá nhất khi phanh tay đang yếu.
 
 Bước hai: dùng cả hai phanh, nhịp thay vì bóp chết. Phanh trước khỏe hơn vẫn còn ăn, nên bóp nhịp: đè phanh trước bốn năm phần mười lực rồi nhả, đè lại, kết hợp phanh sau đè đều hơn bình thường. Nhịp bóp giúp bánh không khóa cứng trên đường ướt và tận dụng hết phần ma sát còn lại, trong khi bóp chết một phát dễ làm bánh trượt khi mép đường còn dầu mưa.
 
@@ -35,7 +37,7 @@ Bước ba: tranh lấy lề từ sớm. Không đòi kẻ vạch đẹp, chỉ 
 
 Chỗ dừng tốt có bốn tiêu chí: ra khỏi làn xe chạy, có mặt phẳng để kê chống chân, có ánh sáng nếu là buổi tối, và có chỗ đứng an toàn cách mép đường. Trong phố đông, các ứng viên thường gặp là: miệng ngõ dân cư nhỏ, khoảng lề trước cửa hàng đang đóng, bãi giữ xe ven đường, hoặc đảo an toàn nơi đường rộng có vạch kẻ. Tránh dừng ngay sau góc mù, tránh dừng trên cầu vượt hoặc trong hầm chui, và tuyệt đối không dừng ngay khúc cong. Nếu đèn hậu còn sáng, bật đèn khẩn nếu xe có; nếu không, dựng xe rồi đứng về phía trong lề so với xe.
 
-Ở Hà Nội, những đoạn như đường Xuân Thủy, Lê Văn Lương giờ tan tầm, hoặc cầu Chương Dương lúc đông, không có lề trống liên tục. Khi đó chấp nhận dừng ở vạch kẻ trước đèn đỏ gần nhất, ngang hàng xe khác, giữ khoảng thoát về phía trong. Thà dừng chật ở nơi đèn tín báo rõ còn hơn tìm chỗ đẹp mà chạy thêm năm phút với phanh đang lụt.
+Ở Hà Nội, những đoạn như đường Xuân Thủy, Lê Văn Lương giờ tan tầm, hoặc cầu Chương Dương lúc đông, không có lề trống liên tục. Khi đó chấp nhận dừng ở vạch kẻ trước đèn đỏ gần nhất, ngang hàng xe khác, giữ khoảng thoát về phía trong. Thà dừng chật ở nơi đèn tín hiệu rõ còn hơn tìm chỗ đẹp mà chạy thêm năm phút với phanh đang lụt.
 
 ## Sau khi dừng: kiểm tra nhanh rồi gọi cửa hàng
 

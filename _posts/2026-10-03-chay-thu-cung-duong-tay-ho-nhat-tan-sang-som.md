@@ -14,7 +14,7 @@ article_id: BLG-01114
 writer: W1
 ---
 
-Cung đường Tây Hồ Nhật Tân sáng sớm là một trong những vòng chạy đáng giá nhất trong nội thành Hà Nội: không khí mát, mặt hồ phẳng lặng, đường quanh hồ thoáng xe, và đủ dài để bạn nghe được hơi thở của chiếc xe mình đang lái. Với người vừa thuê xe máy và muốn kiểm tra kỹ, đây là dịp chạy thử lý tưởng: vận tốc ổn định, ít đèn đỏ, không khí sạch hơn giờ cao điểm, và nếu xe có vấn đề gì thì đây là nơi an toàn để phát hiện. Bài này gợi ý lộ trình, thời điểm, và những gì nên quan sát trên xe trong lúc chạy thử.
+Cung đường Tây Hồ Nhật Tân sáng sớm là một trong những vòng chạy đáng giá nhất trong nội thành Hà Nội: không khí mát, mặt hồ phẳng lặng, đường quanh hồ thoáng xe, và đủ dài để bạn nghe được hơi thở của chiếc xe mình đang lái. Với người vừa thuê xe máy và muốn kiểm tra kỹ, đây là dịp chạy thử lý tưởng: vận tốc ổn định, ít đèn đỏ, không khí sạch hơn giờ cao điểm, và nếu xe có vấn đề gì thì đây là nơi an toàn để phát hiện. Lộ trình ở đây xuất phát từ phía Long Biên: vòng đầy quanh hồ Tây rồi qua cầu Nhật Tân, kèm những gì cần nghe và cảm trên xe, và việc báo chủ xe ngay trong ngày nếu thấy bất thường.
 
 Thời điểm đẹp nhất cho vòng chạy này là từ lúc rạng đông tới khoảng bảy giờ, trước khi dòng xe đi làm dày lên. Mặt hồ buổi sớm thường có sương mỏng, ánh nắng chéo vàng qua tán cây, và đủ nhiều người tập thể dục để con đường không vắng vẻ đến mức lo lắng. Bạn cũng nên xem dự báo thời tiết đêm trước: một sáng nắng nhẹ sau đêm mưa là điều kiện gần như hoàn hảo cho vừa chạy xe vừa ngắm cảnh.
 

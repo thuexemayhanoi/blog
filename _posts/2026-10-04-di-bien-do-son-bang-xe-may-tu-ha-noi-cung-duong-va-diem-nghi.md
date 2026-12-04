@@ -14,7 +14,9 @@ article_id: BLG-01284
 writer: W2
 ---
 
-Đi Đồ Sơn bằng xe máy từ Hà Nội là chuyến cuối tuần kiểu kinh điển của dân Hà Nội mê xe: một ngày đường đủ dài để nghe máy, đủ náo nhiệt khi vào phố biển, và đủ nhiều thứ để nhớ từ khúc đường bộ đến khúc đường ven biển. Cung đường Đồ Sơn không khó như các cung núi, nhưng quãng gần một trăm cây số một chiều đòi hỏi người đi tính trước: chọn tuyến nào, nghỉ ở đâu, và đến biển thì gửi xe ra sao. Bài này đi theo đúng thứ tự đó.
+Đi Đồ Sơn bằng xe máy từ Hà Nội nên chia hai đến ba bữa nghỉ: bữa chính quanh vùng Hải Dương ở khúc giữa tuyến, bữa ngắn gần Hải Phòng trước đoạn vào phố, rồi gửi xe ở bãi có người trông khi tới biển. Việc còn lại cần chốt trước khi xuất phát là chạy đường bộ 5 hay các quốc lộ song song phía nam.
+
+Đây là chuyến cuối tuần kiểu kinh điển của dân Hà Nội mê xe: một ngày đường đủ dài để nghe máy, đủ náo nhiệt khi vào phố biển, và đủ nhiều thứ để nhớ từ khúc đường bộ đến khúc đường ven biển. Cung đường Đồ Sơn không khó như các cung núi, nhưng quãng gần một trăm cây số một chiều đòi hỏi người đi tính trước: chọn tuyến nào, nghỉ ở đâu, và đến biển thì gửi xe ra sao. Bài này đi theo đúng thứ tự đó.
 
 ## Cung đường Đồ Sơn: chọn tuyến từ Hà Nội xuống biển
 
@@ -32,7 +34,7 @@ Quãng Hà Nội ra biển nên chia làm hai đến ba bữa nghỉ. Bữa th�
 
 Người đi sớm nên ăn sáng nhẹ trước khi xuất phát, rồi ăn bữa chính ở mốc giữa: cách chia này giúp người lái giữ tỉnh táo suốt quãng dài. Quán ven tuyến chọn theo lệ quen: hàng đông xe khách đỗ trước cửa, có mái che, và chỗ để xe rộng rãi không chặn lề. Gửi xe khi nghỉ ven đường chỉ là gửi tạm — đồ đắt giá vẫn cất vào cốp hoặc mang theo.
 
-Cách chia giờ gợi ý cho một ngày: xuất phát sáng sớm, ăn sáng ở khúc giữa, tới biển vào khung trước trưa khi nắng chưa gắt, chơi biển và ăn trưa, rồi khởi hành về sau giờ nghỉ trưa để kịp vào Hà Nội trước tối. Ai muốn ở lại biển qua đêm thì lịch trình khác hẳn — nên tính trước chỗ nghỉ và giờ giấc, không hẹn bừa.
+Cách chia giờ gợi ý cho một ngày: xuất phát sáng sớm, ăn sáng ở mốc Hải Dương, tới biển vào khung trước trưa khi nắng chưa gắt, chơi biển và ăn trưa, rồi khởi hành về sau giờ nghỉ trưa để kịp vào Hà Nội trước tối. Ai muốn ở lại biển qua đêm thì lịch trình khác hẳn — nên tính trước chỗ nghỉ và giờ giấc, không hẹn bừa.
 
 ## Đến biển Đồ Sơn: gửi xe và buổi chơi
 

@@ -15,6 +15,8 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
+Xe máy nóng máy khi kẹt xe giữa trưa hè thì tấp vào chỗ có bóng mát ngay khi xe ì, có mùi khét hoặc đèn báo nhiệt sáng; để máy nổ không ga khoảng một phút rồi tắt, chờ ít nhất mười lăm phút, không dội nước lạnh lên máy. Bài này dành cho lần sự cố giữa trưa nắng khi đang cầm xe thuê, không phải chuyện máy nóng lặp lại mỗi chiều giờ cao điểm.
+
 Giữa trưa tháng sáu, bạn kẹt trong hàng xe nối dài trước ngã tư, nắng hắt thẳng vào thân máy, và xe máy nóng máy khi kẹt xe tới mức bạn bắt đầu lo: máy có cháy không, có nổ không, có nên tắt máy để nghỉ luôn không. Nóng máy khi đứng giữa dòng xe là chuyện phổ biến của mùa hè Hà Nội, nhưng có dấu hiệu nên tấp vào ngay, có cách cho máy nguội đúng, và có những thao tác tưởng giúp mà thực ra làm hại.
 
 ## Xe máy nóng máy khi kẹt xe: đâu là bình thường, đâu là quá mức
@@ -27,7 +29,7 @@ Bốn dấu hiệu cho biết máy đã quá nhiệt. Một, xe ì rõ rệt: c�
 
 Khi quyết định dừng, chọn vị trí theo ba tiêu chí: có bóng mát, có chỗ đứng an toàn, và mặt đất bằng phẳng. Cây xanh ven đường, bến xe nhỏ, sân trước tòa nhà đều tốt hơn hẳn một khoảng lề chói lóa. Tránh dừng ngay sau hàng xe đang phanh, và tránh dừng nơi gió nóng bốc từ mặt đường hoặc khí thải ô tô thổi thẳng vào máy.
 
-Cách cho máy nguội đúng thứ tự như sau. Một, chạy chậm thêm vài chục mét sau khi rời dòng xe để gió thổi qua hai két nước. Hai, tấp vào, dựng xe thẳng, để máy nổ không ga trong khoảng một phút, để dầu nhớt tiếp tục tuần hoàn và quạt gió chạy nốt chu kỳ của nó; ngắt máy đột ngột khi máy đang rất nóng giữ nhiệt lượng đọng lại, gây hại nhiều hơn lợi. Ba, tắt khóa, rời xe ra chỗ bóng mát, và chờ ít nhất mười lăm phút trước khi nghĩ đến chạy tiếp.
+Cách cho máy nguội đúng thứ tự như sau. Một, chạy chậm thêm vài chục mét sau khi rời dòng xe để gió thổi qua két nước và thân máy. Hai, tấp vào, dựng xe thẳng, để máy nổ không ga trong khoảng một phút, để dầu nhớt tiếp tục tuần hoàn và quạt gió chạy nốt chu kỳ của nó; ngắt máy đột ngột khi máy đang rất nóng giữ nhiệt lượng đọng lại, gây hại nhiều hơn lợi. Ba, tắt khóa, rời xe ra chỗ bóng mát, và chờ ít nhất mười lăm phút trước khi nghĩ đến chạy tiếp.
 
 ## Những việc không nên làm khi máy đang nóng
 
@@ -45,4 +47,4 @@ Nếu máy vẫn ì sau khi nghỉ mát, đừng cố chạy tiếp. Ì kéo dà
 
 Thói quen một: chọn giờ và lộ trình. Mùa hè, tránh các khung kẹt xe giữa trưa bằng cách dời lịch đi sớm hoặc đi sau ba giờ chiều, ưu tiên đường có bóng cây và ít đèn đỏ. Thói quen hai: lúc nhận xe, dành một phút nhìn két nước có sạch không, hỏi cửa hàng lần cuối thay nhớt là khi nào; những thông tin này thuộc danh mục đã ghi trong trang [nhận xe & trả xe](/thue-xe/nhan-tra-xe/). Thói quen ba: khi kẹt xe lâu, nếu được thì tắt máy khi đứng chờ quá hai phút, vì giữa trưa hè, nổ máy tại chỗ tỏa nhiệt mà không có dòng khí làm mát.
 
-Các dòng xe phổ biến cho thuê, đặc điểm làm mát của từng loại, và cách chọn xe cho mùa nóng đã được tóm tắt trong trang [thuê xe máy](/thue-xe/), đọc trước khi đặt xe giúp bạn tránh phần lớn rủi ro nhiệt giữa trưa hè.
+Trước khi đặt xe cho mùa nắng, xem các dòng xe đang cho thuê trong trang [thuê xe máy](/thue-xe/).

@@ -15,7 +15,7 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Di tích Nhà tù Hỏa Lò nằm ngay phố Hỏa Lò, sát khu phố cổ Hà Nội, nên nhà tù Hỏa Lò đi xe máy là chuyến trung tâm ngắn nhất trong các điểm bảo tàng của thành phố: từ Hồ Gươm chỉ hơn một cây số. Ngắn vậy nhưng lại dễ rẽ nhầm vì quanh khu là các đường một chiều, và chỗ dừng xe gần cổng có nhịp riêng. Bài này chỉ đường vào chuẩn, chỗ gửi xe, và cách nối chuyến sang điểm kế tiếp cùng buổi.
+Di tích Nhà tù Hỏa Lò nằm ngay phố Hỏa Lò, sát khu phố cổ Hà Nội, nên nhà tù Hỏa Lò đi xe máy là một quãng ngắn: từ Hồ Gươm chỉ hơn một cây số. Ngắn vậy nhưng lại dễ rẽ nhầm vì quanh khu là các đường một chiều, và chỗ dừng xe gần cổng có nhịp riêng. Bài này dành riêng cho mấy trăm mét cuối: đi vào khu phố cũ theo hướng nào, dừng và gửi xe ở đâu quanh cổng, đến lúc nào cho đỡ kín bãi, rồi từ bãi nối chuyến sang điểm kế tiếp cùng buổi.
 
 ## Nhà tù Hỏa Lò đi xe máy: đường vào khu phố cũ
 
@@ -35,7 +35,7 @@ Cuối tuần, khách đến xem trưng bày nhiều hơn ngày thường, nên 
 
 Không gian trưng bày chia theo hai dòng: phần cũ giữ lại xà lim, cửa ngục và các hiện vật đời tù, cùng phần kể giai đoạn trước đó của nơi này. Người lớn tuổi thường dừng lâu ở các phòng này, vì nhiều chi tiết gắn với câu chuyện của thế hệ trước trong gia đình mình. Khách trẻ thì hay ấn tượng với dãy xà lim nguyên bản, chỗ duy nhất của chuyến mà cảm giác không gian nói nhiều hơn các biển thuyết minh.
 
-Một vòng xem vừa phải khoảng một tiếng, khách thích đọc kỹ từng biển thì tính tới một tiếng rưỡi. Phần lớn trưng bày trong nhà, mát, nên đi buổi trưa vẫn được. Trước khi vào, khách nên soát khung giờ mở và lịch đóng cửa cuối tuần của điểm trên trang chính thức, vì di tích lưu niệm quốc gia thỉnh thoảng phục vụ đoàn khách theo lịch riêng và giảm lượt vé lẻ một số khung.
+Một vòng xem vừa phải khoảng một tiếng, khách thích đọc kỹ từng biển thì tính tới một tiếng rưỡi. Phần lớn trưng bày trong nhà, mát, nên đi buổi trưa vẫn được. Trước khi vào, khách nên soát khung giờ mở và lịch đóng cửa cuối tuần của điểm trên trang chính thức, vì lịch có thể thay đổi theo dịp.
 
 Khách đi cùng người lớn tuổi nên dừng nghỉ giữa buổi ở các ghế đặt dọc các gian trưng bày, vì phần thuyết minh nhiều ảnh tư liệu dễ khiến người xem quên thời gian đứng. Trẻ nhỏ đi cùng thì chuẩn bị trước cách trả lời vài câu hỏi khó về các hiện vật, hoặc mua tài liệu hướng dẫn ở quầy để đọc cùng con theo nhịp của từng gian, cách này giữ trẻ tập trung lâu hơn hẳn so với xem chay.
 

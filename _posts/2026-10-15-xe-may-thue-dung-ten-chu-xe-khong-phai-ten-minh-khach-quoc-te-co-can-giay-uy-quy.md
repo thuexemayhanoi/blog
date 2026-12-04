@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Nhận chiếc xe thuê ở Hà Nội, mở giấy đăng ký ra xem, bạn thấy tên chủ xe là một người Việt Nam hoàn toàn xa lạ. Rồi một người quen dặn: "cẩn thận, đi xe không chính chủ là bị phạt đấy". Bài này giải thích người lái thật ra phải mang theo giấy tờ gì, lỗi "không sang tên" nhắm vào ai, và có cần một tờ giấy ủy quyền riêng để trình bày khi bị kiểm tra hay không.
+Nhận chiếc xe thuê ở Hà Nội, mở giấy đăng ký ra xem, bạn thấy tên chủ xe là một người Việt Nam hoàn toàn xa lạ. Rồi một người quen dặn: "cẩn thận, đi xe không chính chủ là bị phạt đấy". Bài này viết cho người nước ngoài đang lái xe thuê, giải thích người lái thật ra phải mang theo giấy tờ gì, lỗi "không sang tên" nhắm vào ai, và có cần một tờ giấy ủy quyền riêng để trình bày khi bị kiểm tra hay không.
 
 Đây là thông tin tham khảo dựa trên văn bản hiện hành, quy định có thể thay đổi. Bài không nêu mức phạt.
 
@@ -28,7 +28,7 @@ Văn bản gốc là [Luật số 36/2024/QH15](https://congbao.chinhphu.vn/van-
 3. Chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới, theo quy định của pháp luật.
 4. Chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới.
 
-Danh sách này không có điều kiện nào nói người lái phải là người đứng tên trên giấy đăng ký. Chính tên giấy bảo hiểm cũng cho thấy điều đó: bảo hiểm là "trách nhiệm dân sự của chủ xe", còn người mang theo nó là người đang lái. Nói cách khác, việc bạn lái một chiếc xe đứng tên người khác, tự nó, không nằm trong danh sách điều kiện trên.
+Danh sách này không có điều kiện nào nói người lái phải là người đứng tên trên giấy đăng ký. Chính tên giấy bảo hiểm cũng cho thấy điều đó: bảo hiểm là "trách nhiệm dân sự của chủ xe", còn người mang theo nó là người đang lái. Nói cách khác, việc một khách quốc tế lái chiếc xe thuê đứng tên chủ xe người Việt, tự nó, không nằm trong danh sách điều kiện trên.
 
 ## Lỗi "không sang tên" thật ra nhắm vào ai
 

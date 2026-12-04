@@ -13,11 +13,13 @@ child_id: C-NGOAI-THANH
 article_id: BLG-01053
 ---
 
-Cổ Loa là cụm di tích thành cổ ở huyện Đông Anh, nơi thờ vua An Dương Vương và lưu giữ huyền thoại nỏ thần của nước Âu Lạc, nên nếu định đi thành Cổ Loa bằng xe máy thì ba câu cần tính trước là Cổ Loa cách trung tâm Hà Nội bao xa, cung đường nào thuận cho xe máy, và chạy đoạn đường trường đó cần lưu ý gì. Đây là chuyến đi nửa ngày đáng giá: vòng thành đất cổ nằm giữa vùng đồng quê, đường ra thoáng, và toàn bộ cung có thể chạy thong thả trong một buổi. Bài này đi lần lượt: quãng đường và thời gian, cung đường gợi ý, điểm thăm ở di tích, và những lưu ý chạy xe an toàn.
+Đi thành Cổ Loa bằng xe máy từ khu phố cổ là chặng khoảng mười sáu ki-lô-mét về phía bắc, tới cụm di tích thành cổ ở huyện Đông Anh, nơi thờ vua An Dương Vương và lưu giữ huyền thoại nỏ thần của nước Âu Lạc.
+
+Hướng dẫn dưới đây dành cho người tự cầm lái ra đoạn đường trường ngoại thành lần đầu, nên ba câu cần tính trước là Cổ Loa cách trung tâm Hà Nội bao xa, cung đường nào thuận cho xe máy, và chạy đoạn đường trường đó cần lưu ý gì. Đây là chuyến đi nửa ngày đáng giá: vòng thành đất cổ nằm giữa vùng đồng quê, đường ra thoáng, và toàn bộ cung có thể chạy thong thả trong một buổi. Bài này đi lần lượt: quãng đường và thời gian, cung đường gợi ý, điểm thăm ở di tích, và những lưu ý chạy xe an toàn.
 
 ## Cổ Loa cách trung tâm Hà Nội bao xa
 
-Tính từ khu phố cổ, di tích nằm khoảng mười sáu ki-lô-mét về phía bắc, thuộc vùng Đông Anh; quãng đường thực tế tuỳ điểm xuất phát và tuyến chọn, dao động quanh mức đó cộng thêm vài cây số nếu xuất phát từ phía tây thành phố. Với tốc độ xe máy thong thả, phần đường di chuyển chỉ mất chừng bốn mươi phút đến một tiếng, nên nhiều người ghép chuyến này vào một buổi sáng hoặc một buổi chiều cuối tuần.
+Tính từ khu phố cổ, Cổ Loa cách trung tâm Hà Nội khoảng mười sáu ki-lô-mét về phía bắc, thuộc vùng Đông Anh; quãng đường thực tế tuỳ điểm xuất phát và tuyến chọn, dao động quanh mức đó cộng thêm vài cây số nếu xuất phát từ phía tây thành phố. Với tốc độ xe máy thong thả, phần đường di chuyển chỉ mất chừng bốn mươi phút đến một tiếng, nên nhiều người ghép chuyến này vào một buổi sáng hoặc một buổi chiều cuối tuần.
 
 Thời gian này cũng tuỳ theo hình thức đi: nhóm muốn bộ hết cả ba vòng thành và dừng lâu ở đền thì tính cả buổi; nhóm chỉ thăm khu đền chính và một đoạn tường thì nửa buổi vừa khít. Nên xếp lịch ra sớm, để phần chiều về không phải bấm giờ, vì đoạn quốc lộ về tối đông xe tải hơn hẳn buổi sáng.
 
@@ -33,13 +35,13 @@ Tuyến thay thế là vòng phía đông qua khu cầu mới nối đường v�
 
 Trước buổi đi, đáng đọc đôi dòng về chuyện nỏ thần và truyền thuyết Mỵ Châu Trọng Thủy: di tích này thấm hơn rất nhiều khi bạn biết mình đang đứng trên dấu tích kinh đô hơn hai nghìn năm tuổi. Vùng đất quanh thành còn giữ các di chỉ khảo cổ và làng nghề, thêm lớp hứng thú cho nhóm thích tìm hiểu văn hóa cổ.
 
-Bên trong cụm, điểm chính là đền thờ An Dương Vương trên gò cao giữa vòng thành, cùng am thờ Mỵ Châu và các đoạn tường đất còn nguyên hình cung khối. Bộ ba vòng thành cổ gép quanh làng: chạy xe nối các đoạn được, nhưng nhớ gửi xe ở các bãi giữ xe trước cổng đền thay vì đỗ lẻ tẻ ven đường làng, vì đường hẹp và ngày đông khách không còn chỗ.
+Bên trong cụm, điểm chính là đền thờ An Dương Vương trên gò cao giữa vòng thành, cùng am thờ Mỵ Châu và các đoạn tường đất còn nguyên hình cung khối. Ba vòng thành cổ bao quanh làng: chạy xe nối các đoạn được, nhưng nhớ gửi xe ở các bãi giữ xe trước cổng đền thay vì đỗ lẻ tẻ ven đường làng, vì đường hẹp và ngày đông khách không còn chỗ.
 
 Khi gửi xe, nhớ lấy vé và cất giấy tờ theo người; cách giữ xe an toàn khi di chuyển nhiều chặng được gom trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/), trong đó có cả các lưu ý riêng cho xe máy thuê. Giữa hai điểm bộ, men theo hồ trung tâm lấy mát: mặt nước soi bóng tre làng, khung này đáng dừng máy chụp ảnh.
 
 ## Vài lưu ý trước khi lên đường
 
-Đoạn đường trường ra Cổ Loa có lúc vắng trạm xá liền kề, nên kiểm tra đủ xăng từ phố trước khi lên đường, cùng lốp, thắng, đèn và gương. Đường vùng có nhiều xe tải chở hàng và xe ba bánh chậm, nên kiên nhẫn vượt ở đoạn thẳng rộng, tuyệt đối không vượt ở ngã tư và khúc cong. Về chiều, gió đồng về nhanh và trời sẫm sớm hơn trong phố, tính giờ quay lại để không chạy đoạn quốc lộ trong bóng tối nếu bạn chưa quen.
+Đoạn đường trường ra Cổ Loa dài hơn các chặng trong phố, nên kiểm tra đủ xăng cho cả lượt đi lẫn về trước khi lên đường, cùng lốp, thắng, đèn và gương. Đường vùng có nhiều xe tải chở hàng và xe ba bánh chậm, nên kiên nhẫn vượt ở đoạn thẳng rộng, tuyệt đối không vượt ở ngã tư và khúc cong. Về chiều, gió đồng về nhanh và trời sẫm sớm hơn trong phố, tính giờ quay lại để không chạy đoạn quốc lộ trong bóng tối nếu bạn chưa quen.
 
 Nếu thuê xe máy tại Hà Nội cho buổi đi này, việc chuẩn bị xe và giấy tờ trước khi nhận xe nằm trong trang [cho thuê xe máy](/thue-xe/). Trước khi khởi hành, xem dự báo mưa: đường đất vùng đồng trơn rất nhanh, và mang theo áo mưa gấp lẫn khăn che bụi quãng quốc lộ.
 

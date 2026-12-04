@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Mất chìa khóa xe máy thuê lúc còn hai, ba ngày nữa mới đến hạn trả là tình huống khó xử theo kiểu riêng. Không gấp như mất chìa giữa đường lúc nửa đêm, nhưng cũng không thể cứ để đó. Nhiều người nghĩ sẽ tự lo cho xong rồi mới kể, hoặc gọi đại một thợ khóa đầu ngõ cho nhanh. Bài này đi theo đúng khoảng thời gian giữa lúc phát hiện mất chìa và buổi trả xe: báo khi nào, giữ xe ra sao, vì sao không nên tự đánh chìa, và mang gì đến hôm trả.
+Mất chìa khóa xe máy thuê lúc còn hai, ba ngày nữa mới đến hạn trả thì nên báo cửa hàng ngay trong ngày, đưa xe vào chỗ có người trông và không tự gọi thợ đánh chìa.
+
+Tình huống này không gấp như mất chìa giữa đường lúc nửa đêm, nhưng cũng không thể cứ để đó. Nhiều người nghĩ sẽ tự lo cho xong rồi mới kể, hoặc gọi đại một thợ khóa đầu ngõ cho nhanh. Bài này đi theo đúng khoảng thời gian giữa lúc phát hiện mất chìa và buổi trả xe: báo khi nào, giữ xe ra sao, vì sao không nên tự đánh chìa, và mang gì đến hôm trả.
 
 ## Mất chìa khóa xe máy thuê khi chưa đến ngày trả: vì sao nên báo ngay hôm đó
 
@@ -24,7 +26,7 @@ Nhiều người chờ thêm một hôm, mong chìa hiện ra trong túi áo kh�
 Báo sớm có lợi cho chính bạn:
 
 - **Cửa hàng có thời gian chuẩn bị.** Nhiều cửa hàng giữ chìa phụ của từng xe. Biết trước vài ngày, họ có thể sắp xếp mang chìa phụ đến hoặc hẹn bạn qua lấy trong giờ làm việc.
-- **Lịch thuê của bạn ít bị gián đoạn.** Nếu xe còn cần dùng, báo sớm là cách nhanh nhất để có lại phương tiện.
+- **Lịch thuê của bạn ít bị gián đoạn.** Nếu xe còn cần dùng trong mấy ngày trước hạn trả, báo sớm là cách nhanh nhất để có lại phương tiện.
 - **Rủi ro an toàn được xử lý kịp.** Chìa rơi ở đâu đó trong thành phố, người nhặt được có thể biết xe đậu chỗ nào. Cửa hàng cần biết điều này để quyết định có thay ổ khóa hay không.
 
 Nội dung tin nhắn nên gọn: mất từ khi nào, ở khu vực nào, xe hiện đậu ở đâu, có còn đồ gì gắn theo chìa như móc khóa hay remote không. Cách hỏi về chìa phụ ngay từ lúc nhận xe được nói trong bài [chìa khóa xe thuê: hỏi chìa phụ và cách báo khi lỡ làm mất](/thue-xe/2026/10/11/chia-khoa-xe-thue-hoi-chia-phu-va-cach-bao-khi-lo-lam-mat/).

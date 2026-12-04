@@ -14,7 +14,7 @@ article_id: BLG-02387
 writer: W1
 ---
 
-Nhận xe lúc ba giờ chiều, trả hôm sau đúng ba giờ, nhiều khách vẫn thấy hóa đơn tính thêm một ngày. Hiểu cách tính ngày thuê xe máy ngay từ đầu giúp bạn tránh tình huống này. Có hai cách phổ biến trên thị trường: tính theo hai mươi tư giờ kể từ lúc nhận xe, và tính theo ngày lịch từ nửa đêm đến nửa đêm. Mỗi cách có ưu riêng, và cách nào cũng cần được hỏi rõ trước khi bạn đặt xe.
+Trước khi nhận xe, câu cần hỏi đầu tiên về cách tính ngày thuê xe máy là một ngày tính đủ 24 giờ từ lúc nhận hay tính theo ngày lịch; ở Nguyễn Tú, một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe. Ở nơi tính theo ngày lịch, nhận xe lúc ba giờ chiều, trả hôm sau đúng ba giờ, nhiều khách vẫn thấy hóa đơn tính thêm một ngày. Hiểu cách tính ngày thuê xe máy ngay từ đầu giúp bạn tránh tình huống này. Có hai cách phổ biến trên thị trường: tính theo hai mươi tư giờ kể từ lúc nhận xe, và tính theo ngày lịch từ nửa đêm đến nửa đêm. Mỗi cách có ưu riêng, và cách nào cũng cần được hỏi rõ trước khi bạn đặt xe.
 
 ## Cách tính ngày thuê xe máy theo 24 giờ và theo ngày lịch
 
@@ -32,7 +32,7 @@ Còn một kiểu thứ ba hay gặp ở các quầy nhỏ: tính trọn ngày b
 
 Không có cách nào tốt hơn tuyệt đối. Điều quan trọng là biết trước nơi bạn thuê áp dụng cách nào, vì hai cách cho hóa đơn khác nhau với cùng một lịch trình. Với khách thuê quanh Hà Nội, phần lớn quầy tính theo kiểu hai mươi tư giờ hoặc lai giữa hai kiểu, nên hỏi là bắt buộc.
 
-Ví dụ so sánh nhanh cùng một lịch trình: nhận xe lúc tám giờ tối thứ Sáu, trả mười giờ sáng Chủ Nhật. Theo kiểu hai mươi tư giờ, bạn dùng ba mươi sáu tiếng, hóa đơn tính khoảng một ngày rưỡi hoặc hai ngày tùy quy định phụ phí. Theo kiểu ngày lịch, thứ Sáu và Chủ Nhật là hai ngày lịch trọn vẹn, hóa đơn là hai ngày. Chênh nhau không lớn, nhưng biết trước giúp bạn chọn khung giờ nhận thuận tiện hơn.
+Ví dụ so sánh nhanh cùng một lịch trình: nhận xe lúc tám giờ tối thứ Sáu, trả mười giờ sáng Chủ Nhật. Theo kiểu hai mươi tư giờ, bạn dùng ba mươi tám tiếng, hóa đơn tính khoảng một ngày rưỡi hoặc hai ngày tùy quy định phụ phí. Theo kiểu ngày lịch, thứ Sáu, thứ Bảy và Chủ Nhật đều là ngày lịch có giữ xe, hóa đơn có thể lên ba ngày. Chênh nhau tới khoảng một ngày, nên biết trước giúp bạn chọn khung giờ nhận thuận tiện hơn.
 
 ## Nên hỏi gì trước khi nhận xe
 
@@ -44,7 +44,7 @@ Một chi tiết hay bỏ qua: hỏi trước về biên độ trễ. Nhiều n�
 
 ## Nếu trả trễ thì sao
 
-Trả trễ gần như lúc nào cũng phát sinh chi phí, nhưng mức độ phụ thuộc cách tính. Theo kiểu hai mươi tư giờ, trễ bốn tiếng có khi tính nửa ngày. Theo kiểu ngày lịch, trả sau chín giờ sáng hôm sau thường bị tính thêm trọn ngày. Về cách tính phụ phí trễ, bạn nên xem [quy tắc tính phí trả xe trễ thường gặp](/thue-xe/2026/10/11/phi-tra-xe-tre-khi-thue-xe-may-quy-tac-tinh-gio-thuong-gap/) trước khi lên kế hoạch.
+Trả trễ gần như lúc nào cũng phát sinh chi phí, nhưng mức độ phụ thuộc cách tính. Theo kiểu hai mươi tư giờ, trễ bốn tiếng có khi tính nửa ngày. Theo kiểu ngày lịch, trả sau chín giờ sáng hôm sau thường bị tính thêm trọn ngày. Ở Nguyễn Tú, trả xe trễ tính phí theo giờ, quá 6 tiếng thì tính thêm một ngày thuê. Về cách tính phụ phí trễ, bạn nên xem [quy tắc tính phí trả xe trễ thường gặp](/thue-xe/2026/10/11/phi-tra-xe-tre-khi-thue-xe-may-quy-tac-tinh-gio-thuong-gap/) trước khi lên kế hoạch.
 
 Mẹo thực tế: nếu dự kiến trễ, nhắn cửa hàng trước ít nhất nửa ngày. Nhiều nơi tính phụ phí thấp hơn cho khách báo trước, và việc đó luôn lịch sự hơn so với để xe nằm chờ mà không rõ bạn có về hay không.
 

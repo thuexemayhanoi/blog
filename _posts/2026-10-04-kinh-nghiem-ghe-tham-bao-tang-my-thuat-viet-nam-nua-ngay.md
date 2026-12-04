@@ -20,7 +20,7 @@ Thăm Bảo tàng Mỹ thuật Việt Nam nửa ngày là một lịch trình v�
 
 Mốc quan trọng nhất để lập lịch là giờ mở cửa hiện hành của bảo tàng, vì bảo tàng Mỹ thuật Việt Nam mở cửa lúc nào là câu hỏi thay đổi đáp án theo thời điểm và theo đợt triển lãm; việc kiểm tra trên trang chính thức trước hôm đi luôn rẻ hơn việc đứng trước cổng lúc nghỉ giữa trưa. Nói chung, khung sáng sớm luôn là khung đẹp nhất cho bảo tàng: khách thưa, ánh sáng trong các gian trưng bày dễ chịu, và bạn còn nguyên vẹn buổi trưa cho phần còn lại của lịch trình.
 
-Một lịch trình mẫu cho buổi sáng như sau: ra khỏi cửa hàng ở Bồ Đề trước chín giờ, qua cầu Chương Dương vào trung tâm, dừng ăn sáng nhanh quanh khu vực bờ hồ nếu muốn, gửi xe gần bảo tàng trước mười giờ, xem trưng bày chừng hai tiếng, ăn trưa trong vùng phố lân cận, rồi chiều về qua một vòng chậm quanh các phố Cát Linh, Hào Nam cho buổi chiều khép lại nhẹ nhàng.
+Một lịch trình mẫu cho buổi sáng như sau: nhận xe ở cửa hàng Bồ Đề lúc mở cửa 09:00 (hoặc từ tối hôm trước), qua cầu Chương Dương vào trung tâm, dừng ăn sáng nhanh quanh khu vực bờ hồ nếu muốn, gửi xe gần bảo tàng trước mười giờ, xem trưng bày chừng hai tiếng, ăn trưa trong vùng phố lân cận, rồi chiều về qua một vòng chậm quanh các phố Cát Linh, Hào Nam cho buổi chiều khép lại nhẹ nhàng.
 
 ## Trải nghiệm bên trong: xem gì trong hai tiếng
 
@@ -38,7 +38,7 @@ Ngoài ra, quanh các phố lân cận có nhiều quán cà phê nhà cổ và 
 
 ## Trước khi ra về: vài việc nên đóng lại ngay
 
-Trước khi quay lại bãi xe, dọn lại đồ đạc của chính bạn: mũ bảo hiểm, giấy tờ tùy thân, điện thoại và ví luôn nằm ở ba chỗ khác nhau trên người sau hai tiếng đi bộ, nên có một phút kiểm tra là tránh được rơi rớt về sau. Nhận xe xong, vòng thử xe một đoạn ngắn trong phố nhỏ trước khi ra vào trục chính, để chắc phanh và tay lái còn chuẩn như lúc gửi.
+Trước khi quay lại bãi xe, nhận lại balo ở quầy ký gửi nếu đã gửi, rồi dọn lại đồ đạc của chính bạn: mũ bảo hiểm, giấy tờ tùy thân, điện thoại và ví luôn nằm ở ba chỗ khác nhau trên người sau hai tiếng đi bộ, nên có một phút kiểm tra là tránh được rơi rớt về sau. Nhận xe xong, vòng thử xe một đoạn ngắn trong phố nhỏ trước khi ra vào trục chính, để chắc phanh và tay lái còn chuẩn như lúc gửi.
 
 Trở về Long Biên, khung chiều muộn chạy qua cầu rất hợp cho việc ngắm dòng sông Hồng từ thân cầu, nhưng nhớ trời chạng vạng thì bật đèn sớm. Với ai đi xe điện, ước lượng quãng đường cho cả chuyến đi trước khi xuất phát để còn chủ động tìm chỗ sạc giữa buổi nếu cần, vì các tuyến quanh trung tâm có lúc chặn đường khiến bạn phải đi vòng thêm. Ai muốn xem thêm các gợi ý điểm đến khác có thể bắt đầu từ chuyên mục [điểm đến Hà Nội](/du-lich/diem-den/), còn kho bài [du lịch](/du-lich/) gom toàn bộ các lịch trình kiểu nửa ngày và cuối tuần. Với người mới thuê xe máy đi phố, mục [kinh nghiệm](/kinh-nghiem/) có sẵn các bài nền tảng về gửi xe, chạy phố cổ và xử lý giờ cao điểm.
 

@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Chụp ảnh xe khi nhận thuê là việc ai cũng biết nên làm, nhưng với kỳ thuê một tuần thì vài tấm chụp vội không đủ. Sau bảy ngày chạy qua phố, gửi hầm chung cư và đỗ dồn ở bãi, chiếc xe sẽ có thêm bụi, có thể thêm vài vệt cọ nhỏ, và lúc trả bạn khó nhớ vệt nào có từ trước. Một bộ ảnh và một đoạn video quay đúng góc ngay lúc nhận là thứ giúp hai bên đối chiếu nhanh, không phải tranh cãi. Bài này không nhắc lại cách thử phanh, đèn, lốp; nó chỉ tập trung vào việc ghi hình sao cho dùng được sau một tuần.
+Chụp ảnh xe khi nhận thuê theo tuần nên bắt đầu bằng một vòng video có đọc to ngày nhận và biển số, sau đó mới chụp tĩnh từng góc, vì với kỳ thuê một tuần thì vài tấm chụp vội không đủ để đối chiếu lúc trả. Sau bảy ngày chạy qua phố, gửi hầm chung cư và đỗ dồn ở bãi, chiếc xe sẽ có thêm bụi, có thể thêm vài vệt cọ nhỏ, và lúc trả bạn khó nhớ vệt nào có từ trước. Một bộ ảnh và một đoạn video quay đúng góc ngay lúc nhận là thứ giúp hai bên đối chiếu nhanh, không phải tranh cãi. Bài này không nhắc lại cách thử phanh, đèn, lốp; nó chỉ tập trung vào việc ghi hình sao cho dùng được sau một tuần.
 
 ## Vì sao thuê tuần cần ghi hình kỹ hơn thuê ngày
 

@@ -13,7 +13,9 @@ child_id: C-BAO-TANG
 article_id: BLG-01045
 ---
 
-Kinh nghiệm thăm bảo tàng Địa chất Việt Nam trong nửa ngày phụ thuộc vào một chọn lựa sớm: xem khối mẫu khoáng sản trước hay để phần hóa thạch khủng long xuống cuối buổi làm điểm nhấn. Bảo tàng nằm tại số 6 phố Phạm Ngũ Lão, chỉ một chặng xe ngắn phía nam Hồ Gươm, là nơi lưu giữ bộ sưu tập mẫu vật địa chất và khoáng sản có quy mô lớn trong cả nước. Bài này xếp lịch nửa ngày thành các khối rõ ràng cho cả nhóm đi bằng xe máy từ khu phố cổ hoặc Long Biên, để buổi tham quan trọn vẹn mà không ai kiệt sức.
+Kinh nghiệm thăm bảo tàng Địa chất Việt Nam trong nửa ngày bắt đầu từ một con số: xem thong thả ba khối trưng bày chính mất khoảng một tiếng đến một tiếng rưỡi, nên nửa ngày đủ cho hai chặng xe máy, phần xem và một vòng hồ Gươm.
+
+Việc cần chọn sớm là xem khối mẫu khoáng sản trước hay để phần hóa thạch khủng long xuống cuối buổi làm điểm nhấn. Bảo tàng nằm tại số 6 phố Phạm Ngũ Lão, chỉ một chặng xe ngắn phía nam Hồ Gươm, là nơi lưu giữ bộ sưu tập mẫu vật địa chất và khoáng sản có quy mô lớn trong cả nước. Bài này xếp lịch nửa ngày thành các khối rõ ràng cho cả nhóm đi bằng xe máy từ khu phố cổ hoặc Long Biên, để buổi tham quan trọn vẹn mà không ai kiệt sức.
 
 ## Tham quan bảo tàng Địa chất Việt Nam mất bao lâu
 
@@ -43,7 +45,7 @@ Giày bám tốt đáng mang hơn giày dép vì các tầng giao bằng cầu t
 
 ## Nghỉ giữa buổi và ghép lịch quanh Hồ Gươm
 
-Sau buổi tại bảo tàng, nhóm hay ăn trưa quanh khu phố cổ hoặc dạo một vòng hồ Gươm cho tiêu cơm, vì tất cả chỉ cách vài phút đi bộ. Nếu còn sức thì chợ Đồng Xuân là điểm ghép quen thuộc cho nhóm có trẻ, còn ai muốn nối chuỗi các buổi bảo tàng thì bài [thăm bảo tàng Hà Nội nửa ngày](/du-lich/2026/10/01/kinh-nghiem-ghe-tham-bao-tang-ha-noi-nua-ngay/) có khung xếp giờ dùng chung được cho mọi bảo tàng trong thành phố, và bài [đến bảo tàng Hà Nội bằng xe máy](/du-lich/2026/10/01/den-bao-tang-ha-noi-bang-xe-may-gui-xe-va-duong-di/) gợi ý thêm chuyện gửi xe ở khu Nam Từ Liêm. Đừng nhồi thêm điểm thứ ba vào cùng nửa ngày: lịch kiểu đó luôn phá nhịp nghỉ giữa buổi.
+Sau buổi tại bảo tàng, nhóm hay ăn trưa quanh khu phố cổ hoặc dạo một vòng hồ Gươm cho tiêu cơm, vì tất cả chỉ cách vài phút đi bộ. Nếu còn sức thì chợ Đồng Xuân là điểm ghép quen thuộc cho nhóm có trẻ, còn ai muốn nối chuỗi các buổi bảo tàng thì bài [thăm bảo tàng Hà Nội nửa ngày](/du-lich/2026/10/01/kinh-nghiem-ghe-tham-bao-tang-ha-noi-nua-ngay/) có khung xếp giờ dùng chung được cho mọi bảo tàng trong thành phố, và bài [đến bảo tàng Hà Nội bằng xe máy](/du-lich/2026/10/01/den-bao-tang-ha-noi-bang-xe-may-gui-xe-va-duong-di/) gợi ý thêm chuyện gửi xe ở khu Nam Từ Liêm. Bảo tàng Địa chất cộng một điểm ghép gần hồ Gươm là vừa đủ cho nửa ngày; thêm điểm thứ ba sẽ cắt mất nhịp nghỉ giữa buổi.
 
 Một kinh nghiệm nhỏ nữa cho nhóm đi cuối tuần: tối thứ Sáu tới Chủ Nhật khu quanh hồ Gươm thường chuyển thành phố đi bộ, nên nhóm nào muốn về bằng xe máy nên lấy xe trước khi khu phố cấm xe vào, hoặc gửi xe ở bãi ngoài rìa từ đầu. Chọn khung giờ theo tính cách nhóm là cách đơn giản nhất để buổi nửa ngày không biến thành cuộc chen chúc mệt mỏi.
 

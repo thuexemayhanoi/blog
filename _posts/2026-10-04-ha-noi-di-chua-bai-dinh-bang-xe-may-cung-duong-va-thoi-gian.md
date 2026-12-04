@@ -34,7 +34,7 @@ Về cách tính giờ tổng: xuất phát tờ mờ, ăn nhẹ ở chặng gi�
 
 Xe máy chạy cung này nên được kiểm tra ba bộ trước khi xuất phát: phanh trước sau, áp suất lốp và đèn. Trục nam có đoạn xe tải chạy nhanh, phanh chắc và lốp đủ khí là hai thứ giữ an toàn nhất; đèn chuẩn cho quãng về chiều muộn. Đồ mang theo gọn: nước đủ cho nửa ngày, mũ bảo hiểm rộng vành cho nắng vùng đá, áo dài tay mỏng khi vào khuôn viên chùa cho kín đáo, và một chiếc ô gấp cho mưa bất chợt. Giấy tờ xe và giấy tờ tùy thân đi theo người, không để trong cốp xe ngoài trời nắng lâu.
 
-Người thuê xe máy quanh Long Biên nên lấy xe buổi tối hôm trước hoặc sáng sớm, kiểm tra xe cùng chủ xe ngay tại chỗ: thử đề, bóp phanh, xem đèn, và hỏi rõ cách tính ngày thuê để không nhầm khi trả xe chiều muộn. Cung này một ngày là đủ, phần lớn các thuê mươi ngày dài không cần thiết trừ khi bạn muốn ghé thêm các điểm quanh Tràng An.
+Người thuê xe máy ở Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên nên lấy xe từ tối hôm trước, vì cửa hàng mở từ 09:00 đến 21:00 còn chuyến này xuất phát tờ mờ. Kiểm tra xe cùng chủ xe ngay tại chỗ: thử đề, bóp phanh, xem đèn, và nhớ một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe để không nhầm khi trả xe chiều muộn. Cung này một ngày là đủ, thuê nhiều ngày chỉ cần khi bạn muốn ghé thêm các điểm quanh Tràng An.
 
 ## Giữ xe và lịch trình trong khu chùa
 

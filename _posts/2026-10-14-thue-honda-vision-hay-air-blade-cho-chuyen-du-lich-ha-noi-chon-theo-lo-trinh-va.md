@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Bạn và bạn đồng hành vừa tới Hà Nội vài ngày, muốn tự chạy xe đi chơi, và đang cân nhắc thuê Vision hay Air Blade. Hai xe cùng giá thuê theo ngày, cùng là xe ga Honda dễ lái, nên câu hỏi thật sự không phải xe nào tốt hơn, mà là xe nào hợp với lịch trình của bạn. Bài này giúp bạn chọn bằng cách đặt hai câu hỏi trước: bạn định đi những đâu, và ai ngồi phía sau?
+Bạn và bạn đồng hành vừa tới Hà Nội vài ngày, muốn tự chạy xe đi chơi, và đang cân nhắc thuê Vision hay Air Blade. Hai xe cùng giá thuê theo ngày, cùng là xe ga Honda dễ lái, nên với một chuyến du lịch, thứ quyết định là lộ trình và người ngồi sau: chủ yếu phố cổ, Hồ Tây thì Vision gọn hơn; có ngày lên Ba Vì hay Tam Đảo, chở hai người thì Air Blade hợp hơn. Bài này giúp bạn chọn bằng cách đặt hai câu hỏi trước: bạn định đi những đâu, và ai ngồi phía sau?
 
 ## Thuê Vision hay Air Blade: viết lộ trình ra trước khi chọn xe
 
@@ -63,7 +63,7 @@ Vài điều nên dặn người ngồi sau, đi xe nào cũng vậy:
 
 ## Giá thuê hai xe khi đi du lịch
 
-Theo bảng giá đã duyệt của tiệm, Honda Vision và Honda Air Blade cùng giá 200.000 đồng một ngày. Nếu chuyến đi kéo dài cả tuần, Vision thuê tuần 1.000.000 đồng, Air Blade thuê tuần 1.000.000 đồng. Chi tiết các mẫu khác xem ở trang [bảng giá](/bang-gia/).
+Theo bảng giá đã duyệt của tiệm, Honda Vision và Honda Air Blade cùng giá 200.000 đồng một ngày. Nếu chuyến đi kéo dài cả tuần, cả hai xe cùng giá thuê tuần 1.000.000 đồng. Chi tiết các mẫu khác xem ở trang [bảng giá](/bang-gia/).
 
 Vì giá ngày như nhau, hãy để lộ trình và người ngồi sau quyết định. Tiền cọc và giấy tờ được xác nhận trực tiếp khi đặt xe; hỏi rõ và xin biên nhận nếu để lại giấy tờ. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở từ 09:00 đến 21:00, sang phố cổ chỉ cần qua cầu Chương Dương hoặc cầu Long Biên. Nếu muốn giao xe tới khách sạn, thời gian và chi phí cần thống nhất trước, và tiệm không giao ngoài giờ hoạt động.
 

@@ -14,7 +14,7 @@ article_id: BLG-01563
 writer: W1
 ---
 
-Câu hỏi uống bia xong bao lâu chạy xe máy là câu hỏi mà gần như ai ngồi bàn nhậu ở Hà Nội cũng từng hỏi, và câu trả lời thẳng thắn khiến nhiều người bất ngờ: pháp luật hiện hành cấm tuyệt đối việc điều khiển xe khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng cho phép. Nghĩa là không tồn tại mốc thời gian nào được coi là hợp pháp cho mọi người, vì mỗi cơ thể xử lý cồn với tốc độ khác nhau. Điều có thể trả lời được là cách hiểu đúng luật, cách ước lượng thô cho bản thân, và cách xử lý tình huống để không rơi vào vi phạm.
+Uống bia xong bao lâu chạy xe máy mới không vi phạm? Không có mốc giờ cố định nào. Đây là câu hỏi mà gần như ai ngồi bàn nhậu ở Hà Nội, vừa uống vài lon bia và định tự chạy xe về ngay trong buổi, cũng từng hỏi, và câu trả lời thẳng thắn khiến nhiều người bất ngờ: pháp luật hiện hành cấm tuyệt đối việc điều khiển xe khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng cho phép. Nghĩa là không tồn tại mốc thời gian nào được coi là hợp pháp cho mọi người, vì mỗi cơ thể xử lý cồn với tốc độ khác nhau. Điều có thể trả lời được là cách hiểu đúng luật, cách ước lượng thô cho bản thân, và cách xử lý tình huống để không rơi vào vi phạm.
 
 Cơ sở pháp lý tổng hợp tại trang thông tin của cơ quan quản lý ([moda.gov.vn](https://moda.gov.vn)), chuyên đề về cồn và chất kích thích ở [nồng độ cồn](/an-toan-phap-ly/noi-do-cong/), nhóm chuyên đề an toàn pháp lý ở [an toàn pháp lý](/an-toan-phap-ly/), và tổng quan các quy định khi lưu thông ở [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/).
 
@@ -28,11 +28,11 @@ Vì thế, cách hỏi đúng không phải là bao lâu thì được chạy, m
 
 ## Ước lượng thô về thời gian xử lý cồn
 
-Cồn được gan xử lý với tốc độ khoảng chậm, theo nghiên cứu y tế phổ biến vào khoảng một đơn vị cồn mỗi giờ, và tốc độ này không thể tăng nhanh bằng cà phê, nước lọc hay tắm lạnh. Một lon bia thông thường chứa tương đương một đơn vị cồn, một chai bia nặng hơn chút, còn rượu đế và rượu vang thì mỗi ly đã chứa nhiều đơn vị. Uống ba lon bia, thời gian cơ bản để gan xử lý hết đã tính bằng nhiều giờ, chưa kể phần cồn còn tồn lưu trong hơi thở thêm một quãng nữa.
+Cồn được gan xử lý khá chậm, theo các nghiên cứu y tế phổ biến vào khoảng một đơn vị cồn mỗi giờ, và tốc độ này không thể tăng nhanh bằng cà phê, nước lọc hay tắm lạnh. Một lon bia thông thường chứa tương đương một đơn vị cồn, một chai bia nặng hơn chút, còn rượu đế và rượu vang thì mỗi ly đã chứa nhiều đơn vị. Uống ba lon bia, thời gian cơ bản để gan xử lý hết đã tính bằng nhiều giờ, chưa kể phần cồn còn tồn lưu trong hơi thở thêm một quãng nữa.
 
 Các yếu tố khiến thời gian dài hơn dự kiến: uống nhanh, uống lúc bụng rỗng, uống liên tục qua nhiều tiếng, hoặc cơ thể đang mệt. Ngược lại cũng có người cảm thấy tỉnh táo sớm, nhưng cảm giác tỉnh không đồng nghĩa với hơi thở sạch cồn. Cảm giác chủ quan là chỉ số kém tin cậy nhất, trong khi thiết bị đo là chỉ số gần như tuyệt đối theo quy định.
 
-Từ các con số thô trên, một nguyên tắc thực dụng rút ra cho người đi ăn nhậu nhẹ bằng xe máy: nếu chỉ một lon và có việc gấp, chờ ít nhất vài giờ và ăn kèm theo, còn nếu đã qua hai lon, an tâm nhất là không chạy xe trong ngày, hoặc tính phương án về bằng xe khác.
+Từ các con số thô trên, một nguyên tắc thực dụng rút ra cho người đi ăn nhậu nhẹ bằng xe máy: kể cả chỉ một lon cũng cần chờ ít nhất vài giờ, và chờ đủ vài giờ vẫn không bảo đảm máy đo hết ra cồn; còn nếu đã qua hai lon, an tâm nhất là không chạy xe trong ngày, hoặc tính phương án về bằng xe khác.
 
 ## Xử lý tình huống sau bữa nhậu
 

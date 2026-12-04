@@ -13,13 +13,15 @@ child_id: C-THUE-SU-CO
 article_id: BLG-01093
 ---
 
-Đang chạy giữa phố đông, xe bỗng ì ịch lại, tay lái nặng hơn hẳn và nghe tiếng túp túp phía bánh sau: xe thuê thủng lốp là sự cố nhỏ nhưng khiến không ít khách hoảng. Câu hỏi đặt ra ngay lập tức là dừng ở đâu, tự lo được không hay gọi chủ xe. Câu trả lời phụ thuộc vào ba việc: mức độ thủng, vị trí bạn đang ở và điều khoản đã thỏa thuận với bên cho thuê. Bài này đi từng bước theo đúng trình tự xử lý, để bạn không phải quyết định vội giữa dòng xe cộ.
+Xe thuê thủng lốp giữa phố thì vá hay gọi chủ xe tùy loại thủng: đinh hay vít cắm vào gai lốp mà khí thoát chậm thì đẩy bộ hoặc chạy chậm tới tiệm vá gần nhất rồi nhắn báo bên cho thuê; rách thành lốp, bể hơi hoặc đang ở chỗ lạ thì gọi chủ xe trước.
+
+Đang chạy giữa phố đông, xe bỗng ì ịch lại, tay lái nặng hơn hẳn và nghe tiếng túp túp phía bánh sau: xe thuê thủng lốp là sự cố nhỏ nhưng khiến không ít khách hoảng. Câu hỏi đặt ra ngay lập tức là dừng ở đâu, tự lo được không hay gọi chủ xe. Câu trả lời phụ thuộc vào ba việc: mức độ thủng, vị trí bạn đang ở và điều khoản đã thỏa thuận với bên cho thuê. Bài này dành cho người đang đứng cạnh chiếc xe thuê vừa xì lốp, đi từng bước theo đúng trình tự xử lý, để bạn không phải quyết định vội giữa dòng xe cộ.
 
 ## Dừng xe an toàn khi nghi ngờ lốp bị thủng
 
 Khi nhận ra xe chạy bất thường, việc đầu tiên là giảm tốc từ từ, tránh phanh gấp, và quan sát chỗ có thể dừng sát lề an toàn: đầu hẻm, trước cổng trụ, đoạn có vạch kẻ dành cho dừng khẩn cấp. Tuyệt đối không tiếp tục chạy vì lốp non sẽ bị xé rách thêm và mâm xe có thể bị mòn, biến một vụ vá nhỏ thành một vụ thay lốp. Sau khi dừng, bật đèn khẩn cấp nếu có, dựng xe bằng chân chống và kiểm tra cả hai bánh, vì tiếng ồn có thể đến từ bánh nào không như bạn tưởng.
 
-Vị trí dừng quan trọng hơn nhiều người nghĩ. Nếu bạn còn cách một đoạn tới chỗ rộng, mà lốp chỉ non nhẹ và chạy chậm được, hãy chuyển hướng vào hẻm phụ hoặc bãi trống thay vì đứng sửa giữa làn xe chạy. Đứng giữa phố đông vừa khó mở rộng dụng cụ vừa rủi ro va chạm. Chi tiết về cách chọn vị trí dừng khi xe gặp sự cố đã được kể trong bài về [xử lý sự cố giữa đường](/thue-xe/su-co/), bạn có thể đọc trước để hình dung tình huống.
+Vị trí dừng quan trọng hơn nhiều người nghĩ. Nếu bạn còn cách một đoạn tới chỗ rộng, mà lốp chỉ non nhẹ và chạy chậm được, hãy chuyển hướng vào hẻm phụ hoặc bãi trống thay vì đứng sửa giữa làn xe chạy. Đứng giữa phố đông vừa khó xoay xở vừa dễ bị xe phía sau va phải. Chi tiết về cách chọn vị trí dừng khi xe gặp sự cố đã được kể trong bài về [xử lý sự cố giữa đường](/thue-xe/su-co/), bạn có thể đọc trước để hình dung tình huống.
 
 ## Xe thuê thủng lốp loại nào: nhận diện tại chỗ
 
@@ -31,7 +33,7 @@ Cách thử nhanh tại chỗ: bóp nhẹ thành lốp bằng tay, nhìn quanh m
 
 Với khách thuê xe ở Hà Nội, quy tắc thực tế là như sau. Vụ nhẹ, bạn đang ở khu có tiệm vá gần: đẩy bộ hoặc chạy chậm tới tiệm vá, giữ hóa đơn hoặc chụp bảng hiệu tiệm và tin nhắn báo ngay cho bên cho thuê. Vụ nặng hoặc bạn ở vị trí không quen thuộc: gọi điện cho cửa hàng, mô tả trạng thái xe và vị trí, để bên cho thuê chỉ phương án xử lý. Với xe tay ga thường dùng lốp không săm, bạn không thể vá tạm ven đường mà cần tới nơi có máy chuyên dụng, nên gọi chủ xe sớm là lựa chọn hợp lý hơn.
 
-Lý do báo sớm cho bên cho thuê không phải để xin phép, mà để mọi chi phí được ghi nhận từ đầu. Xe là tài sản của cửa hàng, việc sửa hay thay lốp liên quan tới trách nhiệm giữa hai bên, và một dòng tin nhắn chốt trước khi xử lý giúp việc hoàn tất sau đó suôn sẻ hơn nhiều. Nhiều hợp đồng thuê ghi rõ khách tự lo sự cố nhỏ do lỗi khách, còn lỗi từ tình trạng lốp cũ mòn trước khi nhận xe thì do bên cho thuê lo, nên tin nhắn mô tả vị trí lỗ và trạng thái lốp có giá trị trong cả hai trường hợp.
+Lý do báo sớm cho bên cho thuê không phải để xin phép, mà để mọi chi phí được ghi nhận từ đầu. Xe là tài sản của cửa hàng, việc sửa hay thay lốp liên quan tới trách nhiệm giữa hai bên, và một dòng tin nhắn chốt trước khi xử lý giúp việc hoàn tất sau đó suôn sẻ hơn nhiều. Ai chịu phần chi phí nào tùy điều khoản hai bên đã ký, nên dù chọn vá ngay hay chờ chủ xe, tin nhắn mô tả vị trí lỗ và trạng thái lốp có giá trị trong cả hai trường hợp.
 
 ## Ngăn tình huống bằng cách kiểm tra trước
 
