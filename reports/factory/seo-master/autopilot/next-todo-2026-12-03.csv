@@ -1,10 +1,6 @@
 priority,content_id,classification,url,gsc_impressions,gsc_top_queries,next_action
-P1,BLG-01888,OPTIMIZE,/an-toan-phap-ly/2026/10/10/doc-bien-bao-cam-do-va-cam-dung-tren-via-he/,123,"biển cấm đỗ xe trên vỉa hè (1, 1.0) | biển cấm đỗ cấm dừng (1, 24.0) | biển báo cấm đỗ (1, 24.0)",Thử phương án sửa hẹp nhất quán; nếu vượt trần thì cần duyệt riêng.
-P1,BLG-03110,OPTIMIZE,/xe-may/2026/10/14/ong-xa-xe-so-keu-bup-bup-khi-nha-ga-hien-tuong-no-po-co-dang-lo-voi-xe-dang-thue/,108,,Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-03980,OPTIMIZE,/du-lich/2026/10/16/bich-cau-dao-quan-tren-pho-cat-linh-tim-duong-bang-xe-may-va-nghe-tich-tu-uyen-g/,108,"bích câu đạo quán (6, 11.2)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
-P1,BLG-03104,OPTIMIZE,/xe-may/2026/10/14/xe-so-tu-tat-may-khi-dang-chay-nguyen-nhan-thuong-gap-va-cach-tap-vao-le-an-toan/,106,"xe đang chạy bị tắt máy (10, 13.0) | xe máy đang chạy bị tắt máy (7, 13.9)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-03435,OPTIMIZE,/du-lich/2026/10/15/pho-tu-hoa-va-lang-nghi-tam-tich-cong-chua-trong-dau-nuoi-tam-va-doan-duong-ven/,106,"nghi tàm ở đâu (26, 9.4) | làng nghi tàm (6, 8.5) | nghi tàm (5, 8.4)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
-P1,BLG-04579,OPTIMIZE,/an-toan-phap-ly/2026/10/16/bien-duong-danh-cho-xe-o-to-va-bien-duong-danh-cho-o-to-xe-may-xe-may-duoc-di-va/,106,,Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-01450,OPTIMIZE,/ky-nang/2026/10/05/gui-xe-may-thue-o-chung-cu-co-can-bao-chu-xe-khong/,105,"dịch vụ giữ xe chung cư (1, 39.0)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-02689,OPTIMIZE,/cung-duong/2026/10/13/chua-keo-thai-binh-hay-chua-keo-hanh-thien-di-xe-may-tu-ha-noi-chon-noi-nao/,105,"đường đi chùa keo thái bình (4, 9.3) | chùa keo hành thiện và chùa keo thái bình (3, 8.3)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-05877,OPTIMIZE,/xe-may/2026/10/15/loc-nhot-va-luoi-loc-nhot-tren-xe-may-bo-phan-nay-lam-gi-va-vi-sao-hay-bi-bo-que/,105,"lưới lọc nhớt (1, 5.0)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
@@ -12,7 +8,6 @@ P1,BLG-06181,OPTIMIZE,/xe-may/2026/10/29/xe-dap-dien-thue-bi-non-hoi-hoac-thung-
 P1,BLG-00635,OPTIMIZE,/an-toan-phap-ly/2026/09/28/phat-nguoi-la-gi-va-xe-may-co-bi-khong/,104,"phạt nguội (22, 15.7) | phạt nguội xe máy (15, 27.7) | phat nguoi (11, 25.2)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-01689,OPTIMIZE,/an-toan-phap-ly/2026/10/09/thi-bang-lai-a1-trong-luc-chua-co-xe-co-nen-thue-khong/,104,"thuê xe máy có cần bằng lái không (2, 40.0) | không đi thi thử bằng lái xe a1 có sao không (1, 4.0)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-05787,OPTIMIZE,/xe-may/2026/10/15/bop-phanh-tay-den-phanh-sang-ma-dap-phanh-chan-xe-so-thi-khong-cong-tac-o-ban-da/,104,,Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
-P1,BLG-05994,OPTIMIZE,/an-toan-phap-ly/2026/10/15/dung-xe-may-song-song-canh-xe-ban-hay-o-to-dang-do-ven-pho-de-trao-do-noi-chuyen/,104,"dừng xe song song với một xe khác đang dừng (5, 9.8) | lỗi dừng xe song song với xe khác (2, 9.0)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-04612,OPTIMIZE,/an-toan-phap-ly/2026/10/16/den-do-co-duoc-re-phai-bang-xe-may-khong-mui-ten-xanh-bien-phu-va-vach-mat-vong/,103,,Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-04648,OPTIMIZE,/an-toan-phap-ly/2026/10/15/moi-lan-chi-duoc-chuyen-sang-mot-lan-lien-ke-quy-tac-chuyen-lan-khi-di-xe-may-tr/,103,"khi chuyển làn trên đường nhiều làn cùng chiều, yêu cầu nào là bắt buộc? chỉ chuyển một làn đường liền kề mỗi lần, tại nơi cho phép, có tín hiệu và bảo đảm an toàn. có thể chuyển nhiều làn cùng lúc nếu đã bật tín hiệu. xe phía sau phải tự nhường ngay khi xe trước bật xi-nhan. được chuyển làn tại bất kỳ vị trí nào nếu không có xe đi bên cạnh. (10, 6.8) | điểm a khoản 2 điều 13 luật giao thông đường bộ (1, 1.0)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
 P1,BLG-03228,OPTIMIZE,/xe-may/2026/10/14/chia-khoa-thong-minh-va-the-tu-xe-may-dien-thue-cach-mo-xe-giu-khoa-va-lam-gi-kh/,102,"các nút điều khiển trên xe máy điện (60, 26.3) | cách mở khóa xe máy điện (3, 41.7) | mở khoá từ (1, 63.0)",Lô OPTIMIZE theo thứ tự lượt hiển thị GSC
@@ -64,7 +59,6 @@ P2,BLG-00950,LEGAL_REVIEW,/an-toan-phap-ly/2026/09/30/bao-hiem-tu-nguyen-xe-may-
 P2,BLG-06198,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/29/bien-cam-o-to-re-trai-cam-o-to-quay-dau-p103c-p124b-xe-may-hai-banh-co-duoc-re-v/,21,"biển p124b (2, 9.0) | 124b (1, 10.0)",Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-04377,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/15/chi-di-xe-may-quanh-khu-do-thi-hay-duong-lang-ngoai-thanh-ha-noi-co-can-giay-phe/,19,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-04554,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/16/bien-doc-nguy-hiem-va-cho-ngoat-lien-tiep-khi-len-ba-vi-tam-dao-bang-xe-may-doc/,17,,Lô pháp lý (ưu tiên theo GSC)
-P2,BLG-05143,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/17/dua-chia-khoa-xe-may-cho-ban-da-uong-ruou-bia-nguoi-giao-xe-co-lien-doi-khi-ban/,16,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-05622,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/20/co-bang-a1-nhung-nhieu-nam-khong-di-xe-may-bang-con-gia-tri-khong-lay-lai-tay-la/,16,"nam 2000 (1, 9.0)",Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-00628,LEGAL_REVIEW,/an-toan-phap-ly/2026/09/28/bao-hiem-trach-nhiem-dan-su-voi-xe-may-khach-thue-can-biet-gi/,15,"bảo hiểm xe máy ghi tên ai (3, 54.3) | bảo hiểm thuê xe máy (2, 3.0)",Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-03557,LEGAL_REVIEW,/ky-nang/2026/10/15/deo-may-tro-thinh-khi-lai-xe-may-tieng-gio-trong-mu-nghe-coi-va-bu-bang-quan-sat/,15,,Lô pháp lý (ưu tiên theo GSC)
@@ -87,7 +81,6 @@ P2,BLG-06114,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/24/lai-xe-dien-bon-banh-cho-k
 P2,BLG-04606,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/16/ngu-lai-homestay-o-ba-vi-soc-son-khi-di-xe-may-chuan-bi-giay-to-de-khai-bao-luu/,3,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-04617,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/16/luon-lach-khi-tac-duong-gio-cao-diem-o-ha-noi-ranh-gioi-nao-bien-thanh-loi-lang/,3,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-05136,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/17/hoan-canh-kho-khan-chua-du-tien-nop-phat-nong-do-con-de-nghi-hoan-giam-hoac-mien/,3,,Lô pháp lý (ưu tiên theo GSC)
-P2,BLG-05142,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/17/da-uong-chut-it-nen-co-chay-that-cham-chon-duong-vang-vi-sao-van-nguy-hiem-va-va/,3,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-05989,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/15/ca-nhom-xe-may-cung-chay-qua-toc-do-tren-quoc-lo-ra-khoi-ha-noi-loi-di-thanh-nho/,3,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-06286,LEGAL_REVIEW,/ky-nang/2026/11/01/bi-cho-can-khi-di-xe-may-qua-duong-lang-ven-ha-noi-rua-vet-thuong-ngay-di-tiem-p/,3,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-03554,LEGAL_REVIEW,/ky-nang/2026/10/15/thoi-mien-duong-khi-chay-doan-thang-dai-dai-lo-thang-long-giu-mat-tinh-dau-oc-ta/,2,,Lô pháp lý (ưu tiên theo GSC)
@@ -114,7 +107,6 @@ P2,BLG-04447,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/15/dap-xe-hoac-di-xe-dap-dien
 P2,BLG-04635,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/16/tu-ngo-nho-cong-chung-cu-ra-duong-lon-bang-xe-may-luat-nhuong-duong-quy-dinh-ai/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-04636,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/16/cho-nguoi-benh-di-cap-cuu-bang-xe-may-co-duoc-coi-la-xe-uu-tien-va-duoc-cho-may/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-05138,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/17/ngoi-canh-bep-con-quan-lau-xit-con-sat-khuan-tay-hit-phai-hoi-con-co-lam-may-do/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)
-P2,BLG-05141,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/17/uong-voi-roi-phong-xe-may-ve-ngay-cho-kip-truoc-khi-ngam-vi-sao-van-bi-do-ra-con/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-06117,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/24/du-khach-bi-xe-may-dam-o-ha-noi-sap-bay-ve-nuoc-de-nghi-bao-hiem-tnds-boi-thuong/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-06191,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/29/nan-nhan-tai-nan-xe-may-kho-khan-quy-giam-thieu-thiet-hai-tai-nan-giao-thong-ho/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)
 P2,BLG-06205,LEGAL_REVIEW,/an-toan-phap-ly/2026/10/30/khoang-cach-toi-thieu-voi-xe-phia-truoc-theo-thong-tu-382024-xe-may-chay-duoi-60/,NO_GSC_DATA,,Lô pháp lý (ưu tiên theo GSC)

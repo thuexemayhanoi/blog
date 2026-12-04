@@ -179,3 +179,7 @@ Sửa 3 TODO P1, khắc phục hồi quy ISS-03 ngoài hàng gốc và xác minh
 ## Lô 19: VNeID, A1, phanh Vision và dừng đỗ (04/12/2026)
 
 7 bài qua canonical và HTML; 129 bài riêng biệt thay đổi so với main. Còn **121 TODO (44 P1, 77 P2), 15 BLOCKED**. Full 0 lỗi, chờ Quality Gate đúng HEAD; chưa phát hành. [Bằng chứng](autopilot/p1-p2-vneid-road-19-2026-12-04.md).
+
+## Lô 20: vận hành xe, cầu Thanh Trì, dừng đỗ và rượu bia
+
+7 mục qua QA, 1 mục chuyển chờ duyệt riêng (không sửa). Còn **113 TODO (39 P1, 74 P2), 16 BLOCKED**, 136 bài khác main; chưa phát hành. [Bằng chứng](autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md).

@@ -1,0 +1,135 @@
+{
+  "parent_sha": "eb50ab81327c05bc1148adf7948bd5932518775a",
+  "main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
+  "prior_gate": {
+    "id": 47268256086,
+    "head": "eb50ab81327c05bc1148adf7948bd5932518775a",
+    "conclusion": "success"
+  },
+  "canonical_backups": {
+    "files": 26,
+    "unique_ids": 115
+  },
+  "local": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "rendered_checks": {
+    "links": 0,
+    "urls": 0,
+    "faq_source": 0,
+    "faq_parity": 0,
+    "regression": 0
+  },
+  "render": {
+    "BLG-03104": {
+      "url": "/xe-may/2026/10/14/xe-so-tu-tat-may-khi-dang-chay-nguyen-nhan-thuong-gap-va-cach-tap-vao-le-an-toan/",
+      "canonical": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/14/xe-so-tu-tat-may-khi-dang-chay-nguyen-nhan-thuong-gap-va-cach-tap-vao-le-an-toan/",
+      "h1_count": 1,
+      "terms": [
+        "không đi qua ngập",
+        "đừng đem xe ra đường để chạy thử"
+      ]
+    },
+    "BLG-03110": {
+      "url": "/xe-may/2026/10/14/ong-xa-xe-so-keu-bup-bup-khi-nha-ga-hien-tuong-no-po-co-dang-lo-voi-xe-dang-thue/",
+      "canonical": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/14/ong-xa-xe-so-keu-bup-bup-khi-nha-ga-hien-tuong-no-po-co-dang-lo-voi-xe-dang-thue/",
+      "h1_count": 1,
+      "terms": [
+        "không nổ máy hay vặn ga để tái tạo tiếng nổ",
+        "Không vê ga liên tục"
+      ]
+    },
+    "BLG-04579": {
+      "url": "/an-toan-phap-ly/2026/10/16/bien-duong-danh-cho-xe-o-to-va-bien-duong-danh-cho-o-to-xe-may-xe-may-duoc-di-va/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/bien-duong-danh-cho-xe-o-to-va-bien-duong-danh-cho-o-to-xe-may-xe-may-duoc-di-va/",
+      "h1_count": 1,
+      "terms": [
+        "Cầu có phần đường xe máy",
+        "hình xe máy trên biển hiệu lệnh khác"
+      ]
+    },
+    "BLG-05141": {
+      "url": "/an-toan-phap-ly/2026/10/17/uong-voi-roi-phong-xe-may-ve-ngay-cho-kip-truoc-khi-ngam-vi-sao-van-bi-do-ra-con/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/17/uong-voi-roi-phong-xe-may-ve-ngay-cho-kip-truoc-khi-ngam-vi-sao-van-bi-do-ra-con/",
+      "h1_count": 1,
+      "terms": [
+        "Không dùng thời gian từ ly cuối",
+        "Đừng tự đặt thời gian chờ hoặc súc miệng"
+      ]
+    },
+    "BLG-05142": {
+      "url": "/an-toan-phap-ly/2026/10/17/da-uong-chut-it-nen-co-chay-that-cham-chon-duong-vang-vi-sao-van-nguy-hiem-va-va/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/17/da-uong-chut-it-nen-co-chay-that-cham-chon-duong-vang-vi-sao-van-nguy-hiem-va-va/",
+      "h1_count": 1,
+      "terms": [
+        "cơ quan có thẩm quyền ghi nhận",
+        "không mặc định qua một đêm"
+      ]
+    },
+    "BLG-05143": {
+      "url": "/an-toan-phap-ly/2026/10/17/dua-chia-khoa-xe-may-cho-ban-da-uong-ruou-bia-nguoi-giao-xe-co-lien-doi-khi-ban/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/17/dua-chia-khoa-xe-may-cho-ban-da-uong-ruou-bia-nguoi-giao-xe-co-lien-doi-khi-ban/",
+      "h1_count": 1,
+      "terms": [
+        "Không suy ra người giao xe vô can",
+        "Ngồi cùng bàn nhậu không tự chứng minh",
+        "hiệu lực 01/03/2027"
+      ]
+    },
+    "BLG-05994": {
+      "url": "/an-toan-phap-ly/2026/10/15/dung-xe-may-song-song-canh-xe-ban-hay-o-to-dang-do-ven-pho-de-trao-do-noi-chuyen/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/15/dung-xe-may-song-song-canh-xe-ban-hay-o-to-dang-do-ven-pho-de-trao-do-noi-chuyen/",
+      "h1_count": 1,
+      "terms": [
+        "chiếm thêm bề rộng lòng đường",
+        "chỉ khi chỗ đó được phép dừng"
+      ]
+    }
+  },
+  "html_count": 8563,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 39,
+      "BLOCKED": 5
+    },
+    "P2": {
+      "TODO": 74,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "owner_gate": {
+    "id": "BLG-01888",
+    "applied": false,
+    "reason": "Mã P.101/P.102 sai so với P.130/P.131a ở thân, FAQ và tóm tắt; vạch, giờ và quyền dùng vỉa hè cũng cần sửa đồng bộ. Bản sửa gọn 1.818 ký tự bị CHANGE_TOO_LARGE (trần 20% tệp 5.657 ký tự). Chưa sửa bài; xin duyệt owner-rewrite riêng đúng ID, giữ nguyên title/meta/headings/URL và tập liên kết."
+  },
+  "locked_fields_unchanged": true,
+  "release": "PARTIAL_BLOCKED"
+}

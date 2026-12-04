@@ -1,0 +1,10 @@
+{
+  "parent_sha": "eb50ab81327c05bc1148adf7948bd5932518775a",
+  "release": "PARTIAL_BLOCKED",
+  "post_count": 6350,
+  "rendered_body_count": 6350,
+  "body_internal_page_links_total": 30667,
+  "zero": 0,
+  "unmapped": [],
+  "definition": "Only anchors inside .post-content to a different existing HTML page on blog host; exclude self, in-page fragments, assets and navigation not in body."
+}

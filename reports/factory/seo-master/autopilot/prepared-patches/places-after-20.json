@@ -1,0 +1,50 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "Nháp sau lô 20, hai điểm văn hóa P1, chưa áp dụng",
+  "reason": "Đối chiếu cổng thành phố, Sở Văn hóa, UBND phường, Điều 18",
+  "patches": {
+    "BLG-03980": {
+      "edits": [
+        {
+          "old": "nằm ở số 14 phố Cát Linh, Đống Đa,",
+          "new": "nằm ở số 14 phố Cát Linh, phường Ô Chợ Dừa, Hà Nội,",
+          "note": "https://hanoigo.hanoi.gov.vn/place/chua-an-quoc-ipux4"
+        },
+        {
+          "old": "**Tới cổng, tắt máy, dắt xe sát lề** rồi hỏi người trông coi xem khách có được để xe trong khuôn viên không. Ngày thường có thể được hướng dẫn chỗ để; ngày lễ thường kín sớm.",
+          "new": "**Tìm chỗ dừng hợp lệ trước khi hỏi.** Không chắn cổng di tích hoặc lối đi bộ. Hỏi người trông coi bãi nào đang mở; không mặc định được đưa xe vào khuôn viên.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "Theo các bài viết về di tích, trong năm có vài kỳ lễ theo âm lịch, trong đó ngày 12 tháng 8 âm lịch được nhắc là lễ lớn nhất; đầu xuân cũng có lễ hội với dâng hương, viết thư pháp.",
+          "new": "Sở Văn hóa và Thể thao Hà Nội ghi nhận lễ truyền thống ngày 4 tháng 2 âm lịch kỷ niệm ngày thành đạo của Tú Uyên. Đừng coi mọi năm đều giống nhau; xem thông báo lễ tại di tích.",
+          "note": "https://sovhtt.hanoi.gov.vn/le-hoi-truyen-thong-bich-cau-dao-quan/"
+        }
+      ]
+    },
+    "BLG-03435": {
+      "edits": [
+        {
+          "old": "phố Từ Hoa là con đường men theo mép hồ quanh làng Nghi Tàm,",
+          "new": "phố Từ Hoa ở phường Tây Hồ và men theo mép hồ quanh làng Nghi Tàm,",
+          "note": "https://tayho.hanoi.gov.vn/van-hoa-xa-hoi/tay-ho-tang-cuong-to-chuc-va-quan-ly-cac-diem-cho-hoa-xuan-phuc-vu-tet-nguyen-dan-binh-ngo-2026-2697260104062734673.htm"
+        },
+        {
+          "old": "Nguyên tắc chung: xe phải ở nơi có người trông hoặc ở chỗ đủ rộng mà không ai cần đi qua.",
+          "new": "Chỗ rộng hoặc có người trông chưa chắc được để xe. Ưu tiên bãi được phép, hỏi giá và giữ vé; không chắn hè hoặc cổng ra vào.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "Quanh khu ven hồ và gần chùa thường có chỗ giữ xe; lấy vé, hỏi giá trước, nhớ vị trí để quay lại.",
+          "new": "Hỏi điểm trông giữ hợp lệ nào đang mở gần chùa; không có thì đi bộ từ điểm gửi khác.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "**Dừng chụp nhanh thì tấp sát lề ở đoạn thẳng.** Bật xi nhan, tắt máy nếu xuống xe, không dừng ngay trên khúc cua.",
+          "new": "**Muốn xuống chụp ảnh thì gửi hoặc đỗ đúng chỗ.** Không lấy việc tắt máy hoặc thấy đường thẳng để suy ra được dừng, đỗ.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ]
+    }
+  }
+}

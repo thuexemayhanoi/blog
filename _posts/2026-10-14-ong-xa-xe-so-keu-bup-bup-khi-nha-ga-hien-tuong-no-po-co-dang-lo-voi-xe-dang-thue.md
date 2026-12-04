@@ -77,17 +77,17 @@ Thông tin càng rõ thì người ở cửa hàng càng dễ đoán tình trạ
 3. Dấu hiệu kèm theo: hụt ga, tắt máy, mùi xăng, khói, đèn báo.
 4. Vị trí của bạn và quãng đường đã đi trong ngày.
 
-Một đoạn ghi âm ngắn lúc xe đang nổ máy rồi nhả ga thường nói được nhiều hơn mô tả bằng lời. Nếu được, quay thêm vài giây ở đuôi ống xả khi trời tối để thấy có ánh lửa hay không. Bài [tiếng máy xe số nổ to hơn bình thường](/xe-may/2026/10/03/tieng-may-xe-so-no-to-hon-binh-thuong-can-de-y-gi/) có thêm cách phân biệt tiếng từ ống xả với tiếng từ lốc máy.
+Gửi bản ghi nếu đã có, nhưng không nổ máy hay vặn ga để tái tạo tiếng nổ. Nếu có mùi xăng, xăng rò, khói dày hoặc tia lửa, tắt máy khi đã dừng an toàn, tránh xa ống xả và báo cửa hàng. Bài [tiếng máy xe số nổ to hơn bình thường](/xe-may/2026/10/03/tieng-may-xe-so-no-to-hon-binh-thuong-can-de-y-gi/) có thêm cách phân biệt tiếng từ ống xả với tiếng từ lốc máy.
 
 ## Một ví dụ trên đường Hà Nội
 
-Giả sử bạn đi từ Long Biên sang phố cổ qua cầu Chương Dương, xuống dốc cầu phía Hoàn Kiếm thì nghe vài tiếng bụp khi nhả ga. Vào phố, xe chạy đều, dừng đèn đỏ máy vẫn nổ êm, không mùi xăng. Đây là kiểu tiếng nổ thường gặp: bạn ghi nhớ, nhả ga nhẹ tay hơn ở lần xuống dốc sau và có thể nhắn cửa hàng để họ kiểm tra khi trả xe.
+Giả sử bạn đi từ Long Biên sang phố cổ qua cầu Chương Dương, xuống dốc cầu phía Hoàn Kiếm thì nghe vài tiếng bụp khi nhả ga. Vào phố, xe chạy đều, dừng đèn đỏ máy vẫn nổ êm, không mùi xăng. Nếu tiếng đó mới xuất hiện, không gán là bình thường chỉ vì xe chưa hụt ga. Đến chỗ dừng hợp lệ rồi báo cửa hàng để được hướng dẫn trước khi đi xa hơn.
 
 Ngược lại, nếu sau tiếng nổ xe bắt đầu ì, tăng ga không lên, hoặc tắt máy khi dừng, hãy tấp vào chỗ an toàn, bật đèn cảnh báo nếu xe có, rồi báo cửa hàng ngay thay vì cố chạy về.
 
 ## Lưu ý khi nhận và trả xe
 
-Khi nhận xe, hãy nổ máy, vặn ga vài lần rồi nhả để nghe ống xả. Nếu thấy tiếng nổ bất thường ngay từ đầu, nói luôn với người giao xe để được kiểm tra hoặc đổi xe. Khi trả xe, kể lại những gì bạn đã gặp trên đường, kể cả khi tiếng nổ đã hết.
+Khi nhận xe, nhờ người giao kiểm tra tiếng máy ở chỗ thoáng. Không vê ga liên tục để thử pô. Nếu thấy tiếng nổ bất thường ngay từ đầu, nói luôn với người giao xe để được kiểm tra hoặc đổi xe. Khi trả xe, kể lại những gì bạn đã gặp trên đường, kể cả khi tiếng nổ đã hết.
 
 Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, hoạt động trong khung giờ 09:00–21:00. Nếu cần hỗ trợ đổi xe hoặc giao xe đến nơi, thời gian và chi phí cần được xác nhận trước.
 

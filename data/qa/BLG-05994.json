@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1284,
+  "word_count": 1301,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-dung-xe-may-song-song-canh-xe-ban-hay-o-to-dang-do-ven-pho-de-trao-do-noi-chuyen.md",
-  "content_sha256": "20b606f5d505b718e3a69c32d0971fafd78bcd179e65b4ad80d728ead8c656d5",
+  "content_sha256": "6a128b959f5b4385cddf58529251d70722a37e84429876b4bc8783f9d3cc390f",
   "matrix_row_sha256": "058e18b81a03524ea29ef3c04159e5cc3254a462160adc7316f415acd34a45cf",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-21T04:36:21+00:00"
+  "published_at": "2026-10-21T04:36:21+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Lô 20: vận hành xe, cầu Thanh Trì, dừng xe và rượu bia",
+    "reason": "Đối chiếu của Honda, QCVN, Sở Xây dựng và văn bản pháp lý chính thức.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: sửa TODO trong phạm vi, giữ trường khóa, không publish",
+    "batch_id": "20261204-p1-p2-traffic-alcohol-20",
+    "revised_at": "2026-12-04T05:40:15+00:00",
+    "previous_evidence_sha256": "b0ea509535f1ecc9ecc7142b8b152478cd8b9b1962238f513efdd92d8541ed26",
+    "previous_content_sha256": "20b606f5d505b718e3a69c32d0971fafd78bcd179e65b4ad80d728ead8c656d5",
+    "previous_matrix_row_sha256": "058e18b81a03524ea29ef3c04159e5cc3254a462160adc7316f415acd34a45cf",
+    "new_content_sha256": "6a128b959f5b4385cddf58529251d70722a37e84429876b4bc8783f9d3cc390f",
+    "edit_count": 2,
+    "edits_sha256": "37c69159585a76d2916872ad862460c3822182a6c3aeaabd38b97e9be67858d9",
+    "chars_changed": 401,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "eb50ab81327c05bc1148adf7948bd5932518775a",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

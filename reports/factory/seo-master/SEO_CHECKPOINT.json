@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-04T11:39:04+07:00",
+  "updated_at": "2026-12-04T12:46:26+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
-  "last_commit_sha": "31a835259731b061e7a57ecfc6eb7649d3369c4f (sha cha; đọc HEAD thật PR #233)",
+  "last_commit_sha": "eb50ab81327c05bc1148adf7948bd5932518775a (sha cha; đọc HEAD thật PR #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -69,13 +69,13 @@
     "secret_scan": "gitleaks 8.21.2 trên mọi ref: 0 phát hiện (29/11)"
   },
   "classification_counts": {
-    "BLOCKED": 15,
+    "BLOCKED": 16,
     "CONTENT_UPGRADE": 1,
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
-    "LEGAL_REVIEW": 76,
-    "OPTIMIZE": 44,
-    "QA_PASS": 619
+    "LEGAL_REVIEW": 73,
+    "OPTIMIZE": 39,
+    "QA_PASS": 626
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,10 +205,11 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "121 TODO gồm 44 P1, 77 P2; ưu tiên BLG-01888, nhóm nồng độ cồn, và Phụ lục I TT108 cho BLG-06190. 15 chặn; chưa phát hành.",
+  "next_batch": "113 TODO (39 P1, 74 P2), 16 BLOCKED, còn việc trong phạm vi; chưa phát hành.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
-    "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL."
+    "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL.",
+    "BLG-01888: Mã P.101/P.102 sai so với P.130/P.131a ở thân, FAQ và tóm tắt; vạch, giờ và quyền dùng vỉa hè cũng cần sửa đồng bộ. Bản sửa gọn 1.818 ký tự bị CHANGE_TOO_LARGE (trần 20% tệp 5.657 ký tự). Chưa sửa bài; xin duyệt owner-rewrite riêng đúng ID, giữ nguyên title/meta/headings/URL và tập liên kết."
   ],
   "do_not": [
     "đổi title/meta description/trang chủ (quy tắc chủ)",
@@ -248,12 +249,12 @@
     "duplicate_distinct_intent_keep": 39,
     "content_fix_historical_flagged_ids_resolved": 78,
     "content_upgrade_historical_ids_with_evidence": 8,
-    "artifact": "reports/factory/seo-master/autopilot/p1-p2-vneid-road-19-2026-12-04.md",
-    "quality_gate_pr_233": "PASS 47262467172 đúng 31a83525 (cha, lô 18); kiểm riêng HEAD lô 19",
+    "artifact": "reports/factory/seo-master/autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md",
+    "quality_gate_pr_233": "PASS 47268256086 trên eb50ab81 (cha), kiểm lại riêng HEAD lô 20",
     "workbook_regeneration": "25 sheets; opens successfully; owner decisions last",
     "new_legacy_link_articles": 18,
     "new_internal_links": 18,
-    "local_full_validation": "PASS (0 lỗi, 0 cảnh báo, live sitemap), lô 19",
+    "local_full_validation": "PASS 0 lỗi, 0 cảnh báo gồm live sitemap; lô 20",
     "local_soak": "PASS: 20 rounds, 1 hermetic suite",
     "working_tree_secret_scan": "PASS, 0 findings; latest changes must be rescanned before release",
     "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
@@ -815,5 +816,37 @@
     "total_distinct_articles_revised": 129,
     "report": "reports/factory/seo-master/autopilot/p1-p2-vneid-road-19-2026-12-04.md",
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-vneid-road-19-2026-12-04.json"
+  },
+  "latest_iss08": {
+    "evidence": "reports/factory/seo-master/autopilot/qa-iss08-post-body-2026-12-04.json",
+    "candidates": "reports/factory/seo-master/autopilot/iss08-no-body-link-2026-12-04.csv",
+    "rendered_bodies": 6350,
+    "zero_body_links": 0,
+    "unmapped": 0
+  },
+  "p1_p2_traffic_alcohol_20": {
+    "todo": 113,
+    "blocked": 16,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 39,
+        "BLOCKED": 5
+      },
+      "P2": {
+        "TODO": 74,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 136,
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-traffic-alcohol-20-2026-12-04.json",
+    "report": "reports/factory/seo-master/autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md"
   }
 }
