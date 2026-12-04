@@ -1,0 +1,91 @@
+{
+  "parent": "e2425fb8461ceb31d44a1f3e99d95ef8014e4ae8",
+  "previous_quality_gate": {
+    "id": 47209320784,
+    "head": "e2425fb8461ceb31d44a1f3e99d95ef8014e4ae8",
+    "conclusion": "success"
+  },
+  "revision_backups": 18,
+  "ids_verified": 81,
+  "revised_regressions": [
+    "BLG-04583",
+    "BLG-04631"
+  ],
+  "new_distinct_revised": 0,
+  "protected_frontmatter_unchanged": true,
+  "full_validate": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "render": {
+    "BLG-04583": {
+      "url": "/an-toan-phap-ly/2026/10/16/bien-phu-ghi-so-met-va-mui-ten-duoi-bien-chinh-khoang-cach-toi-cho-bao-hieu-hay/",
+      "h1": 1,
+      "canonical_self": true,
+      "quality": 100,
+      "seo": 100,
+      "tested": [
+        "Không đoán là S.501 hay S.502",
+        "không phải tốc độ phải chạy",
+        "chỉ rẽ nếu biển, vạch và quy tắc tại chỗ cho phép"
+      ]
+    },
+    "BLG-04631": {
+      "url": "/an-toan-phap-ly/2026/10/16/qua-cau-thang-long-bang-xe-may-di-tang-duoi-loi-len-cau-va-vi-sao-khong-duoc-cha/",
+      "h1": 1,
+      "canonical_self": true,
+      "quality": 100,
+      "seo": 100,
+      "tested": [
+        "Chọn làn theo biển từ xa",
+        "chỉ chuyển làn khi có chỗ, được phép",
+        "Không cố luồn qua mép cầu"
+      ]
+    }
+  },
+  "technical": {
+    "build": "UTC PASS",
+    "links": "PASS",
+    "urls": "PASS",
+    "faq": "PASS",
+    "regression": "10/10"
+  },
+  "remaining": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 63,
+      "BLOCKED": 2
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "release": "PARTIAL_BLOCKED"
+}

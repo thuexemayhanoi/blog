@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bước ra khỏi sân sát hạch với kết quả đạt, ai cũng muốn dắt xe ra đường ngay. Nhưng thi đỗ bằng A1 chưa có thẻ trong tay thì đã được tự lái chưa? Câu trả lời nằm ở một mốc cụ thể: giấy phép lái xe đã được cấp hay chưa. Bài này giải thích mốc đó theo luật, cách tự kiểm tra, và vì sao nên chờ thêm vài ngày thay vì đi sớm.
+Thi đỗ bằng A1 chưa có thẻ nhựa vẫn có thể lái xe thuộc hạng A1 nếu giấy phép đã được cấp, còn hiệu lực và đã tích hợp để xuất trình qua tài khoản định danh điện tử. Chỉ có kết quả thi, giấy hẹn hoặc tin nhắn báo đạt thì chưa đủ. Nếu chưa có thẻ và chưa xuất trình được giấy phép trong tài khoản, hãy chờ hoặc hỏi lại nơi sát hạch.
 
 ## Thi đỗ bằng A1 chưa có thẻ: luật lấy mốc nào
 
@@ -33,7 +33,7 @@ Ngược lại, luật cũng không bắt bạn phải cầm tấm thẻ nhựa 
 
 Đây là câu hỏi thực tế nhất, và cũng là chỗ dễ đọc nhầm thông tin cũ. Khoản 6 Điều 62 giao Bộ trưởng Bộ Công an quy định trình tự, thủ tục cấp giấy phép lái xe, nên thời hạn cụ thể nằm ở thông tư chứ không ở Luật.
 
-Thông tư số 12/2025/TT-BCA từng quy định việc này, nhưng đã bị thay thế bởi Thông tư số 108/2026/TT-BCA từ ngày 1 tháng 7 năm 2026. Nhiều con số về thời hạn cấp đang lan truyền trên mạng được viết theo văn bản cũ. Mình chưa đối chiếu được nguyên văn thông tư mới, nên không nêu con số ở đây.
+Thông tư 108/2026/TT-BCA có hiệu lực từ 01/07/2026. Theo Điều 19, Cục Cảnh sát giao thông cấp giấy phép điện tử, tích hợp vào hệ thống dữ liệu trong thời hạn 2 giờ kể từ khi kết thúc kỳ sát hạch; nếu có nhu cầu thẻ PET, thời hạn tổ chức in và trả là 3,5 ngày làm việc kể từ ngày kết thúc kỳ sát hạch. Đừng lấy mốc thời gian thay cho việc kiểm tra giấy phép đã cấp và xuất trình được.
 
 Cách làm chắc chắn:
 

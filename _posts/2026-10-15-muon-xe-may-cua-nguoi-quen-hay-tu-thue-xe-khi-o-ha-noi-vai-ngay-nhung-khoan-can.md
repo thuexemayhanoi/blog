@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Lên Hà Nội vài ngày để khám bệnh, dự đám cưới hay lo giấy tờ, nhiều người đứng trước câu hỏi mượn xe máy hay thuê xe. Anh họ ở Cầu Giấy bảo "cứ lấy xe anh mà đi", cô bạn cũ ở Long Biên nhắn "nhà có xe thừa đấy". Lời mời rất thật lòng, nhưng chiếc xe mượn không hề miễn phí: nó kéo theo xăng, hao mòn, gửi xe, và nhất là trách nhiệm khi có chuyện. Bài này liệt kê từng khoản để bạn tự cân, rồi đặt cạnh khoản tiền thuê ghi rõ trên bảng giá, để chọn cách hợp lý mà vẫn giữ được tình cảm.
+Lên Hà Nội vài ngày để khám bệnh, dự đám cưới hay lo giấy tờ, nhiều người đứng trước câu hỏi mượn xe máy hay thuê xe. Anh họ ở Cầu Giấy bảo "cứ lấy xe anh mà đi", cô bạn cũ ở Long Biên nhắn "nhà có xe thừa đấy". Lời mời rất thật lòng, nhưng chiếc xe mượn không hề miễn phí: nó kéo theo xăng, hao mòn, gửi xe, và nhất là trách nhiệm khi có chuyện. Bài này dành cho chuyến ở ngắn ngày, liệt kê từng khoản để bạn tự cân, rồi đặt cạnh khoản tiền thuê ghi rõ trên bảng giá, để chọn cách hợp lý mà vẫn giữ được tình cảm.
 
 ## Mượn xe máy hay thuê xe: thứ gì thật sự "không mất tiền"
 
@@ -57,13 +57,13 @@ Nhà người quen có một chiếc xe mà đưa bạn mượn thì ai đó tro
 
 Thuê xe thì tiền thuê được niêm yết trước. Mức đang áp dụng tại cửa hàng Nguyễn Tú:
 
-- **Honda Wave:** ngày 150.000 đồng.
+- **Honda Wave:** ngày 150.000 đồng; tuần 700.000 đồng.
 - **Honda Click / Yamaha Mio:** ngày 150.000 đồng; tuần 700.000 đồng.
 - **Honda Vision:** ngày 200.000 đồng; tuần 1.000.000 đồng.
 - **Honda Air Blade:** ngày 200.000 đồng; tuần 1.000.000 đồng.
 - **Xe máy điện, xe đạp điện:** liên hệ để xác nhận giá.
 
-Ở vài ngày thì bạn lấy giá ngày nhân số ngày dùng xe, hoặc hỏi gói tuần nếu gần một tuần. Thuê xe vẫn có xăng và gửi xe như khi mượn, nhưng phần hư hỏng, đặt cọc và giấy tờ được thỏa thuận rõ từ đầu; mức cọc xác nhận trực tiếp với cửa hàng. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở 09:00–21:00. Nếu cần giao xe tới chỗ ở, thời gian và chi phí phải xác nhận trước, và chỉ trong giờ hoạt động. Xem đầy đủ tại trang [giá thuê xe máy](/thue-xe/gia-thue/).
+Ở vài ngày thì bạn lấy giá ngày nhân số ngày dùng xe, mỗi ngày thuê tính đủ 24 giờ kể từ lúc nhận xe, hoặc hỏi gói tuần nếu gần một tuần. Thuê xe vẫn có xăng và gửi xe như khi mượn, nhưng phần hư hỏng, đặt cọc và giấy tờ được thỏa thuận rõ từ đầu; tiền cọc là khoản riêng, không cộng vào giá thuê, từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe, xác nhận trực tiếp với cửa hàng. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở 09:00–21:00. Nếu cần giao xe tới chỗ ở, thời gian và chi phí phải xác nhận trước, và chỉ trong giờ hoạt động. Xem đầy đủ tại trang [giá thuê xe máy](/thue-xe/gia-thue/).
 
 ## Chọn cách nào: vài tình huống thường gặp
 

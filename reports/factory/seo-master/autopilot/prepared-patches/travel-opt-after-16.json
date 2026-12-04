@@ -1,0 +1,26 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 OPTIMIZE Cổ Loa; sửa chỉ đường sai và nơi hành chính",
+  "reason": "Chuẩn bị lô sau; chưa áp dụng. Nguồn: Điều 25 VBHN 55; Cổng TTĐT Chính phủ và Bảo tàng Lịch sử Quốc gia.",
+  "patches": {
+    "BLG-02608": {
+      "edits": [
+        {
+          "old": "Khu di tích Cổ Loa thuộc huyện Đông Anh",
+          "new": "Khu di tích Cổ Loa thuộc xã Đông Anh",
+          "note": "https://thanglong.chinhphu.vn/khai-mac-trien-lam-am-vang-di-san-sac-mau-di-san-van-hoa-phi-vat-the-co-loa-103251120120406897.htm"
+        },
+        {
+          "old": "rồi theo đường cao tốc phía bắc hoặc trục quốc lộ cũ qua các khu xã Ven.",
+          "new": "rồi chọn đường thường cho xe máy tới Cổ Loa. Không vào cao tốc: xe mô tô và xe gắn máy không được đi trên đường cao tốc theo Điều 25.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "dừng xe ở bãi trung tâm, vào am Bà Chúa và đền trước, sau đó đi bộ hoặc chạy xe chậm sang khu bảo tàng, rồi dừng cuối cùng ở giếng Ngọc và các đoạn thành cổ phía ngoài.",
+          "new": "gửi xe tại điểm được chỉ dẫn, đi bộ xem đền Thượng và giếng Ngọc trong khu đền, rồi ghé đình Ngự Triều Di Quy và am Bà Chúa. Muốn xem nhà trưng bày ở thôn Chùa, hỏi lối đi và giờ mở cửa khi đến.",
+          "note": "https://baotanglichsu.vn/vi/Articles/3091/70972/chuong-trinh-giao-duc-di-san-cho-hoc-sinh-tai-khu-di-tich-cap-quoc-gia-djac-biet-co-loa.html"
+        }
+      ]
+    }
+  }
+}

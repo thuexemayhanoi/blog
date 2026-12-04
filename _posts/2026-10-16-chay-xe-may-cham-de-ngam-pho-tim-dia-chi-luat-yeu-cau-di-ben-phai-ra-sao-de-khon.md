@@ -38,7 +38,7 @@ Ba dấu hiệu cho thấy bạn đang chạy xe máy chậm cản trở giao th
 - Bạn đi chậm nhưng ở sát vạch giữa, hoặc giữa hai làn.
 - Bạn giảm tốc đột ngột mỗi khi thấy một biển hiệu, không báo hiệu gì.
 
-Nghị định 168/2024/NĐ-CP có quy định xử phạt hành vi điều khiển xe chạy tốc độ thấp mà không đi về bên phải theo chiều đi của mình. Bài không nêu mức phạt; hãy tra điều khoản cụ thể trong văn bản hiện hành. Tổng quan về giới hạn tốc độ nơi đông người có ở bài [tốc độ tối đa cho xe máy trong phố cũ Hà Nội](/an-toan-phap-ly/2026/10/09/toc-do-toi-da-cho-xe-may-trong-pho-cu-ha-noi/).
+Với xe mô tô, xe gắn máy, điểm c khoản 2 Điều 7 Nghị định 168/2024/NĐ-CP xử phạt hành vi điều khiển xe chạy tốc độ thấp mà không đi bên phải phần đường xe chạy gây cản trở giao thông; Nghị định 238/2026/NĐ-CP sửa đổi nghị định này từ ngày 15/08/2026 nhưng không sửa điểm đó. Bài không nêu mức phạt; hãy tra điều khoản cụ thể trong văn bản hiện hành. Tổng quan về giới hạn tốc độ nơi đông người có ở bài [tốc độ tối đa cho xe máy trong phố cũ Hà Nội](/an-toan-phap-ly/2026/10/09/toc-do-toi-da-cho-xe-may-trong-pho-cu-ha-noi/).
 
 ## Chọn vị trí trong làn khi vừa đi vừa ngắm
 

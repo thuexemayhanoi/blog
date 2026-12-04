@@ -39,13 +39,13 @@ Bài [lúc đó là dừng xe hay đỗ xe máy theo luật](/an-toan-phap-ly/20
 
 ## Vì sao đứng song song là nguy hiểm: thêm một hàng xe giữa đường
 
-Hai xe song song chiếm bề rộng gấp đôi, buộc xe chạy phía sau phải nhích ra giữa đường để tránh. Ở phố hẹp, người đi bộ cũng bị chắn lối sang đường. Bài không có số liệu va chạm; đây là lý do thực tế để tránh làm như vậy, cùng với lời dặn ở khoản 3 điểm b là không làm ảnh hưởng đến người đi bộ và phương tiện khác.
+Hai xe song song chiếm thêm bề rộng lòng đường, có thể khiến xe phía sau phải đổi hướng để tránh. Ở phố hẹp, người đi bộ cũng bị chắn lối sang đường. Bài không có số liệu va chạm; đây là lý do thực tế để tránh làm như vậy, cùng với lời dặn ở khoản 3 điểm b là không làm ảnh hưởng đến người đi bộ và phương tiện khác.
 
 Nếu một trong hai xe đã dừng sai chỗ, xe còn lại tấp vào cạnh không làm mọi việc đúng hơn, mà còn thêm cản trở. Hãy tự hỏi xe kia đang đứng ở đâu trước khi tấp vào.
 
 ## Cách trao đồ đúng chỗ: tấp sát lề phải, sau hoặc trước xe kia
 
-Điều 18 khoản 6 nói trên đường phố chỉ được dừng, đỗ sát lề đường phía bên phải theo chiều đi, và bánh xe gần nhất không cách lề quá 0,25 mét; bài diễn đạt lại, không trích nguyên văn. Vì vậy hãy tấp vào sát lề phải ở phía trước hoặc phía sau xe kia, nếu còn chỗ và không chắn lối, thay vì đứng ngang hàng bên ngoài.
+Điều 18 khoản 6 nói trên đường phố chỉ được dừng, đỗ sát lề đường phía bên phải theo chiều đi, và bánh xe gần nhất không cách lề quá 0,25 mét; bài diễn đạt lại, không trích nguyên văn. Vì vậy hãy tấp vào sát lề phải ở phía trước hoặc phía sau xe kia, chỉ khi chỗ đó được phép dừng và không chắn lối. Không tấp vào sát nút giao, lối qua đường hoặc đoạn có biển, vạch cấm chỉ vì còn khoảng trống.
 
 Nếu không còn chỗ, hãy hẹn gặp ở đoạn phố khác, hoặc nhờ người kia chờ ở chỗ rộng hơn. Có thể trao đồ nhanh khi người nhận đi bộ tới chỗ bạn đang dừng sát lề. Bài [cửa hàng nằm bên trái phố một chiều: có được dừng xe máy sát lề trái để ghé mua đồ hay phải sang lề phải](/an-toan-phap-ly/2026/10/16/cua-hang-nam-ben-trai-pho-mot-chieu-co-duoc-dung-xe-may-sat-le-trai-de-ghe-mua-d/) nói về trường hợp phố một chiều.
 

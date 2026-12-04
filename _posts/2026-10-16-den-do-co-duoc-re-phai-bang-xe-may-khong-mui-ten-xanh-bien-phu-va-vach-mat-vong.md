@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách nhận xe ở tiệm tôi bên Long Biên, chạy qua cầu Chương Dương vào phố, gặp ngã tư đầu tiên là thấy người bên phải cứ thế rẽ dù đèn đang đỏ. Vậy đèn đỏ có được rẽ phải không? Mặc định là không. Xe máy chỉ được rẽ phải khi đèn đỏ nếu nút giao đó có đèn mũi tên xanh cho hướng rẽ phải, có biển phụ cho phép, hoặc người điều khiển giao thông ra hiệu cho đi.
+Xe máy gặp đèn đỏ có được rẽ phải không? Mặc định là không: đèn tròn màu đỏ là cấm đi, kể cả với hướng rẽ phải. Xe máy chỉ được rẽ phải khi đèn đỏ nếu nút giao đó có đèn mũi tên xanh cho hướng rẽ phải, có biển phụ cho phép, hoặc người điều khiển giao thông ra hiệu cho đi.
+
+Khách nhận xe ở tiệm tôi bên Long Biên, chạy qua cầu Chương Dương vào phố, gặp ngã tư đầu tiên là thấy người bên phải cứ thế rẽ dù đèn đang đỏ. Người khác rẽ không có nghĩa nút đó cho phép.
 
 Dưới đây là cách nhận ra ba thứ đó, và vì sao vạch mắt võng không phải lối đi tự do.
 
@@ -81,7 +83,7 @@ Còn lưỡng lự thì dừng, mất một chu kỳ đèn vẫn hơn.
 
 ## Rẽ sai khi đèn đỏ: hậu quả với người lái xe thuê
 
-Nghị định 168/2024/NĐ-CP quy định xử phạt hành vi không chấp hành hiệu lệnh của đèn tín hiệu giao thông, có thể kèm trừ điểm giấy phép lái xe. Bài không nêu mức phạt; các nhóm lỗi xe máy được tóm lược ở bài [nghị định xử phạt vi phạm giao thông xe máy](/an-toan-phap-ly/2026/09/28/nghi-dinh-xu-phat-vi-pham-giao-thong-xe-may/).
+Rẽ phải lúc đèn đỏ khi không có cửa nào trong ba cửa trên là không chấp hành tín hiệu đèn. Nghị định 168/2024/NĐ-CP quy định xử phạt hành vi không chấp hành hiệu lệnh của đèn tín hiệu giao thông, có thể kèm trừ điểm giấy phép lái xe. Bài không nêu mức phạt; các nhóm lỗi xe máy được tóm lược ở bài [nghị định xử phạt vi phạm giao thông xe máy](/an-toan-phap-ly/2026/09/28/nghi-dinh-xu-phat-vi-pham-giao-thong-xe-may/).
 
 Khoản 1 Điều 67 Luật 36/2024 cho phép dùng camera trong đô thị để phát hiện vi phạm, nên cú rẽ vội có thể bị ghi lại dù không ai dừng xe bạn. Với xe thuê, thông báo đi theo biển số về phía chủ xe. Nếu nghi mình đã rẽ sai trong kỳ thuê, hãy báo sớm cho Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên (09:00–21:00), qua 0942 467 674 để cùng tra cứu và xác nhận trực tiếp cách xử lý.
 

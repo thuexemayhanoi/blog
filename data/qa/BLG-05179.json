@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1326,
+  "word_count": 1361,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-17-xe-may-moi-mua-dan-giay-xe-di-dang-ky-chua-co-bien-chay-tu-cua-hang-ve-nha-co-bi.md",
-  "content_sha256": "8c25f327e9de48797b16c7b5736e91f20d0262644988df9995b65235dce6c244",
+  "content_sha256": "6474d79569255630174ad13de2212722001ffbcb545f31770836f5cfe4848872",
   "matrix_row_sha256": "91ce0a7395671cdcd301625dbed5dc39c2b385dcfb48abf8d450a270b9676c95",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T12:37:24+00:00"
+  "published_at": "2026-10-17T12:37:24+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "P1: đăng ký xe mới và phạm vi quy định thiết bị âm thanh",
+    "reason": "Đối chiếu Nghị định 168/2024/NĐ-CP Điều 14, 47, 48; Điều 33 VBHN 55/VBHN-VPQH và giải đáp BCA/Chính phủ, giữ front matter và link.",
+    "approval_ref": "Chủ website duyệt FINAL SEO AUTOPILOT ULTRA ngày 03/12/2026: sửa pháp lý trong phạm vi, giữ metadata và URL",
+    "batch_id": "revise-20261203-legal-road-13",
+    "revised_at": "2026-12-03T21:33:28+00:00",
+    "previous_evidence_sha256": "fa8a95fcd5537321102964f157d34a1a75683ccacdc929b23e9ce768c296f983",
+    "previous_content_sha256": "8c25f327e9de48797b16c7b5736e91f20d0262644988df9995b65235dce6c244",
+    "previous_matrix_row_sha256": "91ce0a7395671cdcd301625dbed5dc39c2b385dcfb48abf8d450a270b9676c95",
+    "new_content_sha256": "6474d79569255630174ad13de2212722001ffbcb545f31770836f5cfe4848872",
+    "edit_count": 9,
+    "edits_sha256": "3b6e5d2391499a4e6379714b80e1b72fdec568167f880f049c72deb4d6ff8622",
+    "chars_changed": 1197,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "499b85e0db192c1b8e8bc9a2a3382b1d3b3211d5",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

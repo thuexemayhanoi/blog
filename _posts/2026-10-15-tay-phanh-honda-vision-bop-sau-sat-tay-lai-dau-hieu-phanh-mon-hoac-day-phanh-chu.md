@@ -17,7 +17,7 @@ writer_session: s-claude-w3
 
 Phanh Honda Vision bị lỏng là cách nhiều người gọi một cảm giác rất cụ thể: tay phanh bóp sâu, gần chạm tay lái mà xe vẫn giảm tốc chậm hơn lúc mới nhận. Bài này nói dấu hiệu nên để ý, nguyên nhân thường được nêu, cách thử phanh lúc nhận xe và lúc nào phải dừng để báo tiệm.
 
-Đây là mô tả chung cho xe máy, chưa có tài liệu riêng cho Vision, và không phải chẩn đoán chiếc xe bạn thuê. Người thuê chỉ nhìn, bóp thử khi xe đứng yên rồi báo cửa hàng; không tự chỉnh, xả, châm dầu phanh hay siết dây. Cần hỗ trợ thì gọi cửa hàng 0942467674 trong giờ 09:00–21:00.
+Sổ tay Honda Vision 2026 (trang 88–90) tách kiểm tra phanh trước dùng dầu và hành trình tự do của tay phanh sau. Đối chiếu đúng đời xe; các dấu hiệu dưới đây không phải chẩn đoán. Người thuê chỉ nhìn, bóp thử khi xe đứng yên rồi báo cửa hàng; không tự chỉnh, xả, châm dầu phanh hay siết dây. Cần hỗ trợ thì gọi cửa hàng 0942467674 trong giờ 09:00–21:00.
 
 ## Phanh Honda Vision bị lỏng: tay phanh sâu trông thế nào
 
@@ -30,7 +30,7 @@ Xe tay ga thường có hai tay phanh. Bố trí phổ biến là tay phải pha
 
 Các tài liệu nước ngoài nói khá thống nhất. Một danh mục kiểm tra trước chuyến đi dùng trong huấn luyện mô tô ở Mỹ yêu cầu tay phanh cho cảm giác tốt, không dính, không quá mềm, vì mềm có thể do lọt khí trong đường dầu. Một tài liệu ôn thi lái xe máy ở British Columbia viết rằng nếu tay phanh gần chạm ghi đông hoặc mềm thì dừng lại và lo việc sửa. Sổ tay kiểm định xe mô tô của Anh coi tay phanh chạm vào tay lái là lỗi vì không còn hành trình dự phòng.
 
-Bao nhiêu là bình thường thì tùy từng xe, bài không nêu số. Cách đơn giản: lúc nhận xe, nhờ người đi cùng quay một clip ngắn tay phanh khi xe đứng yên để có mốc so sánh về sau.
+Honda ghi 10–20 mm tại đầu tay phanh sau trên Vision 2026. Đó là đoạn tay phanh dịch chuyển trước khi phanh bắt đầu tác dụng, không phải khoảng cách còn lại tới tay lái khi bóp. Đừng áp con số này cho tay phanh trước hoặc đời xe khác.
 
 ## Mòn, chùng hay thiếu dầu: các nguyên nhân thường được nêu
 
@@ -50,7 +50,7 @@ Làm ngay tại tiệm, ở chỗ vắng, khi nhân viên còn ở đó:
 
 1. Xe chống chắc, máy tắt: bóp từng tay phanh vài lần, xem tay phanh có cứng lên dần không và có chạm tay lái không.
 2. Chạy thật chậm, tốc độ đi bộ, trong sân hoặc đoạn vắng: bóp nhẹ từng tay phanh, xe phải chậm lại và dừng rõ ràng.
-3. Một bước không đạt thì đừng rời tiệm; nói ngay và hỏi cách xử lý.
+3. Kiểm tra đứng yên không đạt thì bỏ qua bước chạy thử, báo tiệm và không nhận xe cho tới khi kiểm tra xong.
 
 Đây là cách kiểm bằng cảm giác, không phải quy trình của hãng. Đừng thử bằng cách chạy nhanh rồi bóp gấp. Hai bài của VnExpress và một bài của Báo Hà Tĩnh cùng cảnh báo: bóp phanh trước quá mạnh, đột ngột có thể làm bánh trước khóa và xe dễ đổ, nhất là khi đường ướt. Đổi xe là chính sách của tiệm, hãy hỏi và xác nhận trực tiếp.
 

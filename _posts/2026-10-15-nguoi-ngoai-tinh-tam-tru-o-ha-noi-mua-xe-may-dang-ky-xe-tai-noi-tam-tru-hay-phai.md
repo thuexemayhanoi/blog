@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đăng ký xe máy theo tạm trú là câu hỏi của người từ nơi khác đến Hà Nội học tập, làm việc, thuê trọ và vừa mua hay định mua xe máy: làm thủ tục ngay nơi đang ở, hay mang giấy tờ về nơi thường trú cũ. Bài đọc Luật số 36/2024/QH15, nêu điều các nguồn tóm tắt về thông tư và nói thẳng chỗ chưa khớp; không nêu lệ phí, số ngày hay tên nơi làm thủ tục. Phần ngoài luật chỉ theo tóm tắt, chưa đối chiếu Công báo.
+Đăng ký xe máy theo tạm trú là câu hỏi của người từ nơi khác đến Hà Nội học tập, làm việc, thuê trọ và vừa mua hay định mua xe máy: làm thủ tục ngay nơi đang ở, hay mang giấy tờ về nơi thường trú cũ. Nếu đã đăng ký tạm trú hợp lệ tại Hà Nội, bạn có thể đăng ký xe máy ở Hà Nội, không bắt buộc về quê. Căn cứ là khoản 2 Điều 3 Thông tư 79/2024/TT-BCA.
 
 ## Đăng ký xe máy theo tạm trú: Luật 36/2024 nói gì
 
@@ -27,7 +27,7 @@ Với xe thông thường, Điều 39 khoản 1 đặt ba điều kiện cấp m
 
 ## Thông tư và các nguồn tóm tắt nói gì về nơi đăng ký
 
-Theo tóm tắt từ các trang pháp luật và báo, khoản 2 Điều 3 Thông tư 79/2024/TT-BCA quy định chủ xe là cá nhân có nơi cư trú, gồm nơi đăng ký thường trú và tạm trú, ở địa phương nào thì đăng ký xe tại cơ quan đăng ký xe của địa phương đó; việc đăng ký xe ở nơi tạm trú đã có từ Thông tư 24/2023/TT-BCA. Theo cách tóm tắt ấy, người từ nơi khác đến không bị buộc về nơi thường trú cũ chỉ để đăng ký xe.
+Khoản 2 Điều 3 Thông tư 79/2024/TT-BCA quy định chủ xe là cá nhân có nơi cư trú, gồm nơi đăng ký thường trú và tạm trú, ở địa phương nào thì đăng ký xe tại cơ quan đăng ký xe của địa phương đó; việc đăng ký xe ở nơi tạm trú đã có từ Thông tư 24/2023/TT-BCA. Người đã đăng ký tạm trú không phải về nơi thường trú cũ chỉ để đăng ký xe.
 
 Về tạm trú, theo tóm tắt Điều 27 Luật Cư trú 2020, người sống ở chỗ ở hợp pháp ngoài nơi đã đăng ký thường trú để học tập, lao động hay mục đích khác, từ một mức thời gian luật quy định, phải đăng ký tạm trú; hồ sơ có thể nộp trực tuyến. Sổ hộ khẩu giấy đã hết giá trị từ đầu năm 2023, thông tin cư trú nay được quản lý điện tử. Cơ quan đăng ký xe đòi nộp thêm giấy cư trú hay tự khai thác dữ liệu, bài không khẳng định.
 
@@ -35,7 +35,7 @@ Về tạm trú, theo tóm tắt Điều 27 Luật Cư trú 2020, người sốn
 
 - **Bài cũ nói khác.** Một số bài cũ, có bài dẫn thông tư năm 2014, viết người chỉ tạm trú ở Hà Nội thường không đăng ký được biển Hà Nội khi chưa có thường trú; các bài tóm tắt thông tư từ năm 2023 nói ngược lại. Bài không kết luận cho riêng bạn.
 
-- **Điều 3 đã có sửa đổi.** Theo một nguồn, thông tư sửa đổi năm 2026 sửa một khoản khác của Điều 3; số hiệu và ngày hiệu lực các thông tư sửa đổi ghi không giống nhau, nên khoản 2 còn nguyên hay không, bài không khẳng định.
+**Điều 3 đã có sửa đổi.** Thông tư 62/2026/TT-BCA sửa khoản 6 về trả kết quả, không sửa khoản 2 về nơi cư trú.
 
 - **Giấy đăng ký có gắn với thời hạn tạm trú không.** Một nguồn nói thời hạn giấy phụ thuộc thời hạn tạm trú; một nguồn khác chỉ thấy quy định ấy với người nước ngoài. Điều 39 khoản 3 điểm d chỉ nói đổi khi giấy "hết thời hạn sử dụng", không nói tính thế nào. Bài không chọn bên nào.
 
@@ -67,7 +67,7 @@ Người mới lên Hà Nội chưa biết ở lại bao lâu có thể thuê xe
 
 ## Nguồn tham khảo
 
-Điều luật trích theo [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 36 khoản 3, Điều 38 khoản 1 điểm b, Điều 39 khoản 1, 2, 3, 6, 7. Thông tư 79/2024/TT-BCA (khoản 2 Điều 3), Thông tư 24/2023/TT-BCA và Luật Cư trú 2020 (Điều 27) chỉ theo tóm tắt, chưa đối chiếu Công báo; các thông tư sửa đổi chỉ nêu là có tồn tại.
+Điều luật trích theo [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 36 khoản 3, Điều 38 khoản 1 điểm b, Điều 39 khoản 1, 2, 3, 6, 7. Phần nơi đăng ký đối chiếu khoản 2 Điều 3 trong bản hợp nhất Thông tư 79/2024/TT-BCA và Điều 1 Thông tư 62/2026/TT-BCA.
 
 Các bài khác nằm trong mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
 

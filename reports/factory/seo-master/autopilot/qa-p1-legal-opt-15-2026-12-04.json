@@ -1,0 +1,326 @@
+{
+  "parent": "4eb2dd3949f717bb76288c538c23c062450abb8a",
+  "previous_quality_gate": {
+    "id": 47229838658,
+    "head": "4eb2dd3949f717bb76288c538c23c062450abb8a",
+    "conclusion": "success"
+  },
+  "revision_backups": 21,
+  "ids_verified": 82,
+  "render": {
+    "BLG-05134": {
+      "url": "/an-toan-phap-ly/2026/10/17/het-thoi-han-bi-tuoc-bang-lai-vi-nong-do-con-nhan-lai-giay-phep-lai-xe-may-o-dau/",
+      "readable_text": "không mặc định phải nộp thẻ nhựa",
+      "canonical": true,
+      "h1": 1,
+      "quality": 100,
+      "seo": 100
+    },
+    "BLG-06201": {
+      "url": "/an-toan-phap-ly/2026/10/30/trung-dau-gia-bien-so-xe-may-han-nop-tien-han-gan-bien-cho-xe-va-khi-ban-xe-co-g/",
+      "readable_text": "gửi Mẫu 01 qua hệ thống đấu giá",
+      "canonical": true,
+      "h1": 1,
+      "quality": 100,
+      "seo": 100
+    },
+    "BLG-03060": {
+      "url": "/thue-xe/2026/10/14/dung-google-maps-chi-duong-cho-xe-may-o-ha-noi-che-do-xe-hai-banh-duong-mot-chie/",
+      "readable_text": "Chỉ đường → Xe hai bánh",
+      "canonical": true,
+      "h1": 1,
+      "quality": 100,
+      "seo": 100
+    }
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "remaining": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 60,
+      "BLOCKED": 2
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "issue_03": {
+    "plan": {
+      "after": {
+        "business_fact": "PASS",
+        "critical_failure": false,
+        "legal": "PASS",
+        "quality": 100,
+        "result": "PASS",
+        "seo": 100
+      },
+      "base": "INTACT",
+      "base_post_sha256": "384833575f841db9cb436a92ec82ebce8a7ff9840823e40cbdf25ed361efbf2f",
+      "before": {
+        "business_fact": "PASS",
+        "critical_failure": false,
+        "legal": "PASS",
+        "quality": 100,
+        "result": "PASS",
+        "seo": 100
+      },
+      "before_scores": {
+        "quality": 100,
+        "seo": 100
+      },
+      "chars_changed": 1079,
+      "decision": "ELIGIBLE_PROPOSAL_AWAITING_OWNER_APPROVAL",
+      "edit_count": 13,
+      "edits": [
+        {
+          "new": "chỉ là xe gắn máy nếu vận tốc thiết kế không quá 50 km/h; người",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "thuộc nhóm xe gắn máy, người"
+        },
+        {
+          "new": "phân loại xe, độ tuổi và sức khỏe người lái",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "dung tích xi-lanh thực tế ghi trên đăng ký xe và độ tuổi của người cầm tay ga"
+        },
+        {
+          "new": "xe hai hoặc ba bánh, vận tốc thiết kế không quá 50 km/h, có động cơ nhiệt",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "xe hai bánh có động cơ xăng"
+        },
+        {
+          "new": "(không tính xe đạp máy). Với nhóm",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "và tốc độ thiết kế không vượt quá 50 km/h. Với nhóm"
+        },
+        {
+          "new": "đăng ký xe",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "căn cước công dân, đăng ký xe của chiếc xe mình đi"
+        },
+        {
+          "new": "có thể dùng căn cước để xác minh nhân thân",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "ba loại giấy tờ này cùng mũ bảo hiểm là bộ hồ sơ tối thiểu"
+        },
+        {
+          "new": "Ngoài dung tích phải kiểm vận tốc thiết kế.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "Ranh giới nằm đúng ở con số 50 cm³ trên giấy chứng nhận đăng ký xe."
+        },
+        {
+          "new": "không quá 50 cm³, vận tốc thiết kế không quá 50 km/h thuộc nhóm xe gắn máy",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "không quá 50 cm³ thuộc nhóm xe gắn máy"
+        },
+        {
+          "new": "hạng bằng phù hợp và phải từ đủ 18 tuổi",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "giấy phép lái xe hạng A1 và phải từ đủ 18 tuổi"
+        },
+        {
+          "new": "bạn cần đủ 16 tuổi và đáp ứng điều kiện sức khỏe",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "bạn chỉ cần đủ 16 tuổi"
+        },
+        {
+          "new": "GPLX phù hợp là bắt buộc",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "GPLX A1 là bắt buộc"
+        },
+        {
+          "new": "gồm đăng ký xe",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "gồm căn cước công dân, đăng ký xe"
+        },
+        {
+          "new": "kiểm đủ giấy tờ và mang GPLX",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "chỉ cần mang căn cước và GPLX"
+        }
+      ],
+      "edits_sha256": "450fdabf452e1ce1fba1884d7d4091ca1b39650a7bdd8ab4d4a7060e2adf215b",
+      "id": "BLG-00870",
+      "new_post_sha256": "64a18df1160c34b858f65fd7961ac16f5a11df2ad620c37decd7aac54b4abdda",
+      "old_evidence_sha256": "108a620e9fc15dca07150592635a26e616efd7cc4f9ad7096a14829a1e01d584",
+      "path": "_posts/2026-09-29-xe-50cc-co-can-bang-lai-khong.md"
+    },
+    "gsc_cluster": [
+      {
+        "content_id": "BLG-00870",
+        "url": "/hoi-dap/2026/09/29/xe-50cc-co-can-bang-lai-khong/",
+        "window": "2026-10-08..2026-11-30",
+        "page_impressions": "1573",
+        "page_clicks": "0",
+        "query": "xe 50cc có cần bằng lái không",
+        "query_impressions": "235",
+        "gsc_rows": "44",
+        "intent": "URL chủ lực: cần bằng không và giới hạn pháp lý.",
+        "shared_exact_queries_all_three": "14"
+      },
+      {
+        "content_id": "BLG-05581",
+        "url": "/xe-may/2026/10/20/di-xe-50cc-khong-can-bang-lai-nhung-van-phai-mang-gi-dang-ky-xe-bao-hiem-bat-buo/",
+        "window": "2026-10-08..2026-11-30",
+        "page_impressions": "569",
+        "page_clicks": "0",
+        "query": "xe 50cc có cần bằng lái không",
+        "query_impressions": "46",
+        "gsc_rows": "27",
+        "intent": "Giấy tờ phải mang và cách xuất trình.",
+        "shared_exact_queries_all_three": "14"
+      },
+      {
+        "content_id": "BLG-05587",
+        "url": "/xe-may/2026/10/20/co-bang-lai-o-to-nhung-chua-co-bang-xe-may-duoc-di-xe-50cc-con-xe-110cc-thi-can/",
+        "window": "2026-10-08..2026-11-30",
+        "page_impressions": "130",
+        "page_clicks": "0",
+        "query": "xe 50cc có cần bằng lái không",
+        "query_impressions": "2",
+        "gsc_rows": "16",
+        "intent": "Bằng ô tô có dùng được không và xe 110cc.",
+        "shared_exact_queries_all_three": "14"
+      }
+    ]
+  },
+  "issue_08": {
+    "l2e": {
+      "BLG-00246": {
+        "url": "/kinh nghiệm/2026/09/19/gan-phu-kien-them-len-xe-thue-nen-hay-khong/",
+        "internal_destinations": 4
+      },
+      "BLG-00251": {
+        "url": "/chia sẻ/2026/09/19/giao-nhan-xe-ngay-mua/",
+        "internal_destinations": 4
+      },
+      "BLG-00254": {
+        "url": "/kinh nghiệm/2026/09/19/giay-to-can-mang-khi-di-xe-may-thuong-ngay/",
+        "internal_destinations": 3
+      },
+      "BLG-00270": {
+        "url": "/kinh nghiệm/2026/09/19/gui-xe-tam-khi-vao-lam-viec-lat-vat/",
+        "internal_destinations": 4
+      },
+      "BLG-00275": {
+        "url": "/kinh nghiệm/2026/09/19/het-xang-va-do-nham-loai-xang-khi-di-xe-thue/",
+        "internal_destinations": 5
+      },
+      "BLG-00278": {
+        "url": "/kinh nghiệm/2026/09/19/ho-so-ban-giao-va-phan-loai-tray-xuoc/",
+        "internal_destinations": 4
+      },
+      "BLG-00290": {
+        "url": "/kinh nghiệm/2026/09/19/kiem-tra-ga-de-may-coi-va-xi-nhan-khi-nhan-xe-thue/",
+        "internal_destinations": 4
+      },
+      "BLG-00296": {
+        "url": "/kinh nghiệm/2026/09/19/ky-nang-phanh-gap-an-toan-tren-xe-may/",
+        "internal_destinations": 3
+      },
+      "BLG-00297": {
+        "url": "/kinh nghiệm/2026/09/19/ky-nang-qua-cau-o-ha-noi-khi-di-xe-may-thue/",
+        "internal_destinations": 4
+      },
+      "BLG-00307": {
+        "url": "/du lịch/2026/09/19/lang-gom-bat-trang-bang-xe-may/",
+        "internal_destinations": 3
+      },
+      "BLG-00248": {
+        "url": "/chia sẻ/2026/09/19/ghi-gio-nhan-xe-va-tra-xe-thoi-quen-nho/",
+        "internal_destinations": 4
+      },
+      "BLG-00250": {
+        "url": "/kinh nghiệm/2026/09/19/giai-quyet-tranh-chap-hu-hong-khi-tra-xe-thue/",
+        "internal_destinations": 3
+      },
+      "BLG-00258": {
+        "url": "/kinh nghiệm/2026/09/19/giu-chia-khoa-xe-thue-kho-va-an-toan/",
+        "internal_destinations": 4
+      },
+      "BLG-00271": {
+        "url": "/kinh nghiệm/2026/09/19/gui-xe-thue-tai-chung-cu-va-toa-nha-van-phong/",
+        "internal_destinations": 4
+      },
+      "BLG-00276": {
+        "url": "/chia sẻ/2026/09/19/hieu-lam-pho-bien-ve-thue-xe-may-ha-noi/",
+        "internal_destinations": 4
+      },
+      "BLG-00283": {
+        "url": "/kinh nghiệm/2026/09/19/khi-nao-chon-xe-dien-thay-xe-xang/",
+        "internal_destinations": 4
+      },
+      "BLG-00291": {
+        "url": "/kinh nghiệm/2026/09/19/kiem-tra-xe-sau-khi-bi-nguoi-khac-dich-chuyen/",
+        "internal_destinations": 4
+      },
+      "BLG-00320": {
+        "url": "/chia sẻ/2026/09/19/mat-mu-bao-hiem-giua-ky-thue-xe/",
+        "internal_destinations": 3
+      }
+    },
+    "old_inventory_zero_candidates": 194,
+    "by_render": {
+      "NO_RENDERED_LINK": 3,
+      "HAS_RENDERED_LINK": 191
+    },
+    "by_scope": [
+      {
+        "matrix_status": "EXISTING",
+        "result": "HAS_RENDERED_LINK",
+        "count": 177
+      },
+      {
+        "matrix_status": "EXISTING",
+        "result": "NO_RENDERED_LINK",
+        "count": 3
+      },
+      {
+        "matrix_status": "PUBLISHED",
+        "result": "HAS_RENDERED_LINK",
+        "count": 10
+      },
+      {
+        "matrix_status": "REVIEW",
+        "result": "HAS_RENDERED_LINK",
+        "count": 4
+      }
+    ]
+  },
+  "static": {
+    "links": "PASS",
+    "urls": "PASS",
+    "faq": "PASS",
+    "regression": "10/10"
+  },
+  "status": "PARTIAL_BLOCKED"
+}

@@ -1,0 +1,97 @@
+{
+  "parent_sha": "e02eb7dae658a22a9fc1bc2df24447ae32321bf6",
+  "canonical_verify": {
+    "ok": true,
+    "checked": 3,
+    "problems": []
+  },
+  "pr_wide_backups": {
+    "passed": 9,
+    "article_checks": 67
+  },
+  "validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "secret_findings": 0,
+  "frontmatter_unchanged": 3,
+  "prior_revisions_reopened": 0,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 87,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "built_checks": {
+    "jekyll": true,
+    "links": true,
+    "faq": true,
+    "urls": true
+  },
+  "seo_invariants": "10/10",
+  "focused_render": {
+    "BLG-03118": {
+      "canonical": "/xe-may/2026/10/14/den-bao-loi-fi-nhap-nhay-tren-dong-ho-xe-ga-dung-lai-quan-sat-gi-va-bao-tiem-ra/",
+      "phrase_rendered": true,
+      "date_modified": "2026-12-03T19:01:46+07:00"
+    },
+    "BLG-03537": {
+      "canonical": "/ky-nang/2026/10/15/deo-kinh-ap-trong-khi-chay-xe-may-o-ha-noi-gio-bui-va-nhung-gi-nen-mang-theo/",
+      "phrase_rendered": true,
+      "date_modified": "2026-12-03T19:01:46+07:00"
+    },
+    "BLG-05065": {
+      "canonical": "/xe-may/2026/10/15/quen-tat-xi-nhan-khi-lai-honda-vision-vi-sao-den-khong-tu-tat-sau-khi-re-va-thoi/",
+      "phrase_rendered": true,
+      "date_modified": "2026-12-03T19:01:46+07:00"
+    }
+  },
+  "browsers": {
+    "chromium": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "firefox": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "webkit": {
+      "PASS": 133,
+      "FAIL": 0
+    }
+  },
+  "new_sha_ci": "Chưa kiểm",
+  "deployment": "Chưa phát hành"
+}

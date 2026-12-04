@@ -1,0 +1,94 @@
+{
+  "local_sync_parent": "dc037d03a5fb3910cf89f1f2cc1304b096ce6d62",
+  "previous_pr_head": "b7a721df4fec2d7e7386b349040408bc4638e114",
+  "production_base": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
+  "canonical_verify": {
+    "ok": true,
+    "checked": 2
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "all_pr_backups": 13,
+  "all_pr_backup_article_checks": 81,
+  "locked_frontmatter_intact": true,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 73,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "quality_gate": "PENDING_NEW_SHA",
+  "release": "PARTIAL_BLOCKED",
+  "site_build": {
+    "jekyll": true,
+    "timezone": "UTC",
+    "internal_links": true,
+    "faq_source": true,
+    "faq_parity": true,
+    "url": true,
+    "seo_regression": "10/10",
+    "focused": {
+      "BLG-04491": {
+        "expected_revised_text": "không coi đèn tròn xanh là tín hiệu cho hướng đã có mũi tên điều khiển riêng",
+        "canonical": "/an-toan-phap-ly/2026/10/15/re-phai-khi-den-do-bang-xe-may-o-ha-noi-nhan-biet-bien-phu-va-den-mui-ten-xanh-t/",
+        "title_unchanged": true
+      },
+      "BLG-04633": {
+        "expected_revised_text": "Tiểu đảo không tự cho phép rẽ khi đèn đỏ",
+        "canonical": "/an-toan-phap-ly/2026/10/16/dung-cho-den-do-chan-loi-re-phai-nguoi-di-thang-bang-xe-may-nen-dung-o-lan-nao-t/",
+        "title_unchanged": true
+      }
+    }
+  },
+  "browsers": {
+    "chromium": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "webkit": {
+      "PASS": 133,
+      "FAIL": 0
+    }
+  },
+  "firefox": "Not run: environment previously could not launch profile; no claim of Firefox PASS for this batch.",
+  "secret_findings": 0,
+  "blocker_preflight": {
+    "BLG-02227": "CHANGE_TOO_LARGE (2450)",
+    "BLG-02386": "CHANGE_TOO_LARGE (1479)",
+    "BLG-02840": "Initial FRESH_QA_NOT_ELIGIBLE business_amounts; refined replacement still CHANGE_TOO_LARGE (1647). No application."
+  }
+}

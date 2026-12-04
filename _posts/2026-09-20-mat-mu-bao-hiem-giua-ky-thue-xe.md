@@ -43,7 +43,7 @@ Song song với mất mũ là câu chuyện mũ ướt: đội mũ ngấm nướ
 
 ## Khi mua mũ mới giữa kỳ, cân nhắc lâu dài
 
-Nếu kỳ thuê của bạn kéo dài nhiều tháng, hoặc bạn dự định thuê xe đều đặn quanh năm, việc mua một chiếc mũ riêng tốt là khoản đầu tư đáng cân nhắc thay vì dùng mũ cho thuê. Mũ riêng vừa đầu, quen mùi, và là thứ bạn kiểm soát được chất lượng, còn mũ của cửa hàng thì qua nhiều người và nhiều năm. Nhiều người giữ một mũ riêng trong cốp xe suốt kỳ thuê và chỉ dùng mũ của cửa hàng như mũ dự phòng cho người ngồi sau. Cách sắp xếp này cần nói rõ với cửa hàng để tránh nhầm lẫn mũ lúc trả xe, chụp ảnh mũ của cửa hàng ngay buổi nhận là cách phân biệt đơn giản nhất.
+Nếu kỳ thuê của bạn kéo dài nhiều tháng, hoặc bạn dự định thuê xe đều đặn quanh năm, việc mua một chiếc [mũ riêng](/chia%20s%E1%BA%BB/2026/09/19/mu-bao-hiem-rieng-khi-di-xe-thue/) tốt là khoản đầu tư đáng cân nhắc thay vì dùng mũ cho thuê. Mũ riêng vừa đầu, quen mùi, và là thứ bạn kiểm soát được chất lượng, còn mũ của cửa hàng thì qua nhiều người và nhiều năm. Nhiều người giữ một mũ riêng trong cốp xe suốt kỳ thuê và chỉ dùng mũ của cửa hàng như mũ dự phòng cho người ngồi sau. Cách sắp xếp này cần nói rõ với cửa hàng để tránh nhầm lẫn mũ lúc trả xe, chụp ảnh mũ của cửa hàng ngay buổi nhận là cách phân biệt đơn giản nhất.
 
 ## Mũ cho người ngồi sau và mũ trẻ em
 

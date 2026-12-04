@@ -13,6 +13,8 @@ child_id: C-XE-GA
 article_id: BLG-00568
 ---
 
+Khoang đồ xe ga dưới yên của các dòng phổ thông nhét vừa một mũ bảo hiểm nửa đầu kèm ít đồ nhỏ, hoặc một túi hàng chợ cỡ trung nếu không để mũ; chở nhiều hơn thì cần hộp đồ sau yên hoặc buộc hành lý lên yên sau.
+
 Một trong những lý do lớn nhất khiến người thuê xe máy ở Hà Nội chọn xe ga thay vì xe số là khoang đồ xe ga dưới yên. Nhưng cốp xe ga thật sự chở được gì, đủ cho nhu cầu đi chợ, đi làm hay chuyến cuối tuần quanh các vùng ngoại thành không, thì không phải ai cũng hình dung chính xác. Bài viết này mô tả khả năng chứa thực tế của khoang đồ xe ga, cách xếp đồ cho gọn, và những điều cần tránh khi chở đồ bằng xe ga.
 
 ## Khoang đồ xe ga chứa được những gì
@@ -41,4 +43,4 @@ Ngoài ra, hãy tập thói quen kiểm tra cốp trước khi trả xe: nhiều
 
 ## Tóm lại
 
-Khoang để đồ dưới yên là lợi thế rõ rệt của xe ga: vừa một túi hàng cỡ trung cùng mũ bảo hiểm hoặc bộ đồ đi làm, đủ cho phần lớn nhu cầu đi phố của một người. Trên mức đó, bạn cần tính đến hộp đồ sau yên hoặc phương án buộc hành lý có kiểm soát. Để hiểu thêm cách [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/) an toàn trên xe máy, hoặc so sánh các dòng xe có cốp rộng hay gặp, hãy xem chủ đề [xe tay ga](/xe-may/xe-ga/) trong tổng quan các [dòng xe máy](/xe-may/).
+Khoang để đồ dưới yên là lợi thế rõ rệt của xe ga: vừa một mũ bảo hiểm nửa đầu kèm ít đồ nhỏ, hoặc một túi hàng cỡ trung hay bộ đồ đi làm khi không để mũ, đủ cho phần lớn nhu cầu đi phố của một người. Trên mức đó, bạn cần tính đến hộp đồ sau yên hoặc phương án buộc hành lý có kiểm soát. Để hiểu thêm cách [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/) an toàn trên xe máy, hoặc so sánh các dòng xe có cốp rộng hay gặp, hãy xem chủ đề [xe tay ga](/xe-may/xe-ga/) trong tổng quan các [dòng xe máy](/xe-may/).

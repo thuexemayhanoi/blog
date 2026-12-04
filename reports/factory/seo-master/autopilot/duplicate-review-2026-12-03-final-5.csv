@@ -1,0 +1,6 @@
+id,counterpart,disposition,evidence
+BLG-06188,BLG-00619; BLG-00038; BLG-00181; BLG-00672,KEEP_DISTINCT_INTENT,"Bài mốc chuyển 40 câu khác bài ôn dạng câu BLG-00619; các URL thời tiết, bệnh viện, cầu có giao truy vấn rộng không cùng mục đích. Không suy diễn mất hạng."
+BLG-03255,BLG-02476; BLG-03885,KEEP_DISTINCT_INTENT,Wave đọc đồng hồ cơ/đèn số/ODO khác hướng dẫn chung đo số km khi thuê và hướng dẫn Honda Vision; giữ chủ lực cho truy vấn đồng hồ Wave.
+BLG-03178,BLG-01385; BLG-00743; BLG-00702,SAME_INTENT_MONITOR,BLG-01385 cùng lịch trình Ba Vì một ngày; BLG-03178 dành phần giấy tờ và chuẩn bị cho khách quốc tế. Theo dõi truy vấn đi Ba Vì bằng xe ga. Bài nửa ngày và bài bãi gửi là góc riêng; không gộp URL.
+BLG-04317,BLG-01843; BLG-03090; BLG-03281,KEEP_DISTINCT_INTENT,"Bài thuận tay trái tập ga tay phải và phanh khác hướng dẫn phanh chung, phanh chân xe số và phân bố phanh riêng mẫu Vision."
+BLG-01942,BLG-00626; BLG-00059; BLG-00627,SAME_INTENT_MONITOR,"BLG-00626 và BLG-01942 cùng tư vấn có nên mua thêm. Giữ BLG-01942 cho bối cảnh khách thuê, BLG-00059 giải thích chung, BLG-00627 xử lý sau va chạm. Theo dõi truy vấn bảo hiểm thuê xe, không gộp URL."

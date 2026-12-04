@@ -14,13 +14,13 @@ article_id: BLG-01450
 writer: W1
 ---
 
-Thuê xe rồi ở nhờ chung cư người thân hoặc đặt homestay, câu hỏi thực tế đầu tiên thường là chỗ đỗ: gửi xe máy thuê ở chung cư có cần báo chủ xe không, và có cần làm gì với ban quản lý hay bảo vệ tòa nhà. Câu trả lời ngắn là nên báo chủ xe một lời ngắn gọn, còn với bên chung cư thì tùy quy định gửi xe của từng tòa. Bài này nói rõ hai lớp thủ tục đó, kèm cách để xe thuê qua đêm chung cư cho an toàn.
+Thuê xe rồi ở nhờ chung cư người thân hoặc đặt homestay, câu hỏi thực tế đầu tiên thường là chỗ đỗ: gửi xe máy thuê ở chung cư có cần báo chủ xe không, và có cần làm gì với ban quản lý hay bảo vệ tòa nhà. Câu trả lời ngắn là có, nên nhắn chủ xe một tin về nơi gửi và thời gian gửi, còn với bên chung cư thì tùy quy định gửi xe của từng tòa. Bài này nói rõ hai lớp thủ tục đó, kèm cách để xe thuê qua đêm chung cư cho an toàn.
 
 Tổng quan nhóm gửi xe và giữ xe nằm ở trang [kỹ năng và tình huống](/ky-nang/), các bước nhận và trả xe máy nằm ở trang [nhận và trả xe máy](/thue-xe/nhan-tra-xe/), còn thủ tục thuê chung ở trang [thủ tục thuê xe](/thue-xe/thu-tuc/).
 
 ## Báo chủ xe một lời ngắn: vì nên và nên nói gì
 
-Nên báo chủ xe một tin ngắn khi bạn dự định để xe thuê qua đêm ở chung cư, vì hai lẽ. Một là hợp đồng thuê thường quy định việc liên lạc khi có thay đổi về địa điểm đỗ xe chính, và một tin nhắn trước giúp chủ xe nắm được xe đang ở đâu nếu phát sinh cần xe gấp, ví dụ khách khác hẹn nhận sớm hôm sau. Hai là chủ xe thường biết kinh nghiệm từng khu: tòa nào gửi qua đêm cần đăng ký, tòa nào gửi tự do, và đó là thông tin bạn không tự hỏi được từ xa.
+Nên báo chủ xe một tin ngắn khi bạn dự định để xe thuê qua đêm ở chung cư, vì hai lẽ. Một là hợp đồng thuê có thể có điều khoản về nơi để xe hoặc việc báo khi đổi chỗ đỗ, và một tin nhắn trước giúp chủ xe nắm được xe đang ở đâu nếu phát sinh cần xe gấp, ví dụ khách khác hẹn nhận sớm hôm sau. Hai là chủ xe thường biết kinh nghiệm từng khu: tòa nào gửi qua đêm cần đăng ký, tòa nào gửi tự do, và đó là thông tin bạn không tự hỏi được từ xa.
 
 Nội dung tin chỉ cần ba dòng: mình gửi xe ở đâu, trong khoảng thời gian nào, và xe có được che kín không. Không cần xin phép như việc lớn, chỉ cần thông tin đủ để chủ xe yên tâm. Ngược lại, nếu thuê theo tuần hoặc tháng và bạn đã thống nhất từ đầu rằng xe đỗ tại chỗ ở, thì mỗi đêm không phải báo lại, chỉ báo khi đổi địa điểm đỗ khác thường.
 
@@ -44,4 +44,4 @@ Nếu tòa có biên bản ghi nhận sự cố, hãy đề nghị bảo vệ gh
 
 ## Tóm lại, một tin nhắn và một câu hỏi bảo vệ là đủ
 
-Gửi xe máy thuê ở chung cư không cần thủ tục phức tạp: báo chủ xe một tin ngắn về địa điểm và thời gian, hỏi bảo vệ tòa về quy định gửi khách, rồi đỗ đúng chỗ có camera, khóa kép và tháo đồ. Ba việc ấy mất vài phút, giữ cho xe thuê qua đêm yên ổn, và giữ luôn cho hợp đồng thuê của bạn sạch sẽ khỏi những sự cố đáng lẽ tránh được.
+Gửi xe máy thuê ở chung cư không cần thủ tục phức tạp: báo chủ xe một tin ngắn về địa điểm và thời gian, hỏi bảo vệ tòa về quy định gửi khách, rồi đỗ đúng chỗ có camera, khóa kép và tháo đồ. Ba việc ấy mất vài phút, giữ cho xe thuê qua đêm yên ổn, và giữ luôn cho hợp đồng thuê của bạn sạch sẽ khỏi những sự cố đáng lẽ tránh được. Nếu thuê ở Thuê Xe Máy Hà Nội Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00), bạn có thể báo nơi gửi xe qua đêm ngay lúc nhận xe hoặc nhắn số 0942 467 674.

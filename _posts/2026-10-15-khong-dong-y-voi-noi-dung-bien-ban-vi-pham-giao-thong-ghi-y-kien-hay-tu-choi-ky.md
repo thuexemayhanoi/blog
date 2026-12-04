@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Không đồng ý biên bản vi phạm giao thông thì nên ghi rõ điểm sai vào phần ý kiến của người vi phạm, đọc lại rồi mới ký và chụp lại từng trang. Từ chối ký không làm việc xử lý dừng lại; muốn phản đối, hãy dùng ô ý kiến trên biên bản, rồi giải trình theo hạn và khiếu nại quyết định xử phạt nếu cần.
+
 Biên bản được lập ngay bên lề đường Nguyễn Văn Cừ, cây bút đã đưa tới tay, và bạn đọc thấy hành vi ghi chưa đúng với những gì xảy ra. Khi không đồng ý biên bản vi phạm, nhiều người lúng túng giữa hai lựa chọn: ghi ý kiến rồi ký, hay từ chối ký. Bài này đi qua từng bước đọc, ghi và giữ giấy tờ, cùng điều luật đã đọc nguyên văn và điều còn chưa rõ.
 
 Đây là thông tin chung, không thay tư vấn pháp lý riêng cho từng vụ việc; quy định có thể thay đổi. Bài không nêu mức phạt.

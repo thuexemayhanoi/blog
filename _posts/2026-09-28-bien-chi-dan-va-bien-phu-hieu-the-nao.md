@@ -13,7 +13,7 @@ child_id: C-BIEN-BAO
 article_id: BLG-00643
 ---
 
-Đường phố có hai nhóm biển không ra lệnh cũng không cấm: biển chỉ dẫn và biển phụ. Một nhóm cho bạn biết thông tin, một nhóm giúp bạn đọc đúng biển chính. Biển chỉ dẫn và biển phụ hiểu thế nào để không bỏ sót thông tin quan trọng? Nói ngắn gọn, biển chỉ dẫn là biển vuông hoặc chữ nhật nền xanh lam dùng để chỉ hướng và báo thông tin, còn biển phụ là bảng nền trắng viền đen đặt dưới biển chính để giải thích thêm. Bài này phân biệt hai nhóm theo QCVN 41:2024/BGTVT hiện hành, chỉ ra các biển hay gặp nhất và tác động thực tế của việc đọc sai chúng.
+Biển chỉ dẫn cho biết hướng đi, khoảng cách hoặc địa điểm. Biển phụ giải thích phạm vi áp dụng của biển chính, chẳng hạn thời gian cấm dừng. Khi thấy hai biển đi cùng nhau, hãy đọc biển chính trước rồi xem biển phụ giới hạn thời gian, hướng hoặc loại xe nào. Nói ngắn gọn, biển chỉ dẫn là biển vuông hoặc chữ nhật nền xanh lam dùng để chỉ hướng và báo thông tin, còn biển phụ là bảng nền trắng viền đen đặt dưới biển chính để giải thích thêm. Bài này phân biệt hai nhóm theo QCVN 41:2024/BGTVT hiện hành, chỉ ra các biển hay gặp nhất và tác động thực tế của việc đọc sai chúng.
 
 ## Biển chỉ dẫn là gì và có hình dạng ra sao
 

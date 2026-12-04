@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1318,
+  "word_count": 1320,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-dang-dau-mat-do-co-nen-tu-chay-xe-may-tam-nhin-gio-bui-va-nho-nguoi-cho.md",
-  "content_sha256": "366259edfe89ccd66ead20a22d26d4fbbae54549443e9cbac095b03d75e31ebb",
+  "content_sha256": "164e5c4f0dd2ed7c338df314a6c1b85444b0332c47b5d8811ab65a0ada2d7a69",
   "matrix_row_sha256": "8d7f9ac1b8349294577ab888c6cd1509f38178e0d76cd5e34189d6867304920d",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,18 +57,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "refund-policy-20261122",
-    "reason": "Chủ website xác nhận 22/11/2026: không hoàn tiền khi khách đã thuê rồi trả xe trước kỳ hạn hợp đồng đã ký (business-facts rental_policies.early_return_refund=false); thay câu \"chưa có chính sách cố định, hãy hỏi\" bằng chính sách đã xác nhận",
-    "approval_ref": "Chủ website (Tổng Thống) duyệt 2026-11-22 (+07) trong phiên Claude: 'Duyệt sửa 17 + 1 bài' — thay câu 'chính sách hoàn tiền chưa cố định' bằng chính sách đã xác nhận (không hoàn tiền khi trả xe trước kỳ hạn hợp đồng đã ký)",
-    "batch_id": "revise-20261122-refund-01",
-    "revised_at": "2026-11-21T18:26:05+00:00",
-    "previous_evidence_sha256": "1eab190eb13a3e3f9f86f2a210da4c0d52577d2ef88dc0d77cdc5012a8a7b73a",
-    "previous_content_sha256": "b5a890b353f0a9ce529b4d25be8820f6a37b0873463dd85bae277193dcf65d0c",
+    "purpose": "seo-autopilot-ultra LEGAL",
+    "reason": "Kiểm chứng pháp lý: đối chiếu mọi nhận định pháp lý với văn bản chính thức đang có hiệu lực (legal-verification, business-facts), sửa câu sai hoặc lỗi thời, viết câu chưa kiểm được ở mức chung đúng; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-legal-c",
+    "revised_at": "2026-12-04T06:35:26+00:00",
+    "previous_evidence_sha256": "b3fc768e17c79af82707341ebff18fb3e4c8ae8c0d0abe71de1d6ced793cd897",
+    "previous_content_sha256": "366259edfe89ccd66ead20a22d26d4fbbae54549443e9cbac095b03d75e31ebb",
     "previous_matrix_row_sha256": "8d7f9ac1b8349294577ab888c6cd1509f38178e0d76cd5e34189d6867304920d",
-    "new_content_sha256": "366259edfe89ccd66ead20a22d26d4fbbae54549443e9cbac095b03d75e31ebb",
+    "new_content_sha256": "164e5c4f0dd2ed7c338df314a6c1b85444b0332c47b5d8811ab65a0ada2d7a69",
     "edit_count": 1,
-    "edits_sha256": "392c7b13b6064b9d7ad0e854edfc82db117a42aa5ab4582886c0c05371df6ad5",
-    "chars_changed": 147,
+    "edits_sha256": "14df7fc8bdddd82e3cfcc1605f0f81381e0d00e8267406cb980cf91954504e99",
+    "chars_changed": 169,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -81,10 +81,10 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "21de834197d70ba6bd0882ce5a2e3f9cfa164c9b",
-    "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+    "tool_commit": "a6bd5a3b2fb03c2312d9ee34f0dcd513e8fa6eda",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
-    "business_facts_sha256": "7ce89f884f6e1cb747b3d9b4e3266b4f72708903626d9287494c8f729d35f657",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
     "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
     "history": [
@@ -124,6 +124,40 @@
         "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
         "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
         "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at"
+      },
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "refund-policy-20261122",
+        "reason": "Chủ website xác nhận 22/11/2026: không hoàn tiền khi khách đã thuê rồi trả xe trước kỳ hạn hợp đồng đã ký (business-facts rental_policies.early_return_refund=false); thay câu \"chưa có chính sách cố định, hãy hỏi\" bằng chính sách đã xác nhận",
+        "approval_ref": "Chủ website (Tổng Thống) duyệt 2026-11-22 (+07) trong phiên Claude: 'Duyệt sửa 17 + 1 bài' — thay câu 'chính sách hoàn tiền chưa cố định' bằng chính sách đã xác nhận (không hoàn tiền khi trả xe trước kỳ hạn hợp đồng đã ký)",
+        "batch_id": "revise-20261122-refund-01",
+        "revised_at": "2026-11-21T18:26:05+00:00",
+        "previous_evidence_sha256": "1eab190eb13a3e3f9f86f2a210da4c0d52577d2ef88dc0d77cdc5012a8a7b73a",
+        "previous_content_sha256": "b5a890b353f0a9ce529b4d25be8820f6a37b0873463dd85bae277193dcf65d0c",
+        "previous_matrix_row_sha256": "8d7f9ac1b8349294577ab888c6cd1509f38178e0d76cd5e34189d6867304920d",
+        "new_content_sha256": "366259edfe89ccd66ead20a22d26d4fbbae54549443e9cbac095b03d75e31ebb",
+        "edit_count": 1,
+        "edits_sha256": "392c7b13b6064b9d7ad0e854edfc82db117a42aa5ab4582886c0c05371df6ad5",
+        "chars_changed": 147,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "base": "INTACT",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "21de834197d70ba6bd0882ce5a2e3f9cfa164c9b",
+        "tool_sha256": "4cbcfb5cb776052f30f590ca0f2912c94e5239bd8fd14b47dca10953d3e302a8",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "7ce89f884f6e1cb747b3d9b4e3266b4f72708903626d9287494c8f729d35f657",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
       }
     ]
   }

@@ -39,11 +39,11 @@ Luật chia ra ba khâu, mỗi khâu có câu chữ riêng.
 
 > Người đã hoàn thành chương trình đào tạo lái xe, có độ tuổi, sức khỏe theo quy định tại Điều 59 của Luật này được đăng ký để tham dự kỳ sát hạch lái xe.
 
-Nghĩa là khi đăng ký dự sát hạch, bạn phải đáp ứng mốc tuổi của Điều 59, tức đủ 18 tuổi với hạng A1.
+Điều 15 Thông tư 108/2026/TT-BCA tính tuổi đến ngày dự sát hạch lái xe. Với hạng A1, bạn phải đủ 18 tuổi vào ngày thi, không phải chỉ đến ngày nhận bằng.
 
 **Khâu cấp bằng.** Khoản 1 Điều 62 nói giấy phép được cấp cho người dự sát hạch có kết quả đạt yêu cầu.
 
-Còn câu hỏi "17 tuổi mấy tháng thì cơ sở nhận hồ sơ học" hay "tuổi tính đến ngày nộp hồ sơ hay ngày thi" thì nằm ở các thông tư hướng dẫn về đào tạo và sát hạch. Các thông tư này đã được thay thế, sửa đổi nhiều lần gần đây và chúng tôi chưa đối chiếu được toàn văn bản hiện hành, nên không khẳng định mốc cụ thể. Hãy hỏi thẳng cơ sở đào tạo: "Em sinh ngày này, sớm nhất khi nào được nộp hồ sơ học và được xếp lịch sát hạch?"
+Mốc đủ 18 tuổi tính đến ngày thi. Việc nhận hồ sơ học trước đó là chuyện khác: hãy xác nhận điều kiện ghi danh với cơ sở đào tạo.
 
 ## Đủ 18 tuổi thi bằng A1: lên lịch ngược từ ngày sinh nhật
 
@@ -101,4 +101,6 @@ Các trích dẫn đối chiếu từ văn bản gốc trên Cổng thông tin �
 
 ## Tóm lại
 
-Bằng A1 gắn với mốc đủ 18 tuổi, và luật yêu cầu đủ tuổi khi đăng ký dự sát hạch; việc học có thể bắt đầu sớm hơn hay không thì hỏi cơ sở đào tạo. Từ đủ 16 tuổi đến trước 18 tuổi, Điều 59 chỉ mở cho xe gắn máy. Các bài khác cùng chủ đề có ở mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/), và các quy định cho người đi xe được gom tại chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Hạng A1 yêu cầu đủ 18 tuổi tính đến ngày dự sát hạch; hỏi cơ sở đào tạo về lịch nhận hồ sơ học. Từ đủ 16 tuổi đến trước 18 tuổi, Điều 59 chỉ mở cho xe gắn máy. Các bài khác cùng chủ đề có ở mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/).
+
+Các quy định cho người đi xe được gom tại chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

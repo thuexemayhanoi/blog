@@ -33,11 +33,11 @@ Người ta hay gọi chung là bia 0 độ, nhưng trên vỏ lon, nhà sản x
 
 ### Loại ghi "dưới 0,5%"
 
-Cách ghi này tự nói rõ: sản phẩm vẫn có thể chứa một lượng cồn nhỏ, chỉ là không vượt mức ghi trên nhãn. Với người sắp cầm lái, dòng chữ này nên được đọc như một lời nhắc: "có cồn, dù ít".
+Cách ghi này tự nói rõ: sản phẩm vẫn có thể chứa một lượng cồn nhỏ, không phải là công bố 0,0%. Nếu còn nghi ngờ ly mình đã uống có cồn, không tự lái.
 
 ### Loại ghi "0,0%"
 
-Loại này thường được giới thiệu là đã loại bỏ cồn gần như hoàn toàn. Tuy vậy, con số in trên nhãn là thông tin do nhà sản xuất công bố, và người uống ở bàn nhậu không có cách nào tự kiểm chứng. Cũng không nên suy ra rằng cứ thấy chữ "0,0%" là chắc chắn không bao giờ bị thiết bị phát hiện. Chúng tôi không khẳng định loại nào "an toàn khi đo", vì kết quả đo phụ thuộc vào cơ thể từng người, lượng uống, thời điểm đo và những gì bạn đã ăn uống trước đó.
+Loại này thường được giới thiệu là đã loại bỏ cồn gần như hoàn toàn. Tuy vậy, con số in trên nhãn là thông tin do nhà sản xuất công bố, và người uống ở bàn nhậu không có cách nào tự kiểm chứng. Số phần trăm trên lon mô tả đồ uống, không phải kết quả kiểm tra của người lái. Đừng lấy nhãn làm căn cứ sau khi đã uống lẫn hoặc không chắc mình đã uống gì. Chúng tôi không khẳng định loại nào "an toàn khi đo", vì kết quả đo phụ thuộc vào cơ thể từng người, lượng uống, thời điểm đo và những gì bạn đã ăn uống trước đó.
 
 ### Đọc nhãn thế nào cho nhanh
 

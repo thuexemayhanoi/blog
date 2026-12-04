@@ -17,13 +17,13 @@ writer_session: s-claude-w3
 
 Quên tắt xi nhan Honda Vision là lỗi nhỏ nhưng dễ gây hiểu nhầm giữa phố Hà Nội: bạn đã rẽ xong, đèn vẫn nháy, và người xung quanh tính đường đi theo tín hiệu cũ. Bài này nói vì sao đèn có thể không tự tắt, người khác đọc tín hiệu ấy ra sao, luật viết gì về tín hiệu rẽ, rồi gợi ý thói quen bấm tắt đúng lúc.
 
-Chưa tìm được tài liệu riêng nào nói rõ Honda Vision có hay không có chức năng tự tắt xi nhan, nên bài không khẳng định điều đó. Chiếc xe tiệm đưa mới là căn cứ: hãy xem đèn báo, thử công tắc và hỏi tiệm lúc nhận xe. Cần hỗ trợ thì gọi cửa hàng 0942467674 trong giờ 09:00–21:00.
+Sổ tay Honda Vision mã 4FK44A20 hướng dẫn ấn công tắc đèn báo rẽ để tắt. Kiểm tra sổ của đúng đời xe, không mặc định đèn tự tắt hết sau khi rẽ. Chiếc xe tiệm đưa mới là căn cứ: hãy xem đèn báo, thử công tắc và hỏi tiệm lúc nhận xe. Cần hỗ trợ thì gọi cửa hàng 0942467674 trong giờ 09:00–21:00.
 
 ## Vì sao đèn xi nhan có thể không tự tắt sau khi rẽ
 
-Trên ô tô, cơ cấu tự hủy thường dựa vào việc vô lăng quay về vị trí thẳng. Theo các bài tổng hợp về xe mô tô mà bài này tìm được (bản tóm tắt, chưa đối chiếu bản gốc), tay lái xe máy không xoay ngược như vậy nên không có chi tiết nào làm việc đó. Vì thế nhiều xe máy để người lái tự tắt đèn. Có bài ghi một số hãng dùng cách thay thế như hủy theo quãng đường, thời gian hoặc độ nghiêng; mẫu nào có thì phải xem sổ tay của đúng mẫu xe đó.
+Thao tác sau khi rẽ phụ thuộc mẫu xe. Với Vision trong sổ tay 4FK44A20, khi đã hoàn tất chuyển hướng và đi thẳng ổn định, ấn công tắc để tắt rồi kiểm tra đèn báo trên đồng hồ.
 
-Với Vision, các kết quả tìm kiếm tiếng Việt chỉ nói quên tắt xi nhan là lỗi thường gặp, kể cả ở người đi xe lâu năm, và không nêu rõ xe nào tự tắt. Dù xe tiệm đưa có tự tắt hay không, cách an toàn là coi việc liếc đèn báo sau mỗi lần rẽ như một phần của chính lần rẽ đó.
+Đèn nhấp nháy báo khóa xe hoặc báo hệ thống khóa thông minh là tín hiệu khác, không phải tự hủy xi nhan khi rẽ. Dù xe tiệm đưa có tự tắt hay không, cách an toàn là coi việc liếc đèn báo sau mỗi lần rẽ như một phần của chính lần rẽ đó.
 
 ## Quên tắt xi nhan Honda Vision: người khác đọc đèn của bạn thế nào
 

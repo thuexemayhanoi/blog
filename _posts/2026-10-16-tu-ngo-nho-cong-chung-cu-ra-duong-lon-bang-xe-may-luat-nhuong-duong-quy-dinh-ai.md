@@ -19,15 +19,15 @@ Khách thuê xe ở trọ trong ngõ hay sống ở chung cư thường hỏi t�
 
 ## Từ ngõ ra đường chính nhường đường: luật quy định thế nào
 
-Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, có Điều 22 về nhường đường tại nơi đường giao nhau. Theo nội dung mà nhiều nguồn tra cứu trích khớp nhau, có ba ý cần nhớ:
+Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, có Điều 22 về nhường đường tại nơi đường giao nhau. Theo văn bản hợp nhất 55/VBHN-VPQH trên Cổng Chính phủ, có ba ý cần nhớ:
 
-- Khi đến gần nơi đường giao nhau, người lái phải giảm tốc độ và nhường đường theo quy định.
+- Khi đến gần nơi đường giao nhau, người lái phải quan sát, giảm tốc độ và nhường đường theo quy định.
 - Xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên hoặc đường chính.
 - Việc nhường áp dụng với xe tới "từ bất kỳ hướng nào", tức cả bên trái, bên phải lẫn xe đang rẽ vào.
 
 Ý thứ ba hay bị hiểu nhầm: nhiều người áp quy tắc "nhường xe đến từ bên phải" của ngã tư thường sang miệng ngõ. Khi bạn ở đường nhánh, mọi xe trên đường chính đều được đi trước.
 
-Cùng luật, Điều 12 khoản 3 yêu cầu quan sát, giảm tốc độ hoặc dừng lại ở nơi đường giao nhau và khi tầm nhìn bị hạn chế. Điều 15 coi rẽ trái, rẽ phải là chuyển hướng: phải quan sát, giảm tốc, báo hướng rẽ và chỉ rẽ khi bảo đảm an toàn. Luật đã được sửa đổi một số điều, nên hãy đọc bản hợp nhất mới nhất khi cần chi tiết.
+Cùng luật, Điều 12 khoản 3 yêu cầu quan sát, giảm tốc độ hoặc dừng lại ở nơi đường giao nhau và khi tầm nhìn bị hạn chế. Điều 15 coi rẽ trái, rẽ phải là chuyển hướng: phải quan sát, giảm tốc, báo hướng rẽ và chỉ rẽ khi bảo đảm an toàn. Luật đã được Luật số 118/2025/QH15 sửa đổi một số điều từ 01/7/2026 (khoản 3 Điều 12, Điều 15, Điều 22 nêu trên giữ nguyên nội dung), nên hãy đọc bản hợp nhất mới nhất khi cần chi tiết.
 
 ## Ngõ, cổng chung cư có được tính là đường nhánh không
 
@@ -82,7 +82,7 @@ Nhiều trục lớn ở Long Biên có dải phân cách giữa, nên từ ngõ
 - Ra khỏi ngõ rồi cắt chéo ngay sang làn trái.
 - Áp quy tắc nhường bên phải ở miệng ngõ, cho rằng xe từ bên trái phải chờ mình.
 
-Nghị định 168/2024/NĐ-CP có quy định xử phạt người điều khiển xe mô tô, xe gắn máy không nhường đường tại nơi đường giao nhau theo quy định. Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Khi có va chạm, lỗi do cơ quan chức năng xác định theo diễn biến cụ thể, nhưng người từ đường nhánh không nhường thường ở thế bất lợi.
+Điều 7 Nghị định 168/2024/NĐ-CP (đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP, hiệu lực từ 15/08/2026) có quy định xử phạt người điều khiển xe mô tô, xe gắn máy không tuân thủ quy định nhường đường tại nơi đường giao nhau, trong đó có riêng hành vi không giảm tốc độ (hoặc dừng lại) và nhường đường khi đi từ đường nhánh ra đường chính. Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Khi có va chạm, lỗi do cơ quan chức năng xác định theo diễn biến cụ thể, nhưng người từ đường nhánh không nhường thường ở thế bất lợi.
 
 Nếu xe thuê bị va quệt khi ra ngõ, dắt xe vào lề an toàn rồi gọi Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, điện thoại 0942 467 674, mở cửa 09:00–21:00. Chi phí sửa chữa, nếu có, xác nhận trực tiếp với cửa hàng.
 

@@ -21,10 +21,10 @@ writer_session: s-claudeb-w2
 
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 tách hai khâu:
 
-- **Đào tạo:** khoản 1 Điều 60 yêu cầu người muốn được cấp giấy phép lái xe phải được đào tạo theo chương trình của từng hạng. Khoản 8 Điều 60 giao Bộ trưởng Bộ Xây dựng quy định chương trình và tiêu chuẩn cơ sở đào tạo lái xe mô tô; văn bản hiện hành là Thông tư 14/2025/TT-BXD về đào tạo lái xe.
+- **Đào tạo:** khoản 1 Điều 60 yêu cầu người muốn được cấp giấy phép lái xe phải được đào tạo theo chương trình của từng hạng. Khoản 8 Điều 60 giao Bộ trưởng Bộ Xây dựng quy định chương trình và tiêu chuẩn cơ sở đào tạo lái xe mô tô; xem Thông tư 14/2025/TT-BXD đã được sửa bởi Thông tư 17/2026/TT-BXD, có bản hợp nhất 27/VBHN-BXD.
 - **Sát hạch:** khoản 1 Điều 61 cho phép người đã hoàn thành chương trình đào tạo, đủ tuổi và sức khỏe đăng ký dự sát hạch; khoản 7 Điều 61 giao Bộ trưởng Bộ Công an quy định quy trình sát hạch. Từ ngày 01/3/2025, việc quản lý sát hạch, cấp giấy phép lái xe do ngành công an thực hiện.
 
-Vì vậy cơ sở đào tạo lo phần dạy, hoàn thiện hồ sơ và đề nghị đưa học viên vào kỳ sát hạch; ngày thi cụ thể do cơ quan quản lý sát hạch bố trí. Câu hỏi đúng cho cơ sở là: hồ sơ của tôi đã được đề nghị dự sát hạch chưa, và nếu chưa thì vì sao.
+Vì vậy cơ sở đào tạo lo phần dạy, hoàn thiện hồ sơ và đề nghị đưa học viên vào kỳ sát hạch; Phòng CSGT ra quyết định tổ chức kỳ sát hạch (Điều 9 Thông tư 108/2026/TT-BCA). Mốc gửi hồ sơ điện tử ít nhất 07 ngày làm việc trước kỳ sát hạch không phải cam kết xếp lịch trong 07 ngày kể từ khi đóng học phí. Câu hỏi đúng cho cơ sở là: hồ sơ của tôi đã được đề nghị dự sát hạch chưa, và nếu chưa thì vì sao.
 
 ## Vì sao trung tâm chậm xếp lịch thi A1
 
@@ -55,7 +55,7 @@ Gọi điện dễ bị trả lời chung chung. Hãy nhắn tin hoặc gửi em
 
 1. Hồ sơ của tôi đã đủ chưa, thiếu giấy tờ gì.
 2. Tôi đã hoàn thành chương trình đào tạo chưa.
-3. Hồ sơ đã được đề nghị dự sát hạch chưa, ngày nào.
+3. Hồ sơ đã gửi ngày nào, trạng thái là đã nộp, cần bổ sung hay đã được duyệt; có bằng chứng tiếp nhận không?
 4. Dự kiến tôi thi đợt nào, ở đâu.
 
 Đề nghị người trả lời ghi rõ họ tên, chức vụ. Câu trả lời bằng chữ là chứng cứ nếu sau này phải phản ánh. Nếu đăng ký qua mạng, bài [đăng ký học lái xe A1 trực tuyến](/an-toan-phap-ly/2026/10/15/dang-ky-hoc-lai-xe-a1-truc-tuyen-khau-nao-lam-online-duoc-va-khau-nao-phai-den-c/) giúp bạn biết khâu nào vẫn phải nộp trực tiếp.

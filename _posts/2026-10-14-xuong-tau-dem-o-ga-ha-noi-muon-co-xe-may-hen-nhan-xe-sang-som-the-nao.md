@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Bạn đặt vé tàu đêm, ngủ một giấc trên giường nằm và tỉnh dậy khi đoàn tàu vào Ga Hà Nội trên phố Lê Duẩn, trời còn nhá nhem. Việc tiếp theo là thuê xe máy gần ga Hà Nội để chủ động đi lại suốt mấy ngày ở thủ đô. Vấn đề nằm ở giờ giấc: tàu đêm thường cập ga từ rất sớm, trong khi cửa hàng cho thuê xe chỉ làm việc trong khung giờ cố định. Bài này tập trung vào thủ tục hẹn lịch: chốt với cửa hàng từ khi nào, gửi thông tin gì, chờ ở đâu và làm giấy tờ ra sao cho nhanh.
+Xuống tàu đêm mà muốn thuê xe máy gần ga Hà Nội, hãy chốt lịch với cửa hàng ngay trong giờ làm việc của ngày hôm trước và hẹn nhận xe đúng mốc 09:00, vì cửa hàng Nguyễn Tú mở cửa từ 09:00 đến 21:00 và không giao xe ngoài giờ.
+
+Bạn đặt vé tàu đêm, ngủ một giấc trên giường nằm và tỉnh dậy khi đoàn tàu vào Ga Hà Nội trên phố Lê Duẩn, trời còn nhá nhem. Việc tiếp theo là thuê xe máy gần ga Hà Nội để chủ động đi lại suốt mấy ngày ở thủ đô. Bài này tập trung vào thủ tục hẹn lịch: chốt với cửa hàng từ khi nào, gửi thông tin gì, chờ ở đâu và làm giấy tờ ra sao cho nhanh.
 
 ## Thuê xe máy gần ga Hà Nội: hiểu khung giờ trước khi hẹn
 
@@ -37,7 +39,7 @@ Một tin nhắn hẹn đầy đủ nên có:
 - **Hình thức nhận xe**: tự đến cửa hàng ở Long Biên hay muốn được giao xe tới gần ga.
 - **Giấy tờ bạn mang theo**, để cửa hàng nói trước có cần bổ sung gì không.
 
-Nếu chọn giao xe, hãy hỏi thẳng hai điều: giờ giao cụ thể trong khung 09:00 đến 21:00 và chi phí giao nhận. Hai thông tin này phải được xác nhận rõ trước khi đặt, không tự suy đoán và cũng đừng mặc định là không tốn phí. Về tiền cọc, hãy hỏi trực tiếp mức áp dụng cho dòng xe bạn chọn và cách hoàn lại khi trả xe.
+Nếu chọn giao xe, hãy hỏi thẳng hai điều: giờ giao cụ thể trong khung 09:00 đến 21:00 và chi phí giao nhận. Hai thông tin này phải được xác nhận rõ trước khi đặt, không tự suy đoán và cũng đừng mặc định là không tốn phí. Về tiền cọc, mức cọc xe máy từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe và là khoản riêng, không cộng vào giá thuê; hãy hỏi trực tiếp mức áp dụng cho dòng xe bạn chọn và cách hoàn lại khi trả xe.
 
 Quy trình đặt trước qua tin nhắn được hướng dẫn chi tiết trong bài [đặt xe máy trước qua điện thoại hoặc Zalo](/thue-xe/2026/09/27/dat-xe-may-truoc-qua-dien-thoai-hoac-zalo/).
 
@@ -73,7 +75,7 @@ Vì đã chốt mọi thứ từ hôm trước, buổi nhận xe chỉ còn vài
 
 1. Xuất trình giấy tờ tùy thân và giấy phép lái xe phù hợp với dòng xe.
 2. Thống nhất lại số ngày thuê, giờ trả xe và khoản cọc đã hỏi từ trước.
-3. Nếu cửa hàng có giữ giấy tờ nào của bạn, hỏi rõ trực tiếp loại giấy tờ đó và xin biên nhận.
+3. Cửa hàng Nguyễn Tú không giữ giấy tờ tùy thân gốc của khách: giấy tờ chỉ được xem và chụp lại để đối chiếu.
 4. Cùng kiểm tra xe: phanh trước, phanh sau, đèn, còi, lốp, mức xăng và vết trầy có sẵn.
 5. Chụp ảnh hoặc quay video quanh xe trước khi lăn bánh.
 

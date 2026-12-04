@@ -1,0 +1,76 @@
+{
+  "parent_sha": "4f617dba4a1c70e197855840818eb29804f05af4",
+  "canonical_verify": {
+    "ok": true,
+    "checked": 3,
+    "problems": []
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "secret_findings": 0,
+  "post_count": 3,
+  "distinct_posts_added_to_total": 2,
+  "closed_todo": 7,
+  "duplicate_dispositions": 5,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 100,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 13
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "quality_gate_for_new_sha": "Not yet verified; no merge/deploy",
+  "prior_exact_head_runtime_qa": {
+    "sha": "4f617dba4a1c70e197855840818eb29804f05af4",
+    "jekyll": "PASS, 367.459 s",
+    "browser": {
+      "chromium": {
+        "PASS": 133,
+        "FAIL": 0
+      },
+      "firefox": {
+        "PASS": 133,
+        "FAIL": 0
+      },
+      "webkit": {
+        "PASS": 133,
+        "FAIL": 0
+      }
+    },
+    "evidence_scope": "Exact bytes for all 39 changed files compared with prior GitHub head; does not certify this lô 03 commit.",
+    "previous_sample": "At 49c4b45f, WebKit mobile menu focus timing once failed with 132/133. Assets unchanged; targeted reproduction was 8/8 on both local builds; full suite passed on exact 4f617dba."
+  }
+}

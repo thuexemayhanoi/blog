@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1285,
+  "word_count": 1296,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-20-chay-xe-om-hoac-giao-hang-bang-xe-may-o-ha-noi-bang-a1-da-du-hay-can-giay-phep-l.md",
-  "content_sha256": "d83f1b8d479be3a5938f23422bdeda3a98095f2b3911bcd09d6f342d084ed264",
+  "content_sha256": "02fc24d917da4e155cc802e1f9e224426e9a26e50710a77e35f745d11ae7d0bc",
   "matrix_row_sha256": "4fecbcbbbba4f0c93df7ab0586905ad5fe800e1c78e1c4cc9a6b89a3408947bc",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,34 +57,70 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "price-sync",
-    "reason": "Đồng bộ giá thuê tuần/tháng với _data/pricing.yml (bảng giá chủ xe duyệt)",
-    "approval_ref": "OWNER-MASTER-WORK-2026-10-23: phê duyệt AI chủ động sửa lỗi, tạo PR, kiểm thử, merge khi đạt điều kiện an toàn; sửa bài PUBLISHED qua quy trình bảo trì + chấm lại độc lập (MASTER WORK — NGUYỄN TÚ BLOG SEO FULL REPAIR A–Z, 23/10/2026)",
-    "batch_id": "revise-20261023-price-04",
-    "revised_at": "2026-10-23T08:26:49+00:00",
-    "previous_evidence_sha256": "da9549f3e0eea345b1a062e251d9b520e91643c85ba0315a1b928cb04c9db488",
-    "previous_content_sha256": "d28d6360d99b0df0234bb99e1156c8787f9e20b50e508e7ce1e7825e61bccca9",
+    "purpose": "seo-autopilot-ultra LEGAL",
+    "reason": "Kiểm chứng pháp lý: đối chiếu mọi nhận định pháp lý với văn bản chính thức đang có hiệu lực (legal-verification, business-facts), sửa câu sai hoặc lỗi thời, viết câu chưa kiểm được ở mức chung đúng; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-legal-b",
+    "revised_at": "2026-12-04T08:36:08+00:00",
+    "previous_evidence_sha256": "ca8ce1415ebc15aa4e998877fde9eb6834107b87b23f3fe08fe6ec635fdbf3eb",
+    "previous_content_sha256": "d83f1b8d479be3a5938f23422bdeda3a98095f2b3911bcd09d6f342d084ed264",
     "previous_matrix_row_sha256": "4fecbcbbbba4f0c93df7ab0586905ad5fe800e1c78e1c4cc9a6b89a3408947bc",
-    "new_content_sha256": "d83f1b8d479be3a5938f23422bdeda3a98095f2b3911bcd09d6f342d084ed264",
+    "new_content_sha256": "02fc24d917da4e155cc802e1f9e224426e9a26e50710a77e35f745d11ae7d0bc",
     "edit_count": 1,
-    "edits_sha256": "df323829919cf30c722ab79c4286f25d8cf79d1c1dfce6a219209f4d73b332d5",
-    "chars_changed": 112,
+    "edits_sha256": "fae96676591e2d13dc373581c0f3fccea3cdb2a52b16ba4b66ecf5c6a08b917e",
+    "chars_changed": 304,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
       "grade": "EXCELLENT"
     },
+    "base": "INTACT",
     "scorer": "operator-qa-deterministic-v1",
     "thresholds": {
       "quality_min": 75,
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "3fbc0e45e7924090a6be69d9a69debd52cfcacb1",
-    "tool_sha256": "86f44d47bbca6fd0822065a75bc34927bc592326518f0df4fea798c022acca84",
-    "scorer_code_sha256": "29894c883d01b7d840f5731884fd62b2a31238391f403aec361a046cc313c10f",
-    "business_facts_sha256": "2b9fe988a0199fb40834a6b14afd7497b9bbf53aff574c686a8d19b715dc7ac6",
+    "tool_commit": "e907ead24b0be4645f63c285ec9d5dea2b1eeb6d",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "price-sync",
+        "reason": "Đồng bộ giá thuê tuần/tháng với _data/pricing.yml (bảng giá chủ xe duyệt)",
+        "approval_ref": "OWNER-MASTER-WORK-2026-10-23: phê duyệt AI chủ động sửa lỗi, tạo PR, kiểm thử, merge khi đạt điều kiện an toàn; sửa bài PUBLISHED qua quy trình bảo trì + chấm lại độc lập (MASTER WORK — NGUYỄN TÚ BLOG SEO FULL REPAIR A–Z, 23/10/2026)",
+        "batch_id": "revise-20261023-price-04",
+        "revised_at": "2026-10-23T08:26:49+00:00",
+        "previous_evidence_sha256": "da9549f3e0eea345b1a062e251d9b520e91643c85ba0315a1b928cb04c9db488",
+        "previous_content_sha256": "d28d6360d99b0df0234bb99e1156c8787f9e20b50e508e7ce1e7825e61bccca9",
+        "previous_matrix_row_sha256": "4fecbcbbbba4f0c93df7ab0586905ad5fe800e1c78e1c4cc9a6b89a3408947bc",
+        "new_content_sha256": "d83f1b8d479be3a5938f23422bdeda3a98095f2b3911bcd09d6f342d084ed264",
+        "edit_count": 1,
+        "edits_sha256": "df323829919cf30c722ab79c4286f25d8cf79d1c1dfce6a219209f4d73b332d5",
+        "chars_changed": 112,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "3fbc0e45e7924090a6be69d9a69debd52cfcacb1",
+        "tool_sha256": "86f44d47bbca6fd0822065a75bc34927bc592326518f0df4fea798c022acca84",
+        "scorer_code_sha256": "29894c883d01b7d840f5731884fd62b2a31238391f403aec361a046cc313c10f",
+        "business_facts_sha256": "2b9fe988a0199fb40834a6b14afd7497b9bbf53aff574c686a8d19b715dc7ac6",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

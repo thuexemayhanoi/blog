@@ -14,7 +14,7 @@ article_id: BLG-01194
 writer: W3
 ---
 
-Đi đền Và bằng xe máy là kiểu cung ngắn đầu xuân được nhiều người Hà Nội ưa chuộng: đền thuộc thị xã Sơn Tây, phía tây thành phố, nằm nép dưới bóng núi Ba Vì xanh mát, cách trung tâm chừng bốn mươi cây số theo trục đại lộ hướng tây. Cung này có ba ưu điểm hiếm tuyến nào đủ cùng lúc: đường lớn gần như suốt chặng, quãng đi một tiếng rưởi là tới, và đích đến là quần thể đền cổ có sân rộng thoáng đãng cho mùa lễ. Ai tìm một chuyến đi nửa ngày mà vẫn đủ không khí vùng ngoại ô thì đây là lựa chọn đáng cân nhắc nhất.
+Đi đền Và bằng xe máy là kiểu cung ngắn đầu xuân được nhiều người Hà Nội ưa chuộng: đền thuộc thị xã Sơn Tây, phía tây thành phố, nằm nép dưới bóng núi Ba Vì xanh mát, cách trung tâm chừng bốn mươi cây số theo trục đại lộ hướng tây. Cung này có ba ưu điểm hiếm tuyến nào đủ cùng lúc: đường lớn gần như suốt chặng, quãng đi một tiếng đến một tiếng rưỡi là tới, và đích đến là quần thể đền cổ có sân rộng thoáng đãng cho mùa lễ. Phần dưới trả lời ba câu hỏi của người định đi nửa ngày: đi trục nào từ Long Biên, mất bao lâu, chọn khung giờ nào để tránh dòng người mùa lễ; chỗ nghỉ chân dọc đường có bài riêng.
 
 ## Đi đền Và bằng xe máy: cung đường từ Hà Nội tới Sơn Tây
 
@@ -34,7 +34,7 @@ Về cách tính giờ tổng cho chuyến nửa ngày: xuất phát tờ mờ, 
 
 Xe chạy cung này gần như không gặp đoạn đường phức tạp: một lần kiểm phanh, lốp và đèn trước khi đi là đủ. Đồ mang theo gọn nhẹ: nước, mũ rộng vành cho nắng sân đền, áo dài tay mỏng cho phần đứng lâu trong sân, và ô gấp cho mưa bất chợt. Trang phục vào đền nên kín đáo: quần dài hoặc váy qua gối, không đồ quá mảnh, và giày bệt mềm vì lối gạch và sân đá. Lễ vật nếu mang thì mua quanh vùng gần đền cho nhẹ người trên xe.
 
-Người thuê xe máy quanh Long Biên có thể lấy xe sáng sớm và trả chiều muộn trong cùng ngày, nhớ kiểm tra xe cùng chủ xe ngay tại chỗ: đề máy, bóp phanh, thử đèn, và hỏi rõ giờ nhận trả để tính giờ về khớp. Cung này một ngày là dư sức, phần thuê kiểu nhiều ngày chỉ đáng nếu bạn gộp thêm các điểm quanh Ba Vì.
+Người thuê xe máy ở Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên nên khớp lịch với giờ mở cửa từ 09:00 đến 21:00: đi khung sáng sớm thì nhận xe từ tối hôm trước, đi khung chiều thì nhận ngay trong ngày. Nhớ kiểm tra xe cùng chủ xe ngay tại chỗ: đề máy, bóp phanh, thử đèn, và hỏi rõ giờ nhận trả để tính giờ về khớp. Cung này một ngày là dư sức, phần thuê kiểu nhiều ngày chỉ đáng nếu bạn gộp thêm các điểm quanh Ba Vì.
 
 ## Gửi xe tại đền và cách đi trong quần thể
 

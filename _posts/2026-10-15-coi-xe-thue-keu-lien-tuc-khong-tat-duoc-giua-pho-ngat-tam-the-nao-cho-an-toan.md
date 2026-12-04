@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Còi xe máy kêu liên tục ngay giữa phố đông là tình huống khiến người đang thuê xe ở Hà Nội cuống nhất: bạn không bấm gì cả, nhưng tiếng còi cứ kéo dài, người đi trước ngoái lại, người đi sau tưởng bạn đang giục. Câu hỏi đầu tiên lúc ấy thường là làm sao cho nó im ngay. Bài hỏi đáp này trả lời đúng khoảnh khắc đó: ngắt tạm thế nào cho an toàn, những việc tuyệt đối không nên làm với xe thuê, và nói gì với cửa hàng để được hỗ trợ nhanh.
+Còi xe máy kêu liên tục ngay giữa phố đông là tình huống khiến người đang thuê xe ở Hà Nội cuống nhất: bạn không bấm gì cả, nhưng tiếng còi cứ kéo dài, người đi trước ngoái lại, người đi sau tưởng bạn đang giục. Câu hỏi đầu tiên lúc ấy thường là làm sao cho nó im ngay. Bài hỏi đáp này trả lời đúng khoảnh khắc đó: dừng ở đâu, ngắt tạm thế nào cho an toàn, những việc tuyệt đối không nên làm với xe thuê, và nói gì với cửa hàng để được hỗ trợ nhanh.
 
 Nếu bạn muốn hiểu kỹ các nguyên nhân khiến còi tự kêu và cách phòng cho những ngày thuê còn lại, có bài riêng về [còi xe thuê tự kêu liên tục và cách báo cửa hàng](/thue-xe/2026/10/15/coi-xe-thue-tu-keu-lien-tuc-khong-tat-duoc-tap-vao-le-tat-khoa-dien-va-bao-cua-h/ "Còi xe thuê tự kêu liên tục"). Ở đây chúng ta tập trung vào mấy phút đầu tiên trên phố.
 
@@ -52,7 +52,7 @@ Với xe tay ga có khóa thông minh (Smartkey), thao tác tắt là xoay núm 
 Lúc tiếng còi chói tai, rất nhiều người nghĩ tới chuyện mở yếm xe, rút giắc hoặc cắt dây cho xong. Với xe thuê, đây là việc không nên làm, vì mấy lý do:
 
 - Dây điện của còi đi chung bó với đèn, xi nhan và mạch khởi động. Rút nhầm giắc có thể khiến xe không nổ được hoặc mất đèn khi trời tối.
-- Đầu dây hở có thể chạm vào khung xe, gây chập thêm.
+- Thao tác vội bên lề, đầu dây hở dễ chạm vào khung xe, gây chập thêm.
 - Xe là tài sản của cửa hàng; can thiệp vào hệ thống điện có thể làm việc xác định lỗi ban đầu khó hơn.
 - Bạn vẫn cần còi cho phần đường còn lại, nhất là ở ngõ hẹp và khúc cua khuất.
 
@@ -71,7 +71,7 @@ Với xe thuê ở Nguyễn Tú, bạn gọi số 0942467674. Để cửa hàng 
 3. Tắt khóa thì còi có im không. Đây là thông tin quan trọng nhất.
 4. Xe vừa đi mưa, vừa rửa hay vừa bị đổ, va quệt không.
 
-Nếu có thể, quay một đoạn video ngắn lúc còi đang kêu và chụp ảnh cụm công tắc bên trái. Cửa hàng sẽ hướng dẫn bạn có thể đi tiếp chậm về cửa hàng hay nên chờ hỗ trợ tại chỗ. Chi phí sửa, nếu có, bạn xác nhận trực tiếp với cửa hàng; đừng tự đồng ý thay phụ tùng ở tiệm ven đường trước khi hỏi.
+Nếu có thể, quay một đoạn video ngắn lúc còi đang kêu và chụp ảnh cụm công tắc bên trái. Cửa hàng sẽ hướng dẫn bạn có thể đi tiếp chậm về cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên hay nên chờ hỗ trợ tại chỗ. Chi phí sửa, nếu có, bạn xác nhận trực tiếp với cửa hàng; đừng tự đồng ý thay phụ tùng ở tiệm ven đường trước khi hỏi.
 
 ## Xin lỗi người xung quanh, chuyện nhỏ nhưng nên làm
 

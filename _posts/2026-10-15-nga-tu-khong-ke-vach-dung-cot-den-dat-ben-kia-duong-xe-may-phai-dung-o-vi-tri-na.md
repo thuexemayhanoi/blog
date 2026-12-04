@@ -29,7 +29,7 @@ Theo cách đọc của bài, luật nói đèn đỏ cấm đi và coi vạch k
 
 Phần điều khiển giao thông bằng tín hiệu đèn của QCVN 41:2024/BGTVT, ban hành kèm Thông tư 51/2024/TT-BGTVT ngày 15/11/2024, có điểm 6.3.3 về tín hiệu đèn đỏ. Theo cách bài đọc, quy chuẩn viết đèn đỏ là cấm đi và báo hiệu phải dừng lại trước vạch dừng; nếu không có vạch dừng thì phải dừng trước đèn tín hiệu theo chiều đi.
 
-Điểm 6.3.4 viết thêm rằng trường hợp không có vạch dừng thì vị trí đặt đèn tín hiệu gần nhất theo chiều đi coi như là vạch dừng. Bài diễn đạt lại các điểm này, không trích nguyên văn, và đã đọc chúng qua bản quy chuẩn đăng trên trang tra cứu văn bản chứ chưa đối chiếu từng chữ với bản gốc.
+Điểm 6.3.4 viết thêm rằng trường hợp không có vạch dừng thì vị trí đặt đèn tín hiệu gần nhất theo chiều đi coi như là vạch dừng. Hai điểm này đã đối chiếu với bản Công báo của quy chuẩn.
 
 ## Cột đèn đặt bên kia đường: đèn nào được coi là đèn gần nhất
 
@@ -39,7 +39,7 @@ Theo cách bài đọc, đèn ngay trước nút giao theo chiều đi là đèn
 
 ## Dừng chính xác ở đâu khi không có vạch: gợi ý thực tế
 
-Đây là gợi ý thực tế, không phải lời khuyên pháp lý. Hãy dừng ở phía sau cột đèn đặt trước nút giao theo chiều bạn đi, để mũi xe chưa vượt qua cột đó. Nếu có vạch người đi bộ dù mờ, hãy dừng trước vạch đó để chừa lối cho người sang đường.
+Đây là gợi ý thực tế, không phải lời khuyên pháp lý. Nếu có cột đèn trước nút giao theo chiều đi, dừng trước vị trí của đèn đó, không cho mũi xe vượt qua. Nếu có vạch người đi bộ dù mờ, hãy dừng trước vạch đó để chừa lối cho người sang đường.
 
 Đừng dừng lấn sâu vào nút giao chỉ vì đèn nhắc lại ở xa bên kia vẫn nhìn thấy rõ. Bài [dừng chờ đèn đỏ đè vạch dừng hoặc lấn vạch người đi bộ: vị trí dừng đúng](/an-toan-phap-ly/2026/10/15/dung-cho-den-do-de-vach-dung-hoac-lan-vach-nguoi-di-bo-vi-tri-dung-dung-de-khong/) nói thêm về vị trí dừng khi có vạch.
 
@@ -63,7 +63,7 @@ Khi nhận xe, hãy hỏi tiệm cách xử lý thông báo vi phạm và nhờ 
 
 ## Nguồn đối chiếu và điều bài chưa kiểm chứng
 
-[Luật 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 11 khoản 2, khoản 4 và khoản 6. Quy chuẩn QCVN 41:2024/BGTVT: đã đọc điểm 6.2.4, 6.3.3, 6.3.4 và mục 9.5 qua bản đăng lại trên trang tra cứu văn bản, chưa đối chiếu với bản gốc từng chữ và chưa đọc phần biển báo, vạch kẻ đường của quy chuẩn. Bài chưa đối chiếu văn bản xử phạt hay cách cơ quan xác định lỗi vượt đèn đỏ khi thiếu vạch.
+[Luật 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 11 khoản 2, khoản 4 và khoản 6. Quy chuẩn QCVN 41:2024/BGTVT: đã đối chiếu điểm 6.3.3 và 6.3.4 với bản Công báo; bài không diễn giải toàn bộ phần biển báo và vạch kẻ đường. Bài chưa đối chiếu văn bản xử phạt hay cách cơ quan xác định lỗi vượt đèn đỏ khi thiếu vạch.
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
@@ -73,4 +73,6 @@ Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đ�
 
 ## Tóm lại
 
-Về không có vạch dừng đèn đỏ, Điều 11 khoản 4 nói đèn đỏ là cấm đi, còn QCVN 41:2024/BGTVT ở điểm 6.3.3 và 6.3.4 viết rằng khi không có vạch dừng thì phải dừng trước đèn tín hiệu theo chiều đi và vị trí đặt đèn gần nhất coi như vạch dừng. Hãy dừng sau cột đèn đặt trước nút giao, chừa lối cho người đi bộ, nhìn cả người điều khiển giao thông và hỏi tiệm nếu có thông báo. Xem thêm chuyên mục [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/) và trang [an toàn và pháp lý](/an-toan-phap-ly/).
+Về không có vạch dừng đèn đỏ, Điều 11 khoản 4 nói đèn đỏ là cấm đi, còn QCVN 41:2024/BGTVT ở điểm 6.3.3 và 6.3.4 viết rằng khi không có vạch dừng thì phải dừng trước đèn tín hiệu theo chiều đi và vị trí đặt đèn gần nhất coi như vạch dừng. Hãy dừng trước vị trí đèn tín hiệu gần nhất theo chiều đi, chừa lối cho người đi bộ, nhìn cả người điều khiển giao thông và hỏi tiệm nếu có thông báo. Xem thêm chuyên mục [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/).
+
+Xem thêm trang [an toàn và pháp lý](/an-toan-phap-ly/).

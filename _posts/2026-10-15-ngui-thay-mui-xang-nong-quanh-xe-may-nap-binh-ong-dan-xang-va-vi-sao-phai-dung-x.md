@@ -45,7 +45,7 @@ Bạn không cần đồ nghề để đoán sơ nguồn mùi. Hãy để ý ba 
 
 - **Thời điểm:** mùi xuất hiện ngay sau khi đổ xăng rồi giảm dần thì nghiêng về xăng tràn. Mùi vẫn nồng sau một đêm thì nghiêng về nắp bình hoặc ống dẫn.
 - **Vị trí:** mùi tập trung quanh nắp bình khi mở yên là dấu hiệu của nắp. Mùi bốc lên từ phía dưới, gần sàn để chân hoặc gần máy, là dấu hiệu của ống dẫn.
-- **Vệt dưới gầm:** soi đèn điện thoại xuống nền. Vệt trong, mùi xăng rõ và bay hơi nhanh là xăng. Nếu vệt màu nâu, đen hay có màu lạ, bài [phân biệt vệt chất lỏng dưới gầm xe sau khi đỗ](/xe-may/2026/10/15/vet-chat-long-duoi-gam-xe-sau-khi-do-phan-biet-nhot-xang-nuoc-lam-mat-va-dau-pha/) giúp bạn nhận ra đó là nhớt, nước làm mát hay dầu phanh.
+- **Vệt dưới gầm:** chỉ quan sát từ vị trí an toàn. Vệt trong, mùi xăng rõ và bay hơi nhanh là xăng. Nếu vệt màu nâu, đen hay có màu lạ, bài [phân biệt vệt chất lỏng dưới gầm xe sau khi đỗ](/xe-may/2026/10/15/vet-chat-long-duoi-gam-xe-sau-khi-do-phan-biet-nhot-xang-nuoc-lam-mat-va-dau-pha/) giúp bạn nhận ra đó là nhớt, nước làm mát hay dầu phanh.
 
 Nếu mùi bạn ngửi thấy lại giống nhựa cháy hoặc cao su nóng hơn là mùi xăng, hãy đọc bài [xe máy có mùi khét khi đang chạy](/xe-may/2026/10/15/xe-may-co-mui-khet-khi-dang-chay-phanh-bo-day-dien-nhua-cham-ong-xa-hay-ly-hop-x/), vì cách khoanh vùng khác hẳn.
 
@@ -54,10 +54,10 @@ Nếu mùi bạn ngửi thấy lại giống nhựa cháy hoặc cao su nóng h�
 Thứ tự dưới đây áp dụng cả khi xe đang đỗ trong nhà lẫn khi bạn vừa dừng xe ngoài đường:
 
 1. **Tắt máy nếu xe đang nổ, rút chìa hoặc tắt hẳn Smartkey.** Không để máy chạy không tải "cho đỡ phải đề".
-2. **Tránh xa mọi nguồn lửa.** Không hút thuốc, không bật lửa, nhắc người xung quanh làm tương tự. Rút sạc xe điện hay thiết bị đang cắm gần xe nếu làm được an toàn.
-3. **Không đề lại nếu thấy xăng nhỏ giọt.** Mỗi lần đề là một lần đánh lửa ngay cạnh chỗ có thể đang rò.
-4. **Mở cửa cho thoáng.** Trong nhà, mở cửa chính và cửa sổ. Trong hầm gửi, báo bảo vệ để họ biết và hướng dẫn chỗ đỗ cách ly nếu có.
-5. **Lùi ra và quan sát từ một khoảng an toàn.** Chụp vài tấm ảnh nắp bình, vệt ướt và vị trí xe.
+2. **Tránh xa mọi nguồn lửa.** Không hút thuốc, không bật lửa, nhắc người xung quanh làm tương tự. Không bật, tắt hoặc rút thiết bị điện trong khu vực nghi có hơi xăng.
+3. **Không đề lại khi mùi vẫn nồng hoặc nghi có rò rỉ.** Mỗi lần đề là một lần đánh lửa ngay cạnh chỗ có thể đang rò.
+4. **Mở cửa cho thoáng.** Không quay lại vùng nồng hơi xăng để mở cửa. Từ nơi an toàn, báo bảo vệ trong hầm gửi; nếu có cháy, gọi 114.
+5. **Lùi ra và quan sát từ một khoảng an toàn.** Không tiến sát xe để chụp ảnh khi vẫn nghi rò.
 6. **Gọi cửa hàng theo số 0942467674** và mô tả những gì bạn thấy.
 
 ## Những việc không tự làm với xe thuê
@@ -77,10 +77,12 @@ Một cuộc gọi gọn giúp cửa hàng hình dung sự cố mà không phả
 - **Vị trí xe:** địa chỉ nhà, tên tòa nhà và tầng hầm, ví dụ "tầng hầm B1 một chung cư ở Long Biên".
 - **Hiện tượng:** mùi bắt đầu từ lúc nào, nồng ở đâu, có vệt ướt hay giọt nhỏ không.
 - **Bối cảnh:** vừa đổ xăng, vừa đi qua đường ngập, hay xe từng bị đổ, va quẹt.
-- **Ảnh chụp** nắp bình, vệt dưới gầm và toàn cảnh chỗ xe đứng.
+- **Ảnh đã có**, nếu chụp được từ nơi an toàn; không trở lại gần xe chỉ để chụp.
 
 Cửa hàng sẽ hướng dẫn bạn chờ, hẹn người kiểm tra hoặc trao đổi phương án đổi xe. Thời gian và chi phí nếu cần đưa người tới phải được xác nhận trước, trong giờ hoạt động từ 09:00 đến 21:00. Nếu ngay lúc nhận xe bạn đã thấy mùi lạ, bài [ngửi mùi xăng và soi rò rỉ khi nhận xe máy thuê](/thue-xe/2026/10/14/ngui-mui-xang-va-soi-ro-ri-duoi-gam-khi-nhan-xe-may-thue-dau-hieu-can-bao-ngay/) chỉ cách kiểm tra trước khi rời tiệm. Còn nếu mùi xuất hiện khi đang chạy giữa phố, xem thêm [cách dừng và xử lý an toàn khi xe thuê có mùi xăng nồng](/xe-may/2026/10/14/xe-thue-co-mui-xang-nong-hoac-uot-quanh-binh-xang-dung-va-xu-ly-an-toan/).
 
 ## Kết lại
 
-Mùi xăng nồng quanh xe, nhất là trong nhà hay hầm gửi, luôn đáng để dừng lại. Hãy tắt máy, tránh xa lửa, không đề lại khi thấy xăng nhỏ giọt và gọi cửa hàng thay vì tự tháo ống. Các bài kiểm tra định kỳ khác có trong mục [bảo dưỡng xe máy](/xe-may/bao-duong-xe/), còn kiến thức chung về xe nằm ở chuyên mục [xe máy](/xe-may/).
+Mùi xăng nồng quanh xe, nhất là trong nhà hay hầm gửi, luôn đáng để dừng lại. Hãy tắt máy, tránh xa lửa, không đề lại khi còn nghi rò và gọi cửa hàng thay vì tự tháo ống. Các bài kiểm tra định kỳ khác có trong mục [bảo dưỡng xe máy](/xe-may/bao-duong-xe/).
+
+Kiến thức chung về xe nằm ở chuyên mục [xe máy](/xe-may/).

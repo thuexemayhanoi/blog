@@ -70,7 +70,7 @@ Bài tập chính: đi thẳng chậm khoảng 20 đến 30 m rồi dừng đún
 
 Bài thực hành A1 lâu nay gồm đi theo hình số 8, qua vạch đường thẳng, qua đường có vạch cản và đường gồ ghề. Chân chạm đất, bánh đè vạch, đổ xe hay chết máy đều có thể bị trừ điểm hoặc bị loại, tùy lỗi.
 
-Theo bản tóm tắt Thông tư số 108/2026/TT-BCA chúng tôi đọc, nội dung thực hành trong hình mới áp dụng từ ngày 01/3/2027 và có yêu cầu bật xi nhan ở điểm xuất phát, điểm chuyển hướng. Hãy hỏi cơ sở đào tạo nội dung áp dụng cho kỳ thi của bạn.
+Khoản 2 Điều 41 Thông tư 108/2026/TT-BCA tách hai mốc: nội dung mới của phần lý thuyết và lái xe trong hình áp dụng từ 01/3/2027; bài số 2 với tình huống giả định áp dụng từ 01/01/2028. Nếu thi trước 01/3/2027, hỏi cơ sở sát hạch phần nội dung chuyển tiếp áp dụng cho ngày thi.
 
 ## Lịch tập gợi ý cho người mới hoàn toàn
 
@@ -99,7 +99,7 @@ Nếu chưa có xe riêng để tập tiếp, cửa hàng Nguyễn Tú ở 112 N
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194): Điều 56, 59, 60 và 61; bản [hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
 - [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ.
-- [Thông tư số 108/2026/TT-BCA](https://vanban.chinhphu.vn/?pageid=27160&docid=218725) về sát hạch, cấp giấy phép lái xe; mốc áp dụng đọc qua bản tóm tắt, chưa đối chiếu Công báo.
+- [Thông tư số 108/2026/TT-BCA](https://vanban.chinhphu.vn/?pageid=27160&docid=218725) về sát hạch, cấp giấy phép lái xe; xem Điều 41, nhất là khoản 2 về thời điểm áp dụng từng phần và quy định chuyển tiếp.
 
 Nội dung sát hạch và mức xử phạt có thể thay đổi; hãy kiểm tra văn bản mới nhất và hỏi cơ sở đào tạo trước khi thi.
 

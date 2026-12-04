@@ -16,7 +16,7 @@ Lưu ý chạy xe gần chùa Một Cột chủ yếu là chuyện luồng của
 
 ## Nhịp giờ của luồng xe quanh cụm
 
-Buổi sáng sớm, các phố quanh cụm như Ông Ích Khiêm, Hoàng Diệu thoáng và dễ chạy. Từ chín giờ, khi cụm bắt đầu đón khách theo đoàn, dòng xe buýt và xe đưa khách đổ vào các đoạn trước cổng dày lên; đỉnh đông rơi vào khung mười tới mười một giờ cuối tuần. Chiều muộn, các trục lớn ùn theo giờ về của cơ quan quanh Ba Đình, nên nếu lịch trình linh động, nên tránh rời khu vực đúng khung đó.
+Đường quanh chùa Một Cột đông hay vắng phụ thuộc nhiều vào khung giờ. Buổi sáng sớm, các phố quanh cụm như Ông Ích Khiêm, Hoàng Diệu thoáng và dễ chạy. Từ chín giờ, khi cụm bắt đầu đón khách theo đoàn, dòng xe buýt và xe đưa khách đổ vào các đoạn trước cổng dày lên; đỉnh đông rơi vào khung mười tới mười một giờ cuối tuần. Chiều muộn, các trục lớn ùn theo giờ về của cơ quan quanh Ba Đình, nên nếu lịch trình linh động, nên tránh rời khu vực đúng khung đó.
 
 Ngày lễ, một phần các trục quanh khu vực bị tổ chức lại theo phương án của lực lượng chức năng, vài đoạn tạm đổi chiều hoặc cấm qua hẳn. Trước mỗi chuyến đi vào dịp lễ, nên dò lại thông báo giao thông của khu vực trong tuần đó, vì phương án tổ chức mỗi dịp có thể khác nhau hoàn toàn với lộ trình ngày thường.
 
@@ -28,7 +28,7 @@ Về điểm đỗ tạm: đoạn trước cổng cụm không có chỗ dừng 
 
 ## Gửi xe và giữ xe máy thuê
 
-Bãi gửi xe gần cổng cụm mở theo giờ tham quan; ngoài ra các đoạn phố lân cận có dịch vụ giữ xe của dân cư, mở rộng hơn về khung giờ. Khi gửi xe máy thuê, nên khóa cả khóa cổ lẫn khóa từ nếu xe có, cất mũ vào cốp và chụp lại vị trí cùng biển số để đối chiếu khi lấy. Cuối tuần bãi dễ kín chỗ từ giữa buổi sáng, nên càng đi sớm càng chủ động.
+Với người đang chạy vòng quanh cụm, nên chọn chỗ gửi trước khi vào các đoạn một chiều để khỏi phải vòng lại. Bãi gửi xe gần cổng cụm mở theo giờ tham quan; ngoài ra các đoạn phố lân cận có dịch vụ giữ xe của dân cư, mở rộng hơn về khung giờ. Khi gửi xe máy thuê, nên khóa cả khóa cổ lẫn khóa từ nếu xe có, cất mũ vào cốp và chụp lại vị trí cùng biển số để đối chiếu khi lấy. Cuối tuần bãi dễ kín chỗ từ giữa buổi sáng, nên càng đi sớm càng chủ động.
 
 Ngoài ra, nên nhớ vị trí gửi xe theo một mốc cố định như góc phố hoặc biển hiệu gần đó, vì các dãy nhà quanh khu vực trông khá giống nhau và cuối buổi tham quan dễ đi tìm nhầm hướng. Kinh nghiệm gửi xe ở các khu trung tâm khác được nêu tại trang [du lịch Hà Nội](/du-lich/) và trang [kinh nghiệm đi xe máy](/kinh-nghiem/).
 
@@ -48,4 +48,4 @@ Cuối cùng là chuyện đường về: các trục lớn mang hướng Long B
 
 ## Kết luận về chạy xe quanh chùa Một Cột
 
-Chậm lại, đi theo dòng, gửi xe đúng chỗ và tránh khung giờ lễ: bốn lưu ý đó giải quyết phần lớn rủi ro khi chạy xe gần chùa Một Cột. Vùng Ba Đình dễ chịu với người đi đều và khó chịu với người đi vội. Khi cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Chậm lại, đi theo dòng, gửi xe đúng chỗ và tránh khung giờ lễ: bốn lưu ý đó giải quyết phần lớn rủi ro khi chạy xe gần chùa Một Cột. Vùng Ba Đình dễ chịu với người đi đều và khó chịu với người đi vội. Khi cần thuê xe máy tại Hà Nội, bạn có thể liên hệ Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.

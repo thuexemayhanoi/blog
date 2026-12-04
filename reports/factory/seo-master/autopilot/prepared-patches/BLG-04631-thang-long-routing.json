@@ -1,0 +1,54 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 · Vào đúng nhánh cầu Thăng Long theo biển tại chỗ",
+  "reason": "Điều 10, 11, 14, 15, 18 VBHN 55 và phân luồng thi công công bố của Sở Xây dựng Hà Nội; giữ metadata/link/URL.",
+  "patches": {
+    "BLG-04631": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "Khi không có phân luồng khác tại chỗ, xe máy đi theo phần đường tầng dưới.",
+          "note": "Điều 11 và tiền lệ địa phương phân luồng tại hai đầu cầu, không khẳng định phân luồng tạm hiện còn hiệu lực; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf ; https://thanglong.baochinhphu.vn/tu-ngay-22-10-phan-luong-giao-thong-tren-cau-thang-long-103261019152900562.htm",
+          "old": "Với người đi xe máy, qua cầu Thăng Long luôn có nghĩa là đi tầng dưới."
+        },
+        {
+          "count": 1,
+          "new": "Điểm c khoản 4 Điều 18 cấm dừng, đỗ trên cầu, trừ nơi được phép theo tổ chức giao thông.",
+          "note": "Điều 18(4)(c), VBHN 55; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "Khoản 4 Điều 18 liệt kê trên cầu là nơi không được dừng, đỗ xe."
+        },
+        {
+          "count": 1,
+          "new": "Khoản 4 Điều 15 cấm quay đầu trên cầu, đầu cầu, trừ khi có hiệu lệnh hoặc biển báo tạm.",
+          "note": "Điều 15(4), VBHN 55; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "Khoản 4 Điều 15 cấm quay đầu xe trên cầu, đầu cầu."
+        },
+        {
+          "old": "**Bám làn bên phải** từ xa, không đợi sát chân cầu mới chuyển làn.",
+          "new": "**Chọn làn theo biển từ xa**, không cắt ngang làn ở sát chân cầu.",
+          "count": 1
+        },
+        {
+          "old": "giảm tốc, đi sát bên phải và tìm biển chỉ dẫn",
+          "new": "giảm tốc phù hợp và đọc biển chỉ dẫn",
+          "count": 1
+        },
+        {
+          "old": "Bật xi nhan phải, nhìn gương, dạt dần sát mép phải.",
+          "new": "Giữ hướng ổn định; chỉ chuyển làn khi có chỗ, được phép và quan sát đủ.",
+          "count": 1
+        },
+        {
+          "old": "Giữ tốc độ đều, đi hết cầu theo đúng chiều xe chạy.",
+          "new": "Chấp hành biển tạm hoặc hiệu lệnh của người điều tiết. Không cố luồn qua mép cầu hay phần đang rào chắn.",
+          "count": 1
+        },
+        {
+          "old": "đến đầu cầu thì đi sát phải theo biển xe máy",
+          "new": "đến đầu cầu thì chọn đúng nhánh theo biển xe máy",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

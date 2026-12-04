@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1095,
+  "word_count": 1099,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-09-28-bien-chi-dan-va-bien-phu-hieu-the-nao.md",
-  "content_sha256": "555626483ee537b461ee1032c0d5410a4859bc0b91b6589ba64e206eb08b7512",
+  "content_sha256": "6117119748e971a19c4bb18434f346f6c390b65053729ab86769931d55064661",
   "matrix_row_sha256": "59d0039ba1b4044f6cfa29ebcaa7be1917ee3f12556e5eb898eecc2e01ffc88c",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -83,18 +83,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "seo-autopilot-ultra N1",
-    "reason": "Sửa gốc câu pháp lý lỗi thời/chưa chính xác theo nội dung đính chính đã đối chiếu văn bản chính thức (_data/legal-notices.json), để gỡ khối đính chính; mọi sửa đã qua phản biện độc lập",
-    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
-    "batch_id": "revise-20261130-seo-n1",
-    "revised_at": "2026-11-30T08:35:46+00:00",
-    "previous_evidence_sha256": "0d1b9ab0b54a6230a8d893c098b0afc6d482c35f01c9be84dffd96fadd45345e",
-    "previous_content_sha256": "571f74bd8d486832fed7b28a7447b15f6bce84b1be4c088aa6e69507f5023aed",
+    "purpose": "SEO tồn đọng và sửa tuyên bố về xe sát hạch đã kiểm tra",
+    "reason": "QCVN 41:2024/BGTVT; NĐ 94/2026/NĐ-CP Điều 24(7)(d); Luật 95/2025/QH15; TT 33/2025/TT-BXD Điều 89; Honda hướng dẫn bảo dưỡng khe hở xu páp",
+    "approval_ref": "Chủ website 03/12/2026: OPTIMIZE, LEGAL_REVIEW, CONTENT_UPGRADE; giữ nguyên title/meta/URL, mỗi đoạn sửa tối đa 1 link",
+    "batch_id": "revise-20261203-seo-close-01",
+    "revised_at": "2026-12-03T08:21:01+00:00",
+    "previous_evidence_sha256": "e942b0a3c81230be0f026f12d578b7cdc5a51fdfc8f8a853f0fbf3ba71f72d56",
+    "previous_content_sha256": "555626483ee537b461ee1032c0d5410a4859bc0b91b6589ba64e206eb08b7512",
     "previous_matrix_row_sha256": "59d0039ba1b4044f6cfa29ebcaa7be1917ee3f12556e5eb898eecc2e01ffc88c",
-    "new_content_sha256": "555626483ee537b461ee1032c0d5410a4859bc0b91b6589ba64e206eb08b7512",
-    "edit_count": 4,
-    "edits_sha256": "490c041f2fe1952cca0b5082ad240f0c4a859717a958f86c525f89ace50eee34",
-    "chars_changed": 568,
+    "new_content_sha256": "6117119748e971a19c4bb18434f346f6c390b65053729ab86769931d55064661",
+    "edit_count": 1,
+    "edits_sha256": "9bc43d3fd80005e0f8e39689bf2c29f65bf11a382f74417a6ba89906da938a72",
+    "chars_changed": 488,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -107,11 +107,47 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "18b393902013c155d3942a1ced5f279be40ae616",
+    "tool_commit": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
     "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "seo-autopilot-ultra N1",
+        "reason": "Sửa gốc câu pháp lý lỗi thời/chưa chính xác theo nội dung đính chính đã đối chiếu văn bản chính thức (_data/legal-notices.json), để gỡ khối đính chính; mọi sửa đã qua phản biện độc lập",
+        "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+        "batch_id": "revise-20261130-seo-n1",
+        "revised_at": "2026-11-30T08:35:46+00:00",
+        "previous_evidence_sha256": "0d1b9ab0b54a6230a8d893c098b0afc6d482c35f01c9be84dffd96fadd45345e",
+        "previous_content_sha256": "571f74bd8d486832fed7b28a7447b15f6bce84b1be4c088aa6e69507f5023aed",
+        "previous_matrix_row_sha256": "59d0039ba1b4044f6cfa29ebcaa7be1917ee3f12556e5eb898eecc2e01ffc88c",
+        "new_content_sha256": "555626483ee537b461ee1032c0d5410a4859bc0b91b6589ba64e206eb08b7512",
+        "edit_count": 4,
+        "edits_sha256": "490c041f2fe1952cca0b5082ad240f0c4a859717a958f86c525f89ace50eee34",
+        "chars_changed": 568,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "base": "INTACT",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "18b393902013c155d3942a1ced5f279be40ae616",
+        "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

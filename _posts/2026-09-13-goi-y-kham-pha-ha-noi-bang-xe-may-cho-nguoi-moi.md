@@ -11,7 +11,7 @@ tags: [Hà Nội, xe máy, du lịch, khám phá, người mới]
 reading_time: 8
 ---
 
-Hà Nội là thành phố thủ đô của Việt Nam, nơi hội tụ những nét đẹp văn hóa, lịch sử và ẩm thực độc đáo. Đối với những ai lần đầu đến đây, việc khám phá thành phố bằng xe máy sẽ mang đến trải nghiệm thú vị và đầy bất ngờ. Bài viết này sẽ gợi ý những hành trình, điểm đến và lưu ý quan trọng để chuyến đi của bạn được trọn vẹn nhất.
+Hà Nội là thành phố thủ đô của Việt Nam, nơi hội tụ những nét đẹp văn hóa, lịch sử và ẩm thực độc đáo. Đối với những ai lần đầu đến đây, việc khám phá thành phố bằng xe máy sẽ mang đến trải nghiệm thú vị và đầy bất ngờ. Bài viết này sẽ gợi ý những hành trình, [điểm đến và lưu ý](/du-lich/diem-den/) quan trọng để chuyến đi của bạn được trọn vẹn nhất.
 
 ## Tại sao nên khám phá Hà Nội bằng xe máy?
 

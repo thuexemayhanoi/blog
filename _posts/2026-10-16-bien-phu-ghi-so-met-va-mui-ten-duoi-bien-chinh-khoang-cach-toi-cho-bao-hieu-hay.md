@@ -31,13 +31,13 @@ Biển phụ không đứng một mình, nên luôn đọc cả cột biển cù
 
 ### Nhìn ký hiệu cạnh con số
 
-Theo hình vẽ mẫu trong quy chuẩn, biển phạm vi tác dụng có mũi tên thẳng đứng hai đầu nằm cạnh con số, gợi ý một đoạn có điểm đầu và điểm cuối. Biển khoảng cách thường chỉ ghi con số, có nơi làm thêm chữ "Cách" phía trước. Biển lắp thực tế có thể khác mẫu đôi chút, nên đừng chỉ dựa vào một chi tiết.
+Theo hình vẽ mẫu trong quy chuẩn, mẫu S.501 có hai mũi tên thẳng đứng cùng hướng lên, mỗi bên một mũi tên cạnh số mét. Mẫu S.502 chỉ ghi số mét, không có hai mũi tên hai bên. Biển lắp thực tế có thể khác mẫu đôi chút, nên đừng chỉ dựa vào một chi tiết.
 
 ### Nhìn biển chính và quang cảnh phía trước
 
 Dưới biển cấm, nếu là S.502 thì lệnh cấm chưa bắt đầu ở chân biển mà bắt đầu xa hơn phía trước. Nếu là S.501 thì lệnh cấm bắt đầu ngay tại biển và kéo dài hết quãng ghi trên đó.
 
-Rồi nhìn lên đường. Cách khoảng đó có cầu, cổng trường, đường ngang hay ngã tư thì nhiều khả năng con số báo khoảng cách tới đối tượng ấy. Phía trước là một đoạn phố dài như nhau thì nhiều khả năng đó là chiều dài đoạn áp dụng.
+Đối chiếu hình biển phụ, biển chính và hướng đặt. Không đoán là S.501 hay S.502 chỉ vì phía trước có cầu, cổng trường hay một đoạn phố dài.
 
 ## Đọc biển phụ phạm vi tác dụng (S.501)
 
@@ -55,7 +55,7 @@ Khi thấy S.502:
 
 1. Hiểu rằng ở chân biển, lệnh cấm hoặc mối nguy chưa bắt đầu.
 2. Dùng quãng còn lại để giảm tốc, chuyển làn, bật xi nhan sớm.
-3. Ngõ rẽ nằm trước điểm bắt đầu vẫn rẽ bình thường, miễn không có biển khác cấm.
+3. Trước điểm bắt đầu, chỉ rẽ nếu biển, vạch và quy tắc tại chỗ cho phép.
 4. Tới đúng điểm báo hiệu thì áp dụng biển chính đầy đủ.
 
 ## Biển phụ hướng tác dụng: mũi tên nói gì
@@ -72,7 +72,7 @@ Chuyện phân biệt dừng và đỗ xem thêm ở bài [đọc biển báo c�
 Các ví dụ dưới đây minh họa cách đọc, không mô tả một cột biển cụ thể nào.
 
 - **Phố có bệnh viện ở Đống Đa, Hai Bà Trưng**: biển cấm còi kèm biển phụ phạm vi tác dụng nghĩa là từ chân biển bạn thôi bấm còi suốt quãng ghi trên đó.
-- **Quốc lộ đi Ba Vì, Sóc Sơn**: biển cảnh báo đường ngang hay chỗ ngoặt kèm S.502 cho biết còn bao xa để về số, giảm ga. Kèm S.501 thì cả đoạn phía sau biển đều phải đi chậm.
+- **Quốc lộ đi Ba Vì, Sóc Sơn**: biển cảnh báo đường ngang hay chỗ ngoặt kèm S.502 cho biết còn bao xa để về số, giảm ga. Kèm S.501 thì số mét cho biết chiều dài đoạn cần chú ý, không phải tốc độ phải chạy.
 - **Tạt vào mua đồ quanh Bồ Đề, Long Biên**: biển cấm đỗ có mũi tên hai đầu nghĩa là bạn đang đứng giữa đoạn cấm, đi tiếp tìm bãi có người trông và nhận vé xe.
 
 ## Những cách hiểu sai khiến người thuê xe bị phạt

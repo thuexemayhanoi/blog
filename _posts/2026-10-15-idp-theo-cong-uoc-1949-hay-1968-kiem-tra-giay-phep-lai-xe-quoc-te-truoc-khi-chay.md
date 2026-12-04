@@ -35,10 +35,10 @@ Hai mẫu sổ đều là cuốn nhỏ, bìa xám, ruột trắng, nên nhìn b�
 
 1. **Tên công ước và ngày ký.** Mẫu 1968 dẫn chiếu Công ước về Giao thông đường bộ ký tại Viên ngày 8 tháng 11 năm 1968. Mẫu 1949 dẫn chiếu công ước ký tại Geneva ngày 19 tháng 9 năm 1949. Đây là dòng quan trọng nhất, nên chụp lại.
 2. **Thời hạn ghi trong sổ.** Mẫu 1949 ghi giá trị một năm kể từ ngày cấp. Mẫu 1968 có giá trị tối đa ba năm hoặc tới ngày bằng quốc gia hết hạn, mốc nào đến trước thì tính mốc đó.
-3. **Cách thể hiện hạng xe.** Mẫu 1968 có hình vẽ ký hiệu bên cạnh từng hạng xe. Mẫu 1949 chỉ có phần chữ mô tả, không có ký hiệu.
+3. **Hạng xe được xác nhận.** Tìm hạng mô tô và đối chiếu với bằng quốc gia; không dùng hình vẽ để nhận diện mẫu.
 4. **Câu về bằng quốc gia.** Mẫu 1968 ghi rõ sổ chỉ có giá trị khi xuất trình cùng bằng quốc gia tương ứng.
 
-Nếu cả bốn chi tiết đều khớp mẫu 1968, bạn đã qua bước đầu. Nếu thấy mốc 1949 hoặc thời hạn một năm, đọc tiếp phần dưới trước khi đặt xe.
+Đọc tên và ngày ký công ước trước. Thời hạn một năm không đủ để nhận diện mẫu 1949, vì IDP mẫu 1968 có thể có thời hạn ngắn hơn mức tối đa ba năm.
 
 ## Nếu sổ của bạn là mẫu 1949
 

@@ -21,18 +21,18 @@ Trên bảng giá thuê xe máy của Nguyễn Tú ở Long Biên, Hà Nội, Ho
 
 | Dòng xe | Giá ngày | Giá tuần | Giá tháng |
 |---|---|---|---|
-| Honda Vision | 200.000 đồng | 800.000 đến 1.000.000 đồng | 1.800.000 đến 2.000.000 đồng |
-| Honda Air Blade | 200.000 đồng | 800.000 đồng | 1.400.000 đồng |
+| Honda Vision | 200.000 đồng | 1.000.000 đồng | 1.800.000 đến 2.000.000 đồng |
+| Honda Air Blade | 200.000 đồng | 1.000.000 đồng | 1.500.000 đồng |
 
 Tiền cọc của cả hai dòng đều ghi xác nhận trực tiếp. Ba điều rút ra ngay từ bảng:
 
 - Thuê theo ngày, hai xe ngang giá.
-- Thuê theo tuần, Air Blade có một mức cố định bằng đúng mức thấp nhất trong khoảng giá tuần của Vision.
-- Thuê theo tháng, mức của Air Blade thấp hơn cả mức thấp nhất của Vision, chênh nhau ít nhất bốn trăm nghìn đồng.
+- Thuê theo tuần, cả hai cùng 1.000.000 đồng theo bảng giá tham khảo.
+- Thuê theo tháng, mức của Air Blade thấp hơn cả mức thấp nhất của Vision, chênh nhau ít nhất ba trăm nghìn đồng.
 
 ## Giá thuê Vision Air Blade theo tháng: đọc mức cố định và khoảng giá
 
-Một ô ghi một con số, như 1.400.000 đồng cho Air Blade theo tháng, là mức niêm yết cụ thể. Một ô ghi khoảng, như 1.800.000 đến 2.000.000 đồng cho Vision theo tháng, nghĩa là mức bạn trả nằm trong khoảng đó và được cửa hàng xác nhận khi bạn hỏi cho đúng đợt thuê của mình. Bảng giá không ghi cụ thể điều gì quyết định bạn rơi vào mức thấp hay mức cao, nên đừng tự đoán; hãy hỏi thẳng và xin con số cụ thể bằng tin nhắn.
+Một ô ghi một con số, như 1.500.000 đồng cho Air Blade theo tháng, là mức niêm yết cụ thể. Một ô ghi khoảng, như 1.800.000 đến 2.000.000 đồng cho Vision theo tháng, nghĩa là mức bạn trả nằm trong khoảng đó và được cửa hàng xác nhận khi bạn hỏi cho đúng đợt thuê của mình. Bảng giá không ghi cụ thể điều gì quyết định bạn rơi vào mức thấp hay mức cao, nên đừng tự đoán; hãy hỏi thẳng và xin con số cụ thể bằng tin nhắn.
 
 Khi lập ngân sách trong lúc chờ trả lời, tính theo mức cao của khoảng cho an toàn. Cách xử lý báo giá dạng khoảng được nói kỹ ở bài [báo giá thuê xe máy là một khoảng: lập ngân sách theo mức thấp hay mức cao](/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/ "Báo giá thuê xe máy là một khoảng").
 
@@ -42,7 +42,7 @@ Cũng đừng suy ra rằng xe nào giá tháng thấp hơn thì kém hơn. Bả
 
 **Dưới một tuần.** Hai xe ngang giá ngày, nên chọn theo cảm giác lái. Vision nhẹ, yên thấp, dễ dắt trong ngõ hẹp và dễ làm quen với người mới. Air Blade to và đầm hơn, hợp khi chở người hay chạy đường dài hơn trong ngày.
 
-**Khoảng một tuần.** Air Blade có mức tuần cố định 800.000 đồng; Vision từ 800.000 đến 1.000.000 đồng. Nếu bạn thích Vision, hỏi cửa hàng mức cụ thể cho tuần của mình; nếu bạn không quá kén xe, Air Blade cho một con số chắc chắn ngay từ đầu.
+**Khoảng một tuần.** Hai xe cùng 1.000.000 đồng theo bảng giá tham khảo. Hỏi giá áp dụng cho đúng kỳ thuê và chọn chiếc phù hợp với quãng đường.
 
 **Khoảng một tháng.** Đây là chỗ hai xe khác nhau nhiều nhất trên bảng giá. Với người đi làm hằng ngày trong nội thành, ở một tháng mà không có yêu cầu đặc biệt về xe nhẹ hay yên thấp, mức tháng của Air Blade đáng cân nhắc. Với người thấp, người mới đi xe ga hay hay phải dắt xe vào ngõ chật, sự dễ dùng của Vision có thể đáng khoản chênh. Bài [thuê xe theo tháng đi làm văn phòng: Vision hay Air Blade tiện hơn](/xe-may/2026/10/14/thue-xe-theo-thang-di-lam-van-phong-vision-hay-air-blade-tien-hon/ "Vision hay Air Blade cho người đi làm") so sánh hai xe trong bối cảnh đi làm.
 

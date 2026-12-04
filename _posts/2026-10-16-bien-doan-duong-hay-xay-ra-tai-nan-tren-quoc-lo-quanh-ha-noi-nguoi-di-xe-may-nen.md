@@ -73,7 +73,7 @@ Cách đọc biển phụ có trong bài [biển chỉ dẫn và biển phụ hi
 
 ## Biển cảnh báo tai nạn quốc lộ có bắt buộc không
 
-Biển cảnh báo không phải biển cấm, đi qua nó không phải vi phạm. Nhưng Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15) yêu cầu người lái chấp hành báo hiệu, giữ khoảng cách an toàn và điều chỉnh tốc độ phù hợp điều kiện đường. Chạy quá tốc độ, không chấp hành chỉ dẫn của biển báo hiệu hay gây va chạm có thể bị xử phạt theo Nghị định 168/2024/NĐ-CP.
+Biển cảnh báo không phải biển cấm: nó không cấm xe đi qua. Nhưng Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15) yêu cầu người lái chấp hành báo hiệu, giữ khoảng cách an toàn và điều chỉnh tốc độ phù hợp điều kiện đường; điểm b khoản 3 Điều 12 của luật này buộc người lái quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn khi có báo hiệu cảnh báo nguy hiểm. Chạy quá tốc độ, không chấp hành chỉ dẫn của biển báo hiệu hay gây va chạm có thể bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026).
 
 Tôi không ghi mức tiền phạt vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi. Biển tại hiện trường luôn là căn cứ trực tiếp.
 

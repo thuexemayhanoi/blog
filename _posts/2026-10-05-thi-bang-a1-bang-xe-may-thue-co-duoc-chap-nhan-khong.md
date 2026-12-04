@@ -24,7 +24,7 @@ Bằng A1 dành cho xe máy dưới một hạn mức dung tích nhất định,
 
 ## Luyện thi A1 xe máy thuê: khi nào mang xe vào khu sát hạch
 
-Một số trung tâm cho phép người thi dùng xe riêng cho phần thi, miễn xe đạt tiêu chuẩn an toàn: phanh tốt, còi, gương, và đúng loại xe trong phạm vi hạng A1. Khi xe của bạn là xe thuê, thêm một lớp cần lưu ý: xe thuê không thuộc quyền sở hữu của bạn, nên việc đưa xe vào khu vực sát hạch, hoặc ký vào cam kết nếu trung tâm yêu cầu, cần có sự đồng ý của bên cho thuê. Cách gọn nhất là hỏi hai nơi cùng lúc: hỏi trung tâm có nhận xe ngoài không, và hỏi cửa hàng cho thuê có đồng ý cho bạn dùng xe trong buổi sát hạch không. Mọi câu trả lời khác ngoài hai nguồn này chỉ mang tính phỏng đoán.
+Theo Nghị định 94/2026/NĐ-CP, xe dùng để sát hạch thuộc quyền sử dụng hợp pháp của đơn vị tổ chức và phải đáp ứng yêu cầu kỹ thuật. Xe máy thuê thông thường không trở thành xe sát hạch chỉ vì đúng phân hạng, phanh tốt hoặc được chủ xe đồng ý. Hãy hỏi nơi đăng ký xe nào được bố trí trong ngày thi và có buổi làm quen xe trước đó không.
 
 Ở Hà Nội, các sân luyện và khu sát hạch tập trung ở một số điểm quen thuộc, nên nhiều người luyện thi thuê xe gần nơi ở để chạy thử trước vài ngày, rồi mới đến đúng khu sát hạch xem địa hình buổi thi. Xem trước có mặt sân giúp bạn bớt phần lạ lẫm: biết cổng vào ở đâu, xe sát hạch đậu ở hàng nào, và phần chờ ngồi ở đâu. Cảm giác quen thuộc của địa hình đáng giá gần một buổi luyện — phần lo âu thường đến từ cái chưa thấy, chứ không từ cái khó.
 

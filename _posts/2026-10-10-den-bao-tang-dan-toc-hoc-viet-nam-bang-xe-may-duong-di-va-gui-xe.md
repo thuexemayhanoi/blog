@@ -18,7 +18,7 @@ writer: W1
 
 ## Đến Bảo tàng Dân tộc học bằng xe máy: đường đi từ trung tâm
 
-Bảo tàng nằm trên phố Nguyễn Văn Huyên, khu Cầu Giấy. Từ Hồ Gươm, cung quen nhất là theo đường Giảng Võ lên hướng phía tây, qua ngã tư Lê Văn Lương, rồi vào các phố quanh khu. Cung này đường rộng, phân làn rõ, chỉ đông vào giờ tan tầm.
+Bảo tàng Dân tộc học Việt Nam ở phố Nguyễn Văn Huyên, phường Nghĩa Đô, Hà Nội. Từ Hồ Gươm, đặt điểm đến là cổng trên phố Nguyễn Văn Huyên và kiểm tra lộ trình xe máy trước lúc đi. Xem biển phân làn ở các nút giao lớn.
 
 Một cung khác cho ai đi từ phía nam thành phố là men đường Láng lên rồi rẽ theo Kim Mã, hợp với các điểm xuất phát khu Đống Đa. Từ phía tây hồ Tây, bạn đi qua đường Hoàng Quốc Việt, quãng ngắn và vắng hơn hẳn.
 
@@ -28,7 +28,7 @@ Quãng từ trung tâm ra bảo tàng khoảng vài cây số, bạn giữ tốc
 
 ## Gửi xe bảo tàng Dân tộc học: khu bãi quanh cổng
 
-Khu bảo tàng có bãi gửi xe trước cổng, dịp cuối tuần bãi này rộng nhưng cũng đầy sớm, vì đây là điểm đến quen của các gia đình có trẻ nhỏ. Bạn đến trước khung giữa sáng sẽ còn chỗ mát và gần cổng.
+Tới cổng, giảm tốc, theo biển chỉ dẫn gửi xe hoặc hỏi bảo vệ. Chỗ trống và phí gửi xe tùy thời điểm, nên hỏi trước khi gửi. Khi nhận vé, chụp lại vị trí xe để dễ tìm lúc ra về.
 
 Lệ phí gửi xe theo lượt, mức cụ thể thay đổi theo thời điểm, bạn chuẩn bị tiền lẻ như thói quen khi đi các điểm đông. Khối lượng xe ra vào đầu giờ và cuối giờ tham quan lớn, phần đỗ gọn và đúng vạch giúp mọi người dễ lấy xe.
 
@@ -57,7 +57,7 @@ Giữa khuôn viên có hồ nước và thảm cây, nhiều gia đình chọn 
 Một chuyến đến Bảo tàng Dân tộc học bằng xe máy gói trong bốn điểm:
 
 - Đi theo cung Giảng Võ hoặc đường Láng, tránh khung tan tầm ngày thường, giữ tốc độ vừa ở đoạn Nguyễn Văn Huyên.
-- Gửi xe ở bãi trước cổng, đến sớm cuối tuần để còn chỗ mát, chuẩn bị tiền lẻ và chụp vị trí xe.
+- Theo biển gửi xe ở cổng hoặc hỏi bảo vệ, xác nhận phí và chụp vị trí để dễ tìm xe khi về.
 - Chọn khung sớm mùa hè, kiểm tra giờ mở và giá vé qua kênh chính thức, tính hai đến ba tiếng tham quan.
 - Xem đủ phần trong nhà và cụm nhà ngoài trời, nghỉ ở hồ nước, mang nước và giữ khuôn viên sạch.
 

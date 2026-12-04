@@ -13,7 +13,7 @@ child_id: C-BAO-HIEM
 article_id: BLG-00628
 ---
 
-Bảo hiểm xe máy khi thuê là mối quan tâm thực tế của khách đi xe của cửa hàng: tấm tem dán trên xe là hợp đồng bảo hiểm của chủ xe, nhưng người cầm lái giữa phố lại là người thuê. Khách thuê cần biết bảo hiểm trách nhiệm dân sự che gì, mình phải kiểm tra gì khi nhận xe, và ai chịu phần nào khi có sự cố.
+Bảo hiểm xe máy khi thuê là mối quan tâm thực tế của khách đi xe của cửa hàng: giấy chứng nhận bảo hiểm của xe thể hiện hợp đồng bảo hiểm của chủ xe, nhưng người cầm lái giữa phố lại là người thuê. Khách thuê cần biết bảo hiểm trách nhiệm dân sự che gì, mình phải kiểm tra gì khi nhận xe, và ai chịu phần nào khi có sự cố.
 
 ## Bảo hiểm trách nhiệm dân sự che chắn đến đâu
 
@@ -25,11 +25,11 @@ Bản chất của loại bảo hiểm này, cách nó vận hành khi có tai n
 
 Vì hợp đồng bảo hiểm gắn với xe chứ không gắn với người lái, khách thuê chỉ cần xác nhận xe mình nhận có lớp bảo hiểm hợp lệ:
 
-- Tem bảo hiểm: tìm tấm tem dán trên xe, thường ở cốp trước, cốp sau hoặc dưới yên tùy dòng xe, và đọc ngày hiệu lực ghi trên tem. Tem còn hiệu lực nghĩa là xe đang được bảo hiểm trách nhiệm dân sự.
+- Giấy chứng nhận bảo hiểm: hỏi cửa hàng giấy chứng nhận của đúng chiếc xe, bản giấy hoặc điện tử, không chỉ nhìn tem dán xe, và đọc ngày hiệu lực ghi trên giấy. Giấy còn hiệu lực nghĩa là xe đang được bảo hiểm trách nhiệm dân sự.
 - Ngày hết hạn so với kỳ thuê: nếu kỳ thuê của bạn dài, ví dụ thuê theo tuần hoặc theo tháng, hãy chắc chắn hạn bảo hiểm phủ kín toàn bộ thời gian thuê, không chỉ ngày nhận xe.
 - Kênh liên hệ khi có sự cố: hỏi cửa hàng số điện thoại hỗ trợ giữa kỳ thuê, vì khi có tai nạn, cửa hàng là chủ hợp đồng bảo hiểm và cần biết sớm để phối hợp với doanh nghiệp bảo hiểm.
 
-Trên thực tế ở Hà Nội, các cửa hàng cho thuê xe thường mua bảo hiểm cho cả đội xe và khách không phải lo phần mua mới. Đi xe máy không có bảo hiểm bắt buộc còn hiệu lực là vi phạm bị xử phạt theo Nghị định 168/2024/NĐ-CP hiện hành, nên việc kiểm tra tem không chỉ vì quyền lợi khi tai nạn mà còn để tránh phiền phức khi bị dừng xe kiểm tra giấy tờ giữa đường.
+Theo khoản 4 Điều 4 Nghị định 67/2023/NĐ-CP, trách nhiệm bồi thường của mỗi xe chỉ phát sinh theo một hợp đồng bảo hiểm bắt buộc, nên khi xe đã có giấy chứng nhận còn hạn, khách không phải lo phần mua mới. Đi xe máy không có bảo hiểm bắt buộc còn hiệu lực là vi phạm bị xử phạt theo Nghị định 168/2024/NĐ-CP hiện hành, nên việc kiểm tra giấy chứng nhận không chỉ vì quyền lợi khi tai nạn mà còn để tránh phiền phức khi bị dừng xe kiểm tra giấy tờ giữa đường.
 
 ## Ai chịu trách nhiệm khi có tai nạn
 
@@ -44,7 +44,7 @@ Chính sách cụ thể của từng cửa hàng về phần chi phí khách ph�
 
 Trước khi ký nhận xe, khách thuê chuẩn bị sẵn ba câu hỏi:
 
-- Tem bảo hiểm của xe hết hạn ngày nào, nằm ở đâu trên xe.
+- Giấy chứng nhận bảo hiểm của xe hết hạn ngày nào, là bản giấy hay điện tử.
 - Khi có tai nạn giữa kỳ thuê, cửa hàng có quy trình hỗ trợ gì, cần giữ lại giấy tờ nào.
 - Quy định hư hỏng xe giữa kỳ thuê tính như thế nào trong hợp đồng thuê.
 
@@ -52,10 +52,10 @@ Ba câu này mất chưa đến hai phút nhưng giúp bạn biết trước quy
 
 ## Kết luận về bảo hiểm xe máy khi thuê
 
-Khách thuê xe máy không phải mua bảo hiểm mới, nhưng phải kiểm tra tem bảo hiểm còn hiệu lực, hỏi rõ quy trình hỗ trợ khi có sự cố và thỏa thuận hư hỏng với cửa hàng trước khi nhận xe. Khi cần thuê xe máy ở Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội làm việc từ 09:00 đến 21:00, điện thoại 0942 467 674.
+Khách thuê xe máy không phải mua bảo hiểm mới, nhưng phải kiểm tra giấy chứng nhận bảo hiểm còn hiệu lực, hỏi rõ quy trình hỗ trợ khi có sự cố và thỏa thuận hư hỏng với cửa hàng trước khi nhận xe. Khi cần thuê xe máy ở Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội làm việc từ 09:00 đến 21:00, điện thoại 0942 467 674.
 
 ## Nguồn tham khảo
 
-Văn bản chính thức: [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) trên cổng thông tin điện tứ Chính phủ.
+Văn bản chính thức: [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) trên cổng thông tin điện tử Chính phủ.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

@@ -15,11 +15,13 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Bạn có ba ngày ở Hà Nội, định tự chạy xe máy đi phố cổ, Hồ Tây rồi tranh thủ một chuyến ra ngoại thành, và đang phân vân thuê wave hay vision. Một bên là xe số quen thuộc, một bên là xe ga nhỏ gọn có cốp. Chuyến ngắn ngày khác với thuê đi làm cả tháng: bạn không có nhiều thời gian làm quen, phải mang theo đồ đạc khi di chuyển giữa các điểm, và thường chạy qua cả phố đông lẫn đường lạ. Bài này xếp lịch ba ngày điển hình rồi xem từng chiếc xe xử lý mỗi tình huống ra sao, để bạn chọn theo đúng kế hoạch của mình.
+Bạn có ba ngày ở Hà Nội, định tự chạy xe máy đi phố cổ, Hồ Tây rồi tranh thủ một chuyến ra ngoại thành, và đang phân vân thuê wave hay vision. Câu trả lời ngắn: chưa quen xe số thì chọn Honda Vision, đã đi xe số thành thạo và định chạy ngoại thành nhiều thì Honda Wave hợp hơn.
+
+Một bên là xe số quen thuộc, một bên là xe ga nhỏ gọn có cốp. Chuyến ngắn ngày khác với thuê đi làm cả tháng: bạn không có nhiều thời gian làm quen, phải mang theo đồ đạc khi di chuyển giữa các điểm, và thường chạy qua cả phố đông lẫn đường lạ. Bài này không so khoản chênh giá mà xếp lịch ba ngày điển hình rồi xem từng chiếc xe xử lý mỗi tình huống ra sao, để bạn chọn theo đúng kế hoạch của mình.
 
 ## Thuê wave hay vision: trước hết hỏi mình đã quen xe số chưa
 
-Đây là câu hỏi quan trọng nhất, quan trọng hơn cả giá hay cốp.
+Với chuyến chỉ ba ngày, câu hỏi này cần trả lời trước khi tính tới giá hay cốp.
 
 **Honda Vision** là xe ga: vặn ga là đi, bóp phanh là dừng, không có cần số. Người chưa từng đi xe máy số, hoặc chỉ quen xe đạp điện, xe ga ở quê, thường chỉ cần vòng thử vài vòng trước tiệm là tự tin.
 
@@ -79,7 +81,7 @@ Theo bảng giá đã niêm yết của tiệm:
 - Honda Wave: 150.000 đồng một ngày.
 - Honda Vision: 200.000 đồng một ngày.
 
-Với chuyến vài ngày, bạn nên hỏi trực tiếp tiệm để được báo tổng chi phí chính xác theo số ngày và giờ nhận trả xe thực tế. Tiền đặt cọc cũng được xác nhận trực tiếp khi nhận xe. Xem chi tiết các dòng xe khác ở trang [bảng giá](/bang-gia/).
+Với chuyến vài ngày, bạn nên hỏi trực tiếp tiệm để được báo tổng chi phí chính xác theo số ngày và giờ nhận trả xe thực tế, vì một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe. Tiền đặt cọc cũng được xác nhận trực tiếp khi nhận xe. Xem chi tiết các dòng xe khác ở trang [bảng giá](/bang-gia/).
 
 Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Nếu cần giao xe tới khách sạn trong phố cổ, hãy hẹn trong khung giờ mở cửa và hỏi rõ thời gian, chi phí giao nhận trước khi đặt.
 

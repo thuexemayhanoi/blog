@@ -14,7 +14,7 @@ article_id: BLG-01977
 writer: W1
 ---
 
-Trong bản đồ cuối tuần của người Hà Nội, Ba Vì luôn chiếm một chỗ gần gũi: núi kề sát phía tây thành phố, đường chạy thuận và một ngày là đủ đi về. Hà Nội đi Ba Vì bằng xe máy vì vậy là lựa chọn quen cho nhóm bạn, cặp đôi hoặc cả gia đình muốn đổi gió mà không cần nghỉ lại qua đêm. Bài viết giúp bạn biết lộ trình và lưu ý khi đi Ba Vì bằng xe máy từ Hà Nội, từ chặng đại lộ, đoạn rẽ vào chân núi, tới gửi xe và thời tiết trên núi; các hành trình một ngày khác được gom trong nhóm [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/).
+Trong bản đồ cuối tuần của người Hà Nội, Ba Vì luôn chiếm một chỗ gần gũi: núi kề sát phía tây thành phố, đường chạy thuận và một ngày là đủ đi về. Hà Nội đi Ba Vì bằng xe máy vì vậy là lựa chọn quen cho nhóm bạn, cặp đôi hoặc cả gia đình muốn đổi gió mà không cần nghỉ lại qua đêm. Bài này chia lộ trình thành hai chặng, đại lộ dễ chạy và đường tỉnh phải chạy chậm, kèm lưu ý gửi xe ở cổng vườn quốc gia và cách giữ xe khi khu chân núi đông khách cuối tuần; các hành trình một ngày khác được gom trong nhóm [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/).
 
 ## Hà Nội đi Ba Vì bằng xe máy: lộ trình hai chặng
 
@@ -38,7 +38,7 @@ Trên đường về khi trời đã chạng vạng, dừng thêm một lần ng
 
 ## Đoạn dốc và đường hẹp quanh chân núi
 
-Quanh chân núi, đường mang tính núi rõ rệt: dốc ngắn nối liền nhau, cua gắt và vài đoạn chỉ vừa hai xe tránh nhau. Với xe số, về số thấp trước dốc và giữ đều ga; với xe ga, lấy đà từ xa và không tăng ga giữa cua. Phanh trước cua, không phanh trong cua, và tuyệt đối không vượt xe nào ở đoạn có cây che hai bên. Những nguyên tắc này nghe quen, nhưng trên dốc lại quyết định sự an toàn của cả chuyến.
+Quanh chân núi, đường mang tính núi rõ rệt: dốc ngắn nối liền nhau, cua gắt và vài đoạn chỉ vừa hai xe tránh nhau. Với xe số, về số thấp trước dốc và giữ đều ga; với xe ga, lấy đà từ xa và không tăng ga giữa cua. Phanh trước cua, không phanh trong cua, và tuyệt đối không vượt xe nào ở đoạn có cây che hai bên. Những nguyên tắc này nghe quen, nhưng khi cả nhóm chạy nối đuôi trên dốc, chỉ một xe phanh gấp trong cua là mọi xe phía sau phải xử lý theo, nên mỗi xe giữ khoảng cách đủ để tự dừng.
 
 Trời mưa làm mặt đường núi trơn nhanh hơn hẳn đường đồng bằng: vệt bùn từ các lối rẽ vào vườn kéo ra mặt đường, và rêu mọc ở khúc rợp cây. Nếu trời đổ mưa giữa chừng, hãy dừng nghỉ cho mưa thưa rồi chạy tiếp, và giữ khoảng cách gấp đôi với mọi xe quanh mình. Các lưu ý chạy xe trên đường ẩm trơn được tách riêng trong nhóm [thời tiết và đường sá](/ky-nang/thoi-tiet-va-duong-sa/), đáng đọc trước mỗi mùa mưa.
 

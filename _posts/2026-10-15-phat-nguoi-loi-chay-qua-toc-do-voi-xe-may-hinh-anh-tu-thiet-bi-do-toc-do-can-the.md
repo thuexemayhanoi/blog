@@ -38,13 +38,13 @@ Chúng tôi không tìm được danh mục chính thức cho từng ô trên �
 4. **Tốc độ cho phép** của đoạn đường đó, để so với tốc độ đo được.
 5. **Hình ảnh phương tiện và biển số**, đủ rõ để nhận ra loại xe và đọc được biển.
 
-Phía thông báo vi phạm cũng có khung nội dung riêng. Theo các nguồn tóm tắt Điều 24 Thông tư 73/2024/TT-BCA (chưa đối chiếu Công báo), thông báo nêu phương tiện, biển số, màu biển, thời gian, địa điểm, hành vi vi phạm, đơn vị phát hiện, đơn vị giải quyết và số điện thoại liên hệ.
+Phía thông báo vi phạm cũng có khung nội dung riêng. Theo bản gốc Điều 24 và mẫu số 01 Thông tư 73/2024/TT-BCA (Điều 24 đã được sửa đổi, bổ sung bởi Thông tư 13/2025/TT-BCA), thông báo cùng thông tin đăng trên trang của Cục Cảnh sát giao thông nêu phương tiện, biển số, màu biển, thời gian, địa điểm, hành vi vi phạm, đơn vị phát hiện, đơn vị giải quyết và số điện thoại liên hệ.
 
 Các bài tổng hợp thông tư này còn cho biết người vi phạm có thể đề nghị được xem thông tin, hình ảnh, kết quả thu thập về hành vi của mình.
 
 ## Tự đối chiếu tốc độ cho phép trên đoạn đường
 
-Thông tư 38/2024/TT-BGTVT, hiệu lực từ 01/01/2025, quy định tốc độ khai thác tối đa khi đoạn đường không có biển hạn chế riêng. Theo các nguồn trích dẫn khớp nhau (chưa đối chiếu Công báo):
+Thông tư 38/2024/TT-BGTVT, hiệu lực từ 01/01/2025, quy định tốc độ khai thác tối đa khi đoạn đường không có biển hạn chế riêng. Theo Điều 6 và Điều 7 của thông tư (Công báo số 1355 + 1356 ngày 18/12/2024):
 
 - **Trong khu vực đông dân cư:** tối đa 60 km/h trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới; tối đa 50 km/h trên đường hai chiều hoặc đường một chiều có một làn xe cơ giới.
 - **Ngoài khu vực đông dân cư, với xe mô tô:** tối đa 70 km/h và 60 km/h tương ứng với hai loại đường trên.
@@ -85,7 +85,7 @@ Cách phối hợp chi tiết có trong bài [xe thuê theo tháng bị phạt n
 ## Nguồn đối chiếu và lưu ý
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194), hiệu lực từ 01/01/2025: khoản 1 Điều 12, khoản 1 và khoản 2 Điều 67, đối chiếu theo [Văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
-- Thông tư 73/2024/TT-BCA (Điều 24, nội dung thông báo vi phạm; quyền đề nghị xem hình ảnh) và Thông tư 38/2024/TT-BGTVT (tốc độ tối đa): tổng hợp từ nhiều nguồn khớp nhau, chưa đối chiếu Công báo; tra văn bản gốc tại [Cơ sở dữ liệu quốc gia về văn bản pháp luật](https://vbpl.vn/).
+- Thông tư 73/2024/TT-BCA (Điều 24 và mẫu số 01, đọc bản gốc; Điều 24 đã được sửa đổi, bổ sung bởi Thông tư 13/2025/TT-BCA) và Thông tư 38/2024/TT-BGTVT (tốc độ tối đa, Điều 6 và Điều 7, đối chiếu Công báo ngày 18/12/2024); tra văn bản gốc tại [Cơ sở dữ liệu quốc gia về văn bản pháp luật](https://vbpl.vn/).
 - Yêu cầu dữ liệu phản ánh đúng thời gian, địa điểm, hành vi và yêu cầu kiểm định thiết bị: theo các bài phổ biến pháp luật, chưa đối chiếu Công báo.
 
 ## Tóm lại

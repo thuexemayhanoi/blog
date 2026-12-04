@@ -61,7 +61,7 @@ Nếu con chưa đủ 18 tuổi, con chưa thể có giấy phép hạng A1, vì
 
 ### Có bằng nhưng không đúng hạng
 
-Có bằng A1 mà lái xe mô tô trên 125 cm3 quanh khu đô thị cũng là lái xe khi giấy phép không phù hợp loại xe. Chi tiết ở bài [lái xe máy không đúng hạng giấy phép](/an-toan-phap-ly/2026/10/15/lai-xe-may-khong-dung-hang-giay-phep-bi-xu-ly-the-nao-va-vi-sao-rac-roi-hon-khi/).
+Bằng A1 cấp theo Luật số 36/2024/QH15 (từ ngày 01/01/2025) chỉ dùng cho mô tô hai bánh đến 125 cm3; bằng A1 cấp trước ngày đó mà chưa đổi thì theo điểm a khoản 2 Điều 89 được tiếp tục lái xe từ 50 cm3 đến dưới 175 cm3. Lái xe vượt phạm vi hạng bằng của mình, dù chỉ quanh khu đô thị, cũng là lái xe khi giấy phép không phù hợp loại xe. Chi tiết ở bài [lái xe máy không đúng hạng giấy phép](/an-toan-phap-ly/2026/10/15/lai-xe-may-khong-dung-hang-giay-phep-bi-xu-ly-the-nao-va-vi-sao-rac-roi-hon-khi/).
 
 ### Cho người nhà mượn xe chạy loanh quanh
 

@@ -14,11 +14,13 @@ article_id: BLG-01934
 writer: W1
 ---
 
+Đặt cọc thuê xe máy bao nhiêu? Tại Thuê Xe Máy Hà Nội Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên), tiền cọc từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe; đây là khoản riêng, không cộng vào giá thuê, được hoàn theo hợp đồng sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan.
+
 Người thuê xe lần đầu thường hỏi hai câu liền nhau: đặt cọc thuê xe máy bao nhiêu và khi nào nhận lại. Tiền cọc là phần giữ uy tín giữa hai bên lạ nhau, nên hiểu rõ vai trò của nó, cách nhận lại tiền cọc thuê xe và những chi tiết cần lưu ý sẽ giúp kỳ thuê nhẹ nhàng hơn. Bài này trả lời dạng hỏi đáp cho người mới thuê lần đầu. Các câu hỏi về thủ tục được gom trong nhóm [hỏi đáp về thủ tục](/hoi-dap/hoi-dap-thu-tuc/).
 
 ## Đặt cọc thuê xe máy bao nhiêu là phổ biến
 
-Mức cọc thường phụ thuộc giá trị xe và thời gian thuê: xe số phổ thông có mức cọc thấp hơn xe tay ga, xe phân khối cao hoặc xe mới thì cọc cao hơn, và thuê dài ngày một số nơi giữ cọc cao hơn thuê vài giờ. Vì giá xe và chính sách mỗi nơi khác nhau, không có một con số chung cho mọi tiệm, nên cách chắc nhất là hỏi mức cọc cụ thể ngay khi hỏi giá thuê, kèm câu hỏi cọc nhận lại theo hình thức nào.
+Mức cọc thường phụ thuộc giá trị xe và thời gian thuê: xe số phổ thông có mức cọc thấp hơn xe tay ga, xe phân khối cao hoặc xe mới thì cọc cao hơn, và thuê dài ngày một số nơi giữ cọc cao hơn thuê vài giờ. Vì giá xe và chính sách mỗi nơi khác nhau, không có một con số chung cho mọi tiệm, nên cách chắc nhất là hỏi mức cọc cụ thể ngay khi hỏi giá thuê, kèm câu hỏi cọc nhận lại theo hình thức nào. Ví dụ ở Nguyễn Tú: Honda Wave cọc 2.000.000–3.000.000 đồng, Honda Click, Yamaha Mio 2.000.000 đồng, Honda Air Blade 3.000.000 đồng, xe tay ga 50cc 4.000.000 đồng, Honda Vision 4.000.000–5.000.000 đồng.
 
 Điểm đáng chú ý: cọc thường được giữ riêng khỏi tiền thuê, không trừ trực tiếp vào tiền thuê xe, để khi trả xe còn nguyên vẹn căn cứ hoàn trả. Hỏi rõ điều này tránh hiểu nhầm lúc nhận lại. Người thuê lần đầu ở Hà Nội hay hỏi thêm một câu nữa: cọc bằng tiền mặt hay chuyển khoản. Cả hai hình thức đều phổ biến, nhưng chuyển khoản có lợi thế tự lưu lại dấu vết trên tài khoản, còn tiền mặt thì cần biên nhận giấy có đủ chữ ký và con số, vì tin nhắn đôi khi không đủ thuyết phục khi hai bên nhớ khác nhau. Nếu nơi thuê chỉ nhận tiền mặt, việc viết biên nhận cẩn thận ngay tại chỗ, ghi rõ họ tên hai bên, số tiền và ngày nhận, là bước không nên lược bỏ.
 
@@ -44,6 +46,6 @@ Ba câu trả lời nhỏ này là phần giá trị nhất của sự chuẩn b
 
 ## Việc nên chuẩn bị trước khi thuê
 
-Mang theo giấy tờ tùy thân bản gốc, đặt câu hỏi về cọc ngay trong tin nhắn hỏi giá để có văn bản, và chụp lại toàn bộ giấy tờ xe cùng biên bản giao nhận lúc nhận xe. Người chuẩn bị đủ ba việc này gần như không bao giờ vướng rắc rối lúc trả xe ở Hà Nội hay bất kỳ nơi đâu.
+Mang theo giấy tờ tùy thân bản gốc, đặt câu hỏi về cọc ngay trong tin nhắn hỏi giá để có văn bản, và chụp lại toàn bộ giấy tờ xe cùng biên bản giao nhận lúc nhận xe. Nguyễn Tú không giữ giấy tờ gốc, chỉ xem và chụp lại để đối chiếu khi nhận xe. Người chuẩn bị đủ ba việc này gần như không bao giờ vướng rắc rối lúc trả xe ở Hà Nội hay bất kỳ nơi đâu.
 
 Nhóm [hỏi đáp](/hoi-dap/) có thêm các câu hỏi về giấy tờ cần mang khi thuê và cách chọn xe, còn nếu bạn sắp thuê xe cho chuyến đi tới, nhóm [thuê xe](/thue-xe/) gom các dòng xe máy quanh Hà Nội cho bạn so sánh và chọn gói hợp với lịch trình của mình.

@@ -25,7 +25,7 @@ Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử nó
 
 - Giấy phép phải **đã được tích hợp** vào ví giấy tờ của chính bạn; ảnh chụp thẻ không tính.
 - Tài khoản phải mở được ngay lúc cần.
-- Hạng phải phù hợp với chiếc xe đang lái.
+- Bằng phải phù hợp với xe, còn hiệu lực và còn điểm, không chỉ có tên trong ví giấy tờ.
 
 Luật dùng chữ "có thể", nên tích hợp chỉ là thêm một lựa chọn, không buộc ai phải bỏ thẻ cứng.
 
@@ -70,7 +70,7 @@ Hai lỗi đầu tự sửa được bằng cách tạo yêu cầu mới. Lỗi 
 
 Tích hợp xong mới là nửa việc. Đặt thẻ cạnh màn hình, soát họ tên, ngày sinh, số giấy phép, hạng, ngày cấp. Lệch một chữ hay một con số thì hỏi lại cơ quan cấp.
 
-Với người thuê xe, dòng quan trọng nhất là hạng. Theo Điều 57 Luật 36/2024/QH15, hạng A1 dành cho mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc động cơ điện công suất đến 11 kW; xe vượt mức đó cần hạng A. Wave hay Vision nằm trong nhóm A1, còn một số dòng tay ga như Air Blade có phiên bản trên 125 cm3. Khi đặt xe, hỏi cửa hàng dung tích của đúng chiếc bạn sẽ nhận rồi so với hạng trên VNeID.
+Với người thuê xe, dòng quan trọng nhất là hạng. Theo Điều 57, A1 cấp từ 01/01/2025 cho mô tô hai bánh đến 125 cm³ hoặc công suất điện đến 11 kW. A1 cấp trước ngày này xem điều khoản chuyển tiếp Điều 89, kể cả trường hợp đã đổi/cấp lại. Wave hay Vision nằm trong nhóm A1, còn một số dòng tay ga như Air Blade có phiên bản trên 125 cm3. Khi đặt xe, hỏi cửa hàng dung tích của đúng chiếc bạn sẽ nhận rồi so với hạng trên VNeID.
 
 Nếu ứng dụng hiển thị điểm của giấy phép, xem luôn số điểm còn lại. Khoản 3 Điều 58 quy định giấy phép bị trừ hết điểm thì không được điều khiển phương tiện theo giấy phép đó.
 
@@ -83,7 +83,7 @@ Khoản 3 Điều 56 chỉ có ích khi điện thoại mở được lúc bị 
 - **Giữ thẻ cứng trong ví** cho chuyến dài hoặc khi không chắc về điện thoại.
 - **Không cầm máy khi xe đang chạy.** Có hiệu lệnh dừng thì tấp vào lề an toàn, tắt máy rồi mới mở ứng dụng.
 
-Ví dụ một khách ở Cầu Giấy hẹn nhận xe Vision ở Bồ Đề sáng thứ Bảy. Tối thứ Năm mở VNeID thấy ví chưa có bằng lái, gửi yêu cầu ngay thì còn kịp chờ kết quả; để sáng thứ Bảy mới làm thì chỉ còn cách quay về lấy thẻ. Cách xử lý khi bị dừng xe có trong bài [bị dừng kiểm tra giấy tờ khi đi xe máy thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/bi-dung-kiem-tra-giay-to-khi-di-xe-thue/).
+Ví dụ một khách ở Cầu Giấy hẹn nhận xe Vision ở Bồ Đề sáng thứ Bảy. Tối thứ Năm mở VNeID thấy ví chưa có bằng lái, có thể gửi yêu cầu ngay nhưng không mặc định kịp đồng bộ trước ngày nhận xe. Nếu ví chưa hiện, chuẩn bị bằng vật lý còn hiệu lực. Cách xử lý khi bị dừng xe có trong bài [bị dừng kiểm tra giấy tờ khi đi xe máy thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/bi-dung-kiem-tra-giay-to-khi-di-xe-thue/).
 
 ## Khi nhận xe ở cửa hàng Long Biên
 

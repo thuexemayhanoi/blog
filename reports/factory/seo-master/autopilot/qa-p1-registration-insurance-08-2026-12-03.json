@@ -1,0 +1,92 @@
+{
+  "parent_sha": "f5e73c2debe8bbf71ab869e04a2301561dd42344",
+  "canonical_verify": {
+    "ok": true,
+    "checked": 2,
+    "problems": []
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "all_pr_backups": 11,
+  "protected_frontmatter_unchanged": true,
+  "reopened_prior_passed_articles": 0,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 78,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "release": "PARTIAL_BLOCKED",
+  "quality_gate": "NOT_RUN_FOR_THIS_BATCH",
+  "site_build": {
+    "jekyll": true,
+    "timezone": "UTC",
+    "internal_links": true,
+    "faq": true,
+    "urls": true,
+    "seo_regressions": true,
+    "focused": {
+      "BLG-05163": {
+        "render": true,
+        "canonical": "/an-toan-phap-ly/2026/10/15/bien-so-xe-may-bi-mo-cong-gay-hoac-roi-mat-thu-tuc-cap-doi-cap-lai-bien-danh-cho/",
+        "frontmatter_unchanged": true,
+        "lastmod": "2026-12-03T20:40:43+07:00"
+      },
+      "BLG-06116": {
+        "render": true,
+        "canonical": "/an-toan-phap-ly/2026/10/24/bao-hiem-xe-may-het-han-vai-ngay-moi-phat-hien-co-bi-coi-la-chua-co-bao-hiem-mua/",
+        "frontmatter_unchanged": true,
+        "lastmod": "2026-12-03T20:40:43+07:00"
+      }
+    }
+  },
+  "browsers": {
+    "chromium": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "webkit": {
+      "PASS": 133,
+      "FAIL": 0
+    }
+  },
+  "browser_environment_limit": {
+    "firefox": "NOT_RUN: Firefox startup failed before opening any test page (Could not find profile folder). No Firefox PASS claimed for this batch."
+  },
+  "secret_findings": 0,
+  "all_pr_backup_article_checks": 76
+}

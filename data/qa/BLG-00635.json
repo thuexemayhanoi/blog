@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1259,
+  "word_count": 1315,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-09-28-phat-nguoi-la-gi-va-xe-may-co-bi-khong.md",
-  "content_sha256": "94b24dba9df6542fd715c49297fb1c6c73a30b1ab560ca7869d681d5ab98a7d6",
+  "content_sha256": "30fd9d4c5cd3ac4a68a1e76345cfd2abd61f2faf3ec259c61da68a4ed8577f69",
   "matrix_row_sha256": "ccba83fb0ee7824ab14f13d72a435f6f447e0f108009c3972d7f2d0d0cce7f5b",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -79,5 +79,39 @@
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
     "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); chat diem doc lap xay ra luc rescored_at"
+  },
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O4",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console 08/10–30/11: đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts và nguồn đã đối chiếu; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-o4",
+    "revised_at": "2026-12-04T07:25:18+00:00",
+    "previous_evidence_sha256": "f672088058d4c66bb4be827d80ad65d03bbecb3a67b0806f211ce72b8e77d229",
+    "previous_content_sha256": "94b24dba9df6542fd715c49297fb1c6c73a30b1ab560ca7869d681d5ab98a7d6",
+    "previous_matrix_row_sha256": "ccba83fb0ee7824ab14f13d72a435f6f447e0f108009c3972d7f2d0d0cce7f5b",
+    "new_content_sha256": "30fd9d4c5cd3ac4a68a1e76345cfd2abd61f2faf3ec259c61da68a4ed8577f69",
+    "edit_count": 5,
+    "edits_sha256": "7f554482636aa0398babf394ddf16de9fb2eed93fb9f91fba7bf7f1b62eabb19",
+    "chars_changed": 800,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "bd0f3d53997803ac3c62bf1a2b0d2d9229c8ab81",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
   }
 }

@@ -19,7 +19,7 @@ Nhiều người lần đầu nhận chiếc abs air blade 160 thấy chữ ABS 
 
 ## ABS Air Blade 160 làm gì và không làm gì
 
-Trước hết cần nói rõ: không phải chiếc Air Blade 160 nào cũng có ABS. Tùy phiên bản, có xe được trang bị ABS cho bánh trước, có xe không. Khi nhận xe thuê, hãy hỏi thẳng tiệm chiếc mình nhận thuộc bản nào, và nhìn đồng hồ khi bật khóa xem có đèn báo ABS hay không.
+Trước hết cần nói rõ: Honda công bố ABS bánh trước trên Air Blade 160 đời 2026. Không dùng thông số đó để suy ra trang bị của xe khác đời hoặc bản 125. Khi nhận xe thuê, hãy hỏi thẳng tiệm chiếc mình nhận thuộc bản nào, và nhìn đồng hồ khi bật khóa xem có đèn báo ABS hay không.
 
 Với bản có ABS, hệ thống chỉ theo dõi bánh trước. Bóp phanh trước quá mạnh so với độ bám mặt đường thì bánh trước ngừng quay trong khi xe vẫn lao tới, gọi là bó cứng. Bánh bó cứng thì mất lái và xe dễ trượt ngã. ABS phát hiện bánh trước sắp bó và nhả bớt rồi ép lại áp lực phanh liên tục trong tích tắc, để bánh vẫn lăn và bạn vẫn giữ được hướng lái.
 
@@ -69,8 +69,7 @@ Bóp phanh bình thường trên đường khô sẽ không thấy rung. Nếu n
 Cách tập:
 
 1. Chạy chậm, bóp cả hai phanh dừng hẳn vài lần để quen lực tay.
-2. Tăng nhẹ tốc độ, bóp tay phải mạnh dần, chú ý cảm giác tay phanh.
-3. Thấy tay rung thì giữ lực và tay lái thẳng tới khi xe dừng.
+2. Giữ tốc độ thấp và tập dừng có kiểm soát. Không cố phanh gấp chỉ để kích hoạt ABS.
 
 Mục đích là để không hoảng khi gặp rung lần đầu. Bài [tập làm quen Honda Air Blade trong ba mươi phút ở chỗ vắng](/xe-may/2026/10/13/tap-lam-quen-honda-air-blade-trong-30-phut-o-cho-vang-truoc-khi-ra-pho-dong/) có thêm bài tập ga và lái.
 
@@ -88,7 +87,7 @@ ABS hay can thiệp ở chỗ độ bám đột ngột thay đổi:
 
 Trên nhiều xe có ABS, đèn báo ABS sáng lên khi bật khóa điện và tắt sau khi xe lăn bánh một đoạn ngắn. Đó là bước tự kiểm tra; khi nhận xe, để ý xem đèn có tắt sau khi chạy thử hay không.
 
-Nếu đèn báo ABS sáng lên trong lúc đang chạy, hoặc sáng mãi không tắt, hãy coi như hệ thống ABS có thể không làm việc. Phanh vẫn ăn, nhưng bánh trước có thể bó nếu bóp mạnh. Lúc đó:
+Nếu đèn báo ABS sáng lên trong lúc đang chạy, hoặc sáng mãi không tắt, hãy coi như hệ thống ABS có thể không làm việc. Không mặc định phanh còn bình thường chỉ dựa vào đèn báo. Lúc đó:
 
 - Giảm tốc, chạy thận trọng, phanh sớm và nhẹ tay hơn.
 - Dừng ở chỗ an toàn, không tự tháo chỉnh cụm phanh.
@@ -98,4 +97,6 @@ Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00
 
 ## Tóm lại
 
-ABS trên Air Blade 160, ở bản được trang bị, là lưới an toàn cho bánh trước: tay phanh rung là bình thường, cứ giữ lực và tay lái thẳng. Nó không lo cho bánh sau và không thay kỹ năng, nên tay trái vẫn phải làm việc. Xem thêm các bài về dòng xe này tại [chuyên mục Honda Air Blade](/xe-may/honda-air-blade/) và các bài chọn, dùng xe khác ở [chuyên mục xe máy](/xe-may/).
+ABS trên Air Blade 160, là hỗ trợ cho bánh trước. Một nhịp rung khi ABS can thiệp có thể bình thường; rung kéo dài hoặc đèn báo bất thường cần kiểm tra. Khi phanh để dừng, cứ giữ lực và tay lái thẳng. Nó không lo cho bánh sau và không thay kỹ năng, nên tay trái vẫn phải làm việc. Xem thêm các bài về dòng xe này tại [chuyên mục Honda Air Blade](/xe-may/honda-air-blade/).
+
+Các bài chọn, dùng xe khác ở [chuyên mục xe máy](/xe-may/).

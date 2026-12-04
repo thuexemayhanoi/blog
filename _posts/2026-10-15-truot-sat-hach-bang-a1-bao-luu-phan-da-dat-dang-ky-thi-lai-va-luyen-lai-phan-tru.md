@@ -35,7 +35,7 @@ Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 có hi
 
 Khoản 1 Điều 62 nói giấy phép lái xe được cấp cho người dự sát hạch có kết quả đạt yêu cầu. Hình thức, nội dung, quy trình sát hạch do Bộ trưởng Bộ Công an quy định, theo khoản 7 Điều 61 trong văn bản hợp nhất số 55/VBHN-VPQH.
 
-Vì vậy chuyện phần nào được bảo lưu, bao lâu, tính từ ngày nào nằm trong thông tư của Bộ Công an, không nằm trong luật. Thông tư 12/2025/TT-BCA từng điều chỉnh việc này; theo thông báo của cơ quan công an, văn bản đó đã được thay bằng Thông tư 108/2026/TT-BCA từ ngày 01/7/2026. Chúng tôi chưa đối chiếu được toàn văn thông tư mới nên không nêu con số thời hạn bảo lưu. Đừng dựa vào một con số đọc trên mạng mà bỏ qua bước hỏi lại.
+Theo điểm c khoản 1 Điều 12 Thông tư 108/2026/TT-BCA (hiệu lực từ 01/7/2026), lý thuyết đã đạt được bảo lưu một năm từ ngày đạt. Bài thực hành số 1 đã đạt chỉ được bảo lưu trong thời gian còn lại của phần lý thuyết. Hỏi trung tâm về ngày hết hạn và giấy khám sức khỏe còn hiệu lực khi đăng ký thi lại.
 
 ## Bảo lưu kết quả sát hạch A1: những câu cần hỏi trung tâm
 

@@ -1,0 +1,54 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "Nhóm định danh và giấy tờ; bản nháp lô sau",
+  "reason": "Đối chiếu VBHN 55 Điều 56/57/89 và Luật Cư trú/TT116; chưa áp dụng, tiếp tục đọc NĐ69/320 và không suy diễn menu.",
+  "patches": {
+    "BLG-04587": {
+      "edits": [
+        {
+          "old": "Hạng phải phù hợp với chiếc xe đang lái.",
+          "new": "Bằng phải phù hợp với xe, còn hiệu lực và còn điểm, không chỉ có tên trong ví giấy tờ.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "Theo Điều 57 Luật 36/2024/QH15, hạng A1 dành cho mô tô hai bánh có dung tích xi-lanh đến 125 cm3 hoặc động cơ điện công suất đến 11 kW; xe vượt mức đó cần hạng A.",
+          "new": "Theo Điều 57, A1 cấp từ 01/01/2025 cho mô tô hai bánh đến 125 cm³ hoặc công suất điện đến 11 kW. A1 cấp trước ngày này xem điều khoản chuyển tiếp Điều 89, kể cả trường hợp đã đổi/cấp lại.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "gửi yêu cầu ngay thì còn kịp chờ kết quả; để sáng thứ Bảy mới làm thì chỉ còn cách quay về lấy thẻ.",
+          "new": "có thể gửi yêu cầu ngay nhưng không mặc định kịp đồng bộ trước ngày nhận xe. Nếu ví chưa hiện, chuẩn bị bằng vật lý còn hiệu lực.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ]
+    },
+    "BLG-04608": {
+      "edits": [
+        {
+          "old": "Luật Cư trú số 68/2020/QH14 quy định việc thông báo lưu trú, và cơ sở lưu trú là bên thực hiện thông báo cho khách.",
+          "new": "Theo Điều 30 Luật Cư trú (đã sửa bởi Luật 118/2025/QH15), cơ sở lưu trú thực hiện thông báo cho khách; hỏi trước cần cung cấp thông tin gì của trẻ, không mặc định một loại giấy dùng được ở mọi nơi.",
+          "note": "https://xaydungchinhsach.chinhphu.vn/mot-so-diem-moi-co-ban-cua-luat-cu-tru-sua-doi-va-thong-tu-116-2026-tt-bca-119260714094901372.htm"
+        },
+        {
+          "old": "Người lái vẫn phải mang đủ giấy phép lái xe, giấy đăng ký xe và chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự",
+          "new": "Người lái cần đăng ký xe và chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự; với mô tô cần GPLX phù hợp, còn hiệu lực và còn điểm; người lái xe gắn máy không cần GPLX",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ]
+    },
+    "BLG-04588": {
+      "edits": [
+        {
+          "old": "Mất điện thoại nghĩa là cách thứ hai tạm thời không dùng được, chỉ còn giấy tờ bản gốc.",
+          "new": "Nếu không truy cập được tài khoản, dùng giấy tờ vật lý hợp lệ. Với xe đang thế chấp, Điều 56 có quy định bộ giấy thay chứng nhận đăng ký bản gốc; ảnh chụp giấy tờ không tự thay được bộ đó.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "Ví dụ một khách đi từ Hoàn Kiếm sang Bồ Đề trả xe, gần tới cầu Chương Dương mới phát hiện mất máy, thẻ để ở khách sạn. Quãng còn lại ngắn, khách mượn máy gọi báo cửa hàng rồi chạy chậm về điểm trả. Nếu đang ở tận Hà Đông thì nên gửi xe, lấy giấy tờ trước.",
+          "new": "Quãng còn lại ngắn không phải lý do chạy tiếp khi thiếu giấy tờ cần có. Dừng ở nơi hợp lệ, gọi cửa hàng để thống nhất nơi gửi, nhờ mang giấy tờ hoặc người có đủ điều kiện đến hỗ trợ.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ]
+    }
+  }
+}

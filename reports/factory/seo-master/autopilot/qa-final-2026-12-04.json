@@ -1,0 +1,70 @@
+{
+ "schema": "qa-final/1",
+ "date": "2026-12-04",
+ "head_tested": "e0698a08553486a671cc273be1bbf5d427a83b33",
+ "note": "Bằng chứng nghiệm thu cục bộ trước khi đẩy; Quality Gate đúng HEAD và production ghi riêng sau merge",
+ "jekyll_build": {
+  "engine": "jekyll 3.10.0",
+  "html_pages": 8563,
+  "exit": 0
+ },
+ "checks": {
+  "check-built-links": "PASS",
+  "faq_parity_check": "PASS (8563 trang, 0 lỗi)",
+  "check-slug-redirects": "PASS (registry 1408, 0 lỗi)",
+  "check-site-urls": "PASS (0 lỗi)",
+  "check-regressions": "PASS 10/10"
+ },
+ "validate_full": {
+  "live_sitemap": true,
+  "errors": 0,
+  "warnings": 0
+ },
+ "iss08_regression": {
+  "posts": 6340,
+  "zero_body_links": 0,
+  "body_internal_links": 32131
+ },
+ "revise_backups_in_pr": {
+  "verified": 34,
+  "failed": 0
+ },
+ "browser_functional_qa": {
+  "chromium": "133/133 PASS",
+  "firefox": "133/133 PASS",
+  "webkit": "133/133 PASS"
+ },
+ "secret_scan": {
+  "tool": "gitleaks 8.21.2",
+  "scope": "git log --all",
+  "result": "no leaks found"
+ },
+ "soak_recovery": {
+  "test": "scripts/factory/tests/test_soak_recovery.py",
+  "result": "OK",
+  "purity_tracked_changes": 0
+ },
+ "publish_verify_local": {
+  "watchdog": "HEALTHY_IDLE",
+  "verify_full": "PASS",
+  "refill_gates": "PASS (selftest 10)",
+  "sitemap_plan": "OK",
+  "generator_drift": "none",
+  "working_tree": "clean"
+ },
+ "unit_tests": {
+  "test_legal_notices": "OK",
+  "test_revise_published": "OK",
+  "test_price_notices": "OK",
+  "test_price_phrases": "OK"
+ },
+ "matrix": {
+  "todo_in_scope": 0,
+  "blocked_owner": 20,
+  "classification": {
+   "KEEP": 7709,
+   "QA_PASS": 833,
+   "BLOCKED": 20
+  }
+ }
+}

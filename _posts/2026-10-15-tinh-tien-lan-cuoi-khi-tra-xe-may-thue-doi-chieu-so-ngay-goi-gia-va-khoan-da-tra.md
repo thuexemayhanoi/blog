@@ -34,15 +34,15 @@ Viết gọn thành một dòng: còn phải trả bằng tiền thuê cộng ph
 
 Lấy mốc nhận xe từ tin nhắn xác nhận hoặc giấy nhận xe, đừng dựa vào trí nhớ. Một ngày thuê thường tính tròn hai mươi bốn giờ từ mốc nhận, nên số ngày không nhất thiết bằng số tờ lịch bạn đã đi qua.
 
-Ví dụ: nhận xe thứ Năm lúc 11 giờ sáng, trả thứ Hai lúc 10 giờ sáng. Đếm theo mốc giờ, đó là bốn ngày, vì bạn trả trước khi ngày thứ năm bắt đầu. Nếu bạn trả lúc 3 giờ chiều thứ Hai thì đã quá mốc bốn tiếng, và phần quá giờ được tính theo cách cửa hàng đã báo khi đặt xe.
+Ví dụ: nhận xe thứ Năm lúc 11 giờ sáng, trả thứ Hai lúc 10 giờ sáng. Nếu hai bên đã chốt thuê bốn kỳ 24 giờ, 11 giờ thứ Hai là giờ trả; 10 giờ vẫn trong hạn, còn 15 giờ muộn bốn tiếng. Cách tính khoản quá giờ theo thỏa thuận khi đặt.
 
 Mức tính cụ thể cho phần quá giờ không có con số chung, hãy xác nhận trực tiếp với cửa hàng. Các kiểu phụ thu thường gặp khi về muộn có trong bài [phụ thu khi trả xe máy thuê muộn giờ](/thue-xe/2026/10/10/phu-thu-khi-tra-xe-may-thue-muon-gio/).
 
 ## Bước 2: Đối chiếu gói giá với đúng dòng xe
 
-Giá ngày đã niêm yết của cửa hàng Nguyễn Tú:
+Giá tham khảo theo các kỳ thuê trên bảng giá Nguyễn Tú:
 
-- Honda Wave: 150.000 đ một ngày.
+- Honda Wave: 150.000 đ/ngày; 700.000 đ/tuần; 900.000–1.200.000 đ/tháng.
 - Honda Vision: 200.000 đ một ngày; gói tuần 1.000.000 đ; gói tháng 1.800.000 đến 2.000.000 đ.
 - Honda Air Blade: 200.000 đ một ngày; gói tuần 1.000.000 đ; gói tháng 1.500.000 đ.
 - Honda Click hoặc Yamaha Mio: 150.000 đ một ngày; gói tuần 700.000 đ; gói tháng 900.000 đến 1.200.000 đ.

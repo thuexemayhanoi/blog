@@ -1,0 +1,54 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "Nháp nhóm nồng độ cồn sau lô 19; chưa áp dụng",
+  "reason": "Bỏ cam kết thời gian, kết quả kiểm tra đầu và diễn giải hình sự suy đoán",
+  "patches": {
+    "BLG-05141": {
+      "edits": [
+        {
+          "old": "Theo Viện Quốc gia về Lạm dụng rượu và Nghiện rượu Hoa Kỳ (NIAAA), sau một ly tiêu chuẩn, nồng độ cồn trong máu đạt đỉnh trong khoảng 30 tới 45 phút.",
+          "new": "Viện Quốc gia về Lạm dụng rượu và Nghiện rượu Hoa Kỳ (NIAAA) lưu ý cồn trong máu vẫn có thể tăng sau khi đã ngừng uống. Không dùng thời gian từ ly cuối để suy ra lúc an toàn lái xe.",
+          "note": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+        },
+        {
+          "old": "Trong 10 tới 30 phút chạy về, nồng độ cồn trong máu có thể vẫn tiếp tục tăng",
+          "new": "Trên đường về, nồng độ cồn trong máu vẫn có thể tăng",
+          "note": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+        },
+        {
+          "old": "Từ các dữ liệu này có thể suy ra: người uống dồn mấy ly cuối rồi lên xe ngay đang ở phần đi lên của đường cong.",
+          "new": "Không thể biết nồng độ đang tăng hay giảm chỉ từ thời điểm vừa dứt ly; uống dồn rồi lên xe ngay không làm giảm rủi ro.",
+          "note": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+        }
+      ]
+    },
+    "BLG-05142": {
+      "edits": [
+        {
+          "old": "áp dụng từ kết quả đo được đầu tiên",
+          "new": "phân mức xử phạt theo hành vi và kết quả kiểm tra được cơ quan có thẩm quyền ghi nhận",
+          "note": "https://chinhphu.vn/default.aspx?classid=1&docid=212167&pageid=27160"
+        },
+        {
+          "old": "rồi hôm sau mới lấy xe.",
+          "new": "rồi quay lại lấy xe bằng phương án an toàn; không mặc định qua một đêm là có thể lái.",
+          "note": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+        }
+      ]
+    },
+    "BLG-05143": {
+      "edits": [
+        {
+          "old": "Dự thảo Bộ luật Hình sự sửa đổi đang được Quốc hội xem xét năm 2026 chưa có hiệu lực.",
+          "new": "Quốc hội đã thông qua Bộ luật Hình sự sửa đổi ngày 20/11/2026, hiệu lực từ 01/03/2027; các điều nêu ở đây là của bộ luật đang áp dụng tại thời điểm 04/12/2026.",
+          "note": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-bo-luat-hinh-su-sua-doi-119261120180805487.htm"
+        },
+        {
+          "old": "Nhưng khi đã ngồi cùng bàn nhậu, khó nói là mình không biết bạn đã uống.",
+          "new": "Ngồi cùng bàn nhậu không tự chứng minh yếu tố biết rõ theo luật; trách nhiệm cần căn cứ tình tiết và chứng cứ cụ thể. Dù vậy, đừng giao xe cho người đã uống.",
+          "note": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-135-vbhn-vpqh-46165-58891?format=pdf#page=71"
+        }
+      ]
+    }
+  }
+}

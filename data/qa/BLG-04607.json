@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1260,
+  "word_count": 1283,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-16-giay-phep-lai-xe-co-dung-thay-the-can-cuoc-de-chung-minh-nhan-than-duoc-khong.md",
-  "content_sha256": "733e9d717ab272d372acc346ad16d72d0b10f17662035c7e7adeefa4439bf531",
+  "content_sha256": "51769ead18bf5ee0265b04a14a84e79a0530a2f95129a8cd64502917f2d7d6d3",
   "matrix_row_sha256": "0d1b43cc31d2adb3bf55a85e6bb363790fcc5032b0afce53cbc68952c2e0eacb",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T04:41:55+00:00"
+  "published_at": "2026-10-16T04:41:55+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Phân loại xe 50cc, căn cước, giấy phép bay dân dụng và sát hạch A",
+    "reason": "Lô 16: xử lý hồi quy ISS-03 và 3 TODO P1 theo văn bản hiện hành, không đổi trường khóa.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: P1 pháp lý, optimize, ISS-03 và hồi quy",
+    "batch_id": "20261204-p1-legal-links-16",
+    "revised_at": "2026-12-04T01:43:25+00:00",
+    "previous_evidence_sha256": "319da517658859aee7b222fb9ccc547fc0be5001615191b63ea86297161b1417",
+    "previous_content_sha256": "733e9d717ab272d372acc346ad16d72d0b10f17662035c7e7adeefa4439bf531",
+    "previous_matrix_row_sha256": "0d1b43cc31d2adb3bf55a85e6bb363790fcc5032b0afce53cbc68952c2e0eacb",
+    "new_content_sha256": "51769ead18bf5ee0265b04a14a84e79a0530a2f95129a8cd64502917f2d7d6d3",
+    "edit_count": 5,
+    "edits_sha256": "2b2c499633788387e4510d648920503860eaed6879f8ba9272afbce31291ee99",
+    "chars_changed": 1231,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "f541bd3caeb6f5df92791e071688afa23228d79b",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

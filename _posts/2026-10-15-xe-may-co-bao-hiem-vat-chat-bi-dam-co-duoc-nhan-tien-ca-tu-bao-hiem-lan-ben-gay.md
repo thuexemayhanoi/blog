@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Nhận bồi thường hai lần xe máy là điều có người ở Hà Nội thắc mắc khi xe có bảo hiểm vật chất bị người khác đâm hỏng: doanh nghiệp bảo hiểm trả một khoản, người gây tai nạn cũng đề nghị đền, vậy có được nhận cả hai cho cùng một chỗ hỏng không. Họ cũng hỏi nếu đã nhận tiền của người gây tai nạn trước thì còn đòi bảo hiểm được không. Bài đọc Điều 16, 49, 51 và 54 của Luật Kinh doanh bảo hiểm và Điều 584, 585 của Bộ luật Dân sự, nói điều bài không kết luận và gợi ý cách chuẩn bị. Bài đọc đến ngày 21/10/2026 và quy định có thể được sửa đổi. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Nhận bồi thường hai lần xe máy cho cùng một chỗ hỏng không phải điều luật hướng tới, theo cách bài đọc Điều 16 khoản 3 Luật Kinh doanh bảo hiểm: số tiền nhận không vượt thiệt hại thực tế, trừ khi hợp đồng có thỏa thuận khác.
+
+Tình huống ở đây hẹp: xe có bảo hiểm vật chất bị người khác đâm hỏng ở Hà Nội, bảo hiểm trả một khoản, người gây tai nạn cũng đề nghị đền, có khi đã đền trước khi bạn báo bảo hiểm. Bài đọc Điều 16, 49, 51 và 54 của Luật Kinh doanh bảo hiểm và Điều 584, 585 của Bộ luật Dân sự, nói điều bài không kết luận và gợi ý cách chuẩn bị. Bài đọc đến ngày 21/10/2026 và quy định có thể được sửa đổi. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu số tiền bồi thường, không nêu phí bảo hiểm và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -61,7 +63,7 @@ Báo doanh nghiệp bảo hiểm sớm và hỏi bằng văn bản cách xử l�
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Việc tiệm có bảo hiểm vật chất cho xe thuê hay không, ai nhận tiền khi xe thuê bị đâm, và xử lý thế nào nếu thông báo vi phạm gửi về biển số xe thuê: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Tiệm không kèm bảo hiểm cho người thuê xe. Việc xe thuê có bảo hiểm vật chất hay không, ai nhận tiền khi xe thuê bị đâm, và xử lý thế nào nếu thông báo vi phạm gửi về biển số xe thuê: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
 
 Đây là thông tin chung, có thể thay đổi, không thay tư vấn pháp lý riêng. Xem thêm các bài khác trong mục [bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/) và trang [an toàn và pháp lý](/an-toan-phap-ly/).
 

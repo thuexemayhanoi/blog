@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Mua bảo hiểm xe máy online là cách nhiều người ở Hà Nội chọn vì tiện: mở ứng dụng ngân hàng hay ví điện tử, nhập thông tin xe rồi nhận giấy trên điện thoại. Nhưng có người nhập nhầm số khung, nhận giấy mà không biết lưu ở đâu, hoặc lo bị kiểm tra không có giấy in. Họ hỏi cần nhập gì, giấy điện tử có hợp lệ không và nếu mua nhầm hai lần thì sao. Bài đọc Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới và Điều 56 của Luật Trật tự, an toàn giao thông đường bộ, nói điều bài không kết luận và gợi ý cách chuẩn bị. Bài đọc đến ngày 21/10/2026 và quy định có thể được sửa đổi. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Mua bảo hiểm xe máy online qua ứng dụng cần làm kỹ ba việc: nhập biển số, số khung, số máy theo giấy đăng ký xe, kiểm tra tên doanh nghiệp bảo hiểm ghi trên giấy, và lưu giấy chứng nhận điện tử ở nơi mở được khi không có mạng.
+
+Nhiều người ở Hà Nội chọn cách này vì tiện: mở ứng dụng ngân hàng hay ví điện tử, nhập thông tin xe rồi nhận giấy trên điện thoại. Nhưng có người nhập nhầm số khung, nhận giấy mà không biết lưu ở đâu, hoặc lo bị kiểm tra không có giấy in. Họ hỏi cần nhập gì, giấy điện tử có hợp lệ không và nếu mua nhầm hai lần thì sao. Bài đọc Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới và Điều 56 của Luật Trật tự, an toàn giao thông đường bộ, nói điều bài không kết luận và gợi ý cách chuẩn bị. Bài đọc đến ngày 21/10/2026 và quy định có thể được sửa đổi. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu phí bảo hiểm, không nêu số tiền bồi thường và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -23,7 +25,7 @@ Bài không nêu phí bảo hiểm, không nêu số tiền bồi thường và 
 
 Điều 56 khoản 1 điểm d của Luật Trật tự, an toàn giao thông đường bộ, theo văn bản hợp nhất 55/VBHN-VPQH, viết khi tham gia giao thông người lái xe phải mang theo chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới. Khoản 3 viết giấy tờ đã tích hợp vào tài khoản định danh điện tử thì có thể xuất trình qua tài khoản. Nguồn: [bản hợp nhất Luật 36/2024](https://vanban.chinhphu.vn/?docid=217295&pageid=27160). Nội dung có thể thay đổi, hãy kiểm tra bản hiện hành.
 
-Bài diễn đạt lại. Bài không biết giấy bảo hiểm của bạn đã tích hợp vào tài khoản hay chưa.
+Bài diễn đạt lại. Theo câu chữ khoản 3, việc xuất trình bảo hiểm xe máy bắt buộc online qua tài khoản định danh điện tử được nêu cho giấy tờ đã tích hợp vào tài khoản đó. Bài không biết giấy bảo hiểm của bạn đã tích hợp vào tài khoản hay chưa.
 
 ## Mua ở đâu: doanh nghiệp được phép triển khai
 

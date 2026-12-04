@@ -35,7 +35,7 @@ Hai biển cùng hình tròn, cùng ghi số km/h, nên lướt qua rất dễ n
 | Nhóm biển | Biển cấm | Biển hiệu lệnh |
 | Hình thức | Nền trắng, viền đỏ, số đen | Nền xanh lam, số trắng |
 | Ý nghĩa | Không chạy nhanh hơn số ghi | Không chạy chậm hơn số ghi khi đường thuận lợi |
-| Biển kết thúc | DP.134 hoặc biển tốc độ khác | R.307 có vạch chéo đỏ |
+| Biển kết thúc | DP.134 hoặc biển tốc độ khác | R.307; có thể dùng DP.135 nếu đồng thời hết nhiều lệnh cấm |
 
 Mẹo nhớ: viền đỏ là trần, nền xanh là sàn. Nếu hai biển đặt cùng cột, xe phải chạy trong khoảng giữa hai con số. Biển tối đa ghép theo làn được giải thích ở bài [biển ghép tốc độ tối đa theo làn và theo loại xe](/an-toan-phap-ly/2026/10/16/bien-ghep-toc-do-toi-da-theo-lan-va-theo-loai-xe-nguoi-di-xe-may-doc-o-nao-tren/).
 
@@ -43,7 +43,7 @@ Trong phố, xe máy hiếm gặp R.306; biển này thường dùng ở cao t�
 
 ## Biển hết tốc độ tối thiểu R.307 và phạm vi hiệu lực
 
-Yêu cầu chạy không dưới số trên R.306 kéo dài từ chỗ đặt biển tới biển hết tốc độ tối thiểu R.307. Chưa thấy R.307 thì đừng tự coi là hết đoạn chỉ vì đường bớt xe. Trường hợp qua nút giao nên đối chiếu nguyên văn quy chuẩn.
+R.307 báo hết hiệu lực R.306; quy chuẩn cho dùng DP.135 nếu đồng thời hết hiệu lực nhiều biển cấm khác. Đừng tự coi là hết đoạn chỉ vì đường bớt xe. Trường hợp qua nút giao nên đối chiếu nguyên văn quy chuẩn.
 
 Qua R.307, bạn quay về quy tắc chung: không vượt biển P.127 nếu có, hoặc mức tối đa chung theo Thông tư 38/2024/TT-BGTVT. Không còn mức sàn, nhưng chạy chậm vẫn phải đúng làn.
 
@@ -75,11 +75,11 @@ QCVN 41:2024/BGTVT nêu: xe có tốc độ tối đa theo quy định của nh�
 
 ### Lỡ vào nhánh dẫn lên tuyến dành cho ô tô
 
-Ở cửa ngõ Hà Nội, đường dẫn lên cầu hoặc đường trên cao và đường gom cho xe máy thường tách nhánh rất gần nhau. Vành đai 3 trên cao và cầu Thanh Trì cấm xe máy; từ Long Biên sang nội thành bên kia sông Hồng, xe máy đi cầu Long Biên, Chương Dương hoặc Vĩnh Tuy. Đầu nhánh có biển cấm xe máy hoặc biển nền xanh ghi số kèm biển chỉ lên cao là dấu hiệu đi nhầm. Đừng quay đầu ngược chiều; đi sát phải, ra ở lối gần nhất hoặc theo hướng dẫn của lực lượng chức năng. Xem thêm bài [biển đường cao tốc phía trước và lối lên cao tốc](/an-toan-phap-ly/2026/10/16/bien-duong-cao-toc-phia-truoc-va-loi-len-cao-toc-cach-nguoi-di-xe-may-nhan-ra-de/).
+Ở cửa ngõ Hà Nội, đường dẫn lên cầu hoặc đường trên cao và đường gom cho xe máy thường tách nhánh rất gần nhau. Đừng suy lệnh cấm ở đường trên cao sang toàn bộ cầu Thanh Trì; tại mỗi nhánh và từng phần đường, đọc biển cấm, biển phân làn trước khi đi vào. Đầu nhánh có biển cấm xe máy hoặc biển nền xanh ghi số kèm biển chỉ lên cao là dấu hiệu đi nhầm. Đừng quay đầu ngược chiều; đi sát phải, ra ở lối gần nhất hoặc theo hướng dẫn của lực lượng chức năng. Xem thêm bài [biển đường cao tốc phía trước và lối lên cao tốc](/an-toan-phap-ly/2026/10/16/bien-duong-cao-toc-phia-truoc-va-loi-len-cao-toc-cach-nguoi-di-xe-may-nhan-ra-de/).
 
 ### Trên cầu cho phép xe máy
 
-Giả sử phần đường xe máy có biển R.306, hãy giữ ga đều không dưới số ghi, đi sát làn phải. Không có biển tối thiểu cũng đừng chạy 20 km/h giữa làn trên dốc cầu để chụp ảnh sông Hồng; xuống hết cầu, tìm chỗ dừng hợp lệ rồi hãy lấy điện thoại.
+Giả sử phần đường xe máy có biển R.306, giữ tốc độ không dưới số ghi khi điều kiện thuận lợi và an toàn; giảm tốc nếu mưa, tắc đường hoặc tầm nhìn không bảo đảm. Không có biển tối thiểu cũng đừng chạy 20 km/h giữa làn trên dốc cầu để chụp ảnh sông Hồng; xuống hết cầu, tìm chỗ dừng hợp lệ rồi hãy lấy điện thoại.
 
 ## Xử phạt và thói quen nên giữ
 

@@ -19,7 +19,7 @@ Khách thuê xe dài hạn sống cùng ông bà, bố mẹ lớn tuổi hay h�
 
 ## Xe máy chở người cấp cứu không phải xe ưu tiên
 
-Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, quy định quyền ưu tiên của một số loại xe tại Điều 27. Theo nội dung mà nhiều nguồn tra cứu trích khớp nhau, danh sách có xe chữa cháy đi làm nhiệm vụ, xe quân sự và xe công an đi làm nhiệm vụ khẩn cấp, xe cứu thương đang thực hiện nhiệm vụ cấp cứu, cùng một số nhóm khác như xe làm nhiệm vụ khắc phục sự cố thiên tai. Những xe này phải phát tín hiệu ưu tiên theo quy định.
+Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, quy định quyền ưu tiên của một số loại xe tại Điều 27. Theo khoản 1 Điều 27 trong văn bản hợp nhất 55/VBHN-VPQH, danh sách xe ưu tiên có xe chữa cháy đi làm nhiệm vụ, xe quân sự, công an, kiểm sát đi làm nhiệm vụ khẩn cấp, xe cứu thương đang thực hiện nhiệm vụ cấp cứu, cùng một số nhóm khác như xe làm nhiệm vụ khắc phục sự cố thiên tai. Những xe này phải phát tín hiệu ưu tiên theo quy định.
 
 Xe máy của gia đình chở người bệnh không nằm trong danh sách đó. Điều này có nghĩa là:
 
@@ -29,7 +29,7 @@ Xe máy của gia đình chở người bệnh không nằm trong danh sách đ�
 
 ### Còn chuyện tình thế cấp thiết
 
-Khoản 1 Điều 11 Luật Xử lý vi phạm hành chính số 15/2012/QH13, đã sửa đổi bởi Luật số 67/2020/QH14, ghi không xử phạt khi vi phạm trong tình thế cấp thiết. Nhưng đây là việc cơ quan chức năng xem xét sau sự việc, theo diễn biến cụ thể, không phải giấy phép để vượt đèn đỏ. Một cú vượt đèn với người bệnh ngồi sau rất dễ biến một ca cấp cứu thành hai.
+Khoản 1 Điều 11 Luật Xử lý vi phạm hành chính số 15/2012/QH13 (đã được sửa đổi, bổ sung nhiều lần, trong đó có Luật số 67/2020/QH14 và Luật số 88/2025/QH15) ghi không xử phạt khi vi phạm trong tình thế cấp thiết. Nhưng đây là việc cơ quan chức năng xem xét sau sự việc, theo diễn biến cụ thể, không phải giấy phép để vượt đèn đỏ. Một cú vượt đèn với người bệnh ngồi sau rất dễ biến một ca cấp cứu thành hai.
 
 ## Được chở mấy người khi đưa người bệnh đi cấp cứu
 
@@ -37,11 +37,11 @@ Khoản 1 Điều 33 của luật quy định:
 
 > "Người lái xe mô tô hai bánh, xe gắn máy chỉ được chở một người, trừ những trường hợp sau thì được chở tối đa hai người: a) Chở người bệnh đi cấp cứu; b) Áp giải người có hành vi vi phạm pháp luật; c) Trẻ em dưới 12 tuổi; d) Người già yếu hoặc người khuyết tật."
 
-Hiểu theo câu chữ, khi chở người bệnh đi cấp cứu, bạn được chở tối đa hai người ngồi sau, tức trên xe có ba người kể cả người lái. Cách ngồi hợp lý là người bệnh ngồi giữa, người nhà ngồi sau cùng ôm giữ. Người già yếu cũng thuộc trường hợp được chở tối đa hai người, nên đưa ông bà đi khám định kỳ cùng một người kèm vẫn đúng luật.
+Hiểu theo câu chữ, khi chở người bệnh đi cấp cứu, bạn được chở tối đa hai người ngồi sau, tức trên xe có ba người kể cả người lái. Cách ngồi hợp lý là người bệnh ngồi giữa, người nhà ngồi sau cùng ôm giữ. Người già yếu cũng thuộc trường hợp được chở tối đa hai người, nên chở ông hoặc bà đi khám định kỳ cùng một người kèm vẫn đúng luật.
 
 ### Mũ bảo hiểm vẫn cần đội
 
-Khoản 2 Điều 33 viết: "Người lái xe, người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy phải đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách." Câu chữ khoản này không có ngoại lệ riêng; phần xử phạt chi tiết do Nghị định 168/2024/NĐ-CP quy định. Thực tế, mũ là thứ bảo vệ đầu người bệnh nếu xe ngã, nên cứ đội khi người bệnh đội được. Cách chọn mũ đúng chuẩn có ở bài [mũ bảo hiểm đạt chuẩn và quy định đội mũ](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-va-quy-dinh-doi-mu/).
+Khoản 2 Điều 33 viết: "Người lái xe, người được chở trên xe mô tô hai bánh, xe mô tô ba bánh, xe gắn máy phải đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia và cài quai đúng quy cách." Câu chữ khoản này không có ngoại lệ riêng. Phần xử phạt nằm ở Nghị định 168/2024/NĐ-CP (đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP): điểm i khoản 2 Điều 7 loại trừ trường hợp chở người bệnh đi cấp cứu khỏi lỗi chở người ngồi sau không đội mũ, còn người lái vẫn phải đội. Thực tế, mũ là thứ bảo vệ đầu người bệnh nếu xe ngã, nên cứ đội khi người bệnh đội được. Cách chọn mũ đúng chuẩn có ở bài [mũ bảo hiểm đạt chuẩn và quy định đội mũ](/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-va-quy-dinh-doi-mu/).
 
 ## Khi nào nên gọi 115 thay vì tự chở bằng xe máy
 

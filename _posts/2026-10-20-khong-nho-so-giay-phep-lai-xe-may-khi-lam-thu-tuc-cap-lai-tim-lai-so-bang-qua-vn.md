@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Mất ví, mất luôn tấm bằng lái xe máy, điện thoại cũng không còn ảnh chụp, đến lúc điền đơn cấp lại thì gặp dòng hỏi số giấy phép. Quên số giấy phép lái xe là chuyện rất thường, vì cả chục năm chẳng ai cần đọc dãy số ấy. Bài này chỉ các kênh chính thức để tìm lại số, và việc nên làm khi không tìm được, thay vì trả tiền cho dịch vụ tra cứu trôi nổi.
+Quên số giấy phép lái xe vẫn làm thủ tục cấp lại được, vì luật không bắt người đề nghị phải nhớ số bằng. Cách nhanh nhất là xem số trên VNeID hoặc VNeTraffic, mục "Ví giấy tờ", nếu giấy phép đã được tích hợp; nếu không, mang thẻ căn cước đến hỏi nơi tiếp nhận hồ sơ.
+
+Mất ví, mất luôn tấm bằng lái xe máy, điện thoại cũng không còn ảnh chụp, đến lúc điền đơn cấp lại thì gặp dòng hỏi số giấy phép. Quên số giấy phép lái xe là chuyện rất thường, vì cả chục năm chẳng ai cần đọc dãy số ấy. Đừng trả tiền cho dịch vụ tra cứu trôi nổi, nhất là khi họ đòi ảnh căn cước, mã OTP hay mật khẩu VNeID.
 
 ## Quên số giấy phép lái xe có làm lại bằng được không
 

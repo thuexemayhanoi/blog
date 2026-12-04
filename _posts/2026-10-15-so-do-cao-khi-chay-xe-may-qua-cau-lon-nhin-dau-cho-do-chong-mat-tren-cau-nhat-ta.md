@@ -88,7 +88,7 @@ Nếu chóng mặt kèm buồn nôn, ù tai, hoa mắt xảy ra cả khi không 
 
 Theo khoản 4 Điều 18 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 (có hiệu lực từ 01/01/2025), người lái xe không được dừng xe, đỗ xe trên cầu, trừ nơi tổ chức giao thông cho phép. Điều kiện áp dụng là cầu không có biển hay vạch cho phép dừng đỗ, nên hoảng thì đi tiếp, đừng dừng giữa cầu để định thần hay chụp ảnh.
 
-Cũng theo luật này, người lái xe phải chấp hành biển báo, vạch kẻ đường và đi đúng làn, đúng phần đường quy định. Cầu có làn riêng cho xe máy thì không lấn sang làn ô tô. Vi phạm được xử lý theo Nghị định 168/2024/NĐ-CP; bài không nêu mức phạt vì văn bản có thể đã được điều chỉnh.
+Cũng theo luật này, người lái xe phải chấp hành biển báo, vạch kẻ đường và đi đúng làn, đúng phần đường quy định. Cầu có làn riêng cho xe máy thì không lấn sang làn ô tô. Vi phạm được xử lý theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/08/2026); bài không nêu mức phạt, hãy kiểm tra mức hiện hành tại văn bản.
 
 Tra cứu tại [Hệ thống văn bản của Chính phủ](https://vanban.chinhphu.vn/) và [toàn văn Luật số 36/2024/QH15](https://thuvienphapluat.vn/van-ban/Giao-thong-Van-tai/Luat-trat-tu-an-toan-giao-thong-duong-bo-2024-so-36-2024-QH15-444251.aspx). Quy định và mức phạt có thể thay đổi, hãy kiểm tra văn bản mới nhất.
 

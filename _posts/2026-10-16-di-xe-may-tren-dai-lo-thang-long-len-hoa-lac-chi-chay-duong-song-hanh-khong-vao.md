@@ -62,7 +62,7 @@ Trước khi đi, đặt ứng dụng bản đồ ở chế độ xe máy. Dù v
 - Không quay đầu, không lùi, không cắt qua dải phân cách.
 - Bật xi nhan phải, giữ sát mép phải, chạy đều tay, không phanh gấp.
 - Ra ở lối ra gần nhất rồi tìm đường quay về đường song hành.
-- Chỉ dừng khi xe hỏng hoặc có nguy hiểm thật; khi đó dừng sát lề phải ở chỗ rộng, bật đèn cảnh báo nếu xe có, người đứng ra ngoài phần đường xe chạy.
+- Trên cao tốc chỉ dừng, đỗ ở nơi quy định; nếu sự cố hoặc bất khả kháng buộc phải dừng, báo hiệu nguy hiểm và làm theo hướng dẫn của Cảnh sát giao thông hoặc đơn vị quản lý tuyến. Không tự dừng giữa làn để đổi hướng.
 
 ## Đường song hành Đại lộ Thăng Long: đi thế nào cho an toàn
 
@@ -73,7 +73,7 @@ Trước khi đi, đặt ứng dụng bản đồ ở chế độ xe máy. Dù v
 - **Gió ngang:** đoạn đồng trống về phía Quốc Oai, Thạch Thất hay có gió thổi ngang. Giữ tay lái chắc, khép gối vào thân xe.
 - **Chiều tối:** một số đoạn ánh sáng không đều. Bật đèn từ lúc chạng vạng, lau kính mũ trước khi về.
 
-Một tình huống tôi hay gặp ở khách: đi tới gần nút giao, thấy dòng ô tô rẽ lên cầu vượt nên bám theo cho nhanh. Chỉ cần nhớ một câu: thấy biển có hình xe máy chỉ hướng nào thì đi hướng đó, còn lối lên dốc không có xe máy nào là không phải đường của bạn.
+Một tình huống tôi hay gặp ở khách: đi tới gần nút giao, thấy dòng ô tô rẽ lên cầu vượt nên bám theo cho nhanh. Đọc biển cấm và biển phân làn ở mỗi nhánh, không dựa vào hình xe máy đứng riêng hay việc phía trước có người đi xe máy. Nếu có phân luồng tạm thời, theo chỉ dẫn tại chỗ.
 
 ## Chuẩn bị trước khi lên Hòa Lạc, Ba Vì
 

@@ -1,0 +1,88 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1: đăng ký xe mới và phạm vi quy định thiết bị âm thanh",
+  "reason": "Đối chiếu Nghị định 168/2024/NĐ-CP Điều 14, 47, 48; Điều 33 VBHN 55/VBHN-VPQH và giải đáp BCA/Chính phủ, giữ front matter và link.",
+  "patches": {
+    "BLG-05179": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "ời.** Điểm a khoản 5 Điều 39 cho p",
+          "old": "ời.** Luật Trật tự, an toàn giao thông đường bộ, Điều 39 khoản 5, cho p"
+        },
+        {
+          "count": 1,
+          "new": "số tạm cho x",
+          "old": "số tạm thời cho x"
+        },
+        {
+          "count": 1,
+          "new": "xe**. Giấy tạm không tự cho phép bạn chạy về nhà: chỉ đi đúng tuyến, phạm vi và thời hạn đã ghi. Theo Điều ",
+          "old": "xe**. Theo Thông tư 79, Điều "
+        },
+        {
+          "count": 1,
+          "new": "iều 24 Thông tư 79:",
+          "old": "iều 24:"
+        },
+        {
+          "count": 1,
+          "new": "Khoản 4 Điều 7 Thông tư 79/2024/TT-BCA quy định thời hạn cấp đăng ký tạm: tối đa 8 giờ",
+          "old": "Thời gian giải quyết theo Thông tư 62/2026/TT-BCA là không quá 8 giờ"
+        },
+        {
+          "count": 1,
+          "new": "àm việc khi nộp trực tu",
+          "old": "àm việc nếu làm trực tu"
+        },
+        {
+          "count": 1,
+          "new": " việc khi nộp trực tuyến một phần hay trực tiếp. Thời hạn tính theo hồ sơ hợp lệ và việc nộp lệ phí nếu thuộc diện phải nộp.",
+          "old": " việc nếu làm trực tiếp. Có nộp lệ phí theo quy định."
+        },
+        {
+          "old": "Tịch thu xe chỉ áp dụng khi không chứng minh được nguồn gốc xe; với xe mới có hóa đơn và phiếu kiểm tra chất lượng xuất xưởng thì rủi ro chính là bị phạt và bị giữ xe.",
+          "new": "Tạm giữ không đồng nghĩa tịch thu. Với lỗi thiếu đăng ký, điểm b khoản 5 Điều 14 gắn việc tịch thu với việc không chứng minh được nguồn gốc xe.",
+          "count": 1
+        },
+        {
+          "old": "Xe được chở trên xe tải hay xe ba gác là hàng hóa, không phải đang tham gia giao thông.",
+          "new": "Nhờ cửa hàng giao xe bằng phương tiện phù hợp và chằng buộc chắc chắn; không tự chạy xe mới khi còn thiếu đăng ký hoặc biển số.",
+          "count": 1
+        }
+      ]
+    },
+    "BLG-04637": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "2. **Cài lộ trình và tắt giọng đọc trước khi chạy.** Nếu cần nhìn kỹ bản đồ hoặc đổi đường, tìm chỗ được phép dừng rồi mới xem hay thao tác.",
+          "note": "Điều 9 khoản 6 cấm dùng tay cầm và sử dụng thiết bị khi đang di chuyển; hướng dẫn an toàn không suy rộng thành quy định mọi ánh nhìn; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "2. **Gắn điện thoại lên giá đỡ chắc, tắt giọng đọc.** Liếc bản đồ ngắn như liếc gương, không chạm tay khi xe chạy."
+        },
+        {
+          "count": 1,
+          "new": "Trên đường phố, khoản 6 Điều 18 yêu cầu dừng sát lề phải theo chiều đi, không gây cản trở. Khoản 4 còn cấm dừng trên cầu trừ nơi được phép, trong phạm vi 5 m tính từ mép nơi giao nhau và trên phần đường dành cho người đi bộ qua đường.",
+          "note": "Điều 18 khoản 4 điểm c,g,h và khoản 6; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "Khoản 6 Điều 18 cho dừng sát lề đường, vỉa hè bên phải theo chiều đi, không gây cản trở; khoản 4 không cho dừng trên cầu, nơi đường giao nhau và phần đường người đi bộ qua đường."
+        },
+        {
+          "count": 1,
+          "new": "- **Loa bluetooth trên xe máy** kẹp ghi đông. Luật không gọi tên từng loại loa, nên đừng coi loa ngoài là ngoại lệ; tắt âm thanh chỉ đường trước khi xe chạy.",
+          "note": "Điểm c khoản 3 Điều 33 không liệt kê từng loại thiết bị; làm rõ giới hạn diễn giải, không sửa meta bị khóa; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "- **Loa bluetooth trên xe máy** kẹp ghi đông. Loa mở to giữa phố cổ còn làm bạn khó nghe còi phía sau."
+        },
+        {
+          "old": "Luật không định nghĩa thiết bị âm thanh, và tôi không khẳng định thay cơ quan chức năng từng trường hợp bị xử lý ra sao. Nhưng theo câu chữ, khó tìm lý do coi các kiểu sau là ngoại lệ:",
+          "new": "Điều 33 nêu quy tắc chung, không gọi tên riêng từng kiểu loa hoặc tai nghe. Các ví dụ dưới đây giúp bạn chọn cách đi an toàn, không phải kết luận mọi thiết bị đều bị xử lý giống nhau:",
+          "count": 1
+        },
+        {
+          "old": "Nhóm đi phượt hay dùng, vào phố vẫn là thiết bị âm thanh.",
+          "new": "Đừng coi việc giấu loa trong mũ là ngoại lệ. Cần trao đổi dài thì dừng ở nơi được phép.",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

@@ -17,13 +17,13 @@ Mức phạt nồng độ cồn xe máy mới nhất hiện được tính theo 
 
 ## Khung phạt hiện hành cho xe máy
 
-Theo khoản 6 Điều 7 Nghị định 168/2024/NĐ-CP, người điều khiển xe máy vi phạm nồng độ cồn bị xử phạt theo ba mức:
+Theo điểm a khoản 6, điểm b khoản 8 và điểm d khoản 9 Điều 7 Nghị định 168/2024/NĐ-CP, người điều khiển xe máy vi phạm nồng độ cồn bị xử phạt theo ba mức:
 
 - Mức 1: nồng độ cồn chưa vượt quá 50 miligam trong 100 mililít máu, hoặc chưa vượt quá 0,25 miligam trong một lít khí thở. Phạt tiền từ 2 triệu đồng đến 3 triệu đồng, kèm trừ điểm giấy phép lái xe theo quy định hiện hành.
 - Mức 2: nồng độ cồn vượt quá 50 miligam nhưng chưa vượt quá 80 miligam trong 100 mililít máu, hoặc vượt quá 0,25 miligam nhưng chưa vượt quá 0,4 miligam trong một lít khí thở. Phạt tiền từ 6 triệu đồng đến 8 triệu đồng.
 - Mức 3: nồng độ cồn vượt quá 80 miligam trong 100 mililít máu, hoặc vượt quá 0,4 miligam trong một lít khí thở. Phạt tiền từ 8 triệu đồng đến 10 triệu đồng và tước giấy phép lái xe từ 22 tháng đến 24 tháng.
 
-Khung phạt này được kế thừa và tổ chức lại từ Nghị định 100/2019/NĐ-CP trước đây, kèm cơ chế trừ điểm giấy phép lái xe theo chế độ mới; điểm khác biệt quan trọng nhất nằm ở nền tảng: từ 01/01/2025, mọi mức cồn đều bị cấm ở cấp luật, nên không còn tranh luận về ngưỡng cho phép. Cơ sở của quy định cấm là Luật Trật tự an toàn giao thông đường bộ 2024, nghiêm cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, đã được giới thiệu trong bài [quy định nồng độ cồn khi lái xe hiện hành](/an-toan-phap-ly/). Mức phạt có thể thay đổi theo văn bản mới, nên hãy kiểm tra nghị định hiện hành tại thời điểm tra cứu.
+Khung phạt này được kế thừa và tổ chức lại từ Nghị định 100/2019/NĐ-CP trước đây, kèm cơ chế trừ điểm giấy phép lái xe theo chế độ mới; nền tảng không đổi: không có ngưỡng cồn nào được phép khi lái xe. Cơ sở của quy định cấm là Luật Trật tự an toàn giao thông đường bộ 2024, nghiêm cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, đã được giới thiệu trong bài [quy định nồng độ cồn khi lái xe hiện hành](/an-toan-phap-ly/). Mức phạt có thể thay đổi theo văn bản mới, nên hãy kiểm tra nghị định hiện hành tại thời điểm tra cứu.
 
 ## Điểm dễ nhầm
 
@@ -35,13 +35,13 @@ Ba nhầm lẫn thường gặp khi đọc khung phạt:
 
 ## Hình thức bổ sung cần biết
 
-Ngoài phạt tiền, người vi phạm thuộc mức 1 và mức 2 bị trừ điểm giấy phép lái xe theo chế độ điểm hiện hành, còn ở mức 3 bị tước giấy phép lái xe 22 đến 24 tháng. Với người đi xe phục vụ công việc hoặc sinh hoạt hằng ngày ở Hà Nội, việc mất giấy phép lái theo tháng là hệ quả nặng hơn nhiều khoản tiền phạt, vì nó đảo lộn toàn bộ phương án di chuyển trong thời gian bị tước.
+Ngoài phạt tiền, người vi phạm thuộc mức 1 và mức 2 bị trừ điểm giấy phép lái xe (lần lượt 04 điểm và 10 điểm), còn ở mức 3 bị tước giấy phép lái xe 22 đến 24 tháng. Với người đi xe phục vụ công việc hoặc sinh hoạt hằng ngày ở Hà Nội, việc mất giấy phép lái theo tháng là hệ quả nặng hơn nhiều khoản tiền phạt, vì nó đảo lộn toàn bộ phương án di chuyển trong thời gian bị tước.
 
 Nếu đang đi xe thuê khi bị xử lý, bạn cần thông báo cho cửa hàng theo đúng trình tự trong bài [trình chủ xe thuê khi bị xử lý nồng độ cồn](/thue-xe/su-co/). Còn nếu định uống ở tiệc, cách an toàn nhất vẫn là không tự lái về sau đó, như kinh nghiệm đã chia sẻ trong bài [đi ăn uống có dùng đồ có cồn thì về nhà thế nào](/kinh nghiệm/2026/09/19/di-an-uong-co-con-ve-nha-the-nao/).
 
 ## Điểm chung của các kỳ quy định
 
-Dù theo Nghị định 100/2019/NĐ-CP trước đây hay Nghị định 168/2024/NĐ-CP hiện hành, cấu trúc ba mức vi phạm nồng độ cồn với xe máy đều được giữ nguyên tính chất: mỗi mức có khung tiền riêng, mức cao nhất kèm tước giấy phép lái xe, và không có mức nào được xem nhẹ. Các kỳ sửa đổi chỉ siết thêm, không nới ra, và từ khi Luật Trật tự an toàn giao thông đường bộ 2024 có hiệu lực, tranh cãi về ngưỡng cho phép chấm dứt hoàn toàn. Với người đi xe hằng ngày ở Hà Nội, cách đọc đúng của khung phạt không phải là tìm mức nào rẻ nhất, mà là hiểu rằng chỉ cần không dùng đồ có cồn trước khi lái thì cả ba mức không liên quan gì tới bạn.
+Dù theo Nghị định 100/2019/NĐ-CP trước đây hay Nghị định 168/2024/NĐ-CP hiện hành, cấu trúc ba mức vi phạm nồng độ cồn với xe máy đều được giữ nguyên tính chất: mỗi mức có khung tiền riêng, mức cao nhất kèm tước giấy phép lái xe, và không có mức nào được xem nhẹ. Các kỳ sửa đổi chỉ siết thêm, không nới ra, và luật hiện hành không chừa ngưỡng cồn nào cho người cầm lái. Với người đi xe hằng ngày ở Hà Nội, cách đọc đúng của khung phạt không phải là tìm mức nào rẻ nhất, mà là hiểu rằng chỉ cần không dùng đồ có cồn trước khi lái thì cả ba mức không liên quan gì tới bạn.
 
 ## Cách tránh dính khung phạt
 

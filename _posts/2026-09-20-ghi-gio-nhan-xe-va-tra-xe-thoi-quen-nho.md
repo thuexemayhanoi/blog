@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Trên hợp đồng thuê xe có hai con số quan trọng nhất mà người ta hay nhớ sai nhất: giờ nhận xe và giờ trả xe. Kỳ thuê tính theo ngày, và ngày thuê bắt đầu từ giờ bạn cầm chìa chứ không từ nửa đêm. Điều đó nghĩa là nhận xe lúc hai giờ chiều hôm nay thì hạn trả là hai giờ chiều của ngày cuối, không phải sáng sớm hay cuối giờ làm việc tùy tiện. Tranh luận về giờ trả là một trong các cuộc trao đổi phổ biến nhất giữa bên thuê và bên cho thuê, và gần như tất cả đều tránh được bằng một thói quen: ghi giờ lại. Bài viết này nói về thói quen nhỏ đó và mọi thứ nó giải quyết.
+Trên [hợp đồng thuê xe](/kinh%20nghi%E1%BB%87m/2026/09/19/hop-dong-thue-xe-may-can-co-nhung-gi/) có hai con số quan trọng nhất mà người ta hay nhớ sai nhất: giờ nhận xe và giờ trả xe. Kỳ thuê tính theo ngày, và ngày thuê bắt đầu từ giờ bạn cầm chìa chứ không từ nửa đêm. Điều đó nghĩa là nhận xe lúc hai giờ chiều hôm nay thì hạn trả là hai giờ chiều của ngày cuối, không phải sáng sớm hay cuối giờ làm việc tùy tiện. Tranh luận về giờ trả là một trong các cuộc trao đổi phổ biến nhất giữa bên thuê và bên cho thuê, và gần như tất cả đều tránh được bằng một thói quen: ghi giờ lại. Bài viết này nói về thói quen nhỏ đó và mọi thứ nó giải quyết.
 
 ## Cách giờ được tính trong một kỳ thuê
 

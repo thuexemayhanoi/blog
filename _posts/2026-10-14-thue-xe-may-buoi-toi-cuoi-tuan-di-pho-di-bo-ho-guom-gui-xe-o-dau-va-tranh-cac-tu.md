@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Tối thứ Bảy, bạn thuê một chiếc xe máy định chạy lên hồ Hoàn Kiếm dạo phố, nhưng chưa biết gửi xe phố đi bộ Hồ Gươm ở đâu, đường nào bị rào và lúc về nên đi hướng nào cho đỡ kẹt. Phố đi bộ đông vui, nhưng chỉ cần chọn sai hướng vào là mất nửa tiếng vòng vèo giữa rào chắn. Bài này đi theo đúng trình tự một buổi tối: nhận xe, chọn hướng vào, gửi xe, đi bộ và chạy về.
+Tối thứ Bảy, bạn thuê một chiếc xe máy định chạy lên hồ Hoàn Kiếm dạo phố, nhưng chưa biết gửi xe phố đi bộ Hồ Gươm ở đâu, đường nào bị rào và lúc về nên đi hướng nào cho đỡ kẹt. Câu trả lời ngắn cho người nhận xe thuê ở Long Biên: sang bằng cầu Chương Dương, gửi xe ở bãi có vé nằm ngoài vùng rào rồi đi bộ vào, lúc về chạy hướng Trần Quang Khải thay vì vòng qua phố cổ. Bài này đi theo đúng trình tự một buổi tối: nhận xe, chọn hướng vào, gửi xe, đi bộ và chạy về.
 
 ## Phố đi bộ Hồ Gươm hoạt động khi nào
 
@@ -25,9 +25,9 @@ Tuy vậy, khung giờ và phạm vi rào có thể thay đổi theo từng đ�
 
 ## Nhận xe thuê theo ngày cho một buổi tối cuối tuần
 
-Nếu chỉ cần xe cho một buổi tối, cách gọn nhất là thuê theo ngày và nhận xe vào buổi chiều. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Vì thế bạn không thể hẹn trả xe lúc tan phố đi bộ khuya được. Hãy hỏi rõ khi đặt: nhận chiều hôm nay thì trả vào giờ nào ngày hôm sau, và tính số ngày ra sao. Nếu muốn giao xe tới khách sạn, thời gian và chi phí giao nhận phải được xác nhận trước, và việc giao chỉ diễn ra trong giờ hoạt động.
+Nếu chỉ cần xe cho một buổi tối, cách gọn nhất là thuê theo ngày và nhận xe vào buổi chiều. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Vì thế bạn không thể hẹn trả xe lúc tan phố đi bộ khuya được. Một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe, nên nhận xe buổi chiều thì hạn trả là đúng giờ đó chiều hôm sau; hãy chốt rõ giờ trả khi đặt. Nếu muốn giao xe tới khách sạn, thời gian và chi phí giao nhận phải được xác nhận trước, và việc giao chỉ diễn ra trong giờ hoạt động.
 
-Một chiếc tay ga như Honda Vision là đủ: nhẹ, dễ dắt khi bãi chật. Trước khi rời tiệm, thử đèn pha, xi nhan, còi và hai phanh, vì bạn sẽ chạy về trong bóng tối. Nếu cần so sánh các kiểu thuê, xem thêm mục [thuê xe theo ngày](/thue-xe/thue-ngay/).
+Một chiếc tay ga như Honda Vision, giá 200.000 đồng/ngày, là đủ: nhẹ, dễ dắt khi bãi chật. Trước khi rời tiệm, thử đèn pha, xi nhan, còi và hai phanh, vì bạn sẽ chạy về trong bóng tối. Nếu cần so sánh các kiểu thuê, xem thêm mục [thuê xe theo ngày](/thue-xe/thue-ngay/).
 
 ## Chọn hướng vào để tránh đường cấm quanh hồ Gươm cuối tuần
 

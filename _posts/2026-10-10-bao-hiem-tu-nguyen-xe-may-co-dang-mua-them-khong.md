@@ -14,7 +14,9 @@ article_id: BLG-01919
 writer: W1
 ---
 
-Mỗi năm một lần, bạn đóng phí bảo hiểm trách nhiệm dân sự bắt buộc cho chiếc xe máy của mình và thường xem đó là xong phần bảo hiểm. Rồi một ngày đứng trước câu hỏi của nhân viên công ty bảo hiểm: có muốn gắn thêm gói tự nguyện không. Bảo hiểm tự nguyện cho xe máy đáng hay không đáng, câu trả lời phụ thuộc vào ba thứ: chiếc xe của bạn chạy nhiều hay ít, phần trần của gói bắt buộc có đủ cho các rủi ro bạn hay gặp, và điều khoản gói tự nguyện đó thực che những gì. Bài này đi từng câu một, theo góc nhìn của chủ xe đang cân nhắc. Tổng quan nhóm giấy tờ bảo hiểm nằm trong mục [bảo hiểm](/an-toan-phap-ly/bao-hiem/).
+Bảo hiểm tự nguyện cho xe máy đáng mua thêm khi bạn chạy nhiều, thường chở người ngồi sau hoặc xe còn mới, vì gói bắt buộc chỉ bồi thường cho bên thứ ba, không trả cho chính bạn và chiếc xe của bạn.
+
+Mỗi năm một lần, bạn đóng phí bảo hiểm trách nhiệm dân sự bắt buộc cho chiếc xe máy của mình và thường xem đó là xong phần bảo hiểm. Rồi một ngày đứng trước câu hỏi của nhân viên công ty bảo hiểm: có muốn gắn thêm gói tự nguyện không. Bảo hiểm tự nguyện cho xe máy đáng hay không đáng, câu trả lời phụ thuộc vào ba thứ: chiếc xe của bạn chạy nhiều hay ít, phần trần của gói bắt buộc có đủ cho các rủi ro bạn hay gặp, và điều khoản gói tự nguyện đó thực che những gì. Bài này đi từng câu một, theo góc nhìn của chủ xe đang cân nhắc, không phải của khách thuê xe. Tổng quan nhóm giấy tờ bảo hiểm nằm trong mục [bảo hiểm](/an-toan-phap-ly/bao-hiem/).
 
 ## Phần trần của gói bắt buộc: che được bao xa
 
@@ -32,7 +34,7 @@ Ba tầng đó ghép lại trả lời câu hỏi đáng mua khi nào. Chạy nh
 
 Phần lớn các tranh luận khi bồi thường không nằm ở giá trị gói, mà nằm ở bốn chỗ trong điều khoản mà người mua lướt qua:
 
-- Giảm khấu khấu trừ: nhiều gói chỉ trả phần thiệt hại vượt một mức khấu trừ nhất định, thiệt nhỏ thì bạn vẫn tự trả toàn bộ.
+- Mức khấu trừ: nhiều gói chỉ trả phần thiệt hại vượt một mức khấu trừ nhất định, thiệt nhỏ thì bạn vẫn tự trả toàn bộ.
 - Điều khoản loại trừ: các tình huống như chạy xe không đúng giấy phép, cho người khác mượn xe, hoặc thiệt hại do thiên tai dạng lũ lụt có thể nằm ngoài phạm vi.
 - Nguyên tắc xác định mức độ lỗi: với va chạm có lỗi chia đôi, phần bồi thường thân xe có thể bị tính theo tỷ lệ lỗi, không phải trả trọn.
 - Thủ tục và bộ chứng từ yêu cầu: gói tốt trên giấy có thể đòi nhiều bước chứng thực, và bạn nên hỏi trước mẫu biểu và thời hạn bồi thường trung bình.
@@ -41,8 +43,8 @@ Bốn chỗ đó nên được đọc kỹ ngay trong buổi tư vấn, hỏi th
 
 ## Chốt ra sao cho hợp với chừng đường đi của bạn
 
-Cách cân nhanh nhất: viết ra ba con số thực tế của chính bạn, gồm số cây số mỗi tuần, số lần chở người ngồi sau trong tháng, và giá trị hiện tại của chiếc xe. Ba con số này so với phí gói tự nguyện sẽ cho ra câu trả lời riêng của bạn, thay vì lời khuyên chung chung của người bán. Nhóm thường thấy đáng mua gồm người đi công tác xa bằng xe nhiều, người chạy phố giao hàng quanh năm, và người mới thuê xe dài hạn muốn giảm rủi ro tài chính giữa gói thuê.
+Cách cân nhanh nhất: viết ra ba con số thực tế của chính bạn, gồm số cây số mỗi tuần, số lần chở người ngồi sau trong tháng, và giá trị hiện tại của chiếc xe. Ba con số này so với phí gói tự nguyện sẽ cho ra câu trả lời riêng của bạn, thay vì lời khuyên chung chung của người bán. Nhóm thường thấy đáng mua gồm người đi công tác xa bằng xe nhiều, người chạy phố giao hàng quanh năm, và người vừa mua xe mới.
 
-Cũng lưu ý phần giấy tờ: giấy chứng nhận bảo hiểm tự nguyện nên được giữ chung với bộ giấy tờ xe, và khi thuê xe dài hạn, bạn nên hỏi cửa hàng xem gói hiện hành của xe là bắt buộc thôi hay đã có phần tự nguyện, để khỏi mua trùng. Quy định về mức trách nhiệm và phí bảo hiểm bắt buộc có thể thay đổi theo từng văn bản mới, nên trước khi chốt gói thêm, bạn nên đối chiếu thông tin mới nhất tại trang của Cục Cảnh sát giao thông https://www.csgt.vn/ hoặc văn bản chính thức của cơ quan quản lý.
+Cũng lưu ý phần giấy tờ: giấy chứng nhận bảo hiểm tự nguyện nên được giữ chung với bộ giấy tờ xe, và khi mua gói thêm, bạn nên so với giấy chứng nhận bắt buộc đang có xem phần nào đã được che, để khỏi mua trùng. Quy định về mức trách nhiệm và phí bảo hiểm bắt buộc có thể thay đổi theo từng văn bản mới, nên trước khi chốt gói thêm, bạn nên đối chiếu thông tin mới nhất tại trang của Cục Cảnh sát giao thông https://www.csgt.vn/ hoặc văn bản chính thức của cơ quan quản lý.
 
 Sau khi đã rõ phần pháp lý, nếu bạn đang cân nhắc giữa giữ xe cũ hay thuê xe theo tháng để giảm rủi ro, các bài trong nhóm [an toàn pháp lý](/an-toan-phap-ly/) giải thích thêm về giấy tờ và trách nhiệm khi lưu thông, còn các gói thuê quanh Hà Nội được điểm qua trong nhóm [thuê xe máy](/thue-xe/) để bạn so sánh tổng chi phí thực của hai hướng đi.

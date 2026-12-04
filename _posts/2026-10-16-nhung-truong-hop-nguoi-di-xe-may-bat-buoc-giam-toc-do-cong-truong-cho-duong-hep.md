@@ -30,7 +30,7 @@ Gom theo nhóm, người đi xe máy trong phố hay gặp nhất:
 - **Thời tiết, mặt đường:** trời mưa, sương mù, mặt đường trơn trượt, có đất đá, vật liệu rơi vãi (điểm m).
 - **Xe khác:** xe cùng chiều phía trước có tín hiệu xin đường hoặc tín hiệu khẩn cấp; có vật nuôi trên đường.
 
-Danh sách trên tôi tóm cho dễ nhớ, không chép nguyên văn. Luật đã được sửa đổi, bổ sung một số điều, nên khi cần trích chính xác hãy đọc văn bản hợp nhất ở cuối bài.
+Danh sách trên tôi tóm cho dễ nhớ, không chép nguyên văn. Luật đã được Luật số 118/2025/QH15 sửa đổi, bổ sung một số điều từ 01/7/2026 (khoản 3 Điều 12 không thuộc phần bị sửa), nên khi cần trích chính xác hãy đọc văn bản hợp nhất ở cuối bài.
 
 ## Cổng trường, chợ: giảm tốc độ khu đông dân cư
 
@@ -81,7 +81,7 @@ Quanh Hồ Gươm, khách du lịch hay vừa đi vừa nhìn điện thoại. T
 
 Mức tối đa trong Thông tư 38/2024/TT-BGTVT và nghĩa vụ giảm tốc ở khoản 3 Điều 12 là hai lớp riêng. Bạn có thể đúng con số trên biển mà vẫn quá nhanh so với tình huống.
 
-Một số hành vi liên quan, như không nhường đường cho người đi bộ ở nơi có vạch kẻ đường dành cho người đi bộ, có thể bị xử phạt theo Nghị định 168/2024/NĐ-CP. Tôi không nêu mức tiền vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Mức tối đa trong và ngoài đô thị có ở bài [quy định tốc độ xe máy trong đô thị và ngoài đô thị](/an-toan-phap-ly/2026/09/30/quy-dinh-toc-do-xe-may-trong-do-thi-va-ngoai-do-thi/).
+Một số hành vi liên quan, như chuyển hướng mà không nhường quyền đi trước cho người đi bộ ở nơi có vạch kẻ đường dành cho người đi bộ, có thể bị xử phạt theo Điều 7 Nghị định 168/2024/NĐ-CP (đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP, hiệu lực từ 15/08/2026). Khoản 10 Điều 7 còn xử phạt riêng hành vi không quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn theo quy định mà gây tai nạn giao thông. Tôi không nêu mức tiền vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Mức tối đa trong và ngoài đô thị có ở bài [quy định tốc độ xe máy trong đô thị và ngoài đô thị](/an-toan-phap-ly/2026/09/30/quy-dinh-toc-do-xe-may-trong-do-thi-va-ngoai-do-thi/).
 
 ## Lưu ý khi đi xe máy thuê
 

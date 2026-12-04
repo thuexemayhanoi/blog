@@ -17,7 +17,7 @@ Va chạm giữa xe máy với xe khác là tình huống không ai muốn nhưn
 
 ## Hai lớp bảo hiểm khi có va chạm
 
-Lớp thứ nhất là bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, quy định tại Nghị định 67/2023/NĐ-CP có hiệu lực từ ngày 06/09/2023. Lớp này chi trả cho thiệt hại mà xe gây ra cho bên thứ ba trong giới hạn trách nhiệm theo nghị định, ví dụ thiệt hại về sức khỏe, tính mạng của người bị tai nạn do xe gây ra, còn thiệt hại tài sản của bên thứ ba được chi trả trong giới hạn thấp hơn phần sức khỏe, tính mạng. Lớp bắt buộc không chi cho hư hỏng của chính chiếc xe và thương tích của người lái.
+Lớp thứ nhất là bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, quy định tại Nghị định 67/2023/NĐ-CP có hiệu lực từ ngày 06/09/2023, đã được sửa đổi, bổ sung bởi Nghị định 220/2026/NĐ-CP nhưng không thay đổi giới hạn trách nhiệm bảo hiểm xe cơ giới. Lớp này chi trả cho thiệt hại mà xe gây ra cho bên thứ ba trong giới hạn trách nhiệm theo nghị định, ví dụ thiệt hại về sức khỏe, tính mạng của người bị tai nạn do xe gây ra, còn thiệt hại tài sản của bên thứ ba được chi trả trong giới hạn thấp hơn phần sức khỏe, tính mạng. Lớp bắt buộc không chi cho hư hỏng của chính chiếc xe và thương tích của người lái.
 
 Lớp thứ hai là bảo hiểm tự nguyện, do chủ xe tự quyết định mua thêm. Trên thị trường hiện có các gói tự nguyện phổ biến cho xe máy: bảo hiểm tai nạn cho người ngồi trên xe, bảo hiểm vật chất cho bản thân chiếc xe, và bảo hiểm trách nhiệm dân sự tự nguyện mở rộng chi trả phần vượt giới hạn của lớp bắt buộc. Phí, mức chi trả, mức khấu trừ và điều khoản loại trừ thay đổi theo từng doanh nghiệp bảo hiểm, nên giá trị thật của gói tự nguyện nằm ở chi tiết điều khoản, không ở tên gọi.
 

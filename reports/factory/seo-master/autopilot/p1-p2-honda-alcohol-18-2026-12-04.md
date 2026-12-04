@@ -1,0 +1,14 @@
+# Honda, gửi xe hợp lệ và nồng độ cồn · Lô 18
+
+Đóng 8 TODO (5 P1, 3 P2). Còn 128 TODO (48 P1, 80 P2), 15 BLOCKED; 122 URL có thay đổi so với main. Chưa phát hành.
+
+- **BLG-01850**: Không bảo đảm có bãi ven chợ; hỏi điểm gửi hợp lệ đang mở, giá, giờ lấy và giữ đồ quý theo người. Nguồn: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf
+- **BLG-02348**: Dựng chống giữa khi đã dừng hẳn và tắt máy; tay phải giữ tay dắt, chọn nền phẳng, không dùng đà. Nguồn: https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=17
+- **BLG-03114**: Vision 2026: hệ thống cần đề, máy ấm và xe đã vượt 10 km/h, đèn sáng khi sẵn sàng; tắt khóa trước khi rời xe. Nguồn: https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=50 ; https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=51
+- **BLG-03884**: Theo sách Vision 2026: chiều vặn nắp, giới hạn mép dưới cổ bình, hai dấu thẳng hàng; báo nhân viên nếu tràn. Nguồn: https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=59 ; https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=60
+- **BLG-04959**: Wave Alpha: giảm ga trước khi sang số, không ép cần; không chạy thử khi chưa chắc cần hoạt động bình thường. Nguồn: https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf#page=35
+- **BLG-04437**: Không đồng nhất con số trên nhãn với kết quả đo của người lái; nếu nghi đã uống lẫn thì không tự lái. Nguồn: https://xaydungchinhsach.chinhphu.vn/uong-ruou-tu-hom-truoc-sang-hom-sau-lai-xe-di-lam-bi-phat-hien-co-nong-do-con-thi-co-bi-xu-phat-119260127165406697.htm
+- **BLG-05139**: Bỏ mốc tính giờ/ly và giả định sáng hôm sau lái được; tách mốc phân mức xử phạt và điều kiện tạm giữ. Nguồn: https://xaydungchinhsach.chinhphu.vn/uong-ruou-tu-hom-truoc-sang-hom-sau-lai-xe-di-lam-bi-phat-hien-co-nong-do-con-thi-co-bi-xu-phat-119260127165406697.htm ; https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-238-2026-nd-cp-sua-doi-quy-dinh-xu-phat-vi-pham-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe-119260630142033452.htm ; https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/truth-about-holiday-spirits
+- **BLG-05140**: Caffeine không làm hết cồn; nhắc mốc Điều 7 là để phân mức xử phạt, không phải ngưỡng được lái. Nguồn: https://www.cdc.gov/alcohol/about-alcohol-use/alcohol-caffeine.html ; https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-238-2026-nd-cp-sua-doi-quy-dinh-xu-phat-vi-pham-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe-119260630142033452.htm
+
+24 backup/101 ID không trùng, bản dựng UTC, full/live sitemap 0 lỗi và 0 cảnh báo, link/URL/FAQ 0 lỗi, regression 10/10. [47254950215](https://github.com/thuexemayhanoi/blog/actions/runs/47254950215) PASS trên HEAD cha; kiểm riêng HEAD mới.

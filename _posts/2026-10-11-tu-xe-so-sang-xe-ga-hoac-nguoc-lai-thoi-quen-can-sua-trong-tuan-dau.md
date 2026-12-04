@@ -15,11 +15,11 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Người quen xe số rồi lần đầu cầm xe ga thường thấy bỡ ngỡ vài phút đầu, và việc chuyển từ xe số sang xe ga khó nhất cũng chỉ nằm ở vài thói quen nhỏ: ga nằm ở cổ tay thay vì tại chỗ ga máy, không còn cần côn, và chiếc xe nặng hơn một chút. Ngược lại, người quen xe ga mà quay về xe số cũng vấp phải kiểu khó ngược lại. Tin tốt là mọi vướng mắc này đều gói gọn trong tuần đầu, và nếu biết trước thói quen nào cần sửa, việc đổi dòng xe còn nhanh hơn cả thời gian bạn nghĩ.
+Người quen xe số rồi lần đầu cầm xe ga thường thấy bỡ ngỡ vài phút đầu, và việc chuyển từ xe số sang xe ga khó nhất cũng chỉ nằm ở vài thói quen nhỏ: tăng giảm tốc chỉ còn ở cổ tay, không còn cần côn, và chiếc xe nặng hơn một chút. Ngược lại, người quen xe ga mà quay về xe số cũng vấp phải kiểu khó ngược lại. Bài này dành cho người vừa thuê một chiếc xe khác dòng mình quen, theo cả hai chiều, và cần lịch sửa thói quen theo từng ngày của tuần đầu: chỗ vắng trước, đường thật vào giờ vắng sau, giờ đi làm cuối cùng.
 
 ## Chuyển từ xe số sang xe ga: thói quen tay ga cần sửa đầu tiên
 
-Trên xe số, tay phải quen giữ ga gần bấm nghẹn rồi chỉnh bằng cổ tay; sang xe ga, mọi thao tác tăng giảm đều ở cổ tay, và cổ tay rất nhạy: vặn mạnh chút là xe lao tới. Ba ngày đầu, hãy tập thói quen vặn ga chậm rãi nửa vòng, đặc biệt lúc xuất phát từ chỗ đứng. Vặn đều còn giúp xe bám chắc hơn khi ra khỏi bãi gửi chật chội, một tình huống người quen xe số dễ bị động vì phản xạ vặn gấp cũ.
+Trên xe số, tay ga đi cùng nhịp sang số bằng chân; sang xe ga, mọi thao tác tăng giảm đều ở cổ tay, và cổ tay rất nhạy: vặn mạnh chút là xe lao tới. Ba ngày đầu, hãy tập thói quen vặn ga chậm rãi nửa vòng, đặc biệt lúc xuất phát từ chỗ đứng. Vặn đều còn giúp xe bám chắc hơn khi ra khỏi bãi gửi chật chội, một tình huống người quen xe số dễ bị động vì phản xạ vặn gấp cũ.
 
 Thói quen thứ hai là không còn côn: xe số quen dừng là bóp côn rồi gài số về một; xe ga không có gì để bóp, nên tay trái của bạn sẽ thấy trống trải, có khi phản xạ bóp một chiếc côn không tồn tại lúc hãm phanh. Để tay trái nắm yên ghi đông, không để hờ lên cần tưởng tượng. Thói quen thứ ba là phanh: phanh xe ga ăn mạnh hơn phanh xe số cũ, nên hãm nhẹ thôi cũng đủ, và nên hãm cả hai bánh theo tỉ lệ quen thuộc.
 
@@ -39,7 +39,7 @@ Dáng ngồi cũng đổi chút: xe số yên dốc và hơi gờ về phía tr�
 
 ## Ba lỗi mới chuyển dòng hay gặp ngoài đường
 
-Ngoài đường, ba lỗi mới chuyển dòng hay gặp là: thứ nhất, dừng đèn đỏ nhưng tay vẫn giữ ga khiến xe nhúc nhích tới, nên rèm phản xạ buông ga hẳn khi phanh; thứ hai, vào cua quen kiểu xe số là giảm số rồi rút ga, nay chỉ cần giảm tốc trước cua bằng phanh và giữ ga đều sau cua; thứ ba, đỗ dốc quên chốt chân chống hay để xe trôi vì quen phanh bằng côn mà xe ga không có. Ba lỗi này ai cũng gặp trong tuần đầu, nên đừng ngại khi thấy mình vụng: cứ đi chậm, nhắc lại ba lỗi trên trước buổi sáng đầu tiên, tới cuối tuần chúng gần như tự biến mất.
+Ngoài đường, ba lỗi mới chuyển dòng hay gặp là: thứ nhất, dừng đèn đỏ nhưng tay vẫn giữ ga khiến xe nhúc nhích tới, nên rèn phản xạ buông ga hẳn khi phanh; thứ hai, vào cua quen kiểu xe số là giảm số rồi rút ga, nay chỉ cần giảm tốc trước cua bằng phanh và giữ ga đều sau cua; thứ ba, đỗ dốc quên chốt chân chống hay để xe trôi vì quen phanh bằng côn mà xe ga không có. Ba lỗi này ai cũng gặp trong tuần đầu, nên đừng ngại khi thấy mình vụng: cứ đi chậm, nhắc lại ba lỗi trên trước buổi sáng đầu tiên, tới cuối tuần chúng gần như tự biến mất.
 
 ## Làm quen chiếc xe thuê trong tuần đầu
 
@@ -49,4 +49,4 @@ Người thuê dài hạn cũng nên đọc trước các chủ đề trong nhó
 
 Chốt lại, chuyển dòng xe là chuyện của phản xạ, và phản xạ chỉ cần vài ngày để đổi mới nếu bạn tập đúng cách: chỗ vắng trước, đường đông sau, và luôn dư khoảng an toàn trong tuần đầu. Sau tuần đó, xe ga hay xe số cũng chỉ còn là một chiếc xe, và việc còn lại của bạn là đi làm cho đúng giờ.
 
-Thuê Xe Máy Hà Nội Nguyễn Tú đặt tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội, mở cửa từ 09:00 tới 21:00 hằng ngày, cho khách thuê thử cả xe số lẫn xe ga và hướng dẫn thói quen chuyển dòng trong buổi nhận xe. Hãy gọi 0942 467 674 nếu bạn sắp chuyển từ xe số sang xe ga và cần một chiếc xe để làm quen suốt tuần đầu.
+Thuê Xe Máy Hà Nội Nguyễn Tú đặt tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội, mở cửa từ 09:00 tới 21:00 hằng ngày, cho thuê cả xe số lẫn xe tay ga theo ngày, tuần hoặc tháng. Hãy gọi 0942 467 674 nếu bạn sắp chuyển từ xe số sang xe ga và cần một chiếc xe để làm quen suốt tuần đầu.

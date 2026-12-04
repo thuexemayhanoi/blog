@@ -1,0 +1,103 @@
+{
+  "l2e": {
+    "BLG-00246": {
+      "url": "/kinh nghiệm/2026/09/19/gan-phu-kien-them-len-xe-thue-nen-hay-khong/",
+      "internal_destinations": 4
+    },
+    "BLG-00251": {
+      "url": "/chia sẻ/2026/09/19/giao-nhan-xe-ngay-mua/",
+      "internal_destinations": 4
+    },
+    "BLG-00254": {
+      "url": "/kinh nghiệm/2026/09/19/giay-to-can-mang-khi-di-xe-may-thuong-ngay/",
+      "internal_destinations": 3
+    },
+    "BLG-00270": {
+      "url": "/kinh nghiệm/2026/09/19/gui-xe-tam-khi-vao-lam-viec-lat-vat/",
+      "internal_destinations": 4
+    },
+    "BLG-00275": {
+      "url": "/kinh nghiệm/2026/09/19/het-xang-va-do-nham-loai-xang-khi-di-xe-thue/",
+      "internal_destinations": 5
+    },
+    "BLG-00278": {
+      "url": "/kinh nghiệm/2026/09/19/ho-so-ban-giao-va-phan-loai-tray-xuoc/",
+      "internal_destinations": 4
+    },
+    "BLG-00290": {
+      "url": "/kinh nghiệm/2026/09/19/kiem-tra-ga-de-may-coi-va-xi-nhan-khi-nhan-xe-thue/",
+      "internal_destinations": 4
+    },
+    "BLG-00296": {
+      "url": "/kinh nghiệm/2026/09/19/ky-nang-phanh-gap-an-toan-tren-xe-may/",
+      "internal_destinations": 3
+    },
+    "BLG-00297": {
+      "url": "/kinh nghiệm/2026/09/19/ky-nang-qua-cau-o-ha-noi-khi-di-xe-may-thue/",
+      "internal_destinations": 4
+    },
+    "BLG-00307": {
+      "url": "/du lịch/2026/09/19/lang-gom-bat-trang-bang-xe-may/",
+      "internal_destinations": 3
+    },
+    "BLG-00248": {
+      "url": "/chia sẻ/2026/09/19/ghi-gio-nhan-xe-va-tra-xe-thoi-quen-nho/",
+      "internal_destinations": 4
+    },
+    "BLG-00250": {
+      "url": "/kinh nghiệm/2026/09/19/giai-quyet-tranh-chap-hu-hong-khi-tra-xe-thue/",
+      "internal_destinations": 3
+    },
+    "BLG-00258": {
+      "url": "/kinh nghiệm/2026/09/19/giu-chia-khoa-xe-thue-kho-va-an-toan/",
+      "internal_destinations": 4
+    },
+    "BLG-00271": {
+      "url": "/kinh nghiệm/2026/09/19/gui-xe-thue-tai-chung-cu-va-toa-nha-van-phong/",
+      "internal_destinations": 4
+    },
+    "BLG-00276": {
+      "url": "/chia sẻ/2026/09/19/hieu-lam-pho-bien-ve-thue-xe-may-ha-noi/",
+      "internal_destinations": 4
+    },
+    "BLG-00283": {
+      "url": "/kinh nghiệm/2026/09/19/khi-nao-chon-xe-dien-thay-xe-xang/",
+      "internal_destinations": 4
+    },
+    "BLG-00291": {
+      "url": "/kinh nghiệm/2026/09/19/kiem-tra-xe-sau-khi-bi-nguoi-khac-dich-chuyen/",
+      "internal_destinations": 4
+    },
+    "BLG-00320": {
+      "url": "/chia sẻ/2026/09/19/mat-mu-bao-hiem-giua-ky-thue-xe/",
+      "internal_destinations": 3
+    }
+  },
+  "old_inventory_zero_candidates": 194,
+  "by_render": {
+    "NO_RENDERED_LINK": 3,
+    "HAS_RENDERED_LINK": 191
+  },
+  "by_scope": [
+    {
+      "matrix_status": "EXISTING",
+      "result": "HAS_RENDERED_LINK",
+      "count": 177
+    },
+    {
+      "matrix_status": "EXISTING",
+      "result": "NO_RENDERED_LINK",
+      "count": 3
+    },
+    {
+      "matrix_status": "PUBLISHED",
+      "result": "HAS_RENDERED_LINK",
+      "count": 10
+    },
+    {
+      "matrix_status": "REVIEW",
+      "result": "HAS_RENDERED_LINK",
+      "count": 4
+    }
+  ]
+}

@@ -14,7 +14,9 @@ article_id: BLG-01195
 writer: W3
 ---
 
-Cung đi đền Và chỉ chừng bốn mươi cây số, ngắn đến mức nhiều người chủ động chạy liền một mạch và coi chuyện nghỉ chân là thừa. Nghỉ chân đường đi đền Và vì thế là kiểu kỹ năng nhỏ đáng viết hẳn một bài: kinh nghiệm các chuyến đầu xuân cho thấy chính cung ngắn hay bị chạy gấp, người tới đền với tay lái chưa nóng và bụng đói, rồi đứng nắng trong lúc dòng người đông. Cách chia chuyến nửa ngày thành các nhịp nhỏ như sau: một mốc khởi động gần cuối đại lộ, một mốc tại thị xã Sơn Tây, và một mốc nhẹ trước khi vào khu đền.
+Nghỉ chân đường đi đền Và gói trong ba mốc ngắn: gần cuối đại lộ, tại thị xã Sơn Tây, và ở cụm quán sát đường vào khu đền, cũng là chỗ ngồi mát trước quãng về. Câu hỏi ở đây không phải đi đường nào hay mất bao lâu, mà là dừng ở đâu, dừng làm gì và trông xe ra sao.
+
+Cung đi đền Và chỉ chừng bốn mươi cây số, ngắn đến mức nhiều người chủ động chạy liền một mạch và coi chuyện nghỉ chân là thừa. Nghỉ chân đường đi đền Và vì thế là kiểu kỹ năng nhỏ đáng viết hẳn một bài: kinh nghiệm các chuyến đầu xuân cho thấy chính cung ngắn hay bị chạy gấp, người tới đền với tay lái chưa nóng và bụng đói, rồi đứng nắng trong lúc dòng người đông. Mỗi mốc dưới đây kèm việc cần làm tại chỗ và cách giữ xe.
 
 ## Mốc một: gần cuối đại lộ, dừng khởi động
 
@@ -40,7 +42,7 @@ Người đi một mình nên dừng ở quán có khách địa phương ngồi
 
 Đoàn đông đi đền đầu xuân cần một quy ước riêng cho các mốc: dừng theo kiểu kéo dây — xe sau không vượt xe trước để dừng — và đậu dọc theo lề theo hàng, không đậu chéo chắn lối xe địa phương. Trước khi đoàn rời quán, người cuối đếm đầu xe và bóp còi một tiếng xác nhận đủ người. Mùa lễ dòng xe vào đền dày, đoàn mất kỷ luật là nguyên nhân phổ biến nhất của việc tách nhau giữa các ngã rẽ không đèn.
 
-Mùa lễ còn thay đổi việc chọn mốc: quán sát cổng đền dễ chật từ sáng, nên đoàn nên ăn mặn hơn ở mốc hai thị xã và chỉ dừng mốc ba thật ngắn. Ngược lại ngày thường, các mốc gần đền vắng và thoáng, bạn có thể đảo thứ tự — dừng ngắn mốc một, ăn thật kỹ ở mốc hai gần đền — cho phù hợp nhịp riêng của chuyến.
+Mùa lễ còn thay đổi việc chọn mốc: quán sát cổng đền dễ chật từ sáng, nên đoàn nên ăn mặn hơn ở mốc hai thị xã và chỉ dừng mốc ba thật ngắn. Ngược lại ngày thường, các mốc gần đền vắng và thoáng, bạn có thể đảo thứ tự — dừng ngắn mốc hai, ăn thật kỹ ở mốc ba gần đền — cho phù hợp nhịp riêng của chuyến.
 
 ## Điểm phụ theo mùa và quãng về
 

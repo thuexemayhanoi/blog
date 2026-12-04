@@ -22,7 +22,7 @@ Giấy phép lái xe hạng A1 hiện được cấp theo Luật Trật tự, an
 
 Kỳ sát hạch A1 gồm hai phần bắt buộc: lý thuyết trên máy theo bộ câu hỏi chuẩn và thực hành trên sa hình, với nội dung bài thi do Thông tư 108/2026/TT-BCA quy định; kiểm tra các bài cụ thể tại đơn vị tổ chức sát hạch ngay khi nộp hồ sơ. Với phần thực hành, các đơn vị tổ chức sát hạch tại Hà Nội thường chuẩn bị sẵn xe đầu bài đạt tiêu chuẩn kỹ thuật, đồng đều cho mọi thí sinh trong cùng buổi thi. Vì vậy, thi bằng A1 bằng xe máy thuê không phải là một khâu bắt buộc trong quy trình: chiếc xe bạn thuê hay xe bạn sở hữu đều không đi vào sa hình thi ở đa số đơn vị.
 
-Tuy vậy, cách tổ chức giữa các địa bàn có thể khác nhau đôi chút. Nếu bạn đăng ký ở nơi yêu cầu thí sinh tự chuẩn bị xe cho phần thực hành, hãy hỏi rõ tiêu chuẩn xe được chấp nhận trước khi tính chuyện thuê. Trường hợp này không phổ biến, nhưng một câu hỏi đặt ra ngay lúc nộp hồ sơ giúp bạn tránh bị động vào sát hạch ngày, khi mọi sự chuẩn bị đã cạn thời gian.
+Xe dùng để sát hạch thuộc quyền sử dụng hợp pháp của đơn vị tổ chức. Hãy hỏi nơi đăng ký xem họ bố trí mẫu xe nào và có buổi làm quen xe trước ngày thi không; đừng thuê xe với mục đích tự mang vào phần thi.
 
 ## Xe thuê đi thi bằng lái: giá trị thật nằm ở giai đoạn luyện tập
 

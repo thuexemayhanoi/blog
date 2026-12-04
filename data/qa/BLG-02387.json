@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1082,
+  "word_count": 1160,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-11-mot-ngay-thue-xe-may-tinh-theo-24-gio-hay-theo-ngay-lich-nen-hoi-gi.md",
-  "content_sha256": "5ce5219592b75b3ff6f9d3fb9db7ea62247f8a0058feb478991bff76bc975972",
+  "content_sha256": "d86c382c68566de19a38022f3a1cb82be416cc7a11c233171577fc16c5db71b1",
   "matrix_row_sha256": "b1a1a39a90612b4688b6c486e32ba3661a41bfcad5ddcbe7df8849bc347a2750",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-11T19:11:52+00:00"
+  "published_at": "2026-10-11T19:11:52+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra DUP",
+    "reason": "Tách search intent giữa các bài cùng nhóm trùng truy vấn: đoạn mở đầu nêu rõ góc riêng, viết lại câu chung trùng ý bài chính theo tình huống của bài; không gộp, không chuyển hướng; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-dup-c",
+    "revised_at": "2026-12-04T06:35:04+00:00",
+    "previous_evidence_sha256": "e801357ff4e75275edbfce7b8888edc2fc95740384214e16a1898fc44f567cfb",
+    "previous_content_sha256": "5ce5219592b75b3ff6f9d3fb9db7ea62247f8a0058feb478991bff76bc975972",
+    "previous_matrix_row_sha256": "b1a1a39a90612b4688b6c486e32ba3661a41bfcad5ddcbe7df8849bc347a2750",
+    "new_content_sha256": "d86c382c68566de19a38022f3a1cb82be416cc7a11c233171577fc16c5db71b1",
+    "edit_count": 4,
+    "edits_sha256": "a38738af9cff2f54d4a41c4a8a802f6a98affdcd570fddcf49715cf5820856f8",
+    "chars_changed": 663,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "f78c909949bb9c3a53d210fafbac8786b9881a9d",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

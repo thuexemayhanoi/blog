@@ -13,6 +13,8 @@ child_id: C-THUE-THU-TUC
 article_id: BLG-00499
 ---
 
+Thủ tục thuê xe máy Hà Nội cho người lần đầu gồm bốn bước: hỏi giá theo kỳ hạn, chốt xe và tiền cọc, nhận xe trong khung 09:00 đến 21:00 kèm giấy tờ tùy thân, rồi trả xe đúng giờ hẹn.
+
 Lần đầu đi thuê xe, bạn lo lắng không biết phải mang gì, làm gì và liệu có bước nào dễ sai hay không. Bài này trình bày thủ tục thuê xe máy Hà Nội cho người mới theo đúng trình tự: chuẩn bị giấy tờ, hỏi giá và đặt xe, nhận xe, rồi trả xe. Mỗi bước đều là việc bạn có thể tự làm được ngay trong lần đầu tiên. Trước khi đi sâu vào từng phần, bạn có thể dừng lại vài giây để hình dung toàn bộ hành trình: chuẩn bị hồ sơ ở nhà, chốt giá qua điện thoại, nhận xe tại cửa hàng, dùng xe cho chuyến đi, và trả xe đúng giờ hẹn. Bốn chặng này lặp lại y hệt ở mọi lần thuê sau.
 
 ## Thủ tục thuê xe máy Hà Nội gồm những gì
@@ -25,7 +27,7 @@ Nếu bạn chưa chắc cần mang loại giấy tờ gì, có thể đọc tr�
 
 ## Chuẩn bị trước khi đến cửa hàng
 
-Người lần đầu thường chỉ nghĩ đến chuyện xe, nhưng ba việc chuẩn bị quan trọng hơn. Thứ nhất, xác định rõ nhu cầu: đi trong thành phố hay chạy chặng dài quanh Hà Nội, thuê theo ngày hay theo tuần. Thứ hai, chọn dòng xe phù hợp: Honda Wave cho nhu cầu gọn nhẹ, Honda Vision hay Honda Air Blade nếu bạn thích xe ga. Thứ ba, chuẩn bị sẵn giấy tờ tùy thân còn hiệu lực. Khách quanh khu Bồ Đề, Long Biên có thể ghé trực tiếp 112 Nguyễn Văn Cừ để xem xe trước khi chốt.
+Người lần đầu thường chỉ nghĩ đến chuyện xe, nhưng ba việc chuẩn bị quan trọng hơn. Thứ nhất, xác định rõ nhu cầu: đi trong thành phố hay chạy chặng dài quanh Hà Nội, thuê theo ngày hay theo tuần. Thứ hai, chọn dòng xe phù hợp: Honda Wave cho nhu cầu gọn nhẹ, Honda Vision hay Honda Air Blade nếu bạn thích xe ga. Thứ ba, chuẩn bị sẵn giấy tờ tùy thân còn hiệu lực; Nguyễn Tú chỉ xem và chụp lại để đối chiếu, không giữ bản gốc. Khách quanh khu Bồ Đề, Long Biên có thể ghé trực tiếp 112 Nguyễn Văn Cừ để xem xe trước khi chốt.
 
 Về giá, bạn nên hỏi rõ mức theo kỳ hạn thay vì chỉ hỏi "thuê một ngày bao nhiêu". Ví dụ với Honda Vision, mức tham khảo theo ngày là 200.000 đồng, theo tuần 1.000.000 đồng. Hỏi theo kỳ hạn giúp bạn so sánh đúng khi chuyến đi kéo dài. Mức giá niêm yết chi tiết cho từng dòng xe nằm tại [bảng giá](/bang-gia/).
 
@@ -37,7 +39,7 @@ Ngoài ra, nếu chuyến đi của bạn là dịp lễ hoặc cao điểm cu�
 
 ## Đặt cọc và những điều cần hỏi rõ
 
-Đặt cọc là phần khiến người mới bối rối nhất. Mỗi cửa hàng có quy định riêng về mức cọc và điều kiện hoàn trả, vì vậy cách duy nhất là hỏi trực tiếp trước khi đặt. Ba câu nên hỏi: cọc bao nhiêu, hoàn khi nào, và có khấu trừ gì nếu xe trầy xước nhẹ trong quá trình sử dụng bình thường. Ghi lại câu trả lời bằng tin nhắn để có căn cứ khi trả xe.
+Đặt cọc là phần khiến người mới bối rối nhất. Mỗi cửa hàng có quy định riêng về mức cọc và điều kiện hoàn trả, vì vậy cách duy nhất là hỏi trực tiếp trước khi đặt. Tại Nguyễn Tú, tiền đặt cọc xe máy từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe, tách riêng khỏi giá thuê. Ba câu nên hỏi: cọc bao nhiêu, hoàn khi nào, và có khấu trừ gì nếu xe trầy xước nhẹ trong quá trình sử dụng bình thường. Ghi lại câu trả lời bằng tin nhắn để có căn cứ khi trả xe.
 
 Cũng nên hỏi luôn về xăng hoặc pin lúc nhận xe: nhận với mức bao nhiêu thì trả ở mức đó, hay có khoản nào khác. Với xe máy điện, bạn cần hỏi cách sạc và trạm đổi pin gần khu vực mình đi. Nếu cần hỗ trợ trước khi đến, hãy liên hệ theo số [0942 467 674](/lien-he/) hoặc xem thông tin chi tiết tại trang liên hệ của cửa hàng.
 
@@ -45,8 +47,8 @@ Cũng nên hỏi luôn về xăng hoặc pin lúc nhận xe: nhận với mức 
 
 Khi nhận xe, hãy làm theo danh mục kiểm tra nhanh: mức xăng hoặc pin, phanh trước sau, đèn, còi, gương và khóa. Nếu phát hiện vết trầy sẵn có, thông báo ngay để được ghi nhận, tránh tranh cãi lúc trả. Định vị hoặc đồ kèm theo như mũ bảo hiểm cũng nên được xác nhận đủ. Việc kiểm tra này chỉ mất vài phút nhưng là phần quan trọng nhất của quy trình thuê xe cho người mới.
 
-Trả xe cũng có trình tự: báo trước giờ trả, mang đầy đủ đồ kèm, và để cửa hàng kiểm tra xe khi bạn còn có mặt. Trả đúng giờ đã hẹn giúp bạn lấy lại cọc trọn vẹn. Nếu muốn gia hạn thêm, hãy nhắn trước giờ trả thay vì báo sau. Nếu bạn muốn tìm hiểu sâu hơn các bước để tự tin hơn, chuyên mục [thủ tục thuê xe máy](/thue-xe/thu-tuc/) gom nhiều bài viết tình huống thực tế.
+Trả xe cũng có trình tự: báo trước giờ trả, mang đầy đủ đồ kèm, và để cửa hàng kiểm tra xe khi bạn còn có mặt. Một ngày thuê tính đủ 24 giờ từ lúc nhận xe, quá giờ bị tính phí trả trễ. Trả đúng giờ đã hẹn giúp bạn lấy lại cọc trọn vẹn. Nếu muốn gia hạn thêm, hãy nhắn trước giờ trả thay vì báo sau. Nếu bạn muốn tìm hiểu sâu hơn các bước để tự tin hơn, chuyên mục [thủ tục thuê xe máy](/thue-xe/thu-tuc/) gom nhiều bài viết tình huống thực tế.
 
-Tóm lại, thủ tục thuê xe máy ở Hà Nội không phức tạp nếu bạn làm theo đúng bốn bước: hỏi giá rõ kỳ hạn, chốt cọc bằng văn bản, kiểm tra xe khi nhận và trả đúng giờ. Lần đầu nào cũng sẽ hơi bỡ ngỡ, nhưng nếu chuẩn bị sẵn giấy tờ và đặt câu hỏi đúng chỗ, chuyến đi của bạn sẽ suôn sẻ ngay từ đầu.
+Tóm lại, thủ tục thuê xe máy ở Hà Nội gồm đúng bốn bước: hỏi giá rõ kỳ hạn, chốt cọc bằng văn bản, kiểm tra xe khi nhận và trả đúng giờ. Lần đầu nào cũng sẽ hơi bỡ ngỡ, nhưng nếu chuẩn bị sẵn giấy tờ và đặt câu hỏi đúng chỗ, chuyến đi của bạn sẽ suôn sẻ ngay từ đầu.
 
 Cuối cùng, hãy lưu lại đường dẫn của bài hướng dẫn này để lần sau tra nhanh. Thủ tục không đổi giữa các lần thuê, nên sau một lần làm đúng, bạn đã có sẵn khuôn mẫu cho mọi chuyến đi sau đó tại Hà Nội.

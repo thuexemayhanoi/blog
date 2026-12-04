@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1365,
+  "word_count": 1333,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-nga-tu-khong-ke-vach-dung-cot-den-dat-ben-kia-duong-xe-may-phai-dung-o-vi-tri-na.md",
-  "content_sha256": "f72bb983a3289b4cc2eca09cf498502b867106a5a9fcb451bf22950383f2e04a",
+  "content_sha256": "7add6b1f436e1882c0e6a75a8025d6887c884040241fb505489aad72140b2af2",
   "matrix_row_sha256": "1a31625c878420903751f965129727c8f87ee683acf04545d6bd021f2b101807",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-21T05:19:41+00:00"
+  "published_at": "2026-10-21T05:19:41+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Điều chỉnh theo nguồn giá chính thức và rà nội dung P1",
+    "reason": "Chỉ sửa thân bài; xác minh nguồn giá theo yêu cầu chủ website 03/12/2026, không tự lập giá.",
+    "approval_ref": "Tuấn Tú Nguyễn 03/12/2026 17:59 ICT: lấy giá từ trang chính và tiếp tục sửa QA qua thì push, giữ trường khóa",
+    "batch_id": "revise-20261203-p1-price-04",
+    "revised_at": "2026-12-03T11:03:38+00:00",
+    "previous_evidence_sha256": "b543588e96eeafc9a0a8506c99a9c308d43f7cbcd6a4f14ff6db6dd63c126496",
+    "previous_content_sha256": "f72bb983a3289b4cc2eca09cf498502b867106a5a9fcb451bf22950383f2e04a",
+    "previous_matrix_row_sha256": "1a31625c878420903751f965129727c8f87ee683acf04545d6bd021f2b101807",
+    "new_content_sha256": "7add6b1f436e1882c0e6a75a8025d6887c884040241fb505489aad72140b2af2",
+    "edit_count": 5,
+    "edits_sha256": "d9df1d67181a5c3cf6bcc689a00f5e979887e5366fb0454c5a2653282c19787b",
+    "chars_changed": 1071,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "6aeaa11444026f6cbaea87be4fd87dba354b3945",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

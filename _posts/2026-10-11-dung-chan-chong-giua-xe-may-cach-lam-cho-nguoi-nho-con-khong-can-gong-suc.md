@@ -26,9 +26,9 @@ Chân chống giữa bản chất là một đòn bẩy. Lực nhấc xe không 
 
 1. Chọn nền phẳng và cứng, tắt máy, để tay lái thẳng.
 2. Đứng bên trái xe, hai chân hơi rộng hơn vai cho vững.
-3. Tay trái bóp chặt tay lái trái, khuỷu tay hơi chùng, không khoá cứng.
+3. Tay trái bóp chặt tay lái trái, tay phải giữ tay dắt sau.
 4. Chân phải đặt lên bàn đạp của chân chống, mũi hướng về cuối đòn.
-5. Đạp mạnh xuống và đồng thời kéo xe về phía sau trong cùng một nhịp, người hơi ngả theo để cả thân tạo lực.
+5. Ấn chân chống xuống, nhấc và kéo xe về sau; dừng nếu xe nghiêng.
 6. Buông nhẹ, đẩy vai xe thử xem chân chống đã chịu lực chắc chưa rồi mới rời tay.
 
 Các bước trên nên tập chậm từng động tác, sau đó ghép lại thành một nhịp liền mạch. Đếm thầm một hai, đạp và kéo đúng vào chữ hai, là cách đơn giản để hai lực gặp nhau.
@@ -37,13 +37,13 @@ Các bước trên nên tập chậm từng động tác, sau đó ghép lại t
 
 Nếu lần thứ nhất không nổi, đừng đập liên tục nhiều nhịp, vừa mòn chân chống vừa dễ làm xe nghiêng quá. Hãy chỉnh lại tư thế: đứng sát xe hơn, đùi áp nhẹ vào yên để định hướng, rồi đạp dứt khoát một nhịp thật và kéo người. Với người nhỏ con, mấu chốt là chuyển lực từ tay sang hông và chân, tay chỉ giữ.
 
-Một mẹo nhỏ nữa là tận dụng đà: khi vừa dừng xe, đà về sau còn nhẹ, đạp chân chống ngay lúc xe đang êm, đỡ phải nhấc từ tư thế đứng chết. Nghe có vẻ lạ nhưng thử vài lần sẽ thấy khác biệt, vì xe đang có chuyển động thì trọng lượng dễ dẫn hơn hẳn xe đứng im.
+Không mượn đà. Chờ xe dừng hẳn và tắt máy trước khi dựng chống giữa.
 
 Vẫn không nổi thì có ba lựa chọn: đổi sang nền phẳng hơn, nhờ người xung quanh đẩy nhẹ một nhịp, hoặc chuyển hẳn sang chân chống nghiêng. Xe đứng trên chân nghiêng an toàn hơn một chiếc xe giữa chừng đã dựng giữa mà chưa chắc, và chẳng ai thấy lạ việc này, an toàn mới là chính.
 
 ## Khi nào nên dựng xe bằng chân chống giữa, khi nào không
 
-Dựng xe bằng chân chống giữa phù hợp khi nền cứng, phẳng, chỗ đỗ vắng và thời gian đỗ ngắn: ghé quán mua đồ, đỗ trước cổng chờ bạn. Còn khi nền mềm như đất sân, gạch kê lỏng, dốc nhẹ dù chỉ vài độ, hàng xe chật, có trẻ nhỏ chạy quanh hoặc gió giật mạnh, chân chống nghiêng là lựa chọn an toàn hơn vì điểm tựa rộng, ba điểm chạm thay vì một.
+Dựng xe bằng chân chống giữa phù hợp khi nền cứng, phẳng, chỗ đỗ vắng và thời gian đỗ ngắn: ghé quán mua đồ, đỗ trước cổng chờ bạn. Còn khi nền mềm như đất sân, gạch kê lỏng, dốc nhẹ dù chỉ vài độ, hàng xe chật, có trẻ nhỏ chạy quanh hoặc gió giật mạnh, đổi sang chỗ đỗ bằng phẳng, chắc chắn; không mặc định chống nghiêng trên nền mềm hoặc dốc sẽ an toàn.
 
 Kể cả khi đã dựng giữa, nên giữ thói quen đẩy nhẹ vai xe trước khi rời đi, kiểm tra cuối cùng rằng chân chống đã mở hết cỡ. Nếu cần ôn lại các tình huống đỗ xe đông người, mục [kỹ năng gửi và giữ xe máy](/ky-nang/gui-xe-va-giu-xe/) có bài cho từng trường hợp.
 
@@ -51,7 +51,7 @@ Kể cả khi đã dựng giữa, nên giữ thói quen đẩy nhẹ vai xe trư
 
 Giữa bãi xếp sát, chân nghiêng thường hợp lý hơn, vì xe dựng giữa chiếm khoảng đứng hẹp và người lôi xe bên dễ va vào đòn giữa khi kéo lùi. Nếu bãi nền bê tông phẳng và người trông chỉ chỗ rộng, dựng giữa vẫn ổn, chỉ cần gập gương, đánh tay lái thẳng như thường lệ. Điều quan trọng là theo chỉ dẫn của người trông, vì họ nhìn cả hàng xe chứ không chỉ chiếc của bạn.
 
-Khi nhận lại xe từ hàng chật, cũng chú ý gạt chân chống giữa lên thật sớm sau khi đề máy, vì tay đang bận lái ra khỏi bãi rất dễ quên, mà quên là xe choài ra trước ngay.
+Khi nhận lại xe từ hàng chật, đưa xe khỏi chống giữa khi máy còn tắt; kiểm chống đã thu hẳn rồi mới đi.
 
 ## Tập trước khi cần dùng
 

@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Bích Câu đạo quán nằm ở số 14 phố Cát Linh, Đống Đa, chỉ cách Văn Miếu một quãng xe máy ngắn. Vậy mà nhiều người đi qua phố này hàng chục lần vẫn không biết sau cánh cổng có bốn trụ biểu kia là di tích gắn với chuyện người trần gặp tiên. Khách thích truyền thuyết hay hỏi tôi ba việc: từ Văn Miếu sang thế nào, để xe ở đâu, vào trong nên xem gì. Bài này trả lời lần lượt.
+Bích Câu đạo quán nằm ở số 14 phố Cát Linh, Đống Đa, chỉ cách Văn Miếu một quãng xe máy ngắn. Đây là di tích thờ Tú Uyên và tiên nữ Giáng Kiều, được xếp hạng di tích lịch sử, văn hóa cấp quốc gia năm 1990. Vậy mà nhiều người đi qua phố này hàng chục lần vẫn không biết sau cánh cổng có bốn trụ biểu kia là di tích gắn với chuyện người trần gặp tiên. Khách thích truyền thuyết hay hỏi tôi ba việc: từ Văn Miếu sang thế nào, để xe ở đâu, vào trong nên xem gì. Bài này trả lời lần lượt.
 
 ## Bích Câu đạo quán nằm ở đâu trên phố Cát Linh
 
@@ -83,6 +83,6 @@ Bích Câu nhỏ, xem kỹ cũng chỉ chừng nửa giờ, nên ghép thêm đi
 
 ## Thuê xe ở Long Biên để đi di tích nội thành
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00. Đi phố đông và hay phải dắt xe vào lề, tôi gợi ý Honda Vision 200.000 đ một ngày; quen xe số thì Honda Wave 150.000 đ một ngày. Tiền cọc và việc có kèm mũ bảo hiểm hay không, bạn xác nhận trực tiếp khi gọi 0942 467 674.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00. Đi phố đông và hay phải dắt xe vào lề, tôi gợi ý Honda Vision 200.000 đ một ngày; quen xe số thì Honda Wave 150.000 đ một ngày. Mũ bảo hiểm đi kèm xe khi nhận; tiền cọc Honda Vision từ 4.000.000 đến 5.000.000 đ, Honda Wave từ 2.000.000 đến 3.000.000 đ, bạn xác nhận lại khi gọi 0942 467 674.
 
 Còn nhiều di tích và góc phố đáng ghé trong mục [Điểm đến Hà Nội](/du-lich/diem-den/); muốn lên lịch dài hơn, xem chuyên mục [du lịch Hà Nội bằng xe máy](/du-lich/).

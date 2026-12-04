@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Muốn gửi hàng xe khách bến xe Mỹ Đình hay Giáp Bát cho người nhà ở quê, bạn phải xong ba việc trước khi xe khách nổ máy: gói thùng cho chắc, ghi tên người nhận cho rõ, và chở thùng ra bến bằng xe máy mà không phạm luật. Nhiều người chỉ lo khâu gói, đến cổng bến mới thấy khâu khó nhất là chỗ để xe lúc xuống hàng.
+Gửi hàng xe khách bến xe Mỹ Đình hoặc Giáp Bát: gọi nhà xe xác nhận đúng bến, quầy, giờ nhận và loại hàng trước khi đóng gói. Khi chở ra bến, nếu thùng cản tay lái hoặc không buộc chắc trong giới hạn cho phép, đổi sang phương tiện chở hàng. Tới nơi, đỗ ở chỗ cho phép rồi lấy phiếu có đủ thông tin để đối chiếu khi giao.
 
 ## Gửi hàng xe khách bến xe: hỏi nhà xe trước khi gói
 
@@ -58,7 +58,7 @@ Cách gọn nhất là đưa xe vào chỗ đỗ hợp lệ rồi mới tháo d�
 
 ## Giao hàng và giữ giấy biên nhận
 
-Tại quầy, nhìn nhân viên ghi phiếu và đối chiếu từng dòng: người nhận, nơi nhận, số kiện, phí. Xin phiếu có tên nhà xe và hỏi hàng lên chuyến nào; tờ phiếu là bằng chứng duy nhất bạn có. Giao xong, chụp ảnh phiếu rồi nhắn ngay cho người nhận kèm tên nhà xe, số điện thoại quầy và giờ dự kiến theo lời nhà xe.
+Tại quầy, nhìn nhân viên ghi phiếu và đối chiếu từng dòng: người nhận, nơi nhận, số kiện, phí. Xin phiếu có tên nhà xe và hỏi hàng lên chuyến nào; giữ phiếu cùng tin nhắn hoặc chứng từ thanh toán để đối chiếu nếu có sai sót. Giao xong, chụp ảnh phiếu rồi nhắn ngay cho người nhận kèm tên nhà xe, số điện thoại quầy và giờ dự kiến theo lời nhà xe.
 
 ## Nhận hàng gửi xe khách ở bến
 

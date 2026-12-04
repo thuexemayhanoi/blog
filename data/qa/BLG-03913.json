@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1319,
+  "word_count": 1325,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-air-blade-160-co-abs-banh-truoc-van-phai-dung-phanh-sau-va-cam-giac-rung-tay-pha.md",
-  "content_sha256": "ac3de1fa7e4bb3f5b0e87a9d070983760cde96368f22179d87f6b9e14a410555",
+  "content_sha256": "2e45fdaf4ea1c33ea9f64e86f6925a4aa94fe254a876afd8af1bef6cd399a664",
   "matrix_row_sha256": "0a025e349d7593a67d8aee1cdc164ac75d3a240a34003a17b47c2d873ac01edb",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-15T15:38:41+00:00"
+  "published_at": "2026-10-15T15:38:41+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Sửa thông tin an toàn và giấy tờ trong các bài P1",
+    "reason": "Đối chiếu bảng giá và chính sách chính thức của chủ, văn bản và hướng dẫn an toàn. Giữ front matter.",
+    "approval_ref": "Tuấn Tú Nguyễn 03/12/2026: AUTOPILOT ULTRA P0–P3; fix, QA qua mới push, giữ title/meta/URL/homepage.",
+    "batch_id": "revise-20261203-p1-safety-05",
+    "revised_at": "2026-12-03T11:32:04+00:00",
+    "previous_evidence_sha256": "505b3bcf3992c2d2a2a3a437a1e86f71b65dcb124a001fdb398e02e7013fa4d6",
+    "previous_content_sha256": "ac3de1fa7e4bb3f5b0e87a9d070983760cde96368f22179d87f6b9e14a410555",
+    "previous_matrix_row_sha256": "0a025e349d7593a67d8aee1cdc164ac75d3a240a34003a17b47c2d873ac01edb",
+    "new_content_sha256": "2e45fdaf4ea1c33ea9f64e86f6925a4aa94fe254a876afd8af1bef6cd399a664",
+    "edit_count": 5,
+    "edits_sha256": "083fb4a6d5f64520e1f85a1c4556790604a4503260f61a340b16bd004b31cd40",
+    "chars_changed": 956,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "06a82152b6ac5cd40955622e664100aa1dcc8e1d",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

@@ -14,7 +14,9 @@ article_id: BLG-02176
 writer: W1
 ---
 
-Bạn dựng xe trước tiệm vá đầu ngõ ở Hà Nội, bác thợ cúi xuống nhìn hông lốp rồi hỏi gọn lỏn: "Cỡ bao nhiêu?". Trên mặt cao su chi chít chữ và số, nổi nhất là dòng 80/90-14, mà bạn không rõ nó đang nói gì. Bài này giải thích cách đọc thông số lốp xe máy in trên hông lốp, và vì sao thay lốp nên giữ đúng cỡ thay vì thấy "bản to trông chắc hơn" là đổi.
+Cách đọc thông số lốp xe máy, hay size lốp, như 80/90-14: 80 là bề rộng lốp tính bằng milimét, 90 là chiều cao thành lốp bằng 90% bề rộng, 14 là đường kính vành tính bằng inch. Khi thay lốp, hãy giữ đúng cỡ cũ, đừng thấy "bản to trông chắc hơn" là đổi.
+
+Bạn dựng xe trước tiệm vá đầu ngõ ở Hà Nội, bác thợ cúi xuống nhìn hông lốp rồi hỏi gọn lỏn: "Cỡ bao nhiêu?". Trên mặt cao su chi chít chữ và số, nổi nhất là dòng 80/90-14, mà bạn không rõ nó đang nói gì.
 
 ## Nhìn hông lốp: những cụm ký tự bạn sẽ gặp
 

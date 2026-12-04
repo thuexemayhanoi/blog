@@ -13,7 +13,9 @@ child_id: C-CD-NOI-THANH
 article_id: BLG-01057
 ---
 
-Công viên Yên Sở là công viên đô thị lớn nhất phía nam Hà Nội, nằm ở khu Hoàng Mai, với rừng cây, hồ điều hòa rộng và các bãi cỏ hợp cho buổi dã ngoại, nên nếu định đi công viên Yên Sở bằng xe máy thì hai câu cần tính trước là đỗ xe công viên Yên Sở ở bãi nào cho gần khu mình định chơi, và đường vào từ trung tâm chạy thế nào cho ngắn. Khoảng cách chỉ chừng tám cây số từ trung tâm theo trục nam, nhưng công viên trải rộng nên chọn sai lối vào sẽ phải bộ xa. Bài này đi lần lượt: đường vào, bãi đỗ xe, khung giờ đẹp, và cách chuẩn bị cho một buổi ngoài trời.
+Đi công viên Yên Sở bằng xe máy từ trung tâm Hà Nội thì theo hướng Giải Phóng rồi qua khu Tam Trinh; điều quyết định buổi đi gọn hay mệt là chọn đúng lối vào cùng bãi đỗ sát khu định chơi.
+
+Công viên Yên Sở là công viên đô thị lớn nhất phía nam Hà Nội, nằm ở khu Hoàng Mai, với rừng cây, hồ điều hòa rộng và các bãi cỏ hợp cho buổi dã ngoại, nên với người xuất phát từ nội đô, hai câu cần tính trước là đỗ xe công viên Yên Sở ở bãi nào cho gần khu mình định chơi, và đường vào từ trung tâm chạy thế nào cho ngắn. Khoảng cách chỉ chừng tám cây số từ trung tâm theo trục nam, nhưng công viên trải rộng nên chọn sai lối vào sẽ phải bộ xa. Bài này đi lần lượt: đường vào, bãi đỗ xe, khung giờ đẹp, và cách chuẩn bị cho một buổi ngoài trời.
 
 ## Đi công viên Yên Sở bằng xe máy: đường vào
 
@@ -31,11 +33,11 @@ Ngày đông khách, các dòng xe đỗ dọc lối vào dễ chen chúc; ngư�
 
 Sáng sớm là lúc công viên trong nhất: dòng người chạy bộ quanh hồ, mặt nước phẳng như gương, cây còn ướt sương và tiếng chim chưa bị phố át; nhóm thích yên tĩnh nên canh khung trước tám giờ. Cuối trưa nắng gắt trên các bãi cỏ, nên tranh thủ ngồi dưới các tán to. Chiều muộn là khung đẹp thứ hai của ngày: nắng dịu, gió hồ lên mát, và dòng người picnic dọn dần chừa lại những góc êm ả cho ai muốn nán lại tới tối.
 
-Cuối tuần công viên đông nhóm picnic và các hoạt động trên hồ, không khí nhộn nhưng chỗ cỏ đẹp kín sớm, nên nhóm định trải bạt nên đến từ sáng sớm. Ngày mưa sau tạnh, đường bộ trong công viên còn ẩm và một số bãi cỏ lún giày, đi giày bám và tránh bìa hồ ven cỏ trơn. Giữa buổi, nếu bạn tách nhóm đi chèo thuyền hay tham gia hoạt động trên hồ, nhớ dặn người giữ xe mang theo chìa khóa dự phòng và giữ mũ bảo hiểm gọn, vì mọi người thường quay về bãi xe theo giờ khác nhau.
+Cuối tuần công viên đông nhóm picnic và các hoạt động trên hồ, không khí nhộn nhưng chỗ cỏ đẹp kín sớm, nên nhóm định trải bạt nên đến từ sáng sớm. Ngày mưa sau tạnh, đường bộ trong công viên còn ẩm và một số bãi cỏ lún giày, đi giày bám và tránh bìa hồ ven cỏ trơn. Giữa buổi, nếu bạn tách nhóm đi chèo thuyền hay tham gia hoạt động trên hồ, thống nhất trước ai giữ chìa khóa xe, ai giữ mũ bảo hiểm và hẹn quay lại lối vào nào, vì mọi người thường quay về bãi xe theo giờ khác nhau.
 
 ## Chuẩn bị cho buổi dã ngoại
 
-Vì diện tích rộng, mang theo nước và đồ ăn nhẹ trong balo, vì các quầy trong công viên thưa hơn khu phố và cuối tuần dễ đông chờ; balo gọn còn giúp bạn bộ thoải mái hơn xe chở chất đầy. Với nhóm chở đồ picnic bằng xe máy, phân bố đều hai bên cốp, buộc chặt bằng dây mềm, và giữ hành lý không lấp gương sau — cách chở và buộc đồ an toàn được gom trong trang [chỗ đỗ xe và hành lý](/ky-nang/cho-do-va-hanh-ly/).
+Từ bãi đỗ vào khu cỏ vẫn phải đi bộ một chặng, nên mang theo nước và đồ ăn nhẹ trong balo, vì các quầy trong công viên thưa hơn khu phố và cuối tuần dễ đông chờ; balo gọn còn giúp bạn bộ thoải mái hơn xe chở chất đầy. Với nhóm chở đồ picnic bằng xe máy, phân bố đều hai bên cốp, buộc chặt bằng dây mềm, và giữ hành lý không lấp gương sau — cách chở và buộc đồ an toàn được gom trong trang [chỗ đỗ xe và hành lý](/ky-nang/cho-do-va-hanh-ly/).
 
 Nếu bạn đang xếp thêm các buổi cuối tuần quanh Hà Nội, các gợi ý vòng đường dài hơn nằm trong trang [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/), còn thêm nhiều gợi ý điểm đi nằm trong danh sách [điểm đến](/du-lich/diem-den/). Nếu thuê xe máy tại Hà Nội cho buổi đi này, việc chuẩn bị xe và giấy tờ trước khi nhận xe nằm trong trang [cho thuê xe máy](/thue-xe/).
 

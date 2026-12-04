@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Chìa khóa thông minh xe máy điện gồm remote, thẻ từ hoặc cả hai, đôi khi kèm chìa cơ dự phòng: remote bấm để khóa và mở xe, thẻ từ chạm vào vùng nhận trên xe để mở khóa hay bật nguồn.
+
 Nhận một chiếc xe điện đời mới, nhiều người cầm trên tay không phải chiếc chìa răng cưa quen thuộc mà là một remote nhỏ, một tấm thẻ mỏng như thẻ ngân hàng, hoặc cả hai. Chìa khóa thông minh xe máy điện tiện ở chỗ không cần tra vào ổ, nhưng chính vì nhỏ và không gắn vào xe nên rất dễ để lẫn, để quên trong cốp, hoặc rơi lúc rút điện thoại. Bài này dành cho khách thuê xe điện đời mới: các loại khóa thường gặp, cách mở xe nói chung, cách giữ khóa cho khỏi lạc trong suốt kỳ thuê ở Hà Nội, và nên làm gì khi khóa hết pin, để quên hay mất.
 
 ## Chìa khóa thông minh xe máy điện có những dạng nào
@@ -29,7 +31,7 @@ Có xe dùng một loại, có xe kết hợp hai, ba loại. Một số mẫu c
 
 ## Cách mở xe bằng thẻ từ và remote: các bước chung
 
-Thao tác cụ thể khác nhau giữa các mẫu, nhưng trình tự chung thường như sau:
+Cách mở khóa xe máy điện cụ thể khác nhau giữa các mẫu, nhưng trình tự chung thường như sau:
 
 1. **Tắt chế độ chống trộm.** Bấm nút mở trên remote, xe thường kêu một tiếng ngắn hoặc nháy đèn. Nếu xe dùng thẻ từ, chạm thẻ vào vùng nhận và giữ yên một lúc.
 2. **Bật nguồn.** Bấm nút nguồn hoặc xoay núm trên xe; đồng hồ sáng lên.

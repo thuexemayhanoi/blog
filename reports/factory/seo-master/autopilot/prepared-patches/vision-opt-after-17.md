@@ -1,0 +1,8 @@
+# Chuẩn bị lô sau: tài liệu Honda và các mục còn mở
+
+- Từ trang sản phẩm [Honda Vision](https://www.honda.com.vn/xe-may/san-pham/vision?changeVersionFlag=1&version=105), tải và đọc [sách Honda Vision 2026](https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf). PDF trang 50–51: điều kiện đèn Idling Stop, động cơ đủ nóng và xe từng đi trên 10 km/h; tắt khóa điện trước khi rời xe. PDF trang 59–60: chiều vặn nắp, dấu mũi tên và giới hạn mép dưới cổ bình. Bản vá 03884/03114 sẵn để plan từ HEAD sạch; chưa sửa thân hai bài.
+- BLG-04959: phân biệt thao tác trả số bình thường với cần không tự hồi, không khuyên lái để thử nếu kẹt, giật hay tự nhảy số. [Tài liệu Wave Alpha](https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf), đối chiếu trước khi bổ sung thao tác đúng dòng.
+- BLG-02348: loại mẹo dùng đà khi chưa dừng hẳn và không khuyên chống trên nền mềm/dốc. Xem phần đỗ xe trong sách từng model; chọn nền cứng, phẳng, không gồng.
+- P2: PDF ký của [TT108](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/thong-tu-so-108.2026.tt-bca-ngay-29.6.2026-ban-day-du-v03.pdf#page=37) đã kiểm trang 37: các phần mới 01/3/2027, bài số 2 từ 01/01/2028. BLG-06190 cần đối chiếu tiếp đủ 11 tình huống tại Phụ lục I, không đánh PASS chung chỉ vì mốc đúng. Đã đối chiếu Điều 33–38 [NĐ347/2026](https://vanban.chinhphu.vn/?docid=219411&pageid=27160): phần sửa NĐ282 không sửa điểm a khoản 1 Điều 11 về xuất trình căn cước.
+
+Preview 4/4 đủ điều kiện (03884/03114/04959/02348), không dùng manifest dirty để apply. PDF Wave trang 35–36; Vision trang 17 cho chân chống.

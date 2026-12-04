@@ -13,7 +13,9 @@ child_id: C-XE-SO-SANH
 article_id: BLG-00971
 ---
 
-Chạy đường trường quanh Hà Nội là chuyện khác hẳn với lượn phố: đường dài, tốc độ ổn định, có đoạn xóc và gió ngang, và một chiếc xe không phù hợp sẽ khiến bạn về đến đích với lưng đau nhức. Vì vậy khi so sánh Sirius và Wave để thuê đi xa, câu hỏi đúng không phải xe nào hay hơn, mà xe nào phù hợp hơn với hành trình của bạn. Cả hai đều là dòng xe số phổ thông được các cửa hàng cho thuê nhiều nhất, nhưng chúng có những khác biệt thật sự về cách vận hành trên đường trường. Bài viết trong nhóm [so sánh khi thuê xe máy](/xe-may/so-sanh-xe/) dưới đây phân tích từng khía cạnh để bạn chọn đúng ngay từ lúc gọi điện đặt xe.
+Khi thuê để đi xa, so sánh Sirius và Wave nghiêng về Yamaha Sirius nếu chặng đường trường dài, chở nặng hoặc gặp đường xấu, nhờ khung chắc và yên rộng; Honda Wave hợp hơn khi chuyến ngắn xen nhiều đoạn phố. Các phần dưới đây chỉ xét chuyến đường trường.
+
+Chạy đường trường quanh Hà Nội là chuyện khác hẳn với lượn phố: đường dài, tốc độ ổn định, có đoạn xóc và gió ngang, và một chiếc xe không phù hợp sẽ khiến bạn về đến đích với lưng đau nhức. Vì vậy khi so sánh Sirius và Wave để thuê đi xa, câu hỏi đúng không phải xe nào hay hơn, mà xe nào phù hợp hơn với hành trình của bạn. Cả hai đều là dòng xe số phổ thông quen thuộc ở các cửa hàng cho thuê, nhưng chúng có những khác biệt thật sự về cách vận hành trên đường trường. Bài viết trong nhóm [so sánh khi thuê xe máy](/xe-may/so-sanh-xe/) dưới đây phân tích từng khía cạnh để bạn chọn đúng ngay từ lúc gọi điện đặt xe.
 
 ## So sánh Sirius và Wave về độ bền khi chạy dài
 
@@ -27,7 +29,7 @@ Về tuổi đời xe, điều quan trọng hơn thương hiệu là lịch sử
 
 Đi xa, chi phí xăng là khoản bạn trả trực tiếp từ túi, nên mức ăn xăng của xe ảnh hưởng ngay đến chuyến đi. Cả hai dòng đều thuộc nhóm tiết kiệm, nhưng đặc tính khác nhau: Wave nuốt xăng rất đều ở tốc độ ổn định, còn Sirius nếu bạn giữ máy ở vòng tua hợp lý cũng khá tiết kiệm, chỉ khi lên dốc chở nặng thì mức chênh mới thấy rõ.
 
-Cách bạn ridden cũng quyết định mức tiêu hao không kém chiếc xe: giữ đều ga, không tăng tốc gấp, và chọn đúng số khi lên dốc sẽ giúp hai dòng xe đều chạy rất ít xăng. Ngược lại, những lúc về nếu bị ùn trong phố mới là lúc ăn xăng nhiều nhất của chuyến đi. Vì vậy khi tính quãng đường, bạn nên cộng thêm phần dự phòng cho kẹt xe lúc ra khỏi nội đô.
+Cách bạn chạy xe cũng quyết định mức tiêu hao không kém chiếc xe: giữ đều ga, không tăng tốc gấp, và chọn đúng số khi lên dốc sẽ giúp hai dòng xe đều chạy rất ít xăng. Ngược lại, những lúc về nếu bị ùn trong phố mới là lúc ăn xăng nhiều nhất của chuyến đi. Vì vậy khi tính quãng đường, bạn nên cộng thêm phần dự phòng cho kẹt xe lúc ra khỏi nội đô.
 
 Trước khi nhận xe, hỏi cửa hàng bình xăng đang bao nhiêu và quy chuẩn trả xe thế nào. Chụp ảnh đồng hồ xăng lúc nhận là thói quen nhỏ giúp bạn không phải cãi lúc trả về.
 
@@ -41,7 +43,7 @@ Tổng thể, nếu chặng dài chiếm phần lớn lịch trình và bạn đ
 
 ## Giá thuê và cách chọn cửa hàng cho chuyến đường trường
 
-Về giá, hai dòng xe số phổ thông thường nằm cùng nhóm giá rẻ nhất của các cửa hàng: Wave thường chào quanh mức 150.000đ/ngày, Sirius thường được chào ở mức tương đương vì cùng nhóm xe phổ thông. Con số cụ thể luôn thay đổi theo thời điểm và cửa hàng, nên bạn đối chiếu trực tiếp tại [bảng giá](/bang-gia/) hoặc gọi hỏi trước khi đặt.
+Về giá, hai dòng xe số phổ thông thường nằm cùng nhóm giá rẻ nhất của các cửa hàng: ở bảng giá Nguyễn Tú, Honda Wave là 150.000đ/ngày hoặc 700.000đ/tuần; Sirius chưa có mức niêm yết trong bảng đó, nên đừng tự suy giá Sirius theo giá Wave. Con số cụ thể luôn thay đổi theo thời điểm và cửa hàng, nên bạn đối chiếu trực tiếp tại [bảng giá](/bang-gia/) hoặc gọi hỏi trước khi đặt.
 
 Với chuyến đi xa, đừng chỉ so giá theo ngày. Hãy hỏi thêm: xe được kiểm tra kỹ trước khi giao không, có cho mang xe đi tuyến xa không (một số cửa hàng giới hạn bán kính hoạt động), và nếu hỏng giữa đường thì hỗ trợ thế nào. Ba câu hỏi này quan trọng hơn chênh lệch vài chục nghìn giữa hai dòng xe, bởi hỏng hóc giữa đường trường mới là rủi ro đắt nhất của chuyến đi.
 

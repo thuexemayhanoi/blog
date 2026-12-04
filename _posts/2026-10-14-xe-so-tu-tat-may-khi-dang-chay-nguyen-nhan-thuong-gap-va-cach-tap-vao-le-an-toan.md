@@ -76,17 +76,17 @@ Nếu có mùi khét, khói hoặc tiếng lạch cạch to ngay trước khi t�
 
 ## Thử nổ lại đúng cách, và lúc nào nên dừng hẳn
 
-Khi đã ở chỗ an toàn và không có mùi khét hay bánh khóa cứng, bạn có thể thử nổ lại theo trình tự:
+Chỉ cân nhắc đề lại khi đã dừng an toàn, không đi qua ngập, không nghi rò xăng và không có khói, mùi khét hay bánh kẹt. Nếu không rõ vì sao xe tắt đột ngột, gọi cửa hàng trước.
 
 1. Kiểm tra đèn N sáng, tức xe ở số mo.
 2. Vặn khóa về tắt, chờ vài giây rồi bật lại.
 3. Đề từng lần ngắn, nghỉ giữa các lần để ắc quy hồi.
 4. Nếu đề yếu, chuyển sang đạp nổ theo cách trong bài [đạp nổ xe số khi đề điện yếu](/xe-may/2026/10/14/dap-no-xe-so-khi-de-dien-yeu-tu-the-dung-luc-dap-va-luc-nen-ngung-thu-de-bao-cua/).
 
-Máy nổ lại được thì để cầm chừng một lúc, nghe tiếng có đều không rồi mới vào số. Nên dừng thử và gọi cửa hàng khi:
+Máy nổ lại không có nghĩa xe đã an toàn để chạy. Nếu tắt đột ngột chưa rõ nguyên nhân, đừng đem xe ra đường để chạy thử; gọi cửa hàng. Dừng ngay nếu:
 
 - Thử vài lần vẫn không nổ.
-- Nổ được nhưng chạy một đoạn lại tắt.
+- Nổ được nhưng ga không đều hoặc máy lại tắt khi đang đứng yên.
 - Có mùi xăng, mùi khét, khói hay tiếng kim loại va.
 
 Đề hoặc đạp liên tục chỉ làm cạn ắc quy và khiến việc kiểm tra sau đó khó hơn.

@@ -21,7 +21,7 @@ Khách mới thuê xe hay lẫn hai biển đường cấm và cấm ngược ch
 
 Cả hai biển thuộc nhóm biển báo cấm trong QCVN 41:2024/BGTVT, quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ ban hành kèm Thông tư 51/2024/TT-BGTVT, áp dụng từ 01/01/2025. Khác biệt cốt lõi nằm ở chiều bị cấm:
 
-- Biển P.101 "Đường cấm": cấm tất cả các loại phương tiện, cả cơ giới lẫn thô sơ, đi lại theo cả hai hướng, trừ các xe được ưu tiên theo quy định.
+- Biển P.101 "Đường cấm": cấm tất cả các loại phương tiện, cả cơ giới lẫn thô sơ, đi lại theo cả hai hướng, trừ xe ưu tiên theo quy định. Nếu đoạn đường bị tắc và có rào chắn ngang thì xe ưu tiên cũng không được đi vào.
 - Biển P.102 "Cấm đi ngược chiều": cấm các loại xe cơ giới và thô sơ đi vào theo chiều đặt biển, trừ xe được ưu tiên. Người đi bộ vẫn được đi trên vỉa hè hoặc lề đường.
 
 Nói gọn theo cách tôi dặn khách: P.101 là đoạn đường đóng với xe, đầu nào cũng không vào. P.102 là cửa một chiều, đầu này cấm vào nhưng đầu kia thường là lối vào hợp lệ.
@@ -42,9 +42,9 @@ Cả hai biển có thể kèm biển phụ ghi khung giờ hoặc loại xe áp
 
 ### Với biển P.102: đi vòng sang đầu kia
 
-Gặp mặt trước biển P.102 nghĩa là bạn đang đứng ở đầu ra của một đoạn một chiều. Bạn không được đi vào từ đây, nhưng có thể vòng sang đầu bên kia, nơi dòng xe đi đúng chiều, rồi đi vào bình thường. Khi đi đúng chiều và ra khỏi phố, bạn sẽ đi qua mặt sau của chính biển P.102; đó là hướng hợp lệ.
+Mặt trước biển P.102 cấm đi vào theo hướng đó. Hãy tìm lối vào được chỉ dẫn theo chiều thuận; ở nút có dải phân cách, chỉ dẫn có thể là biển hướng đi bắt buộc ở đầu dải phân cách. Chấp hành cả biển phụ và các biển khác ở lối vào.
 
-Dấu hiệu nhận biết đầu vào đúng: có biển đường một chiều chỉ hướng vào phố, hoặc bạn chỉ thấy mặt sau tròn của biển ở đầu xa. Nếu mọi xe trong phố đều chạy về phía bạn và bạn không nhìn thấy biển nào ở đầu mình đang đứng, hãy dừng lại quan sát thêm thay vì đoán.
+Dấu hiệu nhận biết đầu vào đúng: biển I.407a chỉ đường một chiều, hoặc biển R.302a/R.302b chỉ hướng đi ở đầu dải phân cách. Mặt sau một biển không xác nhận bạn được đi vào. Nếu mọi xe trong phố đều chạy về phía bạn và bạn không nhìn thấy biển nào ở đầu mình đang đứng, hãy dừng lại quan sát thêm thay vì đoán.
 
 ### Với biển P.101: không vào từ phía nào
 

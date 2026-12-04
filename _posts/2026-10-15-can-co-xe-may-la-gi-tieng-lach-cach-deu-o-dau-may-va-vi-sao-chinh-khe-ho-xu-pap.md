@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Căn cò xe máy là gì là câu hỏi hay gặp khi thợ nghe máy xong bảo cần căn cò. Nói gọn, đó là chỉnh khe hở xu páp: khoảng hở rất nhỏ giữa đầu cần xu páp và bộ phận đẩy nó mở. Khe hở sai có thể làm đầu máy kêu lách cách, máy yếu hoặc khó nổ. Bài giải thích khe hở xu páp là gì, dấu hiệu thường gặp, vì sao việc chỉnh thuộc về thợ và nên hỏi thợ gì trước khi đồng ý. Đây là mô tả chung, không thay lời của tiệm.
+Căn cò xe máy là gì? Đó là chỉnh khe hở xu páp: khoảng hở rất nhỏ giữa đầu cần xu páp và bộ phận đẩy nó mở. Khe hở sai có thể làm đầu máy kêu lách cách, máy yếu hoặc khó nổ. Bài giải thích khe hở xu páp là gì, dấu hiệu thường gặp, vì sao việc chỉnh thuộc về thợ và nên hỏi thợ gì trước khi đồng ý. Đây là mô tả chung, không thay lời của tiệm.
 
 Bài không biết xe của bạn kêu vì khe hở xu páp hay vì nguyên nhân khác, và không nêu thông số khe hở của đời xe nào. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

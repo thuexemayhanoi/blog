@@ -15,7 +15,7 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
-Bạn buông tay ga mà chiếc xe máy điện thuê vẫn kéo đều, hoặc vừa nhả phanh ở chân dốc cầu, xe đã nhích lên như có ai đẩy. Cảm giác xe máy điện tự chạy rất dễ làm người mới hoảng. Có trường hợp đó là một tính năng của xe, có trường hợp là lỗi tay ga thật. Bài này giúp bạn phân biệt hai chuyện ấy, dừng xe an toàn trong mọi tình huống và báo chủ xe đúng triệu chứng.
+Xe máy điện tự chạy sau khi nhả ga cần phân biệt với xe trôi theo quán tính. Nếu xe vẫn kéo mà bạn không chủ động bật chế độ giữ ga, hãy giảm tốc có kiểm soát, dùng cả hai phanh và dừng ở chỗ an toàn. Chỉ kiểm tra chế độ, tắt xe và báo cửa hàng sau khi đã dừng hẳn.
 
 ## Xe máy điện tự chạy: trước hết xem có phải tính năng của xe
 
@@ -32,7 +32,7 @@ Vì mỗi mẫu một khác, khi nhận xe hãy hỏi cửa hàng: xe có giữ 
 
 ## Khi nào là lỗi tay ga
 
-Nếu không có biểu tượng Cruise trên màn hình mà xe vẫn kéo khi bạn đã buông hẳn tay ga, đó là dấu hiệu lỗi. Các triệu chứng khác:
+Nếu bạn đã nhả hết ga mà xe vẫn tiếp tục kéo và không nhận biết chế độ hỗ trợ đang hoạt động, hãy coi đó là dấu hiệu không an toàn và dừng xe. Màn hình không hiện biểu tượng Cruise chưa đủ để tự chẩn đoán lỗi tay ga. Các triệu chứng khác cần báo chủ xe:
 
 - Tay ga không tự trả về vị trí ban đầu khi buông tay.
 - Xe giật cục, lúc kéo lúc nhả dù tay ga giữ yên.

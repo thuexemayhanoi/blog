@@ -21,8 +21,8 @@ Hai người bạn thuê một chiếc xe máy đi quanh Hà Nội, người lá
 
 Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 56 khoản 1, yêu cầu **người lái xe** mang theo:
 
-- Chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm giấy xác nhận của ngân hàng khi xe đang thế chấp.
-- Giấy phép lái xe phù hợp loại xe.
+- Chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm bản gốc giấy xác nhận còn hiệu lực của tổ chức tín dụng hoặc chi nhánh ngân hàng nước ngoài nơi xe đang thế chấp.
+- Giấy phép lái xe phù hợp, còn hiệu lực và còn điểm đối với người lái mô tô; xe gắn máy không cần giấy phép lái xe.
 - Chứng nhận kiểm định, với loại xe phải kiểm định theo quy định.
 - Chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe.
 
@@ -42,7 +42,7 @@ Nghĩa vụ chung nằm ở Luật Căn cước 2023, Điều 5 khoản 3: công
 
 Cảnh sát giao thông có nhiệm vụ kiểm tra, kiểm soát người và phương tiện (Luật Trật tự, an toàn giao thông đường bộ, Điều 65). Điều 66 cho phép dừng xe khi phát hiện vi phạm, theo kế hoạch tuần tra, để bảo đảm an ninh, trật tự và phòng chống tội phạm, hoặc khi có tố giác. Vì vậy, khi người ngồi sau vi phạm, khi có dấu hiệu liên quan an ninh, tội phạm, hay cần xác định nhân chứng, cán bộ có thể yêu cầu người ngồi sau cho biết nhân thân. Đây là cách hiểu từ các văn bản, không phải hướng dẫn chính thức.
 
-Nghị định 282/2025/NĐ-CP, thay Nghị định 144/2021/NĐ-CP từ 15/12/2025, Điều 11, xử phạt hành vi **không xuất trình** thẻ căn cước, căn cước điện tử khi có yêu cầu kiểm tra của người có thẩm quyền. Lỗi là không xuất trình, không phải không mang thẻ cứng. Căn cước điện tử trên VNeID mức 2 được tính là xuất trình hợp lệ. Thêm về chuyện này có ở bài [lái xe máy không mang theo thẻ căn cước](/an-toan-phap-ly/2026/10/16/lai-xe-may-khong-mang-theo-the-can-cuoc-co-bi-xu-phat-hay-chi-can-giay-phep-lai/ "Lái xe máy không mang theo thẻ căn cước").
+Điểm a khoản 1 Điều 11 Nghị định 282/2025/NĐ-CP, xử phạt hành vi **không xuất trình** thẻ căn cước, căn cước điện tử khi có yêu cầu kiểm tra của người có thẩm quyền. Lỗi là không xuất trình, không phải không mang thẻ cứng. Căn cước điện tử trên VNeID mức 2 được tính là xuất trình hợp lệ. Thêm về chuyện này có ở bài [lái xe máy không mang theo thẻ căn cước](/an-toan-phap-ly/2026/10/16/lai-xe-may-khong-mang-theo-the-can-cuoc-co-bi-xu-phat-hay-chi-can-giay-phep-lai/ "Lái xe máy không mang theo thẻ căn cước").
 
 Từ 01/7/2026, Luật 118/2025/QH15 bổ sung Luật Căn cước: khi đã xuất trình căn cước điện tử, cơ quan có thẩm quyền không được yêu cầu xuất trình thêm giấy tờ hay thông tin đã tích hợp trong đó. Công dân từ đủ 14 tuổi phải làm thẻ căn cước; dưới 14 tuổi làm theo nhu cầu, xem bài [chở con dưới 14 tuổi đi chơi xa bằng xe máy](/an-toan-phap-ly/2026/10/16/cho-con-duoi-14-tuoi-di-choi-xa-bang-xe-may-tre-can-mang-theo-nhung-giay-to-gi/ "Chở con dưới 14 tuổi đi chơi xa bằng xe máy").
 

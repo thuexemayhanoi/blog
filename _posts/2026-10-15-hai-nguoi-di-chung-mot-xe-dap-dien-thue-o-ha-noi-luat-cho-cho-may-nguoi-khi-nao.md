@@ -23,7 +23,7 @@ Bài không nêu mức xử phạt, không biết xe điện cụ thể bạn th
 
 Điều 31 khoản 1 của Luật Trật tự, an toàn giao thông đường bộ quy định “Người điều khiển xe đạp, xe đạp máy chỉ được chở một người, trừ trường hợp chở thêm một trẻ em dưới 07 tuổi thì được chở tối đa hai người”. Nguồn: [bản hợp nhất Luật 36/2024](https://vanban.chinhphu.vn/?docid=217295&pageid=27160). Nội dung có thể thay đổi, hãy kiểm tra bản hiện hành.
 
-Hiểu đơn giản: với xe đạp hay xe đạp máy, người lái chỉ được chở thêm một người, và trường hợp ngoại lệ duy nhất để chở thêm là đó là một trẻ em dưới 7 tuổi. Nghĩa là hai người lớn không đi chung một xe đạp điện theo quy định này, còn một người lớn chở một bé dưới 7 tuổi thì phù hợp với điều luật.
+Hiểu đơn giản: với xe đạp hay xe đạp máy, người lái chỉ được chở thêm một người, và trường hợp ngoại lệ duy nhất để chở thêm là đó là một trẻ em dưới 7 tuổi. Một người lái được chở một người lớn; không được chở hai hành khách đều là người lớn.
 
 ## Xe đạp máy, gồm cả xe đạp điện: định nghĩa trong Điều 34
 
@@ -53,11 +53,11 @@ Một mẫu tham khảo:
 
 Bài [xe đạp điện thuê không có gương hoặc gương nhỏ: ngoái nhìn phía sau thế nào](/xe-may/2026/10/15/xe-dap-dien-thue-khong-co-guong-hoac-guong-nho-ngoai-nhin-phia-sau-the-nao-truoc/) nói thêm về đặc điểm của xe đạp điện thuê.
 
-## Hai người lớn muốn đi chung: chọn hai xe hoặc loại xe khác
+## Hai người lớn đi chung: một người lái, một người được chở
 
-Nếu bạn và người đi cùng đều là người lớn, cách đơn giản và đúng với điều luật cho xe đạp điện là thuê hai xe, mỗi người một xe. Nếu bạn thích đi chung một xe, hãy hỏi tiệm có loại xe nào cho phép chở hai người theo quy định không, và hiểu rằng điều đó phụ thuộc vào loại xe.
+Hai người lớn được đi chung nếu một người lái và một người ngồi sau. Kiểm tra xe có chỗ ngồi phù hợp.
 
-Bài [xe đạp công cộng quét mã hay thuê xe đạp điện theo buổi ở Hà Nội: chọn theo lộ trình](/xe-may/2026/10/15/xe-dap-cong-cong-quet-ma-hay-thue-xe-dap-dien-theo-buoi-o-ha-noi-chon-theo-lo-tr/) giúp bạn chọn giữa các lựa chọn đi lại. Đừng cố chở hai người lớn trên xe đạp điện chỉ vì ngoài đường có người làm vậy.
+Bài [xe đạp công cộng quét mã hay thuê xe đạp điện theo buổi ở Hà Nội: chọn theo lộ trình](/xe-may/2026/10/15/xe-dap-cong-cong-quet-ma-hay-thue-xe-dap-dien-theo-buoi-o-ha-noi-chon-theo-lo-tr/) giúp bạn chọn giữa các lựa chọn đi lại. Không chở hai hành khách đều là người lớn, dù xe có chỗ ngồi.
 
 ## Chở trẻ em dưới 7 tuổi: chỗ ngồi, chỗ bám và độ vững
 
@@ -73,4 +73,8 @@ Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đ�
 
 ## Tóm lại
 
-Xe đạp điện chở hai người: theo Điều 31, người điều khiển xe đạp hoặc xe đạp máy chỉ được chở một người, trừ khi chở thêm một trẻ em dưới 7 tuổi thì tối đa hai người, nên hai người lớn không đi chung một xe đạp điện; hãy hỏi tiệm xe thuộc loại xe đạp điện hay xe gắn máy chạy điện vì quy tắc khác nhau, đội mũ bảo hiểm cho cả người lái và người được chở, và thuê hai xe nếu cả hai là người lớn. Xem thêm chuyên mục [hỏi đáp pháp lý](/hoi-dap/hoi-dap-phap-ly/) và trang [hỏi đáp](/hoi-dap/).
+Xe đạp điện chở hai người: theo Điều 31, người điều khiển xe đạp hoặc xe đạp máy chỉ được chở một người, trừ khi chở thêm một trẻ em dưới 7 tuổi thì tối đa hai người (chỉ tính hành khách, không tính người lái); hãy hỏi tiệm xe thuộc loại xe đạp điện hay xe gắn máy chạy điện vì quy tắc khác nhau, đội mũ bảo hiểm cho cả người lái và người được chở, và kiểm tra chỗ ngồi.
+
+Xem thêm chuyên mục [hỏi đáp pháp lý](/hoi-dap/hoi-dap-phap-ly/).
+
+Các chủ đề khác ở trang [hỏi đáp](/hoi-dap/).

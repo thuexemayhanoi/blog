@@ -13,9 +13,9 @@ child_id: C-CD-MOC-CHAU
 article_id: BLG-00783
 ---
 
-Đèo Mộc Châu không phải một đèo đơn lẻ mà là chuỗi dốc nối tiếp trên quốc lộ 6 từ vùng Hòa Bình lên cao nguyên: leo đèo Thung Khe trước khi xuống vào Mai Châu, rồi từ Mai Châu tiếp tục dốc lên qua vùng Vân Hồ mới tới thị trấn Mộc Châu. Với khách chạy xe máy, nhất là xe số, kỹ năng vào số đúng trên dốc quyết định chuyến đi êm hay vất vả, hơn cả tốc độ chạy trên đường bằng.
+Đèo Mộc Châu không phải một đèo đơn lẻ mà là chuỗi dốc nối tiếp trên quốc lộ 6 từ vùng Hòa Bình lên cao nguyên: leo đèo Thung Khe trước khi xuống vào Mai Châu, rồi từ Mai Châu tiếp tục dốc lên qua vùng Vân Hồ mới tới thị trấn Mộc Châu. Với khách chạy xe máy, nhất là xe số, kỹ năng vào số đúng trên dốc quyết định chuyến đi êm hay vất vả: xuống dốc thì về số hai hoặc số ba để máy hãm, lên dốc thì về thấp hơn một bậc so với đường bằng và giữ đều ga.
 
-Bài này điểm qua các đoạn dốc cần để ý, giải thích cách vào số khi xuống dốc bằng phanh động cơ, khác nhau giữa xe số và xe ga, cách giữ đà khi lên dốc dài, và xử lý khi dốc ướt hoặc phủ sương. Khách đọc trước sẽ không mắc ba lỗi hay gặp: về số mo khi xuống dốc, để số cao chết máy giữa dốc, và bóp phanh liên tục cho đến khi má phanh nóng.
+Chạy dốc Mộc Châu an toàn cần nắm năm việc: biết trước những đoạn dốc cần để ý, vào số khi xuống dốc bằng phanh động cơ, khác nhau giữa xe số và xe ga, cách giữ đà khi lên dốc dài, và xử lý khi dốc ướt hoặc phủ sương. Khách đọc trước sẽ không mắc ba lỗi hay gặp: về số mo khi xuống dốc, để số cao chết máy giữa dốc, và bóp phanh liên tục cho đến khi má phanh nóng.
 
 ## Đèo Mộc Châu: những đoạn dốc cần để ý
 

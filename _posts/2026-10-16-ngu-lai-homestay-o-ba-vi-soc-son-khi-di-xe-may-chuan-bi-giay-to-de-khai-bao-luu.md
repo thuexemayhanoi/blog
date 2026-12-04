@@ -19,15 +19,15 @@ Nhóm bạn thuê xe đi Ba Vì hay Sóc Sơn cuối tuần thường lo đườ
 
 ## Khai báo lưu trú homestay: ai làm, theo quy định nào
 
-Điều 30 Luật Cư trú số 68/2020/QH14 (hiệu lực từ 01/7/2021) quy định: khi có người đến lưu trú, thành viên hộ gia đình, người đại diện cơ sở lưu trú du lịch và các cơ sở khác có chức năng lưu trú có trách nhiệm thông báo việc lưu trú với cơ quan đăng ký cư trú. Homestay đón khách qua đêm thuộc nhóm này, nên người gửi thông báo là chủ cơ sở.
+Điều 30 Luật Cư trú số 68/2020/QH14 (sửa đổi bởi Luật số 118/2025/QH15 từ 01/7/2026) quy định: khi có người lưu trú qua đêm, thành viên hộ gia đình, người đại diện cơ sở lưu trú du lịch và các cơ sở khác có chức năng lưu trú có trách nhiệm thông báo việc lưu trú với cơ quan đăng ký cư trú. Homestay đón khách qua đêm thuộc nhóm này, nên người gửi thông báo là chủ cơ sở.
 
-Phần của khách là đưa thông tin đúng và đủ. Theo cùng điều luật, nội dung thông báo gồm họ tên, số định danh cá nhân hoặc số hộ chiếu của người lưu trú, lý do lưu trú, thời gian lưu trú và địa chỉ lưu trú. Việc thông báo có thể làm trực tiếp, qua điện thoại hoặc phương tiện điện tử theo quy định của Bộ Công an.
+Phần của khách là đưa thông tin đúng và đủ. Theo cùng điều luật, nội dung thông báo gồm họ tên, ngày, tháng, năm sinh, số định danh cá nhân hoặc số hộ chiếu của người lưu trú, lý do lưu trú, thời gian lưu trú và địa chỉ lưu trú. Cách thông báo do Bộ trưởng Bộ Công an quy định chi tiết.
 
 Nơi nhận thông báo là công an xã, phường nơi có homestay. Sau đợt sắp xếp đơn vị hành chính năm 2025, tên xã trên địa chỉ có thể khác tên quen gọi, nên hãy xin chủ nhà địa chỉ đầy đủ để báo lại cho người nhà.
 
 ### Hạn thông báo trong ngày
 
-Khoản 4 Điều 30 đặt mốc: thông báo trước 23 giờ của ngày bắt đầu lưu trú; người đến sau 23 giờ thì thông báo trước 8 giờ sáng hôm sau. Với ông, bà, cha, mẹ, vợ, chồng, con, cháu, anh, chị, em ruột đến lưu trú nhiều lần thì chỉ cần thông báo một lần.
+Khoản 3 Điều 30 đặt mốc: thông báo trước 23 giờ của ngày bắt đầu lưu trú; người đến sau 23 giờ thì thông báo trước 8 giờ sáng hôm sau. Bản sửa đổi đã bỏ quy định cho người thân đến lưu trú nhiều lần chỉ cần thông báo một lần.
 
 Từ nội thành ra chân núi Ba Vì khoảng sáu chục cây số, dừng ăn và chụp ảnh dọc đường là tới nơi chập tối, gặp mưa có khi muộn hơn. Gửi thông tin trước cho chủ nhà giúp họ làm kịp hạn mà không phải gọi cả nhóm dậy.
 
@@ -80,7 +80,7 @@ Nếu chỉ có căn cước điện tử trong máy, mất điện thoại là 
 - Luật Cư trú số 68/2020/QH14, Điều 30 về thông báo lưu trú: tra theo số hiệu trên [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/).
 - Luật Căn cước số 26/2023/QH15, Điều 46 về giá trị thẻ căn cước công dân, chứng minh nhân dân: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=209628&classid=1).
 - Thủ tục thông báo lưu trú trực tuyến: [Cổng Dịch vụ công quốc gia](https://dichvucong.gov.vn/).
-- Xử phạt khi không thông báo lưu trú nằm trong nghị định xử phạt vi phạm hành chính về an ninh, trật tự, an toàn xã hội (Nghị định 144/2021/NĐ-CP và văn bản sửa đổi, thay thế nếu có). Bài không nêu mức phạt.
+- Xử phạt khi không thông báo lưu trú nằm trong nghị định xử phạt vi phạm hành chính về an ninh, trật tự, an toàn xã hội (Nghị định 282/2025/NĐ-CP, thay Nghị định 144/2021/NĐ-CP từ 15/12/2025). Bài không nêu mức phạt.
 
 Quy định về cư trú, căn cước và mức xử phạt có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi.
 

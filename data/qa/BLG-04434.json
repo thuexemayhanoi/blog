@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1313,
+  "word_count": 1318,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-xe-may-ba-banh-cua-nguoi-khuyet-tat-o-ha-noi-mua-bao-hiem-tnds-bat-buoc-theo-loa.md",
-  "content_sha256": "196e79bed039bfc0dfd92557e06a8bd12b46f3c78656af1feaeb07cf921b03c1",
+  "content_sha256": "cd15e338cb5544c8465f2ea4e3e6f50cc1e3b1ed5e7077232f4d28d0fcb995cb",
   "matrix_row_sha256": "55973512ea4e8ae060506cab5cd0c3bf2d8e3223343ae4123d292d4ba747ad5a",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T01:24:16+00:00"
+  "published_at": "2026-10-16T01:24:16+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra LEGAL",
+    "reason": "Kiểm chứng pháp lý: đối chiếu mọi nhận định pháp lý với văn bản chính thức đang có hiệu lực (legal-verification, business-facts), sửa câu sai hoặc lỗi thời, viết câu chưa kiểm được ở mức chung đúng; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-legal-b",
+    "revised_at": "2026-12-04T08:36:03+00:00",
+    "previous_evidence_sha256": "5374d4811e37549318cf76e1eb5254867574dfd545411fcdc84e41e38a688c54",
+    "previous_content_sha256": "196e79bed039bfc0dfd92557e06a8bd12b46f3c78656af1feaeb07cf921b03c1",
+    "previous_matrix_row_sha256": "55973512ea4e8ae060506cab5cd0c3bf2d8e3223343ae4123d292d4ba747ad5a",
+    "new_content_sha256": "cd15e338cb5544c8465f2ea4e3e6f50cc1e3b1ed5e7077232f4d28d0fcb995cb",
+    "edit_count": 7,
+    "edits_sha256": "5248f0fc3d473f6a4df22f59d039849ffa245a3d9b2cb5a1781d47a94b19bf0c",
+    "chars_changed": 923,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "e907ead24b0be4645f63c285ec9d5dea2b1eeb6d",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

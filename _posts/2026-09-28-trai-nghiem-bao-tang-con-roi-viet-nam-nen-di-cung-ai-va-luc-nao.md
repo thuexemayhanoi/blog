@@ -12,7 +12,9 @@ parent_id: P-DU-LICH
 child_id: C-BAO-TANG
 article_id: BLG-00720
 ---
-Trải nghiệm Bảo tàng Con rối Việt Nam là kiểu buổi đi hiếm hoi vừa dành cho trẻ nhỏ vừa giữ được người lớn ngồi lại tới hết: không gian trưng bày nghệ thuật tạo hình rối trong tổ hợp Nhà hát Múa rối Việt Nam trên Trường Chinh cho khách xem tận mắt cách con rối được làm và vận hành, rồi ghép liền một suất múa rối nước nếu tính lịch khéo. Bài này xếp nên đi cùng ai, khung nào đáng đi và chuẩn bị gì cho buổi.
+Trải nghiệm Bảo tàng Con rối Việt Nam là kiểu buổi đi hiếm hoi vừa dành cho trẻ nhỏ vừa giữ được người lớn ngồi lại tới hết: không gian trưng bày nghệ thuật tạo hình rối trong tổ hợp Nhà hát Múa rối Việt Nam trên Trường Chinh cho khách xem tận mắt cách con rối được làm và vận hành, rồi ghép liền một suất múa rối nước nếu tính lịch khéo.
+
+Nói gọn: Bảo tàng Con rối Việt Nam hợp nhất với gia đình có con từ ba tuổi trở lên và khách muốn hiểu nghệ thuật rối nước; nên đi khung sáng ngày thường rồi ở lại xem suất diễn, sau khi tra lịch mở trên kênh chính thức vì lịch đổi theo mùa.
 
 ## Trải nghiệm Bảo tàng Con rối Việt Nam nên đi cùng ai
 
@@ -24,7 +26,7 @@ Nhóm thứ hai là khách nước ngoài và người tỉnh muốn hiểu mộ
 
 Tham quan Bảo tàng Con rối Việt Nam lúc nào nên tính từ lịch diễn của nhà hát: khu trưng bày mở theo khung trong ngày của tổ hợp, lịch thay đổi theo mùa, và những tuần nghỉ biên tập khu có thể đóng cửa nên khách cần tra kênh chính thức trước khi chốt ngày. Khi lịch mở đã rõ, cách xếp hợp nhất là thăm bảo tàng đầu khung rồi ở lại xem suất diễn: giữa hai phần có khoảng nghỉ ngắn mua nước và nghỉ chân, trẻ không bị chờ lâu mất hứng.
 
-Ngày thường vắng khách, hợp khách muốn đọc kỹ phần chú thích về chất liệu, kết cấu và cách điều khiển rối. Cuối tuần đông gia đình và các lớp học, khu ồn và chậm hơn, nhưng không khí lại phần đời: trẻ con nhìn nhau hào hứng quanh các ô kính trưng bày. Khách nên đặt vé suất diễn sớm khi định đi cuối tuần, vì các suất cuối ngày dễ kín trước. Vé vào khu trưng bày và vé diễn bán riêng theo quy định từng giai đoạn của nhà hát, khách hỏi khi tra lịch.
+Ngày thường vắng khách, hợp khách muốn đọc kỹ phần chú thích về chất liệu, kết cấu và cách điều khiển rối. Cuối tuần đông gia đình và các lớp học, khu ồn và chậm hơn, nhưng không khí lại vui hơn: trẻ con nhìn nhau hào hứng quanh các ô kính trưng bày. Khách nên đặt vé suất diễn sớm khi định đi cuối tuần, vì các suất cuối ngày dễ kín trước. Vé Bảo tàng Con rối Việt Nam và vé xem diễn bán riêng theo quy định từng giai đoạn của nhà hát, khách hỏi khi tra lịch.
 
 ## Chuẩn bị cho buổi ở tổ hợp nhà hát
 

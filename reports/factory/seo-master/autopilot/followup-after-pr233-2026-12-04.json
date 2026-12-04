@@ -1,0 +1,350 @@
+{
+ "schema": "revise-patches/1",
+ "purpose": "seo-autopilot-ultra FOLLOWUP-233",
+ "reason": "Sửa đã qua phản biện độc lập cho các bài đã có backup revise khác trong PR #233 (mỗi bài một backup trong một PR): áp ở PR nối tiếp sau khi PR #233 merge; plan sẽ từ chối sửa nào có đoạn gốc đã đổi",
+ "patches": {
+  "BLG-04583": {
+   "edits": [
+    {
+     "old": "Nghị định 168/2024/NĐ-CP quy định xử phạt người điều khiển xe mô tô, xe gắn máy không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu.",
+     "new": "Nghị định 168/2024/NĐ-CP, đã sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026), quy định xử phạt người điều khiển xe mô tô, xe gắn máy không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu (Điều 7).",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05179": {
+   "edits": [
+    {
+     "old": "Theo Thông tư 79, Điều 6, công dân dùng tài khoản định danh điện tử mức 2",
+     "new": "Theo Thông tư 79 (Điều 6 và Điều 14), công dân dùng tài khoản định danh điện tử mức 2",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04637": {
+   "edits": [
+    {
+     "old": "Mức phạt tiền và trừ điểm giấy phép lái xe nằm ở Nghị định 168/2024/NĐ-CP; cách tra",
+     "new": "Mức phạt tiền và trừ điểm giấy phép lái xe cho hành vi này nằm ở điểm đ khoản 4 và khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026); cách tra",
+     "count": 1
+    },
+    {
+     "old": "về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ.",
+     "new": "về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05180": {
+   "edits": [
+    {
+     "old": "Bộ luật Dân sự, Điều 323, cho bên nhận thế chấp quyền giữ giấy tờ tài sản.",
+     "new": "Bộ luật Dân sự, Điều 323, cho bên nhận thế chấp quyền giữ giấy tờ liên quan đến tài sản thế chấp khi các bên có thỏa thuận.",
+     "count": 1
+    },
+    {
+     "old": "Công an TP Hồ Chí Minh tháng 9/2026 cảnh báo người dân thận trọng với \"xe ngân\", tức xe mua bằng vốn vay.",
+     "new": "Hãy đặc biệt thận trọng với \"xe ngân\", cách gọi xe mua bằng vốn vay, thường do bên cho vay giữ bản gốc giấy đăng ký.",
+     "count": 1
+    },
+    {
+     "old": "Nghị định 168/2024/NĐ-CP, Điều 32, xử phạt chủ xe khai báo không đúng sự thật để được cấp lại giấy đăng ký;",
+     "new": "Nghị định 168/2024/NĐ-CP (sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP), điểm c khoản 8 Điều 32, xử phạt chủ xe mô tô, xe gắn máy khai báo không đúng sự thật để được cấp lại giấy đăng ký;",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04563": {
+   "edits": [
+    {
+     "old": "Nghị định 168/2024/NĐ-CP có quy định xử phạt hành vi chạy tốc độ thấp mà không đi bên phải phần đường xe chạy, gây cản trở giao thông.",
+     "new": "Với xe mô tô, xe gắn máy, điểm c khoản 2 Điều 7 Nghị định 168/2024/NĐ-CP xử phạt hành vi điều khiển xe chạy tốc độ thấp mà không đi bên phải phần đường xe chạy gây cản trở giao thông.",
+     "count": 1
+    },
+    {
+     "old": "Không chấp hành biển hiệu lệnh, chạy quá tốc độ hay chạy chậm gây cản trở đều bị xử phạt theo Nghị định 168/2024/NĐ-CP.",
+     "new": "Chạy dưới tốc độ tối thiểu trên đoạn có biển R.306 (điểm k khoản 1 Điều 7), không chấp hành biển hiệu lệnh, chạy quá tốc độ hay chạy chậm gây cản trở đều bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05607": {
+   "edits": [
+    {
+     "old": "thuộc nhóm áp dụng cho hạng A và hạng B, không thuộc Nhóm 1.",
+     "new": "chỉ có ở Nhóm 3, nhóm của các hạng ô tô C1, C, D1, D2, D và hạng kéo rơ moóc; Nhóm 2 (hạng A, B) ghi giống Nhóm 1.",
+     "count": 1
+    },
+    {
+     "old": "Tiêu chí hai ngón tay của nhóm khác có thể ảnh hưởng, nên hỏi bác sĩ trước khi chọn hạng.",
+     "new": "Hạng A thuộc Nhóm 2, cùng tiêu chí cơ xương khớp như A1; tiêu chí hai ngón tay chỉ áp cho Nhóm 3.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05168": {
+   "edits": [
+    {
+     "old": "Thông tư đã có văn bản sửa đổi, nên hãy kiểm tra bản hiện hành.",
+     "new": "Thông tư 37/2026/TT-BCA và 62/2026/TT-BCA sửa chủ yếu cách nhận kết quả, thời hạn và bước thủ tục, không sửa Điều 8 đến Điều 13.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05134": {
+   "edits": [
+    {
+     "old": "là của quy định cũ, không còn áp dụng với xe máy.",
+     "new": "là của quy định cũ, không còn áp dụng với lỗi nồng độ cồn khi đi xe máy.",
+     "count": 1
+    },
+    {
+     "old": "Nghị định 118/2021/NĐ-CP và Thông tư 73/2024/TT-BCA. Quy định",
+     "new": "Nghị định 118/2021/NĐ-CP (sửa đổi bởi Nghị định 68/2025/NĐ-CP và 190/2025/NĐ-CP) và Thông tư 73/2024/TT-BCA (sửa đổi bởi Thông tư 13/2025/TT-BCA). Quy định",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04657": {
+   "edits": [
+    {
+     "old": "cấm điều khiển tàu bay không người lái và phương tiện bay khác trong phạm vi",
+     "new": "cấm điều khiển vật thể bay, tàu bay không người lái, phương tiện bay siêu nhẹ hoạt động trong phạm vi",
+     "count": 1
+    },
+    {
+     "old": "khi việc bay gây mất trật tự, an toàn giao thông đường bộ.",
+     "new": "gây cản trở hoặc nguy cơ mất an toàn cho người, phương tiện tham gia giao thông đường bộ.",
+     "count": 1
+    },
+    {
+     "old": "việc bay làm người lái giật mình",
+     "new": "việc bay gây cản trở hoặc nguy cơ mất an toàn, như làm người lái giật mình",
+     "count": 1
+    },
+    {
+     "old": "Phần trên là cách chúng tôi tóm ý theo đánh số của Luật 36/2024; nguyên văn khoản 27 và ngoại lệ, nếu có, hãy đối chiếu ở",
+     "new": "Khoản 27 trừ ra tàu bay không người lái, phương tiện bay siêu nhẹ được cấp phép bay; flycam chưa có phép bay thì không thuộc ngoại lệ này. Nguyên văn khoản 27 có ở",
+     "count": 1
+    },
+    {
+     "old": "đường bộ; bài không nêu mức phạt.",
+     "new": "đường bộ, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực 15/08/2026); bài không nêu mức phạt.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-06116": {
+   "edits": [
+    {
+     "old": "(https://vanban.chinhphu.vn/?pageid=27160&docid=208599) và [Luật Kinh doanh bảo hiểm](https://vanban.chinhphu.vn/?pageid=27160&docid=206242).",
+     "new": "(https://vanban.chinhphu.vn/?pageid=27160&docid=208599), đã được sửa đổi bởi Nghị định 220/2026/NĐ-CP từ 01/7/2026 nhưng các quy định về xe cơ giới nêu trong bài không đổi nội dung, và [Luật Kinh doanh bảo hiểm](https://vanban.chinhphu.vn/?pageid=27160&docid=206242) số 08/2022/QH15, được sửa bởi Luật 139/2025/QH15 nhưng không đổi các quy định bài dẫn.",
+     "count": 1
+    },
+    {
+     "old": "Nghị định 168/2024/NĐ-CP dùng cụm",
+     "new": "Nghị định 168/2024/NĐ-CP, tại điểm b khoản 2 Điều 18 (khoản này không bị Nghị định 238/2026/NĐ-CP sửa), dùng cụm",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04599": {
+   "edits": [
+    {
+     "old": "hiệu lực từ 01/01/2025, liệt kê giấy tờ người lái phải mang theo tại khoản 1 Điều 56.",
+     "new": "hiệu lực từ 01/01/2025, liệt kê giấy tờ người lái phải mang theo tại khoản 1 Điều 56; khoản này giữ nguyên trong văn bản hợp nhất sau khi Luật 118/2025/QH15 sửa một số điều từ 01/7/2026.",
+     "count": 1
+    },
+    {
+     "old": "Mức phạt nằm ở Nghị định 168/2024/NĐ-CP; bài này không chép con số",
+     "new": "Mức phạt nằm ở Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực 15/08/2026); bài này không chép con số",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05157": {
+   "edits": [
+    {
+     "old": "Nghị định 168/2024/NĐ-CP, Điều 32, xử phạt chủ xe máy",
+     "new": "Nghị định 168/2024/NĐ-CP, điểm d khoản 8 Điều 32 (không bị Nghị định 238/2026/NĐ-CP sửa), xử phạt chủ xe máy",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04607": {
+   "edits": [
+    {
+     "old": "01/7/2024. Theo Điều 20,",
+     "new": "01/7/2024 và được Luật 118/2025/QH15 sửa đổi, bổ sung từ 01/7/2026. Theo khoản 1 Điều 20,",
+     "count": 1
+    },
+    {
+     "old": "26/2023/QH15, Điều 20",
+     "new": "26/2023/QH15 (sửa đổi bởi Luật 118/2025/QH15), Điều 20",
+     "count": 1
+    },
+    {
+     "old": "và xác thực điện tử:",
+     "new": "và xác thực điện tử, sửa đổi bởi Nghị định 320/2026/NĐ-CP:",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-06201": {
+   "edits": [
+    {
+     "old": "Biển hoặc tem hỏng, mất thì khoản 3 Điều 30 dẫn tới thủ tục đổi, cấp lại như biển thường;",
+     "new": "Biển số hoặc giấy đăng ký hỏng, mất thì khoản 3 Điều 30 dẫn tới thủ tục đổi, cấp lại theo quy định;",
+     "count": 1
+    },
+    {
+     "old": ", cập nhật đến Thông tư 51/2025/TT-BCA: Điều 3, 6, 7, 28, 29, 30, 37.",
+     "new": ", cập nhật đến Thông tư 51/2025/TT-BCA (chưa gồm Thông tư 37/2026/TT-BCA, 62/2026/TT-BCA): Điều 3, 6, 7, 28, 29, 30, 37.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04602": {
+   "edits": [
+    {
+     "old": "giao thông đường bộ có các lỗi riêng cho việc không mang theo giấy phép lái xe, chứng nhận đăng ký xe hay chứng nhận bảo hiểm.",
+     "new": "giao thông đường bộ (sửa đổi bởi Nghị định 238/2026/NĐ-CP) có lỗi không có giấy phép lái xe, không có chứng nhận bảo hiểm bắt buộc còn hiệu lực; còn lỗi không mang theo giấy phép lái xe, đăng ký xe, bảo hiểm ở khoản 2 Điều 18 chỉ áp dụng cho xe kinh doanh vận tải.",
+     "count": 1
+    },
+    {
+     "old": "1. Thiếu thẻ căn cước không phải lỗi về giấy tờ lái xe như quên bằng lái hay đăng ký.",
+     "new": "1. Thẻ căn cước không thuộc giấy tờ lái xe mà Điều 56 buộc mang theo như bằng lái, đăng ký xe.",
+     "count": 1
+    },
+    {
+     "old": "căn cước điện tử để đưa ra.",
+     "new": "căn cước điện tử để đưa ra. Nghị định 69/2024/NĐ-CP đã được sửa bởi Nghị định 320/2026/NĐ-CP từ 28/9/2026, kể cả điều về phân loại tài khoản.",
+     "count": 1
+    },
+    {
+     "old": "lỗi không mang theo giấy phép lái xe mới là",
+     "new": "việc không xuất trình được giấy phép lái xe mới là",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05621": {
+   "edits": [
+    {
+     "old": "đủ 18 tuổi mới được lái xe hạng A1.",
+     "new": "đủ 18 tuổi trở lên mới được cấp giấy phép lái xe hạng A1.",
+     "count": 1
+    },
+    {
+     "old": "Lỗi không có giấy phép bị xử phạt theo Nghị định 168/2024/NĐ-CP, và",
+     "new": "Lỗi không có giấy phép bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP, và",
+     "count": 1
+    },
+    {
+     "old": "về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ.",
+     "new": "về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026).",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04608": {
+   "edits": [
+    {
+     "old": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có quy định việc đăng ký tài khoản định danh điện tử cho người dưới 14 tuổi theo đề nghị của cha, mẹ hoặc người giám hộ. Trước chuyến đi, hãy mở VNeID",
+     "new": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, sửa đổi bởi Nghị định 320/2026/NĐ-CP (hiệu lực từ 28/9/2026), quy định trẻ đã có thẻ căn cước được cấp tài khoản định danh điện tử khi có nhu cầu: từ đủ 06 tuổi được cấp tài khoản mức độ 01 hoặc mức độ 02, dưới 06 tuổi được cấp mức độ 01. Nếu con chưa có thẻ, trước chuyến đi hãy mở VNeID",
+     "count": 1
+    },
+    {
+     "old": "- Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử:",
+     "new": "- Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, sửa đổi bởi Nghị định 320/2026/NĐ-CP:",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04587": {
+   "edits": [
+    {
+     "old": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử nói thêm: thông tin đã tích hợp trên tài khoản định danh điện tử có giá trị chứng minh tương đương việc xuất trình giấy tờ chứa thông tin đó.",
+     "new": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, tại khoản 6 Điều 9 (đã được Nghị định 320/2026/NĐ-CP sửa đổi, áp dụng từ 28/9/2026), nói thêm: thông tin, giấy tờ tích hợp trên tài khoản định danh điện tử có giá trị tương đương việc cung cấp thông tin hoặc xuất trình giấy tờ.",
+     "count": 1
+    },
+    {
+     "old": "Nghị định 69/2024/NĐ-CP chia tài khoản định danh điện tử của công dân thành mức 1 và mức 2.",
+     "new": "Điều 7 Nghị định 69/2024/NĐ-CP, bản đã sửa đổi năm 2026, vẫn chia tài khoản định danh điện tử của công dân thành mức 1 và mức 2.",
+     "count": 1
+    },
+    {
+     "old": "Lên mức 2 cần bước thu nhận thông tin sinh trắc học.",
+     "new": "Lên mức 2 cần xác thực sinh trắc học: khoản 2 Điều 10 Nghị định 69/2024/NĐ-CP quy định cán bộ tiếp nhận xác thực ảnh khuôn mặt, vân tay của người làm thủ tục với Cơ sở dữ liệu căn cước.",
+     "count": 1
+    },
+    {
+     "old": "hỏi luôn chuyện đặt cọc và giấy tờ cửa hàng giữ trong kỳ thuê.",
+     "new": "hỏi luôn mức đặt cọc theo dòng xe. Cửa hàng không giữ giấy tờ tùy thân gốc của khách, chỉ xem và chụp lại để đối chiếu khi nhận xe.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-04588": {
+   "edits": [
+    {
+     "old": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có quy định việc khóa, mở khóa tài khoản định danh điện tử, trong đó có trường hợp chính chủ tài khoản đề nghị khóa.",
+     "new": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, đã được sửa đổi, bổ sung bởi Nghị định 320/2026/NĐ-CP từ ngày 28/09/2026, có quy định việc khóa, mở khóa tài khoản định danh điện tử, trong đó có trường hợp chính chủ đề nghị khóa.",
+     "count": 1
+    },
+    {
+     "old": "Nghị định 168/2024/NĐ-CP phân biệt lỗi không mang theo giấy phép lái xe với lỗi không có giấy phép, và lỗi sau nặng hơn hẳn; cách xử lý tại chỗ do người có thẩm quyền quyết định.",
+     "new": "Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP, phạt nặng lỗi không có giấy phép lái xe. Còn mức phạt lỗi không mang theo giấy phép lái xe tại điểm d khoản 2 Điều 18 chỉ áp cho xe mô tô kinh doanh vận tải, không phải mọi người lái xe máy. Việc cần làm là giúp người kiểm tra xác minh được bạn có giấy phép hợp lệ; cách xử lý tại chỗ do người có thẩm quyền quyết định.",
+     "count": 1
+    },
+    {
+     "old": "docid=210491).",
+     "new": "docid=210491), đã được sửa đổi, bổ sung bởi Nghị định 320/2026/NĐ-CP.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05587": {
+   "edits": [
+    {
+     "old": "Bài này giải thích vì sao,",
+     "new": "Bài này viết riêng cho người đã có bằng ô tô hạng B (hoặc B1, B2 cấp trước năm 2025) mà chưa có bằng xe máy: giải thích vì sao,",
+     "count": 1
+    },
+    {
+     "old": "Tiệm có giữ giấy tờ tùy thân hay không thì hỏi cửa hàng khi đặt xe.",
+     "new": "Tiệm không giữ giấy tờ tùy thân gốc của khách; giấy tờ chỉ được xem và chụp lại để đối chiếu khi nhận xe.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-02608": {
+   "edits": [
+    {
+     "old": "Khách thích trải nghiệm đường làng",
+     "new": "Khách cần so kỹ các cung đường từ nội thành, kể cả cung đê sông Hồng,",
+     "count": 1
+    },
+    {
+     "old": "trước khi trời tối hẳn.",
+     "new": "trước khi trời tối hẳn. Cửa hàng Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên) mở cửa 09:00–21:00, không giao xe ngoài giờ, nên muốn đi sớm thì nhận xe từ chiều hôm trước.",
+     "count": 1
+    }
+   ]
+  },
+  "BLG-05141": {
+   "edits": [
+    {
+     "old": "22 tới 24 tháng. Xe có thể bị tạm giữ",
+     "new": "22 tới 24 tháng. Nghị định 238/2026/NĐ-CP sửa đổi, bổ sung Nghị định 168 từ 15/08/2026 nhưng không đổi các khoản này. Xe có thể bị tạm giữ",
+     "count": 1
+    },
+    {
+     "old": "đo ra 0,5 mg/lít, vượt khung nặng nhất.",
+     "new": "đo ra 0,5 mg/lít, thuộc khung nặng nhất (trên 0,4 mg/lít).",
+     "count": 1
+    }
+   ]
+  }
+ }
+}

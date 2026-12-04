@@ -22,7 +22,7 @@ Sáng thứ Hai, bạn chạy xe từ Cầu Giấy đi làm, tới đường Lá
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, có Điều 56 liệt kê giấy tờ người lái phải mang theo khi điều khiển xe:
 
 - Chứng nhận đăng ký xe, hoặc bản sao có chứng thực kèm bản gốc giấy xác nhận của ngân hàng, tổ chức tín dụng khi xe đang thế chấp.
-- Giấy phép lái xe phù hợp với loại xe đang điều khiển.
+- Giấy phép lái xe còn hiệu lực, còn điểm và phù hợp loại xe; không yêu cầu bằng lái với người điều khiển xe gắn máy.
 - Chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường, với loại xe thuộc diện phải kiểm định.
 - Chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới.
 
@@ -34,16 +34,16 @@ Thẻ căn cước không nằm trong danh sách này. Bộ giấy luật giao t
 
 Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ có các lỗi riêng cho việc không mang theo giấy phép lái xe, chứng nhận đăng ký xe hay chứng nhận bảo hiểm. Đọc nhóm quy định về giấy tờ của người lái xe máy, mình không thấy lỗi riêng nào cho việc không mang thẻ căn cước.
 
-Tuy vậy, chuyện căn cước nằm ở một luật khác. Luật Căn cước số 26/2023/QH15 quy định công dân có nghĩa vụ giữ gìn thẻ đã được cấp và xuất trình khi cơ quan, người có thẩm quyền yêu cầu kiểm tra. Hành vi không xuất trình thẻ khi được yêu cầu thuộc nhóm vi phạm về quản lý căn cước, xử phạt theo nghị định trong lĩnh vực an ninh, trật tự, an toàn xã hội. Trước đây đó là Nghị định 144/2021/NĐ-CP; văn bản này có thể đã được sửa đổi hoặc thay thế, nên mình không nêu mức phạt.
+Việc không xuất trình căn cước khi cơ quan hoặc người có thẩm quyền yêu cầu hợp pháp là vấn đề riêng, được xử lý theo điểm a khoản 1 Điều 11 Nghị định 282/2025/NĐ-CP. Không đồng nhất với việc chỉ quên thẻ cứng.
 
 Tóm gọn hai ý:
 
 1. Thiếu thẻ căn cước không phải lỗi về giấy tờ lái xe như quên bằng lái hay đăng ký.
-2. Khi người có thẩm quyền yêu cầu xuất trình căn cước, bạn vẫn cần đưa ra được thẻ hoặc căn cước điện tử.
+2. Khi người có thẩm quyền yêu cầu xuất trình căn cước, bạn vẫn cần xuất trình căn cước theo yêu cầu hợp pháp, có thể dùng căn cước điện tử thay thẻ cứng.
 
 ### Căn cước điện tử trên VNeID dùng thay thẻ được không
 
-Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử quy định tài khoản định danh điện tử mức 2 dùng để truy cập căn cước điện tử. Thông tin tích hợp trên đó có giá trị chứng minh tương đương việc xuất trình giấy tờ chứa thông tin ấy. Vậy hôm quên ví mà điện thoại còn pin, mở VNeID, vào ví giấy tờ là có căn cước điện tử để đưa ra.
+Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử quy định tài khoản định danh điện tử mức 2 dùng để truy cập căn cước điện tử. Điều 33 Luật Căn cước, được sửa bởi Luật 118/2025/QH15, bảo đảm giá trị của căn cước điện tử; khi đã xuất trình theo yêu cầu hợp pháp, bên có thẩm quyền không được yêu cầu lại giấy tờ hoặc thông tin đã tích hợp. Vậy hôm quên ví mà điện thoại còn pin, mở VNeID, vào ví giấy tờ là có căn cước điện tử để đưa ra.
 
 Ảnh chụp thẻ trong thư viện ảnh thì khác. Nó không phải căn cước điện tử, cũng không thay được thẻ gốc.
 

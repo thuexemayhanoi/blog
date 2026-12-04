@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Đi Lotte Mall Tây Hồ bằng xe máy không khó, cái khó nằm ở ba chỗ: đường Võ Chí Công rộng nhưng phân làn chặt, lối vào hầm gửi xe dễ trượt qua nếu không để ý biển, và lúc về rất dễ bị dải phân cách đẩy đi một vòng xa. Bài này tôi viết theo đúng những câu khách thuê xe hay hỏi lại sau khi đi mua sắm ở đây về.
+Đi Lotte Mall Tây Hồ bằng xe máy, đặt điểm đến là 272 Võ Chí Công. Khi tới gần, đi theo biển hướng dẫn dành cho xe máy và hỏi bảo vệ nếu chưa thấy lối xuống hầm. Đừng cắt làn hoặc quay đầu sát dải phân cách khi lỡ lối vào; đi tiếp tới vị trí được phép rồi đổi hướng.
 
 ## Lotte Mall Tây Hồ nằm ở đâu
 
@@ -64,7 +64,7 @@ Phí gửi xe do trung tâm quy định và có thể thay đổi, xem bảng ni
 
 Phần dễ sai nhất là lúc về. Cổng ra hầm đổ xe ra một phía nhất định, nếu phía đó ngược hướng bạn cần thì dải phân cách sẽ bắt bạn đi khá xa mới quay lại được. Trước khi lên dốc hầm, hãy mở bản đồ, nhập điểm đến và xem lộ trình ra khỏi trung tâm.
 
-- **Về phố cổ:** cách dễ nhất là ra Lạc Long Quân rồi đi ngược lại tuyến ven hồ: Lạc Long Quân, Thụy Khuê, Quán Thánh. Đường quen, ít phải tìm chỗ quay đầu.
+- **Về phố cổ:** nếu cổng ra nối được Lạc Long Quân và biển tại chỗ cho phép, chọn tuyến ven hồ. Trước khi rời hầm, nhập điểm đến để kiểm tra chiều lưu thông; đừng mặc định có thể chạy ngược lại từng đoạn đã đi lúc đến.
 - **Bị đổ ra Võ Chí Công ngược hướng:** đừng hoảng. Chạy chậm ở làn phải, tới điểm quay đầu hợp lệ hoặc rẽ phải vào phố nhánh rồi để bản đồ dẫn sang Lạc Long Quân.
 - **Về Cầu Giấy, Mỹ Đình:** đi Võ Chí Công về phía Hoàng Quốc Việt là thẳng nhất.
 - **Về Long Biên:** về trung tâm theo tuyến ven hồ, rồi qua sông bằng cầu Chương Dương hoặc cầu Long Biên.

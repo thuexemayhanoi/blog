@@ -19,7 +19,7 @@ Trả xe máy điện thuê khác trả xe xăng ở ba chỗ mà nhiều khách
 
 ## Trả xe máy điện thuê: hỏi mức pin yêu cầu ngay từ lúc nhận
 
-Mỗi tiệm có cách quy ước riêng về pin khi trả, và cách duy nhất để không đoán mò là hỏi thẳng lúc nhận xe. Khi đứng ở quầy nhận xe, bạn có thể hỏi gọn:
+Mức pin khi trả là con số bạn dựa vào để canh lịch sạc mấy ngày cuối, nên cần hỏi ngay lúc nhận xe. Khi đứng ở quầy nhận xe, bạn có thể hỏi gọn:
 
 - Khi trả, tiệm muốn pin ở mức nào, và nhìn vào vạch hay con số nào trên đồng hồ để tính.
 - Nếu trả thiếu so với mức đó thì xử lý ra sao, tiệm sạc giúp hay khách phải sạc thêm.

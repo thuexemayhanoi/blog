@@ -19,7 +19,7 @@ Mới chuyển đến Hà Nội, thuê một chiếc xe máy theo tháng để �
 
 ## Bật chế độ xe hai bánh Google Maps cho đúng
 
-Khi tìm đường, phía trên danh sách kết quả có các biểu tượng phương tiện: ô tô, xe máy, phương tiện công cộng, đi bộ. Hãy chọn biểu tượng xe máy, tức chế độ xe hai bánh. Chế độ này tính tuyến phù hợp hơn cho xe máy, tránh các tuyến dành cho ô tô và thường cho phép đi qua đường nhỏ hơn.
+Trên điện thoại, mở điểm đến trong Google Maps → Chỉ đường → Xe hai bánh (biểu tượng xe máy) → Bắt đầu. Chế độ chỉ có ở một số nơi. Nếu không thấy biểu tượng, xem trước tuyến khi xe còn đứng yên; đừng mặc định tuyến ô tô cũng hợp lệ cho xe máy.
 
 Một vài điểm người mới hay bỏ sót:
 
@@ -47,7 +47,7 @@ Nếu tuyến dẫn qua một đường làng hay ngõ nhỏ lạ, bài [bản �
 
 ### Đường một chiều
 
-Khu phố cổ và nhiều phố quanh Hoàn Kiếm, Ba Đình chỉ cho đi một chiều, và hai phố song song có thể ngược chiều nhau. Ứng dụng đôi khi vẫn dẫn bạn rẽ vào sai chiều, nhất là sau khi phân luồng mới thay đổi. Dấu hiệu dễ thấy nhất: tất cả xe trong phố đều đi về phía bạn. Lúc đó đừng rẽ, đi tiếp đến phố sau. Chuyện đặt điểm đến trong khu phố cổ sao cho ít bị dẫn lạc được viết riêng trong bài [Google Maps trong phố cổ](/du-lich/2026/10/13/google-maps-trong-pho-co-vi-sao-hay-dan-lac-va-cach-dat-diem-den-khi-di-xe-may/).
+Khu phố cổ và nhiều phố quanh Hoàn Kiếm, Ba Đình chỉ cho đi một chiều, và hai phố song song có thể ngược chiều nhau. Ứng dụng đôi khi vẫn dẫn bạn rẽ vào sai chiều, nhất là sau khi phân luồng mới thay đổi. Đọc biển một chiều hoặc cấm đi ngược chiều trước khi rẽ; không suy từ hướng dòng xe. Không được rẽ thì đi tiếp đúng làn. Chuyện đặt điểm đến trong khu phố cổ sao cho ít bị dẫn lạc được viết riêng trong bài [Google Maps trong phố cổ](/du-lich/2026/10/13/google-maps-trong-pho-co-vi-sao-hay-dan-lac-va-cach-dat-diem-den-khi-di-xe-may/).
 
 ### Phố cấm theo giờ hoặc theo ngày
 
@@ -55,7 +55,7 @@ Có phố cấm xe vào một số khung giờ, có khu được tổ chức đi
 
 ### Đường trên cao và lối dành cho ô tô
 
-Hà Nội có những đoạn đường trên cao, cầu vượt hay làn đường cấm xe máy, có biển báo ở ngay chân lối lên. Nếu quên đổi sang chế độ xe hai bánh, ứng dụng rất dễ dẫn bạn lên các lối này. Thấy biển cấm xe máy ở lối lên, đi thẳng đường gom phía dưới, ứng dụng sẽ tự tính lại.
+Hà Nội có những đoạn đường trên cao, cầu vượt hay làn đường cấm xe máy, có biển báo ở ngay chân lối lên. Nếu quên đổi sang chế độ xe hai bánh, ứng dụng rất dễ dẫn bạn lên các lối này. Thấy biển cấm xe máy ở lối lên, không đi vào; chọn nhánh hợp lệ theo biển tại chỗ.
 
 ### Rào thi công và phân luồng tạm
 

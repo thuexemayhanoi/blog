@@ -15,9 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đạp phanh chân không sáng đèn là lỗi dễ lọt khi nhận xe số: bóp tay phanh thì đèn hậu đỏ lên, nhưng đạp bàn đạp phanh chân thì đèn vẫn tối. Người nhận xe thường chỉ thử một phanh, hay là tay phanh, rồi yên tâm. Trong khi trên xe số, bàn đạp phanh sau được dùng rất nhiều, nhất là khi dừng và đi chậm; mỗi lần đạp mà đèn không sáng, người đi sau không có tín hiệu nào. Bài gợi ý cách hiểu vai trò công tắc đèn phanh ở bàn đạp, cách nhờ người đứng sau kiểm tra, phân biệt với đèn hậu hỏng, vì sao không nên tự chỉnh và điều cần nói với tiệm. Đây là mô tả chung, không thay lời của tiệm.
+Đạp phanh chân không sáng đèn là lỗi dễ lọt khi nhận xe số: bóp tay phanh thì đèn hậu đỏ lên, nhưng đạp bàn đạp phanh chân thì đèn vẫn tối. Nguyên nhân thường là công tắc đèn phanh sau gắn ở bàn đạp bị lỏng, lệch hoặc hỏng; trên xe thuê, đừng tự chỉnh mà nhờ người đứng sau xe thử lại rồi báo tiệm trước khi chạy đêm.
 
-Bài không biết chiếc xe số thuê của bạn thuộc dòng nào, không biết công tắc đèn phanh của xe đó nằm ở đâu và không biết tiệm kiểm tra thế nào. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
+Người nhận xe thường chỉ thử một phanh, hay là tay phanh, rồi yên tâm. Trong khi trên xe số, bàn đạp phanh sau được dùng rất nhiều, nhất là khi dừng và đi chậm; mỗi lần đạp mà đèn không sáng, người đi sau không có tín hiệu nào. Bài gợi ý cách hiểu vai trò công tắc đèn phanh ở bàn đạp, cách nhờ người đứng sau kiểm tra, phân biệt với đèn hậu hỏng, vì sao không nên tự chỉnh và điều cần nói với tiệm. Đây là mô tả chung, không thay lời của tiệm.
+
+Vị trí công tắc trên chiếc xe số bạn thuê và cách tiệm kiểm tra là điều cần xác nhận trực tiếp với tiệm.
 
 ## Đạp phanh chân không sáng đèn: hai đường báo cho một chiếc đèn
 
@@ -43,7 +45,7 @@ Nếu bóp tay phanh đèn sáng mà đạp bàn đạp thì không, hoặc ph�
 
 ## Phân biệt với đèn hậu hỏng: khi cả hai phanh đều không sáng
 
-Nếu cả tay phanh lẫn bàn đạp đều không làm đèn sáng, nguyên nhân có thể không phải công tắc: có thể là bóng đèn, cầu chì hoặc dây điện. Sách Wave Alpha dặn khi thay bóng đèn phải dùng loại đúng chỉ định và kiểm tra bóng mới hoạt động trước khi lái, còn cầu chì đứt phải thay bằng cầu chì cùng thông số.
+Nếu đèn phanh xe số không sáng ở cả tay phanh lẫn bàn đạp, nguyên nhân có thể không phải công tắc: có thể là bóng đèn, cầu chì hoặc dây điện. Sách Wave Alpha dặn khi thay bóng đèn phải dùng loại đúng chỉ định và kiểm tra bóng mới hoạt động trước khi lái, còn cầu chì đứt phải thay bằng cầu chì cùng thông số.
 
 Với xe thuê, bạn không nên tự thử thay. Việc của bạn là ghi lại: đèn hậu có sáng khi bật khóa điện không, đèn phanh sáng ở phanh nào, xi nhan có chớp không. Mô tả như vậy giúp tiệm đoán đúng chỗ hỏng.
 
@@ -69,7 +71,7 @@ Hãy nhắn tiệm: bóp tay phanh đèn có sáng, đạp bàn đạp không s�
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Tiệm có kiểm tra đèn phanh trước khi giao xe không, xử lý ra sao khi đèn phanh chân không sáng và có đổi xe không: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942 467 674. Tiệm có kiểm tra đèn phanh trước khi giao xe không, xử lý ra sao khi đèn phanh chân không sáng và có đổi xe không: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
 
 Đây là thông tin chung, có thể thay đổi, không thay tư vấn pháp lý riêng. Xem thêm các bài khác trong chuyên mục [xe số](/xe-may/xe-so/) và trang [xe máy](/xe-may/).
 

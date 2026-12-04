@@ -33,7 +33,7 @@ Luật cũng có mấy điểm khác chủ quán cần nhớ:
 
 Giữ chìa khóa là cách nhiều quán làm, nhưng chỉ an toàn về pháp lý khi khách đồng ý. Theo Bộ luật Dân sự 2015, có thể coi đây là việc gửi giữ tài sản (Điều 554), và thỏa thuận bằng lời nói cũng được (Điều 119). Khi đó:
 
-- **Khách có quyền lấy lại xe bất cứ lúc nào** nếu không hẹn thời hạn (Điều 556).
+- **Khách có quyền lấy lại xe bất cứ lúc nào** nếu không hẹn thời hạn, chỉ cần báo trước cho quán một thời gian hợp lý (Điều 556).
 - **Quán phải bảo quản xe và trả lại đúng tình trạng ban đầu;** làm mất, hư hỏng thì phải bồi thường, trừ trường hợp bất khả kháng (Điều 557).
 
 Việc tự ý giữ chìa khóa "vì lợi ích của khách" chỉ được coi là thực hiện công việc không có ủy quyền khi khách không biết hoặc biết mà không phản đối (Điều 574), và chấm dứt khi khách yêu cầu (Điều 578). Một khi khách đã đòi lại rõ ràng, quán không còn căn cứ giữ (Điều 166). Tuyệt đối không khóa cổng, giữ người hay giằng co: hành vi giữ người trái pháp luật có thể bị xử lý hình sự theo Điều 157 Bộ luật Hình sự.

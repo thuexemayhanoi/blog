@@ -15,7 +15,7 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
-Ai nhận xe trên đường Nguyễn Văn Cừ rồi muốn đi cầu Đuống, quốc lộ 5 hay sang Đông Anh đều phải qua nút Cầu Chui, và câu hỏi hay gặp nhất là qua Cầu Chui Long Biên xe máy đi làn nào. Nút giao có vòng xuyến dưới đất, cầu vượt thép phía trên và cầu đường sắt cắt ngang, nên người lần đầu dễ vào nhầm nhánh. Bài này giải thích các hướng, cách chọn làn và lịch sửa cầu vượt cuối năm 2026.
+Cầu Chui Long Biên xe máy đi làn nào? Qua nút Cầu Chui Long Biên bằng xe máy, hãy nhìn biển phân luồng ở chân cầu trước khi chọn giữa cầu vượt thép và các đường phía dưới. Theo phương án sửa cầu dự kiến từ 20/10 đến hết 15/12/2026, xe máy đi đường song hành phía dưới; tiếp tục theo biển chỉ hướng Nguyễn Văn Cừ, Ngô Gia Tự, Nguyễn Văn Linh hoặc cầu Đông Trù tại chỗ.
 
 ## Cầu Chui ở đâu, vì sao có tên này
 
@@ -69,7 +69,7 @@ Nút Cầu Chui nối quốc lộ 5 với trung tâm nên thường xuyên đôn
 
 ### Qua Cầu Chui Long Biên xe máy có được lên cầu vượt thép không?
 
-Từ ngày 20/10 tới hết 15/12/2026, xe máy không được đi trên cầu vượt và phải đi đường song hành bên dưới; ngoài thời gian này, hãy đi theo biển báo ở chân cầu.
+Theo phương án sửa cầu công bố cho giai đoạn 20/10 đến hết 15/12/2026, xe máy đi đường song hành bên dưới, không lên cầu vượt. Mốc này là lịch dự kiến; không mặc định đã được phép lên cầu sau ngày 15/12, mà hãy theo biển và người điều tiết tại nút.
 
 ### Vì sao gọi là Cầu Chui?
 

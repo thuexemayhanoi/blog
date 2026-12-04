@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Tối đỗ xe trong ngõ còn gần nửa bình, sáng ra kim xăng chạm vạch đỏ, đề mấy lần không nổ: rất có thể xe máy bị hút trộm xăng trong đêm. Chuyện này vẫn xảy ra ở các ngõ nhỏ, khu nhà trọ ở Hà Nội, nơi xe đỗ ngoài trời và không ai trông. Với xe thuê, việc cần làm không chỉ là đổ đầy rồi đi, mà là kiểm tra xem xe có bị phá gì không, ghi nhận lại và báo cửa hàng trước.
+Tối đỗ xe trong ngõ còn gần nửa bình, sáng ra kim xăng chạm vạch đỏ, đề mấy lần không nổ: rất có thể xe máy bị hút trộm xăng trong đêm. Chuyện này vẫn xảy ra ở các ngõ nhỏ, khu nhà trọ ở Hà Nội, nơi xe đỗ ngoài trời và không ai trông. Với người đang thuê xe và ở trọ trong ngõ, việc cần làm trước khi đổ xăng là xem nắp bình, yên, ống dẫn có bị phá không, chụp ảnh ghi nhận, rồi báo cửa hàng và chờ cửa hàng đồng ý mới đi tiếp.
 
 ## Dấu hiệu xe máy bị hút trộm xăng qua đêm
 
@@ -28,7 +28,7 @@ Không phải cứ sáng ra xe hết sạch xăng là bị trộm. Các dấu hi
 - Ống dẫn xăng bị cắt, tuột khỏi đầu nối hoặc có vết kẹp lạ.
 - Hàng xóm cùng ngõ cũng kêu sáng ra xe tụt xăng bất thường.
 
-Ngược lại, nếu nắp bình, yên và ống dẫn đều nguyên vẹn, không có mùi hay vệt xăng, hãy nghĩ tới khả năng khác: tối qua xăng vốn đã thấp mà không để ý, kim xăng báo chưa chuẩn, hoặc xe rò rỉ chậm ở đâu đó. Những trường hợp này vẫn nên báo cửa hàng, nhưng cách xử lý sẽ khác.
+Ngược lại, nếu nắp bình, yên và ống dẫn đều nguyên vẹn, không có mùi hay vệt xăng, hãy nghĩ tới khả năng khác: tối qua xăng vốn đã thấp mà không để ý, kim xăng báo chưa chuẩn, hoặc xe rò rỉ chậm ở đâu đó. Khi đó vẫn chụp đồng hồ xăng và báo cửa hàng, chỉ cần nói rõ là chưa thấy dấu hiệu bị phá để cửa hàng chọn cách xử lý.
 
 ## Kiểm tra nắp bình và ống dẫn xăng trước khi đề máy
 

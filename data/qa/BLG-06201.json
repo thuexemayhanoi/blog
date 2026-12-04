@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1471,
+  "word_count": 1464,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-30-trung-dau-gia-bien-so-xe-may-han-nop-tien-han-gan-bien-cho-xe-va-khi-ban-xe-co-g.md",
-  "content_sha256": "74e6257701b4a566879789f3c6d45bd9fb10fb76ab77df840e43a1485762c91f",
+  "content_sha256": "53240ec3b086a4b11449ac076ecc9e830533fd5971301840967d5fbbe46b2038",
   "matrix_row_sha256": "76f70fe8d9f8790bcebc4c48cc776c0bfbd1b1f7aa9efeb0eaccb9f6d5f76f0e",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-30T03:20:05+00:00"
+  "published_at": "2026-10-30T03:20:05+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "P1 · Đối chiếu thủ tục BLG-06201",
+    "reason": "Giữ nguyên trường khóa, sửa các mốc và điều kiện theo văn bản gốc.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: xử lý pháp lý, giữ nguyên trường khóa",
+    "batch_id": "revise-20261204-legal-auction-15",
+    "revised_at": "2026-12-04T00:38:14+00:00",
+    "previous_evidence_sha256": "76efd7bebeb5b177a9168004aeb1e6b752d94863e20220dc4a3a0bb5da560cd6",
+    "previous_content_sha256": "74e6257701b4a566879789f3c6d45bd9fb10fb76ab77df840e43a1485762c91f",
+    "previous_matrix_row_sha256": "76f70fe8d9f8790bcebc4c48cc776c0bfbd1b1f7aa9efeb0eaccb9f6d5f76f0e",
+    "new_content_sha256": "53240ec3b086a4b11449ac076ecc9e830533fd5971301840967d5fbbe46b2038",
+    "edit_count": 5,
+    "edits_sha256": "400f91c4432f4cca8e0574b8ad29043582f2dd9f0a3f4fa58827bd11fc69cb03",
+    "chars_changed": 1146,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

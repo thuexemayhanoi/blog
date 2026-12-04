@@ -50,7 +50,7 @@ Hình dung đơn giản: sau vạch dừng đầu đường là một hành lang
 
 Mục G2.1 Phụ lục G mô tả vạch 7.1 là vạch liền màu trắng, dùng "để xác định vị trí dừng xe để chờ tín hiệu cho phép đi tiếp". Mục này cũng nêu vạch xác định chỗ người điều khiển phải dừng lại "trong các điều kiện nhất định" ở một số vị trí, trong đó có "trên làn chờ rẽ trái trong phạm vi nút giao".
 
-Vì vậy ở nút có vạch 5.3, hướng rẽ trái có hai vạch dừng: vạch thứ nhất trên nhánh dẫn, vạch thứ hai ở đầu làn chờ. Đèn đỏ mà bạn chưa qua vạch thứ nhất thì dừng ở vạch thứ nhất. Đã vào làn chờ thì mốc dừng là vạch thứ hai. Đừng phanh ngay sau vạch thứ nhất, kéo cả hàng xe phía sau đứng trên phần đường mà hướng khác sắp đi qua.
+Vì vậy ở nút có vạch 5.3, hướng rẽ trái có hai vạch dừng: vạch thứ nhất trên nhánh dẫn, vạch thứ hai ở đầu làn chờ. Đèn đỏ mà bạn chưa qua vạch thứ nhất thì dừng ở vạch thứ nhất. Đã vào làn chờ thì mốc dừng là vạch thứ hai. Giảm tốc sớm, chừa khoảng cách và dừng trong phần làn chờ, không lấn qua vạch thứ hai.
 
 ## Đèn tín hiệu theo khoản 4 Điều 11 Luật 36/2024/QH15
 
@@ -68,7 +68,7 @@ Khoản 2 Điều 16 Luật 36/2024/QH15 liệt kê những nơi không được
 
 ## Đã qua cả vạch dừng ở đầu làn chờ thì sao
 
-Đoạn ý nghĩa của vạch 5.3 chỉ viết cho xe "chưa vượt quá" khu vực làn chờ; nếu bánh trước đã qua vạch dừng thứ hai, mục này không nói thêm và bài không tự đặt quy tắc. Gợi ý thực tế: đừng phanh gấp giữa dòng xe cắt ngang, quan sát rồi rời nút; khoản 3 Điều 15 của Luật yêu cầu khi chuyển hướng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều.
+Đoạn ý nghĩa của vạch 5.3 chỉ viết cho xe "chưa vượt quá" khu vực làn chờ; nếu bánh trước đã qua vạch dừng thứ hai, mục này không nói thêm và bài không tự đặt quy tắc. Không coi việc đã qua vạch thứ hai là quyền đi tiếp khi đèn cấm. Nếu có người điều khiển giao thông, làm theo hiệu lệnh; khi chuyển hướng phải quan sát và nhường đường theo khoản 3 Điều 15.
 
 ## Nút không có vạch 5.3: đừng tự tạo làn chờ
 

@@ -49,7 +49,7 @@ Thứ tự gọn:
 
 Mất xe, việc đầu tiên là trình báo công an nơi xảy ra, khẩn cấp thì gọi 113. Thu hồi chỉ làm khi chủ xe đề nghị theo điểm đ; văn bản không nói chờ bao lâu mới coi là "không tìm được", nên hỏi công an nơi đã nhận trình báo.
 
-Biển số thường đi cùng chiếc xe bị lấy, nên giấy khai thu hồi phải ghi rõ lý do mất (điểm đ khoản 1 Điều 16). Điểm c khoản 3 Điều 7 cho biết khi chứng nhận đăng ký hoặc biển bị mất, cơ quan đăng ký xác minh trong 30 ngày, đủ điều kiện thì cấp chứng nhận thu hồi trong 02 ngày làm việc.
+Biển số thường đi cùng chiếc xe bị lấy, nên giấy khai thu hồi phải ghi rõ lý do mất (điểm đ khoản 1 Điều 16). Điểm c khoản 3 Điều 7, đã thay bởi Thông tư 62/2026/TT-BCA, quy định khi chứng nhận đăng ký hoặc biển bị mất, chứng nhận thu hồi được cấp không quá 02 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.
 
 Lý do nên làm: nếu kẻ lấy xe vẫn chạy với biển của bạn, thông báo vi phạm qua hình ảnh có thể gửi về địa chỉ trên đăng ký; cách đối chiếu khi gặp chuyện đó có ở bài [thông báo phạt nguội nghi nhầm biển số hoặc biển giả](/an-toan-phap-ly/2026/10/15/thong-bao-phat-nguoi-nghi-nham-bien-so-hoac-xe-bi-lam-bien-gia-doi-chieu-hinh-an/). Phần bảo hiểm bắt buộc sau khi thu hồi xem bài [xe bị thu hồi đăng ký thì hợp đồng bảo hiểm chấm dứt ra sao](/an-toan-phap-ly/2026/10/15/xe-may-bi-thu-hoi-dang-ky-bien-so-hoac-hong-han-khong-dung-nua-hop-dong-bao-hiem/).
 
@@ -82,7 +82,7 @@ Hai trường hợp này nên hỏi lúc nộp hồ sơ thu hồi.
 ## Văn bản để đối chiếu
 
 - [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 36 khoản 3; Điều 39 khoản 6; Điều 40 khoản 3.
-- Thông tư 79/2024/TT-BCA, [văn bản hợp nhất 41/VBHN-BCA](https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm) trên Báo điện tử Chính phủ: Điều 3, 6, 7, 14, 16, 25, 26, 27, 39. Các lần sửa đổi sau Thông tư 51/2025/TT-BCA cần đối chiếu riêng.
+- Thông tư 79/2024/TT-BCA, [văn bản hợp nhất 41/VBHN-BCA](https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm) trên Báo điện tử Chính phủ: Điều 3, 6, 7, 14, 16, 25, 26, 27, 39. Điều 7, 16, 26 đã được Thông tư 62/2026/TT-BCA sửa; bài trích theo bản đã sửa.
 
 Thủ tục đăng ký xe đã sửa nhiều lần và còn có thể thay đổi; trước khi nộp, hãy xem bản mới nhất trên cổng dịch vụ công hoặc hỏi công an xã, phường.
 

@@ -21,7 +21,7 @@ Bạn vừa đến làm việc về một lỗi phạt nguội của chiếc xe 
 
 ## Buổi làm việc thường kết thúc bằng biên bản
 
-Theo các nguồn trích khoản 1 Điều 56 của luật, vi phạm phát hiện nhờ phương tiện, thiết bị kỹ thuật nghiệp vụ thì phải lập biên bản. Lỗi do camera ghi lại thuộc nhóm này, và biên bản thường được lập khi bạn có mặt tại trụ sở theo giấy hẹn.
+Theo các nguồn trích khoản 2 Điều 56 của luật, vi phạm phát hiện nhờ phương tiện, thiết bị kỹ thuật nghiệp vụ thì phải lập biên bản. Lỗi do camera ghi lại thuộc nhóm này, và biên bản thường được lập khi bạn có mặt tại trụ sở theo giấy hẹn.
 
 Ngày ghi trên biên bản là mốc của mọi việc phía sau. Trước khi ra về, giữ bản biên bản được giao (hoặc ghi lại số và ngày lập), rồi hỏi thẳng cán bộ: quyết định ra ngay trong buổi này hay hẹn ngày khác, gửi đến địa chỉ nào. Với lỗi đơn giản, có nơi ra quyết định ngay; có nơi hẹn ngày nhận hoặc gửi qua bưu điện.
 
@@ -29,9 +29,9 @@ Ngày ghi trên biên bản là mốc của mọi việc phía sau. Trước khi
 
 Theo các nguồn trích Điều 66 bản sửa đổi năm 2020:
 
-- **Vụ việc thông thường:** 07 ngày làm việc kể từ ngày lập biên bản.
-- **Phải chuyển hồ sơ** đến người có thẩm quyền khác, hoặc bạn yêu cầu giải trình, hoặc cần xác minh thêm tình tiết: 01 tháng kể từ ngày lập biên bản.
-- **Thuộc nhóm thứ hai mà đặc biệt nghiêm trọng, nhiều tình tiết phức tạp:** có thể gia hạn bằng văn bản, không quá 01 tháng.
+- **Vụ việc thông thường:** 07 ngày làm việc kể từ ngày lập biên bản; nếu phải chuyển hồ sơ đến người có thẩm quyền khác thì 10 ngày làm việc.
+- **Bạn yêu cầu giải trình**, hoặc cần xác minh thêm tình tiết: 01 tháng kể từ ngày lập biên bản.
+- **Thuộc nhóm thứ hai mà đặc biệt nghiêm trọng, nhiều tình tiết phức tạp:** 02 tháng kể từ ngày lập biên bản.
 
 Vậy bao lâu có quyết định phạt nguội? Với vụ việc không có tranh cãi, thường trong 07 ngày làm việc, tức khoảng chín đến mười một ngày theo lịch nếu không vướng ngày lễ.
 
@@ -39,7 +39,7 @@ Nếu bạn đã phản đối nội dung vi phạm, mốc đó dài hơn; cách
 
 ## Quyết định có hiệu lực từ ngày nào
 
-Theo các nguồn trích Điều 68, quyết định xử phạt có hiệu lực kể từ ngày ký, trừ khi trong quyết định ghi ngày hiệu lực khác. Theo các nguồn trích Điều 70, trong 02 ngày làm việc sau khi ra quyết định, người ra quyết định phải gửi cho người bị xử phạt và cơ quan thu tiền phạt, bằng cách giao trực tiếp hoặc gửi bưu điện bảo đảm.
+Theo khoản 4 Điều 67, quyết định xử phạt có hiệu lực kể từ ngày ký, trừ khi trong quyết định ghi ngày hiệu lực khác. Theo Điều 70 (sửa đổi năm 2025), trong 03 ngày làm việc sau khi ra quyết định, người ra quyết định phải gửi cho người bị xử phạt và cơ quan thu tiền phạt, bằng cách giao trực tiếp, gửi bưu điện bảo đảm hoặc gửi điện tử.
 
 Điểm nhiều người nhầm: ngày có hiệu lực không phải ngày bắt đầu đếm hạn nộp tiền. Hạn nộp gắn với ngày bạn thực sự nhận được quyết định.
 
@@ -74,12 +74,12 @@ Với Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đ�
 
 - **Hạn nộp tính từ ngày camera ghi lỗi:** sai, tính từ ngày nhận quyết định.
 - **10 ngày nộp tiền là ngày làm việc:** sai, đó là ngày theo lịch.
-- **Quá 07 ngày làm việc chưa thấy quyết định là xong:** đừng suy diễn, vụ việc có thể thuộc diện 01 tháng hoặc được gia hạn; gọi đơn vị giải quyết để hỏi.
+- **Quá 07 ngày làm việc chưa thấy quyết định là xong:** đừng suy diễn, vụ việc có thể thuộc diện 10 ngày làm việc, 01 tháng hoặc 02 tháng; gọi đơn vị giải quyết để hỏi.
 
 ## Nguồn đối chiếu
 
-- Luật Xử lý vi phạm hành chính số 15/2012/QH13, sửa đổi bằng [Luật số 67/2020/QH14](https://vanban.chinhphu.vn/?pageid=27160&docid=202608) và Luật số 88/2025/QH15: Điều 8, 56, 66, 68, 70, 73, 78. Tổng hợp từ nhiều nguồn trích dẫn khớp nhau, chưa đối chiếu Công báo; tra bản hợp nhất tại [Cơ sở dữ liệu quốc gia về văn bản pháp luật](https://vbpl.vn/).
-- Nghị định 118/2021/NĐ-CP hướng dẫn thi hành luật này.
+- Luật Xử lý vi phạm hành chính số 15/2012/QH13, sửa đổi bằng [Luật số 67/2020/QH14](https://vanban.chinhphu.vn/?pageid=27160&docid=202608) và Luật số 88/2025/QH15: Điều 8, 56, 66, 67, 70, 73, 78. Tổng hợp từ nhiều nguồn trích dẫn khớp nhau, đã đối chiếu Văn bản hợp nhất số 171/2026/VBHN-LQ-VPQH; tra bản hợp nhất tại [Cơ sở dữ liệu quốc gia về văn bản pháp luật](https://vbpl.vn/).
+- Nghị định 118/2021/NĐ-CP hướng dẫn thi hành luật này, sửa đổi bởi Nghị định 68/2025/NĐ-CP và 190/2025/NĐ-CP.
 - Nộp phạt trực tuyến: [Cổng Dịch vụ công quốc gia](https://dichvucong.gov.vn/).
 
 Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi áp dụng.

@@ -33,7 +33,7 @@ Bài không nhìn thấy cổng của bạn nên không kết luận. Điều b�
 
 ## Chờ người vài phút vẫn là dừng xe
 
-Điều 18 khoản 1 viết: “Dừng xe là trạng thái đứng yên tạm thời của xe trong một khoảng thời gian cần thiết đủ để cho người lên xe, xuống xe, xếp dỡ hàng hóa, kiểm tra kỹ thuật xe hoặc hoạt động khác”. Chờ đón người rồi cho người lên xe nằm trong cách hiểu này, dù chỉ vài phút.
+Điều 18 khoản 1 viết: “Dừng xe là trạng thái đứng yên tạm thời của xe trong một khoảng thời gian cần thiết đủ để cho người lên xe, xuống xe, xếp dỡ hàng hóa, kiểm tra kỹ thuật xe hoặc hoạt động khác”. Dừng vừa đủ cho người lên xe vẫn bị cấm ở vị trí này; luật không cho ngoại lệ vài phút.
 
 Vì điểm k cấm cả dừng xe lẫn đỗ xe, nên nếu cổng đó đúng là cổng thuộc điểm k thì chờ vài phút trước cổng cũng không nằm ngoài quy định. Bài không kết luận cho một cổng cụ thể.
 

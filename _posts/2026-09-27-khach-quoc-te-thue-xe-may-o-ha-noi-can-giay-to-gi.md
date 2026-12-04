@@ -13,7 +13,7 @@ child_id: C-THUE-QUOC-TE
 article_id: BLG-00539
 ---
 
-Nếu bạn là khách quốc tế sắp đến Hà Nội và định thuê xe máy, câu hỏi thực tế nhất là khách quốc tế thuê xe máy cần gì về giấy tờ. Khác với khách nội địa chỉ cần căn cước và giấy phép lái, hồ sơ của người nước ngoài có thêm lớp thị thực, giấy phép quốc tế và câu hỏi nên để lại giấy tờ gốc hay không. Bài này đi theo đúng trình tự một bộ hồ sơ thuê xe, từ giấy tờ bắt buộc đến cách giữ giấy tờ an toàn trong kỳ thuê.
+Nếu bạn là khách quốc tế sắp đến Hà Nội và định thuê xe máy, câu hỏi thực tế nhất là khách quốc tế thuê xe máy cần gì về giấy tờ: hộ chiếu còn hiệu lực kèm thị thực, giấy phép lái phù hợp loại xe, thông tin nơi lưu trú và biên nhận thuê xe. Khác với khách nội địa chỉ cần căn cước và giấy phép lái, hồ sơ của người nước ngoài có thêm lớp thị thực, giấy phép quốc tế và câu hỏi nên để lại giấy tờ gốc hay không. Bài này đi theo đúng trình tự một bộ hồ sơ thuê xe, từ giấy tờ bắt buộc khi thuê ở Hà Nội, chuyện có nên để lại hộ chiếu gốc, biên nhận cần ghi gì, đến cách giữ giấy tờ an toàn trong kỳ thuê.
 
 Nếu bạn mới bắt đầu tìm hiểu, hãy mở chuyên mục [thuê xe cho khách quốc tế](/thue-xe/khach-quoc-te/) trong trang chủ [thuê xe máy Hà Nội](/thue-xe/) để có bức tranh tổng thể.
 
@@ -27,13 +27,13 @@ Cuối cùng là biên nhận thuê xe, văn bản do cửa hàng viết khi gia
 
 ## Nên để lại hộ chiếu gốc hay giấy tờ khác
 
-Nhiều cửa hàng giữ lại một giấy tờ làm bảo đảm trong kỳ thuê. Vấn đề là hộ chiếu gốc là giấy tờ bạn cần mang theo mỗi ngày khi lưu thông và khi đổi tiền, nên để lại nguyên hộ chiếu dễ khiến bạn vướng ở khâu khác. Cách thực tế là thương lượng ngay khi nhận xe: đề xuất bản sao hộ chiếu kèm bản dịch, thẻ tín dụng tạm giữ, hoặc khoản cọc bằng tiền theo mức cửa hàng yêu cầu. Mức cọc cụ thể cho từng loại xe cần xác nhận trực tiếp với chủ xe, không có mức áp dụng chung.
+Nhiều cửa hàng giữ lại một giấy tờ làm bảo đảm trong kỳ thuê. Vấn đề là hộ chiếu gốc là giấy tờ bạn cần mang theo mỗi ngày khi lưu thông và khi đổi tiền, nên để lại nguyên hộ chiếu dễ khiến bạn vướng ở khâu khác. Cách thực tế là thương lượng ngay khi nhận xe: đề xuất bản sao hộ chiếu kèm bản dịch, thẻ tín dụng tạm giữ, hoặc khoản cọc bằng tiền theo mức cửa hàng yêu cầu. Tại Nguyễn Tú, cửa hàng không giữ hộ chiếu gốc: giấy tờ chỉ được xem và chụp lại để đối chiếu khi nhận xe, còn tiền cọc từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe.
 
-Nếu buộc phải để lại giấy tờ, hãy chọn loại ít dùng nhất trong kỳ nghỉ và chụp lại toàn bộ giấy tờ trước khi giao. Khi nhận lại, kiểm tra đầy đủ trang và con dấu trước khi rời cửa hàng.
+Ở cửa hàng khác, nếu buộc phải để lại giấy tờ, hãy chọn loại ít dùng nhất trong kỳ nghỉ và chụp lại toàn bộ giấy tờ trước khi giao. Khi nhận lại, kiểm tra đầy đủ trang và con dấu trước khi rời cửa hàng.
 
 ## Khách quốc tế thuê xe máy cần gì khi liên hệ đặt xe trước
 
-Đặt xe từ xa giúp bạn xử lý toàn bộ khâu giấy tờ trước khi đến nơi. Trong tin nhắn đầu tiên gửi qua Zalo hoặc điện thoại 0942 467 674, bạn nên gói gọn bốn nhóm thông tin: quốc tịch và loại thị thực đang dùng, ảnh hộ chiếu còn thấy rõ họ tên và hạn sử dụng, ảnh giấy phép lái cả hai mặt, và ngày nhận trả xe kèm loại xe mong muốn. Có đủ bốn nhóm này, chủ xe trả lời được ngay hai câu quan trọng nhất: bạn có đủ điều kiện tự lái loại xe đó không, và cửa hàng cần giữ gì làm bảo đảm.
+Đặt xe từ xa giúp bạn xử lý toàn bộ khâu giấy tờ trước khi đến nơi. Trong tin nhắn đầu tiên gửi qua Zalo hoặc điện thoại 0942 467 674, bạn nên gói gọn bốn nhóm thông tin: quốc tịch và loại thị thực đang dùng, ảnh hộ chiếu còn thấy rõ họ tên và hạn sử dụng, ảnh giấy phép lái cả hai mặt, và ngày nhận trả xe kèm loại xe mong muốn. Có đủ bốn nhóm này, chủ xe trả lời được ngay hai câu quan trọng nhất: bạn có đủ điều kiện tự lái loại xe đó không, và mức cọc cho dòng xe bạn chọn là bao nhiêu.
 
 Nếu giấy phép của bạn cần bản dịch công chứng, khoảng thời gian đặt trước chính là lúc để hoàn tất việc này, thay vì lúng túng ở quầy nhận xe. Với khách đến trong mùa cao điểm, đặt trước còn giúp bạn chắc chắn có xe đúng ngày cần, thay vì đi hết cửa hàng này đến cửa hàng khác giữa mùa khan xe.
 

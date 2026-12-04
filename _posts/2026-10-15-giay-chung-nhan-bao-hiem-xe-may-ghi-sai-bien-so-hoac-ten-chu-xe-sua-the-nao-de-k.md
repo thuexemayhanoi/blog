@@ -19,9 +19,9 @@ Bạn vừa mua hoặc gia hạn bảo hiểm bắt buộc cho xe máy, về nh�
 
 ## Vì sao thông tin trên giấy chứng nhận cần khớp với xe
 
-Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới được quy định tại Nghị định 67/2023/NĐ-CP (hiệu lực từ ngày 06/9/2023), đã được sửa đổi một số điều bởi Nghị định 220/2026/NĐ-CP; phần sửa đổi chúng tôi chưa đọc được nên không nhắc tới.
+Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới được quy định tại Nghị định 67/2023/NĐ-CP (hiệu lực từ ngày 06/9/2023), đã được sửa đổi một số điều bởi Nghị định 220/2026/NĐ-CP; quy định dưới đây đối chiếu cả phần sửa đổi có hiệu lực từ 01/07/2026.
 
-Theo nội dung Điều 10 Nghị định 67/2023/NĐ-CP mà nhiều cơ sở dữ liệu pháp luật tóm tắt khớp nhau, mỗi xe được cấp một giấy chứng nhận bảo hiểm. Doanh nghiệp bảo hiểm tự thiết kế mẫu giấy, nhưng phải có các thông tin tối thiểu như tên, địa chỉ của chủ xe; biển số hoặc số khung, số máy; loại xe; tên và đường dây nóng của doanh nghiệp; thời hạn bảo hiểm.
+Theo Điều 10 Nghị định 67/2023/NĐ-CP đã được sửa đổi, mỗi xe được cấp một giấy chứng nhận. Giấy phải ghi tên, địa chỉ chủ xe, loại xe, tên và đường dây nóng của doanh nghiệp, thời hạn bảo hiểm cùng các nội dung bắt buộc khác. Nếu xe đã có biển số thì ghi biển số; chỉ khi chưa có biển mới dùng số khung và số máy. Giấy có thể ở dạng giấy hoặc điện tử.
 
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 cũng yêu cầu người lái mang theo chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới (điểm d khoản 1 Điều 56). Nếu biển số trên giấy không trùng biển số gắn trên xe, người kiểm tra khó xác định tờ giấy đó thuộc về xe nào.
 
@@ -78,13 +78,13 @@ Bộ chứng từ này không thay được giấy chứng nhận đúng, nhưng
 
 ## Bảo hiểm xe máy sai tên chủ xe vì mua xe cũ
 
-Mua lại xe cũ kèm giấy bảo hiểm của chủ trước thì tên trên giấy sẽ khác tên bạn. Theo các tóm tắt khoản 3 Điều 9 Nghị định 67/2023/NĐ-CP, khi xe được chuyển quyền sở hữu trong thời hạn bảo hiểm, chủ xe cũ có quyền chấm dứt hợp đồng bảo hiểm. Nghĩa là bạn không nên mặc định hợp đồng đó vẫn chạy tiếp cho mình.
+Mua lại xe cũ kèm giấy bảo hiểm của chủ trước thì tên trên giấy sẽ khác tên bạn. Theo khoản 3 Điều 9 Nghị định 67/2023/NĐ-CP, khi xe được chuyển quyền sở hữu trong thời hạn bảo hiểm, chủ xe cũ có quyền chấm dứt hợp đồng bảo hiểm. Nghĩa là bạn không nên mặc định hợp đồng đó vẫn chạy tiếp cho mình.
 
 Sau khi làm thủ tục đăng ký xe đứng tên mình, hãy hỏi doanh nghiệp bảo hiểm của chủ cũ xem hợp đồng còn hiệu lực không và có chuyển tên được không. Kênh mua và cách xác định hiệu lực có trong bài [mua bảo hiểm xe máy ở đâu và hiệu lực ra sao](/an-toan-phap-ly/2026/09/28/mua-bao-hiem-xe-may-o-dau-va-hieu-luc-ra-sao/).
 
 ## Với xe máy thuê: kiểm tra trước khi đi
 
-Xe thuê có giấy chứng nhận bảo hiểm đứng tên chủ xe, tức cửa hàng cho thuê. Khi nhận xe, hãy đối chiếu biển số trên giấy với biển số gắn trên xe, giống cách soát đăng ký xe trong bài [giấy tờ đi kèm xe máy thuê](/thue-xe/2026/10/14/giay-to-di-kem-xe-may-thue-doi-chieu-bien-so-dang-ky-xe-va-bao-hiem-bat-buoc-khi/). Thấy sai thì báo ngay cho cửa hàng.
+Giấy chứng nhận phải ghi tên chủ xe. Khi thuê, hãy nhờ bên giao xe đối chiếu thông tin chủ xe và giấy tờ đi kèm. Khi nhận xe, hãy đối chiếu biển số trên giấy với biển số gắn trên xe, giống cách soát đăng ký xe trong bài [giấy tờ đi kèm xe máy thuê](/thue-xe/2026/10/14/giay-to-di-kem-xe-may-thue-doi-chieu-bien-so-dang-ky-xe-va-bao-hiem-bat-buoc-khi/). Thấy sai thì báo ngay cho cửa hàng.
 
 Tại cửa hàng Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên (mở cửa 09:00 đến 21:00), giấy tờ bảo hiểm của từng xe và trách nhiệm của người thuê khi có sự cố cần xác nhận trực tiếp qua số 0942467674 trước khi nhận xe.
 
@@ -94,7 +94,7 @@ Tại cửa hàng Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên (
 - [Nghị định 220/2026/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=218555) sửa đổi, bổ sung một số điều của Nghị định 67/2023/NĐ-CP.
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 56.
 
-Nội dung Nghị định 67 nêu trên được đọc qua bản đăng trên các cơ sở dữ liệu pháp luật, chưa đối chiếu Công báo. Đây là thông tin tham khảo, quy định có thể thay đổi; hãy hỏi doanh nghiệp bảo hiểm đã cấp giấy trước khi kết luận.
+Các quy định về thời hạn và nội dung giấy chứng nhận nêu trên được đối chiếu với bản ký của cả hai nghị định. Đây là thông tin tham khảo, quy định có thể thay đổi; hãy hỏi doanh nghiệp bảo hiểm đã cấp giấy trước khi kết luận.
 
 ## Tóm lại
 

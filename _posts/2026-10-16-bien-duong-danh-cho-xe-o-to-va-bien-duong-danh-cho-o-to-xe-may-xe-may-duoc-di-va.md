@@ -57,13 +57,13 @@ Cách đọc phạm vi hiệu lực của các biển nói chung có trong bài 
 | R.403b | Xe ô tô và xe máy | Có | R.404b |
 | R.403e | Xe máy | Có, ô tô không vào | R.404e |
 
-Mẹo nhớ: nhìn xem trên biển có hình xe máy hay không. Có hình xe máy thì mình được đi; chỉ có ô tô thì quay ra tìm đường khác.
+Mẹo đọc: trước hết xác định loại biển và làn áp dụng; hình xe máy trên biển hiệu lệnh khác hình xe máy trên biển cấm. Chỉ vào nhánh hoặc làn dành cho đúng loại xe.
 
 ## Tình huống ở đường dẫn cầu và cửa ngõ Hà Nội
 
 ### Đường trên cao và cầu không cho xe máy
 
-Đường Vành đai 3 trên cao và cầu Thanh Trì không cho xe máy đi; người đi xe máy chạy đường phía dưới hoặc qua sông bằng cầu khác như cầu Vĩnh Tuy. Dù tại lối lên đặt biển R.403a hay biển cấm xe máy, việc của bạn là không rẽ vào nhánh đó. Từ khu Bồ Đề, Long Biên đi về phía Pháp Vân, ứng dụng bản đồ để nhầm chế độ ô tô có thể dẫn bạn lên đường dẫn cầu, nên hãy nhìn biển trước khi bám theo chỉ dẫn trên điện thoại.
+Không đánh đồng Vành đai 3 trên cao với toàn bộ cầu Thanh Trì. Cầu có phần đường xe máy; khi có rào thi công, đi theo biển báo tạm và hướng dẫn phân luồng, không tự nhập làn ô tô. Dù tại lối lên đặt biển R.403a hay biển cấm xe máy, việc của bạn là không rẽ vào nhánh đó. Từ khu Bồ Đề, Long Biên đi về phía Pháp Vân, ứng dụng bản đồ để nhầm chế độ ô tô có thể dẫn bạn lên đường dẫn cầu, nên hãy nhìn biển trước khi bám theo chỉ dẫn trên điện thoại.
 
 ### Nút giao nhiều tầng tách nhánh theo loại xe
 

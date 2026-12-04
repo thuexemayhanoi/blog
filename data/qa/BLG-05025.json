@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1195,
+  "word_count": 1228,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-17-bo-sac-xe-may-dien-keu-re-co-tieng-quat-hoac-nong-am-khi-sac-muc-nao-binh-thuong.md",
-  "content_sha256": "f1e098a6e723ee3b2a1ca1608753b78c3aa262aff580afb617709ca089521c54",
+  "content_sha256": "56e1da5a660cea4ad5a26a146b7f5bf1f2a0473c1245031d9c0405378fb209aa",
   "matrix_row_sha256": "d44546ad80f81ea76d7933a1c271c69c51d6475145a82515244c4846ef1bec63",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T05:42:39+00:00"
+  "published_at": "2026-10-17T05:42:39+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Rebind original B02 batch with verified safety regression fix",
+    "reason": "Keep protected metadata; combined changes satisfy canonical revise cap. Verify existing backup proof before any push.",
+    "approval_ref": "Chủ website duyệt 03/12/2026 FINAL SEO AUTOPILOT ULTRA: xử lý B02 khi có hồi quy; giữ title, meta, homepage và URL",
+    "batch_id": "revise-20261203-b02-05025",
+    "revised_at": "2026-12-03T17:39:07+00:00",
+    "previous_evidence_sha256": "0059a04f3da3110fdeef31cbbdccbdb4933d9cbc9db9bbf08463d5d58bea8a4f",
+    "previous_content_sha256": "f1e098a6e723ee3b2a1ca1608753b78c3aa262aff580afb617709ca089521c54",
+    "previous_matrix_row_sha256": "d44546ad80f81ea76d7933a1c271c69c51d6475145a82515244c4846ef1bec63",
+    "new_content_sha256": "56e1da5a660cea4ad5a26a146b7f5bf1f2a0473c1245031d9c0405378fb209aa",
+    "edit_count": 8,
+    "edits_sha256": "933fb7ffd8d552ea3a750acb11680d9a7bf344272647c8b5a8c50bb6d0915c1a",
+    "chars_changed": 1144,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "499b85e0db192c1b8e8bc9a2a3382b1d3b3211d5",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

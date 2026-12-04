@@ -17,7 +17,7 @@ Trả lời ngắn gọn: khi đi xe cá nhân, người lái nên mang theo gi�
 
 ## Những gì thường được nhắc đến khi nói về giấy tờ xe máy
 
-Theo cách hiểu phổ biến, bộ giấy tờ tối thiểu mà lực lượng chức năng thường yêu cầu gồm giấy phép lái xe phù hợp với loại xe và giấy đăng ký xe. Với xe cá nhân, hai thứ này thường nằm ổn định trong cốp hoặc ví. Ngoài ra, một giấy tờ tùy thân có ảnh giúp xác minh nhanh trong các tình huống hành chính. Cần nhớ rằng danh mục và yêu cầu cụ thể có thể được điều chỉnh theo từng thời kỳ, nên cách an toàn nhất là tra cứu thông tin mới nhất trên cổng thông tin của cơ quan chức năng, thay vì tin vào bài viết cũ trên mạng xã hội.
+Theo cách hiểu phổ biến, bộ giấy tờ tối thiểu mà lực lượng chức năng thường yêu cầu gồm giấy phép lái xe phù hợp với loại xe và [giấy đăng ký xe](/thue-xe/2026/10/14/giay-to-di-kem-xe-may-thue-doi-chieu-bien-so-dang-ky-xe-va-bao-hiem-bat-buoc-khi/). Với xe cá nhân, hai thứ này thường nằm ổn định trong cốp hoặc ví. Ngoài ra, một giấy tờ tùy thân có ảnh giúp xác minh nhanh trong các tình huống hành chính. Cần nhớ rằng danh mục và yêu cầu cụ thể có thể được điều chỉnh theo từng thời kỳ, nên cách an toàn nhất là tra cứu thông tin mới nhất trên cổng thông tin của cơ quan chức năng, thay vì tin vào bài viết cũ trên mạng xã hội.
 
 ## Cách phân loại: thứ nào theo người, thứ nào theo xe
 

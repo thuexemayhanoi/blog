@@ -14,7 +14,7 @@ article_id: BLG-01840
 writer: W1
 ---
 
-Cảnh xe máy điện hết pin giữa đường không hiếm với người mới thuê xe điện: đồng hồ báo còn một vạch, quanh đó lại không thấy trạm sạc, và câu hỏi đặt ra là xử lý thế nào để không phải đẩy xe về. Bài viết này đi theo trình tự thực tế: đọc mức pin chuẩn, dừng đúng chỗ, tìm điểm sạc phù hợp và báo cửa hàng đúng cách. Tổng quan về loại xe này nằm ở trang [xe máy điện](/xe-may/xe-dien/).
+Khi xe máy điện hết pin giữa đường, xử lý theo bốn bước: dừng xe lệch khỏi làn ở chỗ rộng, gọi cửa hàng báo vị trí, mức pin và biển số, sạc tạm bằng đúng bộ sạc của xe, và không để xe thuê ở nơi không ai trông nom. Cảnh này không hiếm với người mới thuê xe điện: đồng hồ báo còn một vạch, quanh đó lại không thấy trạm sạc, và câu hỏi đặt ra là xử lý thế nào để không phải đẩy xe về. Bài viết này đi theo trình tự thực tế: đọc mức pin chuẩn, dừng đúng chỗ, tìm điểm sạc phù hợp và báo cửa hàng đúng cách. Tổng quan về loại xe này nằm ở trang [xe máy điện](/xe-may/xe-dien/).
 
 ## Vì sao xe máy điện hết pin giữa đường hay xảy ra
 
@@ -44,7 +44,7 @@ Lưu ý bộ sạc: chỉ dùng sạc đúng loại pin của xe, không mượn
 
 Với xe thuê, gọi cửa hàng sớm vẫn là việc nên làm đầu tiên, ngay cả khi bạn đã có phương án sạc. Cửa hàng biết xe của họ dùng pin gì, bộ sạc nào tương thích, và nhiều khi có thể điều xe thay thế hoặc chỉ điểm sạc gần bạn. Khi gọi, nêu rõ vị trí, mức pin hiện tại, biển số và dự định: sạc tạm hay cần hỗ trợ.
 
-Khách thuê ở khu Long Biên, Gia Lâm thường gọi về cửa hàng ở 112 Nguyễn Văn Cừ, phường Bồ Đề, Long Biên để được tư vấn nhanh. Việc báo sớm còn giúp bạn tránh một rắc rối sau này: nếu pin bị xả kiệt nhiều lần do kéo dài chặng đi, tuổi thọ pin giảm, và đó là khoản thường nằm trong phần trách nhiệm của khách. Thông tin về các dòng xe khi thuê nằm ở trang [xe máy](/xe-may/).
+Khách thuê ở khu Long Biên, Gia Lâm nên gọi về cửa hàng ở 112 Nguyễn Văn Cừ, phường Bồ Đề, Long Biên để được tư vấn nhanh. Việc báo sớm còn giúp bạn tránh một rắc rối sau này: nếu pin bị xả kiệt nhiều lần do kéo dài chặng đi, tuổi thọ pin giảm, và đó là khoản thường nằm trong phần trách nhiệm của khách. Thông tin về các dòng xe khi thuê nằm ở trang [xe máy](/xe-may/).
 
 ## Chuẩn bị trước khi thuê xe điện đi chặng xa
 

@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1288,
+  "word_count": 1293,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-20-co-bang-lai-o-to-nhung-chua-co-bang-xe-may-duoc-di-xe-50cc-con-xe-110cc-thi-can.md",
-  "content_sha256": "4242dac72f3cd125a185f98fca5f86b0644a2e3e434a8d272c0f0f191ada528a",
+  "content_sha256": "74d8a02d7f88b6dedde87119bba63f635104694ac29b9d1759cad1b01fc62e04",
   "matrix_row_sha256": "489329b40b861d747a9609f17e783ee3acb618d724bb874d4006a8d61a13667e",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-20T10:07:28+00:00"
+  "published_at": "2026-10-20T10:07:28+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "SEO tồn đọng và sửa tuyên bố về xe sát hạch đã kiểm tra",
+    "reason": "QCVN 41:2024/BGTVT; NĐ 94/2026/NĐ-CP Điều 24(7)(d); Luật 95/2025/QH15; TT 33/2025/TT-BXD Điều 89; Honda hướng dẫn bảo dưỡng khe hở xu páp",
+    "approval_ref": "Chủ website 03/12/2026: OPTIMIZE, LEGAL_REVIEW, CONTENT_UPGRADE; giữ nguyên title/meta/URL, mỗi đoạn sửa tối đa 1 link",
+    "batch_id": "revise-20261203-seo-close-01",
+    "revised_at": "2026-12-03T08:21:03+00:00",
+    "previous_evidence_sha256": "def4dc28bafb65749fa273602d087ba799c086530548ce98f734c576d0ea065e",
+    "previous_content_sha256": "4242dac72f3cd125a185f98fca5f86b0644a2e3e434a8d272c0f0f191ada528a",
+    "previous_matrix_row_sha256": "489329b40b861d747a9609f17e783ee3acb618d724bb874d4006a8d61a13667e",
+    "new_content_sha256": "74d8a02d7f88b6dedde87119bba63f635104694ac29b9d1759cad1b01fc62e04",
+    "edit_count": 1,
+    "edits_sha256": "b7e5f45c232507c44806ba7efff51ea6a0c06caaeb3f34e0c3e4bdc1dc4e7378",
+    "chars_changed": 129,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

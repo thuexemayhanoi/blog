@@ -13,13 +13,13 @@ child_id: C-THUE-QUOC-TE
 article_id: BLG-01091
 ---
 
-Khách nước ngoài đến Hà Nội công tác hoặc du lịch thường muốn tự lái xe máy để đi lại chủ động, và câu hỏi đầu tiên của họ là thủ tục thế nào. Thuê xe máy cho người nước ngoài không khác mấy so với khách trong nước, nhưng có vài điểm về giấy tờ và trao đổi cần nói rõ từ đầu. Bài này đi theo đúng thứ tự thực tế: giấy tờ bên cho thuê cần xem, giấy tờ khách cần mang theo, cách hai bên trao đổi khi không dùng chung ngôn ngữ, và quy tắc nhận trả xe để cả hai bên đều yên tâm.
+Khách nước ngoài thuê xe máy ở Hà Nội cần hộ chiếu còn hiệu lực, giấy phép lái xe phù hợp và giấy tờ chứng minh nơi lưu trú; phần hay vướng hơn là trao đổi khi hai bên bất đồng ngôn ngữ. Thuê xe máy cho người nước ngoài không khác mấy so với khách trong nước, nhưng có vài điểm về giấy tờ và trao đổi cần nói rõ từ đầu. Bài này đi theo đúng thứ tự thực tế: giấy tờ bên cho thuê cần xem, giấy tờ khách cần mang theo, cách hai bên trao đổi khi không dùng chung ngôn ngữ, và quy tắc nhận trả xe để cả hai bên đều yên tâm.
 
 ## Thuê xe máy cho người nước ngoài cần mang giấy tờ gì khi nhận xe
 
 Trước tiên là hộ chiếu còn hiệu lực, tài liệu căn bản để xác định danh tính khách. Thứ hai là giấy phép lái xe phù hợp: khách quốc tế cần mang giấy phép lái xe quốc tế kèm hộ chiếu, hoặc giấy phép lái xe do Việt Nam cấp nếu đã có. Thứ ba là giấy tờ chứng minh nơi lưu trú tại Hà Nội, chẳng hạn thẻ nhận phòng khách sạn hoặc xác nhận đặt phòng. Bộ giấy tờ này giúp bên cho thuê lập hợp đồng thuê rõ ràng và có căn cứ liên hệ khi cần. Bạn có thể đọc thêm về danh mục này trong bài tổng quan về [thuê xe cho khách quốc tế](/thue-xe/khach-quoc-te/).
 
-Ngoài bộ giấy tờ trên, khách nên chuẩn bị sẵn bản chụp điện tử của từng loại trên điện thoại. Khi cần trình nhanh ở điểm giao xe, bản chụp giúp việc đối chiếu gọn hơn so với việc lục balo tìm tài liệu gốc. Nguyên bản hộ chiếu vẫn nên mang theo để bên cho thuê đối chiếu trực tiếp, nhưng mọi thao tác so sánh thông tin đều nên làm xong trước khi lên xe, không để giữa phố đông.
+Ngoài bộ giấy tờ trên, khách nên chuẩn bị sẵn bản chụp điện tử của từng loại trên điện thoại. Khi cần trình nhanh ở điểm giao xe, bản chụp giúp việc đối chiếu gọn hơn so với việc lục balo tìm tài liệu gốc. Nguyên bản hộ chiếu vẫn nên mang theo để bên cho thuê đối chiếu trực tiếp, nhưng mọi thao tác so sánh thông tin đều nên làm xong trước khi lên xe, không để giữa phố đông. Tại Nguyễn Tú, giấy tờ gốc của khách chỉ được xem và chụp lại để đối chiếu khi nhận xe; cửa hàng không giữ lại hộ chiếu gốc.
 
 ## Cách trao đổi khi hai bên không dùng chung ngôn ngữ
 

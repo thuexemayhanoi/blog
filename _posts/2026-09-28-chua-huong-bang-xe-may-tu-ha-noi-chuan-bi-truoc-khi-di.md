@@ -13,7 +13,9 @@ child_id: C-CD-CUOI-TUAN
 article_id: BLG-00771
 ---
 
-Đi chùa Hương bằng xe máy từ Hà Nội là cung chừng sáu mươi ki-lô-mét về hướng tây nam, qua Hà Đông, ngã ba Ba La rồi theo quốc lộ 21B về huyện Mỹ Đức. Hầu hết khách đi Chùa Hương đều đi trọn ngày: sáng chạy ra, trưa lên chùa, chiều về, và phần cuối tuyến bắt buộc gửi xe rồi đi thuyền suối Yến vào nội tự. Vì dòng chảy hành hương đó, chuẩn bị trước khi đi quyết định nhiều thứ: đi đúng mùa lễ, đi đúng giờ để tránh đông, và chuẩn bị xe cho đường huyện còn hẹp. Bài này gom từng thứ theo thứ tự cần làm, từ tuyến đường, mùa vụ, trang phục cho tới giữ đồ khi lên chùa.
+Đi chùa Hương bằng xe máy từ Hà Nội cần chuẩn bị xong từ hôm trước ba thứ: xe đã kiểm tra lốp và phanh cho quốc lộ 21B nhiều ổ gà, trang phục đi lễ kín mà thoáng, và hành lý gọn cho chặng gửi xe, đi thuyền suối Yến rồi leo bậc đá.
+
+Cung đường dài chừng sáu mươi ki-lô-mét về hướng tây nam, qua Hà Đông, ngã ba Ba La rồi theo quốc lộ 21B về huyện Mỹ Đức. Hầu hết khách đi Chùa Hương đều đi trọn ngày: sáng chạy ra, trưa lên chùa, chiều về, và phần cuối tuyến bắt buộc gửi xe rồi đi thuyền suối Yến vào nội tự. Vì dòng chảy hành hương đó, chuẩn bị trước khi đi quyết định nhiều thứ: đi đúng mùa lễ, đi đúng giờ để tránh đông, và chuẩn bị xe cho đường huyện còn hẹp. Bài này gom từng thứ theo thứ tự cần làm, từ tuyến đường, mùa vụ, trang phục cho tới giữ đồ khi lên chùa.
 
 ## Đi chùa Hương bằng xe máy: cung đường và thời gian
 
@@ -37,10 +39,10 @@ Bến thuyền là điểm tập kết của cả cung: khách gửi xe ở bãi
 
 ## Đi nhóm và giữ mạch chuyến
 
-Chuyến Chùa Hương có nhiều chặng chuyển tiếp: xe, thuyền, leo bộ, nên khách đi nhóm cần hẹn giờ tại điểm tập trung rõ ràng ngay từ đầu, tốt nhất là ngay cổng bến. Ai dẫn đầu giữ mốc thời gian, ai đi cuối túm nhóm, điện thoại để chế độ im lặng để đỡ mỏi mắt nhìn màn hình giữa lễ hội đông người. Nhóm có người lớn tuổi hoặc trẻ nhỏ nên rút ngắn lộ trình, chọn chùa gần bến, đặt mục tiêu về trước hai giờ chiều. Điện thoại chụp ảnh nhiều nên mang theo pin dự phòng, vì ở khu núi sóng yếu, pin tụ nhanh hơn trong phố.
+Chuyến Chùa Hương có nhiều chặng chuyển tiếp: xe, thuyền, leo bộ, nên khách đi nhóm cần hẹn giờ tại điểm tập trung rõ ràng ngay từ đầu, tốt nhất là ngay cổng bến. Ai dẫn đầu giữ mốc thời gian, ai đi cuối túm nhóm, điện thoại để chế độ im lặng để đỡ mỏi mắt nhìn màn hình giữa lễ hội đông người. Nhóm có người lớn tuổi hoặc trẻ nhỏ nên rút ngắn lộ trình, chọn chùa gần bến, đặt mục tiêu về trước hai giờ chiều. Điện thoại chụp ảnh nhiều nên mang theo pin dự phòng, vì ở khu núi sóng yếu, pin tụt nhanh hơn trong phố.
 
 ## Về lại Hà Nội: phần đường cần để ý
 
 Chiều về trùng với giờ tan lễ là lúc đường đông nhất; khách về bằng đúng tuyến sáng, không mạo hiểm tắt đường nhỏ lạ. Đoạn ngã ba Ba La buổi chiều đèn đỏ dài, khách giữ khoảng cách giữa các xe, không chen khe. Về tới Hà Đông là đoạn cuối, đường phố đông giờ tan tầm, khách chấp nhận đi chậm và ăn tối nhẹ ở Hà Đông nếu đói, không chạy về khi mắt đã mỏi. Tổng thời gian về chừng hai tiếng kể cả nghỉ; khách xem dự báo mưa trước khi xuất phát về để chọn khung trời khô ráo.
 
-Khách cần thuê xe máy cho chuyến này liên hệ Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674. Cách chọn điểm dừng nghỉ chân cho các cung trong ngày gom ở bài [Điểm nghỉ chân trên đường đến Tràng An](/cung-duong/2026/09/28/diem-nghi-chan-tren-duong-den-trang-an/); các cung cuối tuần khác gom ở trang [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) và trang chủ đề [cung đường & hành trình](/cung-duong/).
+Khách cần thuê xe máy cho chuyến này liên hệ Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674; muốn xuất phát lúc sáu giờ sáng thì nhận xe từ chiều hoặc tối hôm trước, vì tiệm không giao xe ngoài giờ mở cửa. Cách chọn điểm dừng nghỉ chân cho các cung trong ngày gom ở bài [Điểm nghỉ chân trên đường đến Tràng An](/cung-duong/2026/09/28/diem-nghi-chan-tren-duong-den-trang-an/); các cung cuối tuần khác gom ở trang [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) và trang chủ đề [cung đường & hành trình](/cung-duong/).

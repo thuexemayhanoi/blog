@@ -24,9 +24,9 @@ Ngoài ra, nhớt đặc hơn khi nguội làm máy quay chậm, bugi mòn khi�
 
 ## Cách đề đúng để máy nổ nhanh hơn
 
-Thao tác đề đúng giúp giảm hẳn số lần hụt. Mở khóa điện và để đèn báo sáng vài giây trước khi đề, vừa giúp mạch điện ổn định, vừa để bơm của xe phun xăng điện tử chuẩn bị áp suất. Đề từng nhịp ngắn từ ba đến năm giây, nghỉ khoảng mười giây rồi mới đề tiếp, và tuyệt đối không giữ nút đề liên tục vì dễ làm ắc quy quá tải và nóng bộ đề. Với xe phun xăng điện tử, không cần vặn ga khi đề vì hệ thống tự làm giàu hỗn hợp khi máy nguội; vặn ga liên tục chỉ làm xe dễ bị ngập xăng.
+Thao tác đề đúng giúp giảm hẳn số lần hụt. Mở khóa điện và để đèn báo sáng vài giây trước khi đề, vừa giúp mạch điện ổn định, vừa để bơm của xe phun xăng điện tử chuẩn bị áp suất. Hãy đề theo sổ tay đúng mẫu xe. Sổ Honda Vision ghi dừng sau 5 giây nếu chưa nổ và chờ 10 giây mới thử lại; đừng giữ nút đề liên tục. Với xe phun xăng điện tử, không cần vặn ga khi đề vì hệ thống tự làm giàu hỗn hợp khi máy nguội; vặn ga liên tục chỉ làm xe dễ bị ngập xăng.
 
-Nếu máy nổ được vài giây rồi tắt, đừng vặn ga thật to. Hãy để máy chạy không tải chừng một hai phút cho nhiệt độ lên dần, nhớt loãng ra, các khe cơ khí giãn nở về đúng vị trí, rồi mới bắt đầu chuyển số đi. Nếu xe của bạn còn cần đề bằng chân, đây chính là lúc dùng tới nó, vì lực đạp bằng chân thường quay máy mạnh hơn nhịp đề điện yếu trong giá rét.
+Nếu máy nổ được vài giây rồi tắt, đừng vặn ga thật to. Không giữ ga hay nổ cầm chừng để chữa lỗi. Khi máy chạy ổn định, xe ga có thể đi nhẹ nhàng, không cần chuyển số. Nếu xe của bạn còn cần đề bằng chân, đây chính là lúc dùng tới nó, vì lực đạp bằng chân thường quay máy mạnh hơn nhịp đề điện yếu trong giá rét.
 
 ## Khắc phục từng nguyên nhân thường gặp
 
@@ -44,4 +44,4 @@ Một mẹo nhỏ nữa là sáng ra nếu có thể, hãy đẩy xe ra chỗ n�
 
 ## Ghi nhớ cho mỗi sáng mùa lạnh
 
-Tóm lại, xe ga đề không nổ khi trời lạnh phần lớn đến từ ắc quy yếu, bugi mòn và hỗn hợp nghèo khi máy nguội. Thao tác đề nhịp ngắn, không vặn ga, để máy chạy không tải một hai phút sẽ xử lý được phần lớn tình huống ngay tại chỗ. Hiểu rõ các nguyên nhân này giúp bạn bình tĩnh hơn và không làm hỏng thêm bộ đề; để chọn dòng xe ga hợp với thói quen đi lại quanh Hà Nội, bạn xem thêm các bài trong chuyên mục [xe máy](/xe-may/).
+Tóm lại, xe ga đề không nổ khi trời lạnh phần lớn đến từ ắc quy yếu, bugi mòn và hỗn hợp nghèo khi máy nguội. Đề theo sổ tay đúng mẫu, không giữ đề hoặc vít ga liên tục; nếu xe vẫn không nổ hay hay tắt máy, dừng thử và gọi hỗ trợ. Hiểu rõ các nguyên nhân này giúp bạn bình tĩnh hơn và không làm hỏng thêm bộ đề; để chọn dòng xe ga hợp với thói quen đi lại quanh Hà Nội, bạn xem thêm các bài trong chuyên mục [xe máy](/xe-may/).

@@ -1,0 +1,6 @@
+# Chuẩn bị sau lô 19 (chưa áp dụng)
+
+- BLG-05141, BLG-05142, BLG-05143: 3/3 đủ điều kiện preview cho các chỉnh sửa hẹp. Plan lại trên HEAD sạch. 05141 còn câu về thời gian súc miệng và so sánh hai mẫu đo: đối chiếu quy trình hiện hành, không để thành mẹo thử/né đo, không so trực tiếp các đại lượng khác đơn vị. 05142 bỏ khẳng định lần đo đầu và không mặc định qua đêm đã lái được. 05143 không áp Điều 32 mặc nhiên cho lỗi nồng độ cồn của lái xe, cũng không kết luận người giao vô can; rà Điều 264 VBHN 135 (hiện hành), Điều 601 BLDS và Điều 12 NQ 02/2022/NQ-HĐTP riêng. Bộ luật Hình sự sửa đổi đã được thông qua 20/11/2026, hiệu lực 01/03/2027, không gọi là dự thảo nữa và không tự suy mã điều mới.
+- BLG-01888: thử một lần nữa phương án nhất quán, không đổi title/meta/headings/tập link. Canonical preview từ chối CHANGE_TOO_LARGE: 1.818 ký tự > 20% toàn tệp 5.657 ký tự. Mã biển sai lặp lại ở thân, FAQ, tóm tắt, cộng sai về màu biển, lệnh dừng, khoảng cách tự đặt/giờ/cho phép vỉa hè. Không áp dụng một phần hay tách để né trần. Nối lô sau: ghi thành mục chờ duyệt riêng quy trình owner-rewrite, giữ nguyên các trường khóa.
+- BLG-06190: đối chiếu Phụ lục I TT108 cho toàn bộ 11 tình huống, không suy từ bản tin liệt kê 12 của ô tô.
+- Ưu tiên thêm các bài P1 khác và nhóm pháp lý tương ứng sau lô trên. Không làm lại các ID đã QA_PASS.

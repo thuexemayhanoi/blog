@@ -19,21 +19,21 @@ writer_session: s-claudec-w1
 
 ## Uống xong chạy xe ngay: cồn vẫn đang đi vào máu
 
-Theo Viện Quốc gia về Lạm dụng rượu và Nghiện rượu Hoa Kỳ (NIAAA), sau một ly tiêu chuẩn, nồng độ cồn trong máu đạt đỉnh trong khoảng 30 tới 45 phút. Cồn được hấp thu nhanh hơn tốc độ gan chuyển hóa, nên lượng cồn trong máu tăng trước rồi mới giảm dần.
+Viện Quốc gia về Lạm dụng rượu và Nghiện rượu Hoa Kỳ (NIAAA) lưu ý cồn trong máu vẫn có thể tăng sau khi đã ngừng uống. Không dùng thời gian từ ly cuối để suy ra lúc an toàn lái xe. Cồn được hấp thu nhanh hơn tốc độ gan chuyển hóa, nên lượng cồn trong máu tăng trước rồi mới giảm dần.
 
 NIAAA cũng nói rõ: ngay cả khi đã ngừng uống, cồn còn trong dạ dày và ruột vẫn tiếp tục đi vào máu, làm giảm khả năng phán đoán và phối hợp trong nhiều giờ. Ăn no có thể làm chậm quá trình này, khi đó tốc độ hấp thu chậm hơn khoảng ba lần so với lúc bụng đói, và đỉnh nồng độ thấp hơn khoảng một phần ba. Chậm hơn không có nghĩa là cồn biến mất.
 
 Một nghiên cứu có kiểm soát của Kechagias và cộng sự năm 1999, cho người tham gia uống bia, vang hoặc vodka pha nước cam, ghi nhận quá trình hấp thu diễn ra trong khoảng 90 phút đầu kể từ khi bắt đầu uống.
 
-Từ các dữ liệu này có thể suy ra: người uống dồn mấy ly cuối rồi lên xe ngay đang ở phần đi lên của đường cong. Trong 10 tới 30 phút chạy về, nồng độ cồn trong máu có thể vẫn tiếp tục tăng, nên lúc tới nơi bạn bị ảnh hưởng nhiều hơn lúc vừa rời bàn. Lý do vì sao cùng uống như nhau mà mỗi người lại khác có ở bài [vì sao người nhỏ con, phụ nữ hay người uống lúc bụng đói lại say nhanh hơn](/an-toan-phap-ly/2026/10/15/vi-sao-cung-uong-nhu-nhau-ma-nguoi-nho-con-phu-nu-hay-nguoi-uong-luc-bung-doi-la/ "Vì sao cùng uống như nhau mà mỗi người say khác nhau").
+Không thể biết nồng độ đang tăng hay giảm chỉ từ thời điểm vừa dứt ly; uống dồn rồi lên xe ngay không làm giảm rủi ro. Trên đường về, nồng độ cồn trong máu vẫn có thể tăng, nên lúc tới nơi bạn bị ảnh hưởng nhiều hơn lúc vừa rời bàn. Lý do vì sao cùng uống như nhau mà mỗi người lại khác có ở bài [vì sao người nhỏ con, phụ nữ hay người uống lúc bụng đói lại say nhanh hơn](/an-toan-phap-ly/2026/10/15/vi-sao-cung-uong-nhu-nhau-ma-nguoi-nho-con-phu-nu-hay-nguoi-uong-luc-bung-doi-la/ "Vì sao cùng uống như nhau mà mỗi người say khác nhau").
 
 ## Vì sao máy đo vẫn phát hiện ngay lúc rời bàn
 
 **Cồn còn đọng trong miệng.** Một bài báo khoa học pháp y năm 2025 cho biết cồn còn lại trong miệng từ ngụm cuối có thể tồn tại tới khoảng 15 phút và làm kết quả đo hơi thở cao lên. Đó là lý do các quy trình đo làm bằng chứng ở nước ngoài có 15 phút quan sát trước khi thổi.
 
-**Trong giai đoạn hấp thu, hơi thở không thấp hơn máu.** Nghiên cứu năm 1999 nói trên ghi nhận, khi cồn đang được hấp thu, nồng độ trong hơi thở thường bằng hoặc cao hơn so với trong máu tĩnh mạch. Chỉ sau khi qua đỉnh, nồng độ trong máu mới luôn cao hơn hơi thở. Như vậy, "chưa ngấm" không có nghĩa là máy đo ra thấp.
+**Trong giai đoạn hấp thu, đừng so trực tiếp với mẫu máu.** Nghiên cứu năm 1999 nói trên ghi nhận, khi cồn đang được hấp thu, nồng độ trong hơi thở thường bằng hoặc cao hơn so với trong máu tĩnh mạch. Không so hai con số khác đơn vị để quyết định có thể lái xe. Như vậy, "chưa ngấm" không có nghĩa là máy đo ra thấp.
 
-**Chờ và súc miệng chỉ loại được phần cồn trong miệng.** Theo Cục Cảnh sát giao thông nói với báo Sức khỏe & Đời sống năm 2025, người cho rằng kết quả bị ảnh hưởng có thể đề nghị chờ 10 tới 15 phút, uống nước, súc miệng rồi đo lại. Cách này loại phần cồn còn trong miệng, nhưng người đã uống thật vẫn bị đo ra cồn từ phần đã vào máu. Dân trí ngày 12/10/2026 dẫn một trường hợp ở Hà Nội vẫn đo được 0,067 mg/lít khí thở sau 10 phút nghỉ.
+**Không có mẹo làm hết cồn để lái.** Nếu cho rằng kết quả bị ảnh hưởng, trình bày với người kiểm tra và làm theo hướng dẫn. Đừng tự đặt thời gian chờ hoặc súc miệng để quyết định có thể lái xe. Dân trí ngày 12/10/2026 dẫn một trường hợp ở Hà Nội vẫn đo được 0,067 mg/lít khí thở sau 10 phút nghỉ.
 
 Báo chí cũng đưa tin một người đi xe máy ở Hà Nội nói chỉ uống khoảng một lon bia nhưng đo ra 0,5 mg/lít, vượt khung nặng nhất. Lời khai đó chưa được kiểm chứng, nhưng là lời nhắc đừng tin cảm giác "mới uống có một chút".
 

@@ -19,7 +19,7 @@ Trả lời trách nhiệm phạt nguội xe thuê: người chịu xử phạt 
 
 Phạt nguội là cách gọi thông dụng cho việc xử phạt vi phạm giao thông qua thiết bị ghi hình: camera ghi lại biển số xe vi phạm, hệ thống đối chiếu dữ liệu và gửi thông báo về chủ phương tiện. Với xe cá nhân, chủ xe thường chính là người đi xe nên câu hỏi không phức tạp. Với xe cho thuê, biển số thuộc cửa hàng nhưng người cầm tay ga lại là khách thuê, đây là điểm khiến nhiều người lầm lẫn trách nhiệm. Câu hỏi này thuộc chuỗi [hỏi đáp thuê xe máy](/hoi-dap/) của blog.
 
-Thông báo vi phạm thường được gửi qua thư bảo đảm đến địa chỉ chủ xe hoặc tra cứu trực tuyến, trong đó ghi rõ thời điểm, địa điểm và hành vi vi phạm. Chính mốc thời gian này là căn cứ quan trọng nhất để phân định trách nhiệm giữa người thuê và cửa hàng, vì nó được so sánh với khung thời gian giữ xe ghi trong hợp đồng.
+Thông báo vi phạm thường được gửi bằng văn bản hoặc qua Ứng dụng giao thông của Bộ Công an, đồng thời đăng trên trang Cục Cảnh sát giao thông để tra cứu, trong đó ghi rõ thời điểm, địa điểm và hành vi vi phạm. Chính mốc thời gian này là căn cứ quan trọng nhất để phân định trách nhiệm giữa người thuê và cửa hàng, vì nó được so sánh với khung thời gian giữ xe ghi trong hợp đồng.
 
 ## Phạt nguội xe thuê ai chịu: nguyên tắc người điều khiển
 
@@ -33,16 +33,16 @@ Khi nhận thông báo, người thuê nên đối chiếu biển số, thời �
 
 Với câu hỏi người thuê hay cửa hàng phải nộp tiền, đáp án ngắn gọn là bên nào điều khiển xe tại thời điểm vi phạm thì bên đó chịu phạt. Hợp đồng thuê xe là bằng chứng trung tâm: nó ghi thông tin người thuê, biển số xe, thời gian nhận trả và cam kết sử dụng. Khách nên tự lưu một bản hợp đồng hoặc ảnh chụp để đối chiếu khi cần.
 
-Cửa hàng cho thuê không bị phạt thay khách trong các vi phạm như chạy quá tốc độ, vượt đèn đỏ hay đi sai làn, vì những hành vi này gắn với người lái. Tuy nhiên cửa hàng có nghĩa vụ hợp tác: cung cấp thông tin khách thuê khi cơ quan chức năng yêu cầu, và hỗ trợ khách tra cứu thông báo để nộp phạt đúng hạn, tránh phát sinh thêm khoản phạt chậm do để quá thời hạn ghi trong quyết định.
+Cửa hàng cho thuê không bị phạt thay khách trong các vi phạm như chạy quá tốc độ, vượt đèn đỏ hay đi sai làn khi đã hợp tác xác định được người thuê đang cầm lái, vì những hành vi này gắn với người lái. Tuy nhiên cửa hàng có nghĩa vụ hợp tác: cung cấp thông tin khách thuê khi cơ quan chức năng yêu cầu, và hỗ trợ khách tra cứu thông báo để nộp phạt đúng hạn, tránh phát sinh tiền chậm nộp phạt do để quá thời hạn ghi trong quyết định.
 
 ## Nghĩa vụ cung cấp thông tin theo Nghị định 168/2024
 
-Nghị định 168/2024/NĐ-CP quy định chủ phương tiện có trách nhiệm cung cấp thông tin về người điều khiển xe khi có yêu cầu của cơ quan có thẩm quyền. Với chủ xe là cá nhân, nếu không chứng minh được mình không phải người điều khiển phương tiện tại thời điểm vi phạm, người chủ sẽ bị xử phạt như người vi phạm. Quy định này lý giải vì sao cửa hàng cho thuê luôn giữ hồ sơ thuê xe đầy đủ cho mỗi lượt khách.
+Điểm b khoản 8 Điều 47 Nghị định 168/2024/NĐ-CP quy định chủ phương tiện có trách nhiệm cung cấp thông tin về người điều khiển xe khi có yêu cầu của cơ quan có thẩm quyền. Với chủ xe là cá nhân, nếu không chứng minh được mình không phải người điều khiển phương tiện tại thời điểm vi phạm, người chủ sẽ bị xử phạt như người vi phạm. Quy định này lý giải vì sao cửa hàng cho thuê luôn giữ hồ sơ thuê xe đầy đủ cho mỗi lượt khách.
 
 Đối với khách thuê, kinh nghiệm thực tế là giữ kỹ hợp đồng, chú ý biển số xe mình nhận để không nhầm thông báo của xe khác, và hỏi trước cửa hàng quy trình xử lý khi có phạt nguội. Chi phí thuê xe số phổ thông quanh 150.000 đồng mỗi ngày, phần tham khảo nằm trong trang [bảng giá cho thuê](/bang-gia/), còn khi xe gặp trục trặc giữa dòng thì xem ngay hướng dẫn xử lý [sự cố với xe thuê](/thue-xe/su-co/).
 
 ## Nguồn quy định và lưu ý cập nhật
 
-Nội dung trên dựa trên Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, văn bản gốc được đăng trên cổng thông tin điện tử của Chính phủ, bạn có thể đọc [văn bản nghị định](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) để đối chiếu. Cách phân định trách nhiệm và quy trình xử lý có thể thay đổi theo văn bản mới, nên khi nhận thông báo, hãy kiểm tra kỹ thời hạn nêu trong thư và liên hệ sớm. Tổng quan về chủ đề này nằm trong trang [phạt nguội](/an-toan-phap-ly/phat-nguoi/) và chuyên mục [hỏi đáp pháp lý](/hoi-dap/hoi-dap-phap-ly/).
+Nội dung trên dựa trên Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ (đã sửa đổi bởi Nghị định 238/2026/NĐ-CP, không đổi khoản 8 Điều 47), văn bản gốc được đăng trên cổng thông tin điện tử của Chính phủ, bạn có thể đọc [văn bản nghị định](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) để đối chiếu. Cách phân định trách nhiệm và quy trình xử lý có thể thay đổi theo văn bản mới, nên khi nhận thông báo, hãy kiểm tra kỹ thời hạn nêu trong thư và liên hệ sớm. Tổng quan về chủ đề này nằm trong trang [phạt nguội](/an-toan-phap-ly/phat-nguoi/) và chuyên mục [hỏi đáp pháp lý](/hoi-dap/hoi-dap-phap-ly/).
 
 Trước khi ký hợp đồng thuê, bạn có thể xem qua các bước chuẩn bị trong trang [thủ tục thuê xe máy](/thue-xe/thu-tuc/). Nếu còn băn khoăn về trách nhiệm khi thuê xe, hãy ghé Thuê Xe Máy Hà Nội Nguyễn Tú của Nguyễn Tú tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674 để được giải đáp trực tiếp.

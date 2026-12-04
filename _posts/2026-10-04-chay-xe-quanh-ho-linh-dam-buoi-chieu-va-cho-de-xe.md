@@ -14,11 +14,11 @@ article_id: BLG-01169
 writer: W3
 ---
 
-Chạy xe quanh hồ Linh Đàm buổi chiều là một trong những quãng thư giãn dễ nhất của phía nam Hà Nội: hồ nhỏ hơn Tây Hồ, vòng đường quanh bán đảo chạy êm, và khung chiều muộn mặt nước dương ánh cam rất hợp cho ai cần một quãng xả hơi cuối ngày. Từ Long Biên xuống Linh Đàm chỉ một chặng qua cầu Vĩnh Tuy, nên kể cả sau giờ làm bạn vẫn kịp một vòng hồ trước khi trời tối hẳn. Bài này nói về đường chạy, chỗ để xe, và cách xếp khung giờ để buổi chiều ven hồ trọn vẹn nhất.
+Chạy xe quanh hồ Linh Đàm buổi chiều là một trong những quãng thư giãn dễ nhất của phía nam Hà Nội: hồ nhỏ hơn Tây Hồ, vòng đường quanh bán đảo chạy êm, và khung chiều muộn mặt nước ửng ánh cam rất hợp cho ai cần một quãng xả hơi cuối ngày. Từ Long Biên xuống Linh Đàm chỉ một chặng qua cầu Vĩnh Tuy, nên kể cả sau giờ làm bạn vẫn kịp một vòng hồ trước khi trời tối hẳn. Lịch dưới đây xếp cho một buổi chiều như vậy: chọn nhịp giờ, gửi xe hồ Linh Đàm theo việc định làm, lên đèn thì về; phần chạy xe chỉ vài phút, còn lại là dạo bộ ngắm hoàng hôn.
 
 ## Chạy xe quanh hồ Linh Đàm: khung chiều có gì đặc biệt
 
-Khung chiều của Linh Đàm chia làm ba nịp rõ rệt. Nịp đầu từ khoảng bốn giờ: người đi bộ và chạy quanh hồ bắt đầu đông dần nhưng đường còn thoáng, xe chạy vòng bán đảo dễ chịu, dễ tìm chỗ gửi. Nịp hai từ sau năm rưỡi: tan tầm, các đoạn quanh khu đông hẳn, chỗ để xe quanh hồ dồn cục bộ, và chạy vòng giờ này cần kiên nhẫn hơn. Nịp ba sau khi trời tối: dòng xe nhẹ dần, đèn đường ven hồ lên, mặt nước lung linh, và nếu bạn chịu được muộn một chút thì đây lại là nịp đẹp nhất cho một vòng chậm.
+Khung chiều của Linh Đàm chia làm ba nhịp rõ rệt. Nhịp đầu từ khoảng bốn giờ: người đi bộ và chạy quanh hồ bắt đầu đông dần nhưng đường còn thoáng, xe chạy vòng bán đảo dễ chịu, dễ tìm chỗ gửi. Nhịp hai từ sau năm rưỡi: tan tầm, các đoạn quanh khu đông hẳn, chỗ để xe quanh hồ dồn cục bộ, và chạy vòng giờ này cần kiên nhẫn hơn. Nhịp ba sau khi trời tối: dòng xe nhẹ dần, đèn đường ven hồ lên, mặt nước lung linh, và nếu bạn chịu được muộn một chút thì đây lại là nhịp đẹp nhất cho một vòng chậm.
 
 Điều đáng nói với người đi xe máy là quãng chiều ở đây không hề khó, nó chỉ dày. Đường quanh bán đảo rộng vừa, các góc rẽ thoát, nhưng khung năm giờ chiều người bộ hành chéo ngang khá nhiều, nên cách chạy an toàn vẫn là giữ nhịp chậm đều và nhường trước người đi bộ ở các đoạn ven hồ.
 
@@ -28,11 +28,11 @@ Gửi xe hồ Linh Đàm có hai kiểu chọn. Kiểu một, gửi ở các bã
 
 Khung cao điểm của khu là chiều muộn cuối tuần: các bãi ven hồ đầy nhanh, một phần vì khách dạo hồ, một phần vì dân khu chạy thể thao chiều. Nếu định tới vào khung đó, hãy hướng tới chỗ gửi trước khi mặt hồ lên đèn, và nếu phải gửi xa hơn dự kiến thì coi đó là phần khởi động của buổi dạo bộ.
 
-Với xe thuê, ba bước quen thuộc lúc nhận lại xe luôn đáng làm: nhìn nhanh hai bên, bóp nhè phanh trước và sau, bật đèn thử. Buổi chiều đông người, các bãi xếp xe sát nhau, và một vết cấn nhỏ nếu có thì phát hiện ngay tại bãi vẫn luôn dễ nói hơn là phát hiện sáng hôm sau.
+Với xe thuê, ba bước quen thuộc lúc nhận lại xe luôn đáng làm: nhìn nhanh hai bên, bóp nhẹ phanh trước và sau, bật đèn thử. Buổi chiều đông người, các bãi xếp xe sát nhau, và một vết cấn nhỏ nếu có thì phát hiện ngay tại bãi vẫn luôn dễ nói hơn là phát hiện sáng hôm sau.
 
 ## Đường vòng hồ và đoạn về cầu Vĩnh Tuy
 
-Vòng đường quanh bán đảo Linh Đàm ngắn, chạy chậm cùng lắm chục phút là hết, nên nhiều người ghép thêm đoạn ven các đường phía nam khu rồi mới quay lại. Cách chạy hưởng thụ nhất là đi chậm ở làn sát mép ngoài, để xe ăn theo nhịp người dạo, dừng được ở các đoạn view rộng mà không cản dòng phía sau. Chỗ đáng dừng nhất là các đoạn đường ven hồ nhìn thẳng mặt nước hướng tây, nơi khung hoàng hôn đẹp nhất của khu. Ai đi vào khung cuối tuần cũng nên biết trước rằng một số đoạn ven hồ được chia lại thành lối đi bộ cho người dạo, lúc đó không cố chạy vòng tiếp mà nên gửi xe rồi đi bộ phần còn lại: vừa an toàn, vừa hợp nhịp của cả khu hồ đang về chiều.
+Vòng đường quanh bán đảo Linh Đàm ngắn, chạy chậm cùng lắm chục phút là hết, nên buổi chiều một vòng chậm để ngắm mặt nước và chọn chỗ gửi xe là đủ. Cách chạy hưởng thụ nhất là đi chậm ở làn sát mép ngoài, để xe ăn theo nhịp người dạo, dừng được ở các đoạn view rộng mà không cản dòng phía sau. Chỗ đáng dừng nhất là các đoạn đường ven hồ nhìn thẳng mặt nước hướng tây, nơi khung hoàng hôn đẹp nhất của khu. Ai đi vào khung cuối tuần cũng nên biết trước rằng một số đoạn ven hồ được chia lại thành lối đi bộ cho người dạo, lúc đó không cố chạy vòng tiếp mà nên gửi xe rồi đi bộ phần còn lại: vừa an toàn, vừa hợp nhịp của cả khu hồ đang về chiều.
 
 Lên đèn rồi thì về bằng hướng cầu Vĩnh Tuy là ngắn nhất từ Linh Đàm về Bồ Đề. Quãng này đèn đường đều hơn ven hồ, nhưng nhớ bật đèn sớm và giữ làn thẳng trên thân cầu: khung tối xe tải trên các trục phía nam đôi khi chạy nhanh hơn bạn tưởng. Nếu đói, các hàng quán quanh đầu bán đảo phục vụ tới tối, ghé trước rồi mới về là cách tránh vừa chạy vừa đói trên quãng đường dài.
 

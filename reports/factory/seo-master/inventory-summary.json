@@ -1,5 +1,5 @@
 {
-  "body_internal_links_resolved_to_post": 13359,
+  "body_internal_links_resolved_to_post": 13833,
   "broken_internal_targets": 0,
   "dup_cannibalization_key_groups": 50,
   "dup_description_groups": 0,
@@ -10,17 +10,17 @@
       "BLOCKED_URL_CONTRACT": 2,
       "DEFERRED_OWNER_PLAN": 121,
       "EXPECTED": 1,
-      "NONE": 7950,
-      "OPEN": 453
+      "NONE": 7966,
+      "OPEN": 472
     },
     "fix_priority": {
       "P2": 61,
-      "P3": 515,
-      "P4": 7951
+      "P3": 534,
+      "P4": 7967
     },
     "needs_action": {
       "CANNIBALIZATION_SUPPORT": 59,
-      "FRESHNESS_REVIEW": 455,
+      "FRESHNESS_REVIEW": 475,
       "NEAR_TITLE_PAIR": 64,
       "NOINDEX_INTENTIONAL": 1,
       "SLUG_D_STRIPPED": 2
@@ -31,21 +31,21 @@
       "HOME": 1,
       "HUB": 56,
       "LEAD_POST": 204,
-      "LISTING": 721,
+      "LISTING": 726,
       "PAGE": 14,
       "PILLAR": 7,
       "SUPPORT_POST": 58,
-      "TOPIC_POST": 7417
+      "TOPIC_POST": 7447
     },
     "staleness_risk": {
-      "HIGH": 455,
-      "LOW": 3171,
-      "MEDIUM": 2694
+      "HIGH": 475,
+      "LOW": 3111,
+      "MEDIUM": 2764
     }
   },
   "generated_by": "scripts/seo/build-inventory.py",
-  "html_pages": 8528,
-  "inventory_rows": 8527,
+  "html_pages": 8563,
+  "inventory_rows": 8562,
   "issues_by_code": {
     "DUP_CANNIBALIZATION_KEY": 109,
     "NOINDEX": 1
@@ -53,19 +53,19 @@
   "pages_by_type": {
     "Home": 1,
     "Hub": 56,
-    "Listing": 721,
+    "Listing": 726,
     "Page": 14,
     "Pillar": 7,
-    "Post": 6320,
+    "Post": 6350,
     "RedirectStub": 1408
   },
   "phase_html": true,
   "post_inbound_distribution": {
-    "10+": 2596,
-    "5-9": 3724
+    "10+": 2670,
+    "5-9": 3680
   },
-  "posts_total": 6320,
-  "posts_with_url": 6320,
+  "posts_total": 6350,
+  "posts_with_url": 6350,
   "posts_zero_inbound_in_rendered_html": 0,
-  "sitemap_urls": 7118
+  "sitemap_urls": 7153
 }

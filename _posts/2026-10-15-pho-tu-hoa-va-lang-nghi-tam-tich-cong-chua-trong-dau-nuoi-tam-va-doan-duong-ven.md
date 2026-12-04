@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Phố Từ Hoa Nghi Tàm là một trong những đoạn ven hồ mà khách thuê xe ở cửa hàng tôi hay bỏ qua, vì nó không nằm trên trục đường lớn quanh Hồ Tây. Nhưng ai thích nghe chuyện đằng sau tên phố, thích một buổi chiều chạy chậm, nhìn nước mà không phải chen giữa dòng xe, thì đây là lựa chọn rất đáng. Bài này kể lại tích công chúa Từ Hoa theo lời truyền của làng, rồi chỉ cách vào phố, đoạn nào cần đi chậm và dừng xe ở đâu cho phải phép.
+Làng Nghi Tàm ở đâu? Làng nằm ở bờ đông Hồ Tây, giữa đê sông Hồng và mặt hồ, phía bắc Yên Phụ. Phố Từ Hoa Nghi Tàm là con đường men mép hồ quanh làng, nối ngõ 11 Xuân Diệu với ngõ 1 Âu Cơ.
+
+Đây là đoạn ven hồ mà khách thuê xe ở cửa hàng tôi hay bỏ qua, vì nó không nằm trên trục đường lớn quanh Hồ Tây. Nhưng ai thích nghe chuyện đằng sau tên phố, thích một buổi chiều chạy chậm, nhìn nước mà không phải chen giữa dòng xe, thì đây là lựa chọn rất đáng. Bài này kể lại tích công chúa Từ Hoa theo lời truyền của làng, rồi chỉ cách vào phố, đoạn nào cần đi chậm và dừng xe ở đâu cho phải phép.
 
 ## Tích công chúa Từ Hoa và cái tên Nghi Tàm
 

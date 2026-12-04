@@ -15,6 +15,8 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
+Nộp phạt nguội hộ người thân hoặc bạn đi cùng là giúp ở khâu nộp tiền, sau khi đã có quyết định xử phạt: người nộp thay cần số quyết định, họ tên người bị xử phạt, số tiền và tài khoản Kho bạc ghi trên quyết định.
+
 Bạn đi cùng đã về quê, hoặc bố mẹ ở Gia Lâm không quen thao tác điện thoại, và bạn muốn nộp phạt nguội hộ cho xong. Có một ranh giới cần nắm: nộp tiền thay là một chuyện, còn làm việc với đơn vị giải quyết, xác định ai cầm lái và nhận quyết định là chuyện khác. Bài này dành cho người nhà hoặc bạn đồng hành muốn giúp, để biết cần thông tin gì trên quyết định và phần nào người vi phạm vẫn phải tự làm.
 
 Đây là thông tin tham khảo, quy định có thể thay đổi. Bài không nêu mức phạt và không thay cho hướng dẫn của đơn vị ra quyết định trong từng vụ việc.
@@ -59,7 +61,7 @@ Thiếu mục nào hoặc ảnh mờ, hãy dừng lại và xin gửi lại; đ�
 
 Theo Nghị định 118/2021/NĐ-CP, Điều 20 khoản 1 (theo các bản trích lại, chưa đối chiếu Công báo), tiền phạt có thể nộp bằng tiền mặt tại Kho bạc hoặc ngân hàng thương mại nơi Kho bạc mở tài khoản, chuyển khoản qua Cổng Dịch vụ công quốc gia hoặc dịch vụ thanh toán điện tử; với giao thông đường bộ còn có dịch vụ bưu chính công ích.
 
-Với người nộp thay:
+Với người nộp phạt giao thông thay người khác:
 
 - **Tại quầy Kho bạc hoặc ngân hàng:** mang bản quyết định (bản giấy hoặc ảnh rõ) và giấy tờ tùy thân của bạn.
 - **Online:** không mượn tài khoản định danh điện tử của người vi phạm, không xin mã OTP của họ. Nếu dùng tài khoản của chính bạn, hỏi trước xem có tra được quyết định đứng tên người khác hay không.

@@ -17,7 +17,7 @@ writer_session: s-claude-w3
 
 Thuê xe máy ở Hà Nội chạy lên Ba Vì, về Sơn Tây hay ra Sóc Sơn cuối tuần, nhiều người chỉ nghĩ đến phạt nguội quốc lộ xe máy khi cửa hàng báo có thông báo vi phạm. Quốc lộ có nhịp chạy khác hẳn phố nội thành. Bài này giúp bạn chuẩn bị trước: tốc độ theo biển báo, làn đúng cho xe máy và những thói quen dễ bị camera giám sát ghi lại.
 
-Đây là thông tin tham khảo, quy định có thể thay đổi. Bài không nêu mức phạt, không liệt kê vị trí camera. Các con số tốc độ được tổng hợp từ nhiều nguồn trích dẫn khớp nhau, chúng tôi chưa đối chiếu Công báo.
+Đây là thông tin tham khảo, quy định có thể thay đổi. Bài không nêu mức phạt, không liệt kê vị trí camera. Các con số tốc độ lấy từ Điều 6 và Điều 7 Thông tư 38/2024/TT-BGTVT, đã đối chiếu bản đăng Công báo.
 
 ## Trước khi đi: đường nào xe máy được chạy
 
@@ -26,7 +26,7 @@ Thuê xe máy ở Hà Nội chạy lên Ba Vì, về Sơn Tây hay ra Sóc Sơn 
 Một vài điểm cần nhớ khi ra khỏi thành phố:
 
 - **Đặt bản đồ ở chế độ xe máy** và xem lại toàn tuyến trước khi xuất phát.
-- **Cầu Thanh Trì và Vành đai 3 trên cao cấm xe máy.** Khi đi từ Long Biên sang phía tây, dùng cầu Long Biên, Chương Dương, Vĩnh Tuy, Nhật Tân hoặc tầng dưới cầu Thăng Long.
+- **Vành đai 3 trên cao cấm xe máy; trên cầu Thanh Trì, xe máy chỉ đi làn dành cho xe máy ở mỗi chiều.** Khi đi từ Long Biên sang phía tây, dùng cầu Long Biên, Chương Dương, Vĩnh Tuy, Nhật Tân hoặc tầng dưới cầu Thăng Long.
 - **Đại lộ Thăng Long:** xe máy chỉ chạy đường gom hai bên theo biển chỉ dẫn, không vào làn chính.
 - **Thấy biển cấm xe máy ở lối nhập thì không vào**, kể cả chỉ "một đoạn ngắn"; xem bài [xe máy có được vào cao tốc không](/an-toan-phap-ly/2026/09/28/xe-may-co-duoc-vao-cao-toc-khong/).
 
@@ -34,7 +34,7 @@ Một vài điểm cần nhớ khi ra khỏi thành phố:
 
 Điều 12 Luật 36/2024 yêu cầu người lái chấp hành quy định về tốc độ và giữ tốc độ phù hợp điều kiện đường, thời tiết, mật độ xe. Chi tiết nằm ở Thông tư 38/2024/TT-BGTVT, hiệu lực từ 01/01/2025.
 
-Theo các nguồn trích dẫn thông tư này, khi đoạn đường không có biển hạn chế tốc độ riêng:
+Theo khoản 2 Điều 4, Điều 6 và Điều 7 của thông tư này, khi đoạn đường không có biển hạn chế tốc độ riêng:
 
 - **Trong khu vực đông dân cư:** tối đa 60 km/h trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên; tối đa 50 km/h trên đường hai chiều hoặc đường một chiều có một làn xe cơ giới.
 - **Ngoài khu vực đông dân cư, với xe mô tô:** tối đa 70 km/h trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên; tối đa 60 km/h trên đường hai chiều hoặc đường một chiều có một làn xe cơ giới.
@@ -96,7 +96,7 @@ Cách phối hợp với cửa hàng khi có thông báo được hướng dẫn
 ## Nguồn đối chiếu và lưu ý
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194), hiệu lực từ 01/01/2025: Điều 12, Điều 13, Điều 25, Điều 33, Điều 67, đối chiếu theo [Văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
-- Thông tư 38/2024/TT-BGTVT về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng: các mức tốc độ trong bài tổng hợp từ nhiều nguồn trích dẫn khớp nhau, chưa đối chiếu Công báo; tra văn bản gốc tại [Cơ sở dữ liệu quốc gia về văn bản pháp luật](https://vbpl.vn/).
+- Thông tư 38/2024/TT-BGTVT về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng: các mức tốc độ trong bài theo Điều 6 (Bảng 1, Bảng 2) và Điều 7, đã đối chiếu bản đăng Công báo số 1355 + 1356 ngày 18/12/2024; tra văn bản gốc tại [Cơ sở dữ liệu quốc gia về văn bản pháp luật](https://vbpl.vn/).
 
 ## Tóm lại
 

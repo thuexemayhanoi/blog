@@ -17,19 +17,19 @@ writer_session: s-claude-w3
 
 Lệ phí trước bạ xe máy là khoản người mua xe ở Hà Nội thường nghe nhắc tới khi đi đăng ký xe mới hay sang tên xe cũ, nhưng ít ai biết nó dựa trên văn bản nào, ai phải nộp, nộp lúc nào và giấy nộp tiền dùng vào việc gì. Có người nghĩ cửa hàng tự lo, có người lo mất công đi nộp riêng. Bài đọc Nghị định 10/2022/NĐ-CP, Nghị định 175/2025/NĐ-CP, Điều 39 của Luật Trật tự, an toàn giao thông đường bộ và Điều 13 của Thông tư 79/2024/TT-BCA, nói điều bài không kết luận và gợi ý cách chuẩn bị. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
-Bài không nêu mức thu, không nêu cách tính, không nêu mức xử phạt và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
+Bài nêu tỷ lệ chung, không nêu mức xử phạt và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
 ## Lệ phí trước bạ xe máy: xe máy phải đăng ký là đối tượng chịu
 
 Điều 3 khoản 6 của Nghị định 10/2022/NĐ-CP, được Nghị định 175/2025/NĐ-CP sửa từ ngày 01/7/2025, nêu xe mô tô, xe gắn máy, xe tương tự xe mô tô, xe gắn máy, gọi chung là xe máy, theo quy định pháp luật về trật tự, an toàn giao thông đường bộ phải đăng ký và gắn biển số do cơ quan nhà nước có thẩm quyền cấp, là đối tượng chịu lệ phí trước bạ.
 
-Bài đọc hai nghị định qua bản đăng lại của một trang tra cứu văn bản, không phải cổng nhà nước, và diễn đạt lại. Điều 3 kết thúc bằng việc giao Bộ Tài chính quy định chi tiết, và bài chưa đọc văn bản của Bộ Tài chính.
+Bài đọc hai nghị định theo văn bản hợp nhất 33/VBHN-BTC và bản Công báo, và diễn đạt lại. Điều 3 kết thúc bằng việc giao Bộ Tài chính quy định chi tiết, và bài chưa đọc văn bản của Bộ Tài chính.
 
 ## Ai nộp: Điều 4 Nghị định 10/2022
 
 Điều 4 viết tổ chức, cá nhân có tài sản thuộc đối tượng chịu lệ phí trước bạ phải nộp khi đăng ký quyền sở hữu, quyền sử dụng với cơ quan nhà nước có thẩm quyền, trừ trường hợp thuộc đối tượng miễn theo Điều 10.
 
-Bài diễn đạt lại. Theo câu chữ, người nộp là người có xe và đứng ra đăng ký quyền sở hữu. Bài chưa đọc Điều 10 nên không nói trường hợp nào được miễn, kể cả khi nhận tặng cho xe.
+Người có xe nộp khi đăng ký quyền sở hữu, trừ trường hợp miễn theo Điều 10.
 
 ## Khai và nộp lúc nào: Điều 11 Nghị định 10/2022
 
@@ -49,13 +49,13 @@ Bài diễn đạt lại. Chứng từ nộp lệ phí trước bạ là một p
 
 Bài đọc qua toàn văn đăng trên Báo điện tử Chính phủ và diễn đạt lại. Điều 16 khoản 2 điểm d nêu hồ sơ đăng ký sang tên có chứng từ lệ phí trước bạ.
 
-## Xe mới và xe cũ khác nhau thế nào: bài không nêu cách tính
+## Xe mới và xe cũ: giá tính nhân với tỷ lệ nào
 
-Bài không thấy trong các điều đã đọc cách tính cho xe mới hay xe cũ, vì cách tính thuộc văn bản chi tiết do Bộ Tài chính quy định. Vì vậy bài không nêu mức thu, tỷ lệ hay giá tính của xe mới hay xe cũ.
+Theo Điều 6–8, lấy giá tính nhân tỷ lệ: 2% lần đầu, 1% từ lần hai, trước miễn giảm. Xe cũ tính theo giá trị còn lại của xe mới cùng kiểu loại trong bảng giá.
 
 Hãy hỏi cơ quan thuế hoặc cơ quan đăng ký xe về cách tính cho xe của bạn, hoặc dùng cổng dịch vụ công khi làm thủ tục trực tuyến. Bài không biết giá tính của từng loại xe.
 
-**Chính sách giảm tạm thời.** Theo Thông tư 117/2026/TT-BTC (14/8/2026) trên Báo điện tử Chính phủ, từ 15/8/2026 đến hết 28/02/2027, công dân có tài khoản định danh điện tử mức độ 2 được giảm 100% lệ phí trước bạ với xe mô tô nộp từ lần thứ 2 trở đi, nếu khai và nộp bằng phương thức điện tử và bên chuyển nhượng đã tích hợp thông tin cần thiết trên VNeID. Chính sách chỉ áp dụng một lần mỗi loại tài sản cho một công dân trong một năm, mức giảm có trần. Từ 01/3/2027 áp dụng lại quy định gốc.
+**Chính sách giảm tạm thời.** Theo Thông tư 117/2026/TT-BTC (14/8/2026) trên Báo điện tử Chính phủ, từ 15/8/2026 đến hết 28/02/2027, công dân có tài khoản định danh điện tử mức độ 2 được giảm 100% lệ phí trước bạ với xe mô tô nộp từ lần thứ 2 trở đi, nếu khai và nộp hồ sơ bằng phương thức điện tử, nếu bên chuyển nhượng đã tích hợp thông tin cần thiết trên VNeID. Chính sách chỉ áp dụng một lần mỗi loại tài sản cho một công dân trong một năm, mức giảm tối đa bằng năm lần mức lương cơ sở tại thời điểm kê khai. Từ 01/3/2027 áp dụng lại quy định gốc.
 
 ## Giữ chứng từ và kiểm tra dữ liệu: gợi ý thực tế
 
@@ -65,7 +65,7 @@ Nếu cửa hàng nộp thay, hãy hỏi họ gửi chứng từ cho bạn. Bài
 
 ## Nguồn đối chiếu và điều bài chưa kiểm chứng
 
-[Luật 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 39 khoản 1. Nghị định 10/2022/NĐ-CP: đã đọc Điều 3, 4, 11 bản gốc và Nghị định 175/2025/NĐ-CP sửa Điều 3, qua bản đăng lại của trang tra cứu văn bản. Thông tư 79/2024/TT-BCA: đã đọc Điều 13 và Điều 16 theo văn bản hợp nhất 41/VBHN-BCA đăng trên Báo điện tử Chính phủ. Bài chưa đọc Điều 10 về miễn lệ phí, văn bản của Bộ Tài chính về mức thu và cách tính, và không biết cách nộp ở từng nơi.
+[Luật 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): đã đọc nguyên văn Điều 39 khoản 1. Nghị định 10/2022/NĐ-CP: đã đọc Điều 3, 4, 11 bản gốc và Nghị định 175/2025/NĐ-CP sửa Điều 3, theo 33/VBHN-BTC. Thông tư 79/2024/TT-BCA: đã đọc Điều 13 và Điều 16 theo văn bản hợp nhất 41/VBHN-BCA đăng trên Báo điện tử Chính phủ. Bài chưa đọc Điều 10 về miễn lệ phí, và không tính thay cơ quan thuế cho từng hồ sơ.
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
@@ -75,4 +75,6 @@ Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đ�
 
 ## Tóm lại
 
-Về lệ phí trước bạ xe máy, Nghị định 10/2022 sửa bởi Nghị định 175/2025 nêu xe máy phải đăng ký là đối tượng chịu và người có xe nộp khi đăng ký quyền sở hữu, Điều 13 Thông tư 79 nêu dữ liệu điện tử hoặc giấy nộp tiền là chứng từ, còn bài không nêu mức thu. Hãy giữ chứng từ, kiểm tra dữ liệu trên cổng dịch vụ công và hỏi cơ quan thuế hay cơ quan đăng ký xe về cách tính. Xem thêm chuyên mục [giấy tờ pháp lý](/an-toan-phap-ly/giay-to/) và trang [an toàn và pháp lý](/an-toan-phap-ly/).
+Về lệ phí trước bạ xe máy, Nghị định 10/2022 sửa bởi Nghị định 175/2025 nêu xe máy phải đăng ký là đối tượng chịu và người có xe nộp khi đăng ký quyền sở hữu, Điều 13 Thông tư 79 nêu dữ liệu điện tử hoặc giấy nộp tiền là chứng từ, còn tỷ lệ chung tùy lần nộp và chính sách miễn, giảm. Hãy giữ chứng từ, kiểm tra dữ liệu trên cổng dịch vụ công và hỏi cơ quan thuế hay cơ quan đăng ký xe về cách tính. Xem chuyên mục [giấy tờ pháp lý](/an-toan-phap-ly/giay-to/).
+
+Xem trang [an toàn và pháp lý](/an-toan-phap-ly/).

@@ -14,7 +14,7 @@ article_id: BLG-01883
 writer: W1
 ---
 
-Chở màn hình máy tính trên xe máy là chuyến mà một cú xóc sai có thể đổi cả buổi chiều định mệnh: mặt kính không sợ rơi cả tảng nhưng cực sợ va điểm và vặn xoắn. Bài này nói cách bọc, cách giữ hướng kính khi buộc lên xe, và nhịp đi đường cho người thường di chuyển đồ điện tử. Đây là dạng khó nhất trong nhóm bài [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/), nên bạn đọc chậm từng bước.
+Chở màn hình máy tính trên xe máy chỉ nên tính đến nếu kiện hàng có thể cố định chắc, không cản điều khiển và đúng giới hạn chở hàng. Dùng hộp vừa kích thước, bảo vệ mặt kính khỏi vật cứng tì trực tiếp; nếu màn hình lớn hoặc không có điểm buộc phù hợp, chọn xe chở hàng. Xem các bước dưới đây và những bài trong nhóm [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/).
 
 ## Vì sao vận chuyển màn hình máy tính dễ hỏng
 

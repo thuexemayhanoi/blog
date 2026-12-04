@@ -1,0 +1,137 @@
+{
+  "parent_sha": "31a835259731b061e7a57ecfc6eb7649d3369c4f",
+  "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
+  "prior_quality_gate": {
+    "head": "31a835259731b061e7a57ecfc6eb7649d3369c4f",
+    "id": 47262467172,
+    "conclusion": "success"
+  },
+  "canonical": {
+    "files": 25,
+    "unique_ids": 108,
+    "backup": "reports/qa-audit/revise/20261204-p1-p2-vneid-road-19.json"
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "render": {
+    "BLG-04581": {
+      "url": "/an-toan-phap-ly/2026/10/16/vach-vang-son-tren-bo-via-va-mep-duong-nhan-biet-doan-cam-dung-cam-do-xe-may-ven/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/vach-vang-son-tren-bo-via-va-mep-duong-nhan-biet-doan-cam-dung-cam-do-xe-may-ven/",
+      "h1_count": 1,
+      "terms": [
+        "vạch 6.1, báo cấm đỗ",
+        "vạch 6.2, báo cấm cả dừng và đỗ",
+        "P.131a"
+      ]
+    },
+    "BLG-04587": {
+      "url": "/an-toan-phap-ly/2026/10/16/tich-hop-giay-phep-lai-xe-vao-vneid-cac-buoc-lam-truoc-khi-di-xe-may-o-ha-noi/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/tich-hop-giay-phep-lai-xe-vao-vneid-cac-buoc-lam-truoc-khi-di-xe-may-o-ha-noi/",
+      "h1_count": 1,
+      "terms": [
+        "còn hiệu lực và còn điểm",
+        "chuyển tiếp Điều 89",
+        "không mặc định kịp đồng bộ"
+      ]
+    },
+    "BLG-04588": {
+      "url": "/an-toan-phap-ly/2026/10/16/mat-dien-thoai-co-ung-dung-vneid-khi-dang-di-xe-may-khoa-tai-khoan-va-xuat-trinh/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/mat-dien-thoai-co-ung-dung-vneid-khi-dang-di-xe-may-khoa-tai-khoan-va-xuat-trinh/",
+      "h1_count": 1,
+      "terms": [
+        "bản sao đăng ký có chứng thực",
+        "không cung cấp mật khẩu, passcode hay OTP",
+        "làm lại SIM không tự mở khóa VNeID"
+      ]
+    },
+    "BLG-04608": {
+      "url": "/an-toan-phap-ly/2026/10/16/cho-con-duoi-14-tuoi-di-choi-xa-bang-xe-may-tre-can-mang-theo-nhung-giay-to-gi/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/cho-con-duoi-14-tuoi-di-choi-xa-bang-xe-may-tre-can-mang-theo-nhung-giay-to-gi/",
+      "h1_count": 1,
+      "terms": [
+        "Luật 118/2025/QH15",
+        "người lái xe gắn máy không cần GPLX"
+      ]
+    },
+    "BLG-05067": {
+      "url": "/xe-may/2026/10/15/tay-phanh-honda-vision-bop-sau-sat-tay-lai-dau-hieu-phanh-mon-hoac-day-phanh-chu/",
+      "canonical": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/15/tay-phanh-honda-vision-bop-sau-sat-tay-lai-dau-hieu-phanh-mon-hoac-day-phanh-chu/",
+      "h1_count": 1,
+      "terms": [
+        "10–20 mm tại đầu tay phanh sau",
+        "bỏ qua bước chạy thử"
+      ]
+    },
+    "BLG-05619": {
+      "url": "/an-toan-phap-ly/2026/10/20/da-dong-tien-hoc-bang-a1-ma-co-so-dao-tao-mai-chua-xep-lich-thi-hoi-ai-va-phan-a/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/20/da-dong-tien-hoc-bang-a1-ma-co-so-dao-tao-mai-chua-xep-lich-thi-hoi-ai-va-phan-a/",
+      "h1_count": 1,
+      "terms": [
+        "07 ngày làm việc trước kỳ sát hạch",
+        "không phải cam kết xếp lịch",
+        "17/2026/TT-BXD"
+      ]
+    },
+    "BLG-05992": {
+      "url": "/an-toan-phap-ly/2026/10/15/dung-xe-may-cho-nguoi-truoc-cong-benh-vien-truong-hoc-co-quan-o-ha-noi-luat-cam/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/15/dung-xe-may-cho-nguoi-truoc-cong-benh-vien-truong-hoc-co-quan-o-ha-noi-luat-cam/",
+      "h1_count": 1,
+      "terms": [
+        "luật không cho ngoại lệ vài phút",
+        "có bố trí đường cho xe ra, vào"
+      ]
+    }
+  },
+  "render_tests": {
+    "links": 0,
+    "urls": 0,
+    "faq_source": 0,
+    "faq_parity": 0,
+    "regression": 0
+  },
+  "html_count": 8563,
+  "protected_frontmatter_unchanged": true,
+  "headings_and_links_unchanged": true,
+  "reopened_prior_passed_articles": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 44,
+      "BLOCKED": 4
+    },
+    "P2": {
+      "TODO": 77,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "release": "PARTIAL_BLOCKED",
+  "quality_gate": "PENDING_EXACT_HEAD"
+}

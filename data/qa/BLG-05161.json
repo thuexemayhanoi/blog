@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1310,
+  "word_count": 1286,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-bien-so-dinh-danh-xe-may-la-gi-bien-di-theo-chu-xe-hay-theo-xe-va-khi-nao-bien-4.md",
-  "content_sha256": "4d8c5c0789ec6588669fed091af87a8aa18a4d2da727928422afc97ffc140780",
+  "content_sha256": "39f3c539dd82399886344a1459f3ef488eb0eeb841a2396c37e251f37c10db3e",
   "matrix_row_sha256": "0cfa155c148bc56f9d1652b56fb8157e2f70393cb8d0fcfd1e2168082c4fb149",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T11:57:51+00:00"
+  "published_at": "2026-10-17T11:57:51+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Điều chỉnh theo nguồn giá chính thức và rà nội dung P1",
+    "reason": "Chỉ sửa thân bài; xác minh nguồn giá theo yêu cầu chủ website 03/12/2026, không tự lập giá.",
+    "approval_ref": "Tuấn Tú Nguyễn 03/12/2026 17:59 ICT: lấy giá từ trang chính và tiếp tục sửa QA qua thì push, giữ trường khóa",
+    "batch_id": "revise-20261203-p1-price-04",
+    "revised_at": "2026-12-03T11:03:38+00:00",
+    "previous_evidence_sha256": "c9289257c6a081db421f3aff146960167484800d17b94d36adb7ee889d12fa68",
+    "previous_content_sha256": "4d8c5c0789ec6588669fed091af87a8aa18a4d2da727928422afc97ffc140780",
+    "previous_matrix_row_sha256": "0cfa155c148bc56f9d1652b56fb8157e2f70393cb8d0fcfd1e2168082c4fb149",
+    "new_content_sha256": "39f3c539dd82399886344a1459f3ef488eb0eeb841a2396c37e251f37c10db3e",
+    "edit_count": 2,
+    "edits_sha256": "97b357e48226ef96c89a7be4e9b23aa3f160117331c49e86f116cc1ae33d30c2",
+    "chars_changed": 876,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "6aeaa11444026f6cbaea87be4fd87dba354b3945",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

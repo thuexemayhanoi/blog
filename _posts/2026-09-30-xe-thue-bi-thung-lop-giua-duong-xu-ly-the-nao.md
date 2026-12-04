@@ -13,7 +13,9 @@ child_id: C-THUE-SU-CO
 article_id: BLG-00946
 ---
 
-Thủng lốp là sự cố xe máy phổ biến nhất trên đường Việt Nam: vệt đinh rơi từ xe chở hàng, ổ gà che miệng lốp va liếp, hoặc lốp mòn tự xịt giữa chừng. Với xe của mình bạn có thể chậm rãi xử lý, nhưng xe thuê bị thủng lốp xử lý thế nào luôn là tình huống căng hơn: xe không phải của mình, đang trong hợp đồng, và bạn không biết chi phí phát sinh ai chịu. Bài này xếp các bước xử lý đúng trình tự, từ lúc nghe tiếng xì tới lúc bàn giao xe lại cho cửa hàng.
+Xe thuê bị thủng lốp xử lý theo bốn bước: tấp vào lề an toàn, chạy chậm tới điểm vá gần nhất nếu lốp chỉ xì nhẹ, gọi ngay số điện thoại trong hợp đồng để hỏi cách xử lý và chi phí ai chịu, rồi chụp ảnh lốp, điểm vá và hóa đơn. Khác với xe nhà, người thuê không tự thay lốp hay sửa lớn khi chưa hỏi cửa hàng.
+
+Thủng lốp là sự cố xe máy rất hay gặp trên đường: vệt đinh rơi từ xe chở hàng, ổ gà che miệng lốp va liếp, hoặc lốp mòn tự xịt giữa chừng. Với xe của mình bạn có thể chậm rãi xử lý, nhưng xe thuê bị thủng lốp xử lý thế nào luôn là tình huống căng hơn: xe không phải của mình, đang trong hợp đồng, và bạn không biết chi phí phát sinh ai chịu. Bài này xếp các bước xử lý đúng trình tự, từ lúc nghe tiếng xì tới lúc bàn giao xe lại cho cửa hàng.
 
 ## Xe thuê bị thủng lốp xử lý: bước một giữ an toàn trước khi nghĩ đến xe
 
@@ -51,4 +53,4 @@ Với người thuê xe quanh khu Bồ Đề, Long Biên, trước chuyến đi 
 
 ## Tóm lại
 
-Khi xe thuê bị thủng lốp, trình tự đúng là: đưa xe vào chỗ an toàn, tìm điểm vá gần nhất nếu lốp còn chạy được, gọi ngay số điện thoại trong hợp đồng để nhận hướng dẫn và hỏi rõ chi phí ai chịu, chụp ảnh giữ bằng chứng, và không tự sửa chữa lớn khi chưa hỏi cửa hàng. Giữ được trình tự đó, một sự cố nhỏ sẽ không biến thành tranh cãi khi trả xe, và chuyến đi của bạn chỉ bị chậm lại đúng một giờ vá lốp.
+Khi xe thuê bị thủng lốp, trình tự đúng là: đưa xe vào chỗ an toàn, tìm điểm vá gần nhất nếu lốp còn chạy được, gọi ngay số điện thoại trong hợp đồng để nhận hướng dẫn và hỏi rõ chi phí ai chịu, chụp ảnh giữ bằng chứng, và không tự sửa chữa lớn khi chưa hỏi cửa hàng. Giữ được trình tự đó, một sự cố nhỏ sẽ không biến thành tranh cãi khi trả xe, và chuyến đi của bạn chỉ bị chậm lại một lúc chờ vá lốp.

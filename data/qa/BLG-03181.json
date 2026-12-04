@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1309,
+  "word_count": 1370,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-14-mat-chia-khoa-xe-may-thue-o-ha-noi-khach-quoc-te-nen-lam-gi-truoc-khi-goi-chu-xe.md",
-  "content_sha256": "3e6ea55012f4c5289c2b599eb18e4ef88b31b01f935d37d82a9dea00a5cc7c16",
+  "content_sha256": "7e16720dc166470a97a384ed02819b3f3464e9a2151f3b5193d2fb2c5c0e9307",
   "matrix_row_sha256": "1aa1fbafaae2c8efca4505e600d76c77b48bc4ad698fdc174291cd28817f3b12",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-14T21:47:25+00:00"
+  "published_at": "2026-10-14T21:47:25+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra DUP",
+    "reason": "Tách search intent giữa các bài cùng nhóm trùng truy vấn: đoạn mở đầu nêu rõ góc riêng, viết lại câu chung trùng ý bài chính theo tình huống của bài; không gộp, không chuyển hướng; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-dup-b",
+    "revised_at": "2026-12-04T06:34:41+00:00",
+    "previous_evidence_sha256": "1bcb176743715bc6db2d39e9dceb6bc4b044b7cda7072dffd11ef9872ba63f8c",
+    "previous_content_sha256": "3e6ea55012f4c5289c2b599eb18e4ef88b31b01f935d37d82a9dea00a5cc7c16",
+    "previous_matrix_row_sha256": "1aa1fbafaae2c8efca4505e600d76c77b48bc4ad698fdc174291cd28817f3b12",
+    "new_content_sha256": "7e16720dc166470a97a384ed02819b3f3464e9a2151f3b5193d2fb2c5c0e9307",
+    "edit_count": 3,
+    "edits_sha256": "e322beff7b2037f6c23f09f16fefa0e10caf1090e40f2c0572f24daab9ee435e",
+    "chars_changed": 653,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "deb4d0ba64edea1434e2647dd96e3a1349773e07",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

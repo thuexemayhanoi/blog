@@ -74,7 +74,7 @@ Khoản 6 Điều 9 Luật Trật tự, an toàn giao thông đường bộ số
 
 Điểm c khoản 3 Điều 33 cùng luật đưa việc sử dụng ô, thiết bị âm thanh, trừ thiết bị trợ thính, vào các hành vi người lái xe mô tô, xe gắn máy không được làm. Định đeo tai nghe nghe chỉ đường thì đọc kỹ quy định này và bài [mất tập trung vì nghe tai nghe khi đi xe](/kinh%20nghi%E1%BB%87m/2026/09/19/mat-tap-trung-vi-nghe-tai-nghe-khi-di-xe/).
 
-Khi dừng để xem bản đồ, Điều 18 yêu cầu dừng ở nơi lề đường rộng hoặc khu đất ngoài phần đường xe chạy, không dừng trên cầu, đoạn cong hay gần đầu dốc bị khuất tầm nhìn. Mức phạt tiền và trừ điểm giấy phép lái xe được quy định tại Nghị định 168/2024/NĐ-CP. Bản hợp nhất của luật có trên Cổng Thông tin điện tử Chính phủ: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf. Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi.
+Khi dừng để xem bản đồ, Điều 18 yêu cầu dừng ở nơi lề đường rộng hoặc khu đất ngoài phần đường xe chạy, không dừng trên cầu, đoạn cong hay gần đầu dốc bị khuất tầm nhìn. Mức phạt tiền và trừ điểm giấy phép lái xe được quy định tại Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/08/2026). Bản hợp nhất của luật, đã gồm phần sửa đổi bởi Luật số 118/2025/QH15 (hiệu lực từ 01/7/2026), có trên Cổng Thông tin điện tử Chính phủ: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf. Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi.
 
 ## Khi thuê xe để chạy đêm ra ngoại thành
 

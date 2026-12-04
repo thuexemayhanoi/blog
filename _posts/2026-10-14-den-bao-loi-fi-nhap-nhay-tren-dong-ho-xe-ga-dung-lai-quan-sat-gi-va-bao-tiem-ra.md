@@ -27,7 +27,7 @@ Cái dễ gây nhầm là những đèn khác cũng có thể nháy trên đồn
 - **Biểu tượng chìa khóa hoặc smartkey** trên xe khóa thông minh, nháy khi xe không nhận remote.
 - **Đèn báo nhiệt độ** trên xe làm mát bằng dung dịch, hoặc đèn nhắc thay dầu trên một số đời.
 
-Nếu không chắc đèn nào là đèn gì, cách nhanh nhất là chụp lại đồng hồ và gửi cho cửa hàng. Đừng tự đoán rồi chạy tiếp.
+Nếu không chắc đèn nào là đèn gì, chỉ chụp đồng hồ sau khi đã dừng ở nơi an toàn rồi gửi cửa hàng. Đừng tự đoán rồi chạy tiếp.
 
 ## Nhấp nháy khi đang chạy: dừng ở đâu cho an toàn
 
@@ -35,11 +35,11 @@ Khi đã chắc là đèn báo lỗi phun xăng đang nháy hoặc sáng đứng
 
 Vài chỗ ở Hà Nội nên tránh dừng:
 
-- Trên mặt cầu như cầu Vĩnh Tuy, cầu Chương Dương hay cầu Thanh Trì. Chạy chậm sát lề phải cho hết cầu rồi mới tấp.
+- Trên mặt cầu như cầu Vĩnh Tuy, cầu Chương Dương hay cầu Thanh Trì. Nếu xe còn điều khiển được, đi tới điểm dừng an toàn ngoài cầu. Nếu xe mất lực hoặc có khói, ưu tiên dừng an toàn và gọi hỗ trợ thay vì cố chạy.
 - Chân dốc đê hoặc khúc cua trên đê, nơi xe sau không kịp thấy bạn.
 - Giữa các trục đông như Giải Phóng, Nguyễn Văn Cừ, Phạm Văn Đồng giờ tan tầm.
 
-Nếu đang ở ngoại thành gần như Gia Lâm, Đông Anh hay Sóc Sơn, chọn chỗ có quán nước, cây xăng hoặc cổng nhà dân. Có người xung quanh, có chỗ ngồi chờ và có địa chỉ để đọc cho cửa hàng.
+Nếu đang ở ngoại thành gần như Gia Lâm, Đông Anh hay Sóc Sơn, tìm chỗ đỗ tách khỏi dòng xe; nếu nghi rò xăng, tránh cây xăng và nguồn lửa. Có người xung quanh, có chỗ ngồi chờ và có địa chỉ để đọc cho cửa hàng.
 
 ## Quan sát gì trước khi gọi: năm thứ đáng ghi lại
 
@@ -47,7 +47,7 @@ Nếu đang ở ngoại thành gần như Gia Lâm, Đông Anh hay Sóc Sơn, ch
 
 ### Quay một đoạn video đồng hồ
 
-Tắt máy, chờ một lát, bật khóa lại nhưng chưa đề. Quay đoạn video ngắn đồng hồ đủ dài để thấy đèn sáng đứng hay nháy, nháy nhanh hay chậm. Trên một số xe, đèn lỗi nháy theo nhịp dài ngắn lặp lại để thợ đọc nhóm lỗi. Bạn không cần tự giải mã, chỉ cần quay đủ vài chu kỳ.
+Chỉ quay đồng hồ khi đã đỗ an toàn. Nếu nghi rò xăng, có mùi xăng hoặc khói, tắt máy, không bật khóa lại và gọi hỗ trợ từ chỗ an toàn, xa xe.
 
 ### Ghi lại triệu chứng của máy
 
@@ -60,7 +60,7 @@ Tắt máy, chờ một lát, bật khóa lại nhưng chưa đề. Quay đoạn
 
 Vừa đi qua đoạn ngập sau mưa, vừa đổ xăng ở đâu, vừa rửa xe, hay xe đỗ ngoài trời mưa cả đêm. Những chi tiết này giúp thợ khoanh vùng nhanh hơn.
 
-Đèn sáng kèm máy giật, hụt ga hay có mùi xăng thì không cố chạy về. Dừng hẳn, tắt máy và gọi.
+Đèn sáng kèm máy giật, hụt ga hay có mùi xăng thì không cố chạy về. Dừng an toàn, tắt máy và gọi hỗ trợ từ xa xe nếu nghi rò xăng.
 
 ## Báo tiệm ra sao để được hướng dẫn đúng
 

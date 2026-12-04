@@ -15,6 +15,8 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
+Khách quốc tế cần gia hạn thuê xe máy ở Hà Nội nên nhắn chủ xe ngay khi lịch bay hay thị thực thay đổi, bằng câu ngắn ghi rõ ngày trả cũ, ngày trả mới, giờ trả, rồi chốt mốc mới bằng tin nhắn.
+
 Bạn định ở Hà Nội năm ngày, rồi hãng bay dời chuyến, hoặc bạn mê phố cổ đến mức muốn ở thêm một tuần. Chiếc xe thuê vẫn dựng dưới khách sạn, và câu hỏi lúc này là gia hạn thuê xe máy ra sao khi bạn không nói tiếng Việt, còn chủ xe chưa chắc đọc nhanh được ngôn ngữ của bạn. Mỗi lượt hỏi đáp phải qua ứng dụng dịch, có khi lệch múi giờ, có khi bạn đang ở tận Ninh Bình. Bài này đi vào đúng chỗ khó đó: báo sớm đến mức nào, nhắn gì cho khỏi hiểu nhầm và chốt lại điểm nào.
 
 ## Vì sao khách quốc tế nên gia hạn thuê xe máy sớm hơn bình thường
@@ -59,13 +61,13 @@ Nhiều người quyết định kéo dài thời gian thuê xe khi đang ở Ni
 
 - **Nhắn trước khi vào vùng sóng yếu.** Đường đèo, thung lũng thường mất sóng, nên gửi tin khi còn ở thị trấn.
 - **Nhờ người nói tiếng Việt khi cần.** Lễ tân khách sạn thường sẵn lòng đọc giúp một tin nhắn hay nói chuyện ngắn với tiệm khi bản dịch khó hiểu.
-- **Chụp màn hình tin xác nhận.**
+- **Chụp màn hình tin xác nhận.** Ảnh có ngày trả mới giúp bạn đối chiếu lúc trả xe mà không phải dịch lại cả đoạn hội thoại.
 
 Tin gửi sau 21:00 thường được trả lời sáng hôm sau, nên nếu mốc trả cũ là sáng mai, hãy nhắn từ chiều nay.
 
 ## Những gì cần xác nhận lại khi kéo dài thời gian thuê xe
 
-Một câu "được" chưa phải là xong. Hãy thống nhất bằng tin nhắn các điểm sau:
+Với khách nước ngoài, một chữ "được" qua bản dịch máy chưa phải là xong. Hãy thống nhất bằng tin nhắn các điểm sau, mỗi điểm một dòng để dễ dịch ngược kiểm tra:
 
 - **Mốc trả mới:** ngày, giờ và địa điểm, viết lại đầy đủ một lần nữa.
 - **Chi phí cho phần thời gian thêm:** nhờ tiệm báo cụ thể bằng tin nhắn, thanh toán lúc nào và bằng hình thức gì, đừng tự suy đoán.

@@ -15,11 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đầu năm, nhiều người ở Hà Nội muốn đi lễ đền Bà Chúa Kho bằng xe máy để xin lộc, cầu một năm làm ăn suôn sẻ. Nếu bạn thuê một chiếc Air Blade cho chuyến này, cái khó không nằm ở quãng đường, mà ở đám đông tháng Giêng: đường vào chật, bãi gửi kín, đồ lễ cồng kềnh và kẻ gian lẫn trong dòng người. Bài này đi theo đúng thứ tự một buổi lễ, từ lúc nhận xe ở Long Biên tới lúc dắt xe ra khỏi bãi.
+Đi lễ đền Bà Chúa Kho bằng xe máy tháng Giêng với Honda Air Blade thuê thì cần lo thêm phần chiếc xe: nhận xe từ chiều hôm trước, làm quen Smartkey và tay ga, xếp đồ lễ gọn vào cốp. Ngoài chiếc xe, cái khó không nằm ở quãng đường, mà ở đám đông tháng Giêng: đường vào chật, bãi gửi kín, đồ lễ cồng kềnh và kẻ gian lẫn trong dòng người. Bài này đi theo đúng thứ tự một buổi lễ, từ lúc nhận xe ở Long Biên tới lúc dắt xe ra khỏi bãi.
 
 ## Nhận Air Blade và chuẩn bị trước ngày đi lễ
 
-Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Muốn đi lễ từ sáng sớm, bạn nên nhận xe từ chiều hôm trước và hỏi rõ cách tính ngày. Air Blade thuê theo ngày là 200.000 đồng, theo tuần 1.000.000 đồng, theo tháng 1.500.000 đồng. Tiền cọc và chi phí giao xe, nếu cần giao tận nơi, được xác nhận trực tiếp trước khi đặt.
+Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00. Muốn đi lễ từ sáng sớm, bạn nên nhận xe từ chiều hôm trước; lưu ý một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe, nên hạn trả rơi vào đúng giờ đó hôm sau. Air Blade thuê theo ngày là 200.000 đồng, theo tuần 1.000.000 đồng, theo tháng 1.500.000 đồng. Tiền cọc và chi phí giao xe, nếu cần giao tận nơi, được xác nhận trực tiếp trước khi đặt.
 
 Khi nhận xe, nói với tiệm là bạn sẽ đi Bắc Ninh. Ra ngoài nội thành thì nên báo trước để tiệm nhắc những điểm cần xem trên xe. Sau đó tự kiểm tra lốp, phanh, đèn, gương, và nhờ chỉ cách dùng Smartkey, khóa cổ, mở cốp. Đổ đầy xăng trước khi đi để khỏi phải chen vào cây xăng đông khách dọc đường.
 
@@ -41,7 +41,7 @@ Tháng Giêng là mùa đông nhất trong năm ở đền. Những ngày mùng 
 - **Tránh mùng một và ngày rằm** nếu bạn không nhất thiết phải đi đúng ngày.
 - **Đi lễ ngoài tháng Giêng** cũng là lựa chọn tốt cho người ngại chen lấn. Không khí thong thả hơn hẳn.
 
-Dù đi lúc nào, hãy dự phòng thời gian chờ ở đường vào và bãi gửi, đừng hẹn việc gấp ngay sau buổi lễ.
+Dù đi lúc nào, hãy dự phòng thời gian chờ ở đường vào và bãi gửi, rồi đối chiếu với hạn trả Air Blade để khỏi vội trên đường về.
 
 ## Gửi xe đền Bà Chúa Kho: chọn bãi có vé, có người trông
 
@@ -59,7 +59,7 @@ Nếu lễ nhiều, người ngồi sau ôm một túi nhỏ trước bụng, ha
 
 ## Giữ tiền, điện thoại và cảnh giác móc túi
 
-Chỗ đông người là chỗ kẻ gian dễ ra tay. Trong sân đền và lối ra vào, người ta chen sát nhau, ai cũng mải khấn vái, rất khó để ý túi của mình.
+Với xe thuê, ngoài ví và điện thoại còn phải giữ kỹ remote Smartkey và vé gửi xe. Trong sân đền và lối ra vào, người ta chen sát nhau, ai cũng mải khấn vái, rất khó để ý túi của mình.
 
 - **Túi đeo trước ngực, khóa kéo kín.** Đừng để ví ở túi quần sau hay túi áo khoác mở.
 - **Chia tiền lẻ để riêng** cho việc gửi xe, mua đồ lễ, công đức. Chỉ mang lượng tiền mặt vừa đủ.

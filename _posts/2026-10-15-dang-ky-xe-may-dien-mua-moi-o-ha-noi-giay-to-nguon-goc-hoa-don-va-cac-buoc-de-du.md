@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đăng ký xe máy điện là việc phải xong trước khi chiếc xe mới mua chạy ra phố Hà Nội, và nhiều người lúng túng ở chỗ giấy nguồn gốc, hóa đơn, phiếu xuất xưởng. Bài này đọc nguyên văn các điều liên quan trong Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15; phần thủ tục tóm tắt từ Thông tư 79/2024/TT-BCA theo các nguồn tham khảo, chưa đối chiếu Công báo.
+Đăng ký xe máy điện là việc phải xong trước khi chiếc xe mới mua chạy ra phố Hà Nội, và nhiều người lúng túng ở chỗ giấy nguồn gốc, hóa đơn, phiếu xuất xưởng. Bài này đọc nguyên văn các điều liên quan trong Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15; phần thủ tục đối chiếu Thông tư 79/2024/TT-BCA và các sửa đổi.
 
 Bài chỉ nói xe mua mới, đăng ký lần đầu, không nêu lệ phí, thời hạn hay nơi nộp vì các nguồn ghi không giống nhau.
 
@@ -31,17 +31,17 @@ Vậy xe hai bánh chạy điện không phải xe đạp máy thì thuộc xe g
 
 > "a) Chứng nhận nguồn gốc xe; b) Chứng nhận quyền sở hữu hợp pháp; c) Chứng từ hoàn thành nghĩa vụ tài chính."
 
-Theo tóm tắt Điều 8 Thông tư 79/2024/TT-BCA, hồ sơ cấp mới gồm giấy khai đăng ký xe, giấy tờ của chủ xe và các giấy chứng minh ba điều kiện trên. Thông tư đã có văn bản sửa đổi, nên hãy kiểm tra bản hiện hành. Từng giấy:
+Theo Điều 8 Thông tư 79/2024/TT-BCA, hồ sơ cấp mới gồm giấy khai đăng ký xe, giấy tờ của chủ xe và các giấy chứng minh ba điều kiện trên. Thông tư đã có văn bản sửa đổi, nên hãy kiểm tra bản hiện hành. Từng giấy:
 
 - **Chứng nhận nguồn gốc xe.** Tên giấy có thể khác giữa xe lắp ráp trong nước và xe nhập khẩu; hỏi đại lý.
 
 - **Chứng nhận quyền sở hữu hợp pháp.** Hóa đơn bán hàng đứng tên người mua thường là một giấy chứng minh việc mua bán; hỏi xem đã đủ chưa.
 
-- **Chứng từ hoàn thành nghĩa vụ tài chính.** Ví dụ lệ phí trước bạ; theo tóm tắt, nếu cơ quan chưa có dữ liệu điện tử về khoản nộp thì cần giấy nộp tiền.
+- **Chứng từ hoàn thành nghĩa vụ tài chính.** Điều 13 ưu tiên dữ liệu lệ phí trước bạ điện tử; thiếu dữ liệu thì dùng chứng từ theo quy định. Xe được miễn có thông báo của cơ quan thuế.
 
-- **Giấy tờ của chủ xe.** Thẻ căn cước, hoặc tài khoản định danh điện tử mức 2 khi làm trực tuyến, theo tóm tắt. Họ tên nên khớp với hóa đơn.
+- **Giấy tờ của chủ xe.** Đối chiếu giấy tờ chủ xe theo Điều 10; khi đăng ký trực tuyến toàn trình, dùng tài khoản định danh điện tử mức 2 theo thủ tục. Họ tên nên khớp với hóa đơn.
 
-- **Phiếu kiểm tra chất lượng xuất xưởng.** Phiếu này xuất hiện ở Điều 39 khoản 5 điểm a, trong trường hợp đăng ký tạm thời. Bài không tìm thấy nguồn nào ghi rõ đây là giấy bắt buộc khi nộp hồ sơ cấp mới; vẫn nên giữ cùng hóa đơn.
+- **Phiếu kiểm tra chất lượng xuất xưởng.** Điều 11 khoản 2 dùng dữ liệu điện tử của phiếu để chứng minh nguồn gốc xe sản xuất, lắp ráp. Nếu chưa có dữ liệu điện tử, dùng phiếu giấy theo quy định. Xe nhập khẩu có chứng từ nguồn gốc khác.
 
 Số khung, số máy cần khớp giữa xe, hóa đơn và phiếu; cách đối chiếu từng ký tự có ở bài [xe máy mới mua chưa có biển số](/an-toan-phap-ly/2026/10/15/xe-may-moi-mua-chua-co-bien-so-mua-bao-hiem-tnds-ghi-so-khung-so-may-tren-giay-c/).
 
@@ -86,6 +86,6 @@ Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở c�
 Xe hai bánh chạy điện không phải xe đạp máy là xe cơ giới, cần đăng ký và gắn biển trước khi ra đường. Các bài khác nằm trong mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
 
 - [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 9, 34, 35, 36, 39, 56, 57, 59, đã đọc nguyên văn.
-- Thông tư 79/2024/TT-BCA, tóm tắt chưa đối chiếu Công báo: [LuatVietnam](https://luatvietnam.vn/giao-thong/thong-tu-79-2024-tt-bca-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-377888-d1.html).
+- Thông tư 79/2024/TT-BCA, Điều 8–14, đối chiếu 41/VBHN-BCA và Thông tư 37/2026/TT-BCA. Bản tra cứu: [LuatVietnam](https://luatvietnam.vn/giao-thong/thong-tu-79-2024-tt-bca-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-377888-d1.html).
 
 Đây là thông tin tham khảo, quy định có thể thay đổi, không thay tư vấn pháp lý riêng.

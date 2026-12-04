@@ -54,7 +54,7 @@ Phần này trích nguyên văn Luật Trật tự, an toàn giao thông đườ
 
 **Xi nhan.** Điều 15 khoản 2 yêu cầu người điều khiển phương tiện, trước khi chuyển hướng, "phải quan sát, bảo đảm khoảng cách an toàn với xe phía sau, giảm tốc độ và có tín hiệu báo hướng rẽ". Khoản này còn nêu: "Tín hiệu báo hướng rẽ hoặc tín hiệu bằng tay phải sử dụng liên tục trong quá trình chuyển hướng." Với việc chuyển làn, Điều 13 khoản 2 viết: "khi chuyển làn đường phải có tín hiệu báo trước". Người mới có thể rút gọn thành một nếp quen: bật xi nhan sớm, nhìn gương, rồi mới đổi hướng.
 
-**Pha và cos.** Điều 20 khoản 2 yêu cầu người lái xe "phải tắt đèn chiếu xa, bật đèn chiếu gần" trong bốn trường hợp, trong đó có "Khi gặp người đi bộ qua đường", "Khi gặp xe đi ngược chiều, trừ trường hợp dải phân cách có khả năng chống chói" và "Khi chuyển hướng xe tại nơi đường giao nhau". Hai trường hợp còn lại, hãy đọc nguyên văn.
+**Pha và cos.** Theo khoản 2 Điều 20, chuyển từ đèn chiếu xa sang đèn chiếu gần khi gặp người đi bộ qua đường, đi qua khu đông dân cư có chiếu sáng đang hoạt động, gặp xe ngược chiều (trừ nơi dải phân cách chống chói), hoặc chuyển hướng ở nơi đường giao nhau.
 
 **Còi.** Điều 21 khoản 1 viết "Chỉ được sử dụng tín hiệu còi" trong hai trường hợp: "Báo hiệu cho người tham gia giao thông đường bộ khi xuất hiện tình huống có thể mất an toàn giao thông" và "Báo hiệu chuẩn bị vượt xe". Khoản 2 còn dặn "Không sử dụng còi liên tục"; hãy đọc nguyên văn khoản này.
 

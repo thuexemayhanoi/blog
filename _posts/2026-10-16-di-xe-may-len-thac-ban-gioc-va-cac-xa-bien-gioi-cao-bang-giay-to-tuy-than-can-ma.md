@@ -25,13 +25,13 @@ Bên trong còn có vành đai biên giới và vùng cấm, quy định chặt 
 
 ## Giấy tờ vào khu vực biên giới: công dân Việt Nam cần mang gì
 
-Theo Nghị định 34/2014/NĐ-CP, công dân Việt Nam không phải cư dân biên giới khi vào khu vực biên giới đất liền phải có giấy tờ tùy thân. Nghĩa là mỗi người trên xe, kể cả người ngồi sau, đều phải có giấy tờ của chính mình.
+Khoản 1 Điều 6 Nghị định 34/2014/NĐ-CP, sửa bởi Nghị định 299/2025/NĐ-CP, yêu cầu công dân Việt Nam vào khu vực biên giới đất liền phải có thẻ căn cước công dân, thẻ căn cước, căn cước điện tử hoặc giấy tờ tùy thân khác. Nghĩa là mỗi người trên xe, kể cả người ngồi sau, đều phải có giấy tờ của chính mình.
 
 Giấy tờ nên mang:
 
 - **Thẻ căn cước hoặc thẻ căn cước công dân còn hạn.** Thẻ căn cước công dân cấp trước ngày 01/7/2024 vẫn dùng đến hết thời hạn in trên thẻ, theo Luật Căn cước số 26/2023/QH15. Người sắp đến mốc tuổi phải đổi thẻ nên xem lại hạn.
 - **Hộ chiếu còn hạn**, làm giấy tờ dự phòng.
-- **Căn cước điện tử trên VNeID** ở tài khoản mức 2, dùng như lớp dự phòng, không thay hẳn thẻ cứng.
+- **Căn cước điện tử trên VNeID** ở tài khoản mức 2: hợp lệ theo quy định trên, nhưng chỉ nên là lớp dự phòng.
 
 ### Chứng minh nhân dân cũ không còn dùng được
 
@@ -51,7 +51,7 @@ Vào vùng biên, bạn vẫn là người điều khiển xe trên đường b�
 
 ## Nghỉ lại qua đêm: việc thông báo lưu trú
 
-Quy chế khu vực biên giới theo Nghị định 34/2014/NĐ-CP dẫn chiếu nghĩa vụ lưu trú khi nghỉ lại qua đêm sang pháp luật về cư trú. Điều 30 Luật Cư trú số 68/2020/QH14 quy định việc thông báo lưu trú khi có người đến ở lại.
+Khoản 1 Điều 7 Nghị định 34/2014/NĐ-CP yêu cầu người không phải cư dân biên giới, nếu ở qua đêm, đăng ký lưu trú tại Công an cấp xã sở tại; ngủ trong vành đai biên giới thì báo bằng văn bản cho Đồn Biên phòng. Điều 30 Luật Cư trú số 68/2020/QH14 (sửa bởi Luật số 118/2025/QH15) quy định việc thông báo lưu trú.
 
 Trên thực tế, việc này đơn giản hơn nhiều người nghĩ:
 

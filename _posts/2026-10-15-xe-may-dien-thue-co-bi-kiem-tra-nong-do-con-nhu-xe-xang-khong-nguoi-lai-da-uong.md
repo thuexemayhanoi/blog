@@ -34,7 +34,7 @@ Câu chữ dùng cụm "phương tiện tham gia giao thông đường bộ", kh
 
 Đọc hai điểm này cùng nhau, xe máy điện hoặc là xe gắn máy, hoặc là xe mô tô, tùy vận tốc thiết kế và công suất động cơ. Cả hai đều nằm trong nhóm xe cơ giới ở khoản 1 Điều 34. Một chiếc xe điện và một chiếc xe xăng cùng loại vì thế đứng chung một nhóm trước luật.
 
-Muốn biết chiếc xe thuê của mình thuộc loại nào, hãy hỏi cửa hàng khi nhận xe và xem giấy tờ xe đi kèm. Mức xử lý cụ thể với từng loại phương tiện do Nghị định 168/2024/NĐ-CP quy định; khi tra văn bản, hãy tìm đúng điều khoản ứng với loại xe của bạn. Bài này không nêu con số tiền phạt hay ngưỡng đo nào, vì các mức đó có thể được sửa đổi.
+Muốn biết chiếc xe thuê của mình thuộc loại nào, hãy hỏi cửa hàng khi nhận xe và xem giấy tờ xe đi kèm. Mức xử lý cụ thể với từng loại phương tiện do Nghị định 168/2024/NĐ-CP quy định; nghị định này đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP từ 15/8/2026, nhưng các khoản về nồng độ cồn của xe mô tô, xe gắn máy giữ nguyên. Khi tra văn bản, hãy tìm đúng điều khoản ứng với loại xe của bạn. Bài này không nêu con số tiền phạt hay ngưỡng đo nào, vì các mức đó có thể được sửa đổi.
 
 ## Đừng nhầm với xe đạp điện
 

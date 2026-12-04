@@ -12,7 +12,7 @@ parent_id: P-DU-LICH
 child_id: C-DIEM-DEN
 article_id: BLG-00666
 ---
-Đến chùa Một Cột bằng xe máy là cách tiện nhất để ghé di tích nhỏ nhưng nổi tiếng bậc nhất Hà Nội này, vì khu vực Ba Đình nơi chùa tọa lạc không sát trạm tàu điện và các điểm tham quan quanh đó cách nhau vài phút chạy xe. Khuôn viên chùa nhỏ, tham quan nhanh, nhưng nằm trong vùng quản lý chặt của cụm di tích lớn. Bài này đi theo trình tự một chuyến thăm bằng xe hai bánh: đường đi từ Long Biên, chỗ gửi xe, tới trình tự điểm nên dừng trong khuôn viên.
+Đến chùa Một Cột bằng xe máy từ Bồ Đề, Long Biên mất khoảng hai mươi lăm tới ba mươi phút ngoài giờ cao điểm, và đây là cách tiện nhất để ghé di tích nhỏ nhưng nổi tiếng bậc nhất Hà Nội này, vì khu vực Ba Đình nơi chùa tọa lạc không sát trạm tàu điện và các điểm tham quan quanh đó cách nhau vài phút chạy xe. Khuôn viên chùa nhỏ, tham quan nhanh, nhưng nằm trong vùng quản lý chặt của cụm di tích lớn. Bài này đi theo trình tự một chuyến thăm bằng xe hai bánh: đường đi từ Long Biên, chỗ gửi xe, tới trình tự điểm nên dừng trong khuôn viên.
 
 ## Chùa Một Cột ở đâu
 
@@ -28,7 +28,7 @@ Một lưu ý thực tế: cuối tuần và dịp lễ, lượng khách đổ v
 
 ## Trình tự tham quan trong khuôn viên
 
-Chùa Một Cột nổi bật vì kiến trúc một cột trăm năm tuổi: điện Liên Hoa Đài đặt trên cột đá đơn giữa hồ Linh Quang, băng cầu nhỏ ra điện. Trình tự tham quan tự nhiên là dừng ở đầu cầu chụp toàn cảnh chùa soi hồ, băng qua cầu vào điện thờ, rồi vòng ra hai bên hồ nhìn lại cấu trúc cột trụ. Toàn bộ vòng tham quan cần chưa tới một giờ, vì khuôn viên chùa nhỏ, phần lớn thời gian dành cho chụp ảnh lúc dòng khách thưa.
+Chùa Một Cột nổi bật vì kiến trúc một cột: điện Liên Hoa Đài đặt trên cột đá đơn giữa hồ. Trình tự tham quan tự nhiên là dừng ở phía trước chụp toàn cảnh chùa soi hồ, lên điện thờ, rồi vòng ra hai bên hồ nhìn lại cấu trúc cột trụ. Toàn bộ vòng tham quan cần chưa tới một giờ, vì khuôn viên chùa nhỏ, phần lớn thời gian dành cho chụp ảnh lúc dòng khách thưa.
 
 Vì chùa là nơi thờ tự, trang phục kín đáo và giữ yên lặng trong điện là hai nội quy đáng nhắc; mũ bảo hiểm nên cất vào cốp hoặc mang theo, không để trên tay khi vào điện. Kết thúc chùa, phần lớn khách ghép thăm các điểm cùng cụm Ba Đình trong cùng buổi, hướng dẫn chi tiết tại trang [du lịch Hà Nội](/du-lich/), hoặc xem danh mục các điểm khác tại trang [điểm đến](/du-lich/diem-den/).
 
@@ -44,6 +44,6 @@ Các thắc mắc thường gặp khi chuẩn bị chuyến đi bằng xe thuê 
 
 ## Kết luận về đi chùa Một Cột bằng xe máy
 
-Lưu ý nhỏ về thời gian: cụm di tích đóng đón khách theo giờ niêm yết tại cổng, nên nên chốt lộ trình với giờ đóng cửa để tránh quay về khi đang xếp hàng vào cuối ngày. Danh mục các điểm lân cận đáng ghép trong cùng nửa ngày được liệt kê đầy đủ tại trang [điểm đến](/du-lich/diem-den/).
+Lưu ý nhỏ về thời gian: cụm di tích đóng đón khách theo giờ niêm yết tại cổng, nên chốt lộ trình với giờ đóng cửa để tránh quay về khi đang xếp hàng vào cuối ngày. Danh mục các điểm lân cận đáng ghép trong cùng nửa ngày được liệt kê đầy đủ tại trang [điểm đến](/du-lich/diem-den/).
 
 Đường từ Long Biên qua các trục lớn vào cụm Ba Đình rõ ràng, gửi xe thuận ở khu quanh cổng cụm, và một giờ là dư cho một vòng tham quan chùa Một Cột. Đi sớm, gửi xe đúng chỗ, mang giấy tờ tùy thân: ba việc đó giúp chuyến đi nhẹ nhàng. Khi cần thuê xe máy tại Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674.

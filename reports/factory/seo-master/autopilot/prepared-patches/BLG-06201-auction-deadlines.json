@@ -1,0 +1,39 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 · Đối chiếu thủ tục BLG-06201",
+  "reason": "Giữ nguyên trường khóa, sửa các mốc và điều kiện theo văn bản gốc.",
+  "patches": {
+    "BLG-06201": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "nếu người trúng mất khi chưa có quyết định (trong 30 ngày từ thông báo) hoặc chưa đăng ký xe (trong 12 tháng từ quyết định), hủy kết quả và hoàn đủ tiền đã nộp cho người thừa kế.",
+          "note": "Điểm d, đ khoản 1 Điều 38: hai mốc luật định khác nhau; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "old": "người trúng qua đời trước khi có quyết định xác nhận hoặc trước khi kịp đăng ký xe thì kết quả bị hủy, người thừa kế nhận lại đủ tiền đã nộp."
+        },
+        {
+          "count": 1,
+          "new": "Cấp biển trong tối đa 07 ngày làm việc tính từ khi đủ hồ sơ hợp lệ và hoàn thành nộp lệ phí.",
+          "note": "Tách lệ phí đăng ký khỏi tiền trúng; đối chiếu mục thời hạn ở Cổng DVCQG, thủ tục 1.013067 và khoản 4 Điều 7 TT 79. https://vpcp.dichvucong.gov.vn/p/home/dvc-tthc-thu-tuc-hanh-chinh-chi-tiet.html?ma_thu_tuc=365573",
+          "old": "Điểm b khoản 2 Điều 7 đặt thời hạn cấp biển trúng đấu giá không quá 07 ngày làm việc từ khi đủ hồ sơ hợp lệ."
+        },
+        {
+          "count": 1,
+          "new": "để xin gia hạn, gửi Mẫu 01 qua hệ thống đấu giá và gửi bản chính chứng minh qua Cục CSGT. Nếu được gia hạn, nộp quyết định gia hạn khi đăng ký.",
+          "note": "Điều 23 NĐ 156/2024 (PDF trang 10, không nhầm NĐ thí điểm cũ); điểm b khoản 2 Điều 38 và Điều 28 TT 79. https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/156-nd.signed.pdf#page=10",
+          "old": "quá hạn thì hồ sơ phải có thêm quyết định gia hạn do Cục Cảnh sát giao thông cấp. Cách xin gia hạn bài chưa tìm được hướng dẫn chính thức, nên hỏi cơ quan đăng ký xe từ sớm."
+        },
+        {
+          "old": "Theo các bản tóm tắt Nghị định 156/2024/NĐ-CP trên báo chí,",
+          "new": "Theo Nghị định 156/2024/NĐ-CP,",
+          "note": "Quy trình công bố chính thức của Bộ Công an. https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/cac-buoc-thuc-hien-mot-cuoc-dau-gia-bien-so-xe-d1-t1601"
+        },
+        {
+          "old": "Mốc nào áp dụng cho biển đấu giá được giữ lại, hãy hỏi khi nộp hồ sơ và cất kỹ chứng nhận thu hồi.",
+          "new": "Nếu bán không kèm biển, giữ chứng nhận thu hồi để đối chiếu mốc 05 năm; đừng nhầm với hạn 12 tháng đăng ký gắn biển lần đầu.",
+          "note": "Tách Điều 36(3)(b), Điều 38(2)(b) VBHN 55 và Điều 30 TT 79; không coi biển đấu giá được giữ vô hạn. https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf#page=28"
+        }
+      ]
+    }
+  }
+}

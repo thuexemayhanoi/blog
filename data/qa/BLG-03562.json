@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1087,
+  "word_count": 1057,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-vision-va-air-blade-cung-200000d-mot-ngay-vi-sao-gia-tuan-gia-thang-lai-khac-nha.md",
-  "content_sha256": "a5ce819c83d2803896be17cd606fbd988740685cbeaea961159f74db4f1e3c07",
+  "content_sha256": "e6bfa67c5cce9d291d2a5ba3241b37850f669587f5bb93b5fa8dd6aeab445ab3",
   "matrix_row_sha256": "6d469a53d736619022188c3ef49a5edf83244cc06db363d96a68e4d127873459",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-15T09:27:39+00:00"
+  "published_at": "2026-10-15T09:27:39+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Điều chỉnh theo nguồn giá chính thức và rà nội dung P1",
+    "reason": "Chỉ sửa thân bài; xác minh nguồn giá theo yêu cầu chủ website 03/12/2026, không tự lập giá.",
+    "approval_ref": "Tuấn Tú Nguyễn 03/12/2026 17:59 ICT: lấy giá từ trang chính và tiếp tục sửa QA qua thì push, giữ trường khóa",
+    "batch_id": "revise-20261203-p1-price-04",
+    "revised_at": "2026-12-03T11:03:37+00:00",
+    "previous_evidence_sha256": "6ed8a21ea3d161b434623961ace94cdf6a75bdecbdd1bba59e5016154e539938",
+    "previous_content_sha256": "a5ce819c83d2803896be17cd606fbd988740685cbeaea961159f74db4f1e3c07",
+    "previous_matrix_row_sha256": "6d469a53d736619022188c3ef49a5edf83244cc06db363d96a68e4d127873459",
+    "new_content_sha256": "e6bfa67c5cce9d291d2a5ba3241b37850f669587f5bb93b5fa8dd6aeab445ab3",
+    "edit_count": 6,
+    "edits_sha256": "ef35d57bd0d0b2bac3e8f64812fb583d4f63c0e11327145d4fd7fd8f51ceb2b4",
+    "chars_changed": 747,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "6aeaa11444026f6cbaea87be4fd87dba354b3945",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

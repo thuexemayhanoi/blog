@@ -13,11 +13,11 @@ child_id: C-CD-CUOI-TUAN
 article_id: BLG-01026
 ---
 
-Trong các cung đường ngắn phía bắc thủ đô, chuyến Hà Nội đi Đền Sóc bằng xe máy giữ một vị trí riêng vì nó vừa là chuyến đi chơi vừa là chuyến đi lễ. Đền Sóc thuộc huyện Sóc Sơn, cách trung tâm Hà Nội chừng ba mươi ki-lô-mét, đường đi gần như toàn bộ là trục lớn. Bài này xếp theo đúng thứ tự bạn cần quyết: đi trục nào, rẽ đâu, mất bao lâu, và lúc tới khu đền nên xử lý chỗ đỗ xe thế nào.
+Trong các cung đường ngắn phía bắc thủ đô, chuyến Hà Nội đi Đền Sóc bằng xe máy giữ một vị trí riêng vì nó vừa là chuyến đi chơi vừa là chuyến đi lễ. Đền Sóc thuộc huyện Sóc Sơn, cách trung tâm Hà Nội chừng ba mươi ki-lô-mét, đường đi gần như toàn bộ là trục lớn. Nói gọn, từ trung tâm mất khoảng một tiếng theo quốc lộ ba hoặc trục hướng sân bay Nội Bài, và thứ cần quyết kỹ nhất là giờ xuất phát theo mục đích đi lễ hay đi chơi. Chuyện dừng nghỉ, ăn uống dọc đường không bàn sâu ở đây; các phần dưới xếp theo đúng thứ tự bạn cần quyết: đi trục nào, rẽ đâu, mất bao lâu, và lúc tới khu đền nên xử lý chỗ đỗ xe thế nào.
 
 ## Cung đường lên Đền Sóc chạy qua đâu
 
-Trục quen thuộc nhất là quốc lộ ba. Từ nội thành, bạn theo đường lên phía cầu Nhật Quỳnh hoặc các trục dẫn ra Đông Anh, rồi bám quốc lộ ba chạy về phía Sóc Sơn. Đường này từng được mở rộng nhiều đoạn, mặt đường tốt, nhưng mật độ xe tải và xe khách cũng cao, nên nhịp chạy phải xen kẽ vượt với nhả lại, không bám ga đều như trên đường cao tốc.
+Trục quen thuộc nhất là quốc lộ ba. Từ nội thành, bạn theo các trục dẫn ra Đông Anh, rồi bám quốc lộ ba chạy về phía Sóc Sơn. Đường này từng được mở rộng nhiều đoạn, mặt đường tốt, nhưng mật độ xe tải và xe khách cũng cao, nên nhịp chạy phải xen kẽ vượt với nhả lại, không bám ga đều như trên đường cao tốc.
 
 Trục thứ hai là đường lớn hướng sân bay Nội Bài. Đường này thẳng và thoáng hơn, hợp với ai xuất phát từ các quận phía tây. Cuối đường, bạn theo biển dẫn rẽ về phía khu vực đền. Nếu đi nhóm, nên thống nhất trục trước, vì hai đường rẽ vào khu đền từ hai phía khác nhau, hẹn nhau ở bãi đỗ sẽ tiện hơn hẹn ở các nút rẽ.
 
@@ -27,7 +27,7 @@ Quần thể khu đền nằm sát chân núi, không gian xanh thoáng rộng h
 
 ## Hà Nội đi Đền Sóc bằng xe máy mất bao lâu
 
-Với nhịp bình thường, thời gian từ trung tâm Hà Nội tới khu vực đền vào khoảng một tiếng, tính cả một lần dừng đèn giao thông dài. Nếu xuất phát từ các quận sát phía bắc, quãng có thể rút xuống còn bốn mươi phút. Đây là kiểu cung ngắn hợp đi và về trong buổi, không cần chuẩn bị đại kéo dài.
+Với nhịp bình thường, thời gian từ trung tâm Hà Nội tới khu vực đền vào khoảng một tiếng, tính cả một lần dừng đèn giao thông dài. Nếu xuất phát từ các quận sát phía bắc, quãng có thể rút xuống còn bốn mươi phút. Đây là kiểu cung ngắn hợp đi và về trong buổi, không cần chuẩn bị cầu kỳ.
 
 Chia nhỏ: phần thoát nội thành mất chừng hai mươi phút tùy giờ, phần quốc lộ ba hoặc trục sân bay khoảng hai mươi lăm phút, và đoạn vào khu đền mười đến mười lăm phút nữa, lâu hơn nếu cuối tuần đông. Các con số này chỉ để hình dung nhịp, vì giờ đi mới là thứ quyết định.
 
@@ -55,6 +55,6 @@ Nếu bạn định leo lên phần đền phía trên triền núi, giày bệt
 
 Một buổi sáng tại đền kết hợp ăn trưa quanh khu vực Sóc Sơn là lịch phổ biến nhất: lên đền sớm, dạo quanh cổng, rồi về trước trưa nắng. Ai muốn đi dài hơn có thể ghép thăm các điểm xanh quanh huyện rồi về bằng trục khác, nhưng với đa số người, một buổi trọn vẹn đã đủ.
 
-Khu vực quanh đền có bán đồ ăn nhẹ và đồ lễ, ngày thường giản dị hơn cuối tuần. Bạn nên hỏi giá trước khi mua, mang theo nước vì hàng quán thưa dần khi đi lên các tầng cao. Nếu ghép chuyến này vào chuỗi các cung phía bắc, nhóm bài [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) có gợi ý ghép điểm theo lịch, và các vòng [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/) hợp để khởi động tay lái trước khi ra ngoại thành.
+Khu vực quanh đền có bán đồ ăn nhẹ và đồ lễ, nên hỏi giá trước khi mua và mang theo nước nếu định lên các tầng đền phía trên. Nếu ghép chuyến này vào chuỗi các cung phía bắc, nhóm bài [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) có gợi ý ghép điểm theo lịch, và các vòng [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/) hợp để khởi động tay lái trước khi ra ngoại thành.
 
 Cung đường Hà Nội đi Đền Sóc bằng xe máy ngắn, dễ chạy, và có chiều sâu văn hóa hiếm cung nào gần thủ đô có được. Đi một lần ngày thường để hiểu vì sao mùa hội nơi này lại hút đông người tới thế.

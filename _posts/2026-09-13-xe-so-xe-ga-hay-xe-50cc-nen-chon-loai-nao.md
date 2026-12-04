@@ -12,7 +12,7 @@ tags: [xe số, xe ga, xe 50cc, so sánh, lựa chọn]
 reading_time: 10
 ---
 
-Khi có nhu cầu thuê xe máy tại Hà Nội, nhiều khách hàng băn khoăn không biết nên chọn loại xe nào cho phù hợp. **Xe số**, **xe ga** (tay ga) và **xe 50cc** đều có những ưu nhược điểm riêng. Bài viết này sẽ giúp bạn so sánh chi tiết để đưa ra lựa chọn đúng đắn nhất.
+Khi có nhu cầu thuê xe máy tại Hà Nội, nhiều khách hàng băn khoăn không biết nên chọn loại xe nào cho phù hợp. **Xe số**, **xe ga** (tay ga) và **[xe 50cc](/xe-may/xe-50cc/)** đều có những ưu nhược điểm riêng. Bài viết này sẽ giúp bạn so sánh chi tiết để đưa ra lựa chọn đúng đắn nhất.
 
 ## So sánh tổng quan
 

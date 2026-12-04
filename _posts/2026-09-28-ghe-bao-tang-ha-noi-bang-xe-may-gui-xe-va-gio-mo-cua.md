@@ -12,7 +12,7 @@ parent_id: P-DU-LICH
 child_id: C-BAO-TANG
 article_id: BLG-00717
 ---
-Đến Bảo tàng Hà Nội bằng xe máy đưa khách về phía Tây thành phố: bảo tàng nằm trên đường Phạm Hùng, khu Mễ Trì, quận Nam Từ Liêm, cạnh Trung tâm Hội nghị Quốc gia, với tòa nhà hình kim tự tháp ngược đặc trưng nhìn thấy từ xa. Bài này gom cung đường bằng xe máy, chỗ gửi xe và giờ mở cửa để một buổi tìm hiểu lịch sử Thủ đô diễn ra trọn vẹn.
+Đến Bảo tàng Hà Nội bằng xe máy đưa khách về phía Tây thành phố: bảo tàng nằm trên đường Phạm Hùng, khu Mễ Trì, quận Nam Từ Liêm, cạnh Trung tâm Hội nghị Quốc gia, với tòa nhà hình kim tự tháp ngược đặc trưng nhìn thấy từ xa. Bài này gom cung đường bằng xe máy, chỗ gửi xe và giờ mở cửa cho người tự lái tới: bảo tàng mở 9 giờ tới 17 giờ từ thứ Ba đến Chủ nhật theo trang chính thức, xe gửi ở bãi trong khuôn viên; phần xem gì bên trong chỉ nhắc ngắn ở cuối.
 
 ## Đến Bảo tàng Hà Nội bằng xe máy: cung qua Cầu Giấy sang Phạm Hùng
 
@@ -24,7 +24,7 @@ Cung quen nhất từ trung tâm là theo trục Cầu Giấy rồi sang đườ
 
 Giờ mở cửa Bảo tàng Hà Nội, theo trang chính thức của bảo tàng, là khung từ 9 giờ tới 17 giờ các ngày từ thứ Ba đến Chủ nhật, bảo tàng nghỉ thứ Hai để bảo trì và sắp xếp trưng bày. Một số bản tin du lịch ghi khung chia sáng và chiều với mốc nghỉ giữa trưa, khác với dòng giờ liền mạch trên trang chính thức, nên khách nên tra lại đúng kênh của bảo tàng trước hôm đi, nhất là khi tính lịch vào cuối tuần hoặc dịp lễ, vì các dịp đặc biệt bảo tàng có thể mở thêm buổi tối theo thông báo riêng.
 
-Khung đáng đi là ngay đầu giờ sáng: xe đường vắng, bãi gửi thoáng, nắng chưa gay, và khách có đủ thời gian đi cả các tầng trước khi giải lao trưa. Cuối tuần bảo tàng đông gia đình và nhóm chụp ảnh hơn ngày thường, khách muốn không gian yên để đọc nên chọn sáng ngày trong tuần. Vé vào cửa theo quy định của bảo tàng trong từng giai đoạn, khách hỏi khi tra tin để chuẩn bị, và không nên mang đồ cồng kềnh vì các khu trưng bày có lối đi hẹp giữa các khối dựng.
+Với người đi xe máy, mốc mở cửa buổi sáng là lợi nhất: đường đã bớt đông sau giờ cao điểm sáng, bãi gửi trong khuôn viên còn thoáng, nắng chưa gay, và khách có đủ thời gian đi cả các tầng trước khi giải lao trưa. Cuối tuần bảo tàng đông gia đình và nhóm chụp ảnh hơn ngày thường, ai muốn gửi xe nhanh và có không gian yên để đọc nên chọn sáng ngày trong tuần. Vé vào cửa theo quy định của bảo tàng trong từng giai đoạn, khách hỏi khi tra tin để chuẩn bị, và không nên mang đồ cồng kềnh vì các khu trưng bày có lối đi hẹp giữa các khối dựng.
 
 ## Gửi xe Bảo tàng Hà Nội và những việc quanh chiếc xe
 

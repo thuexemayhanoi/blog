@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Sáng ra dắt xe khỏi nhà trọ, bật khóa mà đồng hồ không sáng, đề không ăn, hoặc đèn pha chập chờn. Nếu xe để qua đêm trong ngõ sát chợ hay ở tầng một nhà ống, chuột cắn dây điện xe máy là khả năng nên nghĩ tới ngay. Với xe thuê, việc quan trọng là nhận ra dấu hiệu sớm, không tự nối dây và báo cửa hàng đúng cách.
+Xe thuê dựng qua đêm trong ngõ hay nhà trọ mà bị chuột cắn dây điện xe máy thì đừng tự nối lại dây, kể cả khi biết làm: tắt khóa, chụp ảnh chỗ hỏng rồi báo cửa hàng.
+
+Sáng ra dắt xe khỏi nhà trọ, bật khóa mà đồng hồ không sáng, đề không ăn, hoặc đèn pha chập chờn. Nếu xe để qua đêm trong ngõ sát chợ hay ở tầng một nhà ống, chuột cắn dây điện xe máy là khả năng nên nghĩ tới ngay.
 
 ## Vì sao chuột hay tìm đến xe máy để qua đêm
 
@@ -27,7 +29,7 @@ Một lý do hay bị bỏ qua là đồ ăn để quên trong cốp. Gói bánh
 
 ## Dấu hiệu xe máy bị chuột cắn dây
 
-Không phải cứ xe không nổ là do chuột. Nhưng sau một đêm để xe mà thấy từ hai dấu hiệu dưới đây trở lên, khả năng xe máy bị chuột cắn dây là khá cao.
+Xe dựng cả đêm ngoài ngõ hay tầng một nhà trọ mà sáng ra trở chứng thì chưa chắc do chuột. Nhưng thấy từ hai dấu hiệu dưới đây trở lên, khả năng xe máy bị chuột cắn dây là khá cao.
 
 ### Khi bật khóa và nổ máy
 
@@ -47,7 +49,7 @@ Chỉ quan sát những chỗ nhìn thấy bằng mắt: gầm xe, sàn để ch
 
 ## Chuột cắn dây điện xe máy: vì sao không nên tự nối
 
-Thấy sợi dây đứt lộ lõi đồng, nhiều người định xoắn hai đầu lại, quấn băng dính là xong. Với xe thuê, nên tránh vì mấy lý do thực tế.
+Thấy sợi dây đứt lộ lõi đồng, nhiều người định xoắn hai đầu lại, quấn băng dính là xong. Không nên tự nối dây điện xe thuê bị chuột cắn, vì năm lý do thực tế.
 
 1. **Dễ chập điện.** Mối xoắn tay hay lỏng, băng dính bong khi gặp nóng hoặc mưa, lõi đồng chạm khung xe là chập, cháy cầu chì.
 2. **Dễ nối nhầm.** Bó dây có nhiều sợi màu gần giống nhau, nối nhầm có thể làm hỏng bộ phận đắt hơn chỗ chuột cắn.
@@ -86,7 +88,7 @@ Sự cố xảy ra ngay sáng hôm sau ngày nhận xe và bạn nghi chỗ hỏ
 
 ## Chọn chỗ để xe hạn chế chuột
 
-Không cách nào chặn chuột tuyệt đối, nhưng vài thói quen nhỏ giảm rủi ro đáng kể khi thuê theo tuần hay theo tháng.
+Không cách nào chặn chuột tuyệt đối. Khi phải chọn giữa dựng xe ngoài ngõ, trong nhà trọ hay gửi bãi, vài thói quen nhỏ giảm rủi ro đáng kể.
 
 - **Dọn sạch cốp.** Không để đồ ăn, vỏ bánh, túi hoa quả trong cốp qua đêm.
 - **Tránh góc có mồi.** Đừng dựng xe sát thùng rác, bao gạo, sọt rau hay cửa bếp.

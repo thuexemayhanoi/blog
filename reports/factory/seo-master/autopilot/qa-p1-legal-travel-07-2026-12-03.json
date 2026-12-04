@@ -1,0 +1,140 @@
+{
+  "parent_sha": "3ef2f9fb3c34a032439634aca4269ae2ea6e36bf",
+  "canonical_verify": {
+    "ok": true,
+    "checked": 7,
+    "problems": []
+  },
+  "pr_wide_backups": {
+    "passed": 10,
+    "article_checks": 74
+  },
+  "validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "secret_findings": 0,
+  "frontmatter_unchanged": 7,
+  "prior_revisions_reopened": 0,
+  "internal_links_added": 0,
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 80,
+      "BLOCKED": 1
+    },
+    "P2": {
+      "TODO": 87,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "built_checks": {
+    "jekyll": true,
+    "links": true,
+    "faq": true,
+    "urls": true
+  },
+  "seo_invariants": "10/10",
+  "focused_render": {
+    "BLG-01041": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/du-lich/2026/10/01/kinh-nghiem-ghe-tham-bao-tang-lich-su-quan-su-viet-nam-nua-ngay/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    },
+    "BLG-01241": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/du-lich/2026/10/04/kinh-nghiem-dao-cong-vien-bach-thao-nua-ngay-bang-xe-may/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    },
+    "BLG-03239": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/xe-may/2026/10/14/di-honda-wave-so-may-cho-hop-chon-so-khi-tac-duong-pho-thoang-va-duong-vanh-dai/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    },
+    "BLG-03979": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/du-lich/2026/10/16/bot-hang-dau-va-vuon-hoa-hang-dau-dung-xe-may-ngam-thap-nuoc-co-o-ria-pho-co/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    },
+    "BLG-05002": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/xe-may/2026/10/16/xe-50cc-cu-dung-den-do-la-tat-may-giu-may-deu-kiem-tra-le-gio-va-luc-bao-cua-han/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    },
+    "BLG-06011": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/an-toan-phap-ly/2026/10/15/dung-xe-may-len-nap-cong-nap-ham-cap-hay-chan-cho-xe-chua-chay-lay-nuoc-nhung-vi/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    },
+    "BLG-06195": {
+      "new_body_rendered": true,
+      "metadata_unchanged": true,
+      "canonical": "/an-toan-phap-ly/2026/10/29/vach-lan-cho-re-trai-trong-nut-giao-xe-may-da-qua-vach-dung-ma-het-den-re-trai-t/",
+      "date_modified": "2026-12-03T20:10:14+07:00"
+    }
+  },
+  "scope_crosscheck": {
+    "B02_reconstructed": 30,
+    "B02_existing_qa": 29,
+    "B02_todo": [
+      "BLG-05025"
+    ],
+    "L2E_links_verified": 18,
+    "previous_duplicate_ids": 124,
+    "new_distinct_pair": [
+      "BLG-01040",
+      "BLG-01041"
+    ],
+    "new_todo_closed": 7,
+    "crosswalk": "reports/factory/seo-master/autopilot/b02-l2-duplicate-crosswalk-2026-12-03.csv",
+    "no_double_count": true
+  },
+  "browsers": {
+    "chromium": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "firefox": {
+      "PASS": 133,
+      "FAIL": 0
+    },
+    "webkit": {
+      "PASS": 133,
+      "FAIL": 0
+    }
+  },
+  "new_sha_ci": "Chưa kiểm",
+  "deployment": "Chưa phát hành"
+}

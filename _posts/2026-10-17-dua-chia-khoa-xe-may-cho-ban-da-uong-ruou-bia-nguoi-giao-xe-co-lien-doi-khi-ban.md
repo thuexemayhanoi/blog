@@ -27,7 +27,7 @@ Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9, có hai
 
 Nghị định 168/2024/NĐ-CP, Điều 32 khoản 10, xử phạt chủ xe giao xe hoặc để cho người không đủ điều kiện theo Điều 56 khoản 1 điều khiển xe, kể cả người có giấy phép lái xe nhưng đang trong thời gian bị tước. Nghị định 238/2026/NĐ-CP không sửa khoản này.
 
-Rà toàn bộ Nghị định 168, cụm từ "nồng độ cồn" chỉ xuất hiện ở các điều khoản xử phạt người lái. Không có điều khoản riêng phạt chủ xe vì đã giao xe cho người đã uống. Tuy vậy:
+Rà toàn bộ Nghị định 168, cụm từ "nồng độ cồn" chỉ xuất hiện ở các điều khoản xử phạt người lái. Không suy ra người giao xe vô can. Cần xét từng căn cứ:
 
 - **Nếu người bạn không có bằng, bằng đang bị tước hay chưa đủ tuổi**, chủ xe có thể bị xử phạt theo Điều 32 khoản 10.
 - **Người lái bị xử phạt lỗi nồng độ cồn** theo Điều 7, và chiếc xe, tức xe của bạn, có thể bị tạm giữ trước khi ra quyết định xử phạt (Điều 48).
@@ -42,7 +42,7 @@ Bộ luật Hình sự, Điều 264, quy định tội giao cho người không 
 
 Ở khung một, hình phạt là phạt tiền hoặc cải tạo không giam giữ tới 3 năm. Hậu quả nặng hơn có thể dẫn tới phạt tù từ 6 tháng tới 3 năm (khoản 2), hoặc từ 2 tới 7 năm (khoản 3).
 
-Như vậy, đưa chìa khóa không tự động là phạm tội: cần cả yếu tố "biết rõ" và thiệt hại đạt các ngưỡng trên. Nhưng khi đã ngồi cùng bàn nhậu, khó nói là mình không biết bạn đã uống. Bản thân người lái gây tai nạn khi có nồng độ cồn vượt mức quy định có thể bị xử lý theo Điều 260, khung tù từ 3 tới 10 năm, như bài [gây va chạm, tai nạn khi trong người có cồn](/an-toan-phap-ly/2026/10/15/gay-va-cham-tai-nan-khi-trong-nguoi-co-con-trach-nhiem-hinh-su-va-dan-su-nang-ho/ "Gây va chạm, tai nạn khi trong người có cồn") phân tích. Dự thảo Bộ luật Hình sự sửa đổi đang được Quốc hội xem xét năm 2026 chưa có hiệu lực.
+Như vậy, đưa chìa khóa không tự động là phạm tội: cần cả yếu tố "biết rõ" và thiệt hại đạt các ngưỡng trên. Ngồi cùng bàn nhậu không tự chứng minh yếu tố biết rõ theo luật; trách nhiệm cần căn cứ tình tiết và chứng cứ cụ thể. Dù vậy, đừng giao xe cho người đã uống. Bản thân người lái gây tai nạn khi có nồng độ cồn vượt mức quy định có thể bị xử lý theo Điều 260, khung tù từ 3 tới 10 năm, như bài [gây va chạm, tai nạn khi trong người có cồn](/an-toan-phap-ly/2026/10/15/gay-va-cham-tai-nan-khi-trong-nguoi-co-con-trach-nhiem-hinh-su-va-dan-su-nang-ho/ "Gây va chạm, tai nạn khi trong người có cồn") phân tích. Bộ luật Hình sự sửa đổi đã thông qua, hiệu lực 01/03/2027.
 
 ## Trách nhiệm bồi thường dân sự
 

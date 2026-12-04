@@ -1,7 +1,7 @@
 {
  "_meta": {
   "schema": "price-notices/1",
-  "posts": 9,
+  "posts": 8,
   "source": "scripts/seo/price_phrases.find_residual trên bài PUBLISHED có evidence; bảng giá lấy từ _data/pricing.yml lúc build",
   "note": "Sinh bởi scripts/seo/build-price-notices.py — KHÔNG sửa tay. Gỡ bài khỏi danh sách khi nội dung gốc đã được sửa qua revise-published.py."
  },
@@ -35,13 +35,6 @@
    "kinds": [
     "MISMATCH",
     "WAVE_ABSENT"
-   ]
-  },
-  "/thue-xe/2026/10/15/vision-va-air-blade-cung-200000d-mot-ngay-vi-sao-gia-tuan-gia-thang-lai-khac-nha/": {
-   "id": "BLG-03562",
-   "kinds": [
-    "MISMATCH",
-    "UNBOUND_STALE"
    ]
   },
   "/xe-may/2026/10/11/thue-air-blade-ngay-200000d-tuan-800000d-hay-thang-1400000d-chon-goi-nao/": {

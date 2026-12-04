@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Đi hồ Xạ Hương xe máy là cách tôi hay gợi ý cho khách muốn hưởng không khí núi Tam Đảo nhưng chưa tự tin chạy đèo. Hồ nằm dưới chân núi, cách Hà Nội chừng 60–70 km, đường phần lớn bằng phẳng. Gia đình có trẻ nhỏ hoặc nhóm có người mới cầm lái vẫn đi được, miễn biết đường vào, chỗ để xe và vài nguyên tắc khi cắm trại.
+Đi hồ Xạ Hương xe máy là cách tôi hay gợi ý cho khách muốn hưởng không khí núi Tam Đảo nhưng chưa tự tin chạy đèo. Hồ nằm dưới chân núi, cách Hà Nội chừng 60–70 km; đường đi qua Đông Anh, Mê Linh, quốc lộ 2 tới Vĩnh Yên rồi về chân núi, phần lớn bằng phẳng và không phải leo đèo. Gia đình có trẻ nhỏ hoặc nhóm có người mới cầm lái vẫn đi được, miễn biết đường vào, chỗ để xe và vài nguyên tắc khi cắm trại.
 
 ## Vì sao chọn hồ Xạ Hương thay vì leo lên thị trấn Tam Đảo
 
@@ -42,7 +42,7 @@ Người lần đầu chạy xe ra tỉnh nên đọc thêm bài [chọn cung đ
 
 Với người chưa vững tay lái, xe tay ga dễ đi hơn vì không phải sang số, hai tay đều có phanh. Đường vào hồ không có dốc dài nên xe ga là đủ. Ở cửa hàng tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Honda Vision và Honda Air Blade giá 200.000 đ một ngày; Honda Click hoặc Yamaha Mio 150.000 đ một ngày; ai quen xe số có Honda Wave 150.000 đ một ngày. Chi tiết xem ở [bảng giá thuê xe](/bang-gia/).
 
-Cắm trại qua đêm nghĩa là thuê hai ngày. Cửa hàng mở 09:00–21:00, nên nhận xe tối thứ Sáu để sáng thứ Bảy đi sớm, và trả xe trước giờ đóng cửa chiều Chủ nhật. Đặt cọc, giấy tờ, có kèm mũ bảo hiểm hay không, bạn hỏi cửa hàng khi đặt xe để được xác nhận trực tiếp.
+Cắm trại qua đêm nghĩa là thuê hai ngày. Cửa hàng mở 09:00–21:00, nên nhận xe tối thứ Sáu để sáng thứ Bảy đi sớm. Một ngày thuê tính đủ 24 giờ từ lúc nhận xe: nhận lúc mấy giờ tối thứ Sáu thì trả trước giờ đó tối Chủ nhật; trả trễ bị tính phí theo giờ, quá 6 tiếng tính thêm một ngày. Mũ bảo hiểm đi kèm xe khi nhận. Tiền cọc là khoản riêng, từ 2.000.000 đ đến 5.000.000 đ tùy dòng xe; cửa hàng không giữ giấy tờ gốc, chỉ xem và chụp lại để đối chiếu.
 
 Cách chằng đồ cho an toàn:
 

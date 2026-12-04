@@ -27,7 +27,7 @@ Luật 36/2024/QH15 có hiệu lực từ ngày 01/01/2025 và chia lại phạm
 
 Vậy người cần hạng A đầy đủ thường là: có A1 thi theo luật mới mà muốn lái xe trên 125 cm3, hoặc có A1 cũ mà muốn lái xe từ 175 cm3 trở lên. Dòng hạn chế khi đổi bằng cũ được phân tích trong bài [bằng A1 cấp trước năm 2025 khi đổi, cấp lại sẽ ghi hạng gì](/an-toan-phap-ly/2026/10/15/bang-a1-cap-truoc-nam-2025-khi-doi-cap-lai-se-ghi-hang-gi-va-kem-dieu-kien-han-c/); toàn cảnh các hạng có ở bài [các hạng bằng lái xe máy tại Việt Nam](/an-toan-phap-ly/2026/09/27/cac-hang-bang-lai-xe-may-tai-viet-nam/).
 
-Dung tích xi-lanh hoặc công suất động cơ của xe ghi trên chứng nhận đăng ký xe. Đừng dựa vào tên thương mại, vì một dòng xe có thể có nhiều phiên bản động cơ.
+Xe đúng 125 cm³ nằm trong phạm vi A1 cấp từ 01/01/2025; Air Blade 125 và 160 không cùng ngưỡng. Xem dung tích thực hoặc công suất trên hồ sơ xe, không dựa vào tên thương mại.
 
 ## Có bằng A1 thi thêm hạng A: luật không coi đây là nâng hạng
 
@@ -60,7 +60,7 @@ Thủ tục cấp bằng do Bộ trưởng Bộ Công an quy định (khoản 6 
 
 Bằng được cấp cho người đạt kết quả sát hạch (khoản 1 Điều 62); hạng A không thời hạn như A1 (điểm a khoản 5 Điều 57).
 
-Thông tư 12/2025/TT-BCA về sát hạch, cấp giấy phép lái xe đã được thay thế bởi Thông tư 108/2026/TT-BCA từ ngày 01/7/2026. Bài này chưa đối chiếu được toàn văn thông tư mới nên không mô tả từng bài thi hay điểm đạt. Hãy hỏi cơ sở đào tạo bài sát hạch hạng A đang áp dụng gồm những hình nào và đề lý thuyết khác đề A1 ra sao.
+Thông tư 12/2025/TT-BCA về sát hạch, cấp giấy phép lái xe đã được thay thế bởi Thông tư 108/2026/TT-BCA từ ngày 01/7/2026. Với hạng A, bạn phải đạt phần lý thuyết rồi mới thi lái xe trong hình. Khi đăng ký, hỏi cơ sở sát hạch tài liệu ôn tập áp dụng vào đúng ngày thi.
 
 ## Thời gian chuẩn bị hợp lý
 
@@ -70,7 +70,7 @@ Không có con số chung, nhưng chia việc thành ba chặng sẽ đỡ dồn
 - **Học:** theo lịch cơ sở đào tạo. Người quen xe ga nhỏ thường khó nhất ở trọng lượng, côn tay và độ bốc của xe lớn khi đi chậm trong hình.
 - **Ôn:** ôn lý thuyết đều mỗi ngày, tập thực hành ở sân tập có người hướng dẫn.
 
-Đừng mượn xe trên 125 cm3 chạy ngoài đường để tập khi chưa có bằng hạng A. Khoản 1 Điều 56 yêu cầu giấy phép phù hợp với loại xe đang điều khiển, và quy định về người tập lái trên đường (khoản 5 Điều 56) chỉ nói đến ô tô.
+Đừng chạy xe vượt phạm vi bằng đang có ngoài đường để tập. Khoản 1 Điều 56 yêu cầu giấy phép phù hợp với loại xe đang điều khiển, và quy định về người tập lái trên đường (khoản 5 Điều 56) chỉ nói đến ô tô.
 
 ## Trong lúc chờ bằng hạng A, đi lại ở Hà Nội thế nào
 

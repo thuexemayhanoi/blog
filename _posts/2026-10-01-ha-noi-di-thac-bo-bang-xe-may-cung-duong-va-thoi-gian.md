@@ -13,7 +13,7 @@ child_id: C-CD-CUOI-TUAN
 article_id: BLG-01028
 ---
 
-Nếu bạn đã chán các hồ quang đãnh gần Hà Nội và muốn nghe tiếng nước chảy thật sự, chuyến Hà Nội đi Thác Bồ bằng xe máy là lựa chọn đáng giá: thác thuộc huyện Lương Sơn tỉnh Hòa Bình, cách Hà Nội chừng năm mươi ki-lô-mét, đường đi chủ yếu là trục quốc lộ quen thuộc. Bài này xếp theo đúng thứ tự bạn cần: đi trục nào, rẽ ở đâu, mất bao lâu, và khúc cuối về thác cần để ý gì.
+Nếu bạn đã chán các hồ quang đãnh gần Hà Nội và muốn nghe tiếng nước chảy thật sự, chuyến Hà Nội đi Thác Bồ bằng xe máy là lựa chọn đáng giá: thác thuộc huyện Lương Sơn tỉnh Hòa Bình, cách Hà Nội chừng năm mươi ki-lô-mét, đường đi chủ yếu là trục quốc lộ quen thuộc. Về thời gian, mỗi chiều mất khoảng một tiếng rưỡi, rẽ khỏi quốc lộ sáu ngay ở khu vực Lương Sơn nên không phải chạy sâu vào Hòa Bình, và đi về trong ngày là vừa; điều riêng cần tính trước là mùa nước của thác và đoạn dốc dài ở cuối. Các phần dưới xếp theo đúng thứ tự bạn cần: đi trục nào, rẽ ở đâu, mất bao lâu, và khúc cuối về thác cần để ý gì.
 
 ## Cung đường Thác Bồ chạy qua đâu
 
@@ -21,7 +21,7 @@ Trục chính là quốc lộ sáu, con đường ai chạy phượt hướng H�
 
 Mốc quan trọng nhất là khu vực Lương Sơn. Từ đây, bạn theo biển dẫn rẽ về hướng thác Bồ, đường rẽ nằm nép trong khu dân cư nên dễ lỡ nếu chạy trong bầy xe, canh biển từ trước và giảm tốc sớm. Qua rẽ, địa hình đổi sang đường liên xã, thưa xe, hai bên đồng nương và đồi thấp, không khí đã mang vị vùng núi.
 
-Đoạn cuối cùng là đường nhỏ dẫn về khu vực thác. Mặt đường hẹp, có đoạn dốc dài và khúc cua quấn sườn, mép đường có nơi là rãnh đất. Đây là phần đòi hỏi tay lái nhất của chuyến, đặc biệt về chiều khi mặt đường âm và sương vùng thác dày nhanh. Càng gần thác, tiếng nước nghe được từ xa, và không gian mát hẳn.
+Đoạn cuối cùng là đường nhỏ dẫn về khu vực thác. Mặt đường hẹp, có đoạn dốc dài và khúc cua quấn sườn, mép đường có nơi là rãnh đất. Đây là phần đòi hỏi tay lái nhất của chuyến, đặc biệt về chiều khi mặt đường ẩm và sương vùng thác dày nhanh. Càng gần thác, tiếng nước nghe được từ xa, và không gian mát hẳn.
 
 Nếu bạn đi nhóm, thống nhất trước điểm hẹn ở khu vực rẽ, vì đường về thác nhỏ, một xe rẽ đúng một xe lỡ thì phân tán mất công gọi nhau giữa vùng sóng yếu.
 
@@ -33,7 +33,7 @@ Giờ đi đẹp nhất là sáng sớm. Sáu giờ rời Hà Nội thì tầm t
 
 Mùa nước là thứ đáng xem trước khi đi. Sau mưa lớn, thác chảy cuồn cuộn rất đẹp nhưng đường về thác trơn và có đoạn ngập mép. Ngược lại, giữa mùa khô, dòng nước nhỏ đi, khung cảnh tĩnh hơn hẳn. Một lượt xem dự báo và hỏi thăm trước khi đi giúp bạn chọn đúng dịp đẹp nhất.
 
-Cuối tuần, bãi xe và không gian quanh chân thác đông từ khung giữa sáng, các nhóm picnic chiếm chỗ đẹp sớm. Ngày thường vắng hơn nhiều, hợp với người cần yên tĩnh. Nếu chỉ đi về trong ngày, lịch khít khít vẫn thoải mái, vì cung đường này không quá dài so với các cung xa hơn của Hòa Bình.
+Cuối tuần, bãi xe và không gian quanh chân thác đông từ khung giữa sáng, các nhóm picnic chiếm chỗ đẹp sớm. Ngày thường vắng hơn nhiều, đứng gần chân thác nghe rõ tiếng nước mà không phải chen chỗ. Nếu chỉ đi về trong ngày, lịch vẫn thoải mái, vì cung đường này không quá dài so với các cung xa hơn của Hòa Bình.
 
 ## Chuẩn bị xe cho phần đường dốc
 
@@ -55,4 +55,4 @@ Giấy tờ mang đủ bản gốc. Quốc lộ sáu có chốt kiểm tra đị
 
 Thác Bồ hợp lịch một ngày: sáng lên thác, trưa ăn nhẹ quanh khu vực, chiều về Hà Nội trước tối. Nếu bạn định ở lại qua trưa, một chỗ ngồi dưới bóng cây gần chân thác đáng giá hơn mọi lịch trình gấp gáp, vì tiếng nước và cái mát vùng núi chính là thứ người ta chạy năm mươi ki-lô-mét tới tìm. Ai đi theo nhóm đông nên chia trước phần ai mang đồ ăn, ai lo nước, để tránh cảnh tới nơi mới phát hiện thiếu thứ này thiếu thứ kia giữa vùng quán xá thưa. Ai muốn ở lại có các khu nghỉ quanh vùng, nhưng phần lớn người đi chọn về trong ngày vì cung đường ngắn. Ăn uống nên tự chuẩn bị một phần, vì hàng quán quanh thác thưa và cuối tuần đông chờ.
 
-Nếu bạn muốn nối chuỗi cung đường Hòa Bình, nhóm bài [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) có gợi ý ghép nhiều điểm, và nên khởi động bằng các vòng [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/) nếu tay lái còn mới. Cung đường Hà Nội đi Thác Bồ bằng xe máy dài vừa, đẹp đúng chỗ, và đủ thử thách nhẹ để một chuyến trưa Chủ nhật trở thành kỷ niệm.
+Nếu bạn muốn nối chuỗi cung đường Hòa Bình, nhóm bài [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) có gợi ý ghép nhiều điểm, và nên khởi động bằng các vòng [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/) nếu tay lái còn mới. Cung đường Hà Nội đi Thác Bồ bằng xe máy dài vừa, đẹp đúng chỗ, và đủ thử thách nhẹ ở đoạn dốc cuối để một chuyến đi về trong ngày trở thành kỷ niệm.

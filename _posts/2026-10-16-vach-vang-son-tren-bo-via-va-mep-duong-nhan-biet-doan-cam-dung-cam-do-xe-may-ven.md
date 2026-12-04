@@ -34,21 +34,21 @@ Vạch dài bao nhiêu thì đoạn cấm dài bấy nhiêu, và chỉ áp dụn
 
 ### Vạch vàng liền: cấm cả dừng lẫn đỗ
 
-Vạch liền màu vàng là vạch giới hạn nơi cấm dừng xe và cấm đỗ xe. Dọc đoạn này, bạn không được dừng kể cả ngồi nguyên trên xe, máy vẫn nổ, chỉ để chờ người đi cùng chạy vào lấy đồ.
+Vạch vàng liền ở mép đường là vạch 6.2, báo cấm cả dừng và đỗ. Dọc đoạn này, bạn không được dừng kể cả ngồi nguyên trên xe, máy vẫn nổ, chỉ để chờ người đi cùng chạy vào lấy đồ.
 
 ### Vạch vàng đứt: chỉ cấm đỗ
 
-Vạch đứt màu vàng là vạch giới hạn nơi cấm đỗ xe. Ở đây bạn được dừng ngắn, đủ cho người ngồi sau lên xuống hoặc nhận một túi đồ, rồi đi ngay. Không được để xe lại đó.
+Vạch vàng đứt ở mép đường là vạch 6.1, báo cấm đỗ. Nếu nơi đó không bị cấm dừng theo biển, hiệu lệnh hoặc quy định khác, bạn có thể dừng ngắn, đủ cho người ngồi sau lên xuống hoặc nhận một túi đồ, rồi đi ngay. Không được để xe lại đó.
 
 ### Dừng khác đỗ thế nào khi ghé mua đồ
 
 Điều 18 Luật 36/2024 quy định về dừng xe, đỗ xe và phân biệt rõ hai trạng thái. Dừng xe là xe đứng yên tạm thời trong khoảng thời gian cần thiết để người lên xuống, xếp dỡ hàng hoặc làm việc khác. Đỗ xe là xe đứng yên không giới hạn thời gian.
 
-Cách tôi dặn khách cho dễ nhớ: bạn còn ngồi trên xe, sẵn sàng đi ngay khi xong việc thì đang ở mức dừng. Tắt máy, gạt chân chống rồi bước vào cửa hàng chọn đồ thì nên coi là đỗ. Vậy nên ghé mua đồ một mình ở đoạn vạch vàng đứt vẫn không ổn, vì bạn phải rời xe.
+Xe nổ hay tắt máy không tự quyết định là dừng hay đỗ. Nếu phải để xe lại để vào cửa hàng chọn đồ, hãy tìm chỗ đỗ hợp lệ, đừng dựa vào vạch vàng đứt để ghé mua.
 
 ## Đọc vạch cùng biển báo và biển phụ
 
-Vạch vàng có thể được kẻ một mình. Nhiều đoạn phố lại vừa có vạch vừa có biển cấm dừng xe và đỗ xe (P.130) hoặc biển cấm đỗ xe (P.131), có khi kèm biển phụ ghi giờ, ngày chẵn, ngày lẻ.
+Vạch vàng có thể được kẻ một mình. Nhiều đoạn phố lại vừa có vạch vừa có biển cấm dừng xe và đỗ xe (P.130) hoặc biển cấm đỗ xe (P.131a), có khi kèm biển phụ ghi giờ, ngày chẵn, ngày lẻ.
 
 Ba nguyên tắc khi đọc cả cụm:
 

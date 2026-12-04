@@ -45,7 +45,7 @@ Khi đã vào làn bơm, làm lần lượt:
 2. **Xuống xe, dựng chân chống.** Không ngồi trên xe khi mở yên.
 3. **Cất điện thoại, không hút thuốc.** Không nghe gọi, không dùng bật lửa gần trụ bơm.
 4. **Mở yên** bằng chìa hoặc núm khóa, tùy bản xe như phần trên.
-5. **Mở nắp bình xăng.** Xoay nắp theo chiều mở, cầm trong tay hoặc đặt ở chỗ dễ thấy, không để rơi xuống đất.
+5. **Mở nắp bình xăng.** Với nắp vặn theo sách Vision 2026, xoay ngược chiều kim đồng hồ tới điểm dừng rồi nhấc nắp.
 6. **Nói loại xăng và lượng xăng** với nhân viên, rồi nhìn đồng hồ cột bơm trong lúc đổ.
 7. **Đóng nắp chặt, rồi mới hạ yên.**
 
@@ -55,13 +55,13 @@ Khi thanh toán, nhìn số trên đồng hồ cột bơm rồi mới trả ti�
 
 ## Đổ vừa đủ, không tràn qua cổ bình
 
-Đổ vừa đủ nghĩa là dừng khi xăng đã lên gần cổ bình, không cố bơm thêm cho đến sát miệng. Xăng tràn qua cổ bình sẽ chảy xuống quanh khoang dưới yên, vừa phí, vừa có mùi, vừa không an toàn nếu gặp tia lửa.
+Không đổ vượt mép dưới cổ bình. Không bơm bồi cho sát miệng bình. Xăng tràn qua cổ bình sẽ chảy xuống quanh khoang dưới yên, vừa phí, vừa có mùi, vừa không an toàn nếu gặp tia lửa.
 
 Vài điều nên làm:
 
-- Nếu tự cầm vòi, bóp vòi nhẹ khi xăng gần đầy và nhìn thẳng vào cổ bình.
+- Nếu được phép tự bơm, giữ vòi đúng vị trí và dừng trước mép dưới cổ bình; không cúi mặt sát miệng bình.
 - Nếu nhân viên đổ, nói rõ "đổ vừa thôi, đừng tràn". Câu này rất bình thường ở cây xăng.
-- Lỡ có xăng tràn, xin nhân viên giấy hoặc khăn lau sạch quanh nắp và trên thân xe trước khi đóng yên.
+- Nếu xăng tràn, dừng bơm và báo nhân viên. Không nổ máy khi xăng chưa được xử lý.
 
 Muốn biết lúc nào nên ghé cây xăng để không cạn giữa đường, xem bài [canh kim xăng Honda Vision](/xe-may/2026/10/11/canh-kim-xang-honda-vision-ghe-cay-xang-luc-nao-de-khong-chet-may-giua-duong/).
 
@@ -75,7 +75,7 @@ Nếu chẳng may đổ nhầm loại, đừng cố nổ máy chạy tiếp. G�
 
 Đây là thứ tự không được đảo:
 
-- Xoay nắp bình theo chiều đóng đến khi khít hẳn, lắc nhẹ thấy nắp không lỏng.
+- Với nắp vặn trong sách Vision 2026, xoay theo chiều kim đồng hồ đến khi chặt; kiểm hai dấu mũi tên thẳng hàng.
 - Kiểm tra lại cổ bình và xung quanh đã khô, không còn xăng đọng.
 - Hạ yên xuống, ấn đến khi nghe tiếng khóa ăn, rồi thử nhấc nhẹ đuôi yên.
 

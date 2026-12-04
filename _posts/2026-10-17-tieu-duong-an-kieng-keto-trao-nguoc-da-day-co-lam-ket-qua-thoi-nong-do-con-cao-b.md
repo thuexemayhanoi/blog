@@ -19,7 +19,7 @@ Không uống giọt rượu bia nào mà máy đo vẫn báo có cồn: đó l�
 
 ## Dương tính giả nồng độ cồn: luật không có ngưỡng cho phép
 
-Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2, cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng tối thiểu. Theo Cổng thông tin Chính phủ, khi thông qua luật, 75,52% đại biểu được xin ý kiến ủng hộ giữ quy định cấm tuyệt đối này.
+Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2, cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng tối thiểu. Theo Cổng thông tin Chính phủ, trong đợt xin ý kiến đại biểu Quốc hội ngày 21/6/2024, 293 đại biểu, chiếm 75,52% số đại biểu cho ý kiến, nhất trí giữ quy định cấm tuyệt đối này; luật được thông qua ngày 27/6/2024.
 
 Luật cũng giao Bộ Y tế quy định về xác định nồng độ cồn và nồng độ cồn nội sinh trong máu (Điều 87 khoản 5), để phân biệt người có cồn do bệnh lý với người đã uống. Tới giữa tháng 10/2026, chúng tôi chưa tìm thấy văn bản hướng dẫn nào của Bộ Y tế về nội dung này.
 
@@ -51,7 +51,7 @@ Trào ngược không tự tạo ra cồn; nó chỉ có thể đưa cồn đã 
 Sau khi đã đề nghị kiểm tra lại, hãy:
 
 - **Nói rõ tình trạng bệnh, thuốc đang dùng** để cán bộ cân nhắc.
-- **Xem kết quả.** Thông tư 73/2024/TT-BCA, Điều 15, cho phép người bị kiểm tra đề nghị xem kết quả thu được.
+- **Xem kết quả.** Điểm a khoản 3 Điều 15 Thông tư 73/2024/TT-BCA cho phép người vi phạm đề nghị xem thông tin, hình ảnh, kết quả mà phương tiện, thiết bị kỹ thuật nghiệp vụ thu được.
 
 Về xét nghiệm máu, Thông tư liên tịch 26/2014/TTLT-BYT-BCA quy định việc xét nghiệm do cơ quan công an yêu cầu. Cục Cảnh sát giao thông cho biết kết quả tự đi xét nghiệm không được chấp nhận. Không đồng ý với quyết định xử phạt thì có quyền khiếu nại hoặc khởi kiện, như bài [không đồng ý quyết định xử phạt nồng độ cồn](/an-toan-phap-ly/2026/10/15/khong-dong-y-quyet-dinh-xu-phat-vi-pham-nong-do-con-khieu-nai-hoac-khoi-kien-the/ "Không đồng ý quyết định xử phạt nồng độ cồn") hướng dẫn. Trình tự đo chung có ở bài [đo nồng độ cồn: quyền và trình tự](/an-toan-phap-ly/2026/09/28/do-nong-do-con-quyen-va-trinh-tu/ "Đo nồng độ cồn: quyền và trình tự").
 
@@ -59,7 +59,7 @@ Nếu đang ăn keto, dùng thuốc tiểu đường hay có bệnh gan, tiêu h
 
 ## Ghi chú về nguồn
 
-Thông tin pháp lý theo [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) (Điều 9, Điều 87), Nghị định 168/2024/NĐ-CP (Điều 7) và Nghị định 238/2026/NĐ-CP, Thông tư 73/2024/TT-BCA, Thông tư liên tịch 26/2014/TTLT-BYT-BCA. Quy định có thể thay đổi.
+Thông tin pháp lý theo [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) (Điều 9, Điều 87; luật được sửa đổi bởi Luật số 118/2025/QH15 nhưng khoản 2 Điều 9 và khoản 5 Điều 87 không đổi), Nghị định 168/2024/NĐ-CP (Điều 7) và Nghị định 238/2026/NĐ-CP, Thông tư 73/2024/TT-BCA (sửa đổi bởi Thông tư 13/2025/TT-BCA), Thông tư liên tịch 26/2014/TTLT-BYT-BCA. Quy định có thể thay đổi.
 
 Cho Thuê Xe Máy Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674. Trên bảng giá, Honda Wave và Honda Click có giá ngày 150.000 đồng, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng; tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt.
 

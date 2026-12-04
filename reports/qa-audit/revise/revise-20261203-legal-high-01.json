@@ -1,0 +1,260 @@
+{
+  "approval_ref": "Tuấn Tú Nguyễn: giữ phạm vi 03/12 AUTOPILOT ULTRA; sửa hồi quy, giữ mọi trường bị khóa, tái lập bằng chứng cùng PR.",
+  "batch_id": "revise-20261203-legal-high-01",
+  "created_at": "2026-12-03T10:54:49+00:00",
+  "entries": {
+    "BLG-05606": {
+      "edits": [
+        {
+          "count": 1,
+          "new": ". Mục T",
+          "old": ", và mục t"
+        },
+        {
+          "count": 1,
+          "new": "- Mũi - Họng không đặt",
+          "old": "mũi họng có"
+        },
+        {
+          "count": 1,
+          "new": "nghe riêng cho hạng A1",
+          "old": "thính lực riêng"
+        },
+        {
+          "count": 1,
+          "new": "Đ",
+          "old": "tóm tắt từ nh"
+        },
+        {
+          "count": 1,
+          "new": "2",
+          "old": "trang tra cứu pháp luật (chúng tôi chưa đối chiếu được bản Công báo)"
+        },
+        {
+          "count": 1,
+          "new": "M",
+          "old": "Cũng theo tóm tắt, m"
+        },
+        {
+          "count": 1,
+          "new": ", P",
+          "old": " của P"
+        },
+        {
+          "count": 1,
+          "new": ", gh",
+          "old": " coi là chưa đạt khi ta"
+        },
+        {
+          "count": 1,
+          "new": "ưỡ",
+          "old": "he tốt hơn chỉ "
+        },
+        {
+          "count": 1,
+          "new": " lời",
+          "old": "he được tiếng"
+        },
+        {
+          "count": 1,
+          "new": "4",
+          "old": "dưới 4"
+        },
+        {
+          "count": 1,
+          "new": " và",
+          "old": ", hoặc tiếng"
+        },
+        {
+          "count": 1,
+          "new": "0",
+          "old": "dưới 0"
+        },
+        {
+          "count": 1,
+          "new": "m ở",
+          "old": "m, kể"
+        },
+        {
+          "count": 1,
+          "new": "ột Nhóm 3",
+          "old": "ả khi đã dùng máy trợ thính"
+        },
+        {
+          "count": 1,
+          "new": "Cột",
+          "old": "Tiêu chí này có ở"
+        },
+        {
+          "count": 1,
+          "new": " để trống. Hai mốc đó không",
+          "old": ", tức là"
+        },
+        {
+          "count": 1,
+          "new": ".",
+          "old": ". Vài trang còn đăng số của bản dự thảo nên con số lệch nhau; hãy dò đúng bản đã ký."
+        },
+        {
+          "count": 1,
+          "new": "Xem",
+          "old": "Đo"
+        },
+        {
+          "count": 1,
+          "new": "đúng cột",
+          "old": "ở tai tốt hơn"
+        },
+        {
+          "count": 1,
+          "new": "ục T",
+          "old": "ột t"
+        },
+        {
+          "count": 1,
+          "new": "- Mũi - Họ",
+          "old": "điếc hẳn như"
+        },
+        {
+          "count": 1,
+          "new": "khô",
+          "old": "tai kia đạt ngưỡ"
+        },
+        {
+          "count": 1,
+          "new": "đặt các mốc này ch",
+          "old": "thì tính the"
+        },
+        {
+          "count": 1,
+          "new": "hạng A1.",
+          "old": "tai tốt."
+        },
+        {
+          "count": 1,
+          "new": "Khai việc",
+          "old": "Tính cả khi"
+        },
+        {
+          "count": 1,
+          "new": "thiết bị hỗ trợ.** Hãy tra",
+          "old": "máy trợ thính.** Đe"
+        },
+        {
+          "count": 1,
+          "new": "đổ",
+          "old": "máy mà nghe được nó"
+        },
+        {
+          "count": 1,
+          "new": "vớ",
+          "old": "thường từ 4 m, nó"
+        },
+        {
+          "count": 1,
+          "new": "cơ sở",
+          "old": "thầm từ 0,4 m trở lên thì mục này"
+        },
+        {
+          "count": 1,
+          "new": "ám",
+          "old": "ông còn là rào cản"
+        },
+        {
+          "count": 1,
+          "new": "để trao đổ",
+          "old": "và hỏ"
+        },
+        {
+          "count": 1,
+          "new": "với",
+          "old": "có được đeo khi đo không. Vì tiêu chí tính cả khi dùng máy, nhiều người nhóm này vẫn có"
+        },
+        {
+          "count": 1,
+          "new": "sở khám về cách giao tiếp và quy trình khám",
+          "old": "hội đạt"
+        },
+        {
+          "count": 1,
+          "new": "Không tự loại mình theo ",
+          "old": "Theo tiêu chí tóm tắt, trườ"
+        },
+        {
+          "count": 1,
+          "new": "ưỡng",
+          "old": " hợp này khó đạt mục tai mũi họng của"
+        },
+        {
+          "count": 1,
+          "new": "3. Nếu cơ sở",
+          "old": "1. Bài"
+        },
+        {
+          "count": 1,
+          "new": "ám",
+          "old": "ông kết luận thay bác sĩ; nếu bị"
+        },
+        {
+          "count": 1,
+          "new": "tiêu chuẩn được áp dụng",
+          "old": "lý do"
+        },
+        {
+          "count": 1,
+          "new": "bản tra",
+          "old": "nhóm tiêu"
+        },
+        {
+          "count": 1,
+          "new": "ứu; đã",
+          "old": "huẩn và mục Tai - Mũi - Họng nêu theo tóm tắt, chưa"
+        },
+        {
+          "count": 1,
+          "new": "Điều 2 và Phụ lục I với bản ký.",
+          "old": "Công báo."
+        },
+        {
+          "count": 1,
+          "new": "cách cơ",
+          "old": "họ đo"
+        },
+        {
+          "count": 1,
+          "new": "sở",
+          "old": "bằng máy hay"
+        },
+        {
+          "count": 1,
+          "new": "ổ chức khám",
+          "old": "hử nói thường, nói thầm, có"
+        },
+        {
+          "count": 1,
+          "new": "o hạng A1 và cách trao đổi với người dùng",
+          "old": "o đeo"
+        },
+        {
+          "count": 1,
+          "new": "nh",
+          "old": "nh không"
+        }
+      ],
+      "edits_sha256": "4af7e4e8852131fa8c10916901a453907ac5214351bb40b8bac05bd6c6a4e481",
+      "new_evidence_sha256": "e4564f9aa9bc430d76660f8bb6099b8fba506257fdfc692045677eba37d14a66",
+      "new_post_sha256": "a0507a87c940ba523ed8cd7f6673e24cd7c2daf3378f626470f56689d499d0e2",
+      "old_evidence_sha256": "a95a863ee805f6da3d9afd81362b5eceedb7781aea6b202889e5b54d935c8644",
+      "old_evidence_text": "{\n  \"article_id\": \"BLG-05606\",\n  \"title\": \"Người khiếm thính, nghe kém có thi được bằng lái xe máy A1 không: đọc đúng tiêu chuẩn sức khỏe hiện hành\",\n  \"scored_at\": \"2026-10-20T10:30:30+00:00\",\n  \"scorer\": \"operator-qa-deterministic-v1\",\n  \"checks\": {\n    \"frontmatter_fields\": true,\n    \"draft_date\": true,\n    \"slug_match\": true,\n    \"permalink_canonical\": true,\n    \"word_count\": true,\n    \"title_match\": true,\n    \"description_length\": true,\n    \"description_keyword\": true,\n    \"h2_min\": true,\n    \"no_h1_in_body\": true,\n    \"headings_intent\": true,\n    \"links_matrix_required\": true,\n    \"links_parent_hub\": true,\n    \"links_count\": true,\n    \"links_routes_valid\": true,\n    \"no_hardcoded_blog\": true,\n    \"cannibalization\": true,\n    \"duplicate_title\": true,\n    \"duplicate_slug\": true,\n    \"intent_unique\": true,\n    \"intent_opening\": true,\n    \"hanoi_example\": true,\n    \"reads_naturally_proxy\": true,\n    \"no_placeholder\": true,\n    \"business_amounts\": true,\n    \"forbidden_claims\": true,\n    \"phone_ok\": true,\n    \"legal_source\": true,\n    \"legal_disclaimer\": true\n  },\n  \"word_count\": 1318,\n  \"word_target\": 1200,\n  \"bad_routes\": [],\n  \"cannibalization_clash\": [],\n  \"duplicate_title_clash\": [],\n  \"duplicate_slug_clash\": [],\n  \"intent_unique_clash\": [],\n  \"non_approved_amounts\": [],\n  \"forbidden_hits\": [],\n  \"quality\": 100,\n  \"seo\": 100,\n  \"business_fact\": \"PASS\",\n  \"legal\": \"PASS\",\n  \"critical_failure\": false,\n  \"source_path\": \"_posts/2026-10-20-nguoi-khiem-thinh-nghe-kem-co-thi-duoc-bang-lai-xe-may-a1-khong-doc-dung-tieu-ch.md\",\n  \"content_sha256\": \"1dbe77096d8da9950af111a7c03b7d56661be3ed66b8aa2b2a9331836577a412\",\n  \"matrix_row_sha256\": \"e91556aa7c775b21aa10b5d1ddf7163814370665cf5857a351632fca60f5b569\",\n  \"result\": \"PASS\",\n  \"grade\": \"EXCELLENT\",\n  \"published_at\": \"2026-10-20T10:30:42+00:00\"\n}",
+      "old_post_sha256": "1dbe77096d8da9950af111a7c03b7d56661be3ed66b8aa2b2a9331836577a412",
+      "old_post_text": "---\ndate: 2026-10-20 09:00:00 +0700\nlayout: post\ntitle: \"Người khiếm thính, nghe kém có thi được bằng lái xe máy A1 không: đọc đúng tiêu chuẩn sức khỏe hiện hành\"\nauthor: \"Nguyễn Tú\"\ndescription: \"Khiếm thính thi bằng lái xe máy A1 được không? Đọc ngưỡng thính lực trong Thông tư 36/2024/TT-BYT, vai trò máy trợ thính và cách chuẩn bị đi khám ở Hà Nội.\"\ncategories: [Kinh nghiệm]\nlang: vi\ntags: [khiếm thính thi bằng lái xe máy, người điếc có được thi bằng a1, tiêu chuẩn sức khỏe thi bằng a1, giấy phép lái xe]\npermalink: /an-toan-phap-ly/2026/10/20/nguoi-khiem-thinh-nghe-kem-co-thi-duoc-bang-lai-xe-may-a1-khong-doc-dung-tieu-ch/\nparent_id: P-PHAP-LY\nchild_id: C-GPLX\narticle_id: BLG-05606\nwriter: W2\nwriter_session: s-claudeb-w2\n---\n\nNgười khiếm thính thi bằng lái xe máy hạng A1 được không là câu tôi hay nghe ở tiệm, thường từ phụ huynh có con nghe kém sắp đủ 18 tuổi. Trả lời ngắn: luật không loại ai chỉ vì hai chữ \"khiếm thính\", nhưng ai cũng phải qua buổi khám theo tiêu chuẩn của Bộ Y tế, và mục tai mũi họng có ngưỡng thính lực riêng.\n\nĐây là thông tin tham khảo, không thay tư vấn pháp lý hay lời khuyên y tế cho từng người. Quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi nộp hồ sơ.\n\n## Luật giao tiêu chuẩn sức khỏe cho Bộ Y tế\n\nLuật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 có hiệu lực từ ngày 01/01/2025. Điểm b khoản 1 Điều 59 cho người đủ 18 tuổi được cấp hạng A1. Khoản 2 cùng điều yêu cầu người lái bảo đảm sức khỏe phù hợp với loại xe và giao Bộ trưởng Bộ Y tế quy định tiêu chuẩn, việc khám sức khỏe. Khoản 1 Điều 61 chỉ cho người có độ tuổi, sức khỏe theo Điều 59 đăng ký dự sát hạch.\n\nLuật không nêu tên bệnh hay tật nào, kể cả điếc. Chi tiết nằm trong thông tư, nên tờ giấy khám là cửa đầu tiên phải qua.\n\n## Khiếm thính thi bằng lái xe máy: ngưỡng thính lực trong Thông tư 36/2024/TT-BYT\n\nVăn bản đang áp dụng là Thông tư 36/2024/TT-BYT ngày 16/11/2024 của Bộ Y tế, hiệu lực từ 01/01/2025. Theo tóm tắt từ nhiều trang tra cứu pháp luật (chúng tôi chưa đối chiếu được bản Công báo), tiêu chuẩn chia ba nhóm; Nhóm 1 áp dụng khi khám để cấp hạng A1, B1 và cho người điều khiển xe máy chuyên dùng.\n\nCũng theo tóm tắt, mục Tai - Mũi - Họng của Phụ lục I coi là chưa đạt khi tai nghe tốt hơn chỉ nghe được tiếng nói thường dưới 4 m, hoặc tiếng nói thầm dưới 0,4 m, kể cả khi đã dùng máy trợ thính. Tiêu chí này có ở Nhóm 1, tức là áp dụng cho người thi A1. Vài trang còn đăng số của bản dự thảo nên con số lệch nhau; hãy dò đúng bản đã ký.\n\n### Ba điểm hay bị đọc sai\n\n1. **Đo ở tai tốt hơn.** Một tai điếc hẳn nhưng tai kia đạt ngưỡng thì tính theo tai tốt.\n2. **Tính cả khi dùng máy trợ thính.** Đeo máy mà nghe được nói thường từ 4 m, nói thầm từ 0,4 m trở lên thì mục này không còn là rào cản.\n3. **Bác sĩ đo và kết luận.** Giấy xác nhận khuyết tật không tự quyết định kết quả khám lái xe.\n\n## Người điếc có được thi bằng A1: ba trường hợp thường gặp\n\n- **Nghe kém nhẹ, chưa dùng thiết bị.** Cứ đi khám như mọi người và nói trước với bác sĩ.\n- **Nghe kém vừa hoặc nặng, đang đeo máy trợ thính hay thiết bị cấy hỗ trợ nghe.** Mang thiết bị theo và hỏi có được đeo khi đo không. Vì tiêu chí tính cả khi dùng máy, nhiều người nhóm này vẫn có cơ hội đạt.\n- **Điếc sâu, không nghe được lời nói kể cả khi có thiết bị.** Theo tiêu chí tóm tắt, trường hợp này khó đạt mục tai mũi họng của Nhóm 1. Bài không kết luận thay bác sĩ; nếu bị kết luận chưa đạt, hãy hỏi rõ lý do.\n\nTrên mạng còn nhiều bài dẫn văn bản trước năm 2025, nên xem ngày đăng và tên văn bản trước khi tin. Các bệnh ngoài tai được đọc riêng trong bài [tiêu chuẩn sức khỏe với động kinh, tiểu đường, sau đột quỵ](/an-toan-phap-ly/2026/10/15/dong-kinh-tieu-duong-sau-dot-quy-co-duoc-lai-xe-may-khong-doc-dung-tieu-chuan-su/).\n\n## Chuẩn bị đi khám sức khỏe lái xe ở Hà Nội\n\n1. **Biết trước mức nghe của mình.** Chưa đo thính lực gần đây thì đo ở bệnh viện có chuyên khoa tai mũi họng.\n2. **Gọi trước cho cơ sở khám.** Hỏi họ đo bằng máy hay thử nói thường, nói thầm, có cho đeo máy trợ thính không.\n3. **Mang đủ đồ.** Căn cước, máy trợ thính đã sạc hoặc thay pin, kết quả đo cũ.\n4. **Khai đúng tiền sử.** Điểm b khoản 5 Điều 62 nêu việc thu hồi giấy phép khi có hành vi gian dối để được cấp.\n5. **Đi cùng người hỗ trợ.** Người thân hoặc người biết ngôn ngữ ký hiệu giúp bạn hiểu đúng hướng dẫn.\n\nGiấy khám có thời hạn, đừng khám quá sớm; xem bài [giấy khám sức khỏe để thi bằng lái xe máy có giá trị bao lâu](/an-toan-phap-ly/2026/10/15/giay-kham-suc-khoe-de-thi-hoac-doi-bang-lai-xe-may-co-gia-tri-bao-lau-va-kham-la/).\n\n## Học và thi sát hạch: hỏi gì trước khi đóng tiền\n\nLý thuyết chủ yếu là đọc câu hỏi nên ít trở ngại. Khó hơn là sân tập, nơi giáo viên hô lệnh bằng lời. Trước khi ký hợp đồng, hãy hỏi cơ sở đào tạo:\n\n- Có tài liệu viết hoặc video phụ đề để tự xem lại không.\n- Giáo viên có thống nhất ký hiệu tay cho lệnh dừng, đi, rẽ không.\n- Ngày thi báo bắt đầu, kết thúc bài bằng cách nào, có được báo trước tình trạng nghe kém cho cán bộ sát hạch không.\n\nXin trả lời bằng tin nhắn để làm căn cứ. Cách kiểm tra giấy phép đào tạo và hợp đồng có trong bài [chọn cơ sở đào tạo lái xe A1 ở Hà Nội](/an-toan-phap-ly/2026/10/15/chon-co-so-dao-tao-lai-xe-a1-o-ha-noi-kiem-tra-giay-phep-dao-tao-san-tap-va-hop/).\n\n## Có bằng rồi: lái xe an toàn khi nghe kém\n\nĐiểm c khoản 3 Điều 33 của luật cấm người lái xe mô tô, xe gắn máy dùng ô, thiết bị âm thanh, trừ thiết bị trợ thính. Bạn được đeo máy trợ thính, nhưng không đeo tai nghe để nghe nhạc. Phần tai thiếu phải bù bằng mắt:\n\n- Chỉnh hai gương trước khi đi, liếc gương mỗi lần giảm tốc hay chuyển làn.\n- Ngoái nhìn điểm mù trước khi rẽ.\n- Để ý đèn nháy của xe cứu thương, xe cứu hỏa để nhường sớm.\n\nVí dụ ở Hà Nội: giờ tan tầm trên trục Nguyễn Văn Cừ lên cầu Chương Dương, xe tải và xe buýt hay xin đường bằng còi, mà tiếng gió trong mũ dễ át tiếng còi. Hãy đi làn bên phải, giữ tốc độ đều. Thời gian đầu, tập ở phố vắng của Long Biên, Gia Lâm vào buổi sáng trước khi vào khu Hoàn Kiếm.\n\n## Thuê xe máy khi nghe kém\n\nĐã có bằng A1 và cần xe vài ngày, cứ báo trước là mình nghe kém. Ở Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, chúng tôi trao đổi bằng cách viết ra giấy và cùng bạn thử còi, đèn, gương trước khi nhận xe. Honda Vision giá 200.000 đ/ngày dễ đi vì không cần nghe tiếng máy để sang số; giá khác xem [bảng giá thuê xe](/bang-gia/). Giấy tờ, đặt cọc, mũ bảo hiểm: hỏi cửa hàng khi đặt xe. Khó nghe điện thoại thì nhờ người thân gọi 0942 467 674 hoặc ghé tiệm trong giờ 09:00–21:00.\n\n## Nguồn tham khảo\n\n- [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194): Điều 33, Điều 59, Điều 61, Điều 62.\n- [Văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160) của luật trên.\n- [Thông tư 36/2024/TT-BYT](https://luatvietnam.vn/y-te/thong-tu-36-2024-tt-byt-tieu-chuan-suc-khoe-doi-voi-nguoi-lai-xe-nguoi-dieu-khien-xe-may-chuyen-dung-373779-d1.html): nhóm tiêu chuẩn và mục Tai - Mũi - Họng nêu theo tóm tắt, chưa đối chiếu Công báo.\n\nKết luận đạt hay chưa đạt thuộc về cơ sở khám; hồ sơ và lịch thi xác nhận tại cơ sở đào tạo, cơ quan cấp giấy phép lái xe. Các bài về hạng bằng, đổi và cấp lại nằm trong mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/) thuộc chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).\n",
+      "path": "_posts/2026-10-20-nguoi-khiem-thinh-nghe-kem-co-thi-duoc-bang-lai-xe-may-a1-khong-doc-dung-tieu-ch.md"
+    }
+  },
+  "head_at_apply": "836ea9bef55b6976f80008538ad0cbab777a459c",
+  "manifest_sha256": "13bf1034050b847afdb2f3a995f6b59d68048a742c3ed8b25cd4088c8e749efd",
+  "purpose": "Hợp nhất hai lần sửa cùng BLG-05606 trong PR, kiểm lại từ mốc ban đầu.",
+  "reason": "Nguồn chính thức; tiếp tục theo phê duyệt 03/12; giữ nguyên front matter.",
+  "schema": "revise-backup/1",
+  "tool_commit": "836ea9bef55b6976f80008538ad0cbab777a459c"
+}

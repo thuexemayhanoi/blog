@@ -51,7 +51,7 @@ Bài [thủ tục bồi thường bảo hiểm TNDS khi va chạm](/an-toan-phap
 
 ## Điều bài không khẳng định
 
-Bài không khẳng định bảo hiểm chắc chắn trả: nghị định có các trường hợp loại trừ, như người lái cố ý gây thiệt hại hoặc bỏ chạy, người lái không đủ tuổi hay giấy phép không hợp lệ, và với thiệt hại tài sản còn các trường hợp như nồng độ cồn vượt mức.
+Bài không khẳng định bảo hiểm chắc chắn trả: nghị định có các trường hợp loại trừ, như người lái cố ý gây thiệt hại, người lái cố ý bỏ chạy mà không thực hiện trách nhiệm dân sự của chủ xe, người lái không đủ tuổi hay giấy phép không hợp lệ, và với thiệt hại tài sản còn các trường hợp như nồng độ cồn vượt mức.
 
 Nếu xe gây tai nạn không tham gia bảo hiểm hoặc không xác định được xe, nghị định có quy định Quỹ bảo hiểm xe cơ giới hỗ trợ nhân đạo trong một số trường hợp; điều kiện và hồ sơ của quỹ bài không đọc hết. Với mọi quyết định, hãy hỏi người có chuyên môn.
 

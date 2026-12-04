@@ -14,7 +14,9 @@ article_id: BLG-01689
 writer: W1
 ---
 
-Nhiều học viên băn khoăn có nên thuê xe khi thi bằng lái A1 khi bản thân chưa có xe riêng để đi lại giữa các buổi học. Câu trả lời phụ thuộc vào việc bạn đã cầm bằng chưa: chưa có giấy phép lái xe hợp lệ thì tuyệt đối không tự điều khiển xe trên đường, còn sau khi thi đỗ thì thuê xe máy để đi lại trong giai đoạn chưa mua xe là lựa chọn rất hợp lý. Bài viết phân tích cả hai giai đoạn, kèm gợi ý chọn xe cho người mới và lưu ý khi ký hợp đồng thuê ở Hà Nội. Kiến thức nền về giấy tờ nằm ở mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/).
+Có nên thuê xe khi thi bằng lái A1 trong lúc chưa có xe riêng để đi lại giữa các buổi học? Câu trả lời phụ thuộc vào việc bạn đã cầm bằng chưa: chưa có giấy phép lái xe hợp lệ thì tuyệt đối không tự điều khiển xe trên đường, còn sau khi thi đỗ thì thuê xe máy để đi lại trong giai đoạn chưa mua xe là lựa chọn rất hợp lý.
+
+Các phần dưới phân tích cả hai giai đoạn, kèm gợi ý chọn xe cho người mới và lưu ý khi ký hợp đồng thuê ở Hà Nội. Kiến thức nền về giấy tờ nằm ở mục [giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/).
 
 ## Thuê xe khi thi bằng lái: nên hay không nên
 
@@ -32,7 +34,7 @@ Khi có lịch thi, bạn hãy hỏi trung tâm về mẫu xe dùng trong sa hì
 
 ## Sau khi có bằng: thuê xe để luyện tay lái
 
-Ngay sau khi thi đỗ, nhiều người muốn luyện thêm tay lái ngoài sa hình trước khi mua xe. Đây là lúc thuê xe phát huy tác dụng: bạn chọn một chiếc xe ga nhỏ, yên thấp, tự động, rồi chạy quãng ngắn trong khu dân cư vắng xe, buổi sớm cuối tuần là khung giờ dễ chịu ở Hà Nội.
+Ngay sau khi thi đỗ, nhiều người muốn luyện thêm tay lái ngoài sa hình trước khi mua xe. Đây là lúc thuê xe phát huy tác dụng: bạn chọn một chiếc xe ga nhỏ, yên thấp, tự động, rồi chạy quãng ngắn trong khu dân cư vắng xe, buổi sớm cuối tuần là khung giờ dễ chịu ở Hà Nội. Tại Nguyễn Tú, Honda Click hoặc Yamaha Mio giá 150.000 đồng/ngày, 700.000 đồng/tuần; Honda Vision 200.000 đồng/ngày, 1.000.000 đồng/tuần.
 
 Khoảng một tuần với vài buổi chạy ngắn là đủ để bạn quen đèn đỏ, quen nhường đường và quen cảm giác chở đồ ngoài sa hình. Sau đó hãy tăng dần độ khó: chạy giờ cao điểm, chạy khi trời mưa nhẹ, chạy quãng đường có dốc. Cách luyện theo bậc như vậy an toàn hơn nhiều so với chạy ngay đường trường trong ngày đầu tiên có bằng.
 
@@ -41,6 +43,8 @@ Trong giai đoạn luyện, bạn đừng ham thử ngay dòng xe mạnh hơn v�
 ## Kinh nghiệm thuê xe lần đầu
 
 Khi đến cửa hàng, bạn hãy mang theo giấy phép lái xe và giấy tờ tùy thân, hỏi rõ giá theo ngày hoặc theo tuần, cách tính tiền đặt cọc và điều kiện hoàn lại khi trả xe. Hỏi thêm về quyền lợi và trách nhiệm khi xe hư hỏng, khi mất chìa khóa hoặc khi va chạm nhẹ, để không phải tranh cãi về sau. Những thắc mắc thường gặp khác đã được gộp lại trong mục [hỏi đáp pháp lý](/hoi-dap/hoi-dap-phap-ly/).
+
+Ở Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, người thuê cần đủ 18 tuổi; cửa hàng không giữ giấy tờ gốc, chỉ xem và chụp lại khi nhận xe. Tiền cọc từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe, là khoản riêng ngoài giá thuê.
 
 Đọc kỹ hợp đồng trước khi ký, chụp ảnh bốn phía xe khi nhận để làm bằng chứng về tình trạng ban đầu. Với người học bằng lái lần đầu, ưu tiên chọn cửa hàng gần nhà để khi cần hỗ trợ bạn gọi được ngay. Giữ số của chủ xe trong máy, hỏi trước giờ làm việc và hỏi mẫu xe đang rảnh trong khung giờ bạn định thuê.
 

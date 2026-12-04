@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Bạn quen xe ga, nhưng lần này thuê Wave vì giá mềm hơn hoặc vì nghe nói xe bền, ít hỏng vặt. Từ xe ga chuyển sang xe số, thứ khiến người ta bỡ ngỡ nhất là cụm chữ "côn tự động": xe không có tay côn, vậy côn nằm ở đâu, nó cắt và đóng lúc nào, và vì sao cùng một cú gẩy số mà lúc thì êm, lúc thì xe giật? Hiểu được cơ chế bên trong, bạn sẽ tự sửa được phần lớn lỗi sang số mà không cần ai đứng cạnh.
+Bạn quen xe ga, nhưng lần này thuê Wave vì giá mềm hơn hoặc vì nghe nói xe bền, ít hỏng vặt. Từ xe ga chuyển sang xe số, thứ khiến người ta bỡ ngỡ nhất là cụm chữ "côn tự động": xe không có tay côn, vậy côn nằm ở đâu, nó cắt và đóng lúc nào, và vì sao cùng một cú gẩy số mà lúc thì êm, lúc thì xe giật? Cần số chính là tay côn dưới chân; hiểu điều này, bạn tự sửa được phần lớn lỗi sang số mà không cần ai đứng cạnh.
 
 Trình tự tập lên số, về số ở đèn đỏ, đi dốc và đi chậm trong phố cổ đã có trong bài [quen xe tay ga, thuê xe số Wave lần đầu](/thue-xe/2026/10/14/quen-xe-tay-ga-thue-xe-so-wave-lan-dau-cach-len-so-ve-so-cho-muot/). Bài này đi sâu vào phần "tại sao".
 
@@ -48,7 +48,7 @@ Hệ quả thực tế: đừng đếm số bằng cảm giác chân. Nhìn đè
 Xe ga không bắt bạn nghe máy. Xe số thì có, và tiếng máy là thông tin hữu ích nhất.
 
 - **Cảm nhận nấc số:** một cú gẩy đúng là ấn dứt khoát đến khi nghe tiếng cách nhẹ, rồi nhấc chân hẳn ra. Ấn lưng chừng có thể khiến số chưa vào, xe trôi tự do như đang ở N, rồi khi bạn vặn ga thì số mới khớp, tạo một cú giật.
-- **Nghe tiếng máy:** máy rú cao mà xe không nhanh thêm là bạn đang để số thấp quá lâu. Máy ì, rung và xe như bị ghì khi bạn tăng ga là số quá cao so với tốc độ.
+- **Nghe tiếng máy:** máy rú lên lúc ấn cần số là ga chưa nhả hết; ngoài lúc đó, máy rú cao mà xe không nhanh thêm là bạn đang để số thấp quá lâu. Máy ì, rung và xe như bị ghì khi bạn tăng ga là số quá cao so với tốc độ.
 - **Cảm nhận phanh động cơ:** nhả ga ở số thấp, xe chậm lại rõ rệt. Đây là điều xe ga gần như không có, và là lý do người quen xe ga hay bị chúi nhẹ khi nhả ga đột ngột ở số 1 hoặc 2.
 
 Thao tác cơ bản từ lúc đề đến khi vào số đầu tiên có trong bài [đề xe và vào số 1 cho người mới](/ky-nang/2026/09/29/de-xe-va-vao-so-1-thao-tac-co-ban-cho-nguoi-moi/).
@@ -75,7 +75,7 @@ Khi gặp chướng ngại bất ngờ trên đường Láng hay Trường Chinh
 
 ### Quên rằng tay trái không còn phanh
 
-Đây là lỗi được nhắc nhiều nhất và đã có ở bài trước. Ở đây chỉ nhấn mạnh: phanh sau giờ nằm dưới chân phải, đừng để chân phải lơ lửng ngoài gác chân.
+Lỗi này đã có ở bài trước; ở đây chỉ nhấn mạnh: phanh sau giờ nằm dưới chân phải, đừng để chân phải lơ lửng ngoài gác chân.
 
 ## Wave có hợp với bạn không
 

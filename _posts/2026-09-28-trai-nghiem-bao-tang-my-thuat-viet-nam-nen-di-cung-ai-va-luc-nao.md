@@ -12,7 +12,7 @@ parent_id: P-DU-LICH
 child_id: C-BAO-TANG
 article_id: BLG-00712
 ---
-Trải nghiệm Bảo tàng Mỹ thuật Việt Nam là kiểu buổi chậm: tòa nhà cổ tại 66 Nguyễn Thái Học, cạnh cụm Văn Miếu, giữ các bộ tranh lụa, sơn mài, khắc gỗ và điêu khắc hiện đại của Việt Nam, và cách duy nhất để xem trọn ý là đi vào khung ít người, chọn đúng người cùng và dành thời gian đứng trước từng khung. Bài này trả lời hai câu hỏi hay gặp nhất trước buổi: nên đi cùng ai và lúc nào.
+Trải nghiệm Bảo tàng Mỹ thuật Việt Nam là kiểu buổi chậm: tòa nhà cổ tại 66 Nguyễn Thái Học, cạnh cụm Văn Miếu, giữ các bộ tranh lụa, sơn mài, khắc gỗ và điêu khắc hiện đại của Việt Nam, và cách duy nhất để xem trọn ý là đi vào khung ít người, chọn đúng người cùng và dành thời gian đứng trước từng khung. Câu trả lời ngắn cho hai câu hỏi trước buổi: nên đi cùng người mê tranh, người làm thiết kế hoặc đi một mình, và nên đến vào khung sáng sớm giữa tuần khi các phòng tranh vắng; cuối tuần hợp với nhóm muốn xem lớp chép tranh hơn là khách cần yên tĩnh.
 
 ## Trải nghiệm Bảo tàng Mỹ thuật Việt Nam theo từng kiểu khách
 

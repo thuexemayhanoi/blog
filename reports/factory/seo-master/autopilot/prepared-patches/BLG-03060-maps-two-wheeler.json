@@ -1,0 +1,26 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 OPTIMIZE · Nêu bước bật chế độ xe máy và cách xử lý nếu không có",
+  "reason": "Trả lời câu hỏi GSC ngay đầu thân bài; đối chiếu Google Maps Help và quy tắc ưu tiên biển báo, không thay metadata.",
+  "patches": {
+    "BLG-03060": {
+      "edits": [
+        {
+          "old": "Khi tìm đường, phía trên danh sách kết quả có các biểu tượng phương tiện: ô tô, xe máy, phương tiện công cộng, đi bộ. Hãy chọn biểu tượng xe máy, tức chế độ xe hai bánh. Chế độ này tính tuyến phù hợp hơn cho xe máy, tránh các tuyến dành cho ô tô và thường cho phép đi qua đường nhỏ hơn.",
+          "new": "Trên điện thoại, mở điểm đến trong Google Maps → Chỉ đường → Xe hai bánh (biểu tượng xe máy) → Bắt đầu. Chế độ chỉ có ở một số nơi. Nếu không thấy biểu tượng, xem trước tuyến khi xe còn đứng yên; đừng mặc định tuyến ô tô cũng hợp lệ cho xe máy.",
+          "note": "Hướng dẫn Google chính thức: https://support.google.com/maps/answer/11473680"
+        },
+        {
+          "old": "Dấu hiệu dễ thấy nhất: tất cả xe trong phố đều đi về phía bạn. Lúc đó đừng rẽ, đi tiếp đến phố sau.",
+          "new": "Đọc biển một chiều hoặc cấm đi ngược chiều trước khi rẽ; không suy từ hướng dòng xe. Không được rẽ thì đi tiếp đúng làn.",
+          "note": "Điều 10 và 11 VBHN 55: https://chinhphu.vn/?docid=217295&pageid=27160"
+        },
+        {
+          "old": "Thấy biển cấm xe máy ở lối lên, đi thẳng đường gom phía dưới, ứng dụng sẽ tự tính lại.",
+          "new": "Thấy biển cấm xe máy ở lối lên, không đi vào; chọn nhánh hợp lệ theo biển tại chỗ.",
+          "note": "Không bảo đảm tuyến gom luôn thông."
+        }
+      ]
+    }
+  }
+}
