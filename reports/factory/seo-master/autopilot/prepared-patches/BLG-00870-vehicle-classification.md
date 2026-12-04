@@ -1,0 +1,5 @@
+# ISS-03 · BLG-00870: phân loại xe 50cc và căn cước
+
+Phát hiện hồi quy tại HEAD 4eb2dd39: nói chỉ dung tích quyết định, gán căn cước là một trong các giấy tờ xe bắt buộc, gán A1 cho mọi xe trên 50 cm³. [VBHN 55](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf), Điều 34, 56, 57, 59: xét phân loại, vận tốc thiết kế, dung tích/công suất phù hợp; từ đủ 16 tuổi và đủ sức khỏe với xe gắn máy; dùng đúng hạng bằng với mô tô. Căn cước để xác minh nhân thân, không thuộc danh sách đăng ký xe/bảo hiểm của Điều 56.
+
+Hai bản dài bị từ chối, bản cuối 1.079 ký tự thay đổi đã qua canonical plan 1/1, không hạ trần/chia bản vá, chưa apply. Giữ nguyên title/meta, heading, liên kết, URL. Chạy plan lại từ HEAD sạch, kiểm ID không có backup mới so với main; backup lịch sử 29/11 đã có ở main không phải proof trùng của PR hiện tại. Trước khi nhập, đọc toàn bộ bản dựng, kiểm các dẫn chiếu liên quan còn nhất quán. Sửa này không tự đóng ISS-03 hay chứng minh thay đổi GSC. Giữ hai bài nhánh cho intent khác; chỉ thêm liên kết nếu có workflow được duyệt hỗ trợ evidence.

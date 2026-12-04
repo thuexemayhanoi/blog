@@ -1,0 +1,32 @@
+{
+  "schema": "link-patches/1",
+  "patches": {
+    "BLG-00001": {
+      "file": "_posts/2026-09-13-goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi.md",
+      "edits": [
+        {
+          "old": "gợi ý những hành trình, điểm đến và lưu ý",
+          "new": "gợi ý những hành trình, [điểm đến và lưu ý](/du-lich/diem-den/)"
+        }
+      ]
+    },
+    "BLG-00002": {
+      "file": "_posts/2026-09-13-kinh-nghiem-thue-xe-may-ha-noi.md",
+      "edits": [
+        {
+          "old": "Đọc kỹ các điều khoản trong hợp đồng",
+          "new": "Đọc kỹ [các điều khoản trong hợp đồng](/thue-xe/thu-tuc/)"
+        }
+      ]
+    },
+    "BLG-00003": {
+      "file": "_posts/2026-09-13-xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao.md",
+      "edits": [
+        {
+          "old": "và **xe 50cc** đều có những ưu nhược điểm riêng",
+          "new": "và **[xe 50cc](/xe-may/xe-50cc/)** đều có những ưu nhược điểm riêng"
+        }
+      ]
+    }
+  }
+}

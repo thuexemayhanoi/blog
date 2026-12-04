@@ -159,3 +159,7 @@ Ba lỗi nội dung đã sửa và qua QA trong PR nháp; một bài tiêu chu�
 ## Lô P1 14: biển phụ và cầu Thăng Long (04/12/2026)
 
 Sửa hai hồi quy, giữ nguyên metadata/URL. Còn 150 TODO (63 P1, 87 P2) và 13 BLOCKED. Xem [báo cáo lô](autopilot/p1-legal-road-14-2026-12-04.md). Chưa phát hành.
+
+## Lô 15 (04/12/2026)
+
+Đóng 3 mục, đối chiếu ISS-03/08/09. Còn 147 TODO và 13 BLOCKED trong hàng đợi; phát hiện ISS-03 ghi riêng. [Bằng chứng](autopilot/p1-legal-opt-15-2026-12-04.md). Chưa phát hành.

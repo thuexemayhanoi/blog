@@ -1,0 +1,76 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "ISS-03 · Rà lại quy tắc phân loại và giấy tờ xe 50cc",
+  "reason": "Điều 34, 56, 57, 59 VBHN 55; phát hiện hồi quy cụ thể, không thay metadata/heading/URL/link.",
+  "patches": {
+    "BLG-00870": {
+      "edits": [
+        {
+          "old": "thuộc nhóm xe gắn máy, người",
+          "new": "chỉ là xe gắn máy nếu vận tốc thiết kế không quá 50 km/h; người",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "dung tích xi-lanh thực tế ghi trên đăng ký xe và độ tuổi của người cầm tay ga",
+          "new": "phân loại xe, độ tuổi và sức khỏe người lái",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "xe hai bánh có động cơ xăng",
+          "new": "xe hai hoặc ba bánh, vận tốc thiết kế không quá 50 km/h, có động cơ nhiệt",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "và tốc độ thiết kế không vượt quá 50 km/h. Với nhóm",
+          "new": "(không tính xe đạp máy). Với nhóm",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "căn cước công dân, đăng ký xe của chiếc xe mình đi",
+          "new": "đăng ký xe",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "ba loại giấy tờ này cùng mũ bảo hiểm là bộ hồ sơ tối thiểu",
+          "new": "có thể dùng căn cước để xác minh nhân thân",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "Ranh giới nằm đúng ở con số 50 cm³ trên giấy chứng nhận đăng ký xe.",
+          "new": "Ngoài dung tích phải kiểm vận tốc thiết kế.",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "không quá 50 cm³ thuộc nhóm xe gắn máy",
+          "new": "không quá 50 cm³, vận tốc thiết kế không quá 50 km/h thuộc nhóm xe gắn máy",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "giấy phép lái xe hạng A1 và phải từ đủ 18 tuổi",
+          "new": "hạng bằng phù hợp và phải từ đủ 18 tuổi",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "bạn chỉ cần đủ 16 tuổi",
+          "new": "bạn cần đủ 16 tuổi và đáp ứng điều kiện sức khỏe",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "GPLX A1 là bắt buộc",
+          "new": "GPLX phù hợp là bắt buộc",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "gồm căn cước công dân, đăng ký xe",
+          "new": "gồm đăng ký xe",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "old": "chỉ cần mang căn cước và GPLX",
+          "new": "kiểm đủ giấy tờ và mang GPLX",
+          "note": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ]
+    }
+  }
+}

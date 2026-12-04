@@ -21,7 +21,7 @@ Vừa nhận thư báo trúng đấu giá biển số xe máy, câu hỏi đầu
 
 ## Sau phiên đấu giá biển số xe máy: kết quả đến bằng cách nào
 
-Theo các bản tóm tắt Nghị định 156/2024/NĐ-CP trên báo chí, phiên đấu giá biển số diễn ra trực tuyến, trả giá lên. Hết phiên, trang đấu giá hiển thị biên bản để người trúng xác nhận, gửi thông báo vào thư điện tử đã đăng ký, rồi kết quả được chuyển Bộ Công an phê duyệt.
+Theo Nghị định 156/2024/NĐ-CP, phiên đấu giá biển số diễn ra trực tuyến, trả giá lên. Hết phiên, trang đấu giá hiển thị biên bản để người trúng xác nhận, gửi thông báo vào thư điện tử đã đăng ký, rồi kết quả được chuyển Bộ Công an phê duyệt.
 
 Hãy lưu thư báo, biên bản và ghi ngày có thông báo, vì mốc nộp tiền tính từ ngày đó. Với xe máy của cá nhân, biển đưa ra đấu giá là biển nền trắng chữ đen (khoản 1 Điều 37 và điểm d khoản 2 Điều 36 của luật).
 
@@ -37,9 +37,9 @@ Nộp đủ rồi, bạn được cấp quyết định xác nhận biển số 
 
 Điểm b khoản 2 Điều 38 cho 12 tháng, tính từ ngày được cấp quyết định xác nhận, để đăng ký xe gắn biển. Gặp sự kiện bất khả kháng hoặc trở ngại khách quan, thời hạn được kéo dài thêm tối đa 06 tháng. Quá hạn thì biển bị đấu giá lại hoặc chuyển vào hệ thống, và tiền trúng đấu giá đã nộp không được hoàn.
 
-Điều 28 Thông tư 79 yêu cầu quyết định xác nhận "còn thời hạn sử dụng"; nếu được gia hạn thì nộp quyết định gia hạn của Cục Cảnh sát giao thông; hỏi cơ quan đăng ký sớm.
+Điều 28 Thông tư 79 yêu cầu quyết định xác nhận "còn thời hạn sử dụng"; để xin gia hạn, gửi Mẫu 01 qua hệ thống đấu giá và gửi bản chính chứng minh qua Cục CSGT. Nếu được gia hạn, nộp quyết định gia hạn khi đăng ký.
 
-Theo điểm d và đ khoản 1 Điều 38, người trúng qua đời khi chưa có quyết định (trong 30 ngày từ thông báo) hoặc chưa đăng ký xe (trong 12 tháng từ quyết định) thì người thừa kế nhận lại số tiền đã nộp.
+Theo điểm d và đ khoản 1 Điều 38, nếu người trúng mất khi chưa có quyết định (trong 30 ngày từ thông báo) hoặc chưa đăng ký xe (trong 12 tháng từ quyết định), hủy kết quả và hoàn đủ tiền đã nộp cho người thừa kế.
 
 ### Gắn biển cho xe nào, nộp ở đâu tại Hà Nội
 
@@ -49,7 +49,7 @@ Theo điểm d và đ khoản 1 Điều 38, người trúng qua đời khi chưa
 2. **Xe đang đứng tên bạn:** giấy khai, chứng nhận đăng ký và biển hiện tại, quyết định xác nhận; khác cơ quan quản lý hồ sơ thì thêm giấy xác nhận hồ sơ xe.
 3. **Xe vừa mua lại:** giấy khai, chứng từ chuyển quyền sở hữu, chứng từ lệ phí trước bạ, chứng nhận thu hồi của chủ cũ và quyết định xác nhận.
 
-Khoản 8 Điều 3 Thông tư 79 cho nộp tại cơ quan đăng ký xe trong tỉnh, thành phố nơi bạn cư trú, hoặc Phòng Cảnh sát giao thông quản lý biển đó. Người ở Long Biên có thể đến Phòng Cảnh sát giao thông Công an Hà Nội hoặc hỏi trước công an phường. Thời hạn cấp biển trúng đấu giá không quá 07 ngày làm việc từ khi đủ hồ sơ hợp lệ theo hướng dẫn của Bộ Công an.
+Khoản 8 Điều 3 Thông tư 79 cho nộp tại cơ quan đăng ký xe trong tỉnh, thành phố nơi bạn cư trú, hoặc Phòng Cảnh sát giao thông quản lý biển đó. Người ở Long Biên có thể đến Phòng Cảnh sát giao thông Công an Hà Nội hoặc hỏi trước công an phường. Cấp biển trong tối đa 07 ngày làm việc tính từ khi đủ hồ sơ hợp lệ và hoàn thành nộp lệ phí.
 
 Nếu xe mới phải chờ thủ tục mà ngày nào cũng đi làm từ Gia Lâm sang Cầu Giấy, tham khảo bài [mới mua xe máy đang chờ đăng ký, thuê xe tạm vài ngày](/hoi-dap/2026/10/16/moi-mua-xe-may-dang-cho-lam-dang-ky-bien-so-thue-xe-tam-vai-ngay-tinh-theo-ngay/).
 
@@ -65,7 +65,7 @@ Khoản 5 Điều 37 Thông tư 79 ghi biển trúng đấu giá "có gắn tem 
 
 **Bán xe, giữ lại số biển.** Theo khoản 2 Điều 29, bạn làm thu hồi như bán xe thường, nộp cả giấy và biển. Khoản 2 Điều 30 cho cơ quan đăng ký giữ lại số biển trúng đấu giá để cấp khi bạn đăng ký một xe khác chưa có biển của mình; người mua xe cũ nhận biển khác.
 
-Giữ được bao lâu thì Điều 30 không ghi. Điểm b khoản 3 Điều 36 của luật cho giữ số biển 05 năm khi chuyển quyền sở hữu xe, trừ trường hợp bán xe kèm biển trúng đấu giá. Mốc nào áp dụng cho biển đấu giá được giữ lại, hãy hỏi khi nộp hồ sơ và cất kỹ chứng nhận thu hồi. Cơ chế biển định danh nói chung có ở bài [biển số định danh xe máy là gì](/an-toan-phap-ly/2026/10/15/bien-so-dinh-danh-xe-may-la-gi-bien-di-theo-chu-xe-hay-theo-xe-va-khi-nao-bien-4/).
+Giữ được bao lâu thì Điều 30 không ghi. Điểm b khoản 3 Điều 36 của luật cho giữ số biển 05 năm khi chuyển quyền sở hữu xe, trừ trường hợp bán xe kèm biển trúng đấu giá. Nếu bán không kèm biển, giữ chứng nhận thu hồi để đối chiếu mốc 05 năm; đừng nhầm với hạn 12 tháng đăng ký gắn biển lần đầu. Cơ chế biển định danh nói chung có ở bài [biển số định danh xe máy là gì](/an-toan-phap-ly/2026/10/15/bien-so-dinh-danh-xe-may-la-gi-bien-di-theo-chu-xe-hay-theo-xe-va-khi-nao-bien-4/).
 
 ## Danh sách việc cho người vừa trúng biển
 

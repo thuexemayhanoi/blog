@@ -29,14 +29,14 @@ Nếu bạn có cả hạng xe máy và hạng ô tô, Điều 5 khoản 6 của
 
 Luật Xử lý vi phạm hành chính, Điều 25 khoản 3, quy định thời hạn tước tính từ ngày quyết định xử phạt có hiệu lực thi hành, và người có thẩm quyền xử phạt giữ giấy phép trong thời gian đó.
 
-Điểm nhiều người không để ý nằm ở Nghị định 168, Điều 5 khoản 3. Nếu lúc ra quyết định, giấy phép chưa bị tạm giữ, thời hạn tước chỉ bắt đầu tính từ khi bạn xuất trình giấy phép cho người có thẩm quyền tạm giữ. Việc giữ và trả lại khi đó phải lập biên bản. Nói cách khác, chưa nộp bằng thì đồng hồ 22 tới 24 tháng chưa chạy.
+Điểm nhiều người không để ý nằm ở Nghị định 168, Điều 5 khoản 3. Nếu lúc ra quyết định, giấy phép chưa bị tạm giữ, thời hạn tước chỉ bắt đầu tính từ khi bạn xuất trình giấy phép cho người có thẩm quyền tạm giữ. Việc giữ và trả lại khi đó phải lập biên bản. Đừng lấy ngày bị lập biên bản làm mốc; đối chiếu ngày hiệu lực và hình thức tạm giữ trong hồ sơ.
 
 Trong thời gian bị tước, nghị định quy định rõ:
 
 - **Vẫn lái xe thì bị xử phạt như không có giấy phép lái xe** (Điều 5 khoản 4), kể cả khi chạy xe thuê hay xe mượn.
 - **Không được làm thủ tục cấp mới, đổi, cấp lại** giấy phép đang bị tước (Điều 5 khoản 5).
 
-Với giấy phép lái xe điện tử, việc tạm giữ, tước được thực hiện trên môi trường điện tử và cập nhật trạng thái trên cơ sở dữ liệu, tài khoản định danh điện tử VNeID (Điều 5 khoản 7). Cách xoay xở đi lại hằng ngày trong thời gian này có ở bài [bị tước bằng lái vì nồng độ cồn khi đang sống ở Hà Nội](/an-toan-phap-ly/2026/10/15/bi-tuoc-bang-lai-vi-nong-do-con-khi-dang-song-o-ha-noi-xoay-xo-di-lam-hang-ngay/ "Bị tước bằng lái vì nồng độ cồn khi đang sống ở Hà Nội").
+Giấy phép điện tử có thể được tạm giữ, tước trên hệ thống khi đủ điều kiện theo khoản 7 Điều 5. Kiểm tra quyết định và trạng thái VNeID; không mặc định phải nộp thẻ nhựa để bắt đầu tính hạn. Cách xoay xở đi lại hằng ngày trong thời gian này có ở bài [bị tước bằng lái vì nồng độ cồn khi đang sống ở Hà Nội](/an-toan-phap-ly/2026/10/15/bi-tuoc-bang-lai-vi-nong-do-con-khi-dang-song-o-ha-noi-xoay-xo-di-lam-hang-ngay/ "Bị tước bằng lái vì nồng độ cồn khi đang sống ở Hà Nội").
 
 ## Nhận lại bằng lái sau khi bị tước: cơ quan nào trả
 

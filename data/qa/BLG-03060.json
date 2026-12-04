@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1300,
+  "word_count": 1293,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-14-dung-google-maps-chi-duong-cho-xe-may-o-ha-noi-che-do-xe-hai-banh-duong-mot-chie.md",
-  "content_sha256": "198ad839a8322edabd3adc225442da499d227fe81a5cb23433a122ed7e7bafa1",
+  "content_sha256": "20c025458342e9f020912dd178e7abebf03a8c39b7b2e4559073a523deaa133b",
   "matrix_row_sha256": "e1965a853db35d177b8bb86c064cff1a337e3dac4279644e27ba097e97e8f998",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-14T20:17:09+00:00"
+  "published_at": "2026-10-14T20:17:09+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "P1 OPTIMIZE · Nêu bước bật chế độ xe máy và cách xử lý nếu không có",
+    "reason": "Trả lời câu hỏi GSC ngay đầu thân bài; đối chiếu Google Maps Help và quy tắc ưu tiên biển báo, không thay metadata.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: OPTIMIZE, giữ trường khóa",
+    "batch_id": "revise-20261204-opt-maps-15",
+    "revised_at": "2026-12-04T00:38:19+00:00",
+    "previous_evidence_sha256": "ebb5785119c28d2425d29d3787ce847f1fb83d4a7791c53ca9fd0b1ed85bdb20",
+    "previous_content_sha256": "198ad839a8322edabd3adc225442da499d227fe81a5cb23433a122ed7e7bafa1",
+    "previous_matrix_row_sha256": "e1965a853db35d177b8bb86c064cff1a337e3dac4279644e27ba097e97e8f998",
+    "new_content_sha256": "20c025458342e9f020912dd178e7abebf03a8c39b7b2e4559073a523deaa133b",
+    "edit_count": 3,
+    "edits_sha256": "ccf911690f7217d9ab4deabf670652ddb73f0555b559939ea8cd3a02235acda9",
+    "chars_changed": 917,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "4eb2dd3949f717bb76288c538c23c062450abb8a",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

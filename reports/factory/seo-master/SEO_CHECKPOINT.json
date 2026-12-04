@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-04T06:41:43+07:00",
+  "updated_at": "2026-12-04T07:45:09+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
-  "last_commit_sha": "e2425fb8461ceb31d44a1f3e99d95ef8014e4ae8 (sha cha; đọc HEAD thật #233)",
+  "last_commit_sha": "4eb2dd3949f717bb76288c538c23c062450abb8a (sha cha; kiểm HEAD #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -73,9 +73,9 @@
     "CONTENT_UPGRADE": 1,
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
-    "LEGAL_REVIEW": 90,
-    "OPTIMIZE": 59,
-    "QA_PASS": 592
+    "LEGAL_REVIEW": 88,
+    "OPTIMIZE": 58,
+    "QA_PASS": 595
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "150 TODO (63 P1, 87 P2), 13 BLOCKED. Ưu tiên BLG-05134/06201 và cụm OPTIMIZE; không làm lại các PASS trừ hồi quy.",
+  "next_batch": "147 TODO (60/87) + phát hiện ISS-03 theo dõi riêng, 13 BLOCKED; tiếp 04657/04607, OPTIMIZE, pháp lý P2 và đối soát link. Không sửa 05025.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL."
@@ -688,5 +688,30 @@
     ],
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-legal-road-14-2026-12-04.json",
     "report": "reports/factory/seo-master/autopilot/p1-legal-road-14-2026-12-04.md"
+  },
+  "p1_legal_opt_15": {
+    "todo": 147,
+    "blocked": 13,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 60,
+        "BLOCKED": 2
+      },
+      "P2": {
+        "TODO": 87,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 100,
+    "report": "reports/factory/seo-master/autopilot/p1-legal-opt-15-2026-12-04.md",
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-legal-opt-15-2026-12-04.json"
   }
 }
