@@ -15,13 +15,13 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Nhà thờ đổ Ba Vì là điểm nhiều nhóm bạn trẻ và người mê chụp ảnh muốn tới một lần: mấy bức tường cũ, ô cửa vòm phủ rêu và rễ cây giữa rừng. Cái khó không nằm ở chỗ tìm ra núi Ba Vì, mà ở hai đoạn cuối: chạy xe dốc trong vườn quốc gia lên cốt 400, rồi gửi xe và đi bộ vào rừng. Bài này đi đúng theo thứ tự đó, kèm những gì nên chuẩn bị để cả nhóm về nhà an toàn.
+Nhà thờ đổ Ba Vì là điểm nhiều nhóm bạn trẻ và người mê chụp ảnh muốn tới một lần: mấy bức tường cũ, ô cửa vòm phủ rêu và rễ cây giữa rừng. Cái khó không nằm ở chỗ tìm ra núi Ba Vì, mà ở hai đoạn cuối: đường dốc nội bộ và đoạn đi bộ. Vườn quốc gia xác nhận nhà thờ ở khoảng 800 m; cốt 400 không phải vị trí phế tích. Bài này đi đúng theo thứ tự đó, kèm những gì nên chuẩn bị để cả nhóm về nhà an toàn.
 
 ## Nhà thờ đổ Ba Vì nằm ở đâu và vì sao phải đi bộ
 
-Khu nhà thờ đổ nằm trong Vườn quốc gia Ba Vì, phía tây Hà Nội, là phế tích một nhà thờ do người Pháp xây trên núi. Hiện chỉ còn phần tường, mái vòm cửa và khung tháp đã xuống cấp, cây rừng mọc chen vào từng mảng gạch. Người đi thường gọi gắn nó với "cốt 400", tức khu vực ở độ cao khoảng 400 m trên đường lên núi.
+Khu nhà thờ đổ nằm trong Vườn quốc gia Ba Vì, phía tây Hà Nội, là phế tích một nhà thờ do người Pháp xây trên núi. Hiện chỉ còn phần tường, mái vòm cửa và khung tháp đã xuống cấp, cây rừng mọc chen vào từng mảng gạch. Cốt 400 là một mốc khác trên đường vào vườn.
 
-Xe máy không chạy tới tận chân tường nhà thờ. Bạn chạy theo đường trong vườn lên khu cốt 400, gửi xe, rồi đi bộ theo lối mòn dưới tán rừng. Người đi trước tả quãng đi bộ khác nhau, thường từ vài trăm mét tới khoảng một cây số tùy lối và chỗ gửi xe, nên cứ hỏi người trông xe hoặc nhân viên vườn chỉ lối khi tới nơi.
+Hỏi nhân viên ở cổng lối đang mở tới nhà thờ và điểm gửi xe được chỉ định; không tự chọn lối mòn nối từ cốt 400. Nếu đoạn đường đóng, đổi điểm tham quan.
 
 ## Từ Hà Nội tới cổng vườn quốc gia Ba Vì
 
@@ -36,7 +36,7 @@ Dù đi lối nào, hãy đổ đầy bình ở Sơn Tây hoặc gần chân nú
 
 ## Đường lên nhà thờ đổ Ba Vì: từ cổng vườn tới cốt 400
 
-Tới cổng vườn, bạn mua vé tham quan theo niêm yết. Mức vé và quy định cho xe máy đi trong vườn có thể thay đổi theo thời điểm, nên đọc bảng thông báo ở cổng và hỏi nhân viên nếu chưa rõ.
+Cốt 400 chỉ là mốc trên tuyến. Tới cổng vườn, xem niêm yết vé và hỏi lối đang mở lên nhà thờ ở cốt 800. Mức vé và quy định cho xe máy đi trong vườn có thể thay đổi theo thời điểm, nên đọc bảng thông báo ở cổng và hỏi nhân viên nếu chưa rõ.
 
 Từ cổng trở lên, đường hẹp, quanh co, dốc liên tục, nhiều khúc cua gập dưới tán cây. Sáng sớm hoặc sau mưa, mặt đường ẩm, có chỗ đọng rêu và lá rụng. Đây là phần cần tập trung nhất của cả chuyến.
 
@@ -55,7 +55,7 @@ Kỹ thuật chạy dốc buổi sáng, khi sương còn đọng trên mặt đ�
 
 ## Gửi xe ở cốt 400
 
-Khu cốt 400 có chỗ trông xe cho khách, phí gửi theo niêm yết tại chỗ. Gửi xe ở đây yên tâm hơn nhiều so với dựng ven đường rồi bỏ đi bộ cả tiếng trong rừng.
+Không mặc định gửi ở cốt 400 để đi bộ tới nhà thờ. Chỉ gửi tại điểm ban quản lý hướng dẫn cho lối vào đang mở và xem giá niêm yết.
 
 Vài thói quen nên giữ:
 
@@ -83,7 +83,7 @@ Tới nơi, đừng trèo lên tường hay đứng dưới mảng gạch đã n
 
 ## Chụp ảnh ở nhà thờ đổ cốt 400
 
-Ánh sáng đẹp nhất thường vào buổi sáng, khi nắng xuyên qua tán cây và qua các ô cửa vòm. Ngày có sương, khung cảnh mờ ảo hơn nhưng máy ảnh dễ đọng hơi nước, nên mang khăn lau ống kính.
+Nhà thờ ở cốt 800. Ánh sáng thường đẹp vào buổi sáng, khi nắng xuyên qua tán cây và qua các ô cửa vòm. Ngày có sương, khung cảnh mờ ảo hơn nhưng máy ảnh dễ đọng hơi nước, nên mang khăn lau ống kính.
 
 - Chân máy gọn, nhẹ là đủ; đường đi bộ không hợp với đồ nặng.
 - Flycam trong vườn quốc gia cần hỏi quy định của ban quản lý trước khi bay.

@@ -167,3 +167,7 @@ Sửa hai hồi quy, giữ nguyên metadata/URL. Còn 150 TODO (63 P1, 87 P2) v�
 ## Lô 16 (04/12/2026): pháp lý, xe 50cc và liên kết
 
 Sửa 3 TODO P1, khắc phục hồi quy ISS-03 ngoài hàng gốc và xác minh 3 link bổ sung trong thân bài legacy. Còn 144 TODO (57 P1, 87 P2) và 13 BLOCKED. [Báo cáo và nguồn](autopilot/p1-legal-links-16-2026-12-04.md). Chưa phát hành.
+
+## Lô 17 (04/12/2026): đường đi, giấy tờ và sát hạch
+
+Đóng sáu TODO và chuyển hai mục ngoài quyền sang bảng chờ, trong đó một bài đã đính chính thân. Còn 136 TODO và 15 BLOCKED. Xem [nguồn và bằng chứng](autopilot/p1-p2-travel-papers-17-2026-12-04.md). Chưa phát hành.

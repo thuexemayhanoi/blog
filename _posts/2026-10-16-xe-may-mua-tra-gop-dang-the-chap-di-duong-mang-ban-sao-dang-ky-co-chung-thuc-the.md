@@ -69,7 +69,7 @@ Cầm bản sao về, soát ngay:
 
 Hậu quả của việc thiếu giấy được phân tích trong bài [thiếu giấy tờ xe máy bị xử lý ra sao](/an-toan-phap-ly/2026/09/28/thieu-giay-to-xe-may-bi-xu-ly-ra-sao/). Mức phạt nằm ở Nghị định 168/2024/NĐ-CP; bài này không chép con số để tránh sai lệch khi văn bản được sửa.
 
-Khoản 3 Điều 56 cho phép xuất trình qua tài khoản định danh điện tử với giấy tờ đã tích hợp. Dù vậy, với xe đang thế chấp, tôi vẫn khuyên mang đủ bộ giấy: điện thoại hết pin hay mất sóng thì bạn không còn gì để đưa ra.
+Khoản 3 Điều 56 cho phép kiểm tra giấy tờ đã tích hợp qua tài khoản định danh điện tử. Đừng mặc định ảnh chụp hoặc các mục chưa tích hợp thay được hồ sơ. Nếu dùng bộ giấy thay cho chứng nhận đăng ký gốc, phải có bản sao chứng thực và bản gốc giấy xác nhận còn hiệu lực.
 
 ## Ví dụ ở Hà Nội: bị dừng kiểm tra trên đường đi làm
 

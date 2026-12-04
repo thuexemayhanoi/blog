@@ -1,20 +1,20 @@
 {
   "counts": {
     "classification": {
-      "BLOCKED": 13,
+      "BLOCKED": 15,
       "CONTENT_UPGRADE": 1,
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
-      "LEGAL_REVIEW": 86,
-      "OPTIMIZE": 57,
-      "QA_PASS": 598
+      "LEGAL_REVIEW": 82,
+      "OPTIMIZE": 53,
+      "QA_PASS": 604
     },
     "execution_status": {
-      "BLOCKED": 13,
+      "BLOCKED": 15,
       "DEPLOYED": 166,
       "MONITORING": 7772,
-      "QA_PASS": 432,
-      "TODO": 144
+      "QA_PASS": 438,
+      "TODO": 136
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "Lô 16: QA bản dựng trên 7 URL và 3 đích; không tái đo GSC"
+  "refresh_scope": "Lô 17: đối chiếu 8 ID, QA cả 7 thân sửa, giữ snapshot GSC trước."
 }

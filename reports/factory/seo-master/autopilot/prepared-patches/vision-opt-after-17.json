@@ -1,0 +1,108 @@
+{
+  "schema": "revise-patches/1",
+  "purpose": "P1 OPTIMIZE Honda Vision và Idling Stop",
+  "reason": "Bản nháp cho lô sau, dùng sách đúng đời làm ví dụ, không suy rộng cho mọi xe và không đổi trường khóa.",
+  "patches": {
+    "BLG-03884": {
+      "edits": [
+        {
+          "old": "Xoay nắp theo chiều mở, cầm trong tay hoặc đặt ở chỗ dễ thấy, không để rơi xuống đất.",
+          "new": "Với nắp vặn theo sách Vision 2026, xoay ngược chiều kim đồng hồ tới điểm dừng rồi nhấc nắp.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=59"
+        },
+        {
+          "old": "Đổ vừa đủ nghĩa là dừng khi xăng đã lên gần cổ bình, không cố bơm thêm cho đến sát miệng.",
+          "new": "Không đổ vượt mép dưới cổ bình. Không bơm bồi cho sát miệng bình.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=59"
+        },
+        {
+          "old": "Nếu tự cầm vòi, bóp vòi nhẹ khi xăng gần đầy và nhìn thẳng vào cổ bình.",
+          "new": "Nếu được phép tự bơm, giữ vòi đúng vị trí và dừng trước mép dưới cổ bình; không cúi mặt sát miệng bình.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=59"
+        },
+        {
+          "old": "Lỡ có xăng tràn, xin nhân viên giấy hoặc khăn lau sạch quanh nắp và trên thân xe trước khi đóng yên.",
+          "new": "Nếu xăng tràn, dừng bơm và báo nhân viên. Không nổ máy khi xăng chưa được xử lý.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=60"
+        },
+        {
+          "old": "Xoay nắp bình theo chiều đóng đến khi khít hẳn, lắc nhẹ thấy nắp không lỏng.",
+          "new": "Với nắp vặn trong sách Vision 2026, xoay theo chiều kim đồng hồ đến khi chặt; kiểm hai dấu mũi tên thẳng hàng.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=60"
+        }
+      ]
+    },
+    "BLG-03114": {
+      "edits": [
+        {
+          "old": "Trên nhiều đời xe, máy cần đủ ấm và xe phải chạy được một đoạn trước đó.",
+          "new": "Ví dụ Vision 2026: phải khởi động bằng nút đề, máy đủ ấm và xe đã chạy trên 10 km/h. Các dòng khác xem sách của đúng đời xe.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=50"
+        },
+        {
+          "old": "khi công tắc đang bật, nghĩa là chức năng sẵn sàng.",
+          "new": "khi hệ thống đã sẵn sàng, không chỉ vì công tắc đang bật.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=50"
+        },
+        {
+          "old": "khi công tắc đang ở vị trí tắt chức năng.",
+          "new": "khi chức năng tắt hoặc chưa đáp ứng điều kiện kích hoạt.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=50"
+        },
+        {
+          "old": "chờ đèn đỏ dài ở nút giao Kim Mã, Ngã Tư Sở, hay dừng trước cổng trường chờ đón con.",
+          "new": "chờ đèn đỏ khi vẫn ngồi trên xe. Nếu rời xe hoặc chờ lâu ở chỗ đỗ, tắt khóa điện hẳn.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=51"
+        },
+        {
+          "old": "Nếu đèn đang nháy, vặn ga nhẹ là xe chạy. Đừng vội bấm đề hay xuống xe.",
+          "new": "Nếu đèn đang nháy, động cơ có thể khởi động khi vặn ga. Chỉ vặn ga khi có thể đi an toàn, không thử ga khi đang dừng.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=51"
+        }
+      ]
+    },
+    "BLG-04959": {
+      "edits": [
+        {
+          "old": "Honda Wave đổi số bằng cần ở chân trái, không có tay côn; theo thông tin phổ biến, ly hợp là loại ly tâm tự động nên người lái chỉ nhả ga rồi đạp số (chi tiết từng đời xe xem hướng dẫn của hãng), và mũi giày là nơi báo lỗi sớm nhất.",
+          "new": "Theo sách Wave Alpha 110, giảm ga trước khi sang số và nhấc chân khỏi cần sau khi đạp. Cách trả số về N khác khi dừng và khi còn lăn bánh; không ép cần nếu thấy kẹt hoặc không hồi.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf#page=35"
+        },
+        {
+          "old": "Chỉ khi cửa hàng đồng ý mới chạy chậm một quãng ngắn, tránh đường đông, cầu và dốc dài.",
+          "new": "Nếu chưa chắc cần số làm việc bình thường, không chạy thử ngoài đường; nhờ cửa hàng kiểm tra hoặc hỗ trợ đưa xe về.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf#page=35"
+        }
+      ]
+    },
+    "BLG-02348": {
+      "edits": [
+        {
+          "old": "khuỷu tay hơi chùng, không khoá cứng.",
+          "new": "tay phải giữ tay dắt sau.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=17"
+        },
+        {
+          "old": "Đạp mạnh xuống và đồng thời kéo xe về phía sau trong cùng một nhịp, người hơi ngả theo để cả thân tạo lực.",
+          "new": "Ấn chân chống xuống, nhấc và kéo xe về sau; dừng nếu xe nghiêng.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=17"
+        },
+        {
+          "old": "Một mẹo nhỏ nữa là tận dụng đà: khi vừa dừng xe, đà về sau còn nhẹ, đạp chân chống ngay lúc xe đang êm, đỡ phải nhấc từ tư thế đứng chết. Nghe có vẻ lạ nhưng thử vài lần sẽ thấy khác biệt, vì xe đang có chuyển động thì trọng lượng dễ dẫn hơn hẳn xe đứng im.",
+          "new": "Không mượn đà. Chờ xe dừng hẳn và tắt máy trước khi dựng chống giữa.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=17"
+        },
+        {
+          "old": "chân chống nghiêng là lựa chọn an toàn hơn vì điểm tựa rộng, ba điểm chạm thay vì một.",
+          "new": "đổi sang chỗ đỗ bằng phẳng, chắc chắn; không mặc định chống nghiêng trên nền mềm hoặc dốc sẽ an toàn.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=17"
+        },
+        {
+          "old": "cũng chú ý gạt chân chống giữa lên thật sớm sau khi đề máy, vì tay đang bận lái ra khỏi bãi rất dễ quên, mà quên là xe choài ra trước ngay.",
+          "new": "đưa xe khỏi chống giữa khi máy còn tắt; kiểm chống đã thu hẳn rồi mới đi.",
+          "note": "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf#page=17"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "parent_sha": "6ab5b01dae703c23165e51d1c2482b6f5638ac98",
+  "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
+  "prior_quality_gate": {
+    "head": "6ab5b01dae703c23165e51d1c2482b6f5638ac98",
+    "id": 47247305793,
+    "conclusion": "success"
+  },
+  "canonical": {
+    "backup": "reports/qa-audit/revise/20261204-p1-p2-travel-papers-17.json",
+    "verified_backups": 23,
+    "unique_ids": 93
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "build": {
+    "BLG-02608": {
+      "url": "/du-lich/2026/10/13/co-loa-bang-xe-may-tu-noi-thanh-toi-khu-di-tich-di-duong-nao-va-ghe-diem-nao/",
+      "canonical": "https://blog.thuexemaynguyentu.com/du-lich/2026/10/13/co-loa-bang-xe-may-tu-noi-thanh-toi-khu-di-tich-di-duong-nao-va-ghe-diem-nao/",
+      "h1_count": 1,
+      "rendered": [
+        "thuộc xã Đông Anh",
+        "Không vào cao tốc",
+        "giếng Ngọc trong khu đền"
+      ]
+    },
+    "BLG-03478": {
+      "url": "/du-lich/2026/10/15/nha-tho-do-tren-nui-ba-vi-bang-xe-may-duong-len-cot-400-va-doan-di-bo-trong-rung/",
+      "canonical": "https://blog.thuexemaynguyentu.com/du-lich/2026/10/15/nha-tho-do-tren-nui-ba-vi-bang-xe-may-duong-len-cot-400-va-doan-di-bo-trong-rung/",
+      "h1_count": 1,
+      "rendered": [
+        "nhà thờ ở khoảng 800 m",
+        "Không mặc định gửi ở cốt 400",
+        "Nhà thờ ở cốt 800."
+      ]
+    },
+    "BLG-04599": {
+      "url": "/an-toan-phap-ly/2026/10/16/xe-may-mua-tra-gop-dang-the-chap-di-duong-mang-ban-sao-dang-ky-co-chung-thuc-the/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/xe-may-mua-tra-gop-dang-the-chap-di-duong-mang-ban-sao-dang-ky-co-chung-thuc-the/",
+      "h1_count": 1,
+      "rendered": [
+        "Đừng mặc định ảnh chụp",
+        "bản gốc giấy xác nhận còn hiệu lực"
+      ]
+    },
+    "BLG-04602": {
+      "url": "/an-toan-phap-ly/2026/10/16/lai-xe-may-khong-mang-theo-the-can-cuoc-co-bi-xu-phat-hay-chi-can-giay-phep-lai/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/lai-xe-may-khong-mang-theo-the-can-cuoc-co-bi-xu-phat-hay-chi-can-giay-phep-lai/",
+      "h1_count": 1,
+      "rendered": [
+        "không yêu cầu bằng lái với người điều khiển xe gắn máy",
+        "điểm a khoản 1 Điều 11 Nghị định 282/2025",
+        "không được yêu cầu lại giấy tờ hoặc thông tin đã tích hợp"
+      ]
+    },
+    "BLG-04722": {
+      "url": "/du-lich/2026/10/16/lang-do-go-dong-ky-o-tu-son-tu-long-bien-qua-cau-duong-bang-xe-may-xem-xuong-go/",
+      "canonical": "https://blog.thuexemaynguyentu.com/du-lich/2026/10/16/lang-do-go-dong-ky-o-tu-son-tu-long-bien-qua-cau-duong-bang-xe-may-xem-xuong-go/",
+      "h1_count": 1,
+      "rendered": [
+        "31/12/2026",
+        "khi có phân luồng chính thức cho xe máy",
+        "không mặc định cầu mới đã mở"
+      ]
+    },
+    "BLG-05156": {
+      "url": "/an-toan-phap-ly/2026/10/17/nguoi-ngoi-sau-xe-may-co-phai-mang-theo-the-can-cuoc-khi-xe-bi-dung-kiem-tra-gia/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/17/nguoi-ngoi-sau-xe-may-co-phai-mang-theo-the-can-cuoc-khi-xe-bi-dung-kiem-tra-gia/",
+      "h1_count": 1,
+      "rendered": [
+        "bản gốc giấy xác nhận còn hiệu lực",
+        "xe gắn máy không cần giấy phép lái xe",
+        "Điểm a khoản 1 Điều 11 Nghị định"
+      ]
+    },
+    "BLG-05621": {
+      "url": "/an-toan-phap-ly/2026/10/20/chua-tung-biet-di-xe-may-ma-muon-thi-bang-a1-tap-tu-dat-xe-giu-thang-bang-den-kh/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/20/chua-tung-biet-di-xe-may-ma-muon-thi-bang-a1-tap-tu-dat-xe-giu-thang-bang-den-kh/",
+      "h1_count": 1,
+      "rendered": [
+        "áp dụng từ 01/3/2027",
+        "áp dụng từ 01/01/2028"
+      ]
+    }
+  },
+  "static": {
+    "links": "PASS",
+    "urls": "PASS",
+    "faq": "PASS",
+    "regression": "10/10"
+  },
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 53,
+      "BLOCKED": 4
+    },
+    "P2": {
+      "TODO": 83,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "owner_gates": {
+    "BLG-01040": "META + OWNER_REWRITE",
+    "BLG-03478": "TITLE/META + HEADING"
+  },
+  "finished_todo": [
+    "BLG-02608",
+    "BLG-04599",
+    "BLG-04602",
+    "BLG-04722",
+    "BLG-05156",
+    "BLG-05621"
+  ],
+  "protected_fields_unchanged": true,
+  "b02_reconstructed": {
+    "QA_PASS": 29,
+    "BLOCKED": 1
+  },
+  "status": "PARTIAL_BLOCKED"
+}

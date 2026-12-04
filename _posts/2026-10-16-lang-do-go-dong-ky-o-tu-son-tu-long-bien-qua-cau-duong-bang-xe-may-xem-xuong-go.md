@@ -29,9 +29,9 @@ Từ Long Biên, đi Ngô Gia Tự lên cầu Đuống, qua sông sang phía Yê
 
 Lưu ý về cầu Đuống trong năm 2026:
 
-- **Giữa tháng 10/2026, xe máy vẫn đi cầu cũ**, cây cầu chung đường sắt thông xe năm 1902 và xây lại năm 1981.
-- **Cầu đường bộ mới** nằm cách cầu cũ khoảng 100 m về phía hạ lưu, đã hợp long cuối tháng 9/2026; theo Tiền Phong và Tuổi Trẻ, mục tiêu thông xe là cuối năm 2026. Khi cầu mới khai thác, cầu cũ sẽ được tháo dỡ.
-- **Mặt đường trên cầu cũ hẹp**, Tuổi Trẻ ghi nhận hai đầu cầu hay xảy ra va chạm; đi chậm, giữ làn và khoảng cách.
+- **Khi qua cầu Đuống:** đi theo biển và phân luồng thực tế hai đầu cầu. Không vào phần công trường hoặc đường dẫn chưa mở.
+- **Cầu mới đã hợp long nhưng chưa đồng nghĩa với đã mở.** Đài Hà Nội ngày 28/11/2026 ghi nhận mục tiêu thông xe kỹ thuật tuyến chính 31/12/2026. Chỉ chọn cầu mới khi có phân luồng chính thức cho xe máy.
+- **Mặt đường trên cầu cũ hẹp:** đi chậm, giữ làn, giữ khoảng cách và không chen qua rào công trường.
 
 Cách chọn làn và chỗ rẽ hai đầu cầu có ở bài [qua cầu Đuống bằng xe máy](/du-lich/2026/10/15/qua-cau-duong-bang-xe-may-chon-cau-cu-hay-cau-moi-va-huong-re-ve-duc-giang-yen-v/ "Qua cầu Đuống bằng xe máy").
 
@@ -78,7 +78,7 @@ Từ ngày 1/7/2025, làng Đồng Kỵ thuộc phường Đồng Nguyên, tỉn
 
 ### Từ Long Biên đi Đồng Kỵ bằng xe máy qua cầu nào?
 
-Qua cầu Đuống rồi theo quốc lộ 1 cũ hướng Từ Sơn; giữa tháng 10/2026, xe máy vẫn đi cầu Đuống cũ.
+Qua cầu Đuống rồi theo quốc lộ 1 cũ hướng Từ Sơn; chọn lối đang được phân luồng cho xe máy, không mặc định cầu mới đã mở.
 
 ### Hội rước pháo Đồng Kỵ vào ngày nào?
 

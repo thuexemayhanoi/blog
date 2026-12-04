@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1303,
+  "word_count": 1292,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-16-lai-xe-may-khong-mang-theo-the-can-cuoc-co-bi-xu-phat-hay-chi-can-giay-phep-lai.md",
-  "content_sha256": "d77b33803a0ba3b2b6551b7ef95c1b878d2d8e98d58cdaf992ffdaf19f0254c9",
+  "content_sha256": "687dbde86004cf4ef9816de5c35733ebde0c6841fcae967760421751f10f31a0",
   "matrix_row_sha256": "1443f928818efc82b96812681b432f68b073f0599b1d1976dc484cc8d7fac1cc",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T04:41:08+00:00"
+  "published_at": "2026-10-16T04:41:08+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Lô 17: điều hướng du lịch, hiệu lực sát hạch A1, giấy tờ xe và căn cước",
+    "reason": "Sửa sai thông tin trong thân bài theo nguồn chính, vận hành đúng ràng buộc.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: optimize, đối chiếu pháp lý, sửa nội dung và giữ các trường khóa",
+    "batch_id": "20261204-p1-p2-travel-papers-17",
+    "revised_at": "2026-12-04T02:44:27+00:00",
+    "previous_evidence_sha256": "19ac846be560c2fecfe2f890a3ba98337f6232cd9d7beb5fdf366ad50becc36a",
+    "previous_content_sha256": "d77b33803a0ba3b2b6551b7ef95c1b878d2d8e98d58cdaf992ffdaf19f0254c9",
+    "previous_matrix_row_sha256": "1443f928818efc82b96812681b432f68b073f0599b1d1976dc484cc8d7fac1cc",
+    "new_content_sha256": "687dbde86004cf4ef9816de5c35733ebde0c6841fcae967760421751f10f31a0",
+    "edit_count": 4,
+    "edits_sha256": "bc3663f9a65b235204296498cce7e985cb676c6587c6746178fa6a1227c40558",
+    "chars_changed": 1287,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "6ab5b01dae703c23165e51d1c2482b6f5638ac98",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

@@ -15,11 +15,11 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Khu di tích Cổ Loa thuộc huyện Đông Anh, Hà Nội, cách trung tâm chừng mười bảy cây số về phía bắc, nên cách đi thành cổ Loa bằng xe máy hợp lý nhất là đi sớm và xếp sẵn thứ tự các điểm trong khu. Bài này chỉ cung đường từ nội thành, cách chạy vòng giữa ba vòng thành cũ, và chỗ dừng xe ở từng điểm cho khách đi nửa ngày.
+Khu di tích Cổ Loa thuộc xã Đông Anh, Hà Nội, cách trung tâm chừng mười bảy cây số về phía bắc, nên cách đi thành cổ Loa bằng xe máy hợp lý nhất là đi sớm và xếp sẵn thứ tự các điểm trong khu. Bài này chỉ cung đường từ nội thành, cách chạy vòng giữa ba vòng thành cũ, và chỗ dừng xe ở từng điểm cho khách đi nửa ngày.
 
 ## Đi thành cổ Loa bằng xe máy: cung đường từ nội thành lên Đông Anh
 
-Từ Hồ Gươm, chạy theo trục lên cầu Long Biên hoặc cầu Nhật Tân, rồi theo đường cao tốc phía bắc hoặc trục quốc lộ cũ qua các khu xã Ven. Hướng cầu Nhật Tân đường rộng và thoáng hơn, hợp với khách đi lần đầu; hướng cầu Long Biên qua phố cổ rồi theo quốc lộ cũ thì ngắn hơn một chút nhưng đông xe bus và tàu. Cả hai cung đều về đến khu Cổ Loa trong khoảng bốn mươi phút đến một tiếng, tùy giờ đi.
+Từ Hồ Gươm, chạy theo trục lên cầu Long Biên hoặc cầu Nhật Tân, rồi chọn đường thường cho xe máy tới Cổ Loa. Không vào cao tốc: xe mô tô và xe gắn máy không được đi trên đường cao tốc theo Điều 25. Hướng cầu Nhật Tân đường rộng và thoáng hơn, hợp với khách đi lần đầu; hướng cầu Long Biên qua phố cổ rồi theo quốc lộ cũ thì ngắn hơn một chút nhưng đông xe bus và tàu. Cả hai cung đều về đến khu Cổ Loa trong khoảng bốn mươi phút đến một tiếng, tùy giờ đi.
 
 Sáng sớm cuối tuần là khung đẹp nhất: xe thưa, nắng chưa gắt, và tới nơi vẫn kịp xem hết các điểm trước trưa. Khách đi giờ cao điểm sáng thì tính dư thời gian, vì khúc ra khỏi nội thành là chỗ chậm nhất của cả chuyến. Về chiều, cung qua Nhật Tân có đoạn ngược nắng gần giờ hoàng hôn, nên mang kính râm hoặc chọn giờ về sớm hơn.
 
@@ -27,7 +27,7 @@ Ai muốn so thêm hai hướng thì đọc bài [đi xe máy ra ngoại thành 
 
 ## Thứ tự tham quan để không chạy vòng lại
 
-Khu di tích gồm nhiều điểm rải trong khuôn viên rộng: am thờ Bà Chúa, đền thờ An Dương Vương, giếng Ngọc, và bảo tàng ngoài trời cùng các đoạn đất thành cũ. Thứ tự gợi ý cho khách đi xe máy: dừng xe ở bãi trung tâm, vào am Bà Chúa và đền trước, sau đó đi bộ hoặc chạy xe chậm sang khu bảo tàng, rồi dừng cuối cùng ở giếng Ngọc và các đoạn thành cổ phía ngoài.
+Khu di tích gồm nhiều điểm rải trong khuôn viên rộng: am thờ Bà Chúa, đền thờ An Dương Vương, giếng Ngọc, và bảo tàng ngoài trời cùng các đoạn đất thành cũ. Thứ tự gợi ý cho khách đi xe máy: gửi xe tại điểm được chỉ dẫn, đi bộ xem đền Thượng và giếng Ngọc trong khu đền, rồi ghé đình Ngự Triều Di Quy và am Bà Chúa. Muốn xem nhà trưng bày ở thôn Chùa, hỏi lối đi và giờ mở cửa khi đến.
 
 Xếp theo hàng vòng từ trong ra ngoài như vậy giúp khách cảm được cấu trúc ba vòng thành của thành cổ, vì đứng giữa các vòng đất cao hàng mét mới thấy được quy mô công trình cũ. Khách thích lịch sử nên dành nhiều thời gian nhất cho bảo tàng, nơi có mô hình dựng lại thành và hiện vật đào được từ các đợt khảo cổ.
 
