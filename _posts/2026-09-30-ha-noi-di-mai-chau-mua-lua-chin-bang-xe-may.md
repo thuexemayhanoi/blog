@@ -13,13 +13,15 @@ child_id: C-CD-MAI-CHAU
 article_id: BLG-00958
 ---
 
-Chặng đường Hà Nội Mai Châu mùa lúa chín được nhiều người đi xe máy xếp vào nhóm cung đẹp nhất miền Bắc: thung lũng Mai Châu trải vàng những thửa lúa chín giữa vòng núi đá vôi, bầu trời cuối hạ trong xanh hơn hẳn giữa năm, còn quốc lộ 6 thì đủ thuận cho một chiếc xe số hay xe ga phổ thông. Chuyến đi gói gọn trong một ngày hoặc kéo dài hai ngày đều được, tùy bạn muốn dừng lại bao lâu ở bản Lác, bản Van hay giữa những cánh đồng trước sân nhà sàn. Bài này tổng hợp cách chạy xe máy Hà Nội đi Mai Châu vào đúng thời điểm lúa chín: chọn ngày đẹp, đi đường nào, nghỉ và ăn ra sao, cùng những lưu ý an toàn cho trọn cung.
+Chuyến xe máy Hà Nội Mai Châu mùa lúa chín dài khoảng một trăm bốn mươi ki-lô-mét theo quốc lộ 6, chạy ba tiếng rưỡi đến bốn tiếng kể cả nghỉ; muốn ngắm lúa kỹ thì ngủ lại một đêm ở bản Lác để có cả buổi chiều lẫn buổi sáng trên đồng. Lúa vàng vào hai đợt: khoảng giữa tháng 5 đến đầu tháng 6, và khoảng giữa tháng 9 đến giữa tháng 10.
+
+Vào mùa gặt, chặng đường này được nhiều người đi xe máy xếp vào nhóm cung đẹp nhất miền Bắc: thung lũng Mai Châu trải vàng những thửa lúa chín giữa vòng núi đá vôi, bầu trời cuối hạ trong xanh hơn hẳn giữa năm, còn quốc lộ 6 thì đủ thuận cho một chiếc xe số hay xe ga phổ thông. Chuyến đi gói gọn trong một ngày hoặc kéo dài hai ngày đều được, tùy bạn muốn dừng lại bao lâu ở bản Lác, bản Van hay giữa những cánh đồng trước sân nhà sàn. Bài này tổng hợp cách chạy xe máy Hà Nội đi Mai Châu vào đúng thời điểm lúa chín: chọn ngày đẹp, đi đường nào, nghỉ và ăn ra sao, cùng những lưu ý an toàn cho trọn cung.
 
 ## Hà Nội Mai Châu mùa lúa chín: chọn thời điểm đi
 
 Mai Châu có hai vụ lúa trong năm, nên muốn ngắm mùa vàng cần canh lịch trước. Vụ lúa hè thu thường chín vào khoảng giữa tháng 5 đến đầu tháng 6, còn vụ lúa mùa cho đồng vàng rực vào khoảng giữa tháng 9 đến giữa tháng 10, tùy từng năm thời tiết sớm muộn khác nhau. Nếu chỉ có một lựa chọn, nhiều người ưa khung tháng 9 hơn: nắng đã bớt gay gắt, mưa rào thưa dần, và chiều về có thể đứng trên triền đèo nhìn xuống thung lũng ngập màu lúa chín.
 
-Thứ hai là chọn ngày trong tuần. Cuối tuần ở Mai Châu khá đông khách từ Hà Nội lên, bản Lác chật chội từ bãi xe đến nhà hàng; giữa tuần thì bản làng im hơn, chụp ảnh đồng lúa ít bị người xuyên khung hình. Thứ ba là chọn giờ xuống thung lũng: sáng sớm sương phủ trên lúa, chiều muộn nắng ngắng lên mặt ruộng màu mật, còn giữa trưa nắng đứng hơi gắt với người đi xe cả buổi.
+Thứ hai là chọn ngày trong tuần. Cuối tuần ở Mai Châu khá đông khách từ Hà Nội lên, bản Lác chật chội từ bãi xe đến nhà hàng; giữa tuần thì bản làng im hơn, chụp ảnh đồng lúa ít bị người xuyên khung hình. Thứ ba là chọn giờ xuống thung lũng: sáng sớm sương phủ trên lúa, chiều muộn nắng ngả lên mặt ruộng màu mật, còn giữa trưa nắng đứng hơi gắt với người đi xe cả buổi.
 
 ## Cung đường quốc lộ 6: đi thế nào cho khỏe xe và khỏe người
 
@@ -31,7 +33,7 @@ Trên đèo và các đoạn dốc dài, nghe máy mà biết xe có khỏe khô
 
 ## Ở lại và ăn uống ở Mai Châu ngày lúa chín
 
-Muốn ngắm lúa chín kỹ, nên ở lại một đêm. Bản Lác và các bản quanh thị trấn Mai Châu có nhà sàn cho thuê tầng, buổi sáng bước ra sân là ruộng. Ăn uống quanh bản khá đơn giản: xôi nếp nương, cá suối nướng, rau rừng và thịt trâu gác bếp, món nào cũng hợp với buổi tối se lạnh vùng núi. Buổi chiều có thể gửi xe rồi đi bộ men theo bờ ruộng, vừa đỡ lo nọng bánh vào luống lúa, vừa được góc chụp đẹp mà xe không vào được.
+Muốn ngắm lúa chín kỹ, nên ở lại một đêm. Bản Lác và các bản quanh thị trấn Mai Châu có nhà sàn cho thuê tầng, buổi sáng bước ra sân là ruộng. Ăn uống quanh bản khá đơn giản: xôi nếp nương, cá suối nướng, rau rừng và thịt trâu gác bếp, món nào cũng hợp với buổi tối se lạnh vùng núi. Buổi chiều có thể gửi xe rồi đi bộ men theo bờ ruộng, vừa khỏi lo bánh xe lấn vào luống lúa, vừa được góc chụp đẹp mà xe không vào được.
 
 Muốn đổi góc nhìn, bạn có thể chạy từ Mai Châu lên đèo Thung Khe, nơi mỏm đá trắng nhìn trùm xuống thung lũng. Đường lên đèo quanh co nhưng rộng rãi, chỉ cần đi chậm ở các khúc cua gắt và tránh dừng xe ngay giữa khúc khuỷu. Đứng trên đèo vào sáng sớm, cả vùng lúa chín hiện dưới chân như tấm thảm vàng nối liền đến triền núi, còn về chiều ánh nắng xuyên qua sương mỏng cho màu lúa đậm hơn ảnh chụp giữa đồng. Kết hợp một buổi ở thung lũng và một buổi trên đèo là cách gói gọn cả hai góc nhìn đẹp nhất của Mai Châu trong một ngày.
 
@@ -49,4 +51,4 @@ Hành lý nên gọn nhẹ và buộc chặt, vì đèo có nhiều đoạn xóc
 
 Nếu bạn thuê xe máy ở Hà Nội để đi chuyến này, nên nhận xe từ tối hôm trước và xuất phát thật sớm, vừa tránh nắng giữa trưa vừa có cả ngày ở Mai Châu. Hỏi trước chủ xe về điều kiện đi xa, vì một số xe phổ thông vẫn chạy tốt quãng này miễn là được bảo dưỡng đều. Chặng về nên dừng lại nghỉ ở Lương Sơn, đừng để mệt dồn về khúc cuối gần Hà Nội vốn đông nhất vào giờ chiều tối.
 
-Các tuyến khác quanh Mai Châu và các hướng đi từ Hà Nội được gom trong chuyên mục [Mai Châu](/cung-duong/mai-chau/) thuộc [cung đường](/cung-duong/). Nếu cần thuê xe máy cho chuyến đi Hà Nội Mai Châu mùa lúa chín, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674. Khu Long Biên đi quốc lộ 6 qua cầu Hà Đông khá thuận, bạn gọi trước hôm để hôm sau nhận xe và kịp khung sáng đẹp nhất của thung lũng.
+Các tuyến khác quanh Mai Châu và các hướng đi từ Hà Nội được gom trong chuyên mục [Mai Châu](/cung-duong/mai-chau/) thuộc [cung đường](/cung-duong/). Nếu cần thuê xe máy cho chuyến đi Hà Nội Mai Châu mùa lúa chín, Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674. Khu Long Biên đi quốc lộ 6 qua cầu Hà Đông khá thuận. Cửa hàng mở từ 09:00, nên muốn xuất phát thật sớm để có cả ngày ở Mai Châu thì nhận xe từ tối hôm trước, trước giờ đóng cửa 21:00.

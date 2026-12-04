@@ -13,7 +13,7 @@ child_id: C-CD-CUOI-TUAN
 article_id: BLG-01020
 ---
 
-Chuyến Hà Nội đi Thung Nai bằng xe máy là kiểu cung đường cuối tuần chuẩn mực: một trăm ki-lô-mét một chiều, đường quốc lộ rộng, cảnh đổi từ đồng bằng sang núi đá vôi, và đích đến là vùng hồ nước được gọi là Hạ Long trên cạn. Bài này gói lại đúng thứ tự bạn cần quyết trước khi nổ máy: đi trục đường nào, mỗi chặng mất bao lâu, nên xuất phát giờ nào, và những đoạn nào cần chậm tay hơn. Người mới chạy cung đường dài lần đầu đọc một lượt là đủ hình dung ra việc.
+Chuyến Hà Nội đi Thung Nai bằng xe máy là kiểu cung đường cuối tuần chuẩn mực: một trăm ki-lô-mét một chiều, đường quốc lộ rộng, cảnh đổi từ đồng bằng sang núi đá vôi, và đích đến là vùng hồ nước được gọi là Hạ Long trên cạn. Đây là chuyến đường dài thật sự: mỗi chiều thường mất khoảng ba tiếng trở lên, qua thành phố Hòa Bình rồi mới về phía Cao Phong, nên Thung Nai hợp lịch hai ngày một đêm hơn là đi về gấp trong ngày. Các phần dưới gói lại đúng thứ tự bạn cần quyết trước khi nổ máy: đi trục đường nào, mỗi chặng mất bao lâu, nên xuất phát giờ nào, và những đoạn nào cần chậm tay hơn. Người mới chạy cung đường dài lần đầu đọc một lượt là đủ hình dung ra việc.
 
 ## Cung đường Thung Nai từ Hà Nội chạy qua đâu
 
@@ -33,7 +33,7 @@ Cuối tuần, quốc lộ sáu có lúc đông xe tải và xe khách, đoạn 
 
 ## Chuẩn bị xe cho chuyến một trăm ki-lô-mét
 
-Xe ga cũng đi được, xe số càng thoải mái, miễn là trước chuyến đi bạn kiểm tra đủ bốn thứ: lốp, phanh, đèn, và dây xích nếu là xe số. Cung đường này không cần xe phân khối lớn, nó cần xe khỏe ở phần phanh vì có nhiều dốc dài. Người đi bằng xe máy thuê nên nói rõ với cửa hàng lộ trình dự kiến để được tư vấn loại xe phù hợp; phần chọn loại xe cho từng loại cung đường được viết riêng trong bài [chọn loại xe](/xe-may/chon-loai-xe/), và thông tin chung về dịch vụ nằm ở trang [cho thuê xe máy](/thue-xe/).
+Xe ga cũng đi được, xe số càng thoải mái, miễn là trước chuyến đi bạn kiểm tra đủ bốn thứ: lốp, phanh, đèn, và dây xích nếu là xe số. Cung đường này không cần xe phân khối lớn, nó cần xe khỏe ở phần phanh vì có nhiều dốc dài. Người đi bằng xe máy thuê nên nói rõ với cửa hàng lộ trình qua thành phố Hòa Bình và việc có ngủ lại một đêm hay không, để được tư vấn loại xe phù hợp và tính đủ số ngày thuê (một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe); phần chọn loại xe cho từng loại cung đường được viết riêng trong bài [chọn loại xe](/xe-may/chon-loai-xe/), và thông tin chung về dịch vụ nằm ở trang [cho thuê xe máy](/thue-xe/).
 
 Đồ mang theo nên gọn: một lớp áo gió, áo mưa, ít tiền lẻ cho các điểm giữ xe, và điện thoại sạc sẵn. Trời hồ Thung Nai về chiều dễ chuyển mát nhanh hơn đồng bằng, nên lớp áo gió đáng mang hơn tưởng. Các nguyên tắc gói ghém đồ trên yên xe máy được nhắc kỹ trong bài [cất đồ và hành lý trên xe](/ky-nang/cho-do-va-hanh-ly/), nên không lặp lại ở đây.
 
@@ -55,4 +55,4 @@ Thời tiết nên kiểm tra trước buổi đi: mùa mưa đá vôi trơn hơ
 
 ## Gợi ý nối chuyến
 
-Thung Nai hợp với lịch hai ngày một đêm, kèm thuyền ra đảo hoặc buổi chiều đạp vịt trên hồ. Ai muốn nối chuỗi cung đường có thể xem nhóm bài [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) để chọn điểm kế tiếp, hoặc khởi động bằng các vòng [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/) trước khi xách xe đi xa. Cung đường Hà Nội đi Thung Nai bằng xe máy không khó, chỉ cần được chuẩn bị đúng mức, và khi đã thuộc một lần, nó sẽ thành chuyến đi thường trực trong danh sách của bạn cho mọi mùa cuối năm.
+Thung Nai hợp với lịch hai ngày một đêm, kèm thuyền ra đảo hoặc buổi chiều đạp vịt trên hồ. Ai muốn nối chuỗi cung đường có thể xem nhóm bài [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) để chọn điểm kế tiếp, hoặc khởi động bằng các vòng [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/) trước khi xách xe đi xa. Cung đường Hà Nội đi Thung Nai bằng xe máy không khó, chỉ cần được chuẩn bị đúng mức, và khi đã thuộc một lần, nó sẽ thành chuyến đi thường trực trong danh sách của bạn cho những dịp cuối tuần có đủ hai ngày.

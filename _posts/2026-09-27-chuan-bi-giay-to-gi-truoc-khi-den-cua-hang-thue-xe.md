@@ -13,7 +13,9 @@ child_id: C-THUE-THU-TUC
 article_id: BLG-00510
 ---
 
-Khách đến cửa hàng rồi mới phát hiện thiếu giấy tờ là chuyện phổ biến: mang căn cận nhưng quên giấy phép lái, hoặc photo mờ không đọc nổi số. Để không phí một chuyến đi, hãy chuẩn bị giấy tờ cần khi thuê xe máy từ trước theo đúng danh sách trong bài này, kèm cách xử lý từng tình huống hay gặp ở Hà Nội.
+Giấy tờ cần khi thuê xe máy nên được kiểm tra ngay tại nhà: căn cước công dân hoặc giấy tờ định danh hợp lệ khác, cùng giấy phép lái xe còn hạn, đúng loại xe sắp thuê.
+
+Khách đến cửa hàng rồi mới phát hiện thiếu giấy tờ là chuyện phổ biến: mang căn cước nhưng quên giấy phép lái, hoặc photo mờ không đọc nổi số. Để không phí một chuyến đi, hãy chuẩn bị giấy tờ cần khi thuê xe máy từ trước theo đúng danh sách trong bài này, kèm cách xử lý từng tình huống hay gặp ở Hà Nội.
 
 ## Bộ giấy tờ cần khi thuê xe máy
 
@@ -22,13 +24,13 @@ Với khách cá nhân người Việt, bộ tối thiểu gồm hai loại:
 - Giấy tờ tùy thân: căn cước công dân hoặc giấy tờ định danh hợp lệ khác.
 - Giấy phép lái xe phù hợp với loại xe sắp thuê, còn hạn.
 
-Hai loại này phục vụ hai mục đích khác nhau. Giấy tờ tùy thân để cửa hàng xác nhận bạn là ai và làm căn cứ ghi biên nhận. Giấy phép lái để chứng minh bạn được quyền điều khiển loại xe đó, và thường là điều kiện bắt buộc của chính cửa hàng trước khi giao xe. Chỉ có căn cận mà không có giấy phép lái thì không cửa hàng nào giao xe cho bạn tự lái, vì rủi ro pháp lý rơi vào cả hai bên nếu có sự cố.
+Hai loại này phục vụ hai mục đích khác nhau. Giấy tờ tùy thân để cửa hàng xác nhận bạn là ai và làm căn cứ ghi biên nhận. Giấy phép lái để chứng minh bạn được quyền điều khiển loại xe đó, và thường là điều kiện bắt buộc của chính cửa hàng trước khi giao xe. Chỉ có căn cước mà không có giấy phép lái thì không cửa hàng nào giao xe cho bạn tự lái, vì rủi ro pháp lý rơi vào cả hai bên nếu có sự cố.
 
-Với khách chưa đủ tuổi có giấy phép lái xe máy nhưng vẫn cần di chuyển, phương án thực tế là thuê xe đạp điện nếu bên cho thuê có, vì nhóm xe này không đòi hỏi giấy phép lái theo cách như xe máy. Còn nếu bạn đi cùng người thân có đầy đủ giấy tờ, để người đó đứng tên thuê là cách gọn nhất, miễn là người đó là người chính điều khiển xe.
+Với khách chưa đủ tuổi có giấy phép lái xe máy thì không tự đứng tên thuê được, vì người thuê tại Nguyễn Tú cần đủ 18 tuổi trở lên. Nếu bạn đi cùng người thân có đầy đủ giấy tờ, để người đó đứng tên thuê là cách gọn nhất, miễn là người đó là người chính điều khiển xe.
 
 ## Bản gốc, bản photo và cách cửa hàng giữ giấy tờ
 
-Mỗi cửa hàng có chính sách giữ giấy tờ khác nhau: có nơi giữ bản gốc trong kỳ thuê, có nơi chỉ giữ bản photo kèm chụp ảnh. Cả hai cách đều có lý do riêng, và bạn nên hỏi chính sách này trước khi đến. Ba điểm nên làm rõ:
+Tại Nguyễn Tú, cửa hàng không giữ giấy tờ tùy thân gốc, chỉ xem và chụp lại để đối chiếu khi nhận xe. Nơi khác có chính sách giữ giấy tờ khác nhau: có nơi giữ bản gốc trong kỳ thuê, có nơi chỉ giữ bản photo kèm chụp ảnh. Cả hai cách đều có lý do riêng, và bạn nên hỏi chính sách này trước khi đến. Ba điểm nên làm rõ:
 
 - Họ giữ bản gốc hay bản photo, và trả lại ngay khi trả xe chứ.
 - Nếu giữ bản gốc, biên nhận có ghi rõ việc giữ giấy tờ nào không.
@@ -53,7 +55,7 @@ Phần giải thích rộng hơn về các loại giấy tờ liên quan tới x
 
 ## Nếu giấy tờ đang bị giữ hoặc không mang theo
 
-Tình huống thực tế hay gặp: căn cận đang làm lại, hoặc bạn ra đi vội chỉ mang điện thoại. Với căn cận đang cấp lại, giấy tờ giới thiệu tạm thời của cơ quan cấp thường được một số nơi chấp nhận, nhưng phải hỏi trước từng cửa hàng, vì chính sách khác nhau. Với giấy phép lái, không có văn bản thay thế khi lái xe, nên nếu quên thì chỉ còn cách đi lại bằng phương tiện khác, hoặc nhờ người có đủ giấy tờ đứng ra thuê.
+Tình huống thực tế hay gặp: căn cước đang làm lại, hoặc bạn ra đi vội chỉ mang điện thoại. Với căn cước đang cấp lại, giấy tờ giới thiệu tạm thời của cơ quan cấp thường được một số nơi chấp nhận, nhưng phải hỏi trước từng cửa hàng, vì chính sách khác nhau. Với giấy phép lái, không có văn bản thay thế khi lái xe, nên nếu quên thì chỉ còn cách đi lại bằng phương tiện khác, hoặc nhờ người có đủ giấy tờ đứng ra thuê.
 
 Điều không nên làm là mượn giấy tờ của người khác để thuê. Việc này khiến toàn bộ biên nhận ghi sai người chịu trách nhiệm, và khi có sự cố, cả người thuê lẫn người cho giấy tờ đều vướng vào giải thích. Rủi ro đó lớn hơn nhiều so với việc quay về lấy giấy hoặc dời lịch thuê sang hôm sau.
 

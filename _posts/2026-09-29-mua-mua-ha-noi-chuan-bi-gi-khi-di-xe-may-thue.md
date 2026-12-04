@@ -13,7 +13,9 @@ child_id: C-KY-NANG-THOI-TIET
 article_id: BLG-00836
 ---
 
-Đi xe máy mùa mưa chuẩn bị trước bao giờ cũng rẻ hơn xử lý giữa chừng, nhất là khi chiếc xe đó là xe thuê và trách nhiệm về tình trạng xe nằm ở cả hai bên. Tìm cách chuẩn bị đi xe máy mùa mưa không khó, chỉ cần chia việc theo ba mốc: trước khi nhận xe, trong lúc đi và khi mưa tới bất chợt. Bài viết này liệt kê hạng mục theo đúng ba mốc đó, dành cho người đi xe mưa Hà Nội và các khu vực lân cận trong những ngày mưa dầm.
+Đi xe máy mùa mưa chuẩn bị gì với một chiếc xe thuê ở Hà Nội? Lúc nhận, cùng người giao xe kiểm tra lốp, phanh, đèn, còi và chụp ảnh xe; trên đường, mang áo mưa kín cổ tay và túi zip cho điện thoại, giấy tờ; lúc trả, lau khô xe và báo lại sự cố nhỏ gặp giữa đường.
+
+Chuẩn bị trước bao giờ cũng rẻ hơn xử lý giữa chừng, nhất là khi chiếc xe đó là xe thuê và trách nhiệm về tình trạng xe nằm ở cả hai bên. Tìm cách chuẩn bị đi xe máy mùa mưa không khó, chỉ cần chia việc theo ba mốc: trước khi nhận xe, trong lúc đi và khi mưa tới bất chợt. Bài viết này liệt kê hạng mục theo đúng ba mốc đó, dành cho người đi xe mưa Hà Nội và các khu vực lân cận trong những ngày mưa dầm.
 
 ## Mùa mưa Hà Nội: chuẩn bị gì khi đi xe máy thuê: chia theo ba mốc
 
@@ -43,6 +45,6 @@ Với chuyến đi dài hơn, nên tranh thủ các điểm dừng có mái che 
 
 ## Xe thuê bị ướt: xử lý lúc trả xe
 
-Về đến nơi, nếu xe bị ướt nhiều, lau khô yên, khóa và các phần kim loại trước khi giao lại, vừa giữ xe bền vừa thể hiện cách dùng có trách nhiệm. Báo lại cho người nhận xe nếu gặp sự cố gì giữa đường, kể cả việc nhỏ như đèn bị vào nước, để bên thuê khắc phục và bạn không bị quy trách nhầm. Đồ đạc của mình thì kiểm tra đủ, sấy khô áo mưa trước khi cất kẻo ẩm mốc.
+Về đến nơi, nếu xe bị ướt nhiều, lau khô yên, khóa và các phần kim loại trước khi giao lại, vừa giữ xe bền vừa thể hiện cách dùng có trách nhiệm. Báo lại cho người nhận xe nếu gặp sự cố gì giữa đường, kể cả việc nhỏ như đèn bị vào nước, để bên cho thuê khắc phục và bạn không bị quy trách nhầm. Đồ đạc của mình thì kiểm tra đủ, sấy khô áo mưa trước khi cất kẻo ẩm mốc.
 
-Mùa mưa rồi cũng qua, còn danh mục chuẩn bị này giữ nguyên giá trị cho mọi mùa sau. Khi cần thuê xe máy tại Hà Nội trong những ngày mưa, bạn đọc có thể liên hệ Thuê Xe Máy Hà Nội Nguyễn Tú của Nguyễn Tú tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674. Xem thêm [Kỹ năng & tình huống](/ky-nang/) và [Thời tiết & đường sá](/ky-nang/thoi-tiet-va-duong-sa/).
+Mùa mưa rồi cũng qua, còn danh mục chuẩn bị này giữ nguyên giá trị cho mọi mùa sau. Khi cần thuê xe máy tại Hà Nội trong những ngày mưa, bạn đọc có thể liên hệ Thuê Xe Máy Hà Nội Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674. Xem thêm [Kỹ năng & tình huống](/ky-nang/) và [Thời tiết & đường sá](/ky-nang/thoi-tiet-va-duong-sa/).

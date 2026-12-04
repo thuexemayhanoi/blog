@@ -12,7 +12,7 @@ parent_id: P-PHAP-LY
 child_id: C-QUY-DINH
 article_id: BLG-00652
 ---
-Người đi xe máy ở Hà Nội dần cảm nhận các quy định về xe máy đổi theo khung pháp lý mới: từ cách đọc biển báo hiệu lệnh đến yêu cầu giữ khoảng cách, chuyển làn có tín hiệu. Khung đó là Luật Trật tự, an toàn giao thông đường bộ 2024, văn bản có hiệu lực từ đầu năm 2025 thay thế cho Luật Đường bộ đã dùng gần hai mươi năm. Bài này tóm những thay đổi người đi xe máy cần nắm, không đi vào khái niệm pháp lý hàn lâm, để bạn tự kiểm tra lại thói quen lái xe của mình.
+Người đi xe máy ở Hà Nội dần cảm nhận các quy định về xe máy đổi theo khung pháp lý mới: từ cách đọc biển báo hiệu lệnh đến yêu cầu giữ khoảng cách, chuyển làn có tín hiệu. Khung đó là Luật Trật tự, an toàn giao thông đường bộ 2024, văn bản có hiệu lực từ đầu năm 2025 thay thế Luật Giao thông đường bộ 2008. Bài này dành cho người đã quen lái theo luật cũ, tóm những thay đổi cần nắm và những nguyên tắc giữ nguyên, không đi vào khái niệm pháp lý hàn lâm, để bạn tự kiểm tra lại thói quen lái xe của mình.
 
 ## Văn bản mới và phạm vi thay đổi
 
@@ -22,8 +22,7 @@ Một hệ quả thực tế của việc đổi khung pháp lý là các bài h
 
 ## Những nhóm quy định về xe máy người lái cần nắm
 
-Dưới đây là các nhóm điểm mà ng
-ười điều khiển xe hai bánh hay vấp phải nhất theo quy định hiện hành:
+Dưới đây là các nhóm điểm mà người điều khiển xe hai bánh hay vấp phải nhất theo quy định hiện hành:
 
 - Điều kiện của người và xe: giấy phép lái xe phù hợp, đăng ký xe, tem kiểm định còn hiệu lực, bảo hiểm trách nhiệm dân sự bắt buộc.
 - Nồng độ cồn: cấm điều khiển phương tiện khi trong cơ thể có nồng độ cồn, không có khung nới lỏng cho xe hai bánh.
@@ -35,14 +34,13 @@ Cụ thể các lỗi và mức xử lý thuộc diện được điều chỉnh
 
 ## Điều gì không thay đổi
 
-Bên cạnh các điểm mới, nhiều nguyên tắc cũ vẫn nguyên vẹn: xe máy không được đi vào đường cao tốc, phải đi đúng làn phần đường quy định, người ngồi trên xe đều phải đội mũ bảo hiểm đạt chuẩn, không được giao xe cho người không đủ điều kiện điều khiển. Việc hiểu điều gì mới, điều gì giữ nguyên giúp người lái không hoang tưởng rằng mọi thói quen cũ đều vô hại, cũng không lo lắng thái quá rằng luật mới cấm cả những việc vẫn hợp lệ.
+Bên cạnh các điểm mới, nhiều nguyên tắc cũ vẫn nguyên vẹn: xe máy không được đi vào đường cao tốc, phải đi đúng làn phần đường quy định, người ngồi trên xe đều phải đội mũ bảo hiểm đạt chuẩn, không được giao xe cho người không đủ điều kiện điều khiển. Việc hiểu điều gì mới, điều gì giữ nguyên giúp người lái không chủ quan cho rằng mọi thói quen cũ đều vô hại, cũng không lo lắng thái quá rằng luật mới cấm cả những việc vẫn hợp lệ.
 
 Cách tiếp cận đúng là chia kiến thức giao thông thành hai nhóm: nhóm bất biến như đội mũ, đi đúng làn, tuân theo tín hiệu người điều khiển giao thông; và nhóm có thể thay đổi theo văn bản như mức xử lý chi tiết, phân loại biển báo. Nhóm thứ hai nên tra lại định kỳ, nhóm thứ nhất chỉ cần vận hành thành thói quen.
 
 ## Người thuê xe cần cập nhật vì sao
 
-Khách thuê xe máy thường là người ít đi đư
-ờng nhất, nghĩa là thuộc nhóm dễ không nhận ra luật đã đổi cách diễn đạt. Trước khi nhận xe, hãy chắc chắn bằng lái của bạn còn hiệu lực và đúng hạng; khi chạy đường, giữ thói quen đọc vạch kẻ và biển báo vì nhiều vị trí đã được sơn lại theo hướng dẫn mới. Với các nhóm lỗi về giấy tờ xe, người thuê cần chủ động hỏi cửa hàng về bộ giấy tờ kèm xe ngay từ lúc nhận, vì trên đường, người bị kiểm tra là người cầm lái chứ không phải chủ xe.
+Khách thuê xe máy thường là người ít chạy đường Hà Nội nhất, nghĩa là thuộc nhóm dễ không nhận ra luật đã đổi cách diễn đạt. Trước khi nhận xe, hãy chắc chắn bằng lái của bạn còn hiệu lực và đúng hạng; khi chạy đường, giữ thói quen đọc vạch kẻ và biển báo vì nhiều vị trí đã được sơn lại theo hướng dẫn mới. Với các nhóm lỗi về giấy tờ xe, người thuê cần chủ động hỏi cửa hàng về bộ giấy tờ kèm xe ngay từ lúc nhận, vì trên đường, người bị kiểm tra là người cầm lái chứ không phải chủ xe.
 
 Với khách lần đầu thuê, nên dành vài phút trước chuyến đi đọc lại các quy định cơ bản thay vì chỉ chăm chăm tới điểm đến, vì nhiều sự cố của người thuê xe liên quan trực tiếp tới giấy tờ và thói quen lái cũ chưa cập nhật.
 

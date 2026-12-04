@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claudeb-w2
 ---
 
-Khách thuê xe tháng ở trọ tầng trệt, trong ngõ sát chợ hay gần mương thoát nước thỉnh thoảng gọi cho tôi vì sáng ra đề không quay, đèn pha chập chờn hoặc xi nhan tắt hẳn. Khi mở ốp nhựa kiểm tra, khá nhiều lần thủ phạm là chuột cắn dây điện xe máy trong lúc xe đỗ qua đêm. Bài này giúp bạn nhận ra dấu hiệu sớm, phòng bằng những việc đơn giản và biết lúc nào phải báo cửa hàng.
+Nguy cơ chuột cắn dây điện xe máy để qua đêm ở nhà trọ giảm hẳn khi cốp không chứa đồ ăn, xe đỗ cách chân tường, xa thùng rác và mỗi sáng có một phút nhìn quanh xe.
+
+Khách thuê xe tháng ở trọ tầng trệt, trong ngõ sát chợ hay gần mương thoát nước thỉnh thoảng gọi cho tôi vì sáng ra đề không quay, đèn pha chập chờn hoặc xi nhan tắt hẳn. Khi mở ốp nhựa kiểm tra, khá nhiều lần thủ phạm là chuột cắn dây điện xe máy trong lúc xe đỗ qua đêm. Bài này viết cho người thuê xe theo tháng, có xe đỗ cùng một hành lang trọ nhiều tuần liền, giúp bạn nhận ra dấu hiệu sớm, phòng bằng những việc đơn giản và biết lúc nào phải báo cửa hàng.
 
 ## Vì sao chuột cắn dây điện xe máy ở khu trọ
 

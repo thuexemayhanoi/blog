@@ -12,7 +12,7 @@ parent_id: P-DU-LICH
 child_id: C-BAO-TANG
 article_id: BLG-00718
 ---
-Trải nghiệm Bảo tàng Hà Nội hợp nhất khi khách biết trước bảo tàng này khác các bảo tàng trung tâm: tòa nhà hình tháp ngược trên đường Phạm Hùng, khu Mễ Trì, vừa nơi trưng bày lịch sử Thủ đô vừa điểm chụp ảnh kiến trúc được nhiều nhóm yêu thích. Bài này xếp nên đi cùng ai, khung nào đáng chọn và cách ghép lịch cho một ngày quanh khu Nam Từ Liêm.
+Trải nghiệm Bảo tàng Hà Nội hợp nhất với gia đình có con từ tuổi tiểu học trở lên và nhóm bạn thích chụp ảnh, đi đầu giờ sáng một ngày thường, tránh thứ Hai vì bảo tàng nghỉ. Bảo tàng này khác các bảo tàng trung tâm: tòa nhà hình tháp ngược trên đường Phạm Hùng, khu Mễ Trì, vừa nơi trưng bày lịch sử Thủ đô vừa điểm chụp ảnh kiến trúc được nhiều nhóm yêu thích. Bài này dành cho khách đã biết đường tới, xếp nên đi cùng ai, khung nào đáng chọn và cách ghép lịch cho một ngày quanh khu Nam Từ Liêm.
 
 ## Trải nghiệm Bảo tàng Hà Nội nên đi cùng ai
 
@@ -22,9 +22,9 @@ Nhóm thứ hai hợp là bạn bè thích chụp ảnh: tòa tháp ngược v�
 
 ## Tham quan Bảo tàng Hà Nội lúc nào đáng đi
 
-Tham quan Bảo tàng Hà Nội lúc nào phụ thuộc lịch mở: theo trang chính thức của bảo tàng, giờ mở từ 9 giờ tới 17 giờ các ngày thứ Ba tới Chủ nhật và nghỉ thứ Hai, nên khách tránh xếp lịch rơi vào ngày đầu tuần. Giữa các ngày mở, khung đầu giờ sáng ngày thường là dễ chịu nhất: bãi xe thoáng, dòng khách lẻ, và khách có nguyên khung trước trưa cho các tầng trong nhà. Sáng cuối tuần đông gia đình và nhóm ảnh hơn, khách muốn cảnh yên nên chọn ngày trong tuần.
+Tham quan Bảo tàng Hà Nội lúc nào phụ thuộc lịch mở: theo trang chính thức của bảo tàng, giờ mở từ 9 giờ tới 17 giờ các ngày thứ Ba tới Chủ nhật và nghỉ thứ Hai, nên khách tránh xếp lịch rơi vào ngày đầu tuần. Giữa các ngày mở, khung đầu giờ sáng ngày thường là dễ chịu nhất: bãi xe thoáng, dòng khách lẻ, và khách có nguyên khung trước trưa cho các tầng trong nhà. Sáng cuối tuần đông gia đình và nhóm ảnh hơn, khách muốn cảnh yên nên chọn ngày trong tuần; nhà có con đi học chỉ rảnh cuối tuần thì tới ngay lúc mở cửa 9 giờ để đi các tầng trước khi đông.
 
-Khách xếp lịch xa hơn nên lưu ý hai điểm. Thứ nhất, bảo tàng có những đợt mở buổi tối theo thông báo riêng cho sự kiện, dịp lễ; nếu trùng dịp đó, khách có thể thưởng một khung không khí khác hẳn ngày thường, nhưng nên tra tin trước vì không phải tuần nào cũng có. Thứ hai, quãng chiều muộn khu Mễ Trì và các trục về nội đô bắt đầu dày xe, khách tính lùi giờ rời bảo tàng để khỏi kẹt dòng. Vé vào cửa theo quy định từng giai đoạn của bảo tàng, khách hỏi khi tra giờ mở và chuẩn bị tiền lẻ khi cần.
+Khách xếp lịch xa hơn nên lưu ý hai điểm. Thứ nhất, bảo tàng có những đợt mở buổi tối theo thông báo riêng cho sự kiện, dịp lễ; nếu trùng dịp đó, khách có thể thưởng một khung không khí khác hẳn ngày thường, nhưng nên tra tin trước vì không phải tuần nào cũng có. Thứ hai, quãng chiều muộn khu Mễ Trì và các trục về nội đô bắt đầu dày xe, khách tính lùi giờ rời bảo tàng để khỏi kẹt dòng. Vé Bảo tàng Hà Nội áp dụng theo quy định từng giai đoạn của bảo tàng, khách hỏi khi tra giờ mở và chuẩn bị tiền lẻ khi cần.
 
 ## Chuẩn bị cho buổi tại khu Mễ Trì
 

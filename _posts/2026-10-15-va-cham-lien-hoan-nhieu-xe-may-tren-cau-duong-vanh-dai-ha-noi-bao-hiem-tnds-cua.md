@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Va chạm liên hoàn xe máy hay xảy ra khi tắc đường, đường trơn hoặc phanh gấp trên cầu và đường vành đai Hà Nội: xe đầu dừng, xe sau đâm vào, xe thứ ba đâm tiếp, nhiều người ngã. Mỗi xe có bảo hiểm riêng nên mọi người hỏi bảo hiểm của xe nào bồi thường cho ai, chia thế nào và ai là người thứ ba. Bài đọc các Điều 3, 4, 12 và 13 của Nghị định 67/2023/NĐ-CP, nói điều bài không kết luận và gợi ý cách chuẩn bị. Bài đọc đến ngày 21/10/2026 và quy định có thể được sửa đổi. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
+Trong va chạm liên hoàn xe máy, bảo hiểm TNDS được tính theo từng xe: theo Nghị định 67/2023/NĐ-CP, mỗi xe ứng với một hợp đồng bảo hiểm bắt buộc, bồi thường chia theo mức độ lỗi của từng chủ xe và tổng không vượt giới hạn trách nhiệm, còn người thứ ba, theo câu chữ Điều 3, cũng xét theo từng xe. Bài này dành cho câu hỏi bảo hiểm và hồ sơ sau vụ việc; các bước tại hiện trường chỉ nêu ngắn ở một mục.
+
+Kiểu va chạm này hay xảy ra khi tắc đường, đường trơn hoặc phanh gấp trên cầu và đường vành đai Hà Nội: xe đầu dừng, xe sau đâm vào, xe thứ ba đâm tiếp, nhiều người ngã. Mỗi xe có bảo hiểm riêng nên mọi người hỏi bảo hiểm của xe nào bồi thường cho ai, chia thế nào và ai là người thứ ba. Bài đọc các Điều 3, 4, 12 và 13 của Nghị định 67/2023/NĐ-CP, nói điều bài không kết luận và gợi ý cách chuẩn bị. Bài đọc đến ngày 21/10/2026 và quy định có thể được sửa đổi. Đây là thông tin chung, không thay tư vấn pháp lý riêng.
 
 Bài không nêu số tiền bồi thường, không nêu phí bảo hiểm và không đánh giá trường hợp của ai. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 

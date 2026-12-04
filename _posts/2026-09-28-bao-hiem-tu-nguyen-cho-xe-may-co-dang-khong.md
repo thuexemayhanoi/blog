@@ -13,13 +13,13 @@ child_id: C-BAO-HIEM
 article_id: BLG-00626
 ---
 
-Bảo hiểm tự nguyện xe máy có đáng mua không là câu hỏi của người đi xe cẩn thận: bảo hiểm bắt buộc ai cũng có trên xe, nhưng khi bản thân chiếc xe hoặc người lái bị thiệt hại thì ai chi trả. Bài viết này phân tích bảo hiểm tự nguyện chi trả gì, khác bảo hiểm bắt buộc chỗ nào, và khi nào việc mua nó thực sự hợp lý.
+Bảo hiểm tự nguyện xe máy có đáng mua không là câu hỏi của người đi xe cẩn thận: bảo hiểm bắt buộc ai cũng có trên xe, nhưng khi bản thân chiếc xe hoặc người lái bị thiệt hại thì ai chi trả. Các phần dưới đây giúp chủ xe cân nhắc bảo hiểm tự nguyện chi trả gì, khác bảo hiểm bắt buộc chỗ nào, và khi nào việc mua nó thực sự hợp lý.
 
 ## Phân biệt hai lớp bảo hiểm
 
 Trước hết cần tách bạch hai khái niệm hay bị nhầm lẫn. Bảo hiểm bắt buộc trách nhiệm dân sự, quy định tại Nghị định 67/2023/NĐ-CP có hiệu lực từ ngày 06/09/2023, chỉ chi trả cho thiệt hại mà xe của bạn gây ra cho bên thứ ba trong giới hạn trách nhiệm theo nghị định, ví dụ thiệt hại về sức khỏe, tính mạng của người bị tai nạn do xe gây ra. Loại này không chi trả cho hư hỏng của chính chiếc xe và thương tích của người lái. Bạn có thể xem lại chi tiết trong bài [bảo hiểm trách nhiệm dân sự xe máy là gì](/an-toan-phap-ly/bao-hiem/).
 
-Bảo hiểm tự nguyện là lớp bổ sung do chủ xe tự quyết định mua, phổ biến nhất là bảo hiểm vật chất xe: khi xe bị hư hỏng do va chạm, cháy, hoặc một số rủi ro theo điều khoản hợp đồng, doanh nghiệp bảo hiểm chi trả chi phí sửa chữa trong phạm vi và mức khấu trừ đã thỏa thuận. Ngoài ra thị trường còn có các gói tự nguyện bảo hiểm tai nạn người ngồi trên xe. Phí, mức chi trả và điều khoản loại trừ thay đổi theo từng doanh nghiệp bảo hiểm, nên bạn đọc kỹ đề nghị bảo hiểm trước khi ký.
+Bảo hiểm xe máy tự nguyện là lớp bổ sung do chủ xe tự quyết định mua, phổ biến nhất là bảo hiểm vật chất xe: khi xe bị hư hỏng do va chạm, cháy, hoặc một số rủi ro theo điều khoản hợp đồng, doanh nghiệp bảo hiểm chi trả chi phí sửa chữa trong phạm vi và mức khấu trừ đã thỏa thuận. Ngoài ra thị trường còn có các gói tự nguyện bảo hiểm tai nạn người ngồi trên xe. Phí, mức chi trả và điều khoản loại trừ thay đổi theo từng doanh nghiệp bảo hiểm, nên bạn đọc kỹ đề nghị bảo hiểm trước khi ký.
 
 ## Có đáng mua hay không: nhìn vào hoàn cảnh
 

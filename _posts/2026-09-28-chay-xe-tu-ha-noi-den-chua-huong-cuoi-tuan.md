@@ -13,7 +13,7 @@ child_id: C-CD-CUOI-TUAN
 article_id: BLG-00757
 ---
 
-Chạy xe đến Chùa Hương là chuyến cuối tuần ngắn mà đậm chất đi lễ của khách Hà Nội: điểm đến thuộc huyện Mỹ Đức phía tây nam thành phố, quãng đường chỉ chừng sáu mươi cây số, một buổi đi là tới, phần lớn lộ trình chạy qua vùng quê thoáng. Vào mùa lễ hội, cung này đông xe một cách đặc biệt, vì vậy biết chọn giờ, biết mặt đường và biết cách xử lý dòng người đi lễ quan trọng không kém việc sắp đồ cúng. Bài này đi từ tuyến, khung giờ cho đến lưu ý gửi xe và giữ an toàn khi đi mùa đông khách.
+Chạy xe đến Chùa Hương là chuyến cuối tuần ngắn mà đậm chất đi lễ của khách Hà Nội: điểm đến thuộc huyện Mỹ Đức phía tây nam thành phố, quãng đường chỉ chừng sáu mươi cây số, một buổi đi là tới, phần lớn lộ trình chạy qua vùng quê thoáng. Vào mùa lễ hội, cung này đông xe một cách đặc biệt, vì vậy biết chọn giờ, biết mặt đường và biết cách xử lý dòng người đi lễ quan trọng không kém việc sắp đồ cúng. Bài này dành cho người tự cầm lái chở gia đình đi lễ cuối tuần: mặt đường từng chặng từ phố ra quốc lộ rồi vào đoạn cong chân đồi Mỹ Đức, giờ xuất phát, và cách đi theo dòng xe đi lễ lúc vào bến cũng như lúc về chiều.
 
 ## Vì sao Chùa Hương hợp chạy xe máy cuối tuần
 
@@ -39,7 +39,7 @@ Trẻ nhỏ ngồi sau trên chuyến dài, khách dừng sớm hơn người l�
 
 ## Đi xe mùa lễ và cách xử lý dòng người
 
-Mùa lễ, khách xuất phát càng sớm càng chủ động: đi trước bảy giờ sáng, khách đến bến trước giờ cao điểm ngược dòng khách từ các tỉnh. Ở khu bến, khách gửi xe ở bãi lớn có người trông, lấy vé, nhớ vị trí theo khu vì bãi mùa lễ rất rộng. Đồ mang theo nên gọn: một túi nhỏ đồ lễ, nước, mũ; phần còn lại để trong cốp khóa.
+Mùa lễ, khách xuất phát càng sớm càng chủ động: đi trước bảy giờ sáng, khách đến bến trước giờ cao điểm ngược dòng khách từ các tỉnh. Khách thuê xe muốn đi sớm như vậy nên nhận xe từ chiều hoặc tối hôm trước, vì Nguyễn Tú mở cửa từ 09:00 đến 21:00 và không giao xe ngoài giờ. Ở khu bến, khách gửi xe ở bãi lớn có người trông, lấy vé, nhớ vị trí theo khu vì bãi mùa lễ rất rộng. Đồ mang theo nên gọn: một túi nhỏ đồ lễ, nước, mũ; phần còn lại để trong cốp khóa.
 
 Khi về chiều, dòng xe rời cụm chùa dồn về trục chính, khách không chen lấn ngược, cứ theo hàng máy mà về, phần đông sẽ tản sau mười lăm hai mươi phút. Khách nhóm đông nên hẹn trước điểm tập trung, tránh vừa chạy vừa quay lại gọi nhau giữa khu đông người. Trẻ nhỏ và người lớn tuổi đi cùng, khách chặng cuối giảm tốc hơn thói quen, đỗ xe nghỉ nhiều lần ngắn thay vì một lần dài.
 

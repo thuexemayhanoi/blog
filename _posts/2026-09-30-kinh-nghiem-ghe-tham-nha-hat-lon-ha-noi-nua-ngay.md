@@ -13,7 +13,9 @@ child_id: C-DIEM-DEN
 article_id: BLG-01010
 ---
 
-Kinh nghiệm đi Nhà hát Lớn Hà Nội trong nửa ngày khá đặc biệt so với các điểm khác trong cụm trung tâm: phần đáng xem nhất của Nhà hát lại là không gian xung quanh nó, quảng trường, dải phố sách và quãng ven hồ nối liền, chứ không gói trong một khu tham quan khép kín. Điều này khiến việc xếp lịch nhẹ nhàng hơn: bạn gần như không bao giờ đến trễ ở đây, chỉ có lịch trình chạy nhanh hay chậm theo nhịp đi bộ của mình.
+Kinh nghiệm đi Nhà hát Lớn Hà Nội trong nửa ngày gói gọn ở một vòng đi bộ: gửi xe một lần, mở đầu ở quảng trường, sang dải phố sách, kết ở mé hồ, vào khung sáng sớm hoặc chiều muộn. Lịch trình dưới đây dành cho người cần biết xem gì trước, đi giờ nào; đường chạy xe tới nơi là chủ đề riêng.
+
+Nửa ngày ở đây khá đặc biệt so với các điểm khác trong cụm trung tâm: phần đáng xem nhất của Nhà hát lại là không gian xung quanh nó, quảng trường, dải phố sách và quãng ven hồ nối liền, chứ không gói trong một khu tham quan khép kín. Điều này khiến việc xếp lịch nhẹ nhàng hơn: bạn gần như không bao giờ đến trễ ở đây, chỉ có lịch trình chạy nhanh hay chậm theo nhịp đi bộ của mình.
 
 ## Kinh nghiệm đi Nhà hát Lớn Hà Nội: bắt đầu từ quảng trường
 
@@ -49,7 +51,7 @@ Một khác biệt nữa của cuối tuần: phần xe quanh quảng trường 
 
 ## Gửi xe và những việc chuẩn bị nhỏ
 
-Gửi xe quanh khu tương tự mọi điểm trung tâm: chọn bãi gần hướng đi bộ, giữ nguyên một chỗ trọn buổi; chi tiết cách chọn bãi giữ xe an toàn đã tổng hợp trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/). Đồ mang theo nên tối giản: mũ gọn, nước nhỏ, và giày êm, vì phần lớn buổi là đi bộ trên mặt lát quanh quảng trường và ven hồ. Nếu đi bằng xe thuê từ xa, các gợi ý [thuê xe máy theo ngày](/thue-xe/thue-ngay/) giúp chốt phương án cho cả ngày.
+Với lịch nửa ngày, gửi xe chỉ cần một nguyên tắc: chọn bãi gần hướng đi bộ, giữ nguyên một chỗ trọn buổi; chi tiết cách chọn bãi giữ xe an toàn đã tổng hợp trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/). Đồ mang theo nên tối giản: mũ gọn, nước nhỏ, và giày êm, vì phần lớn buổi là đi bộ trên mặt lát quanh quảng trường và ven hồ. Nếu đi bằng xe thuê từ xa, các gợi ý [thuê xe máy theo ngày](/thue-xe/thue-ngay/) giúp chốt phương án cho cả ngày.
 
 Trường hợp gặp mưa giữa buổi cũng dễ xử lý ở khu này: các phố quanh quảng trường nhiều nhà có hiên sâu, và một số quán có tầng để ngồi ngắm mưa. Chờ một lát, phần lát đá quanh quảng trường ráo nhanh sau mưa, và khung sau mưa lại là lúc mặt đường phản chiếu đèn lên rất đẹp.
 

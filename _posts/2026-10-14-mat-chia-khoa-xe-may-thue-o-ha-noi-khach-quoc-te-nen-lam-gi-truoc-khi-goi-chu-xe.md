@@ -15,7 +15,9 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Mất chìa khóa xe máy thuê giữa một thành phố lạ, không nói được tiếng Việt, đứng cạnh chiếc xe không nổ máy được: đây là lúc nhiều khách quốc tế hoảng nhất trong cả chuyến đi. Phản xạ đầu tiên thường là gọi ngay cho chủ xe, nhưng một cuộc gọi vội, nói lẫn hai thứ tiếng, không biết mình đang ở đâu, thường chỉ làm mọi việc chậm hơn. Bài này đi theo thứ tự những việc nên làm trong mười lăm, hai mươi phút đầu, để khi liên lạc với chủ xe bạn đã có đủ thông tin và chiếc xe vẫn nằm yên an toàn.
+Mất chìa khóa xe máy thuê ở Hà Nội, khách quốc tế nên làm bốn việc trước khi gọi chủ xe: lục tìm theo thứ tự, giữ xe an toàn tại chỗ, ghim vị trí trên Google Maps và soạn sẵn tin nhắn kèm biển số, ảnh xe.
+
+Giữa một thành phố lạ, không nói được tiếng Việt, đứng cạnh chiếc xe không nổ máy được: đây là lúc nhiều khách quốc tế hoảng nhất trong cả chuyến đi. Phản xạ đầu tiên thường là gọi ngay cho chủ xe, nhưng một cuộc gọi vội, nói lẫn hai thứ tiếng, không biết mình đang ở đâu, thường chỉ làm mọi việc chậm hơn. Các bước dưới đây dành cho mười lăm, hai mươi phút đầu, khi khó nhất là ngôn ngữ và vị trí, chưa phải chuyện chìa dự phòng hay chi phí, để khi liên lạc với chủ xe bạn đã có đủ thông tin và chiếc xe vẫn nằm yên an toàn.
 
 ## Mất chìa khóa xe máy thuê: dừng lại và lục tìm theo thứ tự
 
@@ -71,7 +73,7 @@ Bạn có thể dùng câu tiếng Việt ngắn này rồi bổ sung chi tiết
 
 ## Gọi chủ xe vào lúc nào và nói gì
 
-Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 tới 21:00. Trong giờ này, gửi tin nhắn trước rồi gọi ngay sau đó để chủ xe mở tin ra xem cùng lúc. Cách xử lý tiếp theo, có mang chìa dự phòng tới được không, thời gian và chi phí ra sao, đều cần chủ xe xác nhận trực tiếp với bạn; đừng tự suy ra từ lời người khác.
+Tiệm Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, số điện thoại 0942 467 674, mở cửa từ 09:00 tới 21:00. Trong giờ này, gửi tin nhắn trước rồi gọi ngay sau đó để chủ xe mở tin ra xem cùng lúc. Cách xử lý tiếp theo, có mang chìa dự phòng tới được không, thời gian và chi phí ra sao, đều cần chủ xe xác nhận trực tiếp với bạn; đừng tự suy ra từ lời người khác.
 
 Nếu sự việc xảy ra sau 21:00, đừng cố tìm cách nổ máy. Gửi xe vào bãi có trông qua đêm, giữ vé cẩn thận, gửi tin nhắn đủ ý như trên rồi về nghỉ. Sáng hôm sau liên hệ lại trong giờ mở cửa để thống nhất cách lấy xe.
 

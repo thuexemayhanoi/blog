@@ -13,6 +13,8 @@ child_id: C-THUE-THANG
 article_id: BLG-00525
 ---
 
+Muốn gia hạn thuê xe máy theo tháng, tức ký tiếp một kỳ tháng nữa khi hợp đồng dài hạn sắp hết, bạn cần nhắc chủ xe trước ba đến năm ngày, cùng kiểm tra và chụp lại hiện trạng xe, rồi chốt giá và ngày bắt đầu kỳ mới bằng tin nhắn. Việc này khác với xin dùng xe thêm một hai ngày sau chuyến đi ngắn, vì kỳ tháng mới kéo theo cả giá, lịch thanh toán và mốc hiện trạng xe mới.
+
 Thuê xe máy theo tháng đã quen thuộc với người sống và làm việc ở Hà Nội, nhưng đến cuối kỳ hợp đồng, nhiều người mới luống cuống vì không biết gia hạn thuê xe máy theo hướng nào cho đúng. Gia hạn nghe qua chỉ là việc nói thêm một câu "thuê tiếp tháng nữa", nhưng nếu làm thiếu bước kiểm tra lại xe hay không chốt lại điều khoản, kỳ thuê tiếp theo dễ nảy sinh hiểu lầm về giá, về tình trạng xe và cả trách nhiệm hư hỏng.
 
 Bài này đi qua từng bước của việc kéo dài hợp đồng thuê xe, từ thời điểm nên nhắc chủ xe cho tới những gì cần kiểm tra và chốt lại bằng văn bản trước khi kỳ mới bắt đầu.
@@ -51,4 +53,4 @@ Lỗi thứ tư cũng đáng nói: gia hạn miệng nhưng không nói rõ kỳ
 
 Trước khi kỳ mới chạy, hãy thanh toán dứt điểm kỳ cũ nếu hợp đồng thanh toán theo tháng trước. Trả tiền kỳ cũ rõ ràng rồi mới chuyển sang kỳ mới giúp sổ sách hai bên gọn gàng, tránh chuyện bù trừ qua lại về sau. Nếu thuê dài hạn nhiều tháng, hãy hỏi chủ xe về lịch thanh toán cố định, ví dụ trả vào đầu tháng, để không phải nhớ từng đợt.
 
-Khi mọi thứ đã rõ, bạn chỉ cần giữ liên lạc với chủ xe trong suốt kỳ mới và báo ngay khi xe có dấu hiệu bất thường, đúng như gợi ý trong bài [dấu hiệu xe thuê cần báo cửa hàng ngay](/chia sẻ/2026/09/18/dau-hieu-xe-thue-can-bao-cua-hang-ngay/). Cần trao đổi về kỳ hạn hoặc muốn ghé cửa hàng gần cầu Nguyễn Văn Cừ để gặp trực tiếp, xem thông tin tại trang [liên hệ](/lien-he/). Trang chủ đề [thuê xe máy](/thue-xe/) và mục [thuê xe theo tháng](/thue-xe/thue-thang/) cũng tổng hợp nhiều bài về thuê dài hạn để bạn tham khảo trước lần gia hạn tiếp theo.
+Khi mọi thứ đã rõ, bạn chỉ cần giữ liên lạc với chủ xe trong suốt kỳ mới và báo ngay khi xe có dấu hiệu bất thường, đúng như gợi ý trong bài [dấu hiệu xe thuê cần báo cửa hàng ngay](/chia sẻ/2026/09/18/dau-hieu-xe-thue-can-bao-cua-hang-ngay/). Cần trao đổi về kỳ hạn hoặc muốn ghé cửa hàng Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên để gặp trực tiếp, xem thông tin tại trang [liên hệ](/lien-he/). Trang chủ đề [thuê xe máy](/thue-xe/) và mục [thuê xe theo tháng](/thue-xe/thue-thang/) cũng tổng hợp nhiều bài về thuê dài hạn để bạn tham khảo trước lần gia hạn tiếp theo.
