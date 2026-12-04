@@ -50,7 +50,9 @@ Về giấy tờ, việc đổi xe cần được phản ánh trên văn bản: 
 
 Có những tình huống đổi xe không đáng. Nếu kỳ thuê chỉ còn một ngày và nhu cầu mới chỉ kéo dài vài giờ, gọi xe công nghệ cho phần chặng đặc biệt đó thường gọn hơn đổi xe. Nếu dòng xe mong muốn không có sẵn, cân nhắc dòng tương đương thay vì chờ, vì thời gian chờ cũng là chi phí. Và nếu lý do đổi chỉ là muốn trải nghiệm dòng khác, hãy để ý đó cho lần thuê sau, ghi lại để tham khảo khi đặt xe lần tới.
 
-Cách tốt nhất để giảm nhu cầu đổi xe là chọn đúng từ đầu. Trước khi nhận xe, dành vài phút hình dung cả kỳ thuê: đi đâu, chở ai, chạy bao xa, vào khung giờ nào. Câu hỏi đơn giản này lọc bỏ phần lớn các lựa chọn sai, và các dòng xe phù hợp với từng nhu cầu đã được so sánh trong bài [xe số, xe ga hay xe 50cc nên chọn loại nào]({{ site.baseurl }}{% post_url 2026-09-13-xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao %}/). Mức giá tham khảo của từng dòng được liệt kê trong [bảng giá thuê xe]( {{ '/bang-gia/' | relative_url }}) để bạn cân đối từ đầu.
+Cách tốt nhất để giảm nhu cầu đổi xe là chọn đúng từ đầu. Trước khi nhận xe, dành vài phút hình dung cả kỳ thuê: đi đâu, chở ai, chạy bao xa, vào khung giờ nào. Câu hỏi đơn giản này lọc bỏ phần lớn các lựa chọn sai, và các dòng xe phù hợp với từng nhu cầu đã được so sánh trong bài [xe số, xe ga hay xe 50cc nên chọn loại nào]({{ site.baseurl }}{% post_url 2026-09-13-xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao %}/).
+
+Mức giá tham khảo của từng dòng được liệt kê trong [bảng giá thuê xe]( {{ '/bang-gia/' | relative_url }}) để bạn cân đối từ đầu.
 
 ## Tóm lại
 
