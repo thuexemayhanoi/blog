@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1335,
+  "word_count": 1377,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-16-dung-xe-may-tha-flycam-quay-cung-deo-tam-dao-ba-vi-khi-di-phuot-luat-giao-thong.md",
-  "content_sha256": "cc8208e6762b482b0f372668b00e227bee06aa78587ff43bcaef34e8c7ff8745",
+  "content_sha256": "e39723827f4a96658e5c4d4a3d9deb9ddfb80f0ffb546c99d2f3f0cfd80a7417",
   "matrix_row_sha256": "fb3abb72417db352d1ed35e5cbac81bb1aa4ffb08c0e7c3dc540ef9880833c96",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,18 +57,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "Phân loại xe 50cc, căn cước, giấy phép bay dân dụng và sát hạch A",
-    "reason": "Lô 16: xử lý hồi quy ISS-03 và 3 TODO P1 theo văn bản hiện hành, không đổi trường khóa.",
-    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: P1 pháp lý, optimize, ISS-03 và hồi quy",
-    "batch_id": "20261204-p1-legal-links-16",
-    "revised_at": "2026-12-04T01:43:25+00:00",
-    "previous_evidence_sha256": "335c41d92856f48cbaadea9c2a5ca6ee5997b8d2a71bf4a42a8712293c1f96b9",
-    "previous_content_sha256": "f72512be16f7db07407d5a086071075824ce8be4816bd193d08a9fb15942b798",
+    "purpose": "seo-autopilot-ultra FOLLOWUP-233 (applied)",
+    "reason": "Bản áp thực tế của followup-after-pr233-2026-12-04.json sau khi rà lại từng sửa trên văn bản main daf27b24. Plan lần đầu: 17/22 đủ điều kiện, 5 REGRESSION (BLG-04563, 04587, 04588, 04637 vượt word_count ±15% word_target; BLG-05157 đoạn >160 từ). Không hạ chuẩn: rút gọn đúng 5 bài bằng cách bỏ mệnh đề phụ (ghi chú NĐ 238/2026 ở câu trích Điều 7, vì business-facts xác nhận NĐ 238 không sửa Điều 7; ghi chú 'không bị NĐ 238 sửa' ở BLG-05157; diễn đạt gọn khoản 2 Điều 10 NĐ 69 và điểm d khoản 2 Điều 18 NĐ 168), bỏ sửa nguồn thứ hai của BLG-04637; ý pháp lý giữ nguyên.",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-followup",
+    "revised_at": "2026-12-04T10:09:09+00:00",
+    "previous_evidence_sha256": "5e0752c83846d3003587690486ae2fc29637039a170d6341d8d94e4118d3b55d",
+    "previous_content_sha256": "cc8208e6762b482b0f372668b00e227bee06aa78587ff43bcaef34e8c7ff8745",
     "previous_matrix_row_sha256": "fb3abb72417db352d1ed35e5cbac81bb1aa4ffb08c0e7c3dc540ef9880833c96",
-    "new_content_sha256": "cc8208e6762b482b0f372668b00e227bee06aa78587ff43bcaef34e8c7ff8745",
-    "edit_count": 4,
-    "edits_sha256": "c50a5b032c4da92e979f19974f7a67189f921ff0f626653cda17da5d78f33984",
-    "chars_changed": 1234,
+    "new_content_sha256": "e39723827f4a96658e5c4d4a3d9deb9ddfb80f0ffb546c99d2f3f0cfd80a7417",
+    "edit_count": 5,
+    "edits_sha256": "1ef254fa60c79e0e5fbf12aa3103671b6474e20dbebbebf9007a631267ca7758",
+    "chars_changed": 857,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -81,11 +81,47 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "f541bd3caeb6f5df92791e071688afa23228d79b",
+    "tool_commit": "951c6a0944adcd76b9abbb332edb9fee7bba3baa",
     "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "Phân loại xe 50cc, căn cước, giấy phép bay dân dụng và sát hạch A",
+        "reason": "Lô 16: xử lý hồi quy ISS-03 và 3 TODO P1 theo văn bản hiện hành, không đổi trường khóa.",
+        "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: P1 pháp lý, optimize, ISS-03 và hồi quy",
+        "batch_id": "20261204-p1-legal-links-16",
+        "revised_at": "2026-12-04T01:43:25+00:00",
+        "previous_evidence_sha256": "335c41d92856f48cbaadea9c2a5ca6ee5997b8d2a71bf4a42a8712293c1f96b9",
+        "previous_content_sha256": "f72512be16f7db07407d5a086071075824ce8be4816bd193d08a9fb15942b798",
+        "previous_matrix_row_sha256": "fb3abb72417db352d1ed35e5cbac81bb1aa4ffb08c0e7c3dc540ef9880833c96",
+        "new_content_sha256": "cc8208e6762b482b0f372668b00e227bee06aa78587ff43bcaef34e8c7ff8745",
+        "edit_count": 4,
+        "edits_sha256": "c50a5b032c4da92e979f19974f7a67189f921ff0f626653cda17da5d78f33984",
+        "chars_changed": 1234,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "base": "INTACT",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "f541bd3caeb6f5df92791e071688afa23228d79b",
+        "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

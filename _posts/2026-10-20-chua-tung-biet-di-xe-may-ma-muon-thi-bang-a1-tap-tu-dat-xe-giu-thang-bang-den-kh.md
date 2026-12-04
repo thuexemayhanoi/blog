@@ -22,10 +22,10 @@ Mình gặp không ít người lớn ở Hà Nội cùng một nỗi lo: chưa 
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 không đòi bạn biết đi xe trước khi đăng ký học, nhưng có ba điểm cần nắm:
 
 - **Khoản 1 và khoản 2 Điều 60:** muốn được cấp giấy phép lái xe phải được đào tạo lý thuyết và thực hành theo chương trình, tại cơ sở đào tạo lái xe hoặc hình thức khác do Chính phủ quy định.
-- **Điểm b khoản 1 Điều 59:** đủ 18 tuổi mới được lái xe hạng A1.
+- **Điểm b khoản 1 Điều 59:** đủ 18 tuổi trở lên mới được cấp giấy phép lái xe hạng A1.
 - **Khoản 1 Điều 56:** người lái xe tham gia giao thông phải có giấy phép lái xe còn hiệu lực, phù hợp loại xe.
 
-Vì vậy, chưa có bằng thì không chạy ra đường "cho quen", kể cả ngõ nhỏ hay đường làng; bài [chỉ đi quanh khu đô thị hay đường làng có cần bằng không](/an-toan-phap-ly/2026/10/15/chi-di-xe-may-quanh-khu-do-thi-hay-duong-lang-ngoai-thanh-ha-noi-co-can-giay-phe/) giải thích kỹ. Lỗi không có giấy phép bị xử phạt theo Nghị định 168/2024/NĐ-CP, và người giao xe cho bạn cũng có thể bị xử lý, như phân tích ở bài [đưa xe cho người chưa có bằng cầm lái](/an-toan-phap-ly/2026/10/15/dua-xe-may-thue-cho-ban-di-cung-chua-co-bang-lai-cam-lai-nguoi-thue-va-nguoi-lai/).
+Vì vậy, chưa có bằng thì không chạy ra đường "cho quen", kể cả ngõ nhỏ hay đường làng; bài [chỉ đi quanh khu đô thị hay đường làng có cần bằng không](/an-toan-phap-ly/2026/10/15/chi-di-xe-may-quanh-khu-do-thi-hay-duong-lang-ngoai-thanh-ha-noi-co-can-giay-phe/) giải thích kỹ. Lỗi không có giấy phép bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP, và người giao xe cho bạn cũng có thể bị xử lý, như phân tích ở bài [đưa xe cho người chưa có bằng cầm lái](/an-toan-phap-ly/2026/10/15/dua-xe-may-thue-cho-ban-di-cung-chua-co-bang-lai-cam-lai-nguoi-thue-va-nguoi-lai/).
 
 ## Chọn nơi tập hợp pháp và an toàn ở Hà Nội
 
@@ -98,7 +98,7 @@ Nếu chưa có xe riêng để tập tiếp, cửa hàng Nguyễn Tú ở 112 N
 ## Nguồn tham khảo
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194): Điều 56, 59, 60 và 61; bản [hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
-- [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ.
+- [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026).
 - [Thông tư số 108/2026/TT-BCA](https://vanban.chinhphu.vn/?pageid=27160&docid=218725) về sát hạch, cấp giấy phép lái xe; xem Điều 41, nhất là khoản 2 về thời điểm áp dụng từng phần và quy định chuyển tiếp.
 
 Nội dung sát hạch và mức xử phạt có thể thay đổi; hãy kiểm tra văn bản mới nhất và hỏi cơ sở đào tạo trước khi thi.

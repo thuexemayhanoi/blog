@@ -55,7 +55,7 @@ Nếu xe mới phải chờ thủ tục mà ngày nào cũng đi làm từ Gia L
 
 ## Tem nhận diện biển trúng đấu giá
 
-Khoản 5 Điều 37 Thông tư 79 ghi biển trúng đấu giá "có gắn tem nhận diện nền màu đỏ và màu vàng, chữ màu xanh", mẫu ĐKX15. Khi nhận biển, kiểm tra tem đã dán và dãy số khớp quyết định xác nhận. Biển hoặc tem hỏng, mất thì khoản 3 Điều 30 dẫn tới thủ tục đổi, cấp lại như biển thường; đừng tự in tem hay sửa biển.
+Khoản 5 Điều 37 Thông tư 79 ghi biển trúng đấu giá "có gắn tem nhận diện nền màu đỏ và màu vàng, chữ màu xanh", mẫu ĐKX15. Khi nhận biển, kiểm tra tem đã dán và dãy số khớp quyết định xác nhận. Biển số hoặc giấy đăng ký hỏng, mất thì khoản 3 Điều 30 dẫn tới thủ tục đổi, cấp lại theo quy định; đừng tự in tem hay sửa biển.
 
 ## Bán xe kèm biển trúng đấu giá hay giữ lại số biển
 
@@ -78,7 +78,7 @@ Giữ được bao lâu thì Điều 30 không ghi. Điểm b khoản 3 Điều 
 ## Văn bản để đối chiếu
 
 - [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 36 khoản 3; Điều 37 khoản 1; Điều 38; Điều 39 khoản 6.
-- Thông tư 79/2024/TT-BCA, [văn bản hợp nhất 41/VBHN-BCA](https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm) trên Báo điện tử Chính phủ, cập nhật đến Thông tư 51/2025/TT-BCA: Điều 3, 6, 7, 28, 29, 30, 37.
+- Thông tư 79/2024/TT-BCA, [văn bản hợp nhất 41/VBHN-BCA](https://xaydungchinhsach.chinhphu.vn/van-ban-hop-nhat-thong-tu-quy-dinh-ve-cap-thu-hoi-chung-nhan-dang-ky-xe-bien-so-xe-co-gioi-xe-may-chuyen-dung-119251114070809667.htm) trên Báo điện tử Chính phủ, cập nhật đến Thông tư 51/2025/TT-BCA (chưa gồm Thông tư 37/2026/TT-BCA, 62/2026/TT-BCA): Điều 3, 6, 7, 28, 29, 30, 37.
 
 Quy định có thể thay đổi, hãy đối chiếu văn bản mới nhất hoặc hỏi cơ quan đăng ký xe trước khi làm thủ tục.
 

@@ -36,12 +36,12 @@ Khi việc thế chấp đã được đăng ký, nó có hiệu lực với c�
 
 ## Dấu hiệu trên giấy tờ
 
-**Người bán chỉ có bản sao giấy đăng ký.** Luật Trật tự, an toàn giao thông đường bộ, Điều 56, cho phép người lái xe đang thế chấp mang bản sao chứng nhận đăng ký có chứng thực kèm bản gốc giấy xác nhận của tổ chức tín dụng. Bộ luật Dân sự, Điều 323, cho bên nhận thế chấp quyền giữ giấy tờ tài sản. Nếu người bán chỉ đưa ra bản sao kèm giấy của ngân hàng, thì xác minh với bên cấp. Bản photo không đủ để kết luận xe đang thế chấp.
+**Người bán chỉ có bản sao giấy đăng ký.** Luật Trật tự, an toàn giao thông đường bộ, Điều 56, cho phép người lái xe đang thế chấp mang bản sao chứng nhận đăng ký có chứng thực kèm bản gốc giấy xác nhận của tổ chức tín dụng. Bộ luật Dân sự, Điều 323, cho bên nhận thế chấp quyền giữ giấy tờ liên quan đến tài sản thế chấp khi các bên có thỏa thuận. Nếu người bán chỉ đưa ra bản sao kèm giấy của ngân hàng, thì xác minh với bên cấp. Bản photo không đủ để kết luận xe đang thế chấp.
 
 Các dấu hiệu khác cần cảnh giác:
 
-- **Giá rẻ bất thường**, đề nghị "mua giấy tay", "không sang tên", "bao tranh chấp". Công an TP Hồ Chí Minh tháng 9/2026 cảnh báo người dân thận trọng với "xe ngân", tức xe mua bằng vốn vay.
-- **Giấy đăng ký mới được cấp lại** trên chiếc xe mua trả góp. Nghị định 168/2024/NĐ-CP, Điều 32, xử phạt chủ xe khai báo không đúng sự thật để được cấp lại giấy đăng ký; báo mất giấy trong khi ngân hàng đang giữ bản gốc là một kiểu gian dối cần hỏi rõ.
+- **Giá rẻ bất thường**, đề nghị "mua giấy tay", "không sang tên", "bao tranh chấp". Hãy đặc biệt thận trọng với "xe ngân", cách gọi xe mua bằng vốn vay, thường do bên cho vay giữ bản gốc giấy đăng ký.
+- **Giấy đăng ký mới được cấp lại** trên chiếc xe mua trả góp. Nghị định 168/2024/NĐ-CP (sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP), điểm c khoản 8 Điều 32, xử phạt chủ xe mô tô, xe gắn máy khai báo không đúng sự thật để được cấp lại giấy đăng ký; báo mất giấy trong khi ngân hàng đang giữ bản gốc là một kiểu gian dối cần hỏi rõ.
 - **Đề nghị "trả góp tiếp phần còn lại".** Theo Bộ luật Dân sự, Điều 370, chuyển giao nghĩa vụ trả nợ cần bên cho vay đồng ý. Trả tiếp hộ không biến bạn thành chủ xe; xe vẫn đứng tên người bán.
 
 Điểm c khoản 7 Điều 33 Thông tư 79/2024/TT-BCA áp dụng khi tổ chức tín dụng bán xe để thu hồi nợ. Xe đã đăng ký mà không còn chứng nhận đăng ký thì cần xác nhận của tổ chức tín dụng. Đừng áp điều này cho mọi giao dịch cá nhân. Nếu bên cho vay giữ giấy tờ, hỏi ai nhận lại bản gốc và khi nào trước khi đặt cọc.

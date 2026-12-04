@@ -57,7 +57,7 @@ Chạy chậm tự nó không có lỗi; lỗi nằm ở chạy chậm sai chỗ
 
 ### Chạy chậm mà không đi bên phải
 
-Ở đường không có biển tối thiểu, xe chậm vẫn phải đi về bên phải. Rề rề giữa làn để ngắm cảnh hay xem bản đồ, làm xe sau không vượt được là gây cản trở giao thông. Nghị định 168/2024/NĐ-CP có quy định xử phạt hành vi chạy tốc độ thấp mà không đi bên phải phần đường xe chạy, gây cản trở giao thông.
+Ở đường không có biển tối thiểu, xe chậm vẫn phải đi về bên phải. Rề rề giữa làn để ngắm cảnh hay xem bản đồ, làm xe sau không vượt được là gây cản trở giao thông. Với xe mô tô, xe gắn máy, điểm c khoản 2 Điều 7 Nghị định 168/2024/NĐ-CP xử phạt hành vi điều khiển xe chạy tốc độ thấp mà không đi bên phải phần đường xe chạy gây cản trở giao thông.
 
 ### Khi chạy chậm hơn số trên biển vẫn đúng
 
@@ -83,7 +83,7 @@ Giả sử phần đường xe máy có biển R.306, giữ tốc độ không d
 
 ## Xử phạt và thói quen nên giữ
 
-Không chấp hành biển hiệu lệnh, chạy quá tốc độ hay chạy chậm gây cản trở đều bị xử phạt theo Nghị định 168/2024/NĐ-CP. Tôi không ghi mức tiền vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Camera trên trục lớn có thể ghi lỗi và gửi thông báo sau.
+Chạy dưới tốc độ tối thiểu trên đoạn có biển R.306 (điểm k khoản 1 Điều 7), không chấp hành biển hiệu lệnh, chạy quá tốc độ hay chạy chậm gây cản trở đều bị xử phạt theo Nghị định 168/2024/NĐ-CP. Tôi không ghi mức tiền vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Camera trên trục lớn có thể ghi lỗi và gửi thông báo sau.
 
 Thói quen nên giữ:
 

@@ -19,14 +19,14 @@ Thả flycam khi đi phượt xe máy để có cảnh cả đoàn uốn qua cun
 
 ## Thả flycam khi đi phượt xe máy: luật giao thông cấm điều gì
 
-Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ ngày 01/01/2025, liệt kê các hành vi bị nghiêm cấm tại Điều 9. Khoản 27 cấm điều khiển tàu bay không người lái và phương tiện bay khác trong phạm vi khổ giới hạn của đường bộ khi việc bay gây mất trật tự, an toàn giao thông đường bộ. Chiếc flycam quay phim chính là một loại tàu bay không người lái.
+Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ ngày 01/01/2025, liệt kê các hành vi bị nghiêm cấm tại Điều 9. Khoản 27 cấm điều khiển vật thể bay, tàu bay không người lái, phương tiện bay siêu nhẹ hoạt động trong phạm vi khổ giới hạn của đường bộ gây cản trở hoặc nguy cơ mất an toàn cho người, phương tiện tham gia giao thông đường bộ. Chiếc flycam quay phim chính là một loại tàu bay không người lái.
 
 Đọc điều khoản này cho dễ áp dụng:
 
 - **Khổ giới hạn của đường bộ**: hiểu nôm na là khoảng không gian phía trên mặt đường, cả chiều cao lẫn chiều rộng, dành cho xe đi qua an toàn. Bay ngang đầu xe hay lượn dọc làn là đang bay trong khoảng đó.
-- **Điều kiện áp dụng**: việc bay làm người lái giật mình, phải phanh, phải né, bị che tầm nhìn, hoặc kéo người xem tràn ra lòng đường.
+- **Điều kiện áp dụng**: việc bay gây cản trở hoặc nguy cơ mất an toàn, như làm người lái giật mình, phải phanh, phải né, bị che tầm nhìn, hoặc kéo người xem tràn ra lòng đường.
 
-Phần trên là cách chúng tôi tóm ý theo đánh số của Luật 36/2024; nguyên văn khoản 27 và ngoại lệ, nếu có, hãy đối chiếu ở văn bản hợp nhất trong phần nguồn.
+Khoản 27 trừ ra tàu bay không người lái, phương tiện bay siêu nhẹ được cấp phép bay; flycam chưa có phép bay thì không thuộc ngoại lệ này. Nguyên văn khoản 27 có ở văn bản hợp nhất trong phần nguồn.
 
 ### Luật giao thông mới chỉ là một lớp
 
@@ -84,7 +84,7 @@ Xe gặp sự cố, như ngã khi dựng trên dốc hay không nổ máy, hãy 
 ## Nguồn tham khảo
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 9 khoản 6 và 27; Điều 18 khoản 3, 4, 5.
-- [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ; bài không nêu mức phạt.
+- [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực 15/08/2026); bài không nêu mức phạt.
 
 Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất và làm theo biển báo, hiệu lệnh tại chỗ.
 

@@ -17,7 +17,7 @@ writer_session: s-claude-sonnet-w5
 
 Bảo hiểm xe máy hết hạn bị phạt không là nỗi lo của nhiều người ở Hà Nội khi mở giấy chứng nhận ra mới thấy đã quá hạn vài ngày. Câu hỏi thực tế có ba phần: giấy đã hết hạn thì có bị coi là chưa có bảo hiểm không, nếu gặp tai nạn trong những ngày đó thì sao, và mua lại thì hiệu lực tính từ lúc nào. Văn bản pháp luật trả lời rõ một số điểm và im lặng ở một số điểm khác; bài này nói rõ từng loại.
 
-Bài là thông tin chung, không phải tư vấn pháp lý, và quy định có thể thay đổi. Bạn có thể đối chiếu tại [Nghị định 67/2023/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=208599) và [Luật Kinh doanh bảo hiểm](https://vanban.chinhphu.vn/?pageid=27160&docid=206242).
+Bài là thông tin chung, không phải tư vấn pháp lý, và quy định có thể thay đổi. Bạn có thể đối chiếu tại [Nghị định 67/2023/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=208599), đã được sửa đổi bởi Nghị định 220/2026/NĐ-CP từ 01/7/2026 nhưng các quy định về xe cơ giới nêu trong bài không đổi nội dung, và [Luật Kinh doanh bảo hiểm](https://vanban.chinhphu.vn/?pageid=27160&docid=206242) số 08/2022/QH15, được sửa bởi Luật 139/2025/QH15 nhưng không đổi các quy định bài dẫn.
 
 ## Bảo hiểm xe máy hết hạn bị phạt hay không: hiệu lực tính theo thời hạn trên giấy
 
@@ -27,7 +27,7 @@ Thời hạn bảo hiểm bắt buộc của xe máy theo nghị định tối t
 
 ## Giấy đã quá hạn vài ngày: có bị coi là chưa có bảo hiểm
 
-Nghị định 168/2024/NĐ-CP dùng cụm "chứng nhận bảo hiểm bắt buộc còn hiệu lực" khi nêu hành vi bị xử phạt đối với người điều khiển xe mô tô, xe gắn máy không có chứng nhận như vậy. Theo câu chữ, một giấy đã hết thời hạn không đáp ứng yêu cầu "còn hiệu lực". Đây là cách đọc từ câu chữ; bài không tìm thấy điều khoản nào nói riêng "hết hạn vài ngày thì xem là chưa có bảo hiểm" và cũng không thấy quy định thời gian ân hạn nào.
+Nghị định 168/2024/NĐ-CP, tại điểm b khoản 2 Điều 18 (khoản này không bị Nghị định 238/2026/NĐ-CP sửa), dùng cụm "chứng nhận bảo hiểm bắt buộc còn hiệu lực" khi nêu hành vi bị xử phạt đối với người điều khiển xe mô tô, xe gắn máy không có chứng nhận như vậy. Theo câu chữ, một giấy đã hết thời hạn không đáp ứng yêu cầu "còn hiệu lực". Đây là cách đọc từ câu chữ; bài không tìm thấy điều khoản nào nói riêng "hết hạn vài ngày thì xem là chưa có bảo hiểm" và cũng không thấy quy định thời gian ân hạn nào.
 
 Vì vậy bài không viết có thời gian ân hạn sau khi hết hạn, cũng không nêu số tiền phạt vì mức phạt có thể thay đổi. Cách ứng xử an toàn là coi giấy hết hạn là chưa đủ điều kiện và mua lại ngay. Bài [xe thuê không có bảo hiểm bắt buộc thì sao](/an-toan-phap-ly/2026/10/07/xe-thue-khong-co-bao-hiem-bat-buoc-thi-sao/) nêu các bước nên làm khi xe thuê chưa có giấy hợp lệ.
 

@@ -29,7 +29,7 @@ Khoản 2 Điều 59 giao Bộ trưởng Bộ Y tế quy định tiêu chuẩn s
 
 Văn bản đang áp dụng là Thông tư 36/2024/TT-BYT ngày 16/11/2024 của Bộ Y tế, hiệu lực từ 01/01/2025. Theo Điều 2 của bản ký, tiêu chuẩn chia ba nhóm; Nhóm 1 áp dụng khi khám để cấp hạng A1, B1 và cho người điều khiển xe máy chuyên dùng.
 
-Mục Cơ - Xương - Khớp của Phụ lục I mô tả tình trạng chưa đạt ở Nhóm 1 là: cụt hoặc mất chức năng một bàn tay hoặc một bàn chân, đồng thời một trong các tay, chân còn lại không toàn vẹn (cụt hoặc giảm chức năng). Tiêu chí cụt hoặc mất chức năng từ hai ngón tay của một bàn tay trở lên thuộc nhóm áp dụng cho hạng A và hạng B, không thuộc Nhóm 1.
+Mục Cơ - Xương - Khớp của Phụ lục I mô tả tình trạng chưa đạt ở Nhóm 1 là: cụt hoặc mất chức năng một bàn tay hoặc một bàn chân, đồng thời một trong các tay, chân còn lại không toàn vẹn (cụt hoặc giảm chức năng). Tiêu chí cụt hoặc mất chức năng từ hai ngón tay của một bàn tay trở lên chỉ có ở Nhóm 3, nhóm của các hạng ô tô C1, C, D1, D2, D và hạng kéo rơ moóc; Nhóm 2 (hạng A, B) ghi giống Nhóm 1.
 
 Nói gọn: với A1, tiêu chí cơ xương khớp xét tổ hợp các chi, không xét riêng một ngón; bác sĩ kết luận theo chức năng thực tế.
 
@@ -37,7 +37,7 @@ Nói gọn: với A1, tiêu chí cơ xương khớp xét tổ hợp các chi, kh
 
 - **Cụt một đốt ngón tay, bàn tay vẫn cầm nắm chắc.** Chỉ mất một đốt ngón không tự động đáp ứng tiêu chí loại trừ của Nhóm 1; cơ sở khám đánh giá tình trạng cụ thể.
 - **Cụt nhiều ngón trên cùng một bàn tay, cầm nắm yếu hẳn.** Bác sĩ có thể đánh giá là bàn tay mất chức năng. Nếu thêm một chi khác không toàn vẹn thì rơi vào mô tả chưa đạt.
-- **Định thi hạng A sau này để đi xe trên 125 cm3.** Tiêu chí hai ngón tay của nhóm khác có thể ảnh hưởng, nên hỏi bác sĩ trước khi chọn hạng. So sánh hai hạng có trong bài [nên thi hạng A1 hay thi thẳng hạng A](/an-toan-phap-ly/2026/10/15/lan-dau-hoc-bang-xe-may-nen-thi-hang-a1-hay-thi-thang-hang-a-de-di-duoc-xe-tren/).
+- **Định thi hạng A sau này để đi xe trên 125 cm3.** Hạng A thuộc Nhóm 2, cùng tiêu chí cơ xương khớp như A1; tiêu chí hai ngón tay chỉ áp cho Nhóm 3. So sánh hai hạng có trong bài [nên thi hạng A1 hay thi thẳng hạng A](/an-toan-phap-ly/2026/10/15/lan-dau-hoc-bang-xe-may-nen-thi-hang-a1-hay-thi-thang-hang-a-de-di-duoc-xe-tren/).
 
 Qua phòng khám mới là nửa đường. Tay phải vừa vặn ga vừa bóp phanh trước; xe ga có thêm tay phanh sau bên trái. Thiếu một đốt ngón trỏ hay ngón giữa có thể làm bóp phanh yếu hơn, nên tập bóp hết hành trình tay phanh trên sân vắng trước ngày thi.
 
