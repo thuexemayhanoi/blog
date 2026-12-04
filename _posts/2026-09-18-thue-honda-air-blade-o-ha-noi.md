@@ -37,13 +37,13 @@ Mức giá thuê Air Blade tham khảo là 200.000đ mỗi ngày, ngang với Ho
 
 So sánh nhanh theo ngày: Wave 150.000đ, Click và Mio 150.000đ, Vision 200.000đ, Air Blade 200.000đ. Với cùng mức giá ngày như Vision, bạn nhận được máy mạnh hơn và khung chắc hơn, đánh đổi bằng trọng lượng nặng hơn và cốp hẹp hơn. Quyết định vì vậy phụ thuộc vào nhu cầu sử dụng thật hơn là mức giá.
 
-Bảng giá đầy đủ theo ngày, tuần, tháng của tất cả các dòng xe được cập nhật trong trang [bảng giá thuê xe máy]( {{ '/bang-gia/' | relative_url }} ), riêng nhóm xe ga trong trang [bảng giá xe tay ga]( {{ '/bang-gia-xe-ga/' | relative_url }} ). Giá thực tế, tiền đặt cọc và điều khoản thuê cần được xác nhận trực tiếp với cửa hàng trước khi đặt xe.
+Bảng giá đầy đủ theo ngày, tuần, tháng của tất cả các dòng xe được cập nhật trong trang [bảng giá thuê xe máy]( {{ '/bang-gia/' | relative_url }} ), riêng nhóm xe ga trong trang [bảng giá xe tay ga]( {{ '/bang-gia-xe-ga/' | relative_url }} ). Tiền đặt cọc tham khảo cho Air Blade là 3.000.000đ, là khoản riêng, không cộng vào giá thuê. Giá thực tế, tiền đặt cọc và điều khoản thuê cần được xác nhận trực tiếp với cửa hàng trước khi đặt xe.
 
 ## Air Blade hợp với ai
 
 Nhóm hợp nhất là khách nam hoặc khách có vóc dáng trung bình trở lên, thường chở hai người hoặc chở đồ nặng, và đi lại trên các tuyến đường rộng, đường vành đai, hoặc có chặng chạy xa ngoài nội thành. Với nhóm này, phần công suất dư và khung xe chắc của Air Blade phát huy đúng giá trị.
 
-Nhóm thứ hai là [khách công tác dài ngày](/chia%20s%E1%BA%BB/2026/09/19/thue-xe-may-o-ha-noi-di-cong-tac/). Với mức tháng tham khảo 1.500.000đ, thấp hơn khoảng giá tháng của Vision, khách ở Hà Nội cả tháng đi lại nhiều sẽ thấy Air Blade vừa thoải mái vừa hợp túi tiền. Xe bền, ít hỏng vặt, lịch trình dày cũng không phải lo sự cố.
+Nhóm thứ hai là [khách công tác dài ngày](/chia%20s%E1%BA%BB/2026/09/19/thue-xe-may-o-ha-noi-di-cong-tac/). Với mức tháng tham khảo 1.500.000đ, thấp hơn khoảng giá tháng của Vision, khách ở Hà Nội cả tháng đi lại nhiều sẽ thấy Air Blade vừa thoải mái vừa hợp túi tiền. Yên rộng và máy dư lực giúp những ngày chạy nhiều chặng đỡ mỏi hơn.
 
 Nhóm thứ ba là khách muốn trải nghiệm cảm giác lái thể thao trong ngân sách hợp lý. Nếu bạn vốn quen xe lớn hoặc thích phong cách mạnh mẽ, Air Blade mang lại phần lớn sự thú vị đó mà không phải trả mức giá của các dòng xe cao cấp hơn hẳn.
 
@@ -59,13 +59,13 @@ Nếu chạy đường trường hoặc vành đai, giữ tốc độ trong gi�
 
 Khi gửi xe, thân xe to của Air Blade chiếm chỗ hơn các dòng ga nhỏ; ở các bãi chật trong phố cổ, chọn vị trí sát tường hoặc nơi có khoảng dựng rộng. Ghi nhớ vị trí xe và chụp ảnh biển số để nhận lại nhanh, vì cuối tuần các bãi trung tâm thường chứa hàng trăm xe.
 
-Cuối cùng, nếu lịch trình của bạn kết thúc muộn, hãy nhớ cửa hàng mở cửa từ 09:00 đến 21:00 hằng ngày và không giao xe ngoài giờ hoạt động. Sắp xếp thời gian trả xe trong khung giờ này để tránh phát sinh chi phí trễ giờ.
+Cuối cùng, nếu lịch trình của bạn kết thúc muộn, hãy nhớ cửa hàng mở cửa từ 09:00 đến 21:00 hằng ngày và không giao xe ngoài giờ hoạt động. Sắp xếp thời gian trả xe trong khung giờ này: trả xe trễ tính phí 20.000đ mỗi giờ, trễ quá 6 tiếng tính thêm một ngày thuê.
 
 ## Thuê Air Blade dài ngày cần lưu ý gì
 
 Với mức tháng tham khảo 1.500.000đ, nhóm khách [thuê Air Blade dài ngày](/thue-xe/thue-thang/) chủ yếu là người đi làm hoặc công tác cả tháng. Khi thuê dài ngày, bạn nên thống nhất rõ ngay từ đầu về lịch bảo dưỡng: xe chạy nhiều cần được kiểm tra lốp, nhớt và dây xích định kỳ, và việc ai thực hiện bảo dưỡng giữa kỳ nên được ghi rõ trong biên bản thuê xe.
 
-Về nhiên liệu, Air Blade có bình xăng lớn hơn các dòng ga nhỏ, mỗi lần đổ đầy chạy được nhiều km hơn, nhưng không nên để xe cạn kiệt rồi mới đổ. Thói quen đổ khi kim xăng còn khoảng một phần tư giúp máy hoạt động ổn định và giúp bạn chủ động với lịch trình di chuyển dày đặc.
+Về nhiên liệu, chạy nhiều chặng mỗi ngày thì không nên để xe cạn kiệt rồi mới đổ. Thói quen đổ khi kim xăng còn khoảng một phần tư giúp máy hoạt động ổn định và giúp bạn chủ động với lịch trình di chuyển dày đặc.
 
 Cuối cùng là giữ xe sạch và trả xe đúng trạng thái nhận. Xe thể thao màu đen dễ bám bụi, một lần rửa xe giữa kỳ thuê khiến cả bạn lẫn người nhận xe đều dễ kiểm tra tình trạng thân xe hơn khi hoàn tất hợp đồng. Đây là chi tiết nhỏ nhưng giúp việc trả xe nhanh và thuận lợi hơn cho cả hai bên.
 

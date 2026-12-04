@@ -11,7 +11,9 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Thủng lốp là một trong những sự cố thường gặp nhất của xe máy ở thành phố, và nó gần như không bao giờ chọn thời điểm đẹp: đang ra sân bay đón người thân, giữa trưa nắng, hoặc trên đoạn đường đông nhất của tuyến. May mắn là ở Hà Nội, các điểm vá lốp dọc ven đường khá phổ biến, nên phần lớn các vụ thủng kết thúc chỉ bằng một đoạn đẩy xe ngắn và một khoản tiền nhỏ. Vấn đề là xử lý đúng ở những phút đầu, vì lốp hết hơi mà vẫn chạy tiếp là cách biến một vụ vá mười phút thành hỏng cả vành xe. Bài viết này đi qua trình tự xử lý từ lúc nhận dấu hiệu tới lúc xe chạy trở lại.
+Thủng lốp giữa đường xử lý theo thứ tự: chậm lại ngay khi thấy lốp mất hơi, dừng ở đoạn lề rộng, tìm điểm vá gần nhất, đẩy xe khi lốp đã bẹp và nói rõ tình huống với thợ.
+
+Thủng lốp là một trong những sự cố thường gặp nhất của xe máy ở thành phố, và nó gần như không bao giờ chọn thời điểm đẹp: đang ra sân bay đón người thân, giữa trưa nắng, hoặc trên đoạn đường đông nhất của tuyến. May mắn là ở Hà Nội, các điểm vá lốp dọc ven đường khá phổ biến, nên phần lớn các vụ thủng kết thúc chỉ bằng một đoạn đẩy xe ngắn và một khoản tiền nhỏ. Vấn đề là xử lý đúng ở những phút đầu, vì lốp hết hơi mà vẫn chạy tiếp là cách biến một vụ vá mười phút thành hỏng cả vành xe. Bài này tập trung vào kỹ năng tại chỗ, dùng được cho cả xe nhà lẫn xe thuê, đi qua trình tự xử lý từ lúc nhận dấu hiệu tới lúc xe chạy trở lại.
 
 ## Nhận dấu hiệu lốp mất hơi sớm
 
@@ -43,7 +45,7 @@ Thủng lốp không hoàn toàn tránh được, nhưng tần suất giảm đ�
 
 ## Dự phòng trong cốp cho các vụ thủng
 
-Không ai muốn mang theo đồ dự phòng cho lốp, nhưng vài món nhỏ đáng chỗ trong cốp xe thuê dài ngày: một bộ dụng cụ bơm mini nếu nơi cho thuê trang bị, một lon bơm cứu hộ khẩn cấp dùng một lần, và sẵn số điện thoại của vài điểm vá trên tuyến thường đi. Lon bơm cứu hộ chỉ là giải pháp tạm để tới điểm vá gần nhất, không phải cách chữa lốp, và hãy nói rõ với thợ vá rằng lốp đã bơm hóa chất để họ xử lý đúng cách. Với người đi tuyến cố định hằng ngày, việc ghi nhớ hai ba điểm vá quen trên tuyến biến sự cố thành một chặng dừng quen thuộc thay vì một tình huống bối rối giữa đường lạ. Cũng nên lưu ý rằng lốp xe ga thường ít bị cắn vật nhọn hơn lốp xe số mỏng, nên nếu bạn hay đi qua các khu công trình,cân nhắc chọn loại xe dày lốp hơn.
+Không ai muốn mang theo đồ dự phòng cho lốp, nhưng vài món nhỏ đáng chỗ trong cốp xe thuê dài ngày: một bộ dụng cụ bơm mini nếu nơi cho thuê trang bị, một lon bơm cứu hộ khẩn cấp dùng một lần, và sẵn số điện thoại của vài điểm vá trên tuyến thường đi. Lon bơm cứu hộ chỉ là giải pháp tạm để tới điểm vá gần nhất, không phải cách chữa lốp, và hãy nói rõ với thợ vá rằng lốp đã bơm hóa chất để họ xử lý đúng cách. Với người đi tuyến cố định hằng ngày, việc ghi nhớ hai ba điểm vá quen trên tuyến biến sự cố thành một chặng dừng quen thuộc thay vì một tình huống bối rối giữa đường lạ. Nếu hay đi qua các khu công trình, nhìn lốp sau mỗi chặng như vậy để thấy đinh vít còn cắm.
 
 ## Kết lại
 

@@ -11,7 +11,7 @@ reading_time: 9
 campaign: hanoi-seo-480
 ---
 
-Có những dịp bạn bắt buộc phải chở hoa trên xe máy: một bó hoa mừng khai trương, giỏ hoa đi thăm người ốm, hay hai chậu cây nhỏ mang về đặt ban công. Việc này trông nhẹ nhàng nhưng lại tiềm ẩn rủi ro theo cách riêng của nó: hoa che mắt, cành lá vẫy ra sát người đi cùng đường, và nước trong chậu có thể đổ trúng người khác khi bạn phanh gấp. Bài viết này đi qua từng loại hình chở hoa và cây cảnh, kèm cách xử lý cho từng tình huống cụ thể của phố Hà Nội.
+Có những dịp bạn bắt buộc phải chở hoa trên xe máy: một bó hoa mừng khai trương, giỏ hoa đi thăm người ốm, hay hai chậu cây nhỏ mang về đặt ban công. Việc này trông nhẹ nhàng nhưng lại tiềm ẩn rủi ro theo cách riêng của nó: hoa che mắt, cành lá vẫy ra sát người đi cùng đường, và nước trong chậu có thể đổ trúng người khác khi bạn phanh gấp. Cách chở an toàn phụ thuộc vào món bạn mang: bó hoa dài kẹp nghiêng trước người lái, giỏ hoa phải tựa đáy vào một mặt phẳng, lẵng hoa đứng cao nên để người ngồi sau ôm trước ngực, chậu đất nung cần lót đáy còn chậu nhựa cần buộc thêm dây quanh thân. Các phần dưới đi lần lượt theo từng món, rồi tới nắng, mưa, giờ đi và hai dịp hay gặp là đám cưới, đám viếng ở phố Hà Nội.
 
 ## Bó hoa dài: đặt ngang hay đặt dọc
 
