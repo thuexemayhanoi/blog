@@ -25,7 +25,9 @@ Với xe phổ thông như Vision hay Air Blade, remote trên chìa còn dùng �
 
 ## Chụp ảnh chìa và thử từng chìa trước khi rời cửa hàng
 
-Thói quen nhỏ mà hữu ích nhất là đặt hai chìa cạnh hợp đồng rồi chụp một tấm ảnh làm bằng chứng. Cách làm này ghép liền với bước [kiểm tra xe trước khi ký hợp đồng](/thue-xe/2026/09/27/kiem-tra-xe-truoc-khi-ky-nhan/): cùng một lúc, bạn vừa xác nhận tình trạng xe, vừa ghi lại bộ chìa. Sau đó thử lần lượt: mở khóa cổ bằng chìa chính, mở lại bằng chìa phụ, mở cốp bằng remote, rồi khóa lại toàn bộ. Cách làm này chỉ mất vài phút nhưng giúp bạn phát hiện ngay chìa nào bị kẹt, ổ nào bị mòn. Mọi thao tác nên làm tại quầy của [cửa hàng cho thuê xe máy](/thue-xe/) để có người xác nhận tình trạng ngay, thay vì tự nhận xét một mình rồi mang chuyện đi xa.
+Thói quen nhỏ mà hữu ích nhất là đặt hai chìa cạnh hợp đồng rồi chụp một tấm ảnh làm bằng chứng. Cách làm này ghép liền với bước [kiểm tra xe trước khi ký hợp đồng](/thue-xe/2026/09/27/kiem-tra-xe-truoc-khi-ky-nhan/): cùng một lúc, bạn vừa xác nhận tình trạng xe, vừa ghi lại bộ chìa. Sau đó thử lần lượt: mở khóa cổ bằng chìa chính, mở lại bằng chìa phụ, mở cốp bằng remote, rồi khóa lại toàn bộ. Cách làm này chỉ mất vài phút nhưng giúp bạn phát hiện ngay chìa nào bị kẹt, ổ nào bị mòn.
+
+Mọi thao tác nên làm tại quầy của [cửa hàng cho thuê xe máy](/thue-xe/) để có người xác nhận tình trạng ngay, thay vì tự nhận xét một mình rồi mang chuyện đi xa.
 
 Nhiều khách có thói quen cất chìa phụ ngay vào ví, còn chìa chính gắn chùm khóa xe. Cách cất này hợp lý, nhưng bạn nên kiểm tra lại ví trước buổi đi xa, vì ví là nơi hay bị đánh rơi nhất khi lấy điện thoại ra trả tiền. Còn nếu giữ cả hai chìa trong cùng một túi thắt lưng thì nên tách ra: một chìa trên người, một chìa trong balo, để một sự cố bỏ quên không lấy đi cả hai chìa cùng lúc.
 
@@ -43,7 +45,7 @@ Trong lúc chờ phản hồi, nếu xe vẫn đứng ở chỗ bạn phát hi�
 
 ## Chi phí làm lại chìa thường rơi vào khoảng bao nhiêu
 
-Với dòng xe phổ thông, làm lại một chìa cơ bản thường trong khoảng 150.000 đồng, còn chìa có remote tùy mẫu xe thường tới khoảng 200.000 đồng; con số cụ thể luôn nên hỏi cửa hàng trước, vì mỗi dòng xe có kiểu chìa khác nhau. Điều quan trọng hơn số tiền là ai làm chìa: để cửa hàng lo giúp bạn thường gọn hơn, vì họ nắm đúng mã chìa của xe mình đang cho thuê, không phải thợ ngoài đo mò. Bạn cũng nên hỏi rõ chìa làm lại có mở được cốp hay không để ghi vào tin nhắn, tránh hiểu lầm khi trả xe.
+Chi phí làm lại chìa không có mức chung. Chìa cơ và Smartkey có cấu tạo khác nhau; nên báo cửa hàng, xác nhận mẫu chìa và phạm vi cần làm trước khi đồng ý. Khoản thanh toán căn cứ vào hợp đồng hoặc chi phí hợp lý thực tế được xác nhận. Nếu làm chìa thay thế, hỏi rõ chìa đó mở được những ổ nào, gồm cả cốp nếu có, và ghi vào tin nhắn để đối chiếu khi trả xe.
 
 Nếu bạn muốn làm chìa ở tiệm gần nhà cho nhanh thì nên hỏi ý kiến cửa hàng trước, vì có những dòng xe làm chìa ngoài không khớp mã và dễ hỏng ổ khóa. Câu trả lời của cửa hàng cũng cho bạn biết họ có sẵn dịch vụ này hay không, để lần sau thuê dài ngày bạn chủ động hỏi kỹ hơn về chìa từ đầu, xem thêm phần [bảo lưu và đổi lịch nhận xe](/thue-xe/2026/09/27/bao-luu-va-doi-lich-nhan-xe/) khi cần dời giờ vì chờ chìa.
 

@@ -30,6 +30,8 @@ Người đi nhóm nên chia vai rõ từ lúc xuất phát: một người dẫ
 
 ## Điểm nghỉ giữa tuyến và bữa dừng hợp lý
 
+Trên bản đồ, ghim trước hai kiểu điểm nghỉ: một nơi đủ chỗ đỗ để nghỉ ăn, và một điểm dự phòng để đi vệ sinh hoặc đổi người lái nếu đủ điều kiện. Một điểm nghỉ nên loại bỏ nếu muốn vào đó phải băng cắt nhiều làn hoặc quay đầu ở chỗ khó quan sát. Khi cả nhóm đã chậm lịch, giữ điểm nghỉ chính và bỏ điểm ghé thêm ở biển; đừng lấy thời gian nghỉ của người lái để bù giờ.
+
 Quãng Hà Nội ra biển nên chia làm hai đến ba bữa nghỉ. Bữa thứ nhất ở khúc giữa tuyến, quanh vùng Hải Dương: đây là mốc nghỉ tự nhiên nhất vì đã đi được nửa chặng, các quán ven đường và quán ăn sáng mở theo giờ xe chạy. Bữa thứ hai có thể ngắn hơn, ở khu vực gần Hải Phòng, để uống nước và nghe lại máy trước đoạn vào phố.
 
 Người đi sớm nên ăn sáng nhẹ trước khi xuất phát, rồi ăn bữa chính ở mốc giữa: cách chia này giúp người lái giữ tỉnh táo suốt quãng dài. Quán ven tuyến chọn theo lệ quen: hàng đông xe khách đỗ trước cửa, có mái che, và chỗ để xe rộng rãi không chặn lề. Gửi xe khi nghỉ ven đường chỉ là gửi tạm — đồ đắt giá vẫn cất vào cốp hoặc mang theo.
@@ -48,4 +50,8 @@ Trước khi về, một vòng lau nhanh xe ở quán: lau muối trên tay lái
 
 Quãng gần một trăm cây số một chiều là chặng dài: kiểm tra đèn, phanh, lốp và xăng từ đêm trước, và gọi xác nhận với chủ xe về giới hạn quãng đi của chiếc xe đang thuê. Người thuê xe đi biển lần đầu nên hỏi rõ về chính sách xe đi tuyến dài, và mang theo đồ sửa cơ bản như bơm mini. Mặc kín gió, mang đủ nước, và canh thời tiết: biển mùa hè nắng gắt, mùa đông gió lạnh và hay có mưa bất chợt.
 
-Đi nhóm nên dồn hàng dọc, đổi người dẫn đầu theo chặng nghỉ, và hẹn điểm gặp cố định ở khu gửi xe biển thay vì hẹn trên đường. Các kinh nghiệm chạy xe đường trường chung xem thêm ở mục [kinh nghiệm](/kinh-nghiem/), các tuyến chạy xa cuối tuần gom trong chuyên mục [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/), còn trang [cung đường](/cung-duong/) là mục lục chung cho mọi tuyến quanh Hà Nội.
+Đi nhóm nên dồn hàng dọc, đổi người dẫn đầu theo chặng nghỉ, và hẹn điểm gặp cố định ở khu gửi xe biển thay vì hẹn trên đường. Các kinh nghiệm chạy xe đường trường chung xem thêm ở mục [kinh nghiệm](/kinh-nghiem/).
+
+Xem thêm [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/).
+
+Xem thêm [cung đường](/cung-duong/) để xem mục lục các tuyến quanh Hà Nội.

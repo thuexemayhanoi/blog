@@ -3,7 +3,7 @@ date: 2026-10-17 09:00:00 +0700
 layout: post
 title: "Bộ sạc xe máy điện kêu rè, có tiếng quạt hoặc nóng ấm khi sạc: mức nào bình thường, mức nào phải rút ngay"
 author: "Nguyễn Tú"
-description: "Bộ sạc xe máy điện kêu hay nóng khi sạc: tiếng quạt và ấm dần là bình thường; tiếng rè lạ, mùi khét, đèn đỏ nhấp nháy, phích nóng chảy là phải rút ngay."
+description: "Bộ sạc xe máy điện kêu rè hoặc nóng: nhận biết dấu hiệu nguy hiểm. Nếu phích biến dạng, có mùi khét hoặc khói, ngừng sạc an toàn và không chạm vào phích."
 categories: [Kinh nghiệm]
 lang: vi
 tags: [bộ sạc xe máy điện kêu, bộ sạc xe điện bị nóng, tiếng quạt bộ sạc xe điện, xe máy điện]

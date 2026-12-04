@@ -17,7 +17,7 @@ writer_session: s-claudeb-w2
 
 Tính tiền khi trả xe máy thuê chỉ mất vài phút nếu bạn mang theo đủ ba thông tin: ngày giờ nhận và trả, gói giá đã chốt, và khoản đã trả trước. Thiếu một trong ba, hai bên dễ nhớ mỗi người một kiểu và buổi trả xe kéo dài không cần thiết. Bài này hướng dẫn bạn tự đối chiếu từng dòng trước khi đưa tiền, để kỳ thuê kết thúc gọn và không còn thắc mắc về sau.
 
-Bảng giá ngày, tuần, tháng của từng dòng xe nằm ở trang [giá thuê xe máy](/thue-xe/gia-thue/). Hãy mở sẵn trang đó trên điện thoại khi đi trả xe.
+Bảng giá ngày, tuần, tháng của từng dòng xe nằm ở trang [giá thuê xe máy](/thue-xe/gia-thue/). Khi trả xe, đối chiếu theo xác nhận của đơn thuê; bảng công khai chỉ để tham khảo.
 
 ## Tính tiền khi trả xe máy thuê gồm những phần nào
 
@@ -32,7 +32,7 @@ Viết gọn thành một dòng: còn phải trả bằng tiền thuê cộng ph
 
 ## Bước 1: Đối chiếu ngày giờ nhận và trả
 
-Lấy mốc nhận xe từ tin nhắn xác nhận hoặc giấy nhận xe, đừng dựa vào trí nhớ. Một ngày thuê thường tính tròn hai mươi bốn giờ từ mốc nhận, nên số ngày không nhất thiết bằng số tờ lịch bạn đã đi qua.
+Lấy mốc nhận xe từ tin nhắn xác nhận hoặc giấy nhận xe, đừng dựa vào trí nhớ. Nếu hai bên tính kỳ 24 giờ từ mốc nhận, nên số ngày không nhất thiết bằng số tờ lịch bạn đã đi qua.
 
 Ví dụ: nhận xe thứ Năm lúc 11 giờ sáng, trả thứ Hai lúc 10 giờ sáng. Nếu hai bên đã chốt thuê bốn kỳ 24 giờ, 11 giờ thứ Hai là giờ trả; 10 giờ vẫn trong hạn, còn 15 giờ muộn bốn tiếng. Cách tính khoản quá giờ theo thỏa thuận khi đặt.
 
@@ -50,11 +50,11 @@ Giá tham khảo theo các kỳ thuê trên bảng giá Nguyễn Tú:
 
 Với dòng xe có khoảng giá, con số chính xác được chốt lúc đặt xe, nên đối chiếu với tin nhắn chốt giá chứ không lấy mức thấp nhất trong bảng. Nếu giữa kỳ bạn đổi sang xe khác, hỏi lại giá áp dụng cho những ngày sau khi đổi.
 
-Kiểm tra thêm một điểm: bạn được tính theo gói hay theo ngày lẻ. Thuê Air Blade đủ một tuần thì gói tuần 1.000.000 đ rẻ hơn hẳn cộng bảy ngày lẻ. Nếu số ngày đủ gói mà bạn thấy đang bị cộng theo ngày, hỏi lại ngay tại quầy.
+Kiểm tra thêm một điểm: bạn được tính theo gói hay theo ngày lẻ. Chỉ so gói tuần và bảy ngày lẻ khi hai báo giá áp dụng cùng chiếc xe, lịch và điều kiện. Nếu số ngày đủ gói mà bạn thấy đang bị cộng theo ngày, hỏi lại ngay tại quầy.
 
 ## Bước 3: Trừ khoản đã trả trước
 
-Tùy thỏa thuận lúc đặt, bạn có thể đã trả trước một phần tiền thuê, trả đủ, hoặc chưa trả gì. Khoản trả trước là tiền thuê, khác với tiền cọc, nên phải được trừ thẳng vào tổng.
+Kiểm tra biên nhận để biết số tiền thuê đã được thanh toán, thay vì tự suy theo giá công khai. Khoản trả trước là tiền thuê, khác với tiền cọc, nên phải được trừ thẳng vào tổng.
 
 Ví dụ với Air Blade gói tuần 1.000.000 đ, bạn đã trả trước 200.000 đ khi giữ xe. Khi trả xe đúng hạn, không phát sinh gì, phần còn lại là 1.000.000 đ trừ 200.000 đ đã trả. Ví dụ khác: thuê Honda Wave bốn ngày, chưa trả trước, tổng là bốn lần 150.000 đ.
 
@@ -68,13 +68,13 @@ Nếu được báo xe có vết trầy hay hỏng mà bạn tin mình không g�
 
 ## Tiền cọc tách riêng, xử lý sau cùng
 
-Mức cọc được xác nhận trực tiếp khi đặt xe, nên khi trả bạn chỉ cần đối chiếu đúng con số đã thống nhất lúc đó. Hỏi rõ cọc được hoàn lại khi nào và bằng cách nào, trước khi rời quầy. Nếu lúc nhận xe bạn có để lại giấy tờ, nhận lại và kiểm tra đủ trước khi đi.
+Mức cọc được xác nhận trực tiếp khi đặt xe, nên khi trả bạn chỉ cần đối chiếu đúng con số đã thống nhất lúc đó. Hỏi rõ cọc được hoàn lại khi nào và bằng cách nào, trước khi rời quầy. Nguyễn Tú không giữ giấy tờ tùy thân thay cho tiền cọc.
 
 Những tình huống làm cọc được hoàn đủ hay bị trừ được giải thích trong bài [cọc thuê xe máy và các khoản hoàn trả](/thue-xe/2026/10/10/coc-thue-xe-may-va-cac-khoan-hoan-tra/).
 
 ## Một lần đối chiếu trọn vẹn tại cửa hàng Long Biên
 
-Khách ở Tây Hồ thuê Air Blade gói tuần, nhận thứ Ba lúc 4 giờ chiều, đã trả trước 200.000 đ. Thứ Ba tuần sau họ chạy qua cầu Long Biên hoặc cầu Chương Dương, tới 112 Nguyễn Văn Cừ, Bồ Đề lúc 3 giờ chiều, trước hạn một tiếng. Bảng đối chiếu của họ:
+Ví dụ giả định: khách thuê Air Blade gói tuần, nhận thứ Ba lúc 4 giờ chiều, đã trả trước 200.000 đ. Thứ Ba tuần sau họ chạy qua cầu Long Biên hoặc cầu Chương Dương, tới 112 Nguyễn Văn Cừ, Bồ Đề lúc 3 giờ chiều, trước hạn một tiếng. Bảng đối chiếu của họ:
 
 | Dòng | Thông tin |
 |---|---|

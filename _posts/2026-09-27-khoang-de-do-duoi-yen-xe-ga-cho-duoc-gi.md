@@ -19,6 +19,8 @@ Một trong những lý do lớn nhất khiến người thuê xe máy ở Hà N
 
 ## Khoang đồ xe ga chứa được những gì
 
+Thử với đúng túi định mang, không chỉ với một mũ làm mẫu. Đặt túi vào, nhìn xem quai có nằm đè lên mép khóa không, rồi thử đóng yên theo cách bình thường; nếu phải dùng sức ấn hoặc yên không khóa chắc, lấy đồ ra và đổi phương án. Chia đồ thành hai nhóm: thứ cần lấy nhiều lần khi dừng và thứ chỉ lấy cuối chặng. Cách này hữu ích hơn đo dung tích danh nghĩa khi túi có khung cứng hoặc nhiều dây đeo.
+
 Với các dòng xe ga phổ thông hay gặp ở các cửa hàng cho thuê như Honda Vision, Honda Air Blade hay Honda Click, khoang dưới yên có dung tích khoảng mười tám lít, hình dáng sâu và hẹp dần về phía dưới. Kinh nghiệm thực tế cho thấy cốp này nhét vừa một mũ bảo hiểm nửa đầu kèm ít đồ nhỏ, hoặc nếu không để mũ thì chứa được một túi hàng chợ cỡ trung, một bộ áo mưa gấp, một bình nước và vài tập tài liệu. Nếu bạn đi làm, cốp đủ cho một máy tính bảng mỏng đặt trong túi chống sốc cứng, hộp cơm trưa và một chiếc áo gió. Điểm cần nhớ là giới hạn của cốp nằm ở chiều cao: đồ cao như chai nước cỡ lớn hay hộp vuông cồng kềnh thường không khép được nắp yên.
 
 ## Những đồ nên để và không nên để trong cốp
@@ -43,4 +45,8 @@ Ngoài ra, hãy tập thói quen kiểm tra cốp trước khi trả xe: nhiều
 
 ## Tóm lại
 
-Khoang để đồ dưới yên là lợi thế rõ rệt của xe ga: vừa một mũ bảo hiểm nửa đầu kèm ít đồ nhỏ, hoặc một túi hàng cỡ trung hay bộ đồ đi làm khi không để mũ, đủ cho phần lớn nhu cầu đi phố của một người. Trên mức đó, bạn cần tính đến hộp đồ sau yên hoặc phương án buộc hành lý có kiểm soát. Để hiểu thêm cách [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/) an toàn trên xe máy, hoặc so sánh các dòng xe có cốp rộng hay gặp, hãy xem chủ đề [xe tay ga](/xe-may/xe-ga/) trong tổng quan các [dòng xe máy](/xe-may/).
+Khoang để đồ dưới yên là lợi thế rõ rệt của xe ga: vừa một mũ bảo hiểm nửa đầu kèm ít đồ nhỏ, hoặc một túi hàng cỡ trung hay bộ đồ đi làm khi không để mũ, đủ cho phần lớn nhu cầu đi phố của một người. Trên mức đó, bạn cần tính đến hộp đồ sau yên hoặc phương án buộc hành lý có kiểm soát. Để hiểu thêm cách [chở đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/) an toàn trên xe máy.
+
+Xem thêm [xe tay ga](/xe-may/xe-ga/).
+
+Xem thêm [dòng xe máy](/xe-may/).

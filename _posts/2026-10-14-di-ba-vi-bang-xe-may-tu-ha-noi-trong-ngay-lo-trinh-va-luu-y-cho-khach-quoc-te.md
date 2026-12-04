@@ -81,7 +81,7 @@ Danh sách gọn cho một ngày:
 - Áo mưa, nước uống, kem chống nắng.
 - Điện thoại sạc đầy và một pin dự phòng.
 - Giấy tờ xe và giấy tờ tùy thân theo hướng dẫn của tiệm.
-- Địa chỉ khách sạn lưu sẵn trong điện thoại và tài khoản Zalo của tiệm để nhắn khi cần.
+- Lưu ngoại tuyến ghim khách sạn, biển số và số hỗ trợ; khi cần có thể đưa dòng “Xe thuê / Rental motorbike” kèm vị trí cho người hỗ trợ.
 
 Về xăng, đổ đầy trước khi rời Hà Nội và đổ thêm ở cây xăng ven đường lớn trước khi lên núi; trên núi không có chỗ đổ xăng tiện.
 
@@ -91,4 +91,8 @@ Nếu xe hỏng giữa đường, dắt xe vào lề an toàn, nhắn cho tiệm
 
 Về tới Hà Nội, nếu định trả xe ngay trong ngày, hãy nhớ tiệm nhận xe trong giờ mở cửa đến 21:00. Một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe, nên nếu nhận xe từ chiều hôm trước, hãy chốt giờ trả ngay lúc nhận. Nếu về muộn vì kẹt xe, nhắn trước cho tiệm để hẹn trả sáng hôm sau.
 
-Sau Ba Vì, nếu đã tự tin hơn, chuyến xa tiếp theo nhiều khách chọn là [tự lái xe máy từ Hà Nội đi Ninh Bình](/thue-xe/2026/09/30/khach-quoc-te-tu-lai-xe-may-tu-ha-noi-di-ninh-binh/). Các bài khác dành cho người nước ngoài có ở mục [thuê xe cho khách quốc tế](/thue-xe/khach-quoc-te/), còn thủ tục và thông tin chung ở chuyên mục [thuê xe](/thue-xe/).
+Sau Ba Vì, nếu đã tự tin hơn, chuyến xa tiếp theo nhiều khách chọn là [tự lái xe máy từ Hà Nội đi Ninh Bình](/thue-xe/2026/09/30/khach-quoc-te-tu-lai-xe-may-tu-ha-noi-di-ninh-binh/).
+
+Các bài khác dành cho người nước ngoài có ở mục [thuê xe cho khách quốc tế](/thue-xe/khach-quoc-te/).
+
+Thủ tục và thông tin chung ở chuyên mục [thuê xe](/thue-xe/).

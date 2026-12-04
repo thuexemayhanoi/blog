@@ -37,6 +37,8 @@ Câu hỏi về mũ bảo hiểm cũng thuộc nhóm này: cửa hàng có kèm 
 
 ## Hỏi về giá thuê, tiền cọc và các khoản phát sinh
 
+Để hai cửa hàng trả lời cùng một câu hỏi, gửi cho mỗi bên đúng một cấu hình: dòng xe, giờ nhận và giờ trả, nơi giao nhận và phạm vi chuyến đi. Ghi riêng tiền thuê, cọc, chi phí bắt buộc và các khoản chỉ phát sinh khi có sự cố hoặc đổi lịch. Nếu báo giá chỉ ghi “trọn gói”, hỏi mục nào thực sự nằm trong tổng. Chưa có câu trả lời bằng văn bản thì đừng đánh dấu khoản đó là miễn phí.
+
 Về tiền bạc, câu hỏi đầu tiên là giá thuê đã gồm những gì. Với xe phổ thông như Honda Wave hay Click, mức tham chiếu thường khoảng 150.000đ/ngày; dòng xe ga như Vision hay Air Blade khoảng 200.000đ/ngày, tùy cửa hàng và thời điểm. Bạn nên đối chiếu với [bảng giá](/bang-gia/) công khai, đồng thời hỏi rõ giá đó đã gồm mũ bảo hiểm hay chưa.
 
 Tiếp theo là tiền cọc: cọc bao nhiêu, cọc bằng tiền mặt hay chuyển khoản, và khi nào được hoàn. Ở Nguyễn Tú, tiền cọc từ 2.000.000 đồng đến 5.000.000 đồng tùy dòng xe. Hỏi rõ điều kiện hoàn cọc giúp bạn biết trước mình cần trả xe trong trạng thái nào để nhận lại đầy đủ số tiền đã đặt.
@@ -53,4 +55,6 @@ Cuối cùng, hỏi về đường đi nếu bạn chưa quen địa hình Hà N
 
 ### Ghi chú dành cho người mới
 
-Tóm lại, khi lần đầu thuê xe máy tại Hà Nội, hãy hỏi đủ bốn nhóm: giấy tờ, tình trạng xe, chi phí và giao nhận. Không có câu hỏi nào là thừa cả; cửa hàng uy tín sẵn sàng trả lời cặn kẽ và không tỏ ra khó chịu, giống tinh thần chia sẻ trong [chuyên mục Hỏi đáp](/hoi-dap/). Sau chuyến thuê đầu tiên suôn sẻ, bạn sẽ hiểu vì sao nhiều người quay lại thuê lần thứ hai chỉ sau vài ngày. Trước khi ra cửa hàng, đừng quên rà lại [danh sách chuẩn bị cho người mới thuê](/hoi-dap/2026/09/29/lan-dau-thue-xe-may-nen-chuan-bi-gi/) để tự tin hơn.
+Tóm lại, khi lần đầu thuê xe máy tại Hà Nội, hãy hỏi đủ bốn nhóm: giấy tờ, tình trạng xe, chi phí và giao nhận. Không có câu hỏi nào là thừa cả; cửa hàng uy tín sẵn sàng trả lời cặn kẽ và không tỏ ra khó chịu, giống tinh thần chia sẻ trong [chuyên mục Hỏi đáp](/hoi-dap/). Sau chuyến thuê đầu tiên suôn sẻ, bạn sẽ hiểu vì sao nhiều người quay lại thuê lần thứ hai chỉ sau vài ngày.
+
+Trước khi ra cửa hàng, đừng quên rà lại [danh sách chuẩn bị cho người mới thuê](/hoi-dap/2026/09/29/lan-dau-thue-xe-may-nen-chuan-bi-gi/) để tự tin hơn.

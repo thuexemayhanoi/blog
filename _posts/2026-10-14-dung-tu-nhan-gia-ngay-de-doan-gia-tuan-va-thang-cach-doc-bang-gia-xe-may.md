@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Bạn định thuê xe máy ở Hà Nội vài tuần, mở bảng giá ra và thấy ngay cột đầu tiên là giá ngày. Phản xạ tự nhiên là lấy giá ngày nhân bảy để ra giá tuần, nhân ba mươi để ra giá tháng. Đó là cách đọc sai. Bài này hướng dẫn đọc bảng giá ngày tuần tháng cho đúng: mỗi cột là một mức riêng của từng mẫu xe, và con số bạn cần luôn nằm sẵn trong bảng, không phải tự tính.
+Bạn định thuê xe máy ở Hà Nội vài tuần, mở bảng giá ra và thấy ngay cột đầu tiên là giá ngày. Phản xạ tự nhiên là lấy giá ngày nhân bảy để ra giá tuần, nhân ba mươi để ra giá tháng. Đó là cách đọc sai. Bài này hướng dẫn đọc bảng giá ngày tuần tháng cho đúng: mỗi cột là một mức riêng của từng mẫu xe, và bảng chỉ cho mức tham khảo; đơn giá chốt theo đúng lịch và xe.
 
 ## Cách đọc bảng giá ngày tuần tháng: ba cột, ba mức độc lập
 
@@ -62,16 +62,20 @@ Hệ quả thực tế cho bạn có hai chiều:
 
 Một số ô trong bảng là một khoảng, ví dụ tháng của Vision 1.800.000–2.000.000 đồng. Khoảng nghĩa là mức cụ thể sẽ được xác nhận khi bạn đặt, theo chiếc xe và thời điểm thuê. Khi hỏi, hãy nói rõ mẫu xe, ngày nhận, ngày trả để được báo một con số cụ thể, thay vì tự chọn đầu thấp hay đầu cao của khoảng.
 
-Ô ghi "liên hệ" nghĩa là gói đó chưa có mức niêm yết cố định, như mọi gói của xe máy điện, xe đạp điện. Với những ô này, cách đúng duy nhất là hỏi trực tiếp. Mọi con số tự suy từ mẫu khác chỉ là phỏng đoán.
+Ô ghi "liên hệ" nghĩa là gói đó cần xác nhận riêng; nhóm xe điện có thể có giá tham khảo trên trang chính. Với những ô này, cách đúng duy nhất là hỏi trực tiếp. Mọi con số tự suy từ mẫu khác chỉ là phỏng đoán.
 
 ## Thuê lệch gói, ví dụ mười ngày, thì hỏi thế nào
 
 Không phải lịch nào cũng tròn một tuần hay một tháng. Bạn ở Hà Nội mười ngày, hoặc năm tuần, sẽ rơi vào khoảng giữa các gói. Đây chính là lúc nhiều người bắt đầu tự cộng tự nhân, và cũng là lúc dễ sai nhất.
 
-Thay vì tính, hãy gửi cho cửa hàng một tin nhắn có đủ ba thông tin: mẫu xe, ngày giờ nhận, ngày giờ trả. Ví dụ: "Air Blade, nhận sáng thứ Hai ở cửa hàng Nguyễn Văn Cừ, trả tối thứ Tư tuần sau nữa". Cửa hàng sẽ báo cách tính đúng cho lịch đó. Cách đếm một ngày thuê bắt đầu và kết thúc lúc nào có trong bài [cách tính ngày thuê xe máy](/hoi-dap/2026/10/10/hoi-cach-tinh-ngay-thue-xe-may-nhu-the-nao/), còn bài [thuê xe tuần có rẻ hơn thuê ngày không](/hoi-dap/2026-09-29-thue-xe-tuan-co-re-hon-thue-ngay-khong/) giúp bạn cân nhắc chọn gói.
+Thay vì tính, hãy gửi cho cửa hàng một tin nhắn có đủ ba thông tin: mẫu xe, ngày giờ nhận, ngày giờ trả. Ví dụ: "Air Blade, nhận sáng thứ Hai ở cửa hàng Nguyễn Văn Cừ, trả tối thứ Tư tuần sau nữa". Cửa hàng sẽ báo cách tính đúng cho lịch đó. Cách đếm một ngày thuê bắt đầu và kết thúc lúc nào có trong bài [cách tính ngày thuê xe máy](/hoi-dap/2026/10/10/hoi-cach-tinh-ngay-thue-xe-may-nhu-the-nao/).
 
-Lưu ý thêm: tiền cọc không nằm trong bảng giá và được xác nhận trực tiếp khi đặt. Nếu cần giao xe, thời gian và chi phí giao nhận cũng phải xác nhận trước, chỉ trong giờ 09:00–21:00. Đừng cộng các khoản này vào giá gói khi so sánh giữa các mẫu.
+Bài [thuê xe tuần có rẻ hơn thuê ngày không](/hoi-dap/2026-09-29-thue-xe-tuan-co-re-hon-thue-ngay-khong/) giúp bạn cân nhắc chọn gói.
+
+Lưu ý thêm: tiền cọc tách riêng khỏi giá thuê và được xác nhận trực tiếp khi đặt. Nếu cần giao xe, thời gian và chi phí giao nhận cũng phải xác nhận trước, chỉ trong giờ 09:00–21:00. Đừng cộng các khoản này vào giá gói khi so sánh giữa các mẫu.
 
 ## Tóm lại: lấy đúng con số trong ô
 
-Đọc bảng theo hàng ngang: chọn đúng mẫu xe, chọn đúng cột gói, lấy đúng con số trong ô. Không nhân giá ngày, không chia giá tháng, không mượn giá của mẫu này cho mẫu khác. Ô nào là khoảng hoặc ghi "liên hệ" thì hỏi để được xác nhận. Các thắc mắc khác về tiền thuê nằm trong mục [hỏi đáp về giá](/hoi-dap/hoi-dap-gia/), và mọi chủ đề còn lại ở trang [hỏi đáp](/hoi-dap/).
+Đọc bảng theo hàng ngang: chọn đúng mẫu xe, chọn đúng cột gói, lấy đúng con số trong ô. Không nhân giá ngày, không chia giá tháng, không mượn giá của mẫu này cho mẫu khác. Ô nào là khoảng hoặc ghi "liên hệ" thì hỏi để được xác nhận. Các thắc mắc khác về tiền thuê nằm trong mục [hỏi đáp về giá](/hoi-dap/hoi-dap-gia/).
+
+Mọi chủ đề còn lại ở trang [hỏi đáp](/hoi-dap/).

@@ -39,10 +39,18 @@ Trẻ nhỏ ngồi sau trên chuyến dài, khách dừng sớm hơn người l�
 
 ## Đi xe mùa lễ và cách xử lý dòng người
 
+Khi đi cùng gia đình, chốt một điểm tập trung ngoài dòng xe trước lúc cả nhà tách nhau gửi xe và vào bến. Chỉ nhắn đổi điểm hẹn sau khi đã dừng ở nơi cho phép; nếu không liên lạc được, quay về điểm đã thống nhất thay vì để từng người tự tìm xe trong dòng đông. Gia đình có người cao tuổi hoặc trẻ nhỏ nên dành riêng thời gian chờ, không lấy giờ xe đến khu bến làm giờ bắt đầu vào lễ.
+
 Mùa lễ, khách xuất phát càng sớm càng chủ động: đi trước bảy giờ sáng, khách đến bến trước giờ cao điểm ngược dòng khách từ các tỉnh. Khách thuê xe muốn đi sớm như vậy nên nhận xe từ chiều hoặc tối hôm trước, vì Nguyễn Tú mở cửa từ 09:00 đến 21:00 và không giao xe ngoài giờ. Ở khu bến, khách gửi xe ở bãi lớn có người trông, lấy vé, nhớ vị trí theo khu vì bãi mùa lễ rất rộng. Đồ mang theo nên gọn: một túi nhỏ đồ lễ, nước, mũ; phần còn lại để trong cốp khóa.
 
 Khi về chiều, dòng xe rời cụm chùa dồn về trục chính, khách không chen lấn ngược, cứ theo hàng máy mà về, phần đông sẽ tản sau mười lăm hai mươi phút. Khách nhóm đông nên hẹn trước điểm tập trung, tránh vừa chạy vừa quay lại gọi nhau giữa khu đông người. Trẻ nhỏ và người lớn tuổi đi cùng, khách chặng cuối giảm tốc hơn thói quen, đỗ xe nghỉ nhiều lần ngắn thay vì một lần dài.
 
 Mùa lễ còn có một thứ khách cần chuẩn bị trước cả chuyến: lịch giờ về. Cụm chùa chiều muốn vắng dần, nhưng trục về Hà Nội lại ngược dòng xe các tỉnh, khách về trước bốn giờ chiều gần như luôn về trong ánh sáng còn đủ. Ai chủ tâm về muộn để dự lễ chiều thì mang đủ áo ấm và bật đèn từ lúc ra khỏi khu chùa, đoạn liên huyện về tối không sáng như phố, tầm nhìn là thứ khách không thể mua lại giữa đường.
 
-Cung đến Chùa Hương ngắn, dễ đi và giàu ý nghĩa với khách đi lễ, chỉ cần tránh khung cao điểm và giữ nhịp chậm. Khách cần thuê xe máy cho chuyến này liên hệ Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674. Một điểm đáng ghép cùng hướng này là khu chùa phía Chương Mỹ, khách đọc thêm ở bài [Núi Trầm chùa Thầy bằng xe máy](/du%20l%E1%BB%8Bch/2026/09/19/nui-tram-chua-thay-bang-xe-may/); cách xếp lịch hai ngày cuối tuần nằm ở bài [Lên kế hoạch chuyến cuối tuần bằng xe máy](/du%20l%E1%BB%8Bch/2026/09/18/len-ke-hoach-chuyen-cuoi-tuan-bang-xe-may/). Các cung khác gom ở trang [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) và trang chủ đề [cung đường & hành trình](/cung-duong/).
+Cung đến Chùa Hương ngắn, dễ đi và giàu ý nghĩa với khách đi lễ, chỉ cần tránh khung cao điểm và giữ nhịp chậm. Khách cần thuê xe máy cho chuyến này liên hệ Nguyễn Tú tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00, điện thoại 0942 467 674. Một điểm đáng ghép cùng hướng này là khu chùa phía Chương Mỹ, khách đọc thêm ở bài [Núi Trầm chùa Thầy bằng xe máy](/du%20l%E1%BB%8Bch/2026/09/19/nui-tram-chua-thay-bang-xe-may/).
+
+[Lên kế hoạch chuyến cuối tuần bằng xe máy](/du%20l%E1%BB%8Bch/2026/09/18/len-ke-hoach-chuyen-cuoi-tuan-bang-xe-may/).
+
+Các cung khác gom ở trang [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/).
+
+Xem thêm [cung đường & hành trình](/cung-duong/).
