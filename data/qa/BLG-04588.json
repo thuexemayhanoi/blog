@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1443,
+  "word_count": 1489,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-16-mat-dien-thoai-co-ung-dung-vneid-khi-dang-di-xe-may-khoa-tai-khoan-va-xuat-trinh.md",
-  "content_sha256": "2abbaea0b26151db0f9ef99f2ffb351ee7b4e5da5a5a1dcdc5e7fc6ae0ce55d3",
+  "content_sha256": "b1599d1370b40995c6170acd2e67a3e04df789967937d3c852a8f5cd37c9d1b0",
   "matrix_row_sha256": "2118e4893bbec9ee76bd0298ee883ccf76dc55b4db18eba82b846880aca6f977",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,18 +57,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "Lô 19: định danh, lịch thi A1, phanh Vision và dừng đỗ",
-    "reason": "Căn cứ luật, quy chuẩn, văn bản Chính phủ và sách Honda Vision 2026.",
-    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: sửa TODO hợp lệ theo checkpoint, giữ trường khóa, không publish",
-    "batch_id": "20261204-p1-p2-vneid-road-19",
-    "revised_at": "2026-12-04T04:32:58+00:00",
-    "previous_evidence_sha256": "c073ce86d4a0179d4bb4d0a716b0a57c0d47919e25320836519a40bc3f7efc84",
-    "previous_content_sha256": "4713aec21c404c984c74f5bba5a956e074f8daafa89b77a6d5d8fa8ddd297f93",
+    "purpose": "seo-autopilot-ultra FOLLOWUP-233 (applied)",
+    "reason": "Bản áp thực tế của followup-after-pr233-2026-12-04.json sau khi rà lại từng sửa trên văn bản main daf27b24. Plan lần đầu: 17/22 đủ điều kiện, 5 REGRESSION (BLG-04563, 04587, 04588, 04637 vượt word_count ±15% word_target; BLG-05157 đoạn >160 từ). Không hạ chuẩn: rút gọn đúng 5 bài bằng cách bỏ mệnh đề phụ (ghi chú NĐ 238/2026 ở câu trích Điều 7, vì business-facts xác nhận NĐ 238 không sửa Điều 7; ghi chú 'không bị NĐ 238 sửa' ở BLG-05157; diễn đạt gọn khoản 2 Điều 10 NĐ 69 và điểm d khoản 2 Điều 18 NĐ 168), bỏ sửa nguồn thứ hai của BLG-04637; ý pháp lý giữ nguyên.",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-followup",
+    "revised_at": "2026-12-04T10:09:07+00:00",
+    "previous_evidence_sha256": "dc030e4c6a601331fb18dded8135708041bc6a700f4f4f53904e9226b71859ed",
+    "previous_content_sha256": "2abbaea0b26151db0f9ef99f2ffb351ee7b4e5da5a5a1dcdc5e7fc6ae0ce55d3",
     "previous_matrix_row_sha256": "2118e4893bbec9ee76bd0298ee883ccf76dc55b4db18eba82b846880aca6f977",
-    "new_content_sha256": "2abbaea0b26151db0f9ef99f2ffb351ee7b4e5da5a5a1dcdc5e7fc6ae0ce55d3",
-    "edit_count": 5,
-    "edits_sha256": "50829428c54dffb6e5683d135cf43c6e7828d5b089b4af3e9e3e283dbb4a4a9d",
-    "chars_changed": 1386,
+    "new_content_sha256": "b1599d1370b40995c6170acd2e67a3e04df789967937d3c852a8f5cd37c9d1b0",
+    "edit_count": 3,
+    "edits_sha256": "3e94d014e4ee0933749200ce34a71c508925ff4f188510402c82bb5d34fd1e6b",
+    "chars_changed": 956,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -81,11 +81,47 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "31a835259731b061e7a57ecfc6eb7649d3369c4f",
+    "tool_commit": "951c6a0944adcd76b9abbb332edb9fee7bba3baa",
     "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "Lô 19: định danh, lịch thi A1, phanh Vision và dừng đỗ",
+        "reason": "Căn cứ luật, quy chuẩn, văn bản Chính phủ và sách Honda Vision 2026.",
+        "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: sửa TODO hợp lệ theo checkpoint, giữ trường khóa, không publish",
+        "batch_id": "20261204-p1-p2-vneid-road-19",
+        "revised_at": "2026-12-04T04:32:58+00:00",
+        "previous_evidence_sha256": "c073ce86d4a0179d4bb4d0a716b0a57c0d47919e25320836519a40bc3f7efc84",
+        "previous_content_sha256": "4713aec21c404c984c74f5bba5a956e074f8daafa89b77a6d5d8fa8ddd297f93",
+        "previous_matrix_row_sha256": "2118e4893bbec9ee76bd0298ee883ccf76dc55b4db18eba82b846880aca6f977",
+        "new_content_sha256": "2abbaea0b26151db0f9ef99f2ffb351ee7b4e5da5a5a1dcdc5e7fc6ae0ce55d3",
+        "edit_count": 5,
+        "edits_sha256": "50829428c54dffb6e5683d135cf43c6e7828d5b089b4af3e9e3e283dbb4a4a9d",
+        "chars_changed": 1386,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "base": "INTACT",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "31a835259731b061e7a57ecfc6eb7649d3369c4f",
+        "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

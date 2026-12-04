@@ -32,18 +32,18 @@ Thẻ căn cước không nằm trong danh sách này. Bộ giấy luật giao t
 
 ## Quên căn cước có bị phạt không
 
-Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ có các lỗi riêng cho việc không mang theo giấy phép lái xe, chứng nhận đăng ký xe hay chứng nhận bảo hiểm. Đọc nhóm quy định về giấy tờ của người lái xe máy, mình không thấy lỗi riêng nào cho việc không mang thẻ căn cước.
+Nghị định 168/2024/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ (sửa đổi bởi Nghị định 238/2026/NĐ-CP) có lỗi không có giấy phép lái xe, không có chứng nhận bảo hiểm bắt buộc còn hiệu lực; còn lỗi không mang theo giấy phép lái xe, đăng ký xe, bảo hiểm ở khoản 2 Điều 18 chỉ áp dụng cho xe kinh doanh vận tải. Đọc nhóm quy định về giấy tờ của người lái xe máy, mình không thấy lỗi riêng nào cho việc không mang thẻ căn cước.
 
 Việc không xuất trình căn cước khi cơ quan hoặc người có thẩm quyền yêu cầu hợp pháp là vấn đề riêng, được xử lý theo điểm a khoản 1 Điều 11 Nghị định 282/2025/NĐ-CP. Không đồng nhất với việc chỉ quên thẻ cứng.
 
 Tóm gọn hai ý:
 
-1. Thiếu thẻ căn cước không phải lỗi về giấy tờ lái xe như quên bằng lái hay đăng ký.
+1. Thẻ căn cước không thuộc giấy tờ lái xe mà Điều 56 buộc mang theo như bằng lái, đăng ký xe.
 2. Khi người có thẩm quyền yêu cầu xuất trình căn cước, bạn vẫn cần xuất trình căn cước theo yêu cầu hợp pháp, có thể dùng căn cước điện tử thay thẻ cứng.
 
 ### Căn cước điện tử trên VNeID dùng thay thẻ được không
 
-Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử quy định tài khoản định danh điện tử mức 2 dùng để truy cập căn cước điện tử. Điều 33 Luật Căn cước, được sửa bởi Luật 118/2025/QH15, bảo đảm giá trị của căn cước điện tử; khi đã xuất trình theo yêu cầu hợp pháp, bên có thẩm quyền không được yêu cầu lại giấy tờ hoặc thông tin đã tích hợp. Vậy hôm quên ví mà điện thoại còn pin, mở VNeID, vào ví giấy tờ là có căn cước điện tử để đưa ra.
+Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử quy định tài khoản định danh điện tử mức 2 dùng để truy cập căn cước điện tử. Điều 33 Luật Căn cước, được sửa bởi Luật 118/2025/QH15, bảo đảm giá trị của căn cước điện tử; khi đã xuất trình theo yêu cầu hợp pháp, bên có thẩm quyền không được yêu cầu lại giấy tờ hoặc thông tin đã tích hợp. Vậy hôm quên ví mà điện thoại còn pin, mở VNeID, vào ví giấy tờ là có căn cước điện tử để đưa ra. Nghị định 69/2024/NĐ-CP đã được sửa bởi Nghị định 320/2026/NĐ-CP từ 28/9/2026, kể cả điều về phân loại tài khoản.
 
 Ảnh chụp thẻ trong thư viện ảnh thì khác. Nó không phải căn cước điện tử, cũng không thay được thẻ gốc.
 
@@ -66,7 +66,7 @@ Cách xử lý gọn:
 3. Nếu được hỏi căn cước, nói thật là để quên và đề nghị xuất trình căn cước điện tử trên VNeID.
 4. Không vi phạm thì thường được đi tiếp. Nếu bị lập biên bản, đọc kỹ trước khi ký và chụp ảnh lại.
 
-Quên cả ví mà điện thoại lại hết pin thì khó hơn nhiều: lúc đó lỗi không mang theo giấy phép lái xe mới là chuyện đáng lo, chứ không phải căn cước.
+Quên cả ví mà điện thoại lại hết pin thì khó hơn nhiều: lúc đó việc không xuất trình được giấy phép lái xe mới là chuyện đáng lo, chứ không phải căn cước.
 
 ## Người thuê xe máy nên mang gì
 

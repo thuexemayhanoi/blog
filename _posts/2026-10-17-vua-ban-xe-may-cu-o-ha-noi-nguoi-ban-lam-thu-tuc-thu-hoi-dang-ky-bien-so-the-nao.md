@@ -61,7 +61,7 @@ Thông tư 79, Điều 3, quản lý biển số theo mã định danh của ch�
 
 ## Chậm thu hồi thì sao
 
-- **Bị xử phạt:** Nghị định 168/2024/NĐ-CP, Điều 32, xử phạt chủ xe máy không làm thủ tục thu hồi đăng ký, biển số theo quy định, và buộc làm thủ tục.
+- **Bị xử phạt:** Nghị định 168/2024/NĐ-CP, điểm d khoản 8 Điều 32, xử phạt chủ xe máy không làm thủ tục thu hồi đăng ký, biển số theo quy định, và buộc làm thủ tục.
 - **Có thể nhận thông báo phạt nguội:** Thông tư 73/2024/TT-BCA, Điều 24, quy định cơ quan công an xác định chủ phương tiện qua cơ quan đăng ký xe để gửi thông báo vi phạm. Bạn có thể được liên hệ để xác minh, không mặc nhiên phải nộp phạt thay người điều khiển.
 - **Vẫn bị xử lý về sau:** nếu xe qua nhiều đời chủ, Thông tư 79, Điều 32, cho phép người đang sử dụng làm thủ tục thu hồi, và người đứng tên vẫn có thể bị lập biên bản xử phạt. Tình huống này có ở bài [xe máy mua lại đã qua nhiều đời chủ](/an-toan-phap-ly/2026/10/15/xe-may-mua-lai-da-qua-nhieu-doi-chu-khong-tim-duoc-chu-cu-lam-thu-tuc-sang-ten-r/ "Xe máy mua lại đã qua nhiều đời chủ").
 

@@ -19,7 +19,7 @@ Mua xe máy trả góp qua ngân hàng hay công ty tài chính, nhiều ngườ
 
 ## Xe trả góp mang giấy tờ gì theo luật hiện hành
 
-Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, liệt kê giấy tờ người lái phải mang theo tại khoản 1 Điều 56. Với đăng ký xe, điểm a cho hai lựa chọn: mang chứng nhận đăng ký xe, hoặc mang bản sao chứng nhận đăng ký xe có chứng thực kèm bản gốc giấy tờ xác nhận còn hiệu lực của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, trong trường hợp xe đang được thế chấp tại đó.
+Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, liệt kê giấy tờ người lái phải mang theo tại khoản 1 Điều 56; khoản này giữ nguyên trong văn bản hợp nhất sau khi Luật 118/2025/QH15 sửa một số điều từ 01/7/2026. Với đăng ký xe, điểm a cho hai lựa chọn: mang chứng nhận đăng ký xe, hoặc mang bản sao chứng nhận đăng ký xe có chứng thực kèm bản gốc giấy tờ xác nhận còn hiệu lực của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, trong trường hợp xe đang được thế chấp tại đó.
 
 Lựa chọn thứ hai chỉ đứng vững khi đủ cả bốn ý:
 
@@ -67,7 +67,7 @@ Cầm bản sao về, soát ngay:
 4. Cho người nhà mượn xe nhưng không đưa kèm bộ giấy. Người cầm lái mới là người phải mang giấy.
 5. Nước mưa thấm làm nhòe dấu chứng thực. Cách bọc giấy có trong bài [bảo vệ giấy tờ khỏi mưa khi đi xe máy](/kinh%20nghi%E1%BB%87m/2026/09/19/bao-ve-giay-to-khoi-mua-khi-di-xe-may/).
 
-Hậu quả của việc thiếu giấy được phân tích trong bài [thiếu giấy tờ xe máy bị xử lý ra sao](/an-toan-phap-ly/2026/09/28/thieu-giay-to-xe-may-bi-xu-ly-ra-sao/). Mức phạt nằm ở Nghị định 168/2024/NĐ-CP; bài này không chép con số để tránh sai lệch khi văn bản được sửa.
+Hậu quả của việc thiếu giấy được phân tích trong bài [thiếu giấy tờ xe máy bị xử lý ra sao](/an-toan-phap-ly/2026/09/28/thieu-giay-to-xe-may-bi-xu-ly-ra-sao/). Mức phạt nằm ở Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực 15/08/2026); bài này không chép con số để tránh sai lệch khi văn bản được sửa.
 
 Khoản 3 Điều 56 cho phép kiểm tra giấy tờ đã tích hợp qua tài khoản định danh điện tử. Đừng mặc định ảnh chụp hoặc các mục chưa tích hợp thay được hồ sơ. Nếu dùng bộ giấy thay cho chứng nhận đăng ký gốc, phải có bản sao chứng thực và bản gốc giấy xác nhận còn hiệu lực.
 

@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1280,
+  "word_count": 1335,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-24-bao-hiem-xe-may-het-han-vai-ngay-moi-phat-hien-co-bi-coi-la-chua-co-bao-hiem-mua.md",
-  "content_sha256": "87aa670cadc6e4f7b742defdc499568d77e5b704dd668d2dde410fc1428fb3fb",
+  "content_sha256": "b4e61122a0bdf74fdffd5db928b9dadac3803eaca1ad886d1e7f11ca8db5ac50",
   "matrix_row_sha256": "2b91588687b27df0e95ad0fc65af5c9dbd39da021e938f83b7f4e4634a3bf265",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,18 +57,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "Đối chiếu quy định bảo hiểm và đăng ký xe đang áp dụng",
-    "reason": "FINAL SEO AUTOPILOT ULTRA theo chủ website ngày 03/12/2026; chỉ sửa thân bài.",
-    "approval_ref": "ChatGPT 2026-12-03 20:02 ICT FINAL SEO AUTOPILOT ULTRA, PR #233",
-    "batch_id": "20261203-p1-registration-insurance-08",
-    "revised_at": "2026-12-03T13:40:43+00:00",
-    "previous_evidence_sha256": "d60b260a68fcd37541648d28c95fc40f4a65769678fcba1e72f8580d4cc401a5",
-    "previous_content_sha256": "f7f0536ee90e9be72f3d2c81914c253b8d74fd8d0757d033feca1520ce9ae8df",
+    "purpose": "seo-autopilot-ultra FOLLOWUP-233 (applied)",
+    "reason": "Bản áp thực tế của followup-after-pr233-2026-12-04.json sau khi rà lại từng sửa trên văn bản main daf27b24. Plan lần đầu: 17/22 đủ điều kiện, 5 REGRESSION (BLG-04563, 04587, 04588, 04637 vượt word_count ±15% word_target; BLG-05157 đoạn >160 từ). Không hạ chuẩn: rút gọn đúng 5 bài bằng cách bỏ mệnh đề phụ (ghi chú NĐ 238/2026 ở câu trích Điều 7, vì business-facts xác nhận NĐ 238 không sửa Điều 7; ghi chú 'không bị NĐ 238 sửa' ở BLG-05157; diễn đạt gọn khoản 2 Điều 10 NĐ 69 và điểm d khoản 2 Điều 18 NĐ 168), bỏ sửa nguồn thứ hai của BLG-04637; ý pháp lý giữ nguyên.",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-followup",
+    "revised_at": "2026-12-04T10:09:12+00:00",
+    "previous_evidence_sha256": "17a10f5fb7adf656c05924c4921132064fbed30410bf85aafbdd75b625a0e5aa",
+    "previous_content_sha256": "87aa670cadc6e4f7b742defdc499568d77e5b704dd668d2dde410fc1428fb3fb",
     "previous_matrix_row_sha256": "2b91588687b27df0e95ad0fc65af5c9dbd39da021e938f83b7f4e4634a3bf265",
-    "new_content_sha256": "87aa670cadc6e4f7b742defdc499568d77e5b704dd668d2dde410fc1428fb3fb",
-    "edit_count": 5,
-    "edits_sha256": "92311d81489ead9b51ffb3c75c1cb8e4e94d993be7c4b1060ae35bbb74710e7f",
-    "chars_changed": 1216,
+    "new_content_sha256": "b4e61122a0bdf74fdffd5db928b9dadac3803eaca1ad886d1e7f11ca8db5ac50",
+    "edit_count": 2,
+    "edits_sha256": "4fb81792712232a645008a111422d53ca84af462297c1763c31f08d106cd7ec2",
+    "chars_changed": 639,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -81,11 +81,47 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "f5e73c2debe8bbf71ab869e04a2301561dd42344",
+    "tool_commit": "951c6a0944adcd76b9abbb332edb9fee7bba3baa",
     "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "Đối chiếu quy định bảo hiểm và đăng ký xe đang áp dụng",
+        "reason": "FINAL SEO AUTOPILOT ULTRA theo chủ website ngày 03/12/2026; chỉ sửa thân bài.",
+        "approval_ref": "ChatGPT 2026-12-03 20:02 ICT FINAL SEO AUTOPILOT ULTRA, PR #233",
+        "batch_id": "20261203-p1-registration-insurance-08",
+        "revised_at": "2026-12-03T13:40:43+00:00",
+        "previous_evidence_sha256": "d60b260a68fcd37541648d28c95fc40f4a65769678fcba1e72f8580d4cc401a5",
+        "previous_content_sha256": "f7f0536ee90e9be72f3d2c81914c253b8d74fd8d0757d033feca1520ce9ae8df",
+        "previous_matrix_row_sha256": "2b91588687b27df0e95ad0fc65af5c9dbd39da021e938f83b7f4e4634a3bf265",
+        "new_content_sha256": "87aa670cadc6e4f7b742defdc499568d77e5b704dd668d2dde410fc1428fb3fb",
+        "edit_count": 5,
+        "edits_sha256": "92311d81489ead9b51ffb3c75c1cb8e4e94d993be7c4b1060ae35bbb74710e7f",
+        "chars_changed": 1216,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "base": "INTACT",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "f5e73c2debe8bbf71ab869e04a2301561dd42344",
+        "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

@@ -85,7 +85,7 @@ Hiệu lực chung của biển cấm qua ngã tư, ngõ nhỏ có trong bài [b
 
 ## Căn cứ pháp lý và lưu ý khi đi xe thuê
 
-Luật Trật tự, an toàn giao thông đường bộ 2024 (số 36/2024/QH15) quy định người tham gia giao thông phải chấp hành báo hiệu đường bộ, trong đó có biển báo. Nghị định 168/2024/NĐ-CP quy định xử phạt người điều khiển xe mô tô, xe gắn máy không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu. Tôi không nêu mức tiền phạt, vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi dựa vào.
+Luật Trật tự, an toàn giao thông đường bộ 2024 (số 36/2024/QH15) quy định người tham gia giao thông phải chấp hành báo hiệu đường bộ, trong đó có biển báo. Nghị định 168/2024/NĐ-CP, đã sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026), quy định xử phạt người điều khiển xe mô tô, xe gắn máy không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu (Điều 7). Tôi không nêu mức tiền phạt, vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi dựa vào.
 
 Người cầm lái chịu trách nhiệm với lỗi của mình, kể cả khi đi xe thuê. Nhận biên bản hay thông báo liên quan đến xe đang thuê, hãy báo ngay cho Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, điện thoại 0942 467 674, mở cửa 09:00–21:00.
 

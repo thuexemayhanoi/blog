@@ -38,7 +38,7 @@ Dùng máy mượn gọi tổng đài nhà mạng của bạn, đề nghị tạ
 
 ### Đề nghị khóa tài khoản định danh điện tử
 
-Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có quy định việc khóa, mở khóa tài khoản định danh điện tử, trong đó có trường hợp chính chủ tài khoản đề nghị khóa. Theo hướng dẫn được cơ quan công an phổ biến, người mất thiết bị thường có hai kênh:
+Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, đã được sửa đổi, bổ sung bởi Nghị định 320/2026/NĐ-CP từ ngày 28/09/2026, có quy định việc khóa, mở khóa tài khoản định danh điện tử, trong đó có trường hợp chính chủ đề nghị khóa. Theo hướng dẫn được cơ quan công an phổ biến, người mất thiết bị thường có hai kênh:
 
 1. **Gọi tổng đài hỗ trợ định danh điện tử.** Số thường được công bố là 1900 0368; khi có điều kiện, hãy đối chiếu lại số này trên trang chính thức của Bộ Công an. Hãy tự gọi số vừa đối chiếu; không cung cấp mật khẩu, passcode hay OTP và không làm theo cuộc gọi hoặc liên kết lạ.
 2. **Đến công an phường, xã gần nhất,** mang theo giấy tờ tùy thân còn giữ được và nhờ hướng dẫn đề nghị khóa.
@@ -63,7 +63,7 @@ Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có
 
 ### Khi không có thẻ cứng
 
-Trình bày trung thực, đọc rõ họ tên và số định danh cá nhân khi được hỏi. Nghị định 168/2024/NĐ-CP phân biệt lỗi không mang theo giấy phép lái xe với lỗi không có giấy phép, và lỗi sau nặng hơn hẳn; cách xử lý tại chỗ do người có thẩm quyền quyết định. Làm theo hướng dẫn, đọc kỹ biên bản trước khi ký.
+Trình bày trung thực, đọc rõ họ tên và số định danh cá nhân khi được hỏi. Nghị định 168/2024/NĐ-CP phạt nặng lỗi không có giấy phép lái xe; lỗi không mang theo giấy phép (điểm d khoản 2 Điều 18) chỉ áp cho xe mô tô kinh doanh vận tải. Việc cần làm là giúp người kiểm tra xác minh bạn có giấy phép hợp lệ; cách xử lý tại chỗ do người có thẩm quyền quyết định. Làm theo hướng dẫn, đọc kỹ biên bản trước khi ký.
 
 Đừng mượn điện thoại người lạ để đăng nhập VNeID của mình giữa đường. Việc này thường cần mã xác thực gửi về SIM vừa mất, lại để lộ mật khẩu trên một chiếc máy bạn không kiểm soát. Các bước khi bị dừng xe có thêm trong bài [bị kiểm tra giấy tờ khi đi xe máy thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/bi-kiem-tra-giay-to-khi-di-xe-thue/).
 
@@ -103,7 +103,7 @@ Danh sách giấy tờ xe cần có khi bị dừng nằm ở bài [giấy tờ 
 ## Nguồn tham khảo
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194), Điều 56; đọc kèm [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
-- [Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử](https://vanban.chinhphu.vn/?pageid=27160&docid=210491).
+- [Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử](https://vanban.chinhphu.vn/?pageid=27160&docid=210491), đã được sửa đổi, bổ sung bởi Nghị định 320/2026/NĐ-CP.
 - [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ.
 
 Quy định, số tổng đài và cách khóa tài khoản có thể thay đổi; hãy kiểm tra văn bản mới nhất và kênh chính thức của Bộ Công an.

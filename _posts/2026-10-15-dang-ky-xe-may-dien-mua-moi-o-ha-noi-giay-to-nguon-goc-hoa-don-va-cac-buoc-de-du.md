@@ -31,7 +31,7 @@ Vậy xe hai bánh chạy điện không phải xe đạp máy thì thuộc xe g
 
 > "a) Chứng nhận nguồn gốc xe; b) Chứng nhận quyền sở hữu hợp pháp; c) Chứng từ hoàn thành nghĩa vụ tài chính."
 
-Theo Điều 8 Thông tư 79/2024/TT-BCA, hồ sơ cấp mới gồm giấy khai đăng ký xe, giấy tờ của chủ xe và các giấy chứng minh ba điều kiện trên. Thông tư đã có văn bản sửa đổi, nên hãy kiểm tra bản hiện hành. Từng giấy:
+Theo Điều 8 Thông tư 79/2024/TT-BCA, hồ sơ cấp mới gồm giấy khai đăng ký xe, giấy tờ của chủ xe và các giấy chứng minh ba điều kiện trên. Thông tư 37/2026/TT-BCA và 62/2026/TT-BCA sửa chủ yếu cách nhận kết quả, thời hạn và bước thủ tục, không sửa Điều 8 đến Điều 13. Từng giấy:
 
 - **Chứng nhận nguồn gốc xe.** Tên giấy có thể khác giữa xe lắp ráp trong nước và xe nhập khẩu; hỏi đại lý.
 

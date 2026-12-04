@@ -39,7 +39,7 @@ Nếu muốn con có giấy tờ gọn hơn, bố mẹ có thể làm thẻ căn
 
 ### Thông tin của con trên VNeID
 
-Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có quy định việc đăng ký tài khoản định danh điện tử cho người dưới 14 tuổi theo đề nghị của cha, mẹ hoặc người giám hộ. Trước chuyến đi, hãy mở VNeID của bố hoặc mẹ xem có thấy thông tin của con không; nếu chưa thấy, cứ mang bản sao giấy khai sinh cho chắc. Cách dùng giấy tờ điện tử khi đi xe có ở bài [giấy tờ định danh điện tử khi đi xe thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/giay-to-dinh-danh-dien-tu-khi-di-xe-thue/).
+Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, sửa đổi bởi Nghị định 320/2026/NĐ-CP (hiệu lực từ 28/9/2026), quy định trẻ đã có thẻ căn cước được cấp tài khoản định danh điện tử khi có nhu cầu: từ đủ 06 tuổi được cấp tài khoản mức độ 01 hoặc mức độ 02, dưới 06 tuổi được cấp mức độ 01. Nếu con chưa có thẻ, trước chuyến đi hãy mở VNeID của bố hoặc mẹ xem có thấy thông tin của con không; nếu chưa thấy, cứ mang bản sao giấy khai sinh cho chắc. Cách dùng giấy tờ điện tử khi đi xe có ở bài [giấy tờ định danh điện tử khi đi xe thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/giay-to-dinh-danh-dien-tu-khi-di-xe-thue/).
 
 ## Nghỉ qua đêm ở homestay, nhà nghỉ: chuẩn bị gì cho con
 
@@ -81,7 +81,7 @@ Nếu thuê xe máy ở Hà Nội cho chuyến đi, hãy báo trước là có c
 ## Nguồn tham khảo
 
 - Luật Căn cước số 26/2023/QH15, Điều 19, 21, 23: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=209628&classid=1&typegroupid=3), [Công báo](https://congbao.chinhphu.vn/van-ban/luat-so-26-2023-qh15-40850.htm).
-- Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=210491).
+- Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, sửa đổi bởi Nghị định 320/2026/NĐ-CP: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=210491).
 - Luật Trật tự, an toàn giao thông đường bộ, Điều 33 và Điều 56: [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
 - Thủ tục về căn cước: [Cổng dịch vụ công Bộ Công an](https://dichvucong.bocongan.gov.vn/).
 

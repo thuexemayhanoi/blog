@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1346,
+  "word_count": 1377,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-17-kiem-tra-xe-may-cu-co-dang-the-chap-ngan-hang-khong-truoc-khi-mua-tra-cuu-theo-s.md",
-  "content_sha256": "488c5bba9aae7739e0795c8abdacf6d3c03036ff2ce3c7c7812b3e8278f0e396",
+  "content_sha256": "07adb1a930d6677409d562ed74a84e5abc534d2280aced1f8e6afc17008602b6",
   "matrix_row_sha256": "1c8acf6eccddba93286b7632500721afbb3b55e072e5b4fb36031e94fd6815f1",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,18 +57,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "P1 — phân biệt chứng từ chuyển quyền và hồ sơ xe do ngân hàng bán",
-    "reason": "Đối chiếu Điều 16, 33 VBHN 41/VBHN-BCA và Điều 2 Thông tư 37/2026/TT-BCA, giữ nguyên metadata/hướng dẫn đúng về bảo đảm. Kiểm thêm Thông tư 62/2026/TT-BCA về bản chà và chứng nhận thu hồi điện tử.",
-    "approval_ref": "Chủ website duyệt 03/12/2026 FINAL SEO AUTOPILOT ULTRA, pháp lý trong phạm vi khóa title/meta/URL",
-    "batch_id": "revise-20261203-legal-transfer-12",
-    "revised_at": "2026-12-03T19:32:31+00:00",
-    "previous_evidence_sha256": "57a9800ae835203b0262e75d04e4865eafb408388b1022affd4f4df7399c2e77",
-    "previous_content_sha256": "5706d899d04066767a150cb219eb1c903b0c6457238e1666c93038145914a7a7",
+    "purpose": "seo-autopilot-ultra FOLLOWUP-233 (applied)",
+    "reason": "Bản áp thực tế của followup-after-pr233-2026-12-04.json sau khi rà lại từng sửa trên văn bản main daf27b24. Plan lần đầu: 17/22 đủ điều kiện, 5 REGRESSION (BLG-04563, 04587, 04588, 04637 vượt word_count ±15% word_target; BLG-05157 đoạn >160 từ). Không hạ chuẩn: rút gọn đúng 5 bài bằng cách bỏ mệnh đề phụ (ghi chú NĐ 238/2026 ở câu trích Điều 7, vì business-facts xác nhận NĐ 238 không sửa Điều 7; ghi chú 'không bị NĐ 238 sửa' ở BLG-05157; diễn đạt gọn khoản 2 Điều 10 NĐ 69 và điểm d khoản 2 Điều 18 NĐ 168), bỏ sửa nguồn thứ hai của BLG-04637; ý pháp lý giữ nguyên.",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-followup",
+    "revised_at": "2026-12-04T10:09:11+00:00",
+    "previous_evidence_sha256": "0c20df36a110842bc48fc7311cf8db2745c436be1bae7e7887dd1e26411c9928",
+    "previous_content_sha256": "488c5bba9aae7739e0795c8abdacf6d3c03036ff2ce3c7c7812b3e8278f0e396",
     "previous_matrix_row_sha256": "1c8acf6eccddba93286b7632500721afbb3b55e072e5b4fb36031e94fd6815f1",
-    "new_content_sha256": "488c5bba9aae7739e0795c8abdacf6d3c03036ff2ce3c7c7812b3e8278f0e396",
-    "edit_count": 5,
-    "edits_sha256": "ae8ef5b6f26b8b1c6504348b49243257816660326f99f6e99dfdd8bfb8374032",
-    "chars_changed": 1364,
+    "new_content_sha256": "07adb1a930d6677409d562ed74a84e5abc534d2280aced1f8e6afc17008602b6",
+    "edit_count": 3,
+    "edits_sha256": "f76b49cba1bbb583b19e6e1f8959d22e580b4810276137898c0b95eeb072cbc4",
+    "chars_changed": 713,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -81,11 +81,47 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455",
+    "tool_commit": "951c6a0944adcd76b9abbb332edb9fee7bba3baa",
     "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
+    "history": [
+      {
+        "schema": "revision/1",
+        "kind": "content-revision",
+        "purpose": "P1 — phân biệt chứng từ chuyển quyền và hồ sơ xe do ngân hàng bán",
+        "reason": "Đối chiếu Điều 16, 33 VBHN 41/VBHN-BCA và Điều 2 Thông tư 37/2026/TT-BCA, giữ nguyên metadata/hướng dẫn đúng về bảo đảm. Kiểm thêm Thông tư 62/2026/TT-BCA về bản chà và chứng nhận thu hồi điện tử.",
+        "approval_ref": "Chủ website duyệt 03/12/2026 FINAL SEO AUTOPILOT ULTRA, pháp lý trong phạm vi khóa title/meta/URL",
+        "batch_id": "revise-20261203-legal-transfer-12",
+        "revised_at": "2026-12-03T19:32:31+00:00",
+        "previous_evidence_sha256": "57a9800ae835203b0262e75d04e4865eafb408388b1022affd4f4df7399c2e77",
+        "previous_content_sha256": "5706d899d04066767a150cb219eb1c903b0c6457238e1666c93038145914a7a7",
+        "previous_matrix_row_sha256": "1c8acf6eccddba93286b7632500721afbb3b55e072e5b4fb36031e94fd6815f1",
+        "new_content_sha256": "488c5bba9aae7739e0795c8abdacf6d3c03036ff2ce3c7c7812b3e8278f0e396",
+        "edit_count": 5,
+        "edits_sha256": "ae8ef5b6f26b8b1c6504348b49243257816660326f99f6e99dfdd8bfb8374032",
+        "chars_changed": 1364,
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "base": "INTACT",
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/revise-published.py",
+        "tool_commit": "49c4b45f54ff0a10e19e9d92abd6d8cc7aa00455",
+        "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+      }
+    ]
   }
 }

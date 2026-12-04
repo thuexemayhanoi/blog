@@ -27,7 +27,7 @@ Bằng lái có ảnh, họ tên, ngày sinh nên nhiều nơi vẫn nhận đ�
 
 ### Thẻ căn cước và căn cước điện tử
 
-Luật Căn cước số 26/2023/QH15 có hiệu lực từ 01/7/2024. Theo Điều 20, thẻ căn cước có giá trị chứng minh về căn cước và các thông tin đã tích hợp vào thẻ, dùng để làm thủ tục hành chính, dịch vụ công, giao dịch và các hoạt động khác trên lãnh thổ Việt Nam.
+Luật Căn cước số 26/2023/QH15 có hiệu lực từ 01/7/2024 và được Luật 118/2025/QH15 sửa đổi, bổ sung từ 01/7/2026. Theo khoản 1 Điều 20, thẻ căn cước có giá trị chứng minh về căn cước và các thông tin đã tích hợp vào thẻ, dùng để làm thủ tục hành chính, dịch vụ công, giao dịch và các hoạt động khác trên lãnh thổ Việt Nam.
 
 Căn cước điện tử trên VNeID có giá trị chứng minh về căn cước theo Điều 33. Khi xuất trình theo yêu cầu của bên có thẩm quyền, bên đó không được yêu cầu giấy tờ hoặc thông tin đã tích hợp trong căn cước điện tử (Điều 33, sửa đổi bởi Luật 118/2025/QH15).
 
@@ -82,8 +82,8 @@ Nếu đang thuê xe tại cửa hàng Nguyễn Tú, 112 Nguyễn Văn Cừ, B�
 
 ## Nguồn tham khảo
 
-- Luật Căn cước số 26/2023/QH15, Điều 20 và các điều về căn cước điện tử: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=209628&classid=1&typegroupid=3), [Công báo](https://congbao.chinhphu.vn/van-ban/luat-so-26-2023-qh15-40850.htm).
+- Luật Căn cước số 26/2023/QH15 (sửa đổi bởi Luật 118/2025/QH15), Điều 20 và các điều về căn cước điện tử: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=209628&classid=1&typegroupid=3), [Công báo](https://congbao.chinhphu.vn/van-ban/luat-so-26-2023-qh15-40850.htm).
 - Luật Trật tự, an toàn giao thông đường bộ, Điều 56: [Luật số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
-- Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=210491).
+- Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, sửa đổi bởi Nghị định 320/2026/NĐ-CP: [Hệ thống văn bản Chính phủ](https://vanban.chinhphu.vn/?pageid=27160&docid=210491).
 
 Đây là thông tin tham khảo; quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Đọc tiếp các bài trong mục [giấy tờ xe và cá nhân](/an-toan-phap-ly/giay-to/) thuộc chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

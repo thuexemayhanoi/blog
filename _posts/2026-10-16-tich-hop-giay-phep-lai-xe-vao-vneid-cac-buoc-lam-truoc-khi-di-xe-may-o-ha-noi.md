@@ -21,7 +21,7 @@ writer_session: s-claudeb-w2
 
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ ngày 1/1/2025, tại Điều 56 yêu cầu người lái mang theo giấy phép lái xe phù hợp với loại xe đang điều khiển. Khoản 3 của điều này cho thêm một cách: giấy tờ đã được tích hợp vào tài khoản định danh điện tử thì việc xuất trình, kiểm tra có thể thực hiện thông qua tài khoản đó.
 
-Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử nói thêm: thông tin đã tích hợp trên tài khoản định danh điện tử có giá trị chứng minh tương đương việc xuất trình giấy tờ chứa thông tin đó. Đọc cùng nhau, cần đủ ba điều:
+Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử, tại khoản 6 Điều 9 (đã được Nghị định 320/2026/NĐ-CP sửa đổi, áp dụng từ 28/9/2026), nói thêm: thông tin, giấy tờ tích hợp trên tài khoản định danh điện tử có giá trị tương đương việc cung cấp thông tin hoặc xuất trình giấy tờ. Đọc cùng nhau, cần đủ ba điều:
 
 - Giấy phép phải **đã được tích hợp** vào ví giấy tờ của chính bạn; ảnh chụp thẻ không tính.
 - Tài khoản phải mở được ngay lúc cần.
@@ -31,7 +31,7 @@ Luật dùng chữ "có thể", nên tích hợp chỉ là thêm một lựa ch�
 
 ## Bước đầu: xác định tài khoản VNeID đã ở mức 2 chưa
 
-Nghị định 69/2024/NĐ-CP chia tài khoản định danh điện tử của công dân thành mức 1 và mức 2. Các hướng dẫn tích hợp giấy phép lái xe do cơ quan công an phổ biến đều làm trên tài khoản mức 2.
+Điều 7 Nghị định 69/2024/NĐ-CP, bản đã sửa đổi năm 2026, vẫn chia tài khoản định danh điện tử của công dân thành mức 1 và mức 2. Các hướng dẫn tích hợp giấy phép lái xe do cơ quan công an phổ biến đều làm trên tài khoản mức 2.
 
 Cách tự kiểm tra:
 
@@ -41,7 +41,7 @@ Cách tự kiểm tra:
 
 ### Nếu tài khoản vẫn ở mức 1
 
-Lên mức 2 cần bước thu nhận thông tin sinh trắc học. Theo hướng dẫn công an nhiều địa phương phổ biến, người dân thường mang thẻ căn cước gắn chip và điện thoại có số thuê bao chính chủ đến công an phường, xã để đăng ký, rồi kích hoạt trên ứng dụng theo tin nhắn hướng dẫn. Đang làm thủ tục căn cước ở Hà Nội thì hỏi đăng ký mức 2 luôn.
+Lên mức 2 cần xác thực ảnh khuôn mặt, vân tay với Cơ sở dữ liệu căn cước (khoản 2 Điều 10 Nghị định 69/2024/NĐ-CP). Theo hướng dẫn công an nhiều địa phương phổ biến, người dân thường mang thẻ căn cước gắn chip và điện thoại có số thuê bao chính chủ đến công an phường, xã để đăng ký, rồi kích hoạt trên ứng dụng theo tin nhắn hướng dẫn. Đang làm thủ tục căn cước ở Hà Nội thì hỏi đăng ký mức 2 luôn.
 
 Giấy tờ cần mang và thời gian duyệt có thể khác giữa các nơi, nên gọi hỏi trước, đừng để sát ngày nhận xe.
 
@@ -87,7 +87,7 @@ Ví dụ một khách ở Cầu Giấy hẹn nhận xe Vision ở Bồ Đề sá
 
 ## Khi nhận xe ở cửa hàng Long Biên
 
-Luật nói về xuất trình khi tham gia giao thông; còn lúc làm thủ tục thuê, cửa hàng xem giấy tờ nào thì nên hỏi trước. Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00. Nếu chỉ mang bằng lái trên VNeID, gọi 0942 467 674 để xác nhận trực tiếp cách đối chiếu, hỏi luôn chuyện đặt cọc và giấy tờ cửa hàng giữ trong kỳ thuê.
+Luật nói về xuất trình khi tham gia giao thông; còn lúc làm thủ tục thuê, cửa hàng xem giấy tờ nào thì nên hỏi trước. Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00. Nếu chỉ mang bằng lái trên VNeID, gọi 0942 467 674 để xác nhận trực tiếp cách đối chiếu, hỏi luôn mức đặt cọc theo dòng xe. Cửa hàng không giữ giấy tờ tùy thân gốc của khách, chỉ xem và chụp lại để đối chiếu khi nhận xe.
 
 Với đăng ký xe và chứng nhận bảo hiểm bắt buộc, hỏi rõ bản nào đi cùng xe. Danh sách đầy đủ có ở bài [giấy tờ bắt buộc mang theo khi lái xe máy](/an-toan-phap-ly/2026/09/28/giay-to-bat-buoc-mang-theo-khi-lai-xe-may/) và bài [giấy tờ định danh điện tử khi đi xe thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/giay-to-dinh-danh-dien-tu-khi-di-xe-thue/).
 
