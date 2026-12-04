@@ -211,3 +211,9 @@ Hàng đợi TODO trong phạm vi được phép: **0**. Phần còn lại là v
 - **Hồ sơ**: batch-log +339 hàng DEPLOYED (317 PR #233, 22 PR #234); Master Matrix TODO 0, DEPLOYED 505, QA_PASS 328, BLOCKED 16, OWNER_REVIEW 4; SEO_ISSUES ISS-03 và SEO-FOLLOWUP-233 `DONE_MONITORING`.
 - **44 mục chủ quyết định**: ghi riêng, chia 7 nhóm, có cột để chủ ghi quyết định: [owner-decisions-final-2026-12-04](autopilot/owner-decisions-final-2026-12-04.md).
 - **Kết thúc Autopilot**: checkpoint khóa; không có lịch lặp nào của chiến dịch để hủy. [Báo cáo nghiệm thu cuối](autopilot/closeout-final-2026-12-04.md).
+
+## Owner backlog sau PR #235 — 2026-12-04
+
+Đã đối soát 44 mục + 10 bài REVIEW; 22 thân bài qua canonical QA, không đổi trường khóa. Chi tiết: [sổ đối soát](autopilot/owner-closeout-235/dispositions.csv).
+
+Checkpoint mở, chưa nghiệm thu production. Không tính nghiệm thu cũ cho SHA mới.

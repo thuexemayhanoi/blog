@@ -19,7 +19,7 @@ Bài này điểm qua các điều kiện thường gặp kèm theo cách chuẩ
 
 ## Điều kiện nhận lại tiền cọc khi trả xe cơ bản
 
-Điều kiện đầu tiên là trả xe đúng thời gian và đúng địa điểm đã thỏa thuận. Hợp đồng thuê ngắn hạn thường tính theo ngày, vì vậy trả trễ vài giờ có thể ảnh hưởng đến số tiền hoàn lại theo cách tính của từng cửa hàng. Tại Nguyễn Tú, trả xe trễ có tính phí theo giờ và trễ quá 6 tiếng tính thêm một ngày thuê. Tốt nhất là chủ động nhắn tin xác nhận trước giờ trả và đến sớm hơn một chút để có thời gian kiểm tra xe.
+Điều kiện đầu tiên là trả xe đúng thời gian và đúng địa điểm đã thỏa thuận. Hợp đồng thuê ngắn hạn thường tính theo ngày, vì vậy trả trễ vài giờ có thể ảnh hưởng đến số tiền hoàn lại theo cách tính của từng cửa hàng. Nếu dự kiến trả muộn, hãy hỏi khoản phát sinh và căn cứ tính theo điều khoản đã thỏa thuận; không mặc định một mốc giờ hoặc mức phí cho mọi hợp đồng. Tốt nhất là chủ động nhắn tin xác nhận trước giờ trả và đến sớm hơn một chút để có thời gian kiểm tra xe.
 
 Điều kiện thứ hai là tình trạng xe. Xe được hoàn trong trạng thái sử dụng bình thường: máy vẫn nổ, đèn còi còn hoạt động, không thiếu phụ kiện như gương, chìa khóa hay giấy tờ kèm theo. Vết trầy nhẹ do sử dụng hàng ngày được đối chiếu với biên bản lúc nhận, còn hư hỏng do va chạm, rơi xe hay làm mất phụ kiện thì thường phải bàn bạc thêm.
 

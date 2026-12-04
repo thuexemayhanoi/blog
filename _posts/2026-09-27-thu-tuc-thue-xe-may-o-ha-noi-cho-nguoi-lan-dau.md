@@ -19,6 +19,8 @@ Lần đầu đi thuê xe, bạn lo lắng không biết phải mang gì, làm g
 
 ## Thủ tục thuê xe máy Hà Nội gồm những gì
 
+Để người lần đầu không phải nhớ lại bằng miệng, hãy tách một tờ ghi chú thành hai cột “lúc nhận” và “lúc trả”. Cột đầu ghi người đứng tên, biển số, các dấu có sẵn và giờ hẹn; cột sau để trống cho người nhận lại xe ghi giờ thực tế, phụ kiện đã trả và khoản cần đối chiếu. Nếu đặt hộ, gửi cùng bản này cho người trực tiếp nhận xe; đừng để hai người giữ hai phiên bản khác nhau.
+
 Trước khi vào chi tiết, cần biết thủ tục thuê xe máy Hà Nội cho người mới chỉ xoay quanh bốn bước chính đi từ lúc hỏi đến lúc nhận xe.
 
 Quy trình thuê xe gồm bốn bước cố định. Bước một, bạn liên hệ cửa hàng để hỏi dòng xe còn và mức giá theo kỳ hạn. Bước hai, chốt dòng xe, kỳ hạn, mức giá và cách đặt cọc. Bước ba, đến nhận xe theo giờ đã hẹn trong khung 09:00 đến 21:00, xuất trình giấy tờ và kiểm tra hiện trạng xe. Bước bốn, dùng xe đúng cam kết và trả xe đúng giờ. Chi tiết về hồ sơ và hướng dẫn từng bước đã được tổng hợp tại trang [thủ tục thuê xe](/thue-xe/thu-tuc/).

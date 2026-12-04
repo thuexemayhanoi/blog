@@ -29,7 +29,156 @@
     "separate_from_rental": "Tiền đặt cọc là khoản riêng, không cộng vào giá thuê.",
     "no_deposit_claims": "Không quảng cáo mặc định là cho thuê xe không cần đặt cọc."
   },
+  "verified_main_site_snapshot": {
+    "verified_at": "2026-12-04",
+    "scope": "Tham chiếu đã kiểm tra trên website chính; không xác nhận còn xe. Không thay bảng giá hiển thị trên homepage.",
+    "sources": {
+      "pricing": "https://thuexemaynguyentu.com/bo-suu-tap/bang-gia/",
+      "day": "https://thuexemaynguyentu.com/bo-suu-tap/thue-ngay/",
+      "week": "https://thuexemaynguyentu.com/bo-suu-tap/thue-tuan/",
+      "month": "https://thuexemaynguyentu.com/bo-suu-tap/thue-thang/",
+      "terms": "https://thuexemaynguyentu.com/dieu-khoan-su-dung/",
+      "faq": "https://thuexemaynguyentu.com/faq/",
+      "contact": "https://thuexemaynguyentu.com/lien-he/"
+    },
+    "additional_public_rate_references": {
+      "Honda Lead 2011": {
+        "day": 150000,
+        "week": 700000,
+        "month": 1400000,
+        "deposit": 2000000,
+        "source": "https://thuexemaynguyentu.com/bo-suu-tap/bang-gia/"
+      },
+      "Yamaha Sirius": {
+        "day": 150000,
+        "week": 700000,
+        "month": 1200000,
+        "deposit": 2000000,
+        "source": "https://thuexemaynguyentu.com/san-pham/yamaha-sirius/"
+      },
+      "Honda Blade": {
+        "day": 150000,
+        "week": 700000,
+        "month": 1200000,
+        "deposit": 3000000,
+        "source": "https://thuexemaynguyentu.com/san-pham/xe-so-honda-blade/"
+      },
+      "Honda Cub": {
+        "day": 150000,
+        "week": 700000,
+        "month": 1000000,
+        "deposit": 2000000,
+        "source": "https://thuexemaynguyentu.com/san-pham/honda-cub/"
+      },
+      "Xe máy điện / Xe đạp điện": {
+        "day": 200000,
+        "week": 900000,
+        "month": 1800000,
+        "deposit": null,
+        "note": "Mức giá tham khảo; tiền cọc xác nhận theo mẫu.",
+        "sources": [
+          "https://thuexemaynguyentu.com/bo-suu-tap/bang-gia/",
+          "https://thuexemaynguyentu.com/san-pham/xe-dap-dien/"
+        ]
+      }
+    },
+    "verified_service": {
+      "package_scope": "Tuần/tháng áp dụng cho phạm vi thành phố theo thỏa thuận; đi xa xác nhận hành trình và báo giá riêng.",
+      "rescue": "Xem xét hỗ trợ động cơ 09:00–19:00, tối đa 15 km theo tuyến từ cửa hàng, theo Điều khoản §9 và không thay thế nghĩa vụ pháp luật.",
+      "key_replacement": "Không có mức chung. Tính theo chi phí hợp lý thực tế hoặc hợp đồng; không xác nhận 150.000/200.000 đồng là mức cố định."
+    },
+    "held_for_owner": [
+      "Giá thuê 6 ngày không đồng nhất giữa các khối trên website chính.",
+      "Gói 50cc tuần/tháng có số tham khảo nhưng cần báo giá riêng.",
+      "Cọc Vision đời đầu và Smartkey khác nhau; trang EN không ghi rõ phiên bản.",
+      "Điều kiện hợp đồng với người 16–17 tuổi chưa khớp ghi chú chủ trước đây.",
+      "Chưa xác minh lại công khai mức phí trả trễ cố định và điều kiện hoàn tiền khi trả trước hạn."
+    ]
+  },
+  "verified_statutory_fees": [
+    {
+      "id": "tt154-gplx",
+      "citation": "154/2025/TT-BTC",
+      "provision": "Biểu mức thu, mục 2: cấp, đổi, cấp lại GPLX quốc gia và quốc tế",
+      "amount_vnd_per_application": 115000,
+      "verified_at": "2026-12-04",
+      "source": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/154signed-1768818095010233867095.pdf#page=5"
+    },
+    {
+      "id": "tt155-bien-so-mo-to",
+      "citation": "155/2025/TT-BTC",
+      "provision": "Biểu mức thu mục I.4: cấp lần đầu đăng ký kèm biển số xe mô tô",
+      "bands_vnd": [
+        {
+          "vehicle_value_vnd": "đến 15.000.000",
+          "region_I": 1000000,
+          "region_II": 150000
+        },
+        {
+          "vehicle_value_vnd": "trên 15.000.000 đến 40.000.000",
+          "region_I": 2000000,
+          "region_II": 150000
+        },
+        {
+          "vehicle_value_vnd": "trên 40.000.000",
+          "region_I": 4000000,
+          "region_II": 150000
+        }
+      ],
+      "note": "Không dùng cho cấp đổi/cấp lại hoặc xe máy chuyên dùng.",
+      "verified_at": "2026-12-04",
+      "source": "https://xaydungchinhsach.chinhphu.vn/muc-thu-le-phi-dang-ky-xe-bien-so-xe-tu-1-1-2026-119260109175159984.htm"
+    }
+  ],
   "verified_legal_amounts": [
+    {
+      "id": "nd168-d7-k1a-bien-vach",
+      "citation": "168/2024/NĐ-CP",
+      "provision": "Điều 7 khoản 1 điểm a",
+      "subject": "Không chấp hành biển báo/vạch kẻ đường khi không thuộc các trường hợp xử phạt riêng liệt kê tại điểm a; không dùng làm mức mặc định cho hành vi đi vào vùng cấm.",
+      "amounts": [
+        200000,
+        400000
+      ],
+      "verified_at": "2026-12-04",
+      "amended_check": "Đối chiếu Nghị định 238/2026/NĐ-CP: không sửa Điều 7.",
+      "sources": [
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+        "https://vanban.chinhphu.vn/?docid=218613&pageid=27160&typegroupid=4"
+      ]
+    },
+    {
+      "id": "nd168-d7-k3d-lan-duong",
+      "citation": "168/2024/NĐ-CP",
+      "provision": "Điều 7 khoản 3 điểm d",
+      "subject": "Không đi bên phải đúng chiều, đi sai phần đường/làn đường hoặc đi qua dải phân cách cố định. Không dùng làm mức mặc định cho hành vi đi vào vùng cấm.",
+      "amounts": [
+        600000,
+        800000
+      ],
+      "verified_at": "2026-12-04",
+      "amended_check": "Đối chiếu Nghị định 238/2026/NĐ-CP: không sửa Điều 7.",
+      "sources": [
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+        "https://vanban.chinhphu.vn/?docid=218613&pageid=27160&typegroupid=4"
+      ]
+    },
+    {
+      "id": "nd168-d7-k6b-vung-cam",
+      "citation": "168/2024/NĐ-CP",
+      "provision": "Điều 7 khoản 6 điểm b",
+      "subject": "Đi vào khu vực cấm hoặc tuyến có biển cấm áp dụng cho chính loại xe đang điều khiển, với các ngoại lệ ghi trong điều khoản.",
+      "amounts": [
+        2000000,
+        3000000
+      ],
+      "verified_at": "2026-12-04",
+      "amended_check": "Đối chiếu Nghị định 238/2026/NĐ-CP: không sửa Điều 7.",
+      "sources": [
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+        "https://vanban.chinhphu.vn/?docid=218613&pageid=27160&typegroupid=4"
+      ]
+    },
     {
       "id": "nd168-d7-k2-mu-bao-hiem",
       "citation": "168/2024/NĐ-CP",
@@ -57,7 +206,7 @@
     "verified": "Chủ website xác nhận 2026-11-21 (Master Matrix TF1, mục CK:SEO-114)"
   },
   "insurance": {
-    "statement": "Cửa hàng không kèm bảo hiểm cho người thuê xe.",
+    "statement": "Giá thuê không bao gồm bảo hiểm tai nạn hoặc vật chất tự nguyện. Nghĩa vụ bảo hiểm trách nhiệm dân sự bắt buộc và chứng nhận của xe áp dụng theo pháp luật.",
     "included_for_renters": false,
     "verified": "Chủ website xác nhận 2026-11-21 (Master Matrix TF1, mục W4:LCRO-12 / TF1-CNT-307)"
   },

@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1277,
+  "word_count": 1233,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-mot-tuan-du-lich-ha-noi-lay-goi-tuan-honda-click-600000700000d-hay-honda-vision.md",
-  "content_sha256": "cb5d11531fc179c42da1576d6dded2fb08f30c807e03647bf5f876092d3c3bd3",
+  "content_sha256": "c9546932efe3f7f338470a1261239ab4f6e6148f8537c90bb32306c20c476205",
   "matrix_row_sha256": "886279b1d5a8aaeb4c7e034531e9b6946ad42c3b3fa1606142b46f3d69778cc7",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T00:30:51+00:00"
+  "published_at": "2026-10-17T00:30:51+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "BACKLOG A — sửa phần thân giữ khóa",
+    "reason": "Giá, phạm vi và điều kiện theo web chính đã đối chiếu",
+    "approval_ref": "Owner FINAL OWNER BACKLOG CLOSURE 2026-12-04; body only; no locked changes",
+    "batch_id": "revise-20261204-owner235-c",
+    "revised_at": "2026-12-04T13:08:30+00:00",
+    "previous_evidence_sha256": "0f10cd261fe76a20cf6f0ec752f938c963e0eb67b2602796d7c22a57731de312",
+    "previous_content_sha256": "cb5d11531fc179c42da1576d6dded2fb08f30c807e03647bf5f876092d3c3bd3",
+    "previous_matrix_row_sha256": "886279b1d5a8aaeb4c7e034531e9b6946ad42c3b3fa1606142b46f3d69778cc7",
+    "new_content_sha256": "c9546932efe3f7f338470a1261239ab4f6e6148f8537c90bb32306c20c476205",
+    "edit_count": 10,
+    "edits_sha256": "c6945142581ba913ffab900731d6cc0ca58ded66ccc08f932d1f143b2266f84c",
+    "chars_changed": 1229,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "0f8cd7fd4b064a7830c514d8b502cd2acdd762b4",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "261d7de1abefdb3c2862278e0e3c712d8e103cd0bf40cc2bceeecbcaef9f1b1d",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

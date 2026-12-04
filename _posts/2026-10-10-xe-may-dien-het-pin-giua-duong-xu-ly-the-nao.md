@@ -14,7 +14,7 @@ article_id: BLG-01840
 writer: W1
 ---
 
-Khi xe máy điện hết pin giữa đường, xử lý theo bốn bước: dừng xe lệch khỏi làn ở chỗ rộng, gọi cửa hàng báo vị trí, mức pin và biển số, sạc tạm bằng đúng bộ sạc của xe, và không để xe thuê ở nơi không ai trông nom. Cảnh này không hiếm với người mới thuê xe điện: đồng hồ báo còn một vạch, quanh đó lại không thấy trạm sạc, và câu hỏi đặt ra là xử lý thế nào để không phải đẩy xe về. Bài viết này đi theo trình tự thực tế: đọc mức pin chuẩn, dừng đúng chỗ, tìm điểm sạc phù hợp và báo cửa hàng đúng cách. Tổng quan về loại xe này nằm ở trang [xe máy điện](/xe-may/xe-dien/).
+Khi xe máy điện hết pin giữa đường, xử lý theo bốn bước: dừng xe lệch khỏi làn ở chỗ rộng, gọi cửa hàng báo vị trí, mức pin và biển số, sạc đúng điều kiện, và không để xe thuê ở nơi không ai trông nom. Cảnh này không hiếm với người mới thuê xe điện: đồng hồ báo còn một vạch, quanh đó lại không thấy trạm sạc, và câu hỏi đặt ra là xử lý thế nào để không phải đẩy xe về. Bài viết này đi theo trình tự thực tế: đọc mức pin chuẩn, dừng đúng chỗ, tìm điểm sạc phù hợp và báo cửa hàng đúng cách. Tổng quan về loại xe này nằm ở trang [xe máy điện](/xe-may/xe-dien/).
 
 ## Vì sao xe máy điện hết pin giữa đường hay xảy ra
 
@@ -24,7 +24,7 @@ Nhiều khách thuê xe điện cũng chưa quen với hai yếu tố nữa: cá
 
 ## Đọc mức pin và tính quãng đường còn lại
 
-Khi thấy thanh pin vào vạch đỏ, việc đầu tiên là ước lượng: bạn còn bao xa tính đến điểm sạc gần nhất. Nếu trong đầu không có sẵn điểm sạc, cứ men theo trục đường lớn: các trụ sạc công cộng, tiệm trà đá, cửa hàng tiện lợi có ổ cắm gần cửa thường tập trung quanh các trục chính. Chạy đều tốc độ, hạn chế vặn ga mạnh: cách lái này giúp rút thêm được quãng đáng kể.
+Khi thấy thanh pin vào vạch đỏ, việc đầu tiên là ước lượng: bạn còn bao xa tính đến điểm sạc gần nhất. Chưa rõ điểm sạc tương thích thì dừng an toàn và hỏi bên cho thuê cách hỗ trợ.
 
 Đừng để xe chết hẳn giữa chừng rồi mới tính. Pin về mức cuối không chỉ khiến xe đứng lại, một số loại pin còn không phù hợp với việc bị xả sâu; đó là lý do nên sạc khi pin còn sót lại một phần nhỏ, chứ không đợi kiệt.
 
@@ -36,7 +36,7 @@ Nếu phải để xe lại đi bộ tìm chỗ sạc, nhớ mang theo chìa kh�
 
 ## Nơi sạc tạm và thời gian chờ
 
-Xe máy điện phổ thông ở Việt Nam thường dùng cổng sạc riêng của hãng hoặc ổ cắm gia đình; vì vậy điểm sạc thực tế thường là: trụ sạc công cộng ở một số trục đường, cửa hàng cho thuê xe liên kết, tiệm sửa xe có sẵn bộ sạc, hoặc nhờ quán xá gần đó. Mỗi loại chờ khác nhau: trụ sạc công cộng có thể nhanh; sạc nhờ quán thường chậm và phụ thuộc lòng tốt của chủ quán, nên hỏi thẳng trước khi cắm.
+Hỏi đơn vị cho thuê về điểm phù hợp với mẫu xe, bộ sạc và điều kiện cấp điện theo hướng dẫn của hãng. Không tự thử ổ điện ở quán hay dùng sạc mượn. Chưa xác nhận được thì chờ hỗ trợ.
 
 Lưu ý bộ sạc: chỉ dùng sạc đúng loại pin của xe, không mượn sạc lạ có đầu khác. Cắm sai không chỉ chậm mà còn có nguy hại cho pin. Nếu xe thuê kèm bộ sạc gọn, hãy mang theo mình ngay từ đầu; hỏi cửa hàng khi nhận xe là cách chắc chắn nhất.
 
@@ -58,6 +58,6 @@ Xe hết pin hoàn toàn có hại cho pin không? Việc xả kiệt thường 
 
 Có thể để xe ở đó, bắt xe về rồi hôm sau mới quay lại? Với xe thuê thì không nên; xe không ai trông có rủi ro mất cắp và tranh chấp trách nhiệm. Hãy thông báo cửa hàng ngay khi buộc phải để xe.
 
-Sạc nhờ quán có an toàn không? Có, nếu dùng đúng bộ sạc của xe và chủ quán đồng ý; tránh dùng sạc không rõ nguồn gốc, đầu cắm không khớp.
+Sạc nhờ quán có an toàn không? Không mặc định an toàn. Nếu chưa xác nhận nguồn điện và sạc đúng hướng dẫn của hãng, chưa được bên cho thuê và nơi quản lý đồng ý, đừng cắm.
 
 Nhìn chung, xe máy điện hết pin giữa đường là tình huống phòng được nhiều hơn chữa: hỏi rõ quãng đường thực tế khi nhận xe, sạc sớm hơn mức nghĩ, và gọi cửa hàng ngay khi sự cố xảy ra. Làm theo trình tự đơn giản này, chuyến đi bằng xe điện thuê vẫn nhẹ nhàng.

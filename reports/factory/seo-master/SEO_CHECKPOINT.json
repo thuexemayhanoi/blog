@@ -207,7 +207,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "Không còn lô trong phạm vi được phép (Master Matrix TODO 0). Chỉ còn việc của chủ website.",
+  "next_batch": "Xác minh toàn bộ cổng phát hành trên bản thay đổi; giữ riêng quyết định chủ còn mở. Không tạo bài mới.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL.",
@@ -252,7 +252,7 @@
     },
     "head_note": "PR hồ sơ đóng chỉ đổi reports/factory/** (ngoài paths Quality gate); Pages deploy chạy theo push main."
   },
-  "status": "CLOSED",
+  "status": "OPEN_PENDING_PRODUCTION",
   "approved_exceptions": [
     "ISS-21: BLG-00485 và BLG-00576 giữ nguyên URL, không di trú đ->d (docs/SLUG-URL-POLICY.md)",
     "URL cũ là trang HTTP 200 + meta refresh 0s + canonical, không phải HTTP 301 (GitHub Pages không có 301)"
@@ -927,5 +927,22 @@
     "local_qa": "validate chunk/full 0 lỗi; Jekyll 8.563 HTML; check-built-links PASS; FAQ 0 lỗi; check-slug-redirects OK (1.408 MIGRATED, 0 RETIRED); check-site-urls OK; build-price-notices --check OK; run-tests --suites ci 47/47 PASS; gitleaks sạch",
     "schedules": "Không có lịch lặp của chiến dịch: 0 cron phiên; scheduled task duy nhất đang bật thuộc dự án khác, không động tới.",
     "final_report": "reports/factory/seo-master/autopilot/closeout-final-2026-12-04.md"
+  },
+  "owner235": {
+    "baseline_sha": "259cc223386dee50401a4ae116f862feb7c5c090",
+    "state": "REVIEWED_AWAITING_RELEASE_QA",
+    "scope_rows": 54,
+    "article_bodies_revised": 22,
+    "canonical_qa_pass": 22,
+    "dispositions": {
+      "BLOCKED_SCOPE": 17,
+      "BODY_PASS_OWNER_BLOCKED": 4,
+      "QA_PASS": 19,
+      "KEEP_POLICY": 4,
+      "BLOCKED_REVIEW_TOOL": 10
+    },
+    "manifest": "reports/factory/seo-master/autopilot/owner-closeout-235/dispositions.csv",
+    "baseline_release": "Pages 47324492573 + watchdog 47325219800 (259cc223; not acceptance for this branch)",
+    "production_verified": false
   }
 }

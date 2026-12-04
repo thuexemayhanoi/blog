@@ -28,6 +28,8 @@ Về khung giờ, khởi hành sáu giờ rưỡi đến bảy giờ sáng là �
 
 ## Điểm dừng nên có trong ngày
 
+Chọn ngay từ đầu một điểm nghỉ ở chân núi làm ranh giới lịch đi. Nếu tới điểm này muộn hơn mốc tự đặt, bỏ chặng ghé thứ hai rồi về tuyến đã quen; không thêm đoạn leo núi để cố “đủ Ba Vì”. Cách này giữ mục tiêu của chuyến một ngày ở chân núi: dành thời gian dừng, ăn và quay về khi người lái còn tỉnh táo, thay vì nhồi thêm quãng đường.
+
 Điểm dừng đầu tiên nên là quãng nghỉ giữa chặng một, ở các trục đường lớn có quán nước và cây xăng. Đây là lúc kiểm tra lại xăng, uống nước và giãn cơ. Với xe số, nhân thể kiểm tra căng dây côn; với xe ga, để ý tiếng máy có đều không sau một tiếng chạy liên tục.
 
 Điểm dừng thứ hai là vùng chân núi Ba Vì, nơi có các khu du lịch nhỏ, vườn cây và cảnh thôn quê. Tùy mùa, bạn có thể mua trái cây ở vườn hoặc dạo các đường đê nhỏ quanh vùng. Nếu thích lên cao, có các đoạn dốc dẫn lên khu rừng, nhưng với người mới, dừng ở chân dốc ngắm cảnh đã là đủ đẹp. Kinh nghiệm chạy dốc an toàn được nói kỹ trong bài [chạy xe máy lên Ba Vì buổi sáng](/du-lich/2026/10/04/chay-xe-may-len-ba-vi-buoi-sang-duong-doc-va-luu-y/), đáng đọc nếu bạn định thử các đoạn lên cao.
@@ -46,6 +48,8 @@ Về sức khỏe, trước ngày đi ngủ đủ, không thức khuya, và khô
 
 Đường về là lúc mệt nhất, và phần lớn rủi ro nằm ở giai đoạn này. Buồn ngủ là nguy cơ số một sau cả ngày chạy, vì vậy nếu thấy nặng mắt, dừng ngay ở quán nước ven đường, uống chút trà và nghỉ mười phút. Đường lớn giờ chiều đông xe tải, giữ làn phải, không vượt ẩu ở nơi đường chia vạch liền.
 
-Về đến nội đô, kiểm tra lại xe một vòng trước khi trả cho chủ thuê: nhìn nhớt có rỉ không, nghe máy có tiếng lạ không, thử phanh và đèn lần cuối. Nếu có bất thường, báo ngay cho chủ xe để cùng xử lý, đó là cách giữ uy tín cho lần thuê sau. Tổng kết chuyến đi, bạn sẽ tự thấy các cung còn lại nên thử tiếp theo trong danh mục [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/) và các lộ trình khác trong mục [cung đường](/cung-duong/).
+Về đến nội đô, kiểm tra lại xe một vòng trước khi trả cho chủ thuê: nhìn nhớt có rỉ không, nghe máy có tiếng lạ không, thử phanh và đèn lần cuối. Nếu có bất thường, báo ngay cho chủ xe để cùng xử lý, đó là cách giữ uy tín cho lần thuê sau. Tổng kết chuyến đi, bạn sẽ tự thấy các cung còn lại nên thử tiếp theo trong danh mục [cung đường cuối tuần](/cung-duong/cung-duong-cuoi-tuan/).
+
+Xem thêm [cung đường](/cung-duong/).
 
 Chạy xe Ba Vì một ngày không chỉ cho bạn một ngày rời phố trọn vẹn, mà còn là bài kiểm tra thực tế cho mọi kỹ năng chạy xe của mình. Làm tốt chuyến này, bạn đã sẵn sàng cho các cung xa hơn của Hà Nội và vùng phụ cận.

@@ -41,6 +41,8 @@ Lúc nên về từ Bát Tràng là trước bốn giờ chiều để kịp qua
 
 ## Chở gốm về bằng xe ga: gói, xếp và cốp
 
+Trước lúc trả tiền, thử đặt gói đã bọc vào đúng khoảng trống còn lại trên xe khi người ngồi sau đã có chỗ. Nếu gói làm yên không đóng chắc, buộc người ngồi sau giữ bằng tay, hoặc hạn chế cử động khi lên xuống xe, chọn gửi hàng thay vì cố mang. Chụp món đồ trước khi đóng thùng và để riêng biên nhận gửi; như vậy lượt về không phụ thuộc vào việc xoay xở với gói hàng ở đoạn qua cầu.
+
 Gốm dễ vỡ nên phần chở về quan trọng ngang phần chọn mua: các món nhỏ như cốc, bát, lọ hoa, gói từng món bằng giấy gói cuốn chặt, xếp vào hộp giấy ngay tại chỗ bán, hầu hết cửa hàng có sẵn. Xếp hộp vào cốp xe theo nguyên tắc nặng dưới nhẹ trên, món lộ ra ngoài thì bọc kỹ hơn một lớp, phần xếp đồ vào cốp đã bàn trong bài [chở đồ bằng Click](/xe-may/2026/10/03/honda-click-cop-do-cho-chuyen-sieu-thi/) dùng nguyên cho hành lý gốm.
 
 Nếu mua chậu lớn hoặc vazon cao quá cốp, có hai lựa chọn: nhờ cửa hàng gửi xe tải nhỏ về tận nơi cho đơn giá nhỏ, hoặc buộc chặt sau yên bằng dây thun hai điểm buộc, chạy chậm về, tránh các đoạn ổ gà. Túi gốm buộc sau yên tuyệt đối không để nghiêng về một bên, xe ga bị lệch trọng tâm thì cua dễ đuối, đi thẳng đường rộng vẫn ổn nhưng vào ngõ nhỏ là lộ ngay.
@@ -51,4 +53,6 @@ Với người mới nhận xe thuê, chặng Bát Tràng là cung đi thử t�
 
 Một chi tiết cuối cho người lần đầu chạy trục lớn: trên đường Nguyễn Văn Linh có nhiều xe tải chạy nhanh, khi song hành, tránh nằm ngay trước đầu xe tải ở điểm mù của họ, đặc biệt gần các ngã rẽ vào làng, vượt xe lớn nên làm dứt khoát và giữ khoảng cách ngang rộng, đó là thói quen nhỏ giúp cả chặng đi và về đều êm.
 
-Tổng quan dòng xe nhỏ gọn nằm trong trang [Honda Click](/xe-may/honda-click/), danh sách các dòng xe cho thuê nằm trong trang [xe máy](/xe-may/). Bát Tràng không khó, chỉ cần đúng cầu, đúng giờ và gốm được gói kỹ, chuyến đi về là một buổi sáng trọn vẹn có lẫn quà trong cốp.
+Tổng quan dòng xe nhỏ gọn nằm trong trang [Honda Click](/xe-may/honda-click/).
+
+Xem thêm [xe máy](/xe-may/). Bát Tràng không khó, chỉ cần đúng cầu, đúng giờ và gốm được gói kỹ, chuyến đi về là một buổi sáng trọn vẹn có lẫn quà trong cốp.

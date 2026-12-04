@@ -15,11 +15,11 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn có bảy ngày ở Hà Nội, chủ yếu đi phố và vài điểm ven đô, và đang đứng trước câu hỏi gói tuần click hay vision. Hai khoảng giá niêm yết nằm ở hai bậc khác nhau, nên khoản chênh phải đổi lại được điều gì đó dùng thật trong bảy ngày của bạn. Bài này không so thông số, mà đi từ lịch trình để xem khoản chênh có đáng hay không.
+Bạn có bảy ngày ở Hà Nội, chủ yếu đi phố và vài điểm ven đô, và đang đứng trước câu hỏi gói tuần click hay vision. Hai mức giá tham khảo khác nhau, nên khoản chênh phải đổi lại được điều gì đó dùng thật trong bảy ngày của bạn. Bài này không so thông số, mà đi từ lịch trình để xem khoản chênh có đáng hay không.
 
 ## Gói tuần click hay vision: hai khoảng giá đứng cạnh nhau
 
-Theo bảng giá đã niêm yết của tiệm Nguyễn Tú, gói tuần Honda Click nằm trong khoảng 600.000–700.000 đồng, còn gói tuần Honda Vision trong khoảng 800.000–1.000.000 đồng. Cả hai đều là khoảng chứ không phải một con số: mức cụ thể cho ngày bạn nhận xe do tiệm xác nhận khi đặt. Khoảng của Vision nằm cao hơn khoảng của Click, và đó là tất cả những gì hai con số cho biết. Chúng không nói xe nào đáng tiền hơn.
+Giá tuần tham khảo: Honda Click **700.000 đồng**, Honda Vision **1.000.000 đồng**. Hai khoảng trong title và đề mục là mốc cũ, không phải giá hiện tại. Hỏi giá áp dụng cho lịch nhận trả cụ thể.
 
 Vì vậy câu hỏi đúng là khoản chênh của Vision đổi lại được gì cho chuyến của bạn. Nếu không gì cả, gói Click là lựa chọn hợp lý. Nếu có, bạn sẽ thấy nó ở cốp xe, tư thế ngồi và độ quen tay.
 
@@ -45,7 +45,7 @@ Mình không có số đo của tiệm cho cốp hay yên và không dẫn thôn
 
 ## Ba kiểu lịch bảy ngày, nghiêng về xe nào
 
-- **Chủ yếu nội thành, đi một mình hoặc đi cặp, ít mang đồ.** Gói Click thường là đủ dùng: khoảng giá thấp hơn mà những thứ bạn cần ở xe không đòi thêm.
+- **Chủ yếu nội thành, đi một mình hoặc đi cặp, ít mang đồ.** Gói Click thường là đủ dùng: mức tham khảo thấp hơn mà những thứ bạn cần ở xe không đòi thêm.
 - **Hai người, hay mua quà ở chợ Đồng Xuân, có ba lô.** Thử ngồi hai người và thử cốp trên cả hai xe. Nếu Vision cho chỗ ngồi, chỗ để chân và cốp thoải mái hơn với bạn thì khoản chênh có lý do. Nếu bạn không thấy khác biệt gì, đừng trả cho thứ mình không dùng tới.
 - **Nhiều ngày ven đô, ngồi lâu.** Tư thế ngồi là tiêu chí số một.
 
@@ -55,7 +55,7 @@ Mỗi xe hai bánh chỉ chở thêm một người ngồi sau, trừ những tr
 
 Hãy hỏi thẳng:
 
-1. Mức cụ thể của gói tuần cho đúng chiếc xe và đúng ngày nhận, nằm ở đâu trong khoảng niêm yết.
+1. Mức cụ thể của gói tuần cho đúng chiếc xe và đúng ngày nhận, tính cho thời gian nào và đã gồm khoản nào.
 2. "Một tuần" tính thế nào: bảy ngày liền kể từ giờ nhận xe hay theo ngày lịch, và trả sớm hay trả trễ thì xử lý ra sao.
 3. Tiền đặt cọc và giấy tờ cần mang. Nếu tiệm giữ giấy tờ nào của bạn, hãy xin biên nhận.
 4. Có kèm mũ bảo hiểm cho cả người lái lẫn người ngồi sau không.
@@ -75,4 +75,16 @@ Bạn có thể gọi 0942467674 hoặc ghé 112 Nguyễn Văn Cừ, Bồ Đề,
 
 Gói Click hợp khi lịch thiên về nội thành, ít đồ, đi một mình hoặc đi cặp. Gói Vision đáng cân nhắc khi sau khi thử bạn thấy cốp, chỗ ngồi hoặc cảm giác lái của nó khớp hơn với lịch của mình. Nếu thử xong vẫn chưa phân biệt được, hãy chọn chiếc bạn tự tin hơn lúc bóp phanh và quay đầu.
 
-Nếu tuần của bạn còn có ngày đi xa, cách cân nhắc giữ một xe ga cả chuyến hay đổi xe nằm trong bài [một tuần vừa đi phố vừa đi đèo](/xe-may/2026/10/15/mot-tuan-vua-di-pho-vua-di-deo-giu-mot-xe-ga-suot-chuyen-hay-tra-xe-thue-xe-so-c/), còn cách thử xe tại tiệm có trong bài [thuê xe Honda hay Yamaha ở Hà Nội](/xe-may/2026/10/15/thue-xe-honda-hay-yamaha-o-ha-noi-khac-nhau-o-cam-giac-ga-luc-phanh-va-tu-the-ng/). Mức giá mới nhất xem ở trang [bảng giá](/bang-gia/); đặc điểm từng dòng xe nằm ở trang [Honda Click](/xe-may/honda-click/) và [Honda Vision](/xe-may/honda-vision/). Các bài so sánh khác nằm trong mục [so sánh khi thuê xe máy](/xe-may/so-sanh-xe/), còn tổng hợp xe cho thuê ở chuyên mục [xe máy](/xe-may/).
+Nếu tuần của bạn còn có ngày đi xa, cách cân nhắc giữ một xe ga cả chuyến hay đổi xe nằm trong bài [một tuần vừa đi phố vừa đi đèo](/xe-may/2026/10/15/mot-tuan-vua-di-pho-vua-di-deo-giu-mot-xe-ga-suot-chuyen-hay-tra-xe-thue-xe-so-c/).
+
+Cách thử xe tại tiệm có trong bài [thuê xe Honda hay Yamaha ở Hà Nội](/xe-may/2026/10/15/thue-xe-honda-hay-yamaha-o-ha-noi-khac-nhau-o-cam-giac-ga-luc-phanh-va-tu-the-ng/).
+
+Mức giá mới nhất xem ở trang [bảng giá](/bang-gia/).
+
+Đặc điểm mẫu nhỏ gọn ở trang [Honda Click](/xe-may/honda-click/).
+
+Đối chiếu với [Honda Vision](/xe-may/honda-vision/).
+
+Các bài so sánh khác nằm trong mục [so sánh khi thuê xe máy](/xe-may/so-sanh-xe/).
+
+Danh mục tổng hợp xe cho thuê ở chuyên mục [xe máy](/xe-may/).

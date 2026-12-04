@@ -14,7 +14,7 @@ article_id: BLG-02386
 writer: W1
 ---
 
-Nhận báo giá từ hai ba nơi, gần như lúc nào bạn cũng thấy một khoảng: 800.000đ đến 1 triệu một tuần, hoặc 1.800.000 đồng đến 2.000.000 đồng một tháng. Với nhiều khách, báo giá thuê xe máy dạng khoảng gây khó xử: không biết nên chuẩn bị tiền theo con số nào. Bài viết này giúp bạn đọc đúng khoảng giá và chọn cách lập ngân sách phù hợp.
+Báo giá thuê xe máy dạng khoảng cần được phân biệt với một mức giá đã chốt. Chẳng hạn, giả sử nơi cho thuê gửi báo giá 800.000đ đến 1 triệu đồng cho cả tuần: đây là ví dụ minh họa cách đọc khoảng, không phải giá hiện hành của Nguyễn Tú. Với một khoảng chưa chốt, hãy hỏi mức áp dụng cho đúng xe, thời gian thuê và điều kiện nhận trả; đừng tự chọn đầu thấp để lập ngân sách.
 
 ## Vì sao báo giá thuê xe máy dạng khoảng là chuyện bình thường
 
@@ -38,7 +38,7 @@ Câu trả lời ngắn: chuẩn bị theo mức cao, kỳ vọng theo mức th�
 
 Với chuyến đi quan trọng như đón khách, ra sân bay sáng sớm hoặc lịch trình không thể trễ, hãy chủ động tính theo mức trên ngay từ đầu. Chênh lệch vài chục nghìn một ngày đổi lấy sự chắc chắn là khoản đáng chi. Với lịch trình mềm dẻo, thoải mái dời ngày, bạn có nhiều không gian chờ mức dưới hơn.
 
-Một cách khác là gộp khoảng giá vào tổng chi. Cộng khoảng thuê với chi phí xăng, gửi xe, ăn uống dự kiến, bạn có một khoảng ngân sách tổng thay vì một con số duy nhất. Ví dụ thuê một tuần trong khoảng 800.000đ đến 1.000.000 đồng, cộng thêm phần xăng và gửi xe, bạn nên chuẩn bị sẵn khoảng 1.200.000 đồng cho gọn. Khoảng tổng cho bạn biết biên an toàn nằm ở đâu.
+Một cách khác là gộp khoảng giá vào tổng chi. Cộng khoảng thuê với chi phí xăng, gửi xe, ăn uống dự kiến, bạn có một khoảng ngân sách tổng thay vì một con số duy nhất. Trong ví dụ giả định trên, nếu thuê một tuần trong khoảng 800.000đ đến 1.000.000 đồng, cộng thêm phần xăng và gửi xe, bạn nên chuẩn bị sẵn khoảng 1.200.000 đồng cho gọn. Khoảng tổng cho bạn biết biên an toàn nằm ở đâu.
 
 Với khách thuê dài hạn một tháng, cách làm tương tự nhưng nhân hệ số thời gian. Khoảng tháng 1.800.000 đồng đến 2.000.000 đồng cho dòng tay ga, chuẩn bị theo mức trên cộng phần xăng, bạn sẽ không bao giờ rơi vào thế bị động giữa kỳ thuê.
 
@@ -50,6 +50,8 @@ Nếu sau ba câu hỏi mà vẫn nhận khoảng, đó là lúc để chốt m�
 
 Mùa cao điểm cần một chiến thuật riêng: đặt sớm. Khoảng giá sẽ dần dồn về mức trên khi gần ngày lễ hoặc kỳ nghỉ, nên việc hỏi giá trước một tuần thường cho khoảng thấp hơn so với hỏi sát ngày. Đây là quy luật của thị trường xe ở Hà Nội chứ không phải chiêu trò của riêng nơi nào.
 
-Trường hợp cuối: nếu bạn vẫn phân vân giữa hai nơi có khoảng giá tương đương, hãy dùng các tiêu chí ngoài giá: vị trí nhận xe gần lịch trình, giờ mở cửa thuận tiện, và đánh giá của khách trước. Khoảng giá chỉ là một biến số trong tổng thể trải nghiệm thuê. Xem thêm [bảng giá tham khảo](/thue-xe/gia-thue/) và [chuyên mục thuê xe máy](/thue-xe/) để nắm bối cảnh đầy đủ trước khi chốt.
+Nếu hai báo giá gần nhau, xét vị trí nhận xe, giờ mở cửa và điều kiện bàn giao. Đối chiếu [bảng giá tham khảo](/thue-xe/gia-thue/) trước khi xác nhận.
+
+Các điều kiện nhận trả xem thêm tại [chuyên mục thuê xe máy](/thue-xe/).
 
 Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, mở cửa 09:00-21:00 hàng ngày. Gọi 0942 467 674 để nhận báo giá, chủ xe sẽ nói rõ khoảng giá dao động vì đâu và chốt mức cụ thể cho lịch trình của bạn.

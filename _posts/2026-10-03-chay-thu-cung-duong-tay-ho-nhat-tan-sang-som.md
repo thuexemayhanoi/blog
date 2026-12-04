@@ -32,6 +32,8 @@ Một lưu ý nhỏ về đèn giao thông: đoạn ven hồ có vài đèn đ�
 
 ## Chạy thử xe: nghe và cảm trong lúc chạy
 
+Lời mô tả cho chủ xe nên ghi “đã dừng ở đâu, dấu hiệu xuất hiện lúc nào và xe đã được đưa ra khỏi dòng giao thông chưa”. Ví dụ, ghi xe phát tiếng lạ khi ga đều, thay vì ghi kết luận về bộ phận hỏng. Nếu tay lái, lốp hoặc phanh có dấu hiệu bất thường, không thử lặp lại trên cầu hay đường công cộng chỉ để quay video. Trước khi thay đổi lộ trình hoặc dùng xe tiếp, hãy hỏi chủ xe cách kiểm tra hoặc hỗ trợ.
+
 Mục đích chính của buổi sáng chạy thử là nghe chiếc xe đang nói gì. Trên đoạn thẳng ven hồ với vận tốc ổn định, hãy để ý tiếng máy có đều không, có tiếng rè hay lạch cạch nào lẫn vào không. Khi tăng ga rời đèn đỏ, quan sát xe có nhả ga mượt hay giật nhẹ. Khi phanh, cảm nhận độ ăn của tay phanh trước và phanh sau, nghe xem có tiếng rít bất thường của đĩa phanh hay thắng đùm không. Nếu xe cho thuê đang có vấn đề tiềm ẩn, một vòng hồ đúng cách sẽ phơi bày vấn đề đó rõ hơn nhiều lần chạy vội giữa phố.
 
 Ngoài tai và tay, hãy nhìn bảng đồng hồ: kim xăng giảm đều theo quãng đường, kim tốc độ nhảy mượt, không đèn cảnh báo nào sáng. Một dòng nhỏ đáng ghi chú trong sổ điện thoại sau buổi chạy: xe tốn xăng như thế nào ở vận tốc này, vì đó là dữ kiện quý cho các chuyến dài sau này. Nếu bạn phát hiện bất thường trong buổi sáng chạy thử, báo chủ xe ngay trong ngày, mô tả rõ tình huống nghe hoặc cảm thấy, đừng đợi tới khi trả xe.
@@ -42,4 +44,8 @@ Người chưa quen đường có thể mở sẵn bản đồ trước khi xu�
 
 Người chạy thử quanh Tây Hồ sáng sớm cũng nên lưu ý một điều cuối cùng: giữ nhịp ga của xe đều trong suốt vòng, vì vòng hồ có vẻ dễ nhưng vẫn cần tập trung.
 
-Về tới điểm trả xe hoặc chỗ ở, hãy dành vài phút cuối cho chiếc xe: lau nhanh bụi ướt trên yên và tay lái, soát lại gương, và đổ xăng nếu bình xuống thấp. Ba phút chu đáo đó giữ cho bạn một buổi sáng trọn vẹn, và giữ cho chiếc xe luôn sẵn sàng cho chặng sau của bạn. Các gợi ý về nhiều tuyến chạy thử khác đã được tổng hợp tại [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/), còn thông tin về mặt hồ và các điểm dừng quanh khu vực có thể xem thêm ở [chuyên mục Hồ Tây](/du-lich/ho-tay/). Ai muốn tìm hiểu thêm các tuyến chạy thử khác có thể ghé [cung đường](/cung-duong/), nơi tổng hợp lộ trình theo từng vùng để mỗi sáng cuối tuần đều có một vòng mới để đi.
+Về tới điểm trả xe hoặc chỗ ở, hãy dành vài phút cuối cho chiếc xe: lau nhanh bụi ướt trên yên và tay lái, soát lại gương, và đổ xăng nếu bình xuống thấp. Ba phút chu đáo đó giữ cho bạn một buổi sáng trọn vẹn, và giữ cho chiếc xe luôn sẵn sàng cho chặng sau của bạn. Các gợi ý về nhiều tuyến chạy thử khác đã được tổng hợp tại [cung đường nội thành](/cung-duong/cung-duong-noi-thanh/).
+
+[chuyên mục Hồ Tây](/du-lich/ho-tay/).
+
+Ai muốn tìm hiểu thêm các tuyến chạy thử khác có thể ghé [cung đường](/cung-duong/), nơi tổng hợp lộ trình theo từng vùng để mỗi sáng cuối tuần đều có một vòng mới để đi.
