@@ -13,7 +13,7 @@ child_id: C-DIEM-DEN
 article_id: BLG-01008
 ---
 
-Lưu ý chạy xe gần Bảo tàng Hỏa Lò khác với các khu tham quan thuần túy ở một điểm: đây là vùng nằm kẹp giữa các trục lớn dẫn về phía nam trung tâm, nên dòng xe đi qua luôn dày hơn lượng khách đến thăm. Bạn vừa phải xử lý phần người tham quan xuống xe, chụp ảnh trước cổng, vừa phải chia đường với xe buýt, xe tải và dòng xe tan tầm trên tuyến Tràng Thi. Nắm được nhịp của từng khung giờ, phần đường quanh khu sẽ dễ đi hơn phần lớn hình dung ban đầu.
+Lưu ý chạy xe gần Bảo tàng Hỏa Lò khác với các khu tham quan thuần túy ở một điểm: đây là vùng nằm kẹp giữa các trục lớn dẫn về phía nam trung tâm, nên dòng xe đi qua luôn dày hơn lượng khách đến thăm. Bạn vừa phải xử lý phần người tham quan xuống xe, chụp ảnh trước cổng, vừa phải chia đường với xe buýt, xe tải và dòng xe tan tầm trên tuyến Tràng Thi. Các lưu ý dưới đây dành cho lúc bạn đã cầm lái trong khu: giảm tốc ở đoạn trước cổng, đi đúng vòng một chiều quanh Tràng Thi, nhường xe buýt vào điểm dừng, chọn khung giờ đỡ đông và xử lý khi trời mưa hay tối muộn.
 
 ## Lưu ý chạy xe gần Bảo tàng Hỏa Lò: khu vực này đặc thù thế nào
 
@@ -33,13 +33,13 @@ Cuối tuần, dòng xe đi qua giảm mạnh, lượng khách tham quan lại t
 
 ## Trời mưa và trời tối muộn
 
-Mưa xuống là lúc các đoạn quanh khu khó đi nhất, không vì nước sâu mà vì gương bị áo mưa che bớt, vỉa hè trơn và người đi bộ dồn cả vào dưới mái hiên. Các đoạn ven trục Tràng Thi nhiều chỗ thoát nước chậm, dễ loang thành vũng dài. Nếu đang giữa đường gặp cơn mưa to, dừng hẳn ở quán dưới hiên vài phút vẫn nhanh hơn cố đi tiếp, vì với tầm nhìn bị thu hẹp, mọi tín hiệu giao thông quanh bạn đều chậm đi một nhịp.
+Mưa xuống là lúc các đoạn quanh khu khó đi nhất, không vì nước sâu mà vì gương bị áo mưa che bớt, vỉa hè trơn và người đi bộ dồn cả vào dưới mái hiên. Các đoạn ven trục Tràng Thi nhiều chỗ thoát nước chậm, dễ loang thành vũng dài. Nếu đang giữa đường gặp cơn mưa to, xi nhan sớm, tấp vào lề ở đoạn không có điểm đỗ xe buýt rồi đứng dưới hiên vài phút, an toàn hơn cố đi tiếp, vì với tầm nhìn bị thu hẹp, mọi tín hiệu giao thông quanh bạn đều chậm đi một nhịp.
 
 Trời tối muộn lại khác: đèn phố quanh khu sáng đủ, nhưng khách ra về theo từng đợt sau giờ tham quan, và người đi bộ băng đường lúc này ít để ý xe hơn ban ngày vì mải nhìn bản đồ trên điện thoại. Giữ tốc độ thấp quanh các khúc trước cổng và nơi tập trung khách là việc nên làm, kể cả khi đường vắng.
 
 ## Gửi xe quanh khu Hỏa Lò
 
-Chỗ để xe quanh khu chia thành hai nhóm: bãi vỉa hè sát khu, vào nhanh nhưng hay đầy vào khung khách đông, và các bãi sâu hơn phía các phố lân cận, xa cổng chút ít nhưng thường có chỗ và giữ xe lâu ổn hơn. Nếu lịch của bạn chỉ là tham quan rồi đi, chọn nhóm gần; nếu định đi bộ sang ga, phố cổ hoặc Hồ Gươm sau đó, chọn bãi phía gần hướng đi bộ. Cách chọn bãi giữ xe an toàn đã được tổng hợp trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
+Chỗ để xe quanh khu chia thành hai nhóm: bãi vỉa hè sát khu, vào nhanh nhưng hay đầy vào khung khách đông, và các bãi sâu hơn phía các phố lân cận, xa cổng chút ít nhưng thường có chỗ và giữ xe lâu ổn hơn. Khi đang chạy trong khu mà thấy bãi sát cổng đã đầy, đi tiếp sang bãi phía phố lân cận, đừng dừng giữa lòng đường chờ chỗ trống. Cách chọn bãi giữ xe an toàn đã được tổng hợp trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
 
 Tránh kiểu gửi xe chèn sát lề trước cổng: đây là thói quen dễ phát sinh va chạm nhất quanh khu, vì xe buýt và xe tải vẫn phải qua lại thường xuyên, và cửa hàng xung quanh cần lối ra vào. Dù bãi xa hơn vài chục mét, gửi đúng chỗ quy định luôn giúp bạn ra vào nhẹ nhàng hơn hẳn.
 

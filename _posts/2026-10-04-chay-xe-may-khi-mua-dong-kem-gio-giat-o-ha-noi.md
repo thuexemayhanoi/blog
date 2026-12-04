@@ -14,11 +14,13 @@ article_id: BLG-01341
 writer: W2
 ---
 
-Chạy xe khi mưa dông là một trong những tình huống khó nhất của người đi xe máy trong phố. Không chỉ có nước và đường trơn, mưa dông còn kèm gió giật mạnh từng cơn, tầm nhìn giảm vì mưa quất ngang, và các rủi ro phụ như cây gãy, biển quảng cáo lật hay dây điện chùng. Ở Hà Nội, các cơn dông đầu chiều mùa hạ và dông cuối ngày mùa thu thường đến rất nhanh, ai đang ngoài đường gần như không kịp về trước. Bài viết này tóm tắt cách xử lý mưa gió giật khi chạy xe, từ giữ tay lái đến chọn chỗ trú, dành cho khách thuê xe máy.
+Chạy xe khi mưa dông ở Hà Nội cần xử lý ba việc ngay khi cơn dông ập tới: đi tiếp hay dừng trú, giữ tay lái trước gió giật, và chọn chỗ trú không có vật dễ đổ.
+
+Không chỉ có nước và đường trơn, mưa dông còn kèm gió giật mạnh từng cơn, tầm nhìn giảm vì mưa quất ngang, và các rủi ro phụ như cây gãy, biển quảng cáo lật hay dây điện chùng. Ở Hà Nội, các cơn dông đầu chiều mùa hạ và dông cuối ngày mùa thu thường đến rất nhanh, ai đang ngoài đường gần như không kịp về trước. Bài viết này tóm tắt cách xử lý mưa gió giật khi chạy xe, từ giữ tay lái đến chọn chỗ trú, dành cho khách thuê xe máy.
 
 ## Chạy xe khi mưa dông: đi tiếp hay dừng lại
 
-Nghe dự báo trước khi ra đường là thói quen đầu tiên. Nghe dự báo, nên để ý các loại dông kèm gió mạnh. Nhưng khi đã lỡ ở giữa đường và dông ập tới, hãy đánh giá nhanh ba thứ: cường độ mưa, hướng gió, và khoảng cách tới chỗ trú an toàn. Mưa nhỏ kèm gió nhẹ thì đi tiếp được với tốc độ chậm; mưa dông to kèm gió giật thình thình thì ưu tiên dừng trú.
+Nghe dự báo trước khi ra đường là thói quen đầu tiên, nhất là các cảnh báo dông kèm gió mạnh. Nhưng khi đã lỡ ở giữa đường và dông ập tới, hãy đánh giá nhanh ba thứ: cường độ mưa, hướng gió, và khoảng cách tới chỗ trú an toàn. Mưa nhỏ kèm gió nhẹ thì đi tiếp được với tốc độ chậm; mưa dông to kèm gió giật thình thình thì ưu tiên dừng trú.
 
 Tín hiệu cho thấy nên dừng ngay: mưa quất không nhìn rõ xe phía trước mười mét, gió giật làm xe chênh mạnh dù chạy thẳng, bạn nghe tiếng rít gió qua các khoảng cao, hoặc thấy người đi đường khác kéo xe vào mái che hàng loạt. Lúc đó, vài phút tới nơi trú quan trọng hơn mọi mục tiêu lịch trình.
 
@@ -34,7 +36,7 @@ Trời mưa dông còn khiến mặt đường chuyển từ khô sang ướt r�
 
 ## Trang bị và bảo quản xe trong mưa dông
 
-Khách thuê xe máy nên có sẵn áo mưa xe máy chất dày, loại bó gọn trong cốp. Áo mưa tốt giữ bạn không ướt và mắt nhìn rõ, vì ướt lạnh khiến tay co cứng, phản ứng chậm. Kính mũ bảo hiểm sạch và có lớp chống sương nếu có thể, vì mưa quất vào mặt mà không có kính che thì gần như không mở mắt ra được khi chạy.
+Khách thuê xe máy nên có sẵn áo mưa xe máy chất dày, loại bó gọn trong cốp. Áo mưa tốt giữ bạn không ướt và mắt nhìn rõ, vì ướt lạnh khiến tay co cứng, phản ứng chậm đúng lúc cần giữ chắc tay lái trước gió giật. Kính mũ bảo hiểm sạch và có lớp chống sương nếu có thể, vì mưa quất vào mặt mà không có kính che thì gần như không mở mắt ra được khi chạy.
 
 Về xe, đèn là thứ quan trọng nhất trong mưa dông: bật đèn cốt liên tục để người khác nhìn thấy mình qua màn mưa. Còi chỉ nên dùng ngắn, vì trong gió mạnh tiếng còi bị át. Sau khi dông qua, nếu xe đã qua nhiều vũng nước, về nơi bạn nên để xe khô rồi kiểm tra nhanh đèn, còi và phanh, đồng thời lau khô yên và khóa để tránh rỉ.
 

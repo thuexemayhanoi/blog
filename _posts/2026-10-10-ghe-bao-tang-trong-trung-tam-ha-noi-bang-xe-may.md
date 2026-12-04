@@ -14,7 +14,9 @@ article_id: BLG-01890
 writer: W1
 ---
 
-Bảo tàng Hà Nội đi xe máy là kiểu chuyến cuối tuần rẻ mà đầy: xe máy linh hoạt hơn ô tô giữa các tuyến phố quanh bảo tàng, gửi xe gần cổng, và bạn tự ghép lịch tham quan theo sở thích thay vì phụ thuộc tour. Bài này gợi ý các nhóm bảo tàng trong trung tâm Hà Nội, cách chạy cung nối các điểm, và cách xử lý việc gửi xe quanh cổng. Các điểm đến khác của Hà Nội nằm trong nhóm bài [điểm đến](/du-lich/diem-den/), bạn coi như bản đồ rộng của cả chuỗi chuyến đi.
+Bảo tàng Hà Nội đi xe máy, nếu hiểu là ghé nhiều bảo tàng trong trung tâm thành phố, gọn nhất là ghép hai điểm trong một ngày cuối tuần: mỗi chặng chỉ mười, hai mươi phút chạy xe, gửi xe ở bãi có tổ chức gần cổng rồi đi tiếp. Phần dưới không bàn bãi giữ xe của riêng một bảo tàng, mà dành cho người muốn nối nhiều điểm trong ngày.
+
+Đây là kiểu chuyến cuối tuần rẻ mà đầy: xe máy linh hoạt hơn ô tô giữa các tuyến phố quanh bảo tàng, gửi xe gần cổng, và bạn tự ghép lịch tham quan theo sở thích thay vì phụ thuộc tour. Bài này gợi ý các nhóm bảo tàng trong trung tâm Hà Nội, cách chạy cung nối các điểm, và cách xử lý việc gửi xe quanh cổng. Các điểm đến khác của Hà Nội nằm trong nhóm bài [điểm đến](/du-lich/diem-den/), bạn coi như bản đồ rộng của cả chuỗi chuyến đi.
 
 ## Nhóm bảo tàng quanh trung tâm
 

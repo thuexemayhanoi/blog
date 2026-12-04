@@ -14,7 +14,7 @@ article_id: BLG-01690
 writer: W1
 ---
 
-Nhiều người lần đầu đến cửa hàng thắc mắc bảo hiểm xe máy thuê đã có sẵn hay chưa, vì đây là loại giấy tờ ít ai để ý lúc hồ hở nhận xe. Trả lời thẳng: xe máy lưu hành hợp lệ đều phải có bảo hiểm trách nhiệm dân sự bắt buộc, nên xe của các cửa hàng cho thuê nghiêm túc thường đã được mua sẵn cho cả đội. Dù vậy, bạn vẫn nên chủ động hỏi và xem chứng thư khi nhận xe, bởi đó là quyền lợi của chính bạn khi không may có va chạm trên đường. Nội dung nền về loại hình này nằm ở mục [bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/).
+Bảo hiểm xe máy thuê có sẵn khi nhận xe hay không là câu hỏi hay gặp của người lần đầu đến cửa hàng, và nó xoay quanh đúng tờ chứng thư trên xe: còn hạn không, lo cho bạn phần nào. Trả lời thẳng: xe máy lưu hành hợp lệ đều phải có bảo hiểm trách nhiệm dân sự bắt buộc, nên xe của các cửa hàng cho thuê nghiêm túc thường đã được mua sẵn cho cả đội. Dù vậy, bạn vẫn nên chủ động hỏi và xem chứng thư khi nhận xe, bởi đó là quyền lợi của chính bạn khi không may có va chạm trên đường. Nội dung nền về loại hình này nằm ở mục [bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/).
 
 ## Bảo hiểm xe máy thuê có sẵn theo quy định nào
 
@@ -34,13 +34,13 @@ Bảo hiểm trách nhiệm dân sự lo phần thiệt hại mà bạn có th�
 
 Điều nhiều người hiểu nhầm là mong loại giấy tờ này lo luôn cả thiệt hại của chính chiếc xe thuê. Thực tế hư hỏng của bản thân xe thường do bên thuê gánh theo thỏa thuận trong hợp đồng, ví dụ xe bị trầy xước, móp, hay đổ máy do sử dụng thiếu cẩn thận. Nói cách khác, chứng thư bảo vệ bạn trước trách nhiệm với bên thứ ba, còn chiếc xe bạn đang cầm lái vẫn là tài sản bạn phải chăm như xe nhà.
 
-Để tránh hiểu lệ, một mẹo nhỏ là hỏi chủ xe một câu thẳng: nếu con xe này bị trầy xước trong kỳ thuê của tôi thì phần đó xử lý thế nào. Câu trả lời của họ cho bạn biết ngay điều khoản trách nhiệm đang hiểu theo hướng nào, và hai bên có cơ hội chốt thỏa thuận rõ ràng ngay từ đầu, thay vì mỗi bên nhớ một kiểu lúc trả xe.
+Để tránh hiểu lệch, một mẹo nhỏ là hỏi chủ xe một câu thẳng: nếu con xe này bị trầy xước trong kỳ thuê của tôi thì phần đó xử lý thế nào. Câu trả lời của họ cho bạn biết ngay điều khoản trách nhiệm đang hiểu theo hướng nào, và hai bên có cơ hội chốt thỏa thuận rõ ràng ngay từ đầu, thay vì mỗi bên nhớ một kiểu lúc trả xe.
 
 ## Trách nhiệm của người thuê trong suốt kỳ thuê
 
 Trong kỳ thuê, bạn hãy giữ xe chu đáo: khóa cổ khi đỗ, ưu tiên chỗ có người trông giữ, không gửi xe cho người lạ mượn. Khi có va chạm, kể cả va nhẹ không rõ lỗi ai, bạn nên nhắn ngay cho chủ xe để hai bên cùng biết tình trạng xe, tránh tranh cãi lúc trả. Hợp đồng thuê ghi rõ mức trách nhiệm với hư hỏng, bạn đọc kỹ một lượt ngay lúc ký, hỏi ngay chỗ chưa rõ thay vì để tới khi trả xe mới mở lại.
 
-Người thuê giữ giấy tờ tốt cũng đang bảo vệ chính mình: chiếc xe chắc chắn giấy tờ đồng nghĩa việc đi lại của bạn không bị gián đoạn bởi một lần kiểm tra lưu đọng, và nếu có sự cố ngoài ý muốn, các bên cũng có cơ sở để giải quyết nhanh gọn, không kéo dài mất thời gian của người bận rộn.
+Người thuê giữ giấy tờ tốt cũng đang bảo vệ chính mình: chiếc xe chắc chắn giấy tờ đồng nghĩa việc đi lại của bạn không bị gián đoạn bởi một lần bị kiểm tra giấy tờ, và nếu có sự cố ngoài ý muốn, các bên cũng có cơ sở để giải quyết nhanh gọn, không kéo dài mất thời gian của người bận rộn.
 
 ## Chốt lại
 

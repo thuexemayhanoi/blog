@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn đang ở phố cổ, buổi chiều còn rảnh, và muốn chạy lên cầu Long Biên đi xe máy một vòng để ngắm sông Hồng rồi chụp vài tấm ảnh. Nghe thì gần, nhìn bản đồ chỉ vài trăm mét, nhưng nhiều người vẫn lúng túng ở ba chỗ: không biết lối lên cầu nằm đâu giữa mấy con phố đông, bị kẹt trong dòng xe hàng của chợ Long Biên, và không biết dừng ở đâu để chụp mà không chắn đường người khác. Bài này đi theo đúng thứ tự một chuyến xuất phát từ lòng phố cổ: ra tới chân dốc, qua khu chợ, chạy trên cầu, tìm chỗ chụp ảnh và quay về.
+Bạn đang ở phố cổ, buổi chiều còn rảnh, và muốn chạy lên cầu Long Biên đi xe máy một vòng để ngắm sông Hồng rồi chụp vài tấm ảnh. Nghe thì gần, nhìn bản đồ chỉ vài trăm mét, nhưng nhiều người vẫn lúng túng ở ba chỗ: không biết lối lên cầu nằm đâu giữa mấy con phố đông, bị kẹt trong dòng xe hàng của chợ Long Biên, và không biết dừng ở đâu để chụp mà không chắn đường người khác.
+
+Câu trả lời ngắn: lối lên cầu Long Biên cho xe máy từ phía phố cổ nằm ở khu giao Hàng Đậu, Trần Nhật Duật, sát chợ Long Biên, và trên cầu xe máy đi bên trái theo chiều đi. Phần dưới đi theo đúng thứ tự một chuyến xuất phát từ lòng phố cổ: ra tới chân dốc, qua khu chợ, chạy trên cầu, tìm chỗ chụp ảnh và quay về.
 
 Thông tin chung về hai đầu cầu có trong bài [đến cầu Long Biên bằng xe máy](/du-lich/2026/09/28/den-cau-long-bien-bang-xe-may-gui-xe-va-duong-di/), chuyện lịch sử có trong bài [lịch sử cầu Long Biên](/du-lich/2026/10/11/lich-su-cau-long-bien-va-nhung-diem-nen-dung-khi-di-qua-bang-xe-may/). Ở đây chỉ bàn quãng rối nhất: từ phố cổ lên mặt cầu.
 

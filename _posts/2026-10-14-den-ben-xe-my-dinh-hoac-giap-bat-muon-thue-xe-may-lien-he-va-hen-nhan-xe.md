@@ -15,11 +15,13 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Xe khách từ quê vừa vào bến, bạn xách túi bước xuống giữa tiếng gọi mời của xe ôm và taxi, và điều bạn cần là thuê xe máy gần bến xe Mỹ Đình hay Giáp Bát để tự đi lại mấy ngày ở Hà Nội. Nhiều người chỉ nghĩ đến chuyện này khi đã đứng ở cổng bến, rồi mất cả buổi gọi điện, chờ đợi. Bài này đi theo đúng trình tự liên hệ: nhắn cửa hàng từ lúc nào, gửi thông tin gì, hẹn nhận xe ở đâu và lúc nào, cùng cách xử lý khi xe khách đến sớm hoặc trễ so với dự kiến.
+Xe khách từ quê vừa vào bến, bạn xách túi bước xuống giữa tiếng gọi mời của xe ôm và taxi, và điều bạn cần là thuê xe máy gần bến xe Mỹ Đình hay Giáp Bát để tự đi lại mấy ngày ở Hà Nội. Nhiều người chỉ nghĩ đến chuyện này khi đã đứng ở cổng bến, rồi mất cả buổi gọi điện, chờ đợi.
+
+Cách gọn hơn là nhắn cửa hàng Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, số 0942 467 674) từ hôm trước và hẹn nhận xe trong khung 09:00–21:00, vì cửa hàng không giao xe ngoài giờ và ở xa cả hai bến. Bài này đi theo đúng trình tự liên hệ: nhắn cửa hàng từ lúc nào, gửi thông tin gì, hẹn nhận xe ở đâu và lúc nào, cùng cách xử lý khi xe khách đến sớm hoặc trễ so với dự kiến.
 
 ## Thuê xe máy gần bến xe Mỹ Đình hay Giáp Bát: nắm hai điều trước khi liên hệ
 
-Điều thứ nhất là vị trí. Bến xe Mỹ Đình nằm trên đường Phạm Hùng, quận Nam Từ Liêm, đón chủ yếu các tuyến từ phía tây và tây bắc. Bến xe Giáp Bát nằm trên đường Giải Phóng, quận Hoàng Mai, là cửa ngõ của các tuyến phía nam. Cửa hàng Nguyễn Tú lại ở 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, tức là ở bờ đông sông Hồng, cách cả hai bến một quãng đường nội thành khá dài.
+Điều thứ nhất là vị trí. Bến xe Mỹ Đình nằm trên đường Phạm Hùng, quận Nam Từ Liêm, đón chủ yếu các tuyến từ phía tây và tây bắc. Bến xe Giáp Bát nằm trên đường Giải Phóng, quận Hoàng Mai, là cửa ngõ của các tuyến phía nam. Cửa hàng Nguyễn Tú lại ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, tức là ở bờ đông sông Hồng, cách cả hai bến một quãng đường nội thành khá dài.
 
 Điều thứ hai là giờ làm việc. Cửa hàng mở từ 09:00 đến 21:00 hằng ngày, và không giao xe ngoài khung giờ này. Xe khách chạy đêm vào bến lúc bốn, năm giờ sáng sẽ không có xe chờ sẵn; xe về muộn sau 21:00 cũng vậy. Thời gian và chi phí giao nhận luôn phải được xác nhận trước khi đặt, không có mức phí cố định áp chung cho mọi điểm.
 
@@ -44,7 +46,7 @@ Một tin nhắn rõ ràng giúp cửa hàng trả lời nhanh và giữ đúng 
 - **Hành lý mang theo**: chỉ một balo hay có thêm vali, thùng đồ quê, để cửa hàng gợi ý xe có sàn để chân hoặc cốp phù hợp.
 - **Cách nhận xe mong muốn**: tự đến cửa hàng hay hỏi về việc giao xe.
 
-Về giấy tờ, hãy hỏi trước cần mang gì và có phải để lại giấy tờ nào không. Nếu cửa hàng có giữ một loại giấy tờ nào đó, hãy hỏi rõ trực tiếp và nhớ xin biên nhận. Các loại giấy tờ thường cần chuẩn bị được liệt kê trong bài [chuẩn bị giấy tờ trước khi đến cửa hàng](/thue-xe/2026/09/27/chuan-bi-giay-to-gi-truoc-khi-den-cua-hang-thue-xe/). Tiền cọc cũng hỏi trực tiếp theo dòng xe, kèm điều kiện hoàn lại.
+Về giấy tờ, hãy hỏi trước cần mang gì. Cửa hàng không giữ giấy tờ tùy thân gốc của khách; giấy tờ chỉ được xem và chụp lại để đối chiếu khi nhận xe. Các loại giấy tờ thường cần chuẩn bị được liệt kê trong bài [chuẩn bị giấy tờ trước khi đến cửa hàng](/thue-xe/2026/09/27/chuan-bi-giay-to-gi-truoc-khi-den-cua-hang-thue-xe/). Tiền cọc cũng hỏi trực tiếp theo dòng xe, kèm điều kiện hoàn lại.
 
 ## Hẹn nhận xe: tự sang Long Biên hay hỏi giao xe
 

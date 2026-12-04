@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Bạn dừng xe ở một điểm bán bảo hiểm gần chợ Long Biên để mua giấy chứng nhận bắt buộc. Người bán đưa ra một gói, nói luôn có phần tai nạn cho người ngồi trên xe, và số tiền cao hơn bạn nghĩ. Câu hỏi tự nhiên: có phải mua kèm bảo hiểm tai nạn mới được cấp giấy không? Bài này tách rõ phần nào luật bắt buộc, phần nào bạn tự chọn, và cách đọc chứng từ để biết mình đang trả cho những khoản gì.
+Không: khi mua bảo hiểm TNDS xe máy, bạn không bị bắt buộc mua kèm bảo hiểm tai nạn người ngồi trên xe, vì chỉ TNDS là lớp bắt buộc, còn phần tai nạn là hợp đồng tự nguyện cần sự đồng ý của chính bạn. Phần dưới dành cho đúng lúc mua tại quầy hoặc trên ứng dụng: tách từng khoản, từ chối phần bán kèm và đọc chứng từ thu tiền.
+
+Bạn dừng xe ở một điểm bán bảo hiểm gần chợ Long Biên để mua giấy chứng nhận bắt buộc. Người bán đưa ra một gói, nói luôn có phần tai nạn cho người ngồi trên xe, và số tiền cao hơn bạn nghĩ. Câu hỏi tự nhiên: có phải mua kèm bảo hiểm tai nạn mới được cấp giấy không?
 
 ## Phần nào là bắt buộc khi mua bảo hiểm xe máy
 

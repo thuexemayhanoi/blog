@@ -14,7 +14,9 @@ article_id: BLG-01295
 writer: W2
 ---
 
-Mùa thu sang đông, sương mù buổi sáng chạy xe là thứ nhiều người Hà Nội gặp mỗi tuần: tầm nhìn co lại còn vài chục mét, đèn xe dường như bị nuốt, và mọi khoảng cách quen thuộc trên đường đều trở nên khó đo. Chạy xe trong sương mù khác với chạy mưa: đường khô, phanh ăn tốt, nhưng mắt và tai phải làm việc nhiều hơn thường lệ vì mọi tín hiệu đều đến muộn. Bài này đi theo thứ tự chuẩn bị: trước khi xuất phát, trên đường, và các thói quen giúp giảm rủi ro cả mùa.
+Chạy xe trong sương mù buổi sớm ở Hà Nội cần ba việc: giảm tốc theo tầm nhìn thực tế, bật đèn chiếu gần thay vì đèn chiếu xa, và giữ khoảng cách với xe trước gấp đôi khi sương dày. Hướng dẫn dưới đây dành cho người ra đường lúc năm, sáu giờ sáng mùa thu đông, khi trời không mưa nhưng sương dày che tầm nhìn.
+
+Mùa thu sang đông, sương mù buổi sáng chạy xe là thứ nhiều người Hà Nội gặp mỗi tuần: tầm nhìn co lại còn vài chục mét, đèn xe dường như bị nuốt, và mọi khoảng cách quen thuộc trên đường đều trở nên khó đo. Chạy xe trong sương mù khác với chạy mưa dông hay mưa dầm: không có nước quất ngang hay đường ngập, nhưng mắt và tai phải làm việc nhiều hơn thường lệ vì mọi tín hiệu đều đến muộn. Bài này đi theo thứ tự chuẩn bị: trước khi xuất phát, trên đường, và các thói quen giúp giảm rủi ro cả mùa.
 
 ## Trước khi xuất phát: lau đèn, kiểm tra gương và kính
 
@@ -42,4 +44,4 @@ Cuối cùng, giữ nón kính sạch và áo màng sẵn: sương sớm thườ
 
 Ai đi sớm đều đặn cả mùa nên xây cho mình một bộ kiểm tra nhanh trước mỗi chuyến: lau đèn, lau gương, kiểm tra đèn hậu và phanh, và xem dự báo sương tối hôm trước. Bộ kiểm tra ấy chỉ mất vài phút nhưng biến sương từ yếu tố bất ngờ thành yếu tố đã liệu trước. Người thuê xe máy đi buổi sáng cũng nên hỏi chủ xe về đèn của xe mình khi nhận: xe nào đèn định vị yếu, chụp đèn mờ, thì trong sương sớm cần đi chậm hơn hẳn xe đèn tốt — cùng một tầm nhìn, hai mức an toàn khác nhau.
 
-Về lộ trình, mùa sương là lúc các tuyến quen tỏ ra giá trị: biết trước chỗ nào trũng, chỗ nào giao lớn, chỗ nào thường đông giờ đó, thì bạn giảm được lượng quyết định phải đưa ra trong điều kiện nhìn kém. Mỗi quyết định bớt đi là một rủi ro bớt đi — nguyên tắc đó đúng với sương mù, và cũng đúng với gần như mọi điều kiện đường khó.
+Về lộ trình, mùa sương là lúc các tuyến quen tỏ ra giá trị: biết trước chỗ nào trũng, chỗ nào giao lớn, chỗ nào thường đông giờ đó, thì bạn giảm được lượng quyết định phải đưa ra trong điều kiện nhìn kém. Mỗi quyết định bớt đi là một rủi ro bớt đi — trong sương sớm, khi đuôi xe trước có thể khuất sau vài chục mét, điều đó càng đáng giá.

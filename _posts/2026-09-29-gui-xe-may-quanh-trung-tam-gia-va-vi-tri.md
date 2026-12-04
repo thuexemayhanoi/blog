@@ -12,11 +12,11 @@ parent_id: P-KY-NANG
 child_id: C-KY-NANG-GUI-XE
 article_id: BLG-00845
 ---
-Khi cần gửi xe máy trung tâm Hà Nội, bạn thường đứng trước hai lựa chọn: bãi giữ xe lớn có người trông suốt ngày hoặc bãi nhỏ sát vỉa hè ngay cạnh điểm đến. Biết bãi gửi xe trung tâm quanh khu mình sẽ đến giúp bạn đỡ mất công đi vòng tìm chỗ, nhất là vào giờ cao điểm khi vỉa hè chật kín xe máy. Bài viết này tóm lại cách cân nhắc giữa giá và vị trí để chọn được bãi hợp lý cho từng lượt đi.
+Khi cần gửi xe máy trung tâm Hà Nội trong ngày, hãy chọn theo thời gian ở lại: dưới một giờ thì ưu tiên bãi sát điểm đến, cả ngày thì ưu tiên bãi có mái che, người trông đều đặn. Bạn thường đứng trước hai lựa chọn: bãi giữ xe lớn có người trông suốt ngày hoặc bãi nhỏ sát vỉa hè ngay cạnh điểm đến. Biết bãi gửi xe trung tâm quanh khu mình sẽ đến giúp bạn đỡ mất công đi vòng tìm chỗ, nhất là vào giờ cao điểm khi vỉa hè chật kín xe máy. Phần dưới chỉ bàn cách cân giữa giá và vị trí cho lượt gửi ban ngày; gửi qua đêm cần tiêu chí riêng.
 
 ## Gửi xe máy quanh trung tâm giá và vị trí: ưu tiên cái nào trước
 
-Giá và vị trí là hai yếu tố ảnh hưởng trực tiếp tới trải nghiệm gửi xe. Bãi rẻ hơn nhưng cách điểm đến sáu bảy phút đi bộ sẽ khiến bạn vã mồ hôi giữa trưa hè, còn bãi tính phí nhích lên một chút nhưng chỉ cách vài chục bước chân lại giúp bạn chủ động giờ giấc. Trước khi khóa cổ xe, hãy tự hỏi ba câu: mình ở lại bao lâu, khu đó có đông xe không, và lúc về mình có cần lấy xe gấp không. Ba câu này đủ để bạn chọn đúng chỗ mà không phải hối hận.
+Với lượt gửi trong ngày, giá và vị trí thường kéo về hai phía. Bãi rẻ hơn nhưng cách điểm đến sáu bảy phút đi bộ sẽ khiến bạn vã mồ hôi giữa trưa hè, còn bãi tính phí nhích lên một chút nhưng chỉ cách vài chục bước chân lại giúp bạn chủ động giờ giấc. Trước khi khóa cổ xe, hãy tự hỏi ba câu: mình ở lại bao lâu, khu đó có đông xe không, và lúc về mình có cần lấy xe gấp không. Ba câu này đủ để bạn chọn đúng chỗ mà không phải hối hận.
 
 Với lượt ngắn dưới một giờ, ví dụ chỉ ghé mua nhanh một món đồ hoặc gửi xe để ăn trưa, vị trí gần điểm đến đáng giá hơn phần chênh lệch nhỏ về phí. Với lượt dài cả ngày, khi bạn để xe từ sáng tới tối để đi làm hoặc đi học, bãi có mái che, lối ra vào rộng và người trông đều đặn sẽ đáng cân nhắc hơn. Nguyên tắc chung là càng ở lâu, bạn càng nên ưu tiên nơi để xe thoáng, có bóng mát và được trông giữ ổn thỏa.
 
@@ -42,6 +42,6 @@ Việc để xe gọn gàng theo hàng lối sẵn có cũng quan trọng không
 
 Trước khi rời bãi, bạn nên dành nửa phút kiểm tra nhanh: gương còn nguyên vẹn, ốp lót không bị bong, đồng hồ và khóa cổ hoạt động bình thường, đồ đạc trong cốp vẫn đủ như lúc để. Phát hiện thiếu sót ngay tại bãi sẽ dễ trao đổi hơn rất nhiều so với lúc đã đi giữa đường. Nếu lấy xe lúc đông người, đừng ngại xác nhận với người trông rằng bạn là chủ xe, vì đó cũng là cách bãi giữ xe tránh trao nhầm xe giữa các khách gửi.
 
-Nếu bạn đi xe thuê và chưa quen với xe, phần kiểm tra càng đáng làm kỹ hơn, từ phanh, đèn cho tới chìa dự phòng. Bạn cũng nên áp dụng ngay từ lúc lấy xe các lưu ý khi [cho đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/) trên xe máy, để không bỏ quên đồ trên yên sau hoặc trong cốp. Gửi xe quanh trung tâm nhìn chung không phức tạp nếu bạn nắm chắc giá và vị trí: hỏi trước, đọc bảng giá, chọn bãi theo thời gian ở lại, rồi kiểm tra xe trước khi lên đường.
+Nếu bạn đi xe thuê và chưa quen với xe, phần kiểm tra càng đáng làm kỹ hơn, từ phanh, đèn cho tới chìa dự phòng. Bạn cũng nên áp dụng ngay từ lúc lấy xe các lưu ý khi [cho đồ và hành lý](/ky-nang/cho-do-va-hanh-ly/) trên xe máy, để không bỏ quên đồ trên yên sau hoặc trong cốp. Tóm lại, gửi xe quanh trung tâm cho một lượt trong ngày gồm bốn bước: hỏi trước, đọc bảng giá, chọn bãi theo thời gian ở lại, rồi kiểm tra xe trước khi lên đường.
 
  Khi bạn cần một chiếc xe để luyện các tình huống này trong khu vực Hà Nội, Thuê Xe Máy Hà Nội Nguyễn Tú của Nguyễn Tú tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674, có xe số và xe tay ga phù hợp cho từng tình huống. Đọc thêm tại [Kỹ năng & tình huống](/ky-nang/) và [Gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).

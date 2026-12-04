@@ -14,7 +14,9 @@ article_id: BLG-01299
 writer: W2
 ---
 
-Mua một chậu hoa hồ về trồng, hai khóm lan mang đi biếu, hay bụi cây nhỏ dọn từ nhà cũ — chở hoa cây cảnh trên xe máy là nhu cầu rất đời ở Hà Nội, và cũng là một trong những kiểu chở dễ xử lý sai nhất. Chậu cây có đất, có nước tưới ướt, có lá bay theo gió, và có trọng tâm cao hơn mọi loại hàng chở khác trên yên xe. Bài này nói về ba phần: buộc chậu đúng cách, sắp vị trí trên xe, và chạy xe với hàng cồng kềnh như thế nào cho an toàn.
+Chở hoa cây cảnh trên xe máy an toàn cần ba việc: buộc chậu ba mối theo chữ thập, đặt chậu thấp và sát trục bánh sau, rồi chạy chậm, vào cua rộng và tránh gió lớn. Các lưu ý dưới đây dành cho chậu cây có đất, loại hàng nặng và trọng tâm cao, không phải bó hoa hay lẵng hoa.
+
+Mua một chậu hoa về trồng, hai khóm lan mang đi biếu, hay bụi cây nhỏ dọn từ nhà cũ — chở hoa cây cảnh trên xe máy là nhu cầu rất đời ở Hà Nội, và cũng là một trong những kiểu chở dễ xử lý sai nhất. Chậu cây có đất, có nước tưới ướt, có lá bay theo gió, và có trọng tâm cao hơn mọi loại hàng chở khác trên yên xe. Bài này nói về ba phần: buộc chậu đúng cách, sắp vị trí trên xe, và chạy xe với hàng cồng kềnh như thế nào cho an toàn.
 
 ## Chở hoa cây cảnh trên xe máy: ba mối buộc không thể thiếu
 

@@ -13,7 +13,7 @@ child_id: C-XE-SO
 article_id: BLG-00563
 ---
 
-Trước khi chọn thuê hay mua một chiếc xe máy, rất nhiều người hỏi xe số tốn xăng không, nhất là khi so sánh với xe ga vốn được cho là tiện nhưng uống xăng hơn. Câu trả lời đáng tin là xe số nhìn chung thuộc nhóm tiết kiệm xăng nhất trong các dòng xe máy chạy xăng thông dụng, và khoảng cách với xe ga có thể rất rõ nếu người lái đi đúng cách. Bài viết này đi vào cấu tạo khiến xe số hao ít xăng, những thói quen khiến xe số uống xăng nhiều hơn thiết kế, và cách vận hành để mỗi lần đổ xăng ở Hà Nội chạy được quãng đường xa hơn.
+Trước khi chọn thuê hay mua một chiếc xe máy, rất nhiều người hỏi xe số tốn xăng không, nhất là khi so sánh với xe ga vốn được cho là tiện nhưng uống xăng hơn. Câu trả lời ngắn: nhìn chung là không, xe số thuộc nhóm tiết kiệm xăng nhất trong các dòng xe máy chạy xăng thông dụng, và khoảng cách với xe ga có thể rất rõ nếu người lái đi đúng cách. Bài viết này đi vào cấu tạo khiến xe số hao ít xăng, những thói quen khiến xe số uống xăng nhiều hơn thiết kế, và cách vận hành để mỗi lần đổ xăng ở Hà Nội chạy được quãng đường xa hơn.
 
 ## Xe số tốn xăng không: nhìn từ cấu tạo
 

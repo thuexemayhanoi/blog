@@ -14,7 +14,7 @@ article_id: BLG-01694
 writer: W1
 ---
 
-Trước chuyến đi dài bằng xe máy thuê, ít ai nghĩ tới chuyện con xe đó từng bị camera ghi hình ở một ngã tư nào đó. Vậy kiểm tra phạt nguội xe máy thuê trước khi nhận có cần không? Trả lời ngắn cho người thuê: không bắt buộc, nhưng rất nên làm, bởi phạt nguội gắn liền với biển số xe, và bạn không muốn mang theo một khoản vướng víu của người khác ngay trong kỳ thuê của mình. Kiến thức nền về chủ đề này nằm ở mục [phạt nguội xe máy](/an-toan-phap-ly/phat-nguoi/).
+Kiểm tra phạt nguội xe máy thuê trước khi nhận có cần không? Trả lời ngắn cho người thuê: không bắt buộc, nhưng rất nên làm, bởi phạt nguội gắn liền với biển số xe, và bạn không muốn mang theo một khoản vướng víu của người khác ngay trong kỳ thuê của mình. Kiến thức nền về chủ đề này nằm ở mục [phạt nguội xe máy](/an-toan-phap-ly/phat-nguoi/).
 
 ## Phạt nguội xe máy thuê liên quan gì tới người thuê
 

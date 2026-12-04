@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Nếu bạn quen lái xe ở Mỹ hay Canada, nơi dừng hẳn rồi rẽ phải khi đèn đỏ là chuyện thường ngày, thì câu hỏi đèn đỏ có được rẽ phải ở Hà Nội không sẽ đến rất tự nhiên ở ngã tư đầu tiên. Câu trả lời ngắn: ở Việt Nam, mặc định là không. Bạn chỉ được rẽ phải khi đèn đỏ nếu tại đúng nút giao đó có biển hoặc đèn tín hiệu cho phép. Bài này giúp bạn nhận ra những dấu hiệu đó và bỏ thói quen cũ khi chạy xe máy thuê.
+Nếu bạn quen lái xe ở Mỹ hay Canada, nơi dừng hẳn rồi rẽ phải khi đèn đỏ là chuyện thường ngày, thì câu hỏi đèn đỏ có được rẽ phải ở Hà Nội không sẽ đến rất tự nhiên ở ngã tư đầu tiên. Câu trả lời ngắn: ở Việt Nam, mặc định là không. Bạn chỉ được rẽ phải khi đèn đỏ nếu tại đúng nút giao đó có biển hoặc đèn tín hiệu cho phép. Phần dưới dành riêng cho khách quốc tế thuê xe máy ở Hà Nội: luật Việt Nam khác luật nước bạn ở điểm nào, cách nhận ra báo hiệu cho phép khi chưa đọc được tiếng Việt, và cách bỏ thói quen rẽ phải tự do.
 
 Lưu ý: đây là thông tin tham khảo dựa trên quy định hiện hành, quy định có thể thay đổi. Khi có biển hoặc hiệu lệnh tại chỗ, hãy làm theo biển và hiệu lệnh đó.
 
@@ -60,7 +60,7 @@ Thêm vài điểm khác khiến tình huống khó hơn:
 
 ## Khi được rẽ phải: vẫn phải nhường và quan sát
 
-Có biển cho phép không có nghĩa là có quyền đi trước mọi người. Khi rẽ phải lúc đèn đỏ ở nút được phép, hãy:
+Có biển cho phép không có nghĩa là có quyền đi trước mọi người, nhất là khi bạn rẽ giữa hàng chục xe máy đang dồn sát lề phải, khác hẳn cảnh một chiếc ô tô rẽ phải ở nước bạn. Khi rẽ phải lúc đèn đỏ ở nút được phép, hãy:
 
 1. Bật xi nhan phải sớm và đi sát lề phải.
 2. Giảm tốc, nhìn sang trái để thấy dòng xe đang đi thẳng theo đèn xanh của hướng kia.

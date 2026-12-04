@@ -13,7 +13,9 @@ child_id: C-BAO-TANG
 article_id: BLG-01039
 ---
 
-Kinh nghiệm thăm bảo tàng thiên nhiên Việt Nam trong nửa ngày nghe đơn giản, nhưng đi cùng trẻ nhỏ thì khung giờ, thứ tự xem và chỗ nghỉ giữa buổi quyết định buổi chơi có trọn vẹn hay không. Bảo tàng nằm trên đường Hoàng Quốc Việt, Cầu Giấy, đủ gần để một buổi xe máy trong nội thành Hà Nội là ước lượt hợp lý. Bài này xếp lịch nửa ngày thành từng phần, để gia đình đến sớm, xem đúng nhịp và về kịp giờ ngủ trưa của trẻ.
+Kinh nghiệm thăm bảo tàng thiên nhiên Việt Nam trong nửa ngày gói lại là: đi buổi sáng, dành khoảng hai tiếng trong khu trưng bày, xem phần khủng long trước khi trẻ hết sức, nghỉ một lần giữa buổi rồi rời đi trước trưa. Lịch dưới đây viết cho gia đình đi cùng trẻ nhỏ, nên nhịp xem chậm hơn lịch của người lớn đi riêng.
+
+Nghe thì đơn giản, nhưng đi cùng trẻ nhỏ thì khung giờ, thứ tự xem và chỗ nghỉ giữa buổi quyết định buổi chơi có trọn vẹn hay không. Bảo tàng nằm trên đường Hoàng Quốc Việt, Cầu Giấy, đủ gần để một buổi xe máy trong nội thành Hà Nội là lựa chọn hợp lý. Bài này xếp lịch nửa ngày thành từng phần, để gia đình đến sớm, xem đúng nhịp và về kịp giờ ngủ trưa của trẻ.
 
 ## Lịch nửa ngày nên bắt đầu từ sáng hay chiều
 

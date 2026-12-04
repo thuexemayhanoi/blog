@@ -13,7 +13,9 @@ child_id: C-DIEM-DEN
 article_id: BLG-01011
 ---
 
-Lưu ý chạy xe gần Nhà hát Lớn Hà Nội chủ yếu xoay quanh tính chất vùng giáp ranh: một bên là quảng trường rộng với dòng người chụp ảnh, một bên là các trục lớn ven hồ với xe buýt và dòng xe liên tục. Người đi xe máy ở đây vừa phải theo nhịp của khu tham quan, vừa phải theo nhịp của khu giao thông, và hai nhịp này không trùng nhau. Chọn được tốc độ đúng cho từng đoạn, phần đường quanh Nhà hát sẽ là một trong những quãng đẹp nhất chạy trong trung tâm.
+Lưu ý chạy xe gần Nhà hát Lớn Hà Nội gói trong ba việc: đi thật chậm trước quảng trường, không bám sát xe buýt ở đoạn ven hồ, và về làn sớm ở các ngả vào Tràng Tiền. Đây là lưu ý cho người cầm lái chạy ngang hoặc vòng quanh khu, không phải hướng dẫn đường đến.
+
+Cả ba việc đó chủ yếu xoay quanh tính chất vùng giáp ranh: một bên là quảng trường rộng với dòng người chụp ảnh, một bên là các trục lớn ven hồ với xe buýt và dòng xe liên tục. Người đi xe máy ở đây vừa phải theo nhịp của khu tham quan, vừa phải theo nhịp của khu giao thông, và hai nhịp này không trùng nhau. Chọn được tốc độ đúng cho từng đoạn, phần đường quanh Nhà hát sẽ là một trong những quãng đẹp nhất chạy trong trung tâm.
 
 ## Lưu ý chạy xe gần Nhà hát Lớn Hà Nội: đoạn nào cần giảm tốc
 
@@ -31,7 +33,7 @@ Sáng sớm, khu vực gần như chỉ có người tập thể dục quanh h�
 
 Khung giữa trưa cuối tuần cũng cần kể riêng: dòng xe giảm nhưng khách chụp ảnh quanh quảng trường tăng đột biến theo từng đoàn, và có những phút đám đông đứng kín cả mép đường. Nếu chỉ đi ngang qua mà không dừng, chọn các phố phía sau quảng trường để băng khu, luôn nhanh và êm hơn đường ven hồ lúc đó.
 
-Cuối tuần, phần ven hồ và quảng trường thường thuộc không gian đi bộ mở rộng vào tối thứ Sáu, thứ Bảy và Chủ Nhật, một số đoạn cấm hẳn xe. Cách tiếp cận duy nhất hợp lý lúc này là gửi xe rìa rồi đi bộ vào, thay vì dò từng ngõ nhỏ. Với người quen đi nhanh, đây cũng là dịp để thấy khu vực đẹp nhất trong tuần, kể cả khi phải bỏ xe ngoài rìa.
+Cuối tuần, phần ven hồ và quảng trường thường thuộc không gian đi bộ mở rộng vào tối thứ Sáu, thứ Bảy và Chủ Nhật, một số đoạn cấm hẳn xe. Người chỉ chạy ngang qua nên nhìn biển từ xa để rẽ sớm sang phố khác, không quay đầu giữa dòng xe; người định dừng lại thì gửi xe rìa rồi đi bộ vào, thay vì dò từng ngõ nhỏ. Với người quen đi nhanh, đây cũng là dịp để thấy khu vực đẹp nhất trong tuần, kể cả khi phải bỏ xe ngoài rìa.
 
 ## Trời mưa và những thay đổi nhỏ
 
@@ -43,7 +45,7 @@ Trời tối muộn quanh khu lên đèn đẹp nhưng cũng là lúc khách ra 
 
 Bãi quanh khu chia hai lớp: lớp sát quảng trường, vào nhanh nhưng đầy sớm cuối tuần và trước giờ diễn; lớp rìa hơn một chút, đi bộ thêm vài phút nhưng luôn có chỗ và ra vào dễ hơn. Nếu xem suất diễn hoặc ở lại lâu, chọn lớp rìa và đi bộ nốt quãng, vì trước giờ diễn phần chờ xe ra vào là thứ dễ làm hỏng tâm trạng nhất. Cách chọn bãi giữ xe an toàn đã được tổng hợp trong bài [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
 
-Giá gửi quanh khu thường theo hai mức ngắn và dài, và một số bãi niêm yết thêm phụ phí cho xe côn tay hoặc xe điện, nên hỏi trước khi để. Chụp lại ký hiệu chỗ xe và cổng ra vào cũng là thói quen tiết kiệm thời gian ở các bãi lớn quanh khu, nơi nhiều lối ra vào dễ giống nhau đến mức lần tìm lại xe giữa buổi đông mất cả vài phút.
+Lúc dắt xe ra khỏi bãi, nhìn cả hai phía vì người đi bộ hay đi sát mép, rồi chờ khoảng trống rõ ràng mới nhập vào dòng xe ven hồ. Chụp lại ký hiệu chỗ xe và cổng ra vào cũng là thói quen tiết kiệm thời gian ở các bãi lớn quanh khu, nơi nhiều lối ra vào dễ giống nhau đến mức lần tìm lại xe giữa buổi đông mất cả vài phút.
 
 Tránh để xe trên các đoạn vỉa hè quanh quảng trường dù trông có vẻ rộng: đó là phần mọi người dừng chụp ảnh, và một chiếc xe dựng giữa khung hình dễ thành lý do va chạm nhỏ không đáng có. Mọi bãi quanh khu đều trong tầm đi bộ vài phút, khoản thời gian đó luôn rẻ hơn rủi ro.
 

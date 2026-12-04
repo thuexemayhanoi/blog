@@ -15,6 +15,8 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
+Đường đi Bát Tràng bằng xe máy từ khu phố cổ dài chừng mười hai đến mười lăm ki lô mét, cung dễ chạy nhất là qua cầu Chương Dương; nên đến lúc tám đến chín rưỡi sáng và rời làng trước bốn giờ chiều. Các ghi chú dưới đây dành cho người tự cầm lái xe ga trên quãng đường hai chiều, không phải lịch dạo trong làng.
+
 Bát Tràng là chuyến đi cuối tuần quen thuộc của người Hà Nội: gần, dễ chạy, và về mang được vài món gốm xinh. Đi Bát Tràng bằng xe máy từ khu phố cổ chỉ mất khoảng bốn mươi phút nếu chọn đúng cầu và đúng giờ, nhưng cũng có thể thành một chuyến mệt nếu nhầm đường đê hoặc đi đúng lúc tan tầm. Bài này gói gọn cung đường, khung giờ, và cách chở gốm về bằng xe ga cho trọn buổi.
 
 ## Đi Bát Tràng bằng xe máy: cung đường cơ bản từ phố cổ
@@ -35,7 +37,7 @@ Buổi sáng sớm từ tám đến chín rưỡi là khung đẹp nhất: các 
 
 Đến nơi, ưu tiên để xe ở bãi gửi trước cổng khu chợ gốm thay vì vắt ven vỉa hè lối vào: xe có người trông cả buổi, lối vào khu bán hàng thông thoáng, và lúc trở ra lấy xe cũng nhanh. Trước khi đi bộ vào khu bán hàng, khóa cổ xe, rút chìa khóa, và không để đồ lộ giá trên yên hay trong giỏ trước, phần dừng xe an toàn đã bàn trong bài [dừng và dựng xe ga chỗ gửi chật](/xe-may/2026/10/13/dat-lui-va-dung-honda-click-o-cho-gui-chat-hoac-nen-nghieng/) nhắc lại đủ các bước cho một buổi đi bộ dài quanh làng.
 
-Về lúc nên về: rời Bát Tràng trước bốn giờ chiều để kịp qua cầu trước cao điểm. Nếu lỡ muộn hơn, chấp nhận đường chật và chạy làn trong ổn định, đừng lách nhanh giữa các khe xe chật, chi tiết đọc dòng xe khi chật đã bàn trong bài [nhập dòng và ngã tư](/xe-may/2026/10/13/bop-coi-nhap-dong-nga-tu-dong-cach-doc-dong-xe-ha-noi-khi-lai-xe-ga/), giữa giờ tan tầm trên cầu, an toàn nằm ở việc đi đều và giữ khoảng cách.
+Lúc nên về từ Bát Tràng là trước bốn giờ chiều để kịp qua cầu trước cao điểm. Nếu lỡ muộn hơn, chấp nhận đường chật và chạy làn trong ổn định, đừng lách nhanh giữa các khe xe chật, chi tiết đọc dòng xe khi chật đã bàn trong bài [nhập dòng và ngã tư](/xe-may/2026/10/13/bop-coi-nhap-dong-nga-tu-dong-cach-doc-dong-xe-ha-noi-khi-lai-xe-ga/), giữa giờ tan tầm trên cầu, an toàn nằm ở việc đi đều và giữ khoảng cách.
 
 ## Chở gốm về bằng xe ga: gói, xếp và cốp
 

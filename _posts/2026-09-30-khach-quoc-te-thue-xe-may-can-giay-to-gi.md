@@ -13,11 +13,11 @@ child_id: C-THUE-QUOC-TE
 article_id: BLG-00945
 ---
 
-Hà Nội đón lượng lớn khách quốc tế đến du lịch và công tác, và xe máy là phương tiện nhiều khách nước ngoài ưa chuộng để di chuyển trong thành phố. Khác với khách nội địa, khách quốc tế thường bối rối ở đúng một khâu: giấy tờ thuê xe máy cho khách quốc tế gồm những gì, và cần chuẩn bị trước khi đến cửa hàng ra sao. Bài này đi qua từng loại giấy tờ, từng bước chuẩn bị và những điểm cần xác nhận trước để cuộc thuê xe của người nước ngoài diễn ra gọn gàng.
+Giấy tờ thuê xe máy cho khách quốc tế gồm hộ chiếu gốc còn hiệu lực, thông tin nơi lưu trú ở Hà Nội, giấy phép lái xe đã xác nhận đúng yêu cầu theo quy định hiện hành và phương thức thanh toán đã thống nhất. Khác với khách nội địa, khách quốc tế thường bối rối ở đúng một khâu: giấy tờ thuê xe máy cho khách quốc tế gồm những gì, và cần chuẩn bị trước khi đến cửa hàng ra sao. Bài này đi qua từng loại giấy tờ, rồi tập trung vào khâu chốt trước qua điện thoại khi còn rào cản ngôn ngữ: hỏi cửa hàng gì, trả tiền thế nào, ký hợp đồng tiếng Việt ra sao.
 
 ## Vì sao giấy tờ với khách quốc tế cần chuẩn bị kỹ hơn
 
-Với khách nội địa, giấy tờ thuê xe thường chỉ là một loại chứng minh nhân dụng để đối chiếu khi ký hợp đồng. Với khách quốc tế, giấy tờ làm thêm hai việc: xác định danh tính theo giấy tờ do nước ngoài cấp, và gắn với tình trạng lưu trú hợp pháp tại Việt Nam của người thuê trong thời gian thuê xe. Câu hỏi người nước ngoài thuê xe cần gì, vì thế, không dừng ở một danh sách giấy tờ cứng nhắc mà cần trả lời theo từng loại hình lưu trú và từng kế hoạch di chuyển. Cửa hàng cần ghi thông tin người thuê vào hợp đồng để quản lý tài sản, vì vậy giấy tờ không chỉ là thủ tục mà là điều kiện để hợp đồng có giá trị đối chiếu khi cần.
+Với khách nội địa, giấy tờ thuê xe thường chỉ là một loại giấy tờ tùy thân để đối chiếu khi ký hợp đồng. Với khách quốc tế, giấy tờ làm thêm hai việc: xác định danh tính theo giấy tờ do nước ngoài cấp, và gắn với tình trạng lưu trú hợp pháp tại Việt Nam của người thuê trong thời gian thuê xe. Câu hỏi người nước ngoài thuê xe cần gì, vì thế, không dừng ở một danh sách giấy tờ cứng nhắc mà cần trả lời theo từng loại hình lưu trú và từng kế hoạch di chuyển. Cửa hàng cần ghi thông tin người thuê vào hợp đồng để quản lý tài sản, vì vậy giấy tờ không chỉ là thủ tục mà là điều kiện để hợp đồng có giá trị đối chiếu khi cần.
 
 Trình tự chung cho khách lần đầu thuê nằm trong bài [thủ tục thuê xe máy ở Hà Nội cho người mới](/kinh%20nghi%E1%BB%87m/2026/09/17/thu-tuc-thue-xe-may-o-ha-noi-cho-nguoi-moi/).
 
@@ -31,7 +31,7 @@ Thứ hai là giấy tờ liên quan đến việc lưu trú, chẳng hạn thô
 
 Thứ ba là giấy phép lái xe. Đây là mục cần xác nhận cẩn thận nhất: quy định về việc người nước ngoài được điều khiển xe máy tại Việt Nam bằng giấy phép lái xe nào thay đổi theo từng thời kỳ, và không phải giấy phép lái xe nước ngoài hay mọi loại giấy phép lái xe quốc tế đều dùng được cho xe máy tại Việt Nam. Trước khi đặt xe, khách quốc tế nên kiểm tra quy định hiện hành tại thời điểm thuê và hỏi trực tiếp cửa hàng về yêu cầu cụ thể của họ. Cách an toàn nhất là nêu thẳng trong cuộc gọi đầu tiên: tôi có giấy phép lái xe loại này, quý cửa hàng có nhận không, để không mất chuyến đến tận nơi.
 
-Thứ tư là phương thức thanh toán. Khách quốc tế nên hỏi trước cửa hàng nhận thanh toán bằng tiền mặt hay chuyển khoản, có nhận thẻ hay ứng dụng thanh toán quốc tế hay không, để chuẩn bị đúng cách trả tiền lẫn khoản bảo đảm. Một số điểm cho thuê quen đón khách nước ngoài sẽ chỉ rõ ngay trong cuộc gọi đầu tiên những gì họ nhận và những gì họ không nhận, giúp bạn tránh nghĩ rằng mọi kênh thanh toán quen thuộc ở nước mình đều dùng được tại Việt Nam.
+Thứ tư là phương thức thanh toán. Khách quốc tế nên hỏi trước cửa hàng nhận thanh toán bằng tiền mặt hay chuyển khoản, có nhận thẻ hay ứng dụng thanh toán quốc tế hay không, để chuẩn bị đúng cách trả tiền lẫn khoản bảo đảm. Nguyễn Tú nhận tiền mặt và chuyển khoản ngân hàng hoặc quét mã QR; tiền đặt cọc là khoản riêng, không cộng vào giá thuê. Một số điểm cho thuê quen đón khách nước ngoài sẽ chỉ rõ ngay trong cuộc gọi đầu tiên những gì họ nhận và những gì họ không nhận, giúp bạn tránh nghĩ rằng mọi kênh thanh toán quen thuộc ở nước mình đều dùng được tại Việt Nam.
 
 ## Trước khi đến cửa hàng: những câu nên hỏi qua điện thoại
 

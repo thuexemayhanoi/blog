@@ -19,7 +19,7 @@ Người lái xe số quanh Hà Nội vài năm là đã có bộ phản xạ đ
 
 ## Từ xe số chuyển sang xe ga: bốn phản xạ bị đảo vị trí
 
-Phản xạ một: tay trái. Trên xe số, tay trái bóp côn, và tay trái này rất bận. Trên Click, côn không còn, tay trái chuyển sang bóp phanh sau. Phản xạ hai: chân trái. Trên xe số, chân trái gác cần số, còn trên xe ga, chân trái chỉ còn việc chống. Phản xạ ba: chân phải. Trên xe số, chân phải bóp phanh sau, trên xe ga, phanh sau đã chuyển lên tay, chân phải chỉ việc đón yên. Phản xạ bốn: tay phải. Tay phải giữ ga và phanh trước trên cả hai loại xe, nhưng ga của xe ga nhạy hơn, nên cùng một góc vặn, Click lao đi nhanh hơn chiếc xe số của bạn.
+Phản xạ một: tay trái. Trên xe số, tay trái bóp côn, và tay trái này rất bận. Trên Click, côn không còn, tay trái chuyển sang bóp phanh sau. Phản xạ hai: chân trái. Trên xe số, chân trái gác cần số, còn trên xe ga, chân trái chỉ còn việc chống. Phản xạ ba: chân phải. Trên xe số, chân phải đạp phanh sau, trên xe ga, phanh sau đã chuyển lên tay, chân phải chỉ việc đón yên. Phản xạ bốn: tay phải. Tay phải giữ ga và phanh trước trên cả hai loại xe, nhưng ga của xe ga nhạy hơn, nên cùng một góc vặn, Click lao đi nhanh hơn chiếc xe số của bạn.
 
 Điểm dễ gây vấp nhất là phanh sau: phản xạ xe số đẩy chân phải giẫm phanh lúc cần gấp, nhưng trên xe ga, phanh sau nằm ở tay trái. Lúc cần dừng gấp mà chân phải giẫm xuống hư không, mất nửa giây, và nửa giây giữa dòng xe là khoảng cách đáng kể. Đây là lý do buổi tập đầu tiên ở chỗ vắng là bắt buộc, đừng coi là bước phụ.
 
@@ -31,7 +31,7 @@ Dừng xe cũng đảo thứ tự. Trên xe số, bạn phối hợp nhả ga, b
 
 ## Ba lỗi tuần đầu và cách phòng từng lỗi
 
-Lỗi một: chân trái giẫm xuống nền tìm cần số lúc giảm tốc. Cách phòng: khi tập, giảm tốc nhiều lần mà ý thức rõ chân trái đang thảnh thơi, để não cập nhật bản đồ mới. Lỗi hai: tay trái bóp côn hụt không khí lúc dừng đèn đỏ. Cách phòng: rèn câu thần nhớ mới, dừng xe là tay trái bóp phanh, chân chống, hai động tác thay cho cả côn lẫn số. Lỗi ba: vào cua vẫn về số. Cách phòng: nguyên tắc xe ga là phanh xong trước cua, trong cua giữ ga đều, hết cua mới tăng, tay phải gánh trọn việc điều tiết.
+Lỗi một: chân trái giẫm xuống nền tìm cần số lúc giảm tốc. Cách phòng: khi tập, giảm tốc nhiều lần mà ý thức rõ chân trái đang thảnh thơi, để não cập nhật bản đồ mới. Lỗi hai: tay trái bóp côn hụt không khí lúc dừng đèn đỏ. Cách phòng: tự nhắc mình rằng dừng xe là tay trái bóp phanh, chân chống, hai động tác thay cho cả côn lẫn số. Lỗi ba: vào cua vẫn về số. Cách phòng: nguyên tắc xe ga là phanh xong trước cua, trong cua giữ ga đều, hết cua mới tăng, tay phải gánh trọn việc điều tiết.
 
 Một lỗi nữa ít người để ý: đỗ xe. Xe số quen thói quen để xe số một khi đỗ dốc, xe ga không có số, nên trên vỉa hè nghiêng, quay đầu xe hướng lên dốc và dựng chân chống chuẩn xác, và kinh nghiệm đỗ, dựng xe quanh các khu đông người đã được tóm trong bài [Click cốp ở chỗ chuyên siêu thị](/xe-may/2026/10/03/honda-click-cop-do-cho-chuyen-sieu-thi/).
 
@@ -43,4 +43,4 @@ Click là dòng xe ga nhỏ gọn, nhẹ, ga êm, nên với người từ xe s�
 
 Nếu cần chở thêm một người, cân nhắc trước vì xe nhỏ, các lưu ý khi hai người nằm trong bài [Click chở hai người có êm không](/xe-may/2026/10/02/honda-click-cho-hai-nguoi-di-pho-yen-va-cop/). Người quen xe số chuyển sang Click còn một lợi thế ít người nói: lốp nhỏ và xe nhẹ nên dắt, đỗ, dựng trong bãi gửi dễ hơn hẳn các dòng xe to, phần gửi xe chật cũng bớt là nỗi phiền.
 
-Tổng quan dòng xe và nhóm khách phù hợp nằm trong trang [Honda Click](/xe-may/honda-click/), danh sách các dòng xe cho thuê nằm trong trang [xe máy](/xe-may/). Chuyển từ xe số sang xe ga không khó, nó chỉ cần vài ngày lịch sự với bộ phản xạ cũ, và đổi lại là cánh tay trái, chân trái của bạn rảnh rỗi hơn hẳn giữa dòng xe Hà Nội.
+Tổng quan dòng xe và nhóm khách phù hợp nằm trong trang [Honda Click](/xe-may/honda-click/), danh sách các dòng xe cho thuê nằm trong trang [xe máy](/xe-may/). Chuyển từ xe số sang xe ga không khó, chỉ cần vài buổi tập có chủ đích để thay bộ phản xạ cũ, đổi lại hai chân của bạn rảnh hơn hẳn giữa dòng xe Hà Nội.
