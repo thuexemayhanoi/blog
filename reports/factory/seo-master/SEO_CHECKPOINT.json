@@ -1,11 +1,13 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
-  "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-04T12:46:26+07:00",
-  "branch": "dot/seo-backlog-20261203 (draft PR #233)",
-  "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
-  "last_commit_sha": "eb50ab81327c05bc1148adf7948bd5932518775a (sha cha; đọc HEAD thật PR #233)",
+  "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — đã đóng 04/12/2026 (FINAL CLOSEOUT)",
+  "updated_at": "2026-12-04T18:20:46+07:00",
+  "branch": "claude/charming-feynman-8m7uq0 (PR hồ sơ đóng chiến dịch)",
+  "base_main_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97",
+  "last_commit_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97 (đầu main trước PR hồ sơ; đọc HEAD thật của main)",
   "read_first": [
+    "reports/factory/seo-master/autopilot/closeout-final-2026-12-04.md",
+    "reports/factory/seo-master/autopilot/owner-decisions-final-2026-12-04.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/SEO_CHECKPOINT.json (tệp này)",
@@ -205,7 +207,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "113 TODO (39 P1, 74 P2), 16 BLOCKED, còn việc trong phạm vi; chưa phát hành.",
+  "next_batch": "Không còn lô trong phạm vi được phép (Master Matrix TODO 0). Chỉ còn việc của chủ website.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL.",
@@ -230,13 +232,27 @@
     "production: dispatch factory-liveness.yml với live_audit=true, stub_check=all (chỉ đọc); container agent không gọi thẳng được production"
   ],
   "production": {
-    "head_deployed": "0a8c4c017a2ef69ad3ebfe6afafb62ebfe4c5bbb",
-    "pages_run": "46425234418 success on main; deployment 8166752032 status success",
-    "quality_gate": "46425235233 success (baseline, not PR #233)",
-    "watchdog": "46932052820 success (baseline)",
-    "head_note": "PR #233 is draft; no merge/deployment for this backlog pass."
+    "head_deployed": "be1ff8260aa7fa1099a511e6e372114389e56c97",
+    "deployment": "github-pages 8283666931 (sha be1ff826 = main sau merge PR #234)",
+    "pr_233": {
+      "merge_sha": "daf27b24fdb6ff1207325127d05610da18277c94",
+      "quality_gate_push": "47307312911 success",
+      "pages": "47307311262 success",
+      "soak": "47307375610 success",
+      "publish_verify_full": "47307380398 success",
+      "watchdog": "47310446537 success (gồm kiểm SHA Pages)",
+      "production_check": "346/346 bài đổi khớp bản dựng"
+    },
+    "pr_234": {
+      "merge_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97",
+      "quality_gate_pr": "47314876895 success (Quality gate + Engine tests trên head 510310d4)",
+      "quality_gate_push": "47319550105 success (content FAST + Engine tests)",
+      "pages": "47319548594 success",
+      "production_check": "22/22 bài khớp bản dựng; 10 bài REVIEW 200, 53 liên kết thân bài"
+    },
+    "head_note": "PR hồ sơ đóng chỉ đổi reports/factory/** (ngoài paths Quality gate); Pages deploy chạy theo push main."
   },
-  "status": "PARTIAL_BLOCKED",
+  "status": "CLOSED",
   "approved_exceptions": [
     "ISS-21: BLG-00485 và BLG-00576 giữ nguyên URL, không di trú đ->d (docs/SLUG-URL-POLICY.md)",
     "URL cũ là trang HTTP 200 + meta refresh 0s + canonical, không phải HTTP 301 (GitHub Pages không có 301)"
@@ -487,7 +503,7 @@
       "no_double_count": true
     }
   },
-  "release_preflight": "Verify exact draft-PR HEAD Quality Gate and Factory publish verify; check merge will not auto-delete the branch. After merge, verify successful GitHub Pages deployment SHA equals main, production checks pass, and watchdog reports real sync (not grace/skipped). Do not mark COMPLETE until evidence is attached.",
+  "release_preflight": "DONE: PR #233 và PR #234 đã merge; Pages deploy SHA = main; production kiểm 346/346 + 22/22; watchdog/soak/publish verify PASS trên daf27b24.",
   "p1_registration_insurance_08": {
     "todo": 165,
     "blocked": 12,
@@ -848,5 +864,68 @@
     "total_distinct_articles_revised": 136,
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-traffic-alcohol-20-2026-12-04.json",
     "report": "reports/factory/seo-master/autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md"
+  },
+  "locked": {
+    "locked_at": "2026-12-04",
+    "by": "autopilot closeout",
+    "rule": "Checkpoint đã khóa: Autopilot chiến dịch này kết thúc. Không mở lô mới, không sửa bài theo checkpoint này nếu không có chỉ thị mới của chủ website.",
+    "remaining": "44 mục chủ quyết định (autopilot/owner-decisions-final-2026-12-04.csv) + 10 hàng legacy REVIEW (reports/factory/review-pairs.md)"
+  },
+  "classification_counts_execution": {
+    "DEPLOYED": 505,
+    "QA_PASS": 328,
+    "MONITORING": 7709,
+    "BLOCKED": 16,
+    "OWNER_REVIEW": 4
+  },
+  "closeout_2026_12_04": {
+    "followup_233": {
+      "posts": 22,
+      "edits_applied": 50,
+      "batch": "revise-20261204-seo-followup",
+      "verify": "22/22",
+      "applied_patch": "reports/factory/seo-master/autopilot/followup-233-applied-2026-12-04.json",
+      "backup": "reports/qa-audit/revise/revise-20261204-seo-followup.json"
+    },
+    "iss08_reconcile": {
+      "report": "reports/factory/seo-master/autopilot/iss08-reconcile-6340-6350-2026-12-04.json",
+      "posts_files": 6350,
+      "published_existing": 6340,
+      "review_legacy": 10,
+      "unique_targets_6350": 30667,
+      "anchors_6340": 32131,
+      "anchors_6350": 32184,
+      "zero_body_links": 0
+    },
+    "records": {
+      "batch_log_deployed_rows_added": 339,
+      "pr233_deploy": 317,
+      "pr234_deploy": 22,
+      "master_matrix_rows": 8562,
+      "execution_status": {
+        "DEPLOYED": 505,
+        "QA_PASS": 328,
+        "MONITORING": 7709,
+        "BLOCKED": 16,
+        "OWNER_REVIEW": 4
+      },
+      "todo": 0
+    },
+    "owner_decisions": {
+      "file": "reports/factory/seo-master/autopilot/owner-decisions-final-2026-12-04.csv",
+      "count": 44,
+      "groups": {
+        "A_locked_fields": 16,
+        "B_core_fact_owner_rewrite": 4,
+        "C_merge_or_primary": 14,
+        "D_old_price_thesis": 3,
+        "E_meta": 1,
+        "F_business_facts": 2,
+        "G_policy": 4
+      }
+    },
+    "local_qa": "validate chunk/full 0 lỗi; Jekyll 8.563 HTML; check-built-links PASS; FAQ 0 lỗi; check-slug-redirects OK (1.408 MIGRATED, 0 RETIRED); check-site-urls OK; build-price-notices --check OK; run-tests --suites ci 47/47 PASS; gitleaks sạch",
+    "schedules": "Không có lịch lặp của chiến dịch: 0 cron phiên; scheduled task duy nhất đang bật thuộc dự án khác, không động tới.",
+    "final_report": "reports/factory/seo-master/autopilot/closeout-final-2026-12-04.md"
   }
 }
