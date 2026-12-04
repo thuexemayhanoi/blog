@@ -21,15 +21,15 @@ Khi thuê theo đoàn, đặt sớm số lượng và thống nhất nhận xe c
 
 ## Đạo cụ và trang phục: chở thế nào
 
-Đạo cụ kỷ yếu là phần hàng dễ hỏng nhất trên xe. Bảng số lớp bằng bìa các tông cỡ lớn phải chở phẳng: buộc dây chặt lên lưng người ngồi sau, hai tay giữ hai mép bảng, tuyệt đối không kẹp nghiêng vì một cú xóc là gãy đôi. Vòng hoa, khung ảnh, confetti hộp xốp xếp vào thùng xe đuôi hoặc hai túi cân bằng hai bên. Chậu hoa, vật thủy tinh, đồ dễ vỡ nói chung nên có phương án riêng: một xe chở chuyên các món này chạy chậm đằng sau đoàn. Bình xịt phấn màu, loại dùng cho các buổi chụp tung màu, phải được chở trong túi kín đựng đứng, vì phấn rải ra yên và giá xe rất khó lau, và nếu đó là xe thuê thì đây là khoản bồi thường đáng tiếc hoàn toàn tránh được.
+Gom bảng tên lớp, khung ảnh và đạo cụ lớn lên phương tiện chở đồ phù hợp. Phân công một người kiểm số lượng khi nhận và trả đạo cụ. Đồ nhỏ, nhẹ có thể để trong cốp hoặc túi chắc chắn nếu không ảnh hưởng đến việc điều khiển xe.
 
 Trang phục nhóm nên chia theo người mang: mỗi người tự đựng trang phục của mình trong một túi nhỏ có tên, thay vì dồn vào hai ba túi lớn để trên vài xe, vì túi lớn dễ bỏ lại ở điểm chụp trước. Với áo dài và vest, cuộn quanh ống nhựa hoặc tre dựng, không gấp nếp. Một túi cứu hộ chung của cả đoàn đáng có: kim chỉ, ghim, băng keo đen, kéo, vài chiếc áo mưa gấp, giấy ăn, và một gói nước rửa tay, thứ đã cứu rất nhiều buổi chụp sau màn tung phấn màu.
 
 ## Xếp đoàn và di chuyển giữa các điểm
 
-Đoàn xe kỷ yếu di chuyển theo đúng nghĩa đen là một chuỗi mắt xích, và chất lượng chuỗi do người dẫn đầu quyết định. Người dẫn đầu chọn đường tránh đoạn đông, chạy chậm hơn tốc độ đoàn muốn, và không bao giờ phanh gấp, vì mỗi cú phanh của xe đầu lan thành cú phanh gấp ở xe cuối. Người áp sát đuôi giữ đoàn không bị cắt lẻ bởi đèn đỏ, và cả đoàn chốt trước quy tắc: xe nào tách khỏi đoàn thì dừng ở chỗ an toàn gần nhất chờ, không tự ý bắn lên tìm đoàn. Với đoàn trên hai mươi xe, nên chia thành hai nhóm nhỏ di chuyển cách nhau vài trăm mét, hai nhóm của một lớp nhưng đi hai đợt qua các ngã tư lớn, vì một đoàn hai mươi xe băng qua ngã tư là ngắt dòng giao thông, vừa nguy hiểm vừa dễ bị nhắc.
+Chia lớp thành nhóm nhỏ với điểm hẹn và giờ đến. Người dẫn đường chọn tuyến dễ đi, còn người phụ trách liên hệ kiểm đủ thành viên tại điểm dừng. Mỗi người tự tuân thủ đèn và biển báo, giữ khoảng cách an toàn và gặp lại nhóm ở điểm hẹn nếu bị tách.
 
-Giữa các điểm, mọi người trong đoàn cần nhớ nguyên tắc về đỗ gọn: vào điểm chụp thì xếp xe thành hàng dọc sát lề theo thứ tự tới, không đổ xe ngang chiếm mặt đường. Đoàn kỷ yếu dừng ở các địa điểm đẹp như bãi cỏ, góc phố, thường là nơi dân cư sinh sống, giữ đúng tiếng nói và rác: buổi chụp kết thúc, điểm chụp sạch như chưa từng có đoàn tới, đó là cách lớp sau năm sau vẫn được chụp ở đó.
+Tại mỗi điểm chụp, dùng bãi gửi xe hoặc vị trí được phép đỗ, chừa lối cho người đi bộ và xe qua lại. Giao một đầu mối nhận vé gửi và nhắc cả nhóm kiểm đồ trước khi quay lại lấy xe.
 
 ## Lịch một buổi chụp nhiều điểm
 
@@ -43,10 +43,12 @@ Trời mưa là tình huống cần kịch bản từ trước chứ không ph�
 
 ## Chụp ảnh trên xe: cách làm an toàn
 
-Nhiều lớp muốn tấm ảnh biểu tượng của đoàn xe đang chạy. Cách an toàn để có nó: chọn đoạn đường thẳng vắng, xe đứng yên dựng dáng chạy tự nhiên, hoặc thợ chụp ngồi trên xe chạy phía trước quay lại đoàn đang chạy chậm thật, tốc độ thấp đều, cả đoàn biết trước đoạn quay và giữ đội hình. Không quay bằng cách treo người trên xe quay ngược giữa đường đông. Với ảnh chụp từ flycam, chỉ nên thuê đơn vị có kinh nghiệm và làm ở khu vực rộng không dân cư dày, và luôn có người phân công nhìn trời đường dưới trong lúc quay.
+Để chụp ảnh đoàn xe, ưu tiên dựng xe đứng yên, tắt máy tại vị trí được phép. Nếu chụp cảnh xe đang đi, người chụp đứng ở điểm an toàn ngoài phần đường xe chạy. Nhắc người lái tuân thủ giao thông, không đổi đội hình theo yêu cầu chụp.
 
 ## Ghi lại cho ban kỷ yếu
 
-Một buổi kỷ yếu bằng xe máy thành công nằm ở khâu chuẩn bị xe và đoàn: số xe đủ kèm dự phòng, kiểu xe chọn theo chủ đích, đạo cụ dễ vỡ chở riêng, trang phục chia theo người, đoàn di chuyển theo người dẫn đầu với quy tắc xe tách khỏi đoàn thì dừng chờ, lịch điểm xa trước điểm gần, điểm dừng đỗ gọn và dọn sạch, và các điều cấm an toàn nói rõ trước với cả lớp. Nếu lớp của bạn cần thuê số lượng lớn xe máy cho buổi chụp kỷ yếu ở Hà Nội và muốn tư vấn về kiểu xe, số lượng và việc giao nhận tập trung, hãy xem [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }}) hoặc [liên hệ]( {{ '/lien-he/' | relative_url }}) để được hỗ trợ cụ thể.
+Một buổi kỷ yếu bằng xe máy thành công nằm ở khâu chuẩn bị xe và đoàn: số xe đủ kèm dự phòng, kiểu xe chọn theo chủ đích, đạo cụ dễ vỡ chở riêng, trang phục chia theo người, đoàn di chuyển theo người dẫn đầu với quy tắc xe tách khỏi đoàn thì dừng chờ, lịch điểm xa trước điểm gần, điểm dừng đỗ gọn và dọn sạch, và các điều cấm an toàn nói rõ trước với cả lớp. Nếu lớp của bạn cần thuê số lượng lớn xe máy cho buổi chụp kỷ yếu ở Hà Nội và muốn tư vấn về kiểu xe, số lượng và việc giao nhận tập trung, hãy xem [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }}).
+
+Để xác nhận phương án giao nhận tập trung, xem [liên hệ]( {{ '/lien-he/' | relative_url }}) để được hỗ trợ cụ thể.
 
 Nếu buổi chụp là ảnh cưới dã ngoại của một cặp đôi, xem [thuê xe máy đi chụp ảnh cưới dã ngoại]({{ site.baseurl }}{% post_url 2026-09-20-thue-xe-may-di-chup-anh-cuoi-da-ngoai %}/).

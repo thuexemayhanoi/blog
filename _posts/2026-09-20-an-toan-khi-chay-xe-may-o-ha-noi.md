@@ -19,7 +19,7 @@ Mũ bảo hiểm là trang bị không thương lượng. [Chiếc mũ đạt ch
 
 Trang phục bảo hộ còn lại gồm quần dài, áo dài tay và giày bít mũi. Những thứ này làm giảm trầy xước da đáng kể khi ngã ở tốc độ thấp, vốn là loại tai nạn thường thấy trong phố. Kính râm hoặc kính rõ giúp mắt không bị côn trùng, bụi và nắng chiếu làm mất tập trung. Nếu đi nhiều ngày, việc đầu tư nhẹ vào găng tay mỏng cũng đáng cân nhắc, vì bản năng chống tay khi ngã khiến lòng bàn tay là nơi trầy đầu tiên.
 
-Với người chở phía sau, mọi quy tắc trên áp dụng tương tự: hai người, hai mũ. Trẻ em đi cùng cần mũ vừa size và vị trí ngồi giữa hai tay người lái. Không chở quá hai người trên một xe máy thuê, vì trọng lượng vượt thiết kế làm xe nặng tay và phanh kém hiệu quả, đặc biệt khi cần dừng gấp.
+Người ngồi sau cần đội mũ vừa đầu và cài quai đúng cách. Trẻ đi cùng phải có tư thế ngồi vững; nếu chưa thể ngồi an toàn, chọn phương tiện khác. Điều 33 Luật Trật tự, an toàn giao thông đường bộ quy định xe mô tô hai bánh, xe gắn máy thông thường chở một người, với các ngoại lệ được luật nêu cụ thể.
 
 ## Đọc được dòng giao thông Hà Nội
 
@@ -31,7 +31,7 @@ Về tín hiệu, ở Hà Nội nhiều người dùng còi như ngôn ngữ đ�
 
 ## Kỹ năng lái phòng thủ cốt lõi
 
-Lái phòng thủ nghĩa là luôn giả định người khác có thể không nhìn thấy bạn và luôn để sẵn đường thoát. Ba kỹ năng cụ thể đáng luyện: thứ nhất, giữ khoảng cách hai giây với xe phía trước, quy tắc giúp bạn dừng được ngay cả khi họ phanh gấp; thứ hai, tránh đi mãi ở điểm mù của ô tô và xe tải, đặc biệt phía sau bên phải, nếu buộc phải đi qua thì đi nhanh ra khỏi vùng đó; thứ ba, khi khởi hành từ lề đường, ngoái nhìn trước khi hòa vào dòng thay vì chỉ nhìn gương.
+Giữ khoảng cách đủ để xử lý tình huống xe trước giảm tốc, và chừa thêm khoảng khi đường ướt hoặc tầm nhìn kém. Tránh đi song song lâu trong điểm mù của ô tô và xe tải. Khi rời lề hoặc chuyển làn, quan sát, báo hiệu và chỉ nhập dòng khi có khoảng trống an toàn.
 
 Ở các vòng xuyến, quy tắc là nhường xe đã ở trong vòng. Với người mới, cách an toàn là đi vòng ngoài, chậm và quan sát, không cố cắt vào trong. Ở các nút giao lớn có nhiều hướng, nếu lỡ chọn nhầm làn, cứ đi theo làn đó đến đoạn có thể quay đầu an toàn thay vì cắt làn vội vàng giữa dòng. Lạc thêm năm phút không đáng kể so với một pha đổi làn vội trong giờ cao điểm.
 
@@ -39,7 +39,7 @@ Tốc độ phù hợp ở nội đô thường dưới bốn mươi km một gi
 
 ## Các tình huống thường gặp và cách xử lý
 
-Đường trơn sau mưa: giảm tốc, tránh phanh gấp, không đạp ly hợp vào cua và tránh các vệt dầu loang tại ngã tư, thường thấy như các vệt cầu vồng trên mặt nhựa ướt. Đi theo vệt bánh xe của xe phía trước cũng là cách né các hố ngập không thấy đáy. Sau đoạn ngập, bóp phanh nhẹ vài lần cho khô trước khi cần đến phanh thật sự.
+Đường trơn sau mưa: giảm tốc trước khi cua, phanh từ từ và tránh vệt dầu. Nếu nước che khuất mặt đường, chọn tuyến khác hoặc dừng ở nơi an toàn. Vệt bánh xe phía trước không cho biết độ sâu của nước hay tình trạng mặt đường.
 
 Đèn xanh nhưng giao thông tắc: không nhốn nhô [lên vỉa hè hay đi ngược chiều](/an-toan-phap-ly/2026/10/16/tac-duong-gio-cao-diem-lan-sang-phan-duong-nguoc-chieu-bang-xe-may-luat-coi-la-l/) để đi nhanh hơn vài chục mét, vì các pha đi tắt như thế chiếm tỷ lệ lớn trong các va chạm nhẹ. Chờ dòng chảy là lựa chọn chậm mà an toàn, và trong lúc chờ, giữ khoảng hở với xe phía trước đủ để thoát ra nếu cần.
 
@@ -53,6 +53,8 @@ Những người mới đến Hà Nội còn nên lưu ý tác động của th�
 
 ## Tóm lại
 
-An toàn khi chạy xe máy ở Hà Nội đến từ ba lớp: bảo hộ cá nhân đúng, thói quen lái phòng thủ vững và khả năng đọc dòng giao thông. Không có thủ thuật nào thay thế được việc đi chậm vừa đủ, giữ khoảng cách và làm cho mọi ý định của mình dễ đoán với người xung quanh. Hãy đọc thêm [kinh nghiệm thuê xe máy tại Hà Nội]({{ site.baseurl }}{% post_url 2026-09-13-kinh-nghiem-thue-xe-may-ha-noi %}/) để chuẩn bị trọn quy trình, và tham khảo [gợi ý khám phá Hà Nội bằng xe máy cho người mới]({{ site.baseurl }}{% post_url 2026-09-13-goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi %}/) để lên tuyến đi hợp lý cho những ngày đầu tiên.
+An toàn khi chạy xe máy ở Hà Nội đến từ ba lớp: bảo hộ cá nhân đúng, thói quen lái phòng thủ vững và khả năng đọc dòng giao thông. Không có thủ thuật nào thay thế được việc đi chậm vừa đủ, giữ khoảng cách và làm cho mọi ý định của mình dễ đoán với người xung quanh. Hãy đọc thêm [kinh nghiệm thuê xe máy tại Hà Nội]({{ site.baseurl }}{% post_url 2026-09-13-kinh-nghiem-thue-xe-may-ha-noi %}/) để chuẩn bị trọn quy trình.
+
+Tham khảo [gợi ý khám phá Hà Nội bằng xe máy cho người mới]({{ site.baseurl }}{% post_url 2026-09-13-goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi %}/) để lên tuyến đi hợp lý cho những ngày đầu tiên.
 
 Khi chạy chặng dài ra ngoài thành phố, hãy đọc thêm [an toàn khi chạy xe đường trường]({{ site.baseurl }}{% post_url 2026-09-18-an-toan-khi-chay-xe-duong-truong %}/).

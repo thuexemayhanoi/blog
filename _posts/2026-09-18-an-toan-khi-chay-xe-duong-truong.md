@@ -21,9 +21,9 @@ Giao tiếp trên đường cũng khác: trên quốc lộ, người ta nháy đ
 
 ## Tốc độ an toàn trên đường trường
 
-Tốc độ an toàn không phải là tốc độ tối đa cho phép, mà là tốc độ mà tại đó bạn luôn dừng được trong khoảng đường nhìn thấy phía trước. Với người mới chạy dài, khoảng năm mươi đến bảy mươi cây số một giờ là vùng an toàn, tùy tầm nhìn, mặt đường và mật độ xe. Tuân thủ biển báo tốc độ tại mọi đoạn, đặc biệt [các đoạn qua thị trấn, trường học](/an-toan-phap-ly/2026/10/16/nhung-truong-hop-nguoi-di-xe-may-bat-buoc-giam-toc-do-cong-truong-cho-duong-hep/) và ngã tư có đèn đỏ bất ngờ giữa quốc lộ.
+Tốc độ an toàn không phải là tốc độ tối đa cho phép, mà là tốc độ mà tại đó bạn luôn dừng được trong khoảng đường nhìn thấy phía trước. Điều 12 Luật Trật tự, an toàn giao thông đường bộ và Thông tư 38/2024/TT-BGTVT yêu cầu tuân thủ giới hạn và chọn tốc độ phù hợp với điều kiện thực tế. Tuân thủ biển báo tốc độ tại mọi đoạn, đặc biệt [các đoạn qua thị trấn, trường học](/an-toan-phap-ly/2026/10/16/nhung-truong-hop-nguoi-di-xe-may-bat-buoc-giam-toc-do-cong-truong-cho-duong-hep/) và ngã tư có đèn đỏ bất ngờ giữa quốc lộ.
 
-Đi nhanh hơn dòng xe chung một chút thường an toàn hơn đi chậm hơn dòng xe chung nhiều, vì chênh lệch tốc độ mới là nguồn xung đột. Nếu thấy mình liên tục bị vượt, hãy cân nhắc tăng nhẹ tốc độ lên ngang tầm dòng xe hoặc chuyển hẳn sang làn chậm thay vì giữ mãi tốc độ của mình.
+Giữ tốc độ phù hợp với mặt đường, tầm nhìn và khoảng cách an toàn. Nếu xe sau muốn vượt và đủ điều kiện vượt, giảm tốc, báo hiệu và đi sát về bên phải phần đường xe chạy theo quy định. Không tăng tốc để đua theo dòng xe.
 
 ## Giữ khoảng cách với xe cỡ lớn
 
@@ -33,13 +33,13 @@ Khi xe container hoặc xe khách vượt mình, giữ vững làn, giảm nhẹ
 
 ## Kỹ thuật vượt xe an toàn
 
-Quy trình vượt trên đường trường: nhìn gương, ngoái vai qua bên trái, nháy đèn pha hoặc bấm còi nhẹ để báo hiệu, rồi vượt dứt khoát. Tuyệt đối không vượt khi tầm nhìn phía trước bị che bởi đỉnh dốc hoặc khúc cua, khi có xe ngược chiều trong khoảng nhìn, hoặc tại đoạn có biển cấm vượt. Không vượt hai xe cùng lúc, và không vượt ở đoạn qua ngã tư, bến xe, hoặc đầu làn rẽ.
+Trước khi vượt, kiểm tra biển báo, gương và điểm mù. Chỉ vượt khi đoạn đường đủ tầm nhìn, không có chướng ngại hay xe ngược chiều trong đoạn định vượt và xe trước đã tránh về bên phải. Báo hiệu bằng đèn hoặc còi theo quy định và giữ khoảng cách an toàn khi trở về làn. Từ 22 giờ đến 5 giờ, trong đô thị và khu đông dân cư chỉ báo hiệu xin vượt bằng đèn.
 
 Với xe máy chở hàng cồng kềm chạy chậm phía trước, chú ý phần hàng thò ra ngoài hai bên và khả năng hàng rơi xuống đường: giữ khoảng cách ngang lớn hơn thường lệ khi vượt. Với xe ba gác và máy cày, chờ đoạn đường thẳng và thoáng mới vượt, vì các phương tiện này hay rẽ bất ngờ vào lối nhỏ mà không báo trước.
 
 ## Đường trơn, ổ gà và các loại mặt đường
 
-Đường trường quanh Hà Nội có đủ loại mặt đường: nhựa tốt, nhựa cũ nứt, bê tông mòn thành rãnh bánh xe, đoạn sỏi đá và đất đá tại các tuyến vào thôn. Nguyên tắc chung: giảm tốc trước khi vào đoạn xấu, không phanh gấp giữa đoạn gồ ghề, và đứng nhẹ trên bàn giẫm để hai chân làm giảm chấn, người không bị nảy khỏi yên. Nhìn xa để chọn vệt đi tốt nhất thay vì phản ứng ở phút cuối.
+Trước đoạn đường có ổ gà, sỏi hoặc mặt bê tông bị mòn, giảm tốc sớm và nhìn xa để chọn vệt đi an toàn. Giữ tư thế lái ổn định, tránh phanh hoặc đánh lái đột ngột khi qua mặt đường gồ ghề. Nếu không thấy đường phía trước đủ rõ để đi tiếp, chọn chỗ dừng an toàn.
 
 Sau mưa, các đoạn đất đá trở nên lầy và trơn nhất, mép đường bê tông có thể bị bọng nước. Đường đèo ẩm có chỗ rêu mốc mọng trơn như băng, đặc biệt các khúc cua trong bóng rừng. Trải qua các đoạn này với tốc độ thấp và động tác nhẹ nhàng, rồi tăng tốc lại khi mặt đường trở lại khô và phẳng. Cẩn trọng thêm các đoạn trạm thu phí, cầu vượt và nút giao mới làm xong còn vạch sơn và lưới thép chống trơn mới trải.
 
@@ -51,7 +51,7 @@ Sau mưa, các đoạn đất đá trở nên lầy và trơn nhất, mép đư�
 
 ## Đi trong mưa, sương và chạng vạng tối
 
-Trên đường trường, mưa không chỉ làm trơn đường mà còn làm loang tầm nhìn và che âm thanh. Bật đèn xe ngay khi trời đổ mưa hoặc âm u, giảm tốc một phần ba, và tuyệt đối không chạy nước lớn dọc theo mép đường nơi nước đọng. Sương mù rạng sáng trên đường đê và vùng trũng: mở đèn, đi chậm, không vượt khi không thấy rõ phía trước. Chạng vạng tối là khung giờ rủi ro cao nhất: người đi bộ về làng, xe không đèn, và mắt bạn đang chuyển từ nhìn xa sang nhìn gần rất chậm. Nếu có thể, sắp xếp để phần lớn chặng đã xong trước khi trời nhá nhem.
+Trên đường trường, mưa không chỉ làm trơn đường mà còn làm loang tầm nhìn và che âm thanh. Bật đèn xe ngay khi trời đổ mưa hoặc âm u, giảm tốc theo tầm nhìn và độ bám, và tuyệt đối không chạy nước lớn dọc theo mép đường nơi nước đọng. Sương mù rạng sáng trên đường đê và vùng trũng: mở đèn, đi chậm, không vượt khi không thấy rõ phía trước. Chạng vạng tối là khung giờ rủi ro cao nhất: người đi bộ về làng, xe không đèn, và mắt bạn đang chuyển từ nhìn xa sang nhìn gần rất chậm. Nếu có thể, sắp xếp để phần lớn chặng đã xong trước khi trời nhá nhem.
 
 Đêm thực sự thì chỉ đi khi buộc phải: đèn pha chiếu thẳng và đủ sáng, giảm tốc xuống mức nhìn được trong tầm đèn, và cẩn trọng các xe ngược chiều không giảm đèn. Mục tiêu luôn là về đến nơi trước khi trời tối hẳn.
 
@@ -63,6 +63,8 @@ Nếu phải bỏ xe lại để đi tìm giúp đỡ, chụp ảnh vị trí xe
 
 ## Tóm lại
 
-An toàn trên đường trường đến từ bốn nguyên tắc: đi với tốc độ luôn dừng được trong tầm nhìn, giữ khoảng cách và tránh vùng mù của xe cỡ lớn, vượt dứt khoát và chỉ vượt khi thấy rõ, và nghỉ trước khi mệt. Thêm vào đó là sự nhún nhường với mặt đường xấu và thời tiết, cùng sự chuẩn bị cho trường hợp xe hỏng giữa chặng. Làm chủ được những nguyên tắc này, quãng đường dài sẽ là phần thú vị nhất của chuyến đi. Các gợi ý chọn tuyến và lịch trình quanh Hà Nội nằm trong chuyên mục [du lịch]( {{ '/du-lich/' | relative_url }} ), còn các kỹ năng lái trong phố được tổng hợp trong chuyên mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ).
+An toàn trên đường trường đến từ bốn nguyên tắc: đi với tốc độ luôn dừng được trong tầm nhìn, giữ khoảng cách và tránh vùng mù của xe cỡ lớn, vượt dứt khoát và chỉ vượt khi thấy rõ, và nghỉ trước khi mệt. Thêm vào đó là sự nhún nhường với mặt đường xấu và thời tiết, cùng sự chuẩn bị cho trường hợp xe hỏng giữa chặng. Làm chủ được những nguyên tắc này, quãng đường dài sẽ là phần thú vị nhất của chuyến đi. Các gợi ý chọn tuyến và lịch trình quanh Hà Nội nằm trong chuyên mục [du lịch]( {{ '/du-lich/' | relative_url }} ).
+
+Các kỹ năng lái trong phố được tổng hợp trong chuyên mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ).
 
 Khi chạy trong phố Hà Nội thay vì chặng dài, hãy đọc thêm [an toàn khi chạy xe máy ở Hà Nội: tổng quan cho người thuê xe]({{ site.baseurl }}{% post_url 2026-09-20-an-toan-khi-chay-xe-may-o-ha-noi %}/).

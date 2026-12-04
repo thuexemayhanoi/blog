@@ -33,33 +33,35 @@ Trước mùa mưa hoặc trước một ngày có dự báo mưa, kiểm tra b�
 
 ## Tốc độ và khoảng cách trên đường ướt
 
-Giảm tốc xuống thấp hơn ngày thường khoảng một phần ba, và giữ khoảng cách với xe phía trước gấp đôi so với bình thường. Khởi hành nhẹ nhàng, vào cua với tốc độ thấp, không nghiêng người sâu, tránh tăng ga gấp và tránh đánh tay lái gắt, vì mọi động tác đột ngột trên đường ướt đều dễ khiến bánh xe mất độ bám.
+Giảm tốc theo độ bám, tầm nhìn và mật độ xe. Chừa khoảng cách lớn hơn với xe trước. Giảm tốc trước khi vào cua, giữ tay ga đều và tránh chuyển hướng đột ngột trên mặt đường ướt.
 
-Với xe số, hãy về số thấp khi cần giảm tốc, tận dụng sức cản của động cơ, và dùng phanh sau nhiều hơn phanh trước. Với xe ga, giảm tốc bằng cách nhả ga từ từ rồi đạp nhè nhẹ phanh sau; phanh trước chỉ nên dùng khi xe đã thẳng và tốc độ đã giảm. Nguyên tắc chung: trên đường ướt, phanh trước gấp là thao tác nguy hiểm nhất.
+Làm quen với vị trí điều khiển và cách dùng phanh của đúng mẫu xe khi nhận xe. Dù đi xe số hay xe ga, hãy giảm tốc sớm để có thời gian phanh nhẹ và đều.
 
 ## Kỹ thuật phanh trên đường ướt
 
-Cách phanh an toàn trên đường ướt là phanh sớm, phanh nhè nhẹ và kết hợp cả hai phanh. Nếu buộc phải phanh gấp, giữ tay lái thẳng, dồn trọng lượng về phía sau, và đạp phanh sau theo nhịp tăng dần thay vì dồn hết lực một lần. Ngay khi cảm giác bánh xe có dấu hiệu trượt, nhả phanh ra ngay rồi đạp lại nhẹ hơn: bánh xe đang quay mới có thể điều khiển được hướng đi.
+Dùng cả hai phanh nhẹ nhàng, tăng lực dần khi xe đang thẳng. Tránh bóp hoặc đạp giật một phanh. Với xe có ABS hoặc phanh kết hợp, làm theo hướng dẫn của hãng cho đúng mẫu xe.
 
 Khoảng cách dừng trên đường ướt dài hơn ngày thường đáng kể, kể cả khi bạn đã phanh đúng kỹ thuật. Vì vậy cách phòng vệ tốt nhất vẫn không phải kỹ thuật phanh, mà là đi chậm từ đầu và giữ khoảng cách xa xe phía trước, để bạn gần như không rơi vào tình thế phải phanh gấp.
 
 ## Những chỗ cần né trên đường ướt
 
-Vạch sơn trắng trên đường, nắp cống, miệng bọng nước, gạch bọc mặt đường tại các đoạn thi công, và lá cây rụng là những chỗ trơn nhất sau khi mưa. Khi đi qua các vệt bánh xe của xe phía trước trên đường ngập mỏng, hãy lệch ra khỏi vệt đó nếu có thể, vì vệt bánh xe thường là nơi tập trung nước và dầu trơn. Đường đổ dốc và các khúc cua rẽ vào ngõ cũng là chỗ dễ ngã, vì người lái thường vào cua với thói quen tốc độ của ngày khô ráo.
+Vạch sơn, nắp cống và lá ướt có thể trơn. Giảm tốc trước khi tới chỗ trơn hoặc đoạn đổ dốc. Quan sát sớm, chọn vệt đường nhìn rõ và tránh chuyển làn đột ngột.
 
-Ốp gà và hố nhỏ ngập nước không nhìn thấy đáy: nếu không thể vòng, hãy đi qua thật chậm và thẳng bánh, không phanh và không tăng ga giữa chừng. Nhìn xa hơn ngày thường để kịp nhận biết các chướng ngại này từ sớm, là kỹ năng đơn giản nhưng hiệu quả nhất khi đường ướt.
+Nước có thể che ổ gà, nắp cống hở hoặc mép đường. Nếu không nhìn rõ mặt đường, đừng đi theo vệt xe trước. Quay lại khi có thể làm vậy an toàn hoặc dừng ở nơi được phép để chờ.
 
 ## Đi qua vùng ngập nước
 
-Với vùng ngập cạn chưa tới nửa bánh xe, về số thấp, đi đều ga và chậm, giữ tua máy đủ để [nước không tràn vào ống xả](/xe-may/2026/10/14/xe-so-di-qua-doan-ngap-sau-mua-lon-giu-so-thap-va-ga-deu-de-nuoc-khong-tran-vao/). Nếu có xe đi ngược chiều, chờ nó qua trước để sóng của nó không dâng vào xe mình. Sau khi ra khỏi vùng ngập, phanh nhè nhẹ vài lần cho má phanh khô lại rồi mới tăng tốc.
+Không dùng độ cao nửa bánh làm ngưỡng an toàn. Khi nước che mặt đường, ưu tiên đổi tuyến hoặc chờ nước rút. Xem thêm vì sao [nước có thể vào xe số](/xe-may/2026/10/14/xe-so-di-qua-doan-ngap-sau-mua-lon-giu-so-thap-va-ga-deu-de-nuoc-khong-tran-vao/).
 
-Vùng ngập sâu lên quá nửa bánh hoặc chảy mạnh thì tuyệt đối không cố đi qua: quay đầu tìm đường khác. Nước có thể tràn vào lọc gió khiến xe chết máy giữa chừng, và dòng nước chảy qua đường có thể cuốn cả người và xe. Với xe thuê, việc ép xe qua vùng ngập sâu còn có thể gây hư hỏng mà trách nhiệm không rõ ràng, vì vậy sự chủ động chọn đường khác luôn là lựa chọn đúng.
+Nếu xe tắt máy sau khi vào nước, đưa người ra vị trí an toàn và liên hệ bên cho thuê để được hướng dẫn. Tránh thử khởi động lại khi nghi nước đã vào động cơ.
 
 ## Ngày mưa và xe máy điện
 
-Xe máy điện có thêm một lưu ý riêng: hệ thống pin và mạch điện thường được thiết kế chống nước ở mức nước văng thông thường, nhưng không phải để ngập nước. Tránh đi qua vùng ngập sâu, tránh để xe đứng ngoài trời mưa cả tiếng đồng hồ khi không cần thiết, và sau khi về đến nơi, lau khô các khu vực kết nối sạc trước khi cắm sạc. Nếu xe có biểu hiện lạ sau khi đi mưa, dừng sử dụng và liên hệ cửa hàng.
+Nếu xe điện đã bị ngập hoặc nghi nước vào pin hay cổng sạc, ngừng sử dụng, không bật xe và không sạc lại. Việc cổng sạc trông khô không xác nhận được tình trạng bên trong. Liên hệ cửa hàng để kiểm tra theo hướng dẫn của hãng.
 
-Người đang thuê xe máy điện mà gặp ngày mưa lớn, tốt nhất là chủ động trao đổi với cửa hàng về tình trạng xe và lịch sử đi mưa của xe. Các dòng xe điện cho thuê hiện có tại cửa hàng được giới thiệu trong trang [bảng giá xe điện]( {{ '/bang-gia-xe-dien/' | relative_url }} ), và mọi thông tin về tình trạng từng xe có thể hỏi trực tiếp qua trang [liên hệ]( {{ '/lien-he/' | relative_url }} ) để xác nhận.
+Người đang thuê xe máy điện mà gặp ngày mưa lớn, tốt nhất là chủ động trao đổi với cửa hàng về tình trạng xe và lịch sử đi mưa của xe. Các dòng xe điện cho thuê hiện có tại cửa hàng được giới thiệu trong trang [bảng giá xe điện]( {{ '/bang-gia-xe-dien/' | relative_url }} ).
+
+Thông tin về tình trạng từng xe có thể hỏi trực tiếp qua trang [liên hệ]( {{ '/lien-he/' | relative_url }} ) để xác nhận.
 
 ## Khi nào nên dừng hẳn
 
@@ -73,6 +75,6 @@ Nếu dự báo cả ngày mưa lớn mà lịch trình không bắt buộc, đ�
 
 ## Tóm lại
 
-Ngày mưa không ngăn chuyến đi nếu bạn chuẩn bị đúng: áo mưa chuyên dụng và mũ có kính che, kiểm tra lốp phanh đèn trước khi đi, giảm tốc và tăng khoảng cách trên đường, phanh nhè nhẹ kết hợp hai phanh, né các chỗ trơn, và không ép xe qua vùng ngập sâu. Biết dừng đúng lúc cũng là một phần của kỹ năng đi xe. Những lưu ý chung hơn về cách đi xe máy ở Hà Nội được tổng hợp trong chuyên mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ).
+Ngày mưa không ngăn chuyến đi nếu bạn chuẩn bị đúng: áo mưa chuyên dụng và mũ có kính che, kiểm tra lốp phanh đèn trước khi đi, giảm tốc và tăng khoảng cách trên đường, phanh nhè nhẹ kết hợp hai phanh, né các chỗ trơn, và chọn đường khác khi nước che mặt đường. Biết dừng đúng lúc cũng là một phần của kỹ năng đi xe. Những lưu ý chung hơn về cách đi xe máy ở Hà Nội được tổng hợp trong chuyên mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ).
 
 Mùa lạnh có những lưu ý riêng về trang phục giữ ấm và sương mù buổi sáng, xem [đi xe máy ở Hà Nội mùa đông: giữ ấm và an toàn khi trời lạnh]({{ site.baseurl }}{% post_url 2026-09-18-di-xe-may-o-ha-noi-mua-dong %}/).
