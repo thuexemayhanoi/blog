@@ -1,0 +1,164 @@
+{
+ "report": "Đối chiếu ISS-08: 6.340 bài (qa-final-2026-12-04.json) và 6.350 bài (qa-iss08-post-body-2026-12-04.json)",
+ "date": "2026-12-04",
+ "build_head": "510310d4 (cây thư mục trùng main be1ff826 sau squash merge PR #234)",
+ "production_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97",
+ "definition": "Thẻ <a> trong .post-content trỏ tới trang HTML khác có thật trên blog; loại chính trang đó, liên kết trong trang (#), tài nguyên (ảnh/pdf/css/js/xml) và điều hướng ngoài thân bài.",
+ "universe": {
+  "posts_files": 6350,
+  "built": 6350,
+  "not_built": [],
+  "by_matrix_status": {
+   "EXISTING": {
+    "posts": 473,
+    "anchors": 1989,
+    "unique_targets": 1978,
+    "zero": 0
+   },
+   "REVIEW": {
+    "posts": 10,
+    "anchors": 53,
+    "unique_targets": 53,
+    "zero": 0
+   },
+   "PUBLISHED": {
+    "posts": 5867,
+    "anchors": 30142,
+    "unique_targets": 28636,
+    "zero": 0
+   }
+  }
+ },
+ "two_reports": {
+  "qa-iss08-post-body-2026-12-04.json": {
+   "posts": 6350,
+   "filter": "mọi file _posts",
+   "unit": "số trang đích khác nhau trong mỗi bài",
+   "total": 30667,
+   "zero": 0
+  },
+  "qa-final-2026-12-04.json#iss08_regression": {
+   "posts": 6340,
+   "filter": "chỉ hàng matrix PUBLISHED + EXISTING",
+   "unit": "số thẻ <a> hợp lệ (đếm lặp nếu cùng đích)",
+   "total": 32131,
+   "zero": 0
+  }
+ },
+ "recount_same_build": {
+  "all_6350": {
+   "unique_targets": 30667,
+   "anchors": 32184,
+   "zero": 0
+  },
+  "published_existing_6340": {
+   "anchors": 32131,
+   "unique_targets": 30614
+  },
+  "review_10": {
+   "posts": 10,
+   "anchors": 53,
+   "unique_targets": 53,
+   "zero": 0
+  }
+ },
+ "conclusion": [
+  "Chênh 10 bài: 10 hàng matrix trạng thái REVIEW (legacy, 5 cặp trong reports/factory/review-pairs.md) có file trong _posts và đang sống; bộ kiểm hồi quy qa-final chỉ lọc PUBLISHED + EXISTING (5.867 + 473 = 6.340) nên bỏ sót chúng. Không phải bài thiếu liên kết.",
+  "Chênh tổng liên kết 30.667 / 32.131 là do khác đơn vị: 30.667 = trang đích khác nhau mỗi bài trên 6.350 bài; 32.131 = số thẻ <a> trên 6.340 bài. Đếm lại cùng bản dựng cho đúng cả hai số (30.667 và 30.142 + 1.989 = 32.131); tổng thẻ <a> trên 6.350 bài là 32.184.",
+  "Cả hai cách đếm: 0 bài không có liên kết nội bộ trong thân bài. ISS-08 giữ DONE; không cần sửa bài nào.",
+  "10 bài REVIEW trên production (be1ff826): 10/10 HTTP 200, 53 liên kết thân bài, khớp bản dựng cục bộ."
+ ],
+ "review_rows": [
+  {
+   "id": "BLG-00005",
+   "url": "/kinh nghiệm/2026/09/18/an-toan-khi-chay-xe-duong-truong/",
+   "local_anchors": 5,
+   "local_unique": 5,
+   "prod_status": 200,
+   "prod_unique": 5,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00017",
+   "url": "/kinh nghiệm/2026/09/18/di-xe-may-o-ha-noi-mua-dong/",
+   "local_anchors": 6,
+   "local_unique": 6,
+   "prod_status": 200,
+   "prod_unique": 6,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00018",
+   "url": "/kinh nghiệm/2026/09/18/di-xe-may-o-ha-noi-ngay-mua/",
+   "local_anchors": 6,
+   "local_unique": 6,
+   "prod_status": 200,
+   "prod_unique": 6,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00053",
+   "url": "/kinh nghiệm/2026/09/19/an-toan-khi-chay-xe-may-o-ha-noi/",
+   "local_anchors": 8,
+   "local_unique": 8,
+   "prod_status": 200,
+   "prod_unique": 8,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00227",
+   "url": "/kinh nghiệm/2026/09/19/doi-xe-giua-ky-thue-khi-co-viec-doi/",
+   "local_anchors": 3,
+   "local_unique": 3,
+   "prod_status": 200,
+   "prod_unique": 3,
+   "review_pairs_class": "MERGE_CANDIDATE"
+  },
+  {
+   "id": "BLG-00228",
+   "url": "/kinh nghiệm/2026/09/19/doi-xe-giua-ky-thue-o-ha-noi/",
+   "local_anchors": 5,
+   "local_unique": 5,
+   "prod_status": 200,
+   "prod_unique": 5,
+   "review_pairs_class": "MERGE_CANDIDATE"
+  },
+  {
+   "id": "BLG-00410",
+   "url": "/du lịch/2026/09/19/thue-xe-may-di-chup-anh-cuoi-da-ngoai/",
+   "local_anchors": 5,
+   "local_unique": 5,
+   "prod_status": 200,
+   "prod_unique": 5,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00411",
+   "url": "/du lịch/2026/09/19/thue-xe-may-di-chup-anh-ky-yeu-nhom-ban/",
+   "local_anchors": 3,
+   "local_unique": 3,
+   "prod_status": 200,
+   "prod_unique": 3,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00423",
+   "url": "/kinh nghiệm/2026/09/19/thue-xe-may-o-ha-noi-cho-nhom-va-gia-dinh/",
+   "local_anchors": 7,
+   "local_unique": 7,
+   "prod_status": 200,
+   "prod_unique": 7,
+   "review_pairs_class": "SAFE_DISTINCT"
+  },
+  {
+   "id": "BLG-00424",
+   "url": "/kinh nghiệm/2026/09/19/thue-xe-may-o-ha-noi-cho-nu/",
+   "local_anchors": 5,
+   "local_unique": 5,
+   "prod_status": 200,
+   "prod_unique": 5,
+   "review_pairs_class": "SAFE_DISTINCT"
+  }
+ ],
+ "tool": "iss08_reconcile.py (đếm theo mọi file _posts, hai đơn vị); không đổi bài, không đổi matrix"
+}

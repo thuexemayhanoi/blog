@@ -203,3 +203,11 @@ Hàng đợi TODO trong phạm vi được phép: **0**. Phần còn lại là v
 - **SEO-FOLLOWUP-233**: rà lại 51 sửa hoãn trên văn bản main (không mâu thuẫn với nội dung PR #233; dữ kiện cửa hàng khớp `data/business-facts.json`; trích điểm b/d khoản 2 Điều 18 NĐ 168 khớp `legal-verification.json`). Plan lần đầu 17/22; 5 bài REGRESSION (BLG-04563, 04587, 04588, 04637 vượt `word_count` ±15% `word_target`; BLG-05157 đoạn >160 từ). Không hạ chuẩn: rút gọn mệnh đề phụ, giữ ý pháp lý (bản áp `autopilot/followup-233-applied-2026-12-04.json`, 50 sửa). Plan 22/22, apply + verify chấm lại độc lập 22/22 sạch (`revise-20261204-seo-followup`).
 - **ISS-03**: BLG-05587 thêm câu xác định góc riêng (người có bằng ô tô, chưa có bằng xe máy); theo dõi GSC 28 ngày sau deploy.
 - **SEO_ISSUES**: 18 lô `PARTIAL_LOCAL_QA_PASS` của PR #233 chuyển `DONE_MONITORING` (3 lô còn phần chờ chủ: `PARTIAL_DEPLOYED_OWNER`); SEO-DUP/SEO-OPT 04/12 `DONE_MONITORING`.
+
+## Đóng chiến dịch (04/12/2026): PR #234 trên production, đối chiếu ISS-08, hồ sơ chủ
+
+- **PR #234** (22 bài nối tiếp, 50 sửa): squash `be1ff826`; Pages build/deploy 47319548594 SUCCESS, deployment github-pages trỏ đúng đầu `main`; Quality gate push 47319550105 SUCCESS (content FAST + Engine tests). Production 22/22 bài khớp bản dựng (200, canonical, một H1, title, thân bài, liên kết, 0 khối đính chính).
+- **6.340 / 6.350**: chênh 10 bài là 10 hàng matrix REVIEW legacy mà bộ kiểm hồi quy lọc bỏ; 30.667 và 32.131 là hai đơn vị đếm khác nhau (đích khác nhau / thẻ `<a>`). Đếm lại cùng bản dựng khớp cả hai; 0 bài không có liên kết thân bài. [Đối chiếu](autopilot/iss08-reconcile-6340-6350-2026-12-04.json).
+- **Hồ sơ**: batch-log +339 hàng DEPLOYED (317 PR #233, 22 PR #234); Master Matrix TODO 0, DEPLOYED 505, QA_PASS 328, BLOCKED 16, OWNER_REVIEW 4; SEO_ISSUES ISS-03 và SEO-FOLLOWUP-233 `DONE_MONITORING`.
+- **44 mục chủ quyết định**: ghi riêng, chia 7 nhóm, có cột để chủ ghi quyết định: [owner-decisions-final-2026-12-04](autopilot/owner-decisions-final-2026-12-04.md).
+- **Kết thúc Autopilot**: checkpoint khóa; không có lịch lặp nào của chiến dịch để hủy. [Báo cáo nghiệm thu cuối](autopilot/closeout-final-2026-12-04.md).

@@ -7,10 +7,10 @@
   },
   "execution_status": {
    "BLOCKED": 16,
-   "DEPLOYED": 166,
+   "DEPLOYED": 505,
    "MONITORING": 7709,
    "OWNER_REVIEW": 4,
-   "QA_PASS": 667
+   "QA_PASS": 328
   },
   "findings": {
    "CANNIBALIZATION_LEAD": 50,
