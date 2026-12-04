@@ -14,13 +14,13 @@ article_id: BLG-02125
 writer: W1
 ---
 
-Xe số không có đèn báo số là chuyện quen thuộc với phần lớn xe phổ thông ở Hà Nội: bạn nhìn xuống đồng hồ và chỉ thấy một đèn nhỏ chữ N, sáng khi xe ở số mo. Không có con số nào báo bạn đang ở số một, số hai hay số ba, nên người mới rất dễ lo mình lên nhầm hoặc xuống nhầm số mà không hay. Chốt số theo sơ đồ chính chiếc xe; tiếng máy và tốc độ chỉ là dấu hiệu tham khảo.
+Xe số không có đèn báo số là chuyện quen thuộc với phần lớn xe phổ thông ở Hà Nội: bạn nhìn xuống đồng hồ và chỉ thấy một đèn nhỏ chữ N, sáng khi xe ở số mo. Không có con số nào báo bạn đang ở số một, số hai hay số ba, nên người mới rất dễ lo mình lên nhầm hoặc xuống nhầm số mà không hay. Tin tốt là xe chỉ cho dấu hiệu tham khảo qua bàn chân, đôi tai và kim đồng hồ tốc độ.
 
 ## Xe số không có đèn báo số: đèn chữ N cho biết gì, bỏ trống gì
 
 Đèn báo số mo chỉ trả lời đúng một câu hỏi: xe đang ở vị trí trung gian hay đang cài số. Nó sáng khi máy nổ mà bánh sau không nhận lực, và tắt khi bạn cài một số bất kỳ. Nó không nói được bạn đang ở số hai hay số bốn.
 
-Vì vậy đừng chờ đồng hồ nhắc. Hãy coi đèn N là điểm mốc để đếm từ đó. Mỗi lần dừng xe, bạn có thể nhấc nhẹ cần số xem đèn có sáng không rồi tính lại từ đầu.
+Vì vậy đừng chờ đồng hồ nhắc. Hãy coi đèn N là điểm mốc để đếm từ đó. Chỉ tìm N khi đã dừng ở nơi an toàn.
 
 ## Đọc số bằng bàn chân: hành trình của cần số
 
@@ -53,7 +53,7 @@ Vặn ga thấy xe nhích lên mượt, không giật, không gào. Hãy ghi nh�
 
 ## Dùng kim tốc độ làm điểm đối chiếu
 
-Mỗi số có một dải tốc độ mà máy chạy thoải mái. Con số cụ thể khác nhau tùy đời xe, độ mòn và cả người ngồi, nên không có bảng chung cho mọi chiếc xe. Cách tốt nhất là tự lập bảng riêng: chạy trên đoạn đường thẳng, vắng, lên từng số một và để ý kim tốc độ vào lúc tiếng máy bắt đầu gắt. Đó là mốc nên lên số kế tiếp.
+Mỗi số có một dải tốc độ mà máy chạy thoải mái. Con số cụ thể khác nhau tùy đời xe, độ mòn và cả người ngồi, nên không có bảng chung cho mọi chiếc xe. Đừng tự lập bảng riêng bằng cách chạy trên đoạn đường thẳng, vắng, lên từng số một và để ý kim tốc độ vào lúc tiếng máy bắt đầu gắt. Hãy theo sách hướng dẫn của xe.
 
 Có hai quy tắc ai cũng áp dụng được. Số một chỉ dùng để xuất phát và đi rất chậm, số cao nhất dùng để chạy ổn định khi đường thoáng. Nếu máy gào mà kim tốc độ nhích rất chậm, bạn có thể đang ở số thấp. Nếu xe chạy chậm mà giật, bạn có thể đang ở số cao.
 
@@ -62,7 +62,7 @@ Có hai quy tắc ai cũng áp dụng được. Số một chỉ dùng để xu�
 Không ai nên học đọc số giữa giờ tan tầm. Hãy chọn buổi sáng sớm, khu sân tập bằng phẳng được phép sử dụng, có người hướng dẫn, rồi làm lần lượt như sau.
 
 1. Dừng xe, xác định N, sau đó vào số khởi hành theo sơ đồ. Lặp vài lần để chân quen độ dài từng nấc.
-2. Chạy chậm, lên số hai rồi số ba, mỗi lần đếm thầm số mình vừa vào. Không cúi nhìn đồng hồ khi đang chạy.
+2. Chạy chậm, lên số hai rồi số ba, mỗi lần đếm thầm số mình vừa vào. Không cúi nhìn đồng hồ khi chạy.
 3. Giảm ga, xuống số từng nấc, vừa xuống vừa nghe máy có êm lại không. Dừng xe rồi kiểm tra đèn N.
 4. Chơi trò đoán trước: trước khi dừng, tự hỏi mình đang ở số mấy rồi mới đếm lại để kiểm tra.
 
@@ -80,4 +80,6 @@ Khi quen đường thoáng, bạn sẽ gặp ba tình huống ở Hà Nội mà 
 
 Nếu bạn thuê xe số Honda Wave ở Nguyễn Tú (150.000 đồng/ngày, 700.000 đồng/tuần), tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa từ 09:00 đến 21:00, hãy nhờ người giao xe chỉ cách sắp xếp các nấc số của chính chiếc xe bạn nhận rồi thử vài lần ngay trước cửa.
 
-Lần đầu đi, bạn không cần thuộc lòng mọi thứ. Chỉ cần nhớ ba điểm tựa: đèn N là mốc, tiếng máy là lời nhắc, kim tốc độ là phép đối chiếu. Sau vài chuyến, chân bạn sẽ tự biết số. Muốn đi tiếp, hãy ghé [chuyên mục xe số](/xe-may/xe-so/) để đọc thêm các bài hướng dẫn, hoặc xem [toàn bộ kinh nghiệm xe máy](/xe-may/) để chuẩn bị cho chuyến đi đầu tiên.
+Lần đầu đi, bạn không cần thuộc lòng mọi thứ. Chỉ cần nhớ ba điểm tựa: đèn N là mốc, tiếng máy là lời nhắc, kim tốc độ là phép đối chiếu. Sau vài chuyến, chân bạn sẽ tự biết số. Muốn đi tiếp, hãy ghé [chuyên mục xe số](/xe-may/xe-so/) để đọc thêm các bài hướng dẫn.
+
+Hoặc xem [toàn bộ kinh nghiệm xe máy](/xe-may/) để chuẩn bị cho chuyến đi đầu tiên.

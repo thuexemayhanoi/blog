@@ -18,9 +18,9 @@ Biển báo cấm đỗ vỉa hè là thứ ai cũng nhìn thấy nhưng ít ng�
 
 ## Phân biệt cấm đỗ và cấm dừng
 
-Hai biển cần nhớ là biển cấm dừng và đỗ, ký hiệu P.130, và biển cấm đỗ, ký hiệu P.131a. Biển P.130 cấm cả dừng lẫn đỗ: không được dừng đón người hoặc đỗ. Biển P.131a chỉ cấm đỗ, nghĩa là xe đứng yên không giới hạn thời gian, còn việc dừng ngắn để đón người chỉ thực hiện tại nơi được phép.
+Hai biển cần nhớ là biển cấm dừng và đỗ, ký hiệu P.130, và biển cấm đỗ, ký hiệu P.131a. Biển P.130 cấm cả dừng lẫn đỗ: không được dừng đón người hoặc đỗ. Biển P.131a chỉ cấm đỗ; đỗ là xe đứng yên không giới hạn thời gian, còn việc dừng ngắn để đón người chỉ thực hiện tại nơi được phép.
 
-Cách nhớ nhanh: biển nào cấm nhiều hơn thì nền biển càng nghiêm. Biển cấm dừng và đỗ có nền xanh, viền đỏ và hai nét đỏ chéo, còn biển cấm đỗ chỉ có một nét gạch chéo. Trên thực tế đường phố, hai biển này thường treo kèm biển phụ ghi khung giờ, ví dụ cấm đỗ từ sáu giờ sáng tới sáu giờ tối: ngoài khung giờ đó, việc đỗ xe tại vỉa hè có thể được tính khác, tùy địa điểm và các vạch kẻ bên dưới.
+Cách nhớ: biển cấm dừng và đỗ có nền xanh, viền đỏ và hai nét đỏ chéo, còn biển cấm đỗ chỉ có một nét gạch chéo. Trên thực tế đường phố, hai biển này thường treo kèm biển phụ ghi khung giờ, ví dụ cấm đỗ từ sáu giờ sáng tới sáu giờ tối: ngoài khung giờ đó, việc đỗ xe tại vỉa hè có thể được tính khác, tùy địa điểm và các vạch kẻ bên dưới.
 
 Vạch kẻ cũng nói thêm: vạch nét liền sát mép vỉa hè không mặc nhiên có nghĩa là không được đỗ kể cả ngoài giờ biển, còn vạch nét đứt không mặc nhiên cho phép dừng đỗ theo giờ. Bạn đọc biển và vạch cùng lúc thì gần như không bao giờ đoán sai.
 
@@ -40,14 +40,14 @@ Ba dấu hiệu của chỗ để xe hợp lệ: có vạch hoặc khuôn giới
 
 Khi vào phố đông, bạn ưu tiên gửi xe ở bãi có tổ chức gần điểm đến rồi đi bộ năm mười phút, thay vì quay vòng tìm khe vỉa hè sát cửa hàng. Thói quen này rẻ hơn rất nhiều so với một lần xe bị kéo: tiền và thì giờ đi nhận xe chưa kể cảm giác bực mình làm hỏng buổi đi.
 
-Về khung giờ, nhiều đoạn phố chỉ cấm đỗ giờ hành chính, nên ngoài giờ đó vẫn phải xét các quy tắc và biển khác. Nhiều người chỉ nhìn biển chính mà bỏ sót biển phụ ghi giờ, dẫn tới những lần để xe sai không cần thiết. Các tình huống giao thông kiểu này nằm trong nhóm bài [kỹ năng](/ky-nang/tinh-huong-giao-thong/), bạn ghép đọc để hình dung trước các khung cảnh thực tế.
+Về khung giờ, nhiều đoạn phố chỉ cấm đỗ giờ hành chính, nên ngoài giờ đó vẫn phải kiểm tra biển phụ trước khi rời xe. Nhiều người chỉ nhìn biển chính mà bỏ sót biển phụ ghi giờ, dẫn tới những lần để xe sai không cần thiết. Các tình huống giao thông kiểu này nằm trong nhóm bài [kỹ năng](/ky-nang/tinh-huong-giao-thong/), bạn ghép đọc để hình dung trước các khung cảnh thực tế.
 
 ## Câu hỏi thường gặp
 
-Đỗ xe chờ người dưới biển P.131a có bị kéo không? Chỉ dừng ngắn nếu vị trí được phép. Để xe trước cửa nhà có biển cấm đỗ có sao không? Tùy biển phụ và vạch: ngoài giờ cấm vẫn kiểm tra nơi được phép để xe. Xe bị kéo thì lấy ở đâu? Hỏi cơ quan phụ trách địa bàn. Biển cấm đỗ có hiệu lực cả đêm không? Đọc biển phụ khung giờ, nếu không có ghi giờ thì coi như cấm mọi lúc. Gửi xe có vé ở đoạn cấm đỗ có hợp lệ không? Nếu xe nằm trong khuôn bãi có tổ chức và không lấn lối đi bộ thì hợp lệ.
+Đỗ xe chờ người dưới biển P.131a có bị kéo không? Không thể kết luận chỉ vì bạn ngồi trên xe, máy còn nổ và chỉ dừng trong thời gian ngắn. Để xe trước cửa nhà có biển cấm đỗ có sao không? Tùy biển phụ và vạch: nếu cấm theo khung giờ thì vẫn phải xét các hạn chế khác. Xe bị kéo thì lấy ở đâu? Hỏi cơ quan phụ trách địa bàn. Biển cấm đỗ có hiệu lực cả đêm không? Đọc biển phụ khung giờ, nếu không có ghi giờ thì coi như cấm mọi lúc. Gửi xe có vé ở đoạn cấm đỗ có hợp lệ không? Nếu xe nằm trong khuôn bãi có tổ chức và không lấn lối đi bộ, vẫn phải kiểm tra nơi đó được phép đỗ. Vé không thay thế phép đỗ.
 
 Ba câu đầu của nhóm hỏi trên cho thấy một điểm chung: hầu hết sai lầm để xe đến từ việc đọc vội biển chính và bỏ qua biển phụ. Chậm lại mười giây nhìn trọn bộ biển trước khi gập chân xuống là mười giây rẻ nhất của mỗi chuyến đi.
 
-Tóm lại, phân biệt cấm đỗ và cấm dừng chỉ cần nhớ một câu: P.130 cấm cả hai, P.131a chỉ cấm đỗ. Đọc kèm biển phụ khung giờ, nhìn vạch lô tô sát mép vỉa, và ưu tiên bãi có tổ chức, bạn gần như không rơi vào tình huống xe bị kéo giữa phố. Thêm các quy định giao thông khác nằm trong trang [an toàn và pháp lý](/an-toan-phap-ly/) để bạn tra cứu trước từng chuyến đi.
+Tóm lại, phân biệt cấm đỗ và cấm dừng chỉ cần nhớ một câu: P.130 cấm cả hai, P.131a chỉ cấm đỗ. Đọc kèm biển phụ khung giờ, nhìn vạch và chỉ dẫn, và ưu tiên bãi có tổ chức, bạn gần như không rơi vào tình huống xe bị kéo giữa phố. Thêm các quy định giao thông khác nằm trong trang [an toàn và pháp lý](/an-toan-phap-ly/) để bạn tra cứu trước từng chuyến đi.
 
 Thông tin về biển báo cấm đỗ, cấm dừng và các quy định xử lý vi phạm có thể thay đổi theo từng thời kỳ; trước khi để xe ở đoạn phố lạ, bạn nên đối chiếu quy định mới nhất trên cổng thông tin của Cục Cảnh sát giao thông tại https://www.csgt.vn.
