@@ -88,8 +88,8 @@ Nếu thuê xe ở tiệm để đi trong ngày, Honda Wave là 150.000 đ/ngày
 
 Lơ đãng dễ khiến bạn đi nhầm làn hay vượt tốc độ mà không biết:
 
-- **Làn chính cấm xe máy:** khi biển báo tại lối vào cấm xe mô tô, bạn phải đi đường gom. Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, có quy định riêng về giao thông trên đường cao tốc và yêu cầu chấp hành báo hiệu; [văn bản luật trên Công báo](https://congbao.chinhphu.vn/van-ban/luat-so-36-2024-qh15-42555.htm).
-- **Xử phạt:** [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) có chế tài với hành vi điều khiển xe mô tô, xe gắn máy đi vào đường cao tốc.
+- **Làn chính cấm xe máy:** khi biển báo tại lối vào cấm xe mô tô, bạn phải đi đường gom. Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, sửa đổi bởi Luật số 118/2025/QH15, có quy định riêng về giao thông trên đường cao tốc (Điều 25) và yêu cầu chấp hành báo hiệu (Điều 11); [văn bản luật trên Công báo](https://congbao.chinhphu.vn/van-ban/luat-so-36-2024-qh15-42555.htm).
+- **Xử phạt:** [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2), sửa đổi bởi Nghị định 238/2026/NĐ-CP, có chế tài với hành vi điều khiển xe mô tô, xe gắn máy đi vào đường cao tốc (điểm b khoản 7 Điều 7).
 - **Tốc độ và khoảng cách:** Thông tư 38/2024/TT-BGTVT, hiệu lực từ 01/01/2025, quy định tốc độ khai thác tối đa và khoảng cách an toàn theo loại xe, loại đường; trên đường gom hãy chạy theo biển tốc độ đặt tại chỗ. Tham khảo [nội dung thông tư](https://luatvietnam.vn/giao-thong/thong-tu-38-2024-tt-bgtvt-toc-do-khoang-cach-an-toan-cua-xe-may-chuyen-dung-tham-gia-giao-thong-375831-d1.html).
 
 Tổ chức giao thông trên đường gom từng được điều chỉnh, nên luôn đi theo biển báo và vạch kẻ tại chỗ. Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất hoặc trang [Cục Cảnh sát giao thông](https://www.csgt.vn/).

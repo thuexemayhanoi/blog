@@ -28,7 +28,7 @@ Hai biển này thuộc nhóm biển hiệu lệnh, tức là có giá trị b�
 
 ## Khu đông dân cư được xác định thế nào
 
-Theo giải thích từ ngữ trong QCVN 41:2024/BGTVT và Thông tư 38/2024/TT-BGTVT về tốc độ và khoảng cách an toàn, đường bộ trong khu vực đông dân cư là đoạn nằm trong nội thành phố, nội thị xã, nội thị trấn và những đoạn có dân cư sinh sống sát dọc theo đường, có hoạt động có thể ảnh hưởng đến an toàn giao thông, được xác định bằng biển báo hiệu.
+Theo giải thích từ ngữ trong QCVN 41:2024/BGTVT và Thông tư 38/2024/TT-BGTVT về tốc độ và khoảng cách an toàn, đường bộ trong khu vực đông dân cư là đoạn nằm trong nội thành phố, nội thị xã, nội thị trấn và những đoạn có dân cư sinh sống sát dọc theo đường, được xác định bằng biển báo bắt đầu khu đông dân cư và biển báo hết khu đông dân cư.
 
 Cách hiểu thực tế cho người đi xe thuê:
 
@@ -42,7 +42,7 @@ Thông tư 38/2024/TT-BGTVT, hiệu lực từ 01/01/2025, quy định tốc đ�
 - **60 km/h** trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên.
 - **50 km/h** trên đường hai chiều hoặc đường một chiều có một làn xe cơ giới.
 
-Theo cách thông tư giải thích, đường đôi là đường có chiều đi và chiều về phân biệt bằng dải phân cách giữa; nếu chỉ chia bằng vạch sơn thì không tính là đường đôi. Vì vậy trước khi áp con số, hãy nhìn giữa đường: quốc lộ hai chiều chỉ chia bằng vạch sơn thì trần là 50 km/h, có dải phân cách giữa mới tính mức 60 km/h.
+Theo cách thông tư giải thích, đường đôi là đường có chiều đi và chiều về phân biệt bằng dải phân cách giữa; đường hai chiều là đường không có dải phân cách giữa. Vì vậy trước khi áp con số, hãy nhìn giữa đường: quốc lộ hai chiều chỉ chia bằng vạch sơn thì trần là 50 km/h, có dải phân cách giữa mới tính mức 60 km/h.
 
 Hai lưu ý thêm. Xe gắn máy loại 50cc chạy tối đa 40 km/h ở mọi nơi. Và nếu trong đoạn đông dân cư có biển P.127 ghi một con số cụ thể, chẳng hạn trước cổng trường hay chợ, bạn theo con số trên biển trong phạm vi hiệu lực của nó.
 
@@ -78,7 +78,7 @@ Biển phụ dưới biển chính đôi khi ghi khung giờ hoặc loại xe á
 
 ## Xử phạt và việc cần làm khi đi xe thuê
 
-Chạy quá tốc độ trong hoặc ngoài khu đông dân cư bị xử phạt theo Nghị định 168/2024/NĐ-CP, căn cứ Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15). Tôi không ghi mức tiền ở đây vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi. Camera trên quốc lộ có thể ghi nhận lỗi và gửi thông báo sau, người chịu trách nhiệm là người cầm lái.
+Chạy quá tốc độ trong hoặc ngoài khu đông dân cư bị xử phạt theo Nghị định 168/2024/NĐ-CP (đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP), căn cứ Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15). Tôi không ghi mức tiền ở đây vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi. Camera trên quốc lộ có thể ghi nhận lỗi và gửi thông báo sau, người chịu trách nhiệm là người cầm lái.
 
 Nếu có biên bản hoặc thông báo vi phạm với xe đang thuê, hãy báo Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, điện thoại 0942 467 674, mở cửa 09:00–21:00. Trước khi đi tỉnh, ôn lại các nhóm biển ở trang [biển báo giao thông](/an-toan-phap-ly/bien-bao/) và chuyên mục [an toàn và pháp lý khi thuê xe máy](/an-toan-phap-ly/).
 

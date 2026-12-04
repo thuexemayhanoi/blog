@@ -21,9 +21,9 @@ Người mù màu lái xe máy ở Hà Nội thường không ngại đường �
 
 - Thông tư 36/2024/TT-BYT ngày 16/11/2024 của Bộ Y tế, Phụ lục I mục Mắt, liệt kê "rối loạn nhận biết 3 màu cơ bản: đỏ, vàng, xanh lá cây" trong các tình trạng chưa đạt tiêu chuẩn sức khỏe lái xe, áp dụng cho cả nhóm khám hạng A1 lẫn hạng A. Mẫu giấy khám có mục sắc giác, ghi riêng mù màu toàn bộ hay mù màu đỏ, xanh lá cây, vàng. Toàn văn tại [Thông tư 36/2024/TT-BYT](https://luatvietnam.vn/y-te/thong-tu-36-2024-tt-byt-tieu-chuan-suc-khoe-doi-voi-nguoi-lai-xe-nguoi-dieu-khien-xe-may-chuyen-dung-373779-d1.html).
 
-- Mức độ rối loạn sắc giác khác nhau nhiều giữa từng người, nên đạt hay không do bác sĩ tại cơ sở khám sức khỏe lái xe kết luận. Nếu kết luận là chưa đủ điều kiện, đừng lái loại xe cần giấy phép. Nếu đang có giấy phép mà mới thấy mình hay nhầm màu, hãy đi khám mắt để biết rõ mức độ.
+- Mức độ rối loạn sắc giác khác nhau nhiều giữa từng người, nên đạt hay không do bác sĩ tại cơ sở khám sức khỏe lái xe kết luận. Nếu kết luận là chưa đủ điều kiện, đừng lái loại xe cần giấy phép; xe gắn máy tuy không cần giấy phép nhưng khoản 4 Điều 56 Luật 36/2024/QH15 vẫn đòi người lái đủ điều kiện sức khỏe theo khoản 2 Điều 59. Nếu đang có giấy phép mà mới thấy mình hay nhầm màu, hãy đi khám mắt để biết rõ mức độ.
 
-- Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, khoản 4 Điều 11, quy định tín hiệu đèn có ba màu xanh, vàng, đỏ, có hoặc không hiển thị thời gian; đèn đỏ là cấm đi, đèn xanh là được đi. Đọc tại [văn bản luật trên Công báo Chính phủ](https://congbao.chinhphu.vn/van-ban/luat-so-36-2024-qh15-42555.htm).
+- Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, khoản 4 Điều 11, quy định tín hiệu đèn có ba màu xanh, vàng, đỏ, có hoặc không hiển thị thời gian; đèn đỏ là cấm đi, đèn xanh là được đi. Luật này đã được sửa đổi bởi Luật 118/2025/QH15 từ 01/7/2026 nhưng khoản 4 Điều 11 giữ nguyên. Đọc tại [văn bản luật trên Công báo Chính phủ](https://congbao.chinhphu.vn/van-ban/luat-so-36-2024-qh15-42555.htm).
 
 Tiêu chuẩn sức khỏe và mức phạt có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi đi khám hoặc đổi giấy phép.
 
@@ -81,7 +81,7 @@ Ban đêm bạn chỉ thấy đốm sáng, khó nhận ra vỏ cụm đèn để
 
 ### Đèn vàng nhấp nháy, đèn tắt
 
-Đêm muộn, có ngã tư chuyển sang chế độ ô giữa nhấp nháy. Bạn nhận ra bằng nhịp nháy đều ở ô giữa mà không cần đoán màu: đi chậm, quan sát và nhường đường. Đèn tắt hẳn hoặc có cảnh sát giao thông điều khiển thì làm theo hiệu lệnh của người điều khiển.
+Đêm muộn, có ngã tư chuyển sang chế độ ô giữa nhấp nháy. Bạn nhận ra bằng nhịp nháy đều ở ô giữa mà không cần đoán màu: đi chậm, quan sát và nhường đường. Điều 8 QCVN 41:2024/BGTVT ghi: khi đèn tín hiệu tắt hoặc vàng nhấp nháy, người lái theo biển báo hiệu và vạch sơn. Có cảnh sát giao thông điều khiển thì làm theo hiệu lệnh của người điều khiển, vì khoản 2 Điều 11 Luật 36/2024/QH15 xếp hiệu lệnh này trên cả tín hiệu đèn.
 
 ## Thuê xe ở Hà Nội: kiểm tra đèn của chính chiếc xe
 

@@ -57,7 +57,7 @@ Xe mô tô ba bánh chở hàng thuộc hạng B1, chi tiết ở bài [xe ba b�
 
 ## Vì sao giữ điểm bằng lái là giữ việc
 
-Điều 58 quy định mỗi giấy phép có 12 điểm, bị trừ theo lỗi vi phạm. Lỗi bị trừ điểm và mức trừ nằm trong Nghị định 168/2024/NĐ-CP; mình không chép con số vì văn bản có thể được sửa đổi.
+Điều 58 quy định mỗi giấy phép có 12 điểm, bị trừ theo lỗi vi phạm. Lỗi bị trừ điểm và mức trừ nằm trong Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP từ ngày 15/08/2026; mình không chép con số, hãy tra văn bản hiện hành.
 
 - **Còn điểm:** theo khoản 2 Điều 58, không bị trừ thêm trong 12 tháng kể từ lần bị trừ gần nhất thì được phục hồi đủ 12 điểm.
 - **Hết điểm:** khoản 3 Điều 58 cấm điều khiển phương tiện theo giấy phép đó; sau ít nhất 06 tháng mới được dự kiểm tra kiến thức pháp luật để phục hồi. Với người sống bằng cuốc xe, đó là ít nhất nửa năm mất thu nhập.

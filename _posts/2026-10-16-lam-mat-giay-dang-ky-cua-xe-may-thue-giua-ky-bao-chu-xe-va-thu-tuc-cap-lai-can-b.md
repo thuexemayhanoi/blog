@@ -47,7 +47,7 @@ Việc tiếp nhận và có xác nhận vào đơn hay không tùy từng nơi.
 
 ## Cấp lại đăng ký xe máy: thủ tục do chủ xe thực hiện
 
-Việc đăng ký xe được quy định tại Điều 39 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, và Bộ Công an quy định chi tiết trình tự, thủ tục. Văn bản hướng dẫn hiện hành là Thông tư 79/2024/TT-BCA về cấp, thu hồi chứng nhận đăng ký xe, biển số xe, cùng các văn bản sửa đổi hoặc thay thế nếu có.
+Việc đăng ký xe được quy định tại Điều 39 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15: khoản 4 nêu riêng việc cấp lại chứng nhận đăng ký xe khi bị mất, khoản 7 giao Bộ trưởng Bộ Công an quy định trình tự, thủ tục. Văn bản hướng dẫn hiện hành là Thông tư 79/2024/TT-BCA về cấp, thu hồi chứng nhận đăng ký xe, biển số xe, đã được sửa đổi, bổ sung bởi các Thông tư 13/2025/TT-BCA, 51/2025/TT-BCA, 37/2026/TT-BCA và 62/2026/TT-BCA.
 
 Với người thuê, chỉ cần nắm mấy điểm:
 
@@ -64,7 +64,7 @@ Có người hỏi mất cà vạt xe thuê thì cửa hàng đem bản photo ra
 
 Khoản 3 Điều 56 cho phép xuất trình qua tài khoản định danh điện tử với giấy tờ đã tích hợp. Nhưng đăng ký xe gắn với tài khoản của chủ xe, không nằm trong điện thoại của người thuê, nên đừng trông vào cách này.
 
-Lái xe mà không có đăng ký sẽ bị xử phạt theo Nghị định 168/2024/NĐ-CP; mức phạt bài không chép lại. Phiền hơn tiền phạt là việc phải chứng minh nguồn gốc chiếc xe. Những giấy người lái xe thuê cần có khi bị dừng xe có trong bài [giấy tờ xe thuê cần có mặt khi bị kiểm tra](/an-toan-phap-ly/2026/09/28/giay-to-xe-thue-can-co-mat-khi-bi-kiem-tra/).
+Lái xe mà không có chứng nhận đăng ký xe bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP từ ngày 15/08/2026; mức phạt bài không chép lại, hãy tra văn bản hiện hành. Phiền hơn tiền phạt là việc phải chứng minh nguồn gốc chiếc xe. Những giấy người lái xe thuê cần có khi bị dừng xe có trong bài [giấy tờ xe thuê cần có mặt khi bị kiểm tra](/an-toan-phap-ly/2026/09/28/giay-to-xe-thue-can-co-mat-khi-bi-kiem-tra/).
 
 Cách hợp lý là hỏi cửa hàng có xe khác để bạn đi tiếp kỳ thuê không, ngay trong cuộc gọi báo mất.
 
@@ -95,7 +95,7 @@ Cách sắp xếp giấy tờ cho kỳ thuê theo tháng có trong bài [quản 
 ## Văn bản tham khảo
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194): Điều 39, điểm a khoản 1 và khoản 3 Điều 56; đối chiếu theo [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160).
-- [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ.
+- [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) về xử phạt vi phạm hành chính trong lĩnh vực trật tự, an toàn giao thông đường bộ, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP.
 - Thủ tục cấp lại chứng nhận đăng ký xe tra trên [Cổng Dịch vụ công quốc gia](https://dichvucong.gov.vn).
 
 Đây là thông tin tham khảo. Quy định, thủ tục và mức phạt có thể thay đổi, hãy kiểm tra văn bản mới nhất hoặc hỏi cơ quan đăng ký xe.

@@ -57,7 +57,7 @@ Số trên biển là tốc độ tối đa. Trời mưa, đường trơn, đôn
 
 ## Hiệu lực của biển ghép kéo dài đến đâu
 
-Theo nguyên tắc chung của nhóm biển hạn chế tốc độ, biển ghép có hiệu lực từ vị trí đặt biển tới chỗ có biển hết hạn chế theo biển ghép hoặc biển tốc độ khác thay thế; phạm vi chi tiết nên đối chiếu văn bản quy chuẩn. Vừa nhập từ đường nhánh thì đọc biển đầu tiên phía trước.
+Khoản 26.8 Điều 26 QCVN 41:2024/BGTVT quy định biển P.127 (a,b,c) có hiệu lực đến nơi đường giao nhau tiếp giáp hoặc đến vị trí đặt biển hết cấm. Với biển ghép, biển hết hiệu lực là DP.127 "Biển hết tốc độ tối đa cho phép theo biển ghép". Nếu đoạn hạn chế còn kéo qua nút giao (không tính ngõ, ngách), khoản 26.9 yêu cầu nhắc lại biển phía sau nút. Vừa nhập từ đường nhánh thì đọc biển đầu tiên phía trước.
 
 Hết biển hạn chế, tốc độ quay về mức chung của Thông tư 38/2024/TT-BGTVT. Trong khu vực đông dân cư, xe mô tô tối đa 60 km/h trên đường đôi hoặc đường một chiều có từ hai làn xe cơ giới, 50 km/h trên đường hai chiều hoặc đường một chiều một làn xe cơ giới; ngoài khu vực đông dân cư là 70 km/h và 60 km/h. Bài [chạy xe máy thuê ra ngoại thành theo quốc lộ](/an-toan-phap-ly/2026/10/15/chay-xe-may-thue-ra-ngoai-thanh-theo-quoc-lo-toc-do-lan-duong-va-loi-camera-giam/) nói kỹ hơn về đường trường.
 

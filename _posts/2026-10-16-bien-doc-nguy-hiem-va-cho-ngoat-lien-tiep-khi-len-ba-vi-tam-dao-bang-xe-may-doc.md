@@ -30,7 +30,7 @@ Con số phần trăm trên biển là độ dốc thực tế: số càng lớn
 
 Nhóm biển chỗ ngoặt cho biết hình dạng con đường trước mặt:
 
-- **W.201a, W.201b "Chỗ ngoặt nguy hiểm":** mũi tên cong sang trái hoặc phải, báo một khúc cua có tầm nhìn hạn chế.
+- **W.201a, W.201b "Chỗ ngoặt nguy hiểm":** mũi tên cong sang trái hoặc phải, báo một khúc cua gắt hoặc bị khuất tầm nhìn.
 - **W.201c, W.201d "Chỗ ngoặt nguy hiểm có nguy cơ lật xe":** ngoài mũi tên cong còn vẽ thêm chiếc xe đang nghiêng, báo khúc cua gắt mà chạy nhanh là xe dễ văng ra ngoài.
 - **W.202a, W.202b "Nhiều chỗ ngoặt nguy hiểm liên tiếp":** mũi tên uốn nhiều lần, báo một chuỗi cua nối nhau. Hướng của khúc cua đầu tiên thể hiện qua chiều mũi tên.
 
@@ -80,7 +80,9 @@ Tình huống điển hình: lên Tam Đảo trơn tru, nhưng lúc xuống mộ
 
 ## Biển cảnh báo có bắt buộc và lỗi có thể bị xử phạt
 
-Biển W.219, W.220, W.201, W.202 là biển cảnh báo, không phải biển cấm. Tuy vậy, Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15) yêu cầu người lái chấp hành báo hiệu đường bộ và điều chỉnh tốc độ phù hợp điều kiện đường. Thông tư 38/2024/TT-BGTVT quy định tốc độ tối đa và khoảng cách an toàn; đoạn đèo có biển hạn chế tốc độ riêng thì theo con số trên biển. Chạy quá tốc độ, lấn phần đường ngược chiều khi vào cua hay gây tai nạn có thể bị xử phạt theo Nghị định 168/2024/NĐ-CP.
+Biển W.219, W.220, W.201, W.202 là biển cảnh báo, không phải biển cấm. Tuy vậy, Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật số 36/2024/QH15, đã sửa đổi bởi Luật số 118/2025/QH15) yêu cầu người lái chấp hành báo hiệu đường bộ và điều chỉnh tốc độ phù hợp điều kiện đường; khoản 3 Điều 12 của luật này buộc người lái quan sát, giảm tốc độ hoặc dừng lại khi có báo hiệu cảnh báo nguy hiểm và khi đi đường đèo, dốc.
+
+Thông tư 38/2024/TT-BGTVT quy định tốc độ tối đa và khoảng cách an toàn; đoạn đèo có biển hạn chế tốc độ riêng thì theo con số trên biển. Chạy quá tốc độ, lấn phần đường ngược chiều khi vào cua hay gây tai nạn có thể bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/08/2026).
 
 Tôi không ghi mức phạt bằng số vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước khi đi.
 
@@ -93,5 +95,5 @@ Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Lon
 ## Nguồn tham khảo
 
 - QCVN 41:2024/BGTVT về báo hiệu đường bộ, ban hành kèm Thông tư 51/2024/TT-BGTVT: [toàn văn trên LuatVietnam](https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-412024-bgtvt-bao-hieu-duong-bo-376856-d3.html).
-- Luật số 36/2024/QH15, Thông tư 38/2024/TT-BGTVT và Nghị định 168/2024/NĐ-CP: bản gốc tại [Cơ sở dữ liệu văn bản của Chính phủ](https://vanban.chinhphu.vn/).
+- Luật số 36/2024/QH15, Thông tư 38/2024/TT-BGTVT, Nghị định 168/2024/NĐ-CP và Nghị định 238/2026/NĐ-CP: bản gốc tại [Cơ sở dữ liệu văn bản của Chính phủ](https://vanban.chinhphu.vn/).
 - Biển tại hiện trường là căn cứ trực tiếp; vị trí đặt biển có thể được điều chỉnh.

@@ -26,7 +26,7 @@ Câu chữ trước khi sửa, điểm a khoản 4 Điều 18 [Nghị định 16
 
 > "a) Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô có dung tích xi-lanh từ 50 cm3 trở lên hoặc có công suất động cơ điện từ 04 kW trở lên;"
 
-Theo thông tin Cục Cảnh sát giao thông trả lời báo Tuổi Trẻ ngày 4/7/2026, được Tạp chí Luật sư Việt Nam đăng lại, Điều 6 Nghị định 238/2026 sửa điểm này thành: "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô và các loại xe tương tự xe mô tô". Bài chưa trích được bản chữ của nghị định, nên câu mới lấy theo thông tin Cục Cảnh sát giao thông và báo chí công bố; hãy đối chiếu văn bản gốc.
+Theo thông tin Cục Cảnh sát giao thông trả lời báo Tuổi Trẻ ngày 4/7/2026, được Tạp chí Luật sư Việt Nam đăng lại, Điều 6 Nghị định 238/2026 sửa điểm này thành: "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô và các loại xe tương tự xe mô tô". Đối chiếu bản ký của Nghị định 238/2026/NĐ-CP đăng kèm trang văn bản của Chính phủ: Điều 6 có tên "Sửa đổi bổ sung điểm a khoản 4 Điều 18" và câu mới khớp nguyên văn như trên.
 
 Phần bị bỏ là các thông số "50 cm3" và "04 kW". Đọc lướt, nhiều người thấy chữ "xe mô tô" không còn kèm dung tích và hiểu thành mọi xe hai bánh có động cơ, trong khi "xe mô tô" trong luật không đồng nghĩa với "xe máy" theo cách gọi hằng ngày.
 
@@ -73,11 +73,11 @@ Con 16, 17 tuổi đi xe gắn máy đến trường vẫn như trước, và c�
 
 ## Xe tay ga 50cc ở cửa hàng: hỏi trước điều kiện thuê
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú có xe tay ga 50cc giá 200.000 đồng một ngày, tiền cọc 4.000.000 đồng; thuê tuần, tháng báo giá riêng, xem thêm [bảng giá](/bang-gia/). Bài không khẳng định tiệm cho người 16, 17 tuổi đứng tên thuê hay cầm lái: điều kiện độ tuổi, giấy tờ và tiền cọc hãy hỏi và xác nhận trực tiếp, nói rõ ai đứng tên và ai sẽ lái. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, điện thoại 0942 467 674.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú có xe tay ga 50cc giá 200.000 đồng một ngày, tiền cọc 4.000.000 đồng; thuê tuần, tháng báo giá riêng, xem thêm [bảng giá](/bang-gia/). Người thuê xe tại tiệm cần đủ 18 tuổi trở lên, nên học sinh 16, 17 tuổi không tự đứng tên thuê; giấy tờ, tiền cọc và người sẽ cầm lái hãy hỏi và xác nhận trực tiếp khi đặt xe. Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, điện thoại 0942 467 674.
 
 ## Nguồn đối chiếu
 
-- [Nghị định 238/2026/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=218613): ngày ban hành, ngày hiệu lực; câu chữ Điều 6 lấy theo Cục Cảnh sát giao thông, cần đối chiếu bản gốc.
+- [Nghị định 238/2026/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=218613): ngày ban hành, ngày hiệu lực; câu chữ Điều 6 đã đối chiếu bản ký đăng kèm trang này.
 - [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167): điểm a khoản 4 Điều 18, câu chữ trước khi sửa.
 - [Văn bản hợp nhất 55/VBHN-VPQH Luật 36/2024/QH15](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): điểm e, g khoản 1 và điểm b khoản 2 Điều 34; điểm a khoản 1 Điều 59.
 - Phản hồi của Cục Cảnh sát giao thông: báo Tuổi Trẻ ngày 4/7/2026 và [Tạp chí Luật sư Việt Nam ngày 9/7/2026](https://lsvn.vn/cuc-csgt-lam-ro-quy-dinh-ve-xu-phat-nguoi-16-18-tuoi-lai-xe-moto-tu-15-8-a175536.html).

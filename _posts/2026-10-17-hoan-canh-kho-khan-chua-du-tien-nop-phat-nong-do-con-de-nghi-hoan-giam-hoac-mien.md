@@ -39,11 +39,11 @@ Thời gian hoãn không quá 3 tháng kể từ ngày có quyết định hoãn
 Điều 77 quy định các bước theo thứ tự, không nhảy cóc:
 
 - **Giảm một phần tiền phạt:** chỉ dành cho người **đã được hoãn** mà vẫn tiếp tục khó khăn do các nguyên nhân nêu trên, có xác nhận.
-- **Miễn phần còn lại:** cho người đã được giảm mà vẫn khó khăn, hoặc người đã nộp lần một, lần hai theo diện nộp nhiều lần mà gặp khó khăn đặc biệt, đột xuất do các nguyên nhân đó.
+- **Miễn phần còn lại:** cho người đã được giảm mà vẫn khó khăn, hoặc người đã nộp lần một, lần hai theo diện nộp nhiều lần mà gặp khó khăn đặc biệt hoặc đột xuất do các nguyên nhân đó (Điều 77 khoản 2).
 
 Ngoài hai trường hợp trên, luật còn cho miễn toàn bộ tiền phạt:
 
-- **Miễn toàn bộ:** cho người đã được hoãn mà vẫn khó khăn, hoặc người bị phạt từ 2 triệu đồng trở lên đang gặp khó khăn đặc biệt, đột xuất do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, bệnh hiểm nghèo, tai nạn.
+- **Miễn toàn bộ:** cho người đã được hoãn mà vẫn khó khăn, hoặc người bị phạt từ 2 triệu đồng trở lên đang gặp khó khăn đặc biệt hoặc đột xuất do thiên tai, thảm họa, hỏa hoạn, dịch bệnh, bệnh hiểm nghèo, tai nạn (Điều 77 khoản 4).
 
 Thủ tục giống xin hoãn: gửi đơn đề nghị giảm, miễn kèm xác nhận tới người đã ra quyết định xử phạt. Người đó quyết định trong 5 ngày làm việc; nếu không đồng ý phải nêu rõ lý do (Điều 77 khoản 6).
 
@@ -73,7 +73,7 @@ Nghị định 118 chỉ có mẫu quyết định dành cho cơ quan xử phạ
 
 ## Ghi chú về nguồn
 
-Thông tin pháp lý theo Luật Xử lý vi phạm hành chính (văn bản hợp nhất năm 2026, Điều 76, 77, 79, 125), Nghị định 118/2021/NĐ-CP được sửa đổi bởi Nghị định 68/2025/NĐ-CP, Nghị định 168/2024/NĐ-CP và [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194). Quy định có thể thay đổi; hãy hỏi trực tiếp người ra quyết định xử phạt. Bài không thay cho tư vấn pháp lý.
+Thông tin pháp lý theo Luật Xử lý vi phạm hành chính (Văn bản hợp nhất 171/2026/VBHN-LQ-VPQH ngày 30/9/2026, Điều 76, 77, 79, 125), Nghị định 118/2021/NĐ-CP được sửa đổi bởi Nghị định 68/2025/NĐ-CP và Nghị định 190/2025/NĐ-CP, Nghị định 168/2024/NĐ-CP được sửa đổi bởi Nghị định 238/2026/NĐ-CP (không đổi các mức phạt nồng độ cồn) và [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194). Quy định có thể thay đổi; hãy hỏi trực tiếp người ra quyết định xử phạt. Bài không thay cho tư vấn pháp lý.
 
 Cho Thuê Xe Máy Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674. Trên bảng giá, Honda Wave và Honda Click có giá ngày 150.000 đồng, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng; tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt.
 

@@ -30,7 +30,7 @@ Như vậy, xe máy ba bánh chạy bằng động cơ, dù là mô tô hay xe g
 
 ## Bảo hiểm xe ba bánh: ghi theo loại xe nào
 
-Theo các bản tóm tắt Phụ lục I của nghị định (chưa đối chiếu Công báo), biểu phí cho xe hai, ba bánh chia thành ba nhóm: mô tô hai bánh, mô tô ba bánh, và xe gắn máy cùng các loại xe tương tự. Mô tô ba bánh có dòng riêng, không tính chung với mô tô hai bánh. Chúng tôi không nêu con số phí; biểu phí có thể đã được điều chỉnh bởi Nghị định 220/2026/NĐ-CP, văn bản chúng tôi chưa đọc toàn văn.
+Theo Phụ lục I Nghị định 67/2023/NĐ-CP, biểu phí cho xe hai, ba bánh chia thành ba nhóm: mô tô hai bánh, mô tô ba bánh, và xe gắn máy cùng các loại xe tương tự. Mô tô ba bánh có dòng riêng, không tính chung với mô tô hai bánh. Chúng tôi không nêu con số phí; Nghị định 220/2026/NĐ-CP không thay Phụ lục I nên cách chia nhóm này vẫn giữ nguyên.
 
 Cách xác định loại xe cho đúng:
 
@@ -46,13 +46,13 @@ Có gia đình gắn thêm bánh phụ vào một chiếc xe hai bánh. Khi đó
 
 ## Mức trách nhiệm: đọc trên giấy chứng nhận
 
-Theo các bản tóm tắt, Điều 6 Nghị định 67/2023 quy định mức trách nhiệm bảo hiểm cho thiệt hại về sức khỏe, tính mạng và cho thiệt hại về tài sản tính trong một vụ tai nạn. Chúng tôi không nêu con số. Mức áp dụng cho xe của bạn được ghi trên giấy chứng nhận; nếu không thấy, hãy hỏi doanh nghiệp đã cấp.
+Điều 6 Nghị định 67/2023/NĐ-CP quy định giới hạn trách nhiệm bảo hiểm cho thiệt hại về sức khỏe, tính mạng và cho thiệt hại về tài sản tính trong một vụ tai nạn. Chúng tôi không nêu con số. Mức áp dụng cho xe của bạn được ghi trên giấy chứng nhận; nếu không thấy, hãy hỏi doanh nghiệp đã cấp.
 
-Một điểm dễ hiểu nhầm: theo các bản tóm tắt, người thứ ba trong bảo hiểm này không gồm người lái và người ngồi trên chính chiếc xe. Thương tích của chính bạn khi tự ngã không thuộc phần bắt buộc. Muốn có quyền lợi cho bản thân, hãy tìm hiểu bảo hiểm tai nạn tự nguyện, như trong bài [có bị bắt buộc mua kèm bảo hiểm tai nạn người ngồi trên xe](/an-toan-phap-ly/2026/10/15/mua-bao-hiem-tnds-xe-may-co-bi-bat-buoc-mua-kem-bao-hiem-tai-nan-nguoi-ngoi-tren/).
+Một điểm dễ hiểu nhầm: theo khoản 5 Điều 3 Nghị định 67/2023/NĐ-CP, bên thứ ba (trước ngày 01/7/2026 gọi là người thứ ba) không gồm người lái và người ngồi trên chính chiếc xe. Thương tích của chính bạn khi tự ngã không thuộc phần bắt buộc. Muốn có quyền lợi cho bản thân, hãy tìm hiểu bảo hiểm tai nạn tự nguyện, như trong bài [có bị bắt buộc mua kèm bảo hiểm tai nạn người ngồi trên xe](/an-toan-phap-ly/2026/10/15/mua-bao-hiem-tnds-xe-may-co-bi-bat-buoc-mua-kem-bao-hiem-tai-nan-nguoi-ngoi-tren/).
 
 ## Giấy phép lái xe: điều kiện để không bị từ chối
 
-Theo các bản tóm tắt, nghị định loại trừ bồi thường khi người lái không có giấy phép hoặc giấy phép không phù hợp loại xe. Vì vậy hạng giấy phép là phần không thể bỏ qua. Khoản 2 Điều 57 Luật 36/2024/QH15 viết nguyên văn:
+Điểm c khoản 2 Điều 7 Nghị định 67/2023/NĐ-CP loại trừ bồi thường khi người lái không có giấy phép hoặc giấy phép không phù hợp loại xe. Vì vậy hạng giấy phép là phần không thể bỏ qua. Khoản 2 Điều 57 Luật 36/2024/QH15 viết nguyên văn:
 
 > "Người khuyết tật điều khiển xe mô tô ba bánh dùng cho người khuyết tật được cấp giấy phép lái xe hạng A1."
 
@@ -76,7 +76,7 @@ Cửa hàng Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở c
 ## Nguồn tham khảo và lưu ý
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 34, 39, 56, 57, 80, đối chiếu nguyên văn.
-- [Nghị định 67/2023/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=208599): Điều 3, 6, 7 và Phụ lục I theo các bản tóm tắt, chưa đối chiếu Công báo; nghị định đã được sửa đổi bởi Nghị định 220/2026/NĐ-CP (chưa đọc toàn văn).
+- [Nghị định 67/2023/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=208599): Điều 3, 6, 7 và Phụ lục I theo bản ký của Chính phủ; nghị định đã được sửa đổi bởi Nghị định 220/2026/NĐ-CP (hiệu lực 01/7/2026), văn bản này không thay biểu phí và giới hạn trách nhiệm của bảo hiểm xe cơ giới.
 
 Đây là thông tin tham khảo, quy định có thể thay đổi; hãy xác nhận với doanh nghiệp bảo hiểm và cơ quan đăng ký xe.
 

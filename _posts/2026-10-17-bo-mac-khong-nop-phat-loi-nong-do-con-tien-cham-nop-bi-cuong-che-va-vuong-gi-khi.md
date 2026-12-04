@@ -47,7 +47,7 @@ Nghị định 168/2024/NĐ-CP, Điều 48, cho phép tạm giữ xe máy trư�
 
 Chưa nộp phạt thì chưa lấy được xe. Nếu được chấp thuận nộp nhiều lần, người vi phạm nhận lại xe sau khi nộp lần đầu. Nếu không nộp, trong 5 ngày làm việc sau khi hết thời hạn thi hành quyết định, xe bị chuyển cho người có thẩm quyền cưỡng chế để kê biên, bán đấu giá (Điều 126).
 
-Khi nhận lại xe không bị tịch thu, Nghị định 138/2021/NĐ-CP, Điều 16, quy định người vi phạm trả chi phí lưu kho, bến bãi, bảo quản trong thời gian tạm giữ. Người nhận xe phải là người vi phạm, chủ xe hoặc người được ủy quyền theo quy định. Với xe thuê, chiếc xe là tài sản của cửa hàng, và bỏ mặc khoản phạt cũng đồng nghĩa giữ xe của người khác ở bãi tạm giữ; xem thêm bài [trình tự với chủ xe thuê khi bị xử lý nồng độ cồn](/an-toan-phap-ly/2026/09/28/trinh-chu-xe-thue-khi-bi-xu-ly-nong-do-con/ "Trình tự với chủ xe thuê khi bị xử lý nồng độ cồn").
+Khi nhận lại xe không bị tịch thu, Nghị định 138/2021/NĐ-CP, khoản 4 Điều 16, quy định người vi phạm trả chi phí lưu kho, bến bãi, bảo quản trong thời gian tạm giữ. Từ 15/3/2026 (Nghị định 47/2026/NĐ-CP), người nhận xe phải là người vi phạm, chủ sở hữu, người quản lý hoặc người sử dụng hợp pháp; người khác nhận thay cần văn bản ủy quyền. Với xe thuê, chiếc xe là tài sản của cửa hàng, và bỏ mặc khoản phạt cũng đồng nghĩa giữ xe của người khác ở bãi tạm giữ; xem thêm bài [trình tự với chủ xe thuê khi bị xử lý nồng độ cồn](/an-toan-phap-ly/2026/09/28/trinh-chu-xe-thue-khi-bi-xu-ly-nong-do-con/ "Trình tự với chủ xe thuê khi bị xử lý nồng độ cồn").
 
 ## Vướng gì với bằng lái và đăng ký xe
 
@@ -66,7 +66,7 @@ Nếu khó khăn về tiền, hãy làm đơn đề nghị hoãn, giảm hoặc 
 
 ## Ghi chú về nguồn
 
-Thông tin pháp lý theo Luật Xử lý vi phạm hành chính (văn bản hợp nhất năm 2026), [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) (Điều 43, Điều 62), Nghị định 168/2024/NĐ-CP, Nghị định 118/2021/NĐ-CP, Nghị định 138/2021/NĐ-CP, Nghị định 296/2025/NĐ-CP và Thông tư 73/2024/TT-BCA. Quy định có thể thay đổi. Bài không thay cho tư vấn pháp lý.
+Thông tin pháp lý theo Luật Xử lý vi phạm hành chính (văn bản hợp nhất năm 2026), [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) (Điều 43, Điều 62), Nghị định 168/2024/NĐ-CP (sửa bởi 238/2026/NĐ-CP), Nghị định 118/2021/NĐ-CP, Nghị định 138/2021/NĐ-CP (sửa bởi 47/2026/NĐ-CP), Nghị định 296/2025/NĐ-CP và Thông tư 73/2024/TT-BCA. Quy định có thể thay đổi. Bài không thay cho tư vấn pháp lý.
 
 Cho Thuê Xe Máy Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674. Trên bảng giá, Honda Wave và Honda Click có giá ngày 150.000 đồng, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng; tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt.
 
