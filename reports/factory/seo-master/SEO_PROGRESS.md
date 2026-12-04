@@ -196,3 +196,10 @@ Tiếp PR #233 từ `f5c41f35`. Mỗi bài chỉ một backup `revise` trong PR;
 - **Chủ quyết định**: 44 mục trong `autopilot/owner-review-2026-12-04.csv` (16 BLOCKED, 5 bài sai sự thật, 13 cặp gần trùng, số liệu kinh doanh cần bổ sung, ISS-07/10/11/18).
 
 Hàng đợi TODO trong phạm vi được phép: **0**. Phần còn lại là việc của chủ hoặc PR nối tiếp.
+
+## Lô 22 (04/12/2026): nghiệm thu PR #233 và PR nối tiếp 22 bài
+
+- **PR #233 trên production**: squash `daf27b24`; trên đúng SHA này Quality gate (push), Pages build/deploy, Factory soak, Factory publish verify và production watchdog đều SUCCESS. Kiểm lại 346/346 bài đổi trong PR trên production: status 200, canonical tự trỏ, một H1, title, thân bài, khối bài liên quan, tập liên kết trong `<main>` khớp bản dựng cục bộ; 0 khối đính chính pháp lý. ISS-08 không có regression -> DONE.
+- **SEO-FOLLOWUP-233**: rà lại 51 sửa hoãn trên văn bản main (không mâu thuẫn với nội dung PR #233; dữ kiện cửa hàng khớp `data/business-facts.json`; trích điểm b/d khoản 2 Điều 18 NĐ 168 khớp `legal-verification.json`). Plan lần đầu 17/22; 5 bài REGRESSION (BLG-04563, 04587, 04588, 04637 vượt `word_count` ±15% `word_target`; BLG-05157 đoạn >160 từ). Không hạ chuẩn: rút gọn mệnh đề phụ, giữ ý pháp lý (bản áp `autopilot/followup-233-applied-2026-12-04.json`, 50 sửa). Plan 22/22, apply + verify chấm lại độc lập 22/22 sạch (`revise-20261204-seo-followup`).
+- **ISS-03**: BLG-05587 thêm câu xác định góc riêng (người có bằng ô tô, chưa có bằng xe máy); theo dõi GSC 28 ngày sau deploy.
+- **SEO_ISSUES**: 18 lô `PARTIAL_LOCAL_QA_PASS` của PR #233 chuyển `DONE_MONITORING` (3 lô còn phần chờ chủ: `PARTIAL_DEPLOYED_OWNER`); SEO-DUP/SEO-OPT 04/12 `DONE_MONITORING`.
