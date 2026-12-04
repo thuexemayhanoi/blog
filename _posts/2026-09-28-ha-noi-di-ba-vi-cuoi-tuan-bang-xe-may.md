@@ -13,7 +13,9 @@ child_id: C-CD-CUOI-TUAN
 article_id: BLG-00772
 ---
 
-Ba Vì là huyện miền núi ở phía tây thành phố, nơi có vườn quốc gia cùng tên và những con dốc lên đền giữa rừng cây. Hà Nội đi Ba Vì bằng xe máy dài chừng sáu mươi ki-lô-mét tính từ khu trung tâm tới chân núi, một buổi sáng chạy xe là tới, nên cung này thuộc nhóm dễ đi về trong ngày và được nhiều người trong phố chọn cho cuối tuần. Bài này xếp mọi thứ theo đúng thứ tự khách cần nắm: chọn đường ra phía tây, đoạn đường huyện vào cửa vườn, cách leo dốc an toàn, chỗ ăn uống và lịch trình đi về. Khách đọc trước khi xếp lịch sẽ tránh được mấy lỗi hay gặp: đi trưa nắng gắt, lên dốc với xe không đủ khỏe, hoặc về trong lúc chạng vạng tối trên đường huyện.
+Hà Nội đi Ba Vì bằng xe máy dài khoảng sáu mươi đến bảy mươi ki-lô-mét tới cửa vườn quốc gia, chạy chừng hai tiếng kể cả nghỉ giữa đường, nên đi về gọn trong một ngày cuối tuần. Bài này dành cho nhóm muốn lên hẳn khu đền trên núi chứ không chỉ dạo dưới chân, nên phần leo dốc bằng xe được viết kỹ nhất.
+
+Ba Vì là huyện miền núi ở phía tây thành phố, nơi có vườn quốc gia cùng tên và những con dốc lên đền giữa rừng cây. Mọi thứ được xếp theo đúng thứ tự khách cần nắm: chọn đường ra phía tây, đoạn đường huyện vào cửa vườn, cách leo dốc an toàn, chỗ ăn uống và lịch trình đi về. Khách đọc trước khi xếp lịch sẽ tránh được mấy lỗi hay gặp: đi trưa nắng gắt, lên dốc với xe không đủ khỏe, hoặc về trong lúc chạng vạng tối trên đường huyện.
 
 ## Hà Nội đi Ba Vì bằng xe máy: bao xa và đi đường nào
 
@@ -27,7 +29,7 @@ Chủ nhật và ngày nghỉ, quốc lộ 32 đông xe từ sáng sớm, đặc
 
 ## Leo núi Ba Vì bằng xe: đoạn cần để ý nhất
 
-Phần leo lên núi là lý do nhiều khách chọn cung này, cũng là phần đòi hỏi xe và tay lái nhất. Đường leo là đường bê tông nhưng dốc đứng ở nhiều khúc, có cua gấp đầu dốc và vài đoạn đá lộ ven mặt. Xe số khỏe thì lên thoải mái; xe tay ga hoặc xe nhỏ phải rút về tốc độ thấp, chạy đều đặn, không ép ga cho kịp nhóm. Trước khi leo, khách kiểm tra má phanh và thử phanh ở đoạn bằng; xuống dốc lại càng quan trọng hơn lên: về số thấp, ghì nhẹ phanh sau, tránh phanh gắt ở bánh trước vì bánh trước dễ trượt trên mặt dốc. Mùa mưa và sáng sớm thường có sương phủ mặt đường, vài khúc cua nhìn không thấu; nếu mù quá thì dừng ở lề rộng chờ tan, không cố leo tiếp.
+Leo núi Ba Vì bằng xe máy là lý do nhiều khách chọn cung này, cũng là phần đòi hỏi xe và tay lái nhất. Đường leo là đường bê tông nhưng dốc đứng ở nhiều khúc, có cua gấp đầu dốc và vài đoạn đá lộ ven mặt. Xe số khỏe thì lên thoải mái; xe tay ga hoặc xe nhỏ phải rút về tốc độ thấp, chạy đều đặn, không ép ga cho kịp nhóm. Trước khi leo, khách kiểm tra má phanh và thử phanh ở đoạn bằng; xuống dốc lại càng quan trọng hơn lên: về số thấp, ghì nhẹ phanh sau, tránh phanh gắt ở bánh trước vì bánh trước dễ trượt trên mặt dốc. Mùa mưa và sáng sớm thường có sương phủ mặt đường, vài khúc cua nhìn không thấu; nếu mù quá thì dừng ở lề rộng chờ tan, không cố leo tiếp.
 
 Ở khu trên núi, các điểm khách hay ghép trong một buổi là nhà thờ cũ giữa rừng, vườn xương rồng, rồi đền Chủ, đền Trung, đền Thượng xếp theo cao độ dần. Đi giữa các điểm chủ yếu là đường bậc và đường mòn, khách mang đồ gọn, để phần lớn hành lý trên xe. Quy định di chuyển trên núi đổi theo từng thời kỳ, lúc cho phương tiện cá nhân lên, lúc dùng phương tiện của vườn; khách hỏi rõ ở quầy vé lúc mua để xếp lịch hợp lý. Cuối buổi, nhóm nên dồn về chân núi trước chạng vạng, vì đường huyện về Xuân Mai về tối không có đèn đường, chạy vất vả hơn nhiều.
 

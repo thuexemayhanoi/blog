@@ -14,7 +14,11 @@ article_id: BLG-01942
 writer: W1
 ---
 
-Khi nhận một chiếc xe máy thuê ở Hà Nội, phần lớn người dùng biết xe phải kèm bảo hiểm trách nhiệm dân sự bắt buộc, nhưng ít ai để ý tới tầng bảo vệ thứ hai dành cho chính mình. Bảo hiểm tự nguyện khi thuê xe máy là lớp bảo vệ ấy: nó không thay cho bảo hiểm bắt buộc, không bù cho tài sản của bên thứ ba, mà lo cho người ngồi trên chiếc xe thuê đó khi rủi ro ập tới. Bài này giải thích gói bảo hiểm bổ sung cho người thuê xe gồm những gì, khi nào đáng mua, và những câu cần hỏi rõ trước khi đồng ý, để đồng tiền bỏ ra mua sự an tâm thật sự đổi được an tâm. Tổng quan về các loại bảo hiểm xe máy được gom trong nhóm [bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/).
+Có nên mua thêm bảo hiểm tự nguyện khi thuê xe máy không? Đáng cân nhắc khi bạn đi xa qua nhiều tỉnh, chở người già hoặc trẻ nhỏ, thuê theo tháng hay đi mùa mưa bão; vài ngày đi chậm quanh khu phố quen thì cân theo chi phí so với rủi ro thực tế.
+
+Khi nhận một chiếc xe máy thuê ở Hà Nội, phần lớn người dùng biết xe phải kèm bảo hiểm trách nhiệm dân sự bắt buộc, nhưng ít ai để ý tới tầng bảo vệ thứ hai dành cho chính mình. Bảo hiểm tự nguyện khi thuê xe máy là lớp bảo vệ ấy: nó không thay cho bảo hiểm bắt buộc, không bù cho tài sản của bên thứ ba, mà lo cho người ngồi trên chiếc xe thuê đó khi rủi ro ập tới. Bài này giải thích gói bảo hiểm bổ sung cho người thuê xe gồm những gì, khi nào đáng mua, và những câu cần hỏi rõ trước khi đồng ý.
+
+Cửa hàng Nguyễn Tú không kèm bảo hiểm cho người thuê xe, nên mua thêm hay không là quyết định của riêng bạn. Tổng quan về các loại bảo hiểm xe máy được gom trong nhóm [bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/).
 
 ## Bảo hiểm tự nguyện khi thuê xe máy khác gì bảo hiểm bắt buộc
 
@@ -42,6 +46,6 @@ Nếu không may có tai nạn trong kỳ thuê, giữ hiện trường theo tr�
 
 Một thói quen nhỏ đáng hình thành: chụp lại toàn bộ trang hợp đồng thuê xe và giấy chứng nhận bảo hiểm ngay tại quầy nhận xe, lưu vào một album ảnh riêng trên máy. Khi mọi thứ đã nằm trong túi điện thoại của bạn, các cuộc trao đổi về sau đều dựa trên cùng một nguồn, không ai phải nhớ lại theo trí nhớ mờ.
 
-Thông tin về phạm vi, mức chi trả và các loại trừ của từng gói bảo hiểm có thể thay đổi theo từng thời kỳ và từng nhà cung cấp; trước khi mua, bạn nên đối chiếu quy định và sản phẩm mới nhất trên cổng thông tin của Cục Cảnh sát giao thông tại https://www.csgt.vn.
+Thông tin về phạm vi, mức chi trả và các loại trừ của từng gói bảo hiểm có thể thay đổi theo từng thời kỳ và từng nhà cung cấp; trước khi mua, bạn nên đọc kỹ danh mục quyền lợi của chính gói đó và đối chiếu quy định giao thông mới nhất trên cổng thông tin của Cục Cảnh sát giao thông tại https://www.csgt.vn.
 
 Nhóm [an toàn pháp lý](/an-toan-phap-ly/) gom các quy định liên quan tới xe máy trong thành phố, và nhóm [thuê xe](/thue-xe/) giúp bạn so sánh điều khoản của các nơi cho thuê trước khi ký.
