@@ -41,6 +41,6 @@ Nếu bạn cần thuê xe máy ở Hà Nội và muốn đối chiếu thông t
 
 ## Nguồn tham khảo
 
-Kênh tra cứu chính thức: [Cục cảnh sát giao thông](https://www.csgt.vn/) và văn bản xử phạt hiện hành [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) trên cổng thông tin điện tử Chính phủ.
+Kênh tra cứu chính thức: [Cục cảnh sát giao thông](https://www.csgt.vn/) và văn bản xử phạt hiện hành [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) trên cổng thông tin điện tử Chính phủ; nghị định này đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP, có hiệu lực từ 15/08/2026.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

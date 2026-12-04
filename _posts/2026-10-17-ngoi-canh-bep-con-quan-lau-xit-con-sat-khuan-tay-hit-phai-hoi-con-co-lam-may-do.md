@@ -19,7 +19,7 @@ Bữa lẩu ở Hà Nội thường có chiếc bếp cồn đặt giữa bàn, 
 
 ## Hít hơi cồn có bị đo ra cồn: luật nói gì
 
-Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2, cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng cho phép. Với xe máy, Nghị định 168/2024/NĐ-CP, Điều 7, chia vi phạm thành ba mức theo nồng độ trong khí thở; mức cao nhất và hành vi không chấp hành yêu cầu kiểm tra đều bị tước giấy phép lái xe 22 tới 24 tháng.
+Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2, cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng cho phép. Với xe máy, Nghị định 168/2024/NĐ-CP, Điều 7, chia vi phạm thành ba mức theo nồng độ trong máu hoặc khí thở; mức cao nhất và hành vi không chấp hành yêu cầu kiểm tra đều bị tước giấy phép lái xe 22 tới 24 tháng. Nghị định 238/2026/NĐ-CP sửa đổi, bổ sung Nghị định 168 từ 15/08/2026 nhưng không đổi các quy định nồng độ cồn này.
 
 Điều cần hiểu là hơi cồn bên ngoài khác với cồn trong máu. Các nghiên cứu dưới đây cho thấy hơi cồn có thể làm máy đo báo trong vài phút, nhưng không làm tăng đáng kể nồng độ cồn trong máu.
 

@@ -17,7 +17,7 @@ article_id: BLG-00632
 
 ## Vi phạm nằm trên người điều khiển
 
-Nguyên tắc đầu tiên cần nhớ: xử phạt vi phạm nồng độ cồn áp dụng cho người trực tiếp điều khiển phương tiện tại thời điểm kiểm tra, không phải cho chủ xe. Khung phạt hiện hành theo khoản 6 Điều 7 Nghị định 168/2024/NĐ-CP gồm ba mức từ 2 đến 10 triệu đồng tùy nồng độ đo được, kèm trừ điểm hoặc tước giấy phép lái xe 22 đến 24 tháng ở mức cao nhất, chi tiết từng mức nằm trong bài [mức phạt nồng độ cồn xe máy mới nhất](/an-toan-phap-ly/noi-do-cong/). Việc xe là tài sản của cửa hàng không làm giảm trách nhiệm của người cầm lái.
+Nguyên tắc đầu tiên cần nhớ: xử phạt vi phạm nồng độ cồn áp dụng cho người trực tiếp điều khiển phương tiện tại thời điểm kiểm tra, không phải cho chủ xe. Khung phạt hiện hành với người lái xe mô tô, xe gắn máy nằm tại Điều 7 Nghị định 168/2024/NĐ-CP, gồm ba mức từ 2 đến 10 triệu đồng tùy nồng độ đo được, kèm trừ điểm hoặc tước giấy phép lái xe 22 đến 24 tháng ở mức cao nhất, chi tiết từng mức nằm trong bài [mức phạt nồng độ cồn xe máy mới nhất](/an-toan-phap-ly/noi-do-cong/). Nghị định 238/2026/NĐ-CP, có hiệu lực từ 15/08/2026, sửa đổi một số điều của Nghị định 168/2024/NĐ-CP nhưng không thay đổi các mức phạt nồng độ cồn này. Việc xe là tài sản của cửa hàng không làm giảm trách nhiệm của người cầm lái.
 
 Bởi vậy, bước đầu tiên khi bị lập biên bản là làm việc đúng trình tự với lực lượng chức năng theo Luật Xử lý vi phạm hành chính hiện hành: trình giấy tờ theo yêu cầu, nghe đọc kết quả đo, ký hoặc ghi ý kiến vào biên bản nếu có điều cần làm rõ. Không hợp tác hoặc bỏ đi giữa chừng chỉ làm tình huống xấu hơn.
 
@@ -54,6 +54,6 @@ Vi phạm nồng độ cồn tính trên người điều khiển, không trên 
 
 ## Nguồn tham khảo
 
-Văn bản chính thức: [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) trên cổng thông tin điện tứ Chính phủ.
+Văn bản chính thức: [Nghị định 168/2024/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2) trên cổng thông tin điện tử Chính phủ; văn bản sửa đổi là Nghị định 238/2026/NĐ-CP.
 
 Lưu ý: mức phạt và quy định có thể thay đổi, kiểm tra văn bản mới nhất trước khi áp dụng.

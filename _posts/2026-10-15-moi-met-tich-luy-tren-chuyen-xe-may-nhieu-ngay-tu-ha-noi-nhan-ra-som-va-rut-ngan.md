@@ -87,11 +87,11 @@ Hình dung một nhóm thuê xe ở Long Biên đi vòng Mai Châu, Mộc Châu 
 
 ## Mốc pháp lý cần biết khi lên lịch chạy nhiều ngày
 
-Điều 64 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 (có hiệu lực từ 01/01/2025) giới hạn thời gian lái của người lái xe ô tô kinh doanh vận tải, gồm mốc không lái liên tục quá 4 giờ và không quá 10 giờ trong một ngày. Điều kiện áp dụng là người lái ô tô kinh doanh vận tải, nên người đi xe máy cá nhân không bị ràng buộc bởi điều này. Dù vậy, đó vẫn là mốc tham chiếu đáng nhớ.
+Điều 64 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 (có hiệu lực từ 01/01/2025; khoản 1 được sửa đổi bởi Luật số 118/2025/QH15 từ 01/7/2026) quy định thời gian lái xe liên tục của người lái xe ô tô kinh doanh vận tải và vận tải nội bộ không quá 4 giờ, trừ trường hợp bất khả kháng hoặc trở ngại khách quan; thời gian làm việc trong một ngày, một tuần theo Bộ luật Lao động. Điều kiện áp dụng là người lái ô tô kinh doanh vận tải hoặc vận tải nội bộ, nên người đi xe máy cá nhân không bị ràng buộc bởi điều này. Dù vậy, đó vẫn là mốc tham chiếu đáng nhớ.
 
-Theo Điều 25 của cùng luật này, xe mô tô, xe gắn máy không được đi vào đường cao tốc, nên lộ trình xe máy luôn dài và chậm hơn ô tô. Vi phạm trật tự, an toàn giao thông đường bộ hiện xử lý theo Nghị định 168/2024/NĐ-CP; tôi không nêu mức phạt vì văn bản có thể đã được điều chỉnh.
+Theo Điều 25 của cùng luật này, xe mô tô, xe gắn máy không được đi vào đường cao tốc, nên lộ trình xe máy luôn dài và chậm hơn ô tô. Vi phạm trật tự, an toàn giao thông đường bộ hiện xử lý theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/08/2026); tôi không nêu mức phạt, hãy kiểm tra mức hiện hành tại văn bản.
 
-Bạn có thể tra cứu tại [Hệ thống văn bản của Chính phủ](https://vanban.chinhphu.vn/) hoặc xem [toàn văn Luật số 36/2024/QH15](https://thuvienphapluat.vn/van-ban/Giao-thong-Van-tai/Luat-trat-tu-an-toan-giao-thong-duong-bo-2024-so-36-2024-QH15-444251.aspx). Luật này đã được sửa đổi, bổ sung một số điều sau khi ban hành. Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi.
+Bạn có thể tra cứu tại [Hệ thống văn bản của Chính phủ](https://vanban.chinhphu.vn/) hoặc xem [toàn văn Luật số 36/2024/QH15](https://thuvienphapluat.vn/van-ban/Giao-thong-Van-tai/Luat-trat-tu-an-toan-giao-thong-duong-bo-2024-so-36-2024-QH15-444251.aspx). Luật này đã được sửa đổi, bổ sung một số điều bởi Luật số 118/2025/QH15 (hiệu lực từ 01/7/2026). Mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất trước chuyến đi.
 
 ## Chăm sức mỗi tối để ngày sau bớt nợ mệt
 

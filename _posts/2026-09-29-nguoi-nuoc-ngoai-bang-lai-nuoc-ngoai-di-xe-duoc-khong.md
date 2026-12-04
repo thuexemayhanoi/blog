@@ -23,9 +23,9 @@ Nguyên tắc chung rất rõ: mỗi quốc gia cấp giấy phép lái xe cho l
 
 ## Bằng lái nước ngoài đi được không: hai con đường hợp pháp
 
-Con đường thứ nhất là giấy phép lái xe quốc tế, hay gọi tắt là IDP. Đây là tập giấy tờ do cơ quan có thẩm quyền của nước sở tại cấp kèm theo GPLX quốc gia, dịch các thông tin chính sang nhiều ngôn ngữ theo Công ước Viên 1968. Việt Nam công nhận IDP cấp cho người mang quốc tịch các quốc gia cùng là thành viên công ước, vì vậy khi bị kiểm tra trên đường, khách cần xuất trình cả IDP lẫn GPLX quốc gia và hộ chiếu. Thiếu một trong các giấy tờ này, bộ hồ sơ đều bị coi là chưa hợp lệ.
+Con đường thứ nhất là giấy phép lái xe quốc tế, hay gọi tắt là IDP. Đây là tập giấy tờ do cơ quan có thẩm quyền của nước sở tại cấp kèm theo GPLX quốc gia, dịch các thông tin chính sang nhiều ngôn ngữ theo Công ước Viên 1968. Việt Nam công nhận IDP do các quốc gia cùng là thành viên công ước cấp, vì vậy khi bị kiểm tra trên đường, khách cần xuất trình cả IDP lẫn GPLX quốc gia và hộ chiếu. Thiếu một trong các giấy tờ này, bộ hồ sơ đều bị coi là chưa hợp lệ.
 
-Con đường thứ hai là đổi bằng lái. Khách quốc tế đang cư trú, làm việc hoặc học tập dài hạn tại Việt Nam có thể làm thủ tục đổi GPLX quốc gia sang GPLX Việt Nam nếu đáp ứng điều kiện công nhận lẫn nhau theo điều ước hoặc thỏa thuận giữa hai nước. Sau khi đổi thành công, giấy tờ này có giá trị như GPLX Việt Nam, không phụ thuộc thời hạn IDP, và thuận tiện hơn nhiều cho những người ở lại lâu dài.
+Con đường thứ hai là đổi bằng lái. Khách quốc tế đang cư trú, làm việc hoặc học tập dài hạn tại Việt Nam có thể làm thủ tục đổi GPLX quốc gia sang GPLX Việt Nam nếu đáp ứng điều kiện đổi giấy phép lái xe do Thông tư 108/2026/TT-BCA của Bộ Công an quy định. Sau khi đổi thành công, giấy tờ này có giá trị như GPLX Việt Nam, không phụ thuộc thời hạn IDP, và thuận tiện hơn nhiều cho những người ở lại lâu dài.
 
 ## IDL Việt Nam và cách kiểm tra trước chuyến đi
 
@@ -41,6 +41,6 @@ Khách lưu trú nhiều ngày thường thuê theo tuần để giá tốt hơn
 
 ## Nguồn quy định và lưu ý cập nhật
 
-Quy định về cấp và sử dụng giấy phép lái xe quốc tế tại Việt Nam được hợp nhất trong văn bản của Bộ Giao thông vận tải, bạn có thể đọc [văn bản hợp nhất về giấy phép lái xe quốc tế](https://luatvietnam.vn/giao-thong/van-ban-22-vbhn-bgtvt-2024-hop-nhat-thong-tu-quy-dinh-ve-cap-su-dung-giay-phep-lai-xe-quoc-te-362000-d5.html) để đối chiếu. Danh sách quốc gia được công nhận và điều kiện đổi bằng lái có thể thay đổi theo văn bản mới, nên hãy kiểm tra lại gần ngày khởi hành. Mọi thắc mắc về giấy tờ trước khi thuê xe đều được [cửa hàng](/lien-he/) giải đáp trực tiếp.
+Quy định về cấp và sử dụng giấy phép lái xe quốc tế tại Việt Nam hiện do Thông tư 108/2026/TT-BCA của Bộ Công an điều chỉnh (hiệu lực từ 01/7/2026, thay Thông tư 12/2025/TT-BCA); các thông tư cũ của Bộ Giao thông vận tải đã hết hiệu lực, bạn có thể đọc [văn bản hợp nhất về giấy phép lái xe quốc tế](https://luatvietnam.vn/giao-thong/van-ban-22-vbhn-bgtvt-2024-hop-nhat-thong-tu-quy-dinh-ve-cap-su-dung-giay-phep-lai-xe-quoc-te-362000-d5.html) để tham khảo quy định cũ. Danh sách quốc gia được công nhận và điều kiện đổi bằng lái có thể thay đổi theo văn bản mới, nên hãy kiểm tra lại gần ngày khởi hành. Mọi thắc mắc về giấy tờ trước khi thuê xe đều được [cửa hàng](/lien-he/) giải đáp trực tiếp.
 
 Nếu bạn là khách quốc tế đang cần xe máy hợp lệ tại Hà Nội, hãy ghé Thuê Xe Máy Hà Nội Nguyễn Tú của Nguyễn Tú tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội, mở cửa từ 09:00 đến 21:00, điện thoại 0942 467 674 để được tư vấn chọn xe và kiểm tra giấy tờ nhanh nhất.

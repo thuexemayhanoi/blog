@@ -49,7 +49,7 @@ Dù là loại nào, lệnh cấm có nồng độ cồn vẫn như nhau. Phân 
 
 ## Mức xử lý có khác xe máy không
 
-Luật 36/2024 đặt ra lệnh cấm, còn mức xử phạt cụ thể cho từng loại phương tiện do Nghị định 168/2024/NĐ-CP quy định. Bài này không nêu mức tiền hay hình thức xử phạt, vì cần đọc trực tiếp văn bản hiện hành. Điều chắc chắn là đi xe đạp hay xe đạp điện khi có cồn là hành vi bị nghiêm cấm, không phải vùng xám.
+Luật 36/2024 đặt ra lệnh cấm, còn mức xử phạt cụ thể cho từng loại phương tiện do Nghị định 168/2024/NĐ-CP quy định; nghị định này đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/08/2026). Bài này không nêu mức tiền hay hình thức xử phạt, vì cần đọc trực tiếp văn bản hiện hành. Điều chắc chắn là đi xe đạp hay xe đạp điện khi có cồn là hành vi bị nghiêm cấm, không phải vùng xám.
 
 Luật cũng giao Bộ Y tế quy định việc xác định nồng độ cồn và nồng độ cồn nội sinh trong máu (Điều 87 khoản 5), và cho phép lực lượng chức năng dùng phương tiện, thiết bị kỹ thuật nghiệp vụ để phát hiện vi phạm (Điều 67 khoản 2).
 
@@ -61,7 +61,7 @@ Nếu đang dùng xe gắn máy loại nhỏ thay vì xe đạp điện, xem th�
 
 - **Mũ bảo hiểm với xe đạp điện.** Khoản 3 yêu cầu người điều khiển và người được chở trên xe đạp máy phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách.
 - **Đèn khi trời tối.** Khoản 4 yêu cầu từ 18 giờ hôm trước đến 06 giờ hôm sau phải dùng đèn hoặc có báo hiệu phía trước và phía sau xe.
-- **Đi hàng một.** Cũng theo khoản 4, xe thô sơ chỉ được đi hàng một., đừng dàn hàng ngang trên đường Thanh Niên để nói chuyện.
+- **Đi hàng một.** Cũng theo khoản 4, xe thô sơ chỉ được đi hàng một; đừng dàn hàng ngang trên đường Thanh Niên để nói chuyện.
 
 Sau vài ly bia, những việc nhỏ này hay bị bỏ qua, trong khi đường ven hồ buổi tối đông người đi bộ và xe máy ở các đoạn hẹp gần Trích Sài, Nhật Chiêu.
 
@@ -82,6 +82,6 @@ Nguyên tắc rất đơn giản: không điều khiển xe thuê khi đã uốn
 
 ## Ghi chú về thông tin trong bài
 
-Đây là thông tin tham khảo, quy định có thể thay đổi. Phần trích dẫn theo [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 2 khoản 2, 3, 9; Điều 9 khoản 2; Điều 31; Điều 34 khoản 2; Điều 67 khoản 2; Điều 87 khoản 5. Mức xử phạt cụ thể theo Nghị định 168/2024/NĐ-CP, hãy đối chiếu văn bản hiện hành hoặc hỏi cơ quan chức năng.
+Đây là thông tin tham khảo, quy định có thể thay đổi. Phần trích dẫn theo [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 2 khoản 2, 3, 9; Điều 9 khoản 2; Điều 31; Điều 34 khoản 2; Điều 67 khoản 2; Điều 87 khoản 5. Mức xử phạt cụ thể theo Nghị định 168/2024/NĐ-CP (đã sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP), hãy đối chiếu văn bản hiện hành hoặc hỏi cơ quan chức năng.
 
 Tóm lại, xe đạp và xe đạp điện vẫn là phương tiện tham gia giao thông đường bộ, đã uống bia thì không đạp. Các bài khác về chủ đề này nằm trong mục [nồng độ cồn](/an-toan-phap-ly/noi-do-cong/), còn quy định chung khi đi lại ở Hà Nội được gom ở chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).

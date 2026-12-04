@@ -13,7 +13,7 @@ child_id: C-HD-PHAP-LY
 article_id: BLG-00874
 ---
 
-Trả lời mức phạt không mũ: theo Nghị định 168/2024/NĐ-CP, người điều khiển xe mô tô hai bánh không đội mũ bảo hiểm bị xử phạt với mức tối đa tới 600.000 đồng, và người ngồi sau không đội mũ cũng bị phạt tương ứng, nên không mũ bảo hiểm phạt bao nhiêu là thông tin cần cho cả hai người trên xe chứ không riêng người cầm lái. Bài viết tóm tắt khung phạt hiện hành, cách phân định trách nhiệm và những việc cần kiểm tra trước khi nhận xe thuê.
+Trả lời mức phạt không mũ: theo Nghị định 168/2024/NĐ-CP, người điều khiển xe mô tô hai bánh không đội mũ bảo hiểm bị phạt từ 400.000 đến 600.000 đồng, và người ngồi sau không đội mũ cũng bị xử phạt, nên không mũ bảo hiểm phạt bao nhiêu là thông tin cần cho cả hai người trên xe chứ không riêng người cầm lái. Bài viết tóm tắt khung phạt hiện hành, cách phân định trách nhiệm và những việc cần kiểm tra trước khi nhận xe thuê.
 
 ## Đi xe không mũ bảo hiểm phạt bao nhiêu
 
@@ -23,9 +23,9 @@ Không đội mũ bảo hiểm có thể bị phát hiện khi bị chặn phư�
 
 ## Không mũ bảo hiểm phạt bao nhiêu theo Nghị định 168/2024
 
-Nghị định 168/2024/NĐ-CP, có hiệu lực từ ngày 01/01/2025, giữ hành vi không đội mũ bảo hiểm trong nhóm vi phạm về điều kiện của người điều khiển và người ngồi trên xe. Mức phạt tiền cho người lái mô tô hai bánh không đội mũ có khung tối đa tới 600.000 đồng, áp dụng cho cả xe của riêng bạn lẫn xe thuê, không phụ thuộc mục đích chuyến đi là đi làm, đi chơi hay đi việc riêng.
+Nghị định 168/2024/NĐ-CP, có hiệu lực từ ngày 01/01/2025, xử phạt hành vi không đội mũ bảo hiểm tại điểm h, i khoản 2 Điều 7. Mức phạt tiền cho người lái mô tô hai bánh không đội mũ là từ 400.000 đến 600.000 đồng, áp dụng cho cả xe của riêng bạn lẫn xe thuê, không phụ thuộc mục đích chuyến đi là đi làm, đi chơi hay đi việc riêng. Nghị định 238/2026/NĐ-CP, có hiệu lực từ 15/08/2026, sửa đổi nghị định này nhưng không thay đổi mức phạt không đội mũ.
 
-Đội mũ nhưng không cầm dây quai đúng cách vẫn có thể bị xác định là vi phạm, vì quy định yêu cầu đội mũ bảo hiểm có cầm dây. Chọn mũ có tem hợp chuẩn, chỉnh quai vừa vặn và thay mũ khi nón bị nứt, móp sau va chạm là ba việc nhỏ mà giữ hiệu quả bảo vệ thật sự trên đường.
+Đội mũ nhưng không cài quai đúng quy cách vẫn có thể bị xác định là vi phạm, vì quy định yêu cầu đội mũ bảo hiểm và cài quai đúng quy cách. Chọn mũ có dấu hợp quy, chỉnh quai vừa vặn và thay mũ khi nón bị nứt, móp sau va chạm là ba việc nhỏ mà giữ hiệu quả bảo vệ thật sự trên đường.
 
 ## Phạt không đội mũ: người ngồi sau cũng bị xử phạt
 
@@ -35,13 +35,13 @@ Với gia đình có trẻ nhỏ, việc chuẩn bị mũ bảo hiểm trẻ em 
 
 ## Mũ bảo hiểm đạt chuẩn cần điều kiện gì
 
-Mũ bảo hiểm đạt chuẩn là mũ có tem hợp chuẩn, cầm dây chắc, lớp vỏ nguyên vẹn không nứt móp. Khi chọn mũ, hãy lấy cỡ ôm khít đầu, chỉnh quai sao cho khýt dưới cằm mà không gây khó chịu, và kiểm tra lớp lót bên trong không bị xô lệch. Mũ đội vào phải giữ nguyên vị trí khi lắc nhẹ, không bị tuột khi bạn cúi đầu xuống nhìn gương.
+Mũ bảo hiểm đạt chuẩn là mũ có dấu hợp quy theo QCVN 2:2021/BKHCN, quai cài chắc, lớp vỏ nguyên vẹn không nứt móp. Khi chọn mũ, hãy lấy cỡ ôm khít đầu, chỉnh quai sao cho khít dưới cằm mà không gây khó chịu, và kiểm tra lớp lót bên trong không bị xô lệch. Mũ đội vào phải giữ nguyên vị trí khi lắc nhẹ, không bị tuột khi bạn cúi đầu xuống nhìn gương.
 
-Trên thị trường có nhiều loại mũ thời trang mỏng nhẹ trông giống mũ bảo hiểm nhưng không đạt chuẩn. Sử dụng loại mũ này về bản chất vẫn là đi xe thiếu trang bị bảo vệ đạt yêu cầu, và khi bị kiểm tra, tem hợp chuẩn chính là căn cứ để phân biệt. Khi bảo quản, để mũ nơi thoáng, tránh để trong cốp xe dưới nắng gắt lâu ngày vì nhiệt độ cao làm giảm độ bền lớp vỏ và lớp lót bên trong.
+Trên thị trường có nhiều loại mũ thời trang mỏng nhẹ trông giống mũ bảo hiểm nhưng không đạt chuẩn. Sử dụng loại mũ này về bản chất vẫn là đi xe thiếu trang bị bảo vệ đạt yêu cầu, và dấu hợp quy trên mũ chính là căn cứ để phân biệt. Khi bảo quản, để mũ nơi thoáng, tránh để trong cốp xe dưới nắng gắt lâu ngày vì nhiệt độ cao làm giảm độ bền lớp vỏ và lớp lót bên trong.
 
 ## Đội mũ đúng chuẩn và chuẩn bị khi thuê xe
 
-Khi nhận xe thuê, kiểm tra mũ có tem hợp chuẩn còn nguyên, quai cài chắc, lớp lót bên trong sạch. Mũ bảo hiểm đã qua nắng mưa nhiều năm giảm khả năng hấp thụ xung, nên nếu thấy mũ quá cũ, cứ yêu cầu đổi chiếc khác trước khi rời cửa hàng. Thói quen nhỏ này không mất quá một phút nhưng ảnh hưởng trực tiếp đến mức độ an toàn trên suốt hành trình.
+Khi nhận xe thuê, kiểm tra mũ có dấu hợp quy còn nguyên, quai cài chắc, lớp lót bên trong sạch. Mũ bảo hiểm đã qua nắng mưa nhiều năm giảm khả năng hấp thụ xung, nên nếu thấy mũ quá cũ, cứ yêu cầu đổi chiếc khác trước khi rời cửa hàng. Thói quen nhỏ này không mất quá một phút nhưng ảnh hưởng trực tiếp đến mức độ an toàn trên suốt hành trình.
 
 Ngoài mũ, các trang bị và thói quen an toàn khác như kiểm tra phanh, đèn, giữ khoảng cách, quan sát gương được tóm tắt trong bài viết về [sức khỏe khi lái xe](/ky-nang/suc-khoe-khi-lai-xe/). Tổng quan các quy định hiện hành nằm trong chuyên mục [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/), còn giá thuê từng dòng xe được cập nhật trong trang [bảng giá cho thuê](/bang-gia/). Cuối chuyến thuê, trả lại mũ cùng xe như lúc nhận giúp cửa hàng kiểm tra nhanh, và nếu mũ bị rơi va mạnh trong chuyến, báo lại để cửa hàng thay mũ mới cho khách tiếp theo.
 

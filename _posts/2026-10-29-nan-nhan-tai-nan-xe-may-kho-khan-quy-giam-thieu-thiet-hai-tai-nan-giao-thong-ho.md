@@ -68,7 +68,7 @@ Theo Thông tư 126/2026/TT-BCA, như cổng Chính phủ tóm tắt, quỹ khô
 
 **Nơi nhận.** Theo Bộ Công an, Phòng Cảnh sát giao thông Công an tỉnh, thành phố là cơ quan đầu mối cho vụ xảy ra trên địa bàn, ở đây là Phòng Cảnh sát giao thông Công an thành phố Hà Nội. Vụ trên tuyến cao tốc do Cục Cảnh sát giao thông phụ trách thì đơn vị thuộc Cục tiếp nhận.
 
-**Cách gửi.** Đơn theo mẫu kèm Thông tư 126, gửi trực tiếp, trực tuyến qua Cổng Dịch vụ công quốc gia hoặc VNeID, hay qua bưu chính; trang thủ tục hành chính của công an cấp tỉnh ghi không thu lệ phí. Trong 02 ngày làm việc, cơ quan đầu mối kiểm tra và báo bằng văn bản nếu cần bổ sung.
+**Cách gửi.** Đơn theo mẫu kèm Thông tư 126, gửi trực tiếp, trực tuyến qua Cổng Dịch vụ công quốc gia hoặc VNeID, hay qua bưu chính; trang thủ tục hành chính của công an cấp tỉnh ghi không thu lệ phí. Cơ quan đầu mối kiểm tra đơn, hồ sơ và báo bằng văn bản nếu cần bổ sung; thời hạn kiểm tra theo Thông tư 126, hãy hỏi ngay khi nộp.
 
 **Giấy tờ nên chuẩn bị** (theo bản tóm tắt Thông tư 126 trên trang luật chuyên ngành, chúng tôi chưa đọc nguyên văn):
 

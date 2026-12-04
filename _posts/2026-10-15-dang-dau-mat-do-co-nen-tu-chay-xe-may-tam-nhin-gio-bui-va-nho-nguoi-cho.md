@@ -89,6 +89,6 @@ Khuyến cáo phòng bệnh nên theo [Bộ Y tế](https://moh.gov.vn/) và bá
 - **Để xe ở nhà vài hôm:** khóa cổ, đỗ chỗ an toàn. Phần ngày chưa dùng trong kỳ hạn hợp đồng đã ký không được hoàn tiền nếu bạn trả xe sớm.
 - **Nhờ người khác trả xe:** người chạy thay cần có giấy phép lái xe phù hợp; báo trước ai sẽ mang xe đến 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên.
 - **Nhờ cửa hàng nhận xe tại chỗ:** thời gian và chi phí giao nhận phải xác nhận trước, không giao nhận ngoài giờ mở cửa.
-- **Mũ bảo hiểm:** có kèm mũ hay không thì hỏi khi đặt xe; nếu dùng mũ của tiệm, nói rõ mắt bị đỏ khi trả để mũ được vệ sinh.
+- **Mũ bảo hiểm:** xe thuê ở Nguyễn Tú có kèm mũ bảo hiểm khi nhận; nếu dùng mũ của tiệm, nói rõ mắt bị đỏ khi trả để mũ được vệ sinh.
 
 Khi mắt hết nhòe và hết chói, chạy thử một quãng ngắn quen thuộc trước khi đi xa. Các bài về cơ thể khi đi đường nằm ở chuyên mục [sức khỏe khi lái xe](/ky-nang/suc-khoe-khi-lai-xe/), còn kỹ năng điều khiển xe nói chung ở mục [kỹ năng lái xe máy](/ky-nang/).
