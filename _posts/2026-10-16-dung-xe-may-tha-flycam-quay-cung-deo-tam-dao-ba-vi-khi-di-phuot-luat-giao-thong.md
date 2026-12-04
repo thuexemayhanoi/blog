@@ -30,7 +30,7 @@ Phần trên là cách chúng tôi tóm ý theo đánh số của Luật 36/2024
 
 ### Luật giao thông mới chỉ là một lớp
 
-Việc bay flycam ở Việt Nam còn chịu quy định riêng về quản lý tàu bay không người lái, như cấp phép bay, vùng cấm bay và vùng hạn chế bay. Không phạm luật giao thông chưa có nghĩa là được phép bay; hãy tìm hiểu thủ tục với cơ quan có thẩm quyền trước chuyến đi.
+Theo Điều 30 Luật Phòng không nhân dân, bay giải trí chỉ thuộc diện miễn giấy phép theo điểm a khoản 3 nếu trọng lượng cất cánh tối đa dưới 0,25 kg, nằm trong tầm nhìn bằng mắt thường và ngoài vùng cấm, vùng hạn chế. Miễn giấy phép bay không có nghĩa là miễn các nghĩa vụ khác. Trước chuyến đi, xác nhận quy định về đăng ký, thông báo và khu vực bay theo Nghị định 288/2025/NĐ-CP.
 
 ## Flycam trên đường bộ: vì sao cung đèo là chỗ nhạy cảm nhất
 
@@ -52,7 +52,7 @@ Tình huống khách hay kể: cả đoàn tấp vào khúc cua tay áo vì góc
 4. **Khoản 4 điểm đ**: không dừng song song cùng chiều với xe khác đang dừng, đỗ, nên cả đoàn đừng đứng hàng ngang.
 5. **Khoản 4 điểm l**: không dừng nơi phần đường chỉ đủ một làn xe cơ giới.
 
-Khoản 3 còn yêu cầu có tín hiệu khi ra, vào chỗ dừng. Chỗ dừng tốt thường là bãi đỗ của điểm dừng chân, sân quán nước ven đèo hoặc khoảng đất rộng ngoài lề, nhìn thoáng hai đầu đường. Xin phép chủ quán trước khi dựng xe và cất cánh. Muốn bay trong vườn quốc gia ở Ba Vì, hỏi ban quản lý tại cổng trước.
+Khoản 3 còn yêu cầu có tín hiệu khi ra, vào chỗ dừng. Chỗ dừng tốt thường là bãi đỗ của điểm dừng chân, sân quán nước ven đèo hoặc khoảng đất rộng ngoài lề, nhìn thoáng hai đầu đường. Xin phép chủ quán trước khi dựng xe và cất cánh. Nếu quay trong Vườn quốc gia Ba Vì, hỏi ban quản lý trước; sự đồng ý tại chỗ không thay giấy phép bay hoặc điều kiện pháp lý khác.
 
 ## Quay flycam cung đường đèo: các bước để không cản xe
 
@@ -61,11 +61,11 @@ Trình tự tôi vẫn dặn các nhóm phượt:
 1. **Vào điểm dừng hợp lệ**, dựng chân chống, tắt máy; người điều khiển máy bay không ngồi trên xe.
 2. **Phân một người canh đường**, báo khi có xe tới.
 3. **Cất cánh, hạ cánh trên khoảng đất ngoài lề**, không dùng mặt đường làm bãi.
-4. **Bay cao và lệch ra ngoài**; có xe tới thì giữ máy đứng yên, xa phần đường.
+4. **Không bay qua phần đường có xe chạy**; nếu không bố trí được điểm quay tách hẳn khỏi giao thông thì không quay bằng flycam.
 5. **Quay cảnh đoàn chạy**: đi đúng làn, giữ khoảng cách, không dàn hàng ngang, không quay đầu giữa đèo để chạy lại.
 6. **Gió mạnh, sương mù dày hay trời sắp tối thì cất máy.**
 
-Người cầm lái thì chỉ cầm lái. Khoản 6 Điều 9 cấm dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện đang di chuyển; tay điều khiển flycam là thiết bị điện tử. Chế độ máy tự bám theo xe đang chạy không nên dùng khi đường còn xe khác, vì máy bay đúng trong khoảng không dành cho xe.
+Người cầm lái thì chỉ cầm lái. Khoản 6 Điều 9 cấm dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi điều khiển phương tiện đang di chuyển; tay điều khiển flycam là thiết bị điện tử. Không dùng chế độ bám theo xe để quay trên đường đang mở cho giao thông.
 
 Cách đi đoàn cho đúng luật có ở bài [đi xe máy theo nhóm bạn ở Hà Nội](/an-toan-phap-ly/2026/10/16/di-xe-may-theo-nhom-ban-o-ha-noi-dan-hang-ngang-bi-luat-cam-the-nao-va-cach-di-d/), còn người ngồi sau cầm máy quay xem bài [người ngồi sau xe máy cầm điện thoại quay phim](/an-toan-phap-ly/2026/10/16/nguoi-ngoi-sau-xe-may-che-o-cam-dien-thoai-quay-phim-pho-ha-noi-hanh-vi-nao-bi-l/).
 

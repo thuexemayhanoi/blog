@@ -140,7 +140,7 @@ Nhược điểm:
 - Kiểm tra phạm vi bảo hiểm
 
 **3. Hợp đồng thuê**
-- Đọc kỹ các điều khoản trong hợp đồng
+- Đọc kỹ [các điều khoản trong hợp đồng](/thue-xe/thu-tuc/)
 - Kiểm tra thời gian thuê, giá cả, tiền đặt cọc
 - Xác nhận các khoản phí phát sinh (nếu có)
 

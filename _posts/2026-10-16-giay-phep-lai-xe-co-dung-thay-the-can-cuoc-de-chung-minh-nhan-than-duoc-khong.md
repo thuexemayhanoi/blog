@@ -29,29 +29,29 @@ Bằng lái có ảnh, họ tên, ngày sinh nên nhiều nơi vẫn nhận đ�
 
 Luật Căn cước số 26/2023/QH15 có hiệu lực từ 01/7/2024. Theo Điều 20, thẻ căn cước có giá trị chứng minh về căn cước và các thông tin đã tích hợp vào thẻ, dùng để làm thủ tục hành chính, dịch vụ công, giao dịch và các hoạt động khác trên lãnh thổ Việt Nam.
 
-Luật cũng quy định căn cước điện tử, thứ bạn xem được trên ứng dụng VNeID khi tài khoản định danh điện tử ở mức 2. Nghị định 69/2024/NĐ-CP quy định thông tin tích hợp trên căn cước điện tử, tài khoản định danh điện tử có giá trị chứng minh tương đương việc xuất trình giấy tờ chứa thông tin đó.
+Căn cước điện tử trên VNeID có giá trị chứng minh về căn cước theo Điều 33. Khi xuất trình theo yêu cầu của bên có thẩm quyền, bên đó không được yêu cầu giấy tờ hoặc thông tin đã tích hợp trong căn cước điện tử (Điều 33, sửa đổi bởi Luật 118/2025/QH15).
 
 ### Giấy phép lái xe
 
-Điều 56 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 liệt kê giấy tờ người lái phải mang khi điều khiển xe: giấy phép lái xe phù hợp loại xe, giấy đăng ký xe và chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới. Thẻ căn cước không nằm trong danh sách đó. Giấy tờ đã tích hợp vào tài khoản định danh điện tử thì có thể xuất trình qua tài khoản.
+Điều 56 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 liệt kê giấy tờ người lái phải mang khi điều khiển mô tô: bằng lái phù hợp còn hiệu lực, còn điểm; đăng ký xe hợp lệ và chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc. Người lái xe gắn máy không phải có bằng lái. Thẻ căn cước không nằm trong danh sách đó. Giấy tờ đã tích hợp vào tài khoản định danh điện tử thì có thể xuất trình qua tài khoản.
 
 Nói gọn: bằng lái trả lời câu hỏi "người này có được lái xe máy không", còn căn cước trả lời câu hỏi "người này là ai".
 
 ## Quên căn cước khi đi xe máy ở Hà Nội và bị dừng kiểm tra
 
-Giả sử bạn đi từ Bồ Đề sang Hoàn Kiếm và được ra hiệu dừng xe. Giấy tờ thường được yêu cầu là nhóm theo Điều 56: bằng lái, đăng ký xe, bảo hiểm. Nếu ba thứ đó đủ và hợp lệ, việc quên thẻ căn cước không biến thành lỗi thiếu giấy tờ xe.
+Giả sử bạn đi từ Bồ Đề sang Hoàn Kiếm và được ra hiệu dừng xe. Giấy tờ thường được yêu cầu là nhóm theo Điều 56: bằng lái, đăng ký xe, bảo hiểm. Nếu các giấy tờ bắt buộc cho loại xe bạn đang đi đều hợp lệ, việc quên thẻ căn cước không biến thành lỗi thiếu giấy tờ xe.
 
 Tình huống khác đi nếu cần xác định chính xác bạn là ai, ví dụ phải lập biên bản. Khi ấy bằng lái giúp đối chiếu ảnh và họ tên, còn căn cước điện tử trên VNeID giúp xác minh nhanh và chắc hơn. Đừng đưa ảnh chụp thẻ căn cước thay cho thẻ, vì ảnh chụp không phải căn cước điện tử. Cách trình bày khi bị dừng có trong bài [bị dừng kiểm tra giấy tờ khi đi xe máy thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/bi-dung-kiem-tra-giay-to-khi-di-xe-thue/); danh sách đầy đủ ở bài [giấy tờ bắt buộc mang theo khi lái xe máy](/an-toan-phap-ly/2026/09/28/giay-to-bat-buoc-mang-theo-khi-lai-xe-may/).
 
 ## Giấy phép lái xe chứng minh nhân thân: lúc thường được chấp nhận
 
-Bằng lái hay được dùng như một giấy có ảnh để đối chiếu, ví dụ:
+Một số nơi có thể chấp nhận bằng lái chỉ để đối chiếu ảnh và họ tên. Hãy hỏi trước, kể cả trong các tình huống sau:
 
 - **Ra vào tòa nhà văn phòng ở Cầu Giấy, Ba Đình** khi lễ tân yêu cầu để lại giấy tờ đổi thẻ khách.
 - **Nhận bưu phẩm ghi tên bạn** tại điểm giao nhận, người giao chỉ cần khớp tên và khuôn mặt.
 - **Thuê xe máy.** Mỗi cửa hàng có quy trình nhận giấy tờ riêng, nên hỏi cửa hàng khi đặt xe. Danh sách nên chuẩn bị có ở bài [giấy tờ thuê xe máy ở Hà Nội](/kinh%20nghi%E1%BB%87m/2026/09/18/giay-to-thue-xe-may-o-ha-noi-can-mang-gi/).
 
-Điểm chung: bên kia chỉ cần biết người trước mặt đúng là người ghi trên giấy. Khi mục tiêu chỉ vậy, bằng lái còn hạn, ảnh rõ, thường đáp ứng được.
+Điểm chung: bên kia chỉ cần biết người trước mặt đúng là người ghi trên giấy. Khi mục tiêu chỉ vậy, bằng lái có ảnh rõ giúp đối chiếu nếu nơi tiếp nhận đồng ý.
 
 Với khách sạn, nhà nghỉ hay homestay thì phức tạp hơn. Cơ sở lưu trú có trách nhiệm thông báo lưu trú với cơ quan công an, nên thường đề nghị căn cước hoặc thông tin trên VNeID. Có nơi nhận bằng lái, có nơi không, nên gọi hỏi trước.
 

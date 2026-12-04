@@ -163,3 +163,7 @@ Sửa hai hồi quy, giữ nguyên metadata/URL. Còn 150 TODO (63 P1, 87 P2) v�
 ## Lô 15 (04/12/2026)
 
 Đóng 3 mục, đối chiếu ISS-03/08/09. Còn 147 TODO và 13 BLOCKED trong hàng đợi; phát hiện ISS-03 ghi riêng. [Bằng chứng](autopilot/p1-legal-opt-15-2026-12-04.md). Chưa phát hành.
+
+## Lô 16 (04/12/2026): pháp lý, xe 50cc và liên kết
+
+Sửa 3 TODO P1, khắc phục hồi quy ISS-03 ngoài hàng gốc và xác minh 3 link bổ sung trong thân bài legacy. Còn 144 TODO (57 P1, 87 P2) và 13 BLOCKED. [Báo cáo và nguồn](autopilot/p1-legal-links-16-2026-12-04.md). Chưa phát hành.
