@@ -40,7 +40,7 @@ Dùng máy mượn gọi tổng đài nhà mạng của bạn, đề nghị tạ
 
 Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có quy định việc khóa, mở khóa tài khoản định danh điện tử, trong đó có trường hợp chính chủ tài khoản đề nghị khóa. Theo hướng dẫn được cơ quan công an phổ biến, người mất thiết bị thường có hai kênh:
 
-1. **Gọi tổng đài hỗ trợ định danh điện tử.** Số thường được công bố là 1900 0368; khi có điều kiện, hãy đối chiếu lại số này trên trang chính thức của Bộ Công an. Chuẩn bị họ tên, ngày sinh, số định danh cá nhân để tổng đài xác minh đúng chính chủ.
+1. **Gọi tổng đài hỗ trợ định danh điện tử.** Số thường được công bố là 1900 0368; khi có điều kiện, hãy đối chiếu lại số này trên trang chính thức của Bộ Công an. Hãy tự gọi số vừa đối chiếu; không cung cấp mật khẩu, passcode hay OTP và không làm theo cuộc gọi hoặc liên kết lạ.
 2. **Đến công an phường, xã gần nhất,** mang theo giấy tờ tùy thân còn giữ được và nhờ hướng dẫn đề nghị khóa.
 
 Ứng dụng có mật khẩu và mã bảo vệ riêng, nhưng máy không đặt khóa màn hình hoặc lưu sẵn mật khẩu thì rủi ro tăng nhiều. Khóa xong chính bạn cũng không dùng được tài khoản cho đến khi mở khóa; nếu chắc máy chỉ để quên ở nhà thì có thể chờ, còn mất thật giữa đường thì khóa sớm.
@@ -53,7 +53,7 @@ Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có
 
 ## Bị kiểm tra ngay sau đó: xuất trình gì
 
-Điều 56 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 yêu cầu người lái mang theo giấy phép lái xe phù hợp với loại xe. Khoản 3 của điều này cho phép xuất trình, kiểm tra qua tài khoản định danh điện tử với giấy tờ đã tích hợp. Mất điện thoại nghĩa là cách thứ hai tạm thời không dùng được, chỉ còn giấy tờ bản gốc.
+Điều 56 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 yêu cầu người lái mang theo giấy phép lái xe phù hợp với loại xe. Khoản 3 của điều này cho phép xuất trình, kiểm tra qua tài khoản định danh điện tử với giấy tờ đã tích hợp. Nếu không truy cập được tài khoản, dùng giấy tờ vật lý hợp lệ. Với xe thế chấp tại tổ chức tín dụng hoặc chi nhánh ngân hàng nước ngoài, dùng bản sao đăng ký có chứng thực kèm bản gốc giấy xác nhận còn hiệu lực của bên nhận thế chấp theo Điều 56. Ảnh chụp không thay được bộ giấy đó.
 
 ### Khi còn thẻ cứng trong ví
 
@@ -69,9 +69,9 @@ Trình bày trung thực, đọc rõ họ tên và số định danh cá nhân k
 
 ## Có nên chạy tiếp khi không còn giấy tờ nào
 
-Nếu thẻ cứng để ở nhà, cách an toàn là gửi xe ở bãi có người trông, giữ vé xe cẩn thận, rồi nhờ người thân mang giấy phép tới. Cố chạy thêm một quãng dài qua nhiều nút giao lớn là chấp nhận rủi ro bị xử lý mà không có gì để xuất trình.
+Nếu thẻ cứng để ở nhà, cách an toàn là gửi xe ở bãi có người trông, giữ vé xe cẩn thận, rồi nhờ người thân mang giấy phép tới. Không lái tiếp khi chưa có cách xuất trình giấy tờ cần có.
 
-Ví dụ một khách đi từ Hoàn Kiếm sang Bồ Đề trả xe, gần tới cầu Chương Dương mới phát hiện mất máy, thẻ để ở khách sạn. Quãng còn lại ngắn, khách mượn máy gọi báo cửa hàng rồi chạy chậm về điểm trả. Nếu đang ở tận Hà Đông thì nên gửi xe, lấy giấy tờ trước.
+Quãng còn lại ngắn không phải lý do chạy tiếp khi thiếu giấy tờ cần có. Dừng ở nơi hợp lệ, gọi cửa hàng để thống nhất nơi gửi, nhờ mang giấy tờ hoặc người có đủ điều kiện đến hỗ trợ.
 
 ## Báo cửa hàng khi xe đang thuê
 
@@ -86,7 +86,7 @@ Chuyện hợp đồng, đặt cọc và giấy tờ cửa hàng đang giữ th�
 ## Có điện thoại mới: mở khóa và kiểm tra lại
 
 1. Làm lại SIM đúng số cũ tại nhà mạng.
-2. Đề nghị mở khóa tài khoản qua kênh đã dùng để khóa, theo hướng dẫn của tổng đài hoặc công an.
+2. Nếu đã yêu cầu khóa, làm thủ tục mở khóa qua kênh chính thức được Công an hướng dẫn; làm lại SIM không tự mở khóa VNeID.
 3. Cài VNeID từ kho ứng dụng chính thức, đăng nhập, rồi mở ví giấy tờ kiểm tra căn cước điện tử và giấy phép lái xe.
 4. Đổi mật khẩu và mã bảo vệ nếu nghi đã lộ.
 

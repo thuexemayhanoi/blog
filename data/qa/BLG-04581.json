@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1316,
+  "word_count": 1307,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,9 +49,43 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-16-vach-vang-son-tren-bo-via-va-mep-duong-nhan-biet-doan-cam-dung-cam-do-xe-may-ven.md",
-  "content_sha256": "a6fa04b594c197beef6a48b4355681cbcaa7759ae43e8325459efac1aaa04035",
+  "content_sha256": "2883c163a5cc3db934fb1da53d3e79a9fb9666b5061297bc7a74627be6fa8455",
   "matrix_row_sha256": "63a52f2167cc07ead5aa18627bdebf9c7a0651a8679944d7c5fc3aa66002e5d4",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-16T04:29:25+00:00"
+  "published_at": "2026-10-16T04:29:25+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Lô 19: định danh, lịch thi A1, phanh Vision và dừng đỗ",
+    "reason": "Căn cứ luật, quy chuẩn, văn bản Chính phủ và sách Honda Vision 2026.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: sửa TODO hợp lệ theo checkpoint, giữ trường khóa, không publish",
+    "batch_id": "20261204-p1-p2-vneid-road-19",
+    "revised_at": "2026-12-04T04:32:57+00:00",
+    "previous_evidence_sha256": "0fda5762bcc582f72f014dad8d7e3c2510c59fec5170f6430f502d7065ef3615",
+    "previous_content_sha256": "a6fa04b594c197beef6a48b4355681cbcaa7759ae43e8325459efac1aaa04035",
+    "previous_matrix_row_sha256": "63a52f2167cc07ead5aa18627bdebf9c7a0651a8679944d7c5fc3aa66002e5d4",
+    "new_content_sha256": "2883c163a5cc3db934fb1da53d3e79a9fb9666b5061297bc7a74627be6fa8455",
+    "edit_count": 4,
+    "edits_sha256": "e74f304b6c70dc14a98d68d5615108effa2063df405e98271242568d408d7348",
+    "chars_changed": 806,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "31a835259731b061e7a57ecfc6eb7649d3369c4f",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

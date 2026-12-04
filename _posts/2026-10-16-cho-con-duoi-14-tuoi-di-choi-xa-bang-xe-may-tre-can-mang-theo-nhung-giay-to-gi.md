@@ -43,7 +43,7 @@ Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có
 
 ## Nghỉ qua đêm ở homestay, nhà nghỉ: chuẩn bị gì cho con
 
-Luật Cư trú số 68/2020/QH14 quy định việc thông báo lưu trú, và cơ sở lưu trú là bên thực hiện thông báo cho khách. Vì vậy, khi nhận phòng ở Ba Vì, Sóc Sơn hay Tam Đảo, lễ tân thường hỏi giấy tờ của người lớn và có thể hỏi thêm thông tin của trẻ đi cùng như họ tên, ngày sinh.
+Theo Điều 30 Luật Cư trú (đã sửa bởi Luật 118/2025/QH15), cơ sở lưu trú thực hiện thông báo cho khách; hỏi trước cần cung cấp thông tin gì của trẻ, không mặc định một loại giấy dùng được ở mọi nơi. Vì vậy, khi nhận phòng ở Ba Vì, Sóc Sơn hay Tam Đảo, lễ tân thường hỏi giấy tờ của người lớn và có thể hỏi thêm thông tin của trẻ đi cùng như họ tên, ngày sinh.
 
 Ba việc giúp nhận phòng nhanh:
 
@@ -63,7 +63,7 @@ Thêm một tấm thẻ ghi họ tên và số điện thoại bố mẹ, bỏ v
 
 ## Giấy tờ người cầm lái và quy định khi chở trẻ
 
-Giấy tờ của con chỉ là một nửa. Người lái vẫn phải mang đủ giấy phép lái xe, giấy đăng ký xe và chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự theo Điều 56 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Danh sách chi tiết có ở bài [giấy tờ bắt buộc mang theo khi lái xe máy](/an-toan-phap-ly/2026/09/28/giay-to-bat-buoc-mang-theo-khi-lai-xe-may/).
+Giấy tờ của con chỉ là một nửa. Người lái cần đăng ký xe và chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự; với mô tô cần GPLX phù hợp, còn hiệu lực và còn điểm; người lái xe gắn máy không cần GPLX theo Điều 56 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15. Danh sách chi tiết có ở bài [giấy tờ bắt buộc mang theo khi lái xe máy](/an-toan-phap-ly/2026/09/28/giay-to-bat-buoc-mang-theo-khi-lai-xe-may/).
 
 Điều 33 của cùng luật quy định người lái xe mô tô hai bánh, xe gắn máy chỉ được chở một người, trừ một số trường hợp được chở tối đa hai người, trong đó có trẻ em dưới 12 tuổi. Con từ 12 tuổi trở lên được tính như người ngồi sau bình thường. Người được chở, kể cả trẻ nhỏ, phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách.
 

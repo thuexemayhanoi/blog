@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-04T10:51:00+07:00",
+  "updated_at": "2026-12-04T11:39:04+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
-  "last_commit_sha": "2a098a5459d9942bbb1c74177cc723a57faf4dc8 (sha cha; đọc HEAD thật PR #233)",
+  "last_commit_sha": "31a835259731b061e7a57ecfc6eb7649d3369c4f (sha cha; đọc HEAD thật PR #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -73,9 +73,9 @@
     "CONTENT_UPGRADE": 1,
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
-    "LEGAL_REVIEW": 79,
-    "OPTIMIZE": 48,
-    "QA_PASS": 612
+    "LEGAL_REVIEW": 76,
+    "OPTIMIZE": 44,
+    "QA_PASS": 619
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "128 TODO (48 P1, 80 P2), 15 BLOCKED; tiếp OPTIMIZE, cụm VNeID và nồng độ cồn. Chưa phát hành.",
+  "next_batch": "121 TODO gồm 44 P1, 77 P2; ưu tiên BLG-01888, nhóm nồng độ cồn, và Phụ lục I TT108 cho BLG-06190. 15 chặn; chưa phát hành.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL."
@@ -243,17 +243,17 @@
   "latest_pass": {
     "reviewed_baseline_urls": 8527,
     "reviewed_baseline_articles": 6320,
-    "new_articles_revised": 9,
-    "new_article_canonical_pass": 9,
+    "new_articles_revised": 7,
+    "new_article_canonical_pass": 7,
     "duplicate_distinct_intent_keep": 39,
     "content_fix_historical_flagged_ids_resolved": 78,
     "content_upgrade_historical_ids_with_evidence": 8,
-    "artifact": "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
-    "quality_gate_pr_233": "PASS 47254950215 đúng 2a098a5459d9942bbb1c74177cc723a57faf4dc8 (lô 17); kiểm riêng HEAD lô 18",
+    "artifact": "reports/factory/seo-master/autopilot/p1-p2-vneid-road-19-2026-12-04.md",
+    "quality_gate_pr_233": "PASS 47262467172 đúng 31a83525 (cha, lô 18); kiểm riêng HEAD lô 19",
     "workbook_regeneration": "25 sheets; opens successfully; owner decisions last",
     "new_legacy_link_articles": 18,
     "new_internal_links": 18,
-    "local_full_validation": "PASS (0 lỗi, 0 cảnh báo, live sitemap), lô 18",
+    "local_full_validation": "PASS (0 lỗi, 0 cảnh báo, live sitemap), lô 19",
     "local_soak": "PASS: 20 rounds, 1 hermetic suite",
     "working_tree_secret_scan": "PASS, 0 findings; latest changes must be rescanned before release",
     "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
@@ -790,5 +790,30 @@
     "total_distinct_articles_revised": 122,
     "report": "reports/factory/seo-master/autopilot/p1-p2-honda-alcohol-18-2026-12-04.md",
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-honda-alcohol-18-2026-12-04.json"
+  },
+  "p1_p2_vneid_road_19": {
+    "todo": 121,
+    "blocked": 15,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 44,
+        "BLOCKED": 4
+      },
+      "P2": {
+        "TODO": 77,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 129,
+    "report": "reports/factory/seo-master/autopilot/p1-p2-vneid-road-19-2026-12-04.md",
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-vneid-road-19-2026-12-04.json"
   }
 }
