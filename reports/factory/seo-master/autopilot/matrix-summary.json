@@ -1,66 +1,61 @@
 {
-  "counts": {
-    "classification": {
-      "BLOCKED": 16,
-      "CONTENT_UPGRADE": 1,
-      "DUPLICATE_REVIEW": 64,
-      "KEEP": 7708,
-      "LEGAL_REVIEW": 73,
-      "OPTIMIZE": 39,
-      "QA_PASS": 626
-    },
-    "execution_status": {
-      "BLOCKED": 16,
-      "DEPLOYED": 166,
-      "MONITORING": 7772,
-      "QA_PASS": 460,
-      "TODO": 113
-    },
-    "findings": {
-      "CANNIBALIZATION_LEAD": 50,
-      "CANNIBALIZATION_NEAR_TITLE": 64,
-      "CANNIBALIZATION_SUPPORT": 59,
-      "FRESHNESS_REVIEW_HIGH": 472,
-      "FROZEN_HOMEPAGE": 1,
-      "HAS_PRICE_NOTICE_LAYER": 9,
-      "META_GT_170_CHARS": 132,
-      "NO_BODY_INTERNAL_LINK": 194,
-      "NO_CONTENT_IMAGE": 5034,
-      "THIN_LT_800_WORDS": 1,
-      "TITLE_GT_70_CHARS": 3843
-    },
-    "issues": {
-      "CANNIBALIZATION_NEAR_TITLE": 60,
-      "CANNIBALIZATION_SUPPORT": 54,
-      "CONTENT_FIX_BLOCKED": 14,
-      "GSC_IMPRESSIONS_POS_GT_20": 11,
-      "GSC_QUERY_OVERLAP": 53,
-      "GSC_STRIKING_DISTANCE_5_20": 296,
-      "LEGAL_CLAIMS_UNVERIFIED": 115,
-      "OLD_URL_STUB_STILL_IN_GOOGLE": 766,
-      "THIN_CONTENT": 1
-    },
-    "page_type": {
-      "Home": 1,
-      "Hub": 56,
-      "Listing": 721,
-      "Page": 14,
-      "Pillar": 7,
-      "Post": 6320,
-      "RedirectStub": 1408
-    },
-    "priority": {
-      "P1": 382,
-      "P2": 1077,
-      "P3": 874,
-      "P4": 6194
-    }
+ "counts": {
+  "classification": {
+   "BLOCKED": 20,
+   "KEEP": 7709,
+   "QA_PASS": 833
   },
-  "gsc_window": "GSC 2026-10-08..2026-11-30 (lấy 2026-12-03)",
-  "posts": 6320,
-  "schema": "seo-master-matrix-summary/1",
-  "urls": 8527,
-  "urls_no_gsc_data": 3862,
-  "urls_with_gsc_rows": 4665,
-  "refresh_scope": "7 bài cập nhật, 1 owner gate; chưa tái đo GSC."
+  "execution_status": {
+   "BLOCKED": 16,
+   "DEPLOYED": 166,
+   "MONITORING": 7709,
+   "OWNER_REVIEW": 4,
+   "QA_PASS": 667
+  },
+  "findings": {
+   "CANNIBALIZATION_LEAD": 50,
+   "CANNIBALIZATION_NEAR_TITLE": 64,
+   "CANNIBALIZATION_SUPPORT": 59,
+   "FRESHNESS_REVIEW_HIGH": 475,
+   "FROZEN_HOMEPAGE": 1,
+   "HAS_PRICE_NOTICE_LAYER": 8,
+   "META_GT_170_CHARS": 132,
+   "NO_BODY_INTERNAL_LINK": 191,
+   "NO_CONTENT_IMAGE": 5057,
+   "THIN_LT_800_WORDS": 1,
+   "TITLE_GT_70_CHARS": 3871
+  },
+  "issues": {
+   "CANNIBALIZATION_NEAR_TITLE": 60,
+   "CANNIBALIZATION_SUPPORT": 54,
+   "CONTENT_FIX_BLOCKED": 12,
+   "GSC_IMPRESSIONS_POS_GT_20": 11,
+   "GSC_QUERY_OVERLAP": 53,
+   "GSC_STRIKING_DISTANCE_5_20": 296,
+   "LEGAL_CLAIMS_UNVERIFIED": 115,
+   "OLD_URL_STUB_STILL_IN_GOOGLE": 766,
+   "THIN_CONTENT": 1
+  },
+  "page_type": {
+   "Home": 1,
+   "Hub": 56,
+   "Listing": 726,
+   "Page": 14,
+   "Pillar": 7,
+   "Post": 6350,
+   "RedirectStub": 1408
+  },
+  "priority": {
+   "P1": 382,
+   "P2": 1014,
+   "P3": 937,
+   "P4": 6229
+  }
+ },
+ "gsc_window": "GSC 2026-10-08..2026-11-30 (lấy 2026-12-03)",
+ "posts": 6350,
+ "schema": "seo-master-matrix-summary/1",
+ "urls": 8562,
+ "urls_no_gsc_data": 3897,
+ "urls_with_gsc_rows": 4665
 }
