@@ -34,7 +34,7 @@
     "legal_source": true,
     "legal_disclaimer": true
   },
-  "word_count": 1349,
+  "word_count": 1328,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -49,7 +49,7 @@
   "legal": "PASS",
   "critical_failure": false,
   "source_path": "_posts/2026-10-17-uong-voi-roi-phong-xe-may-ve-ngay-cho-kip-truoc-khi-ngam-vi-sao-van-bi-do-ra-con.md",
-  "content_sha256": "1b603f3df57ee9fc7ee93f9ff890c5b45674fae3a4a32fef28a5389ef767aeac",
+  "content_sha256": "3aa090bd42b1ec2be05118647b184b457fec06dfa403b554f75eb6cd5d141cad",
   "matrix_row_sha256": "49c52b030ecf0c7290c2951749810656e9570b1df22ede868e7e9b31b2bcce7d",
   "result": "PASS",
   "grade": "EXCELLENT",
@@ -57,18 +57,18 @@
   "revision": {
     "schema": "revision/1",
     "kind": "content-revision",
-    "purpose": "seo-autopilot-ultra OVERLAP",
-    "reason": "Phần sửa đã qua phản biện độc lập (lô DUP-A và LEGAL-C) cho 2 bài PR #233 cũng sửa: chỉ giữ sửa có đoạn gốc còn nguyên và không mâu thuẫn bản PR #233",
-    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
-    "batch_id": "revise-20261204-seo-overlap",
-    "revised_at": "2026-12-04T07:27:10+00:00",
-    "previous_evidence_sha256": "bbde1d40e52ec744c72d13557841c7daea8a11fae51301d989a5d89ca04f30de",
-    "previous_content_sha256": "3aa090bd42b1ec2be05118647b184b457fec06dfa403b554f75eb6cd5d141cad",
+    "purpose": "Lô 20: vận hành xe, cầu Thanh Trì, dừng xe và rượu bia",
+    "reason": "Đối chiếu của Honda, QCVN, Sở Xây dựng và văn bản pháp lý chính thức.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: sửa TODO trong phạm vi, giữ trường khóa, không publish",
+    "batch_id": "20261204-p1-p2-traffic-alcohol-20",
+    "revised_at": "2026-12-04T05:40:14+00:00",
+    "previous_evidence_sha256": "a6f3212f269730052c7efbc96a5490d3ca7ffeeef77136aac9e591e46a608464",
+    "previous_content_sha256": "87d4e49156955d4e684b24dbfc6d05aae5113a6093dec358f9de0935bd79dcdc",
     "previous_matrix_row_sha256": "49c52b030ecf0c7290c2951749810656e9570b1df22ede868e7e9b31b2bcce7d",
-    "new_content_sha256": "1b603f3df57ee9fc7ee93f9ff890c5b45674fae3a4a32fef28a5389ef767aeac",
-    "edit_count": 2,
-    "edits_sha256": "800fd7713aeeeea5506f04f5ba31b19d93621742f1667d12d4acfefddda4c80f",
-    "chars_changed": 272,
+    "new_content_sha256": "3aa090bd42b1ec2be05118647b184b457fec06dfa403b554f75eb6cd5d141cad",
+    "edit_count": 7,
+    "edits_sha256": "076a49e1793baaa5f985fc95ceabc21a5971c4fc30d7217243c4edcc23785cd1",
+    "chars_changed": 1393,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
@@ -81,7 +81,7 @@
       "seo_min": 70
     },
     "tool": "scripts/factory/revise-published.py",
-    "tool_commit": "d17a22e6a23502acfb6de6273653c1598812ce86",
+    "tool_commit": "eb50ab81327c05bc1148adf7948bd5932518775a",
     "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
     "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
     "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
@@ -125,40 +125,6 @@
         "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
         "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
         "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at"
-      },
-      {
-        "schema": "revision/1",
-        "kind": "content-revision",
-        "purpose": "Lô 20: vận hành xe, cầu Thanh Trì, dừng xe và rượu bia",
-        "reason": "Đối chiếu của Honda, QCVN, Sở Xây dựng và văn bản pháp lý chính thức.",
-        "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: sửa TODO trong phạm vi, giữ trường khóa, không publish",
-        "batch_id": "20261204-p1-p2-traffic-alcohol-20",
-        "revised_at": "2026-12-04T05:40:14+00:00",
-        "previous_evidence_sha256": "a6f3212f269730052c7efbc96a5490d3ca7ffeeef77136aac9e591e46a608464",
-        "previous_content_sha256": "87d4e49156955d4e684b24dbfc6d05aae5113a6093dec358f9de0935bd79dcdc",
-        "previous_matrix_row_sha256": "49c52b030ecf0c7290c2951749810656e9570b1df22ede868e7e9b31b2bcce7d",
-        "new_content_sha256": "3aa090bd42b1ec2be05118647b184b457fec06dfa403b554f75eb6cd5d141cad",
-        "edit_count": 7,
-        "edits_sha256": "076a49e1793baaa5f985fc95ceabc21a5971c4fc30d7217243c4edcc23785cd1",
-        "chars_changed": 1393,
-        "previous_scores": {
-          "quality": 100,
-          "seo": 100,
-          "grade": "EXCELLENT"
-        },
-        "base": "INTACT",
-        "scorer": "operator-qa-deterministic-v1",
-        "thresholds": {
-          "quality_min": 75,
-          "seo_min": 70
-        },
-        "tool": "scripts/factory/revise-published.py",
-        "tool_commit": "eb50ab81327c05bc1148adf7948bd5932518775a",
-        "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
-        "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
-        "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
-        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-        "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
       }
     ]
   }

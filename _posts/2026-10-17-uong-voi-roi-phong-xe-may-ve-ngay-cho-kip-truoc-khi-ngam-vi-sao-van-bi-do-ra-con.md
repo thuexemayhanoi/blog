@@ -35,7 +35,7 @@ Không thể biết nồng độ đang tăng hay giảm chỉ từ thời điể
 
 **Không có mẹo làm hết cồn để lái.** Nếu cho rằng kết quả bị ảnh hưởng, trình bày với người kiểm tra và làm theo hướng dẫn. Đừng tự đặt thời gian chờ hoặc súc miệng để quyết định có thể lái xe. Dân trí ngày 12/10/2026 dẫn một trường hợp ở Hà Nội vẫn đo được 0,067 mg/lít khí thở sau 10 phút nghỉ.
 
-Báo chí cũng đưa tin một người đi xe máy ở Hà Nội nói chỉ uống khoảng một lon bia nhưng đo ra 0,5 mg/lít, thuộc khung nặng nhất (trên 0,4 mg/lít). Lời khai đó chưa được kiểm chứng, nhưng là lời nhắc đừng tin cảm giác "mới uống có một chút".
+Báo chí cũng đưa tin một người đi xe máy ở Hà Nội nói chỉ uống khoảng một lon bia nhưng đo ra 0,5 mg/lít, vượt khung nặng nhất. Lời khai đó chưa được kiểm chứng, nhưng là lời nhắc đừng tin cảm giác "mới uống có một chút".
 
 ## Giai đoạn cồn đang tăng và khả năng phán đoán
 
@@ -47,7 +47,7 @@ Gộp lại, có hai cái bẫy. Lên xe ngay khi cồn đang tăng nghĩa là m
 
 ## Luật không có khoảng "chưa ngấm"
 
-Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2, cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng tối thiểu. Với xe máy, Nghị định 168/2024/NĐ-CP, Điều 7, chia ba mức: tới 0,25 mg/lít khí thở bị trừ 4 điểm giấy phép lái xe; trên 0,25 tới 0,4 mg/lít trừ 10 điểm; trên 0,4 mg/lít bị tước giấy phép 22 tới 24 tháng. Nghị định 238/2026/NĐ-CP sửa đổi, bổ sung Nghị định 168 từ 15/08/2026 nhưng không đổi các khoản này. Xe có thể bị tạm giữ trước khi ra quyết định xử phạt (Điều 48). Mức phạt tiền ở bài [mức phạt nồng độ cồn xe máy mới nhất](/an-toan-phap-ly/2026/09/28/muc-phat-nong-do-con-xe-may-moi-nhat/ "Mức phạt nồng độ cồn xe máy mới nhất").
+Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2, cấm điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, không có ngưỡng tối thiểu. Với xe máy, Nghị định 168/2024/NĐ-CP, Điều 7, chia ba mức: tới 0,25 mg/lít khí thở bị trừ 4 điểm giấy phép lái xe; trên 0,25 tới 0,4 mg/lít trừ 10 điểm; trên 0,4 mg/lít bị tước giấy phép 22 tới 24 tháng. Xe có thể bị tạm giữ trước khi ra quyết định xử phạt (Điều 48). Mức phạt tiền ở bài [mức phạt nồng độ cồn xe máy mới nhất](/an-toan-phap-ly/2026/09/28/muc-phat-nong-do-con-xe-may-moi-nhat/ "Mức phạt nồng độ cồn xe máy mới nhất").
 
 Từ chối hay cố tình thổi hời hợt để kéo dài thời gian cũng không giúp gì: hành vi không chấp hành yêu cầu kiểm tra nằm cùng khoản với mức ba và cũng bị tước giấy phép 22 tới 24 tháng. Chi tiết ở bài [thổi hời hợt, nín thở hay từ chối thổi máy đo](/an-toan-phap-ly/2026/10/15/thoi-hoi-hot-nin-tho-hay-tu-choi-thoi-may-do-vi-sao-bi-coi-la-khong-chap-hanh-ki/ "Thổi hời hợt hay từ chối thổi máy đo").
 

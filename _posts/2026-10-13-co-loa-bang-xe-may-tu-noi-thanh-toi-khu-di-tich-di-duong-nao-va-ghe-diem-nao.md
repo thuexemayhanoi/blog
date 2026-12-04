@@ -45,10 +45,10 @@ Chuẩn bị nhỏ cho chuyến: mang nước vì khu rộng, đi bộ nhiều h
 
 ## Ghép điểm cùng hướng bắc
 
-Nửa ngày ở Cổ Loa ghép được thêm một điểm cùng hướng, dừng ăn tối ở ven hồ Đông Anh rồi về qua Nhật Tân, hoặc chạy tiếp sang một làng nghề gần đó nếu còn sức. Khách cần so kỹ các cung đường từ nội thành, kể cả cung đê sông Hồng, có thể đọc thêm bài [thành cổ Loa bằng xe máy từ nội thành](/du-lich/2026/10/11/thanh-co-loa-bang-xe-may-tu-noi-thanh-duong-di-va-nen-ghe-nhung-diem-nao/ "Thành cổ Loa bằng xe máy") để tham khảo thêm các điểm dừng giữa tuyến, vì bài đó gom cả chỗ ăn và giờ đẹp quanh khu.
+Nửa ngày ở Cổ Loa ghép được thêm một điểm cùng hướng, dừng ăn tối ở ven hồ Đông Anh rồi về qua Nhật Tân, hoặc chạy tiếp sang một làng nghề gần đó nếu còn sức. Khách thích trải nghiệm đường làng có thể đọc thêm bài [thành cổ Loa bằng xe máy từ nội thành](/du-lich/2026/10/11/thanh-co-loa-bang-xe-may-tu-noi-thanh-duong-di-va-nen-ghe-nhung-diem-nao/ "Thành cổ Loa bằng xe máy") để tham khảo thêm các điểm dừng giữa tuyến, vì bài đó gom cả chỗ ăn và giờ đẹp quanh khu.
 
 Ai đi nhóm hai xe trở lên thì thống nhất điểm gặp tại bãi gửi xe trung tâm, vì sóng điện thoại trong khu cây cổ thụ có chỗ yếu, gọi nhau giữa các điểm không phải lúc nào cũng xuyên. Chuyến về muộn nên mặc áo ấm mỏng, vì đoạn ven đê và đồng quanh Cổ Loa gió chiều nhanh hơn hẳn trong nội thành, nhất là vào mùa thu và đông.
 
 Về chiều, khúc ra khỏi khu di tích thường thoáng, nhưng khách đi sát tối nên bật đèn từ đoạn đường làng, vì vài khúc rẽ không có đèn đường và có xe tải chở rau chạy ngược chiều. Giữ xe ở số vừa trên các đoạn đường quanh đồng, vừa để né các ổ gà vừa kịp phản ứng khi có chó hoặc vịt băng qua đường, tình huống rất thường gặp ở vùng này.
 
-Với khách thuê xe theo ngày, chuyến Cổ Loa là kiểu đi nửa ngày ra ngoại thành vừa sức, miễn là xuất phát trước tám giờ và chốt giờ về trước khi trời tối hẳn. Cửa hàng Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên) mở cửa 09:00–21:00, không giao xe ngoài giờ, nên muốn đi sớm thì nhận xe từ chiều hôm trước. Để xem thêm các điểm bảo tàng và di tích quanh thành phố, vào mục [bảo tàng](/du-lich/bao-tang/ "Bảo tàng Hà Nội") hoặc trang chủ đề [du lịch](/du-lich/ "Du lịch Hà Nội") của trang.
+Với khách thuê xe theo ngày, chuyến Cổ Loa là kiểu đi nửa ngày ra ngoại thành vừa sức, miễn là xuất phát trước tám giờ và chốt giờ về trước khi trời tối hẳn. Để xem thêm các điểm bảo tàng và di tích quanh thành phố, vào mục [bảo tàng](/du-lich/bao-tang/ "Bảo tàng Hà Nội") hoặc trang chủ đề [du lịch](/du-lich/ "Du lịch Hà Nội") của trang.
