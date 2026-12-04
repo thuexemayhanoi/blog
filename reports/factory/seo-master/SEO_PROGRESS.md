@@ -214,6 +214,6 @@ Hàng đợi TODO trong phạm vi được phép: **0**. Phần còn lại là v
 
 ## Owner backlog sau PR #235 — 2026-12-04
 
-Đã đối soát 44 mục + 10 bài REVIEW; 22 thân bài qua canonical QA, không đổi trường khóa. Chi tiết: [sổ đối soát](autopilot/owner-closeout-235/dispositions.csv).
+Đã đối soát 44 mục + 10 bài REVIEW; 22 thân bài và 1 meta an toàn đã qua canonical QA; chỉ meta BLG-05025 được duyệt riêng thay đổi. Chi tiết: [sổ đối soát](autopilot/owner-closeout-235/dispositions.csv).
 
 Checkpoint mở, chưa nghiệm thu production. Không tính nghiệm thu cũ cho SHA mới.

@@ -933,11 +933,13 @@
     "state": "REVIEWED_AWAITING_RELEASE_QA",
     "scope_rows": 54,
     "article_bodies_revised": 22,
-    "canonical_qa_pass": 22,
+    "approved_meta_revised": 1,
+    "canonical_qa_pass": 23,
     "dispositions": {
-      "BLOCKED_SCOPE": 17,
+      "BLOCKED_SCOPE": 16,
       "BODY_PASS_OWNER_BLOCKED": 4,
       "QA_PASS": 19,
+      "META_PASS_OWNER_TITLE_BLOCKED": 1,
       "KEEP_POLICY": 4,
       "BLOCKED_REVIEW_TOOL": 10
     },
