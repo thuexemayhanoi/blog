@@ -14,7 +14,9 @@ article_id: BLG-02162
 writer: W1
 ---
 
-Canh kim xăng Honda Vision nghe như chuyện nhỏ, cho tới lúc xe giật cục rồi tắt máy giữa cầu vượt giờ tan tầm, hoặc trên đoạn đường vắng chẳng thấy bóng cây xăng nào. Xe ga nhỏ có bình xăng không lớn, người thuê lần đầu lại chưa quen nhịp tụt của kim, nên rất dễ đánh giá sai mình còn chạy được bao xa. Bài này giúp bạn đọc kim cho đúng, biết lúc nào nên rẽ vào cây xăng và tập một thói quen đủ đơn giản để không phải dắt xe giữa phố.
+Canh kim xăng Honda Vision theo hai mốc là đủ: kim xuống quanh nửa bình thì bắt đầu để ý cây xăng bên đường, kim gần vạch E thì vào ngay cây xăng đầu tiên trên đường đi. Trước chuyến ra ngoại thành, đổ đầy bình khi còn ở nội thành.
+
+Chuyện này nghe nhỏ, cho tới lúc xe giật cục rồi tắt máy giữa cầu vượt giờ tan tầm, hoặc trên đoạn đường vắng chẳng thấy bóng cây xăng nào. Xe ga nhỏ có bình xăng không lớn, người thuê lần đầu lại chưa quen nhịp tụt của kim, nên rất dễ đánh giá sai mình còn chạy được bao xa. Bài này giúp bạn đọc kim cho đúng, biết lúc nào nên rẽ vào cây xăng và tập một thói quen đủ đơn giản để không phải dắt xe giữa phố.
 
 ## Canh kim xăng Honda Vision: đọc kim cho đúng
 
@@ -37,7 +39,7 @@ Tuy vậy, nếu kim rơi nhanh bất thường kèm mùi xăng nồng hoặc v�
 
 ## Khi nào nên đổ xăng xe ga: theo kim và theo quãng đường
 
-Hai quy tắc dưới đây dùng cùng nhau sẽ hiệu quả hơn dùng riêng.
+Kim cho biết lúc nào cần đổ, còn quãng đường cho biết có nên đổ trước khi xuất phát hay không; dùng cả hai thì ít khi bị bất ngờ.
 
 **Theo kim.** Khi kim xuống quanh nửa bình, bắt đầu để ý cây xăng bên đường. Khi kim đã gần vạch E, rẽ vào cây xăng đầu tiên gặp được, không phải cây xăng tiện nhất. Sai lầm hay gặp là thấy cây xăng bên phải, kim đã thấp nhưng nghĩ "phía trước chắc còn", rồi đi mãi không gặp cây nào nữa.
 
@@ -72,7 +74,7 @@ Dấu hiệu thường thấy là máy hụt hơi, giật cục khi vặn ga, t�
 
 Nếu đây là lần đầu bạn thuê xe ga, bài về [dòng xe ga nhỏ gọn hợp với những ai ở Hà Nội](/chia%20s%E1%BA%BB/2026/09/18/thue-honda-vision-o-ha-noi/) giúp bạn làm quen trước với cách chọn xe. Còn riêng chuyện xăng, có mấy việc nên làm ngay từ lúc nhận xe:
 
-- **Chụp lại kim xăng lúc nhận xe.** Nếu bạn nhận xe ở Nguyễn Tú (112 Nguyễn Văn Cừ, Long Biên, mở cửa 09:00–21:00), hãy chụp kim và hỏi rõ cách tính xăng khi trả xe để hai bên cùng đối chiếu.
+- **Chụp lại kim xăng lúc nhận xe.** Nếu bạn nhận xe ở Nguyễn Tú (112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00), hãy chụp kim và hỏi rõ cách tính xăng khi trả xe để hai bên cùng đối chiếu.
 - **Hỏi cách mở nắp bình xăng** của chính chiếc xe bạn đi, vì mỗi đời xe ga một kiểu. Hỏi lúc nhận xe còn hơn loay hoay giữa cây xăng đông, và hỏi luôn loại xăng phù hợp.
 - **Làm đúng hướng dẫn của nhân viên cây xăng** về việc tắt máy, xuống xe và không dùng điện thoại khi đổ.
 

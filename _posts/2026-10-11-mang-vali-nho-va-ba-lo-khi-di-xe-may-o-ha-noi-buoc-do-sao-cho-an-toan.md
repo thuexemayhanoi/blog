@@ -15,7 +15,9 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Từ chuyện chuyển khách sạn, ghé chợ đêm mua sắm đến chở vali nhỏ ra bến xe, bài toán chở hành lý trên xe máy xuất hiện nhiều hơn bạn nghĩ khi du lịch Hà Nội. Xe máy du lịch không có cốp rộng như ô tô, và gần như mọi vết trầy, món đồ rơi hoặc cú ngã lúc mang đồ nặng đều bắt nguồn từ cách buộc và đặt chưa đúng. Bài viết này đi từ phân bố trọng lượng tới cách buộc từng loại đồ, kèm các thói quen nên bỏ.
+Chở hành lý trên xe máy an toàn gói trong ba việc: đặt đồ nặng thấp và sát giữa xe, buộc vali nhỏ lên xe máy bằng dây thun có móc chằng chữ thập vào khung sau, và đeo ba lô trước ngực thay vì sau lưng.
+
+Từ chuyện chuyển khách sạn, ghé chợ đêm mua sắm đến chở vali nhỏ ra bến xe, bài toán này xuất hiện nhiều hơn bạn nghĩ khi du lịch Hà Nội. Xe máy du lịch không có cốp rộng như ô tô, và gần như mọi vết trầy, món đồ rơi hoặc cú ngã lúc mang đồ nặng đều bắt nguồn từ cách buộc và đặt chưa đúng. Bài viết này đi từ phân bố trọng lượng tới cách buộc từng loại đồ, kèm các thói quen nên bỏ.
 
 ## Chở hành lý trên xe máy: phân bố trọng lượng trước tiên
 
@@ -27,7 +29,7 @@ Nguyên tắc hai: biết rõ giới hạn của xe và của mình. Xe máy thu
 
 Nếu buộc đồ lên yên sau, dùng dây thun có móc, chằng chữ thập qua thân vali rồi buộc vào hai điểm chắc chắn của xe như khung sau hoặc chân gác. Kéo thử từng nút dây trước khi lên xe: một dây lỏng sẽ tụt sau vài cú phanh. Không buộc gần ống xả, và chèn tấm bạt giữa vali và thân xe để sơn khỏi cạ trầy khi chạy đường dài.
 
-Với ba lô có dây đeo, nhiều người vắt dây qua gương rồi chạy đi: đó là cách nhanh nhất để mất đồ. Cách đúng là đeo ba lô theo hướng trước ngực, hoặc thắt hai dây đeo chéo qua vai rồi kẹp quai vào dây thun quanh thắt lưng. Nếu đi hai người, ba lô chuyển cho người ngồi sau ôm trước ngực là ổn nhất: vừa thấp trọng tâm, vừa trong tầm mắt cả hai.
+Khi mang ba lô đi xe máy, nhiều người vắt dây qua gương rồi chạy đi: đó là cách nhanh nhất để mất đồ. Cách đúng là đeo ba lô theo hướng trước ngực, hoặc thắt hai dây đeo chéo qua vai rồi kẹp quai vào dây thun quanh thắt lưng. Nếu đi hai người, ba lô chuyển cho người ngồi sau ôm trước ngực là ổn nhất: vừa thấp trọng tâm, vừa trong tầm mắt cả hai.
 
 Vali cứng nhỏ có hai bánh xe: đặt nằm, hai bánh hướng xuống, mặt phẳng của vali ép sát mặt yên, và chêm một tấm bạt giữa để khỏi xoay. Dây chằng nên đi qua vali theo chiều ngang thân xe chứ không phải chiều dọc, vì lực giật khi tăng tốc chủ yếu kéo đồ ra phía sau. Với xe có hộp sau cứng, vali nhỏ có thể nhét vào trong rồi khóa, đó là phương án sạch nhất nếu cửa hàng có sẵn.
 
@@ -49,6 +51,6 @@ Trường hợp hai người đi chung một xe và có thêm ba lô cùng túi:
 
 Cuối cùng, một lưu ý với xe số: đồ chở nhiều làm cú ra số ở đèn đỏ nặng hơn tay bạn quen, nên đạp côn dứt khoát hơn thường lệ. Với xe ga, phanh tay vẫn đủ, nhưng cho thêm khoảng cách với xe phía trước vì quán tính phanh của bạn sẽ sai một nhịp khi xe chở nặng.
 
-Tóm lại, chở hành lý an toàn là ba nhịp: xếp đúng trọng tâm, buộc bằng dây đúng cách và kiểm tra lại mỗi khi dừng. Chuyến du lịch không cần nhiều đồ theo bạn tới mọi chặng: gửi bớt vali lớn ở khách sạn cũ hoặc ở cửa hàng cho thuê xe cũng là một giải pháp đáng cân nhắc.
+Tóm lại, chở hành lý an toàn là ba nhịp: xếp đúng trọng tâm, buộc bằng dây đúng cách và kiểm tra lại mỗi khi dừng. Chuyến du lịch không cần nhiều đồ theo bạn tới mọi chặng: gửi bớt vali lớn ở khách sạn cũ hoặc ở cửa hàng cho thuê xe (nếu cửa hàng xác nhận nhận giữ) cũng là một giải pháp đáng cân nhắc.
 
-Thuê Xe Máy Hà Nội Nguyễn Tú đặt tại 112 Nguyễn Văn Cừ, phường Bồ Đề, quận Long Biên, Hà Nội. Cửa hàng mở từ 09:00 tới 21:00 hằng ngày, chuẩn bị sẵn dây buộc và tư vấn cách chở hành lý an toàn cho khách quốc tế; khi cần thuê xe, hãy gọi 0942 467 674.
+Thuê Xe Máy Hà Nội Nguyễn Tú đặt tại 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội. Cửa hàng mở từ 09:00 tới 21:00 hằng ngày và không giao xe ngoài giờ này; xe tay ga có cốp dưới yên như Honda Vision giá 200.000 đồng/ngày, cọc từ 4.000.000 đến 5.000.000 đồng; khi cần thuê xe, hãy gọi 0942 467 674.

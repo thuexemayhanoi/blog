@@ -13,7 +13,7 @@ child_id: C-KY-NANG-GUI-XE
 article_id: BLG-01037
 ---
 
-Đi phượt qua đêm bằng xe máy thì chuyện gửi xe khách sạn hay nhà nghỉ là việc không thể tránh. Nhiều người chăm chút chọn phòng mà quên hỏi bãi xe, đến nơi mới phát hiện xe phải đỗ vỉa hè trước cổng qua đêm. Kinh nghiệm dưới đây giúp bạn chủ động từ khâu đặt phòng đến khi rút xe sáng hôm sau, để chiếc xe máy thuê từ Hà Nội luôn nằm trong nơi an toàn.
+Gửi xe khách sạn hay nhà nghỉ an toàn khi đi xe máy qua đêm gói trong bốn việc: hỏi bãi xe và giá gửi ngay lúc đặt phòng, dắt xe xem bãi trước khi nhận phòng, khóa hai lớp, và mang đồ giá trị cùng mũ bảo hiểm lên phòng. Nhiều người chăm chút chọn phòng mà quên hỏi bãi xe, đến nơi mới phát hiện xe phải đỗ vỉa hè trước cổng qua đêm. Kinh nghiệm dưới đây giúp bạn chủ động từ khâu đặt phòng đến khi rút xe sáng hôm sau, để chiếc xe máy thuê từ Hà Nội luôn nằm trong nơi an toàn.
 
 ## Gửi xe khách sạn: hỏi rõ khi đặt phòng
 
@@ -35,7 +35,7 @@ Trước khi để xe qua đêm, rút hết đồ cá nhân khỏi cốp: giấy
 
 Về khóa xe, nên dùng hai lớp: một ổ khóa cổ có sẵn trên xe và một ổ khóa đĩa hoặc khóa chữ U mang theo. Khóa đĩa cài phía bánh trước, phần nan khóa quay vào trong để khó thao tác mở. Nhiều bạn đi phượt từ Hà Nội bằng xe thuê còn mang theo khóa dây dài để buộc xe vào cột hoặc ống nước trong bãi, cách này rất có ích ở những bãi xe thoáng.
 
-Với mũ bảo hiểm, nhiều người có thói quen treo lên gương hoặc để trên yên. Thói quen này vô tình tạo cơ hội cho kẻ nghịch đùa hoặc thất lạc. Mũ nên mang lên phòng, hoặc nếu tiện thì khóa dây mũ vào tay lái. Kinh nghiệm nhỏ này giúp bạn khỏi mất thời gian tìm mũ sáng hôm sau, hoặc tệ hơn là phải mượn tạm mũ cũ không vừa đầu.
+Với mũ bảo hiểm, nhiều người có thói quen treo lên gương hoặc để trên yên. Mũ để ngoài như vậy dễ bị lấy nhầm, bị nghịch hoặc rơi mất qua đêm. Mũ nên mang lên phòng, hoặc nếu tiện thì khóa dây mũ vào tay lái. Kinh nghiệm nhỏ này giúp bạn khỏi mất thời gian tìm mũ sáng hôm sau, hoặc tệ hơn là phải mượn tạm mũ cũ không vừa đầu.
 
 Ghi lại vị trí đỗ xe bằng điện thoại: chụp ảnh tổng thể bãi, chụp cận cảnh quanh xe mình kèm cột mốc gần nhất. Sau một đêm mệt, giữa hàng chục chiếc xe cùng màu, ảnh chụp giúp bạn tìm xe nhanh và cũng là bằng chứng hữu ích nếu có trục trặc phát sinh.
 

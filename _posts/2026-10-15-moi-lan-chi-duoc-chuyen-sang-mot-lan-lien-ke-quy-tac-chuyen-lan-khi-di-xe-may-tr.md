@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Đang chạy làn ngoài cùng bên phải trên một trục lớn ở Hà Nội, bạn chợt thấy biển chỉ hướng rẽ trái phía trước và muốn cắt chéo một mạch qua ba làn. Theo luật, mỗi lần chỉ được chuyển sang làn liền kề, rồi mới tính tiếp. Bài này đọc nguyên văn quy định, giải thích vì sao không được cắt chéo nhiều làn và cách chia một lần đổi hướng thành từng bước an toàn.
+Khi chuyển làn trên đường nhiều làn cùng chiều, yêu cầu bắt buộc là: mỗi lần chỉ chuyển sang làn liền kề, tại nơi cho phép, có tín hiệu báo trước và bảo đảm an toàn với xe xung quanh. Đó là khoản 2 Điều 13 Luật Trật tự, an toàn giao thông đường bộ. Bật xi nhan không cho phép chuyển nhiều làn cùng lúc; xi nhan chỉ là báo trước, người chuyển làn vẫn phải tự quan sát và giữ khoảng cách an toàn.
+
+Đang chạy làn ngoài cùng bên phải trên một trục lớn ở Hà Nội, bạn chợt thấy biển chỉ hướng rẽ trái phía trước và muốn cắt chéo một mạch qua ba làn. Theo luật, mỗi lần chỉ được chuyển sang làn liền kề, rồi mới tính tiếp.
 
 ## Khoản 2 Điều 13 nói gì
 
@@ -88,7 +90,7 @@ Trước mỗi lần chuyển làn, tự hỏi:
 3. Đã bật xi nhan đủ sớm chưa?
 4. Đã kiểm tra gương và điểm mù chưa?
 
-Một câu trả lời không chắc là đủ để ở lại làn cũ. Xe thuê cần hỗ trợ thì liên hệ Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00. Các quy tắc khác ở trang [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
+Một câu trả lời không chắc là đủ để ở lại làn cũ. Xe thuê cần hỗ trợ thì liên hệ Thuê Xe Máy Hà Nội Nguyễn Tú, 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, số 0942 467 674. Các quy tắc khác ở trang [quy định giao thông](/an-toan-phap-ly/quy-dinh-giao-thong/) và chuyên mục [an toàn và pháp lý](/an-toan-phap-ly/).
 
 ## Nguồn tham khảo
 

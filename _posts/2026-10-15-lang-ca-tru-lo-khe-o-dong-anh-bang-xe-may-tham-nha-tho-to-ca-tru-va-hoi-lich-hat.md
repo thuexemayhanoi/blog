@@ -15,7 +15,7 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Muốn nghe ca trù ở nơi người ta coi là đất tổ của nghề, nhiều người yêu nhạc cổ tìm về làng ca trù Lỗ Khê ở Đông Anh. Nhưng Lỗ Khê không phải nhà hát: không có suất diễn cố định, và đến vào ngày thường, rất có thể bạn chỉ thấy cổng nhà thờ tổ khép lại. Bài này giải thích vì sao Lỗ Khê gắn với tổ nghề, dịp nào có hát, cách hỏi lịch trước, đường xe máy từ Long Biên lên làng và cách ngồi nghe cho phải phép.
+Làng ca trù Lỗ Khê ở Đông Anh, nay thuộc xã Thư Lâm, là nơi có nhà thờ Ca công thờ tổ nghề ca trù, nên được người yêu nhạc cổ coi là đất tổ của nghề. Nhưng Lỗ Khê không phải nhà hát: không có suất diễn cố định, và đến vào ngày thường, rất có thể bạn chỉ thấy cổng nhà thờ tổ khép lại. Muốn nghe hát, hãy nhắm dịp giỗ tổ theo âm lịch hoặc hỏi lịch câu lạc bộ trước, rồi mới chạy xe máy từ Long Biên qua cầu Đuống, theo quốc lộ 3 cũ lên làng.
 
 ## Vì sao làng ca trù Lỗ Khê được gọi là đất tổ
 
@@ -63,7 +63,7 @@ Lưu ý lớn nhất: chạy cùng hướng với quốc lộ 3 cũ là cao tố
 
 ## Vào làng, để xe và ngồi nghe cho phải phép
 
-Đường trong làng hẹp, có ngõ cụt; giảm hẳn ga và bấm còi nhẹ ở góc khuất. Chỉ dựng xe trong sân di tích khi người trông cho phép; nếu không, gửi ở chỗ làng chỉ hoặc nhà dân nhận trông, khóa cổ, cất mũ vào cốp. Không dựng xe chắn cổng nhà thờ hay lối đi của người làng. Cách cân nhắc giữa gửi đầu làng và chạy vào ngõ có trong bài [gửi xe đầu làng hay chạy vào ngõ làng cổ](/du-lich/2026/10/13/gui-xe-dau-lang-hay-chay-vao-ngo-lang-co-cach-chon-khi-tham-lang-nghe/).
+Đường trong làng Lỗ Khê hẹp, có ngõ cụt; giảm hẳn ga và bấm còi nhẹ ở góc khuất. Chỉ dựng xe trong sân di tích khi người trông cho phép; nếu không, gửi ở chỗ làng chỉ hoặc nhà dân nhận trông, khóa cổ, cất mũ vào cốp. Không dựng xe chắn cổng nhà thờ hay lối đi của người làng. Cách cân nhắc giữa gửi đầu làng và chạy vào ngõ có trong bài [gửi xe đầu làng hay chạy vào ngõ làng cổ](/du-lich/2026/10/13/gui-xe-dau-lang-hay-chay-vao-ngo-lang-co-cach-chon-khi-tham-lang-nghe/).
 
 Trong nhà thờ, ăn mặc kín đáo, nói khẽ, tắt chuông điện thoại. Buổi hát thờ là nghi lễ chứ không phải tiết mục trình diễn:
 

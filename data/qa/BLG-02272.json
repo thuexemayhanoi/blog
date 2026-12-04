@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1142,
+  "word_count": 1137,
   "word_target": 1300,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,51 +47,44 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-11-chay-xe-mot-vong-ho-tay-lo-trinh-diem-dung-va-doan-de-ket.md",
-  "content_sha256": "7d2fa7635514d31547a7ecd627113ae932b759c775a33ded482262cb38b78678",
+  "content_sha256": "00a74ae6c9e86e881d73d01449a8da16c546ca8061db401787440ee273106b55",
   "matrix_row_sha256": "ab250b31a487ddc3cea365eab44c97432372b904a6733c03b61d5249053c29ff",
   "result": "PASS",
   "grade": "EXCELLENT",
   "published_at": "2026-10-11T11:54:50+00:00",
   "revision": {
     "schema": "revision/1",
-    "kind": "link-retarget",
-    "purpose": "internal-link-retarget",
-    "reason": "Tro lien ket noi bo thang toi URL moi (sau di tru slug d -> d, hoac them dau / cuoi) thay vi qua trang chuyen huong/301 cua may chu. Issue #77.",
-    "approval_ref": "chu-repo:chi-thi-2026-10-26-master-task-hoan-thanh-1410-url/issue-77 (session_01D88QamSe7ksLm1ZpE5Y7fT)",
-    "batch_id": "links-20261027-p07",
-    "revised_at": "2026-10-27T00:04:17+00:00",
-    "previous_evidence_sha256": "b4538b4863af256e36d9d35777ec0fc00fcb2cdaeb606a908c95462cd504fad7",
-    "previous_content_sha256": "6d9ece6f6ace331af9ead557ac1258ce7b0bc4a05de70dfe5bd6b716e0e6e0ff",
+    "kind": "content-revision",
+    "purpose": "seo-autopilot-ultra O4",
+    "reason": "Tối ưu thân bài theo truy vấn Search Console 08/10–30/11: đoạn mở đầu trả lời thẳng, phủ cách diễn đạt của truy vấn, sửa dữ kiện theo business-facts và nguồn đã đối chiếu; mọi sửa đã qua phản biện độc lập",
+    "approval_ref": "OWNER-SEO-CONTENT-AUTOPILOT-ULTRA-2026-11-29: chủ website giao tự chủ tối ưu nội dung theo lô (RESEARCH, OPTIMIZE, QA, MERGE, DEPLOY, VERIFY, CHECKPOINT), không duyệt từng bài; giữ title, meta description, permalink, canonical",
+    "batch_id": "revise-20261204-seo-o4",
+    "revised_at": "2026-12-04T07:25:22+00:00",
+    "previous_evidence_sha256": "5493a69ac02ab236208cbf8ae0b09797798159cc27050bafbbab4d0001bdecbe",
+    "previous_content_sha256": "7d2fa7635514d31547a7ecd627113ae932b759c775a33ded482262cb38b78678",
     "previous_matrix_row_sha256": "ab250b31a487ddc3cea365eab44c97432372b904a6733c03b61d5249053c29ff",
-    "new_content_sha256": "7d2fa7635514d31547a7ecd627113ae932b759c775a33ded482262cb38b78678",
-    "mapping_sha256": "2d8e3b4cec45c8f31e31c9ce93f8c5931578094a7a3c26351b319199a52eb170",
-    "links_retargeted": 5,
-    "targets": {
-      "/du-lich/2026/09/28/chay-vong-ho-tay-cung-uong-va-iem-dung/": 1,
-      "/du-lich/2026/09/28/cung-uong-chay-quanh-ho-tay-iem-dung-va-cho-gui-xe/": 1,
-      "/du-lich/2026/09/28/en-am-sen-tay-ho-bang-xe-may-gui-xe-va-uong-i/": 1,
-      "/du-lich/2026/09/28/en-chua-tran-quoc-bang-xe-may-gui-xe-va-uong-i/": 1,
-      "/du-lich/2026/09/28/gui-xe-khi-i-dao-bo-ho-tay/": 1
-    },
+    "new_content_sha256": "00a74ae6c9e86e881d73d01449a8da16c546ca8061db401787440ee273106b55",
+    "edit_count": 5,
+    "edits_sha256": "4a581352cacea4e143294bb9403edc9f31487e4982ab81e7da29d000043123b0",
+    "chars_changed": 182,
     "previous_scores": {
       "quality": 100,
       "seo": 100,
       "grade": "EXCELLENT"
     },
+    "base": "INTACT",
     "scorer": "operator-qa-deterministic-v1",
     "thresholds": {
       "quality_min": 75,
       "seo_min": 70
     },
-    "tool": "scripts/factory/migrate-slug-urls.py links-apply",
-    "tool_commit": "df50694d09de3b87c269d7e31d5b67d08302bcea",
-    "scorer_code_sha256": "b4a8836fab455ec134ecb2a01ebaa1ebce70e7a503a12e3fb00265e671d73201",
-    "business_facts_sha256": "2b9fe988a0199fb40834a6b14afd7497b9bbf53aff574c686a8d19b715dc7ac6",
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "bd0f3d53997803ac3c62bf1a2b0d2d9229c8ab81",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
     "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
-    "migrate_tool_sha256": "ddd2be356a2f313bf991d56eab56c101545909274cab45dcbb11e2039f5bcefd",
-    "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
-    "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
-    "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at",
     "history": [
       {
         "schema": "revision/1",
@@ -133,6 +126,47 @@
         "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
         "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
         "note": "chi doi URL (slug thieu chu d -> dung); than bai va moi dong front matter khac giu nguyen tung byte; scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at"
+      },
+      {
+        "schema": "revision/1",
+        "kind": "link-retarget",
+        "purpose": "internal-link-retarget",
+        "reason": "Tro lien ket noi bo thang toi URL moi (sau di tru slug d -> d, hoac them dau / cuoi) thay vi qua trang chuyen huong/301 cua may chu. Issue #77.",
+        "approval_ref": "chu-repo:chi-thi-2026-10-26-master-task-hoan-thanh-1410-url/issue-77 (session_01D88QamSe7ksLm1ZpE5Y7fT)",
+        "batch_id": "links-20261027-p07",
+        "revised_at": "2026-10-27T00:04:17+00:00",
+        "previous_evidence_sha256": "b4538b4863af256e36d9d35777ec0fc00fcb2cdaeb606a908c95462cd504fad7",
+        "previous_content_sha256": "6d9ece6f6ace331af9ead557ac1258ce7b0bc4a05de70dfe5bd6b716e0e6e0ff",
+        "previous_matrix_row_sha256": "ab250b31a487ddc3cea365eab44c97432372b904a6733c03b61d5249053c29ff",
+        "new_content_sha256": "7d2fa7635514d31547a7ecd627113ae932b759c775a33ded482262cb38b78678",
+        "mapping_sha256": "2d8e3b4cec45c8f31e31c9ce93f8c5931578094a7a3c26351b319199a52eb170",
+        "links_retargeted": 5,
+        "targets": {
+          "/du-lich/2026/09/28/chay-vong-ho-tay-cung-uong-va-iem-dung/": 1,
+          "/du-lich/2026/09/28/cung-uong-chay-quanh-ho-tay-iem-dung-va-cho-gui-xe/": 1,
+          "/du-lich/2026/09/28/en-am-sen-tay-ho-bang-xe-may-gui-xe-va-uong-i/": 1,
+          "/du-lich/2026/09/28/en-chua-tran-quoc-bang-xe-may-gui-xe-va-uong-i/": 1,
+          "/du-lich/2026/09/28/gui-xe-khi-i-dao-bo-ho-tay/": 1
+        },
+        "previous_scores": {
+          "quality": 100,
+          "seo": 100,
+          "grade": "EXCELLENT"
+        },
+        "scorer": "operator-qa-deterministic-v1",
+        "thresholds": {
+          "quality_min": 75,
+          "seo_min": 70
+        },
+        "tool": "scripts/factory/migrate-slug-urls.py links-apply",
+        "tool_commit": "df50694d09de3b87c269d7e31d5b67d08302bcea",
+        "scorer_code_sha256": "b4a8836fab455ec134ecb2a01ebaa1ebce70e7a503a12e3fb00265e671d73201",
+        "business_facts_sha256": "2b9fe988a0199fb40834a6b14afd7497b9bbf53aff574c686a8d19b715dc7ac6",
+        "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+        "migrate_tool_sha256": "ddd2be356a2f313bf991d56eab56c101545909274cab45dcbb11e2039f5bcefd",
+        "slugkit_sha256": "3ca830e9d1fe26935aafc87750f95908dbe3b5cb9aa92d2779157ef4e6b1ec4d",
+        "baseline_sha256": "6a91c1c7e18ad2b6c0a85d309ae9939cc91c06e54106bf22f46280194222197c",
+        "note": "chi doi DICH lien ket noi bo (chu lien ket, tieu de, # doan va moi byte khac giu nguyen); scored_at/published_at o cap tren giu moc lich su goc; cham diem doc lap luc revised_at"
       }
     ]
   }

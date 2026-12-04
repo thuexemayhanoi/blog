@@ -14,13 +14,13 @@ article_id: BLG-01991
 writer: W1
 ---
 
-Gửi xe ở sân vận động khi có sự kiện là bài toán hoàn toàn khác với ngày thường: bãi xe đông gấp nhiều lần, lối vào chật chội, và dòng người lấy xe sau sự kiện tạo áp lực lên mọi khâu từ giữ xe tới tìm lại xe. Chọn được chỗ gửi hợp lý ngay từ đầu giúp bạn tiết kiệm hàng chục phút đứng chờ và tránh rủi ro va quẹt khi ra về. Bài viết này giúp bạn biết cách chọn chỗ gửi xe ở sân vận động khi có sự kiện, từ cách chọn bãi, ghi nhớ vị trí cho tới lấy xe khuya; các thói quen gửi xe nói chung đã nằm trong mục [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
+Gửi xe ở sân vận động khi có sự kiện là bài toán hoàn toàn khác với ngày thường: bãi xe đông gấp nhiều lần, lối vào chật chội, và dòng người lấy xe sau sự kiện tạo áp lực lên mọi khâu từ giữ xe tới tìm lại xe. Chỗ nên chọn là bãi hơi xa cổng vào nhưng ra thẳng đường lớn, có hai hướng thoát và giữ xe tới khi hết sự kiện; chọn đúng từ đầu giúp bạn bớt hàng chục phút đứng chờ và tránh va quẹt khi ra về. Bài viết này giúp bạn biết cách chọn chỗ gửi xe ở sân vận động khi có sự kiện, từ cách chọn bãi, ghi nhớ vị trí cho tới lấy xe khuya; các thói quen gửi xe nói chung đã nằm trong mục [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
 
 ## Bãi xe sân vận động ngày đông khác thường ra sao
 
 Ngày có trận đấu hay buổi diễn, bãi xe sân vận động không còn là bãi thông thường. Xe xếp từ trong ra ngoài kín các hàng, lối đi giữa các hàng hẹp, người trông xe làm việc liên tục nên thường chỉ loay hoay hướng xe vào chỗ trống mà ít khi ghi chú từng xe. Điều đó nghĩa là trách nhiệm ghi nhớ vị trí xe thuộc về chính bạn, chứ không thể trông chờ vé gửi hay người trông nhớ giúp.
 
-Đông cũng đồng nghĩa rủi ro va quẹt nhỏ tăng lên: người dắt xe chen qua hàng kín, gương bị gập vội, chắn nồng cà vào xe cạnh. Những thiệt hại kiểu này khó truy ai có lỗi sau sự kiện, nên chủ động chọn vị trí ít bị chen là cách tự bảo vệ mình.
+Đông cũng đồng nghĩa rủi ro va quẹt nhỏ tăng lên: người dắt xe chen qua hàng kín, gương bị gập vội, chắn bùn cà vào xe cạnh. Những thiệt hại kiểu này khó truy ai có lỗi sau sự kiện, nên chủ động chọn vị trí ít bị chen là cách tự bảo vệ mình.
 
 ## Chọn bãi gửi xe theo hướng thoát ra
 
@@ -46,7 +46,7 @@ Xe dự kiến đứng nhiều tiếng giữa bãi đông nên hãy khóa cổ, 
 
 Sau sự kiện, dòng người đổ về bãi trong một khung ngắn, chờ chút cho bớt dòng cũng là một lựa chọn. Khi tới chỗ xe, soát quanh xe một vòng trước khi đề: gương, chắn, vết xước mới hai bên có không. Rà túi đồ, giấy tờ đầy đủ rồi mới dắt xe ra, tránh dựng xe giữa lối đi để lục túi khiến cả hàng bị tắc.
 
-Đường về khuya vắng hơn ban ngày nhưng đừng vì thế mà chạy nhanh. Người đi đường trong chặng này thường mỏi, một số người vừa qua sự kiện có uống thêm, và các ngã tư vắng dễ có người ôm vòng đèn đỏ. Chạy đều, giữ khoảng cách với nhóm xe đông, và nếu mệt thì nghỉ một nhịp ở điểm sáng đông người trước khi về tới nhà.
+Đường về khuya vắng hơn ban ngày nhưng đừng vì thế mà chạy nhanh. Người đi đường trong chặng này thường mỏi, một số người vừa qua sự kiện có uống thêm, và các ngã tư vắng dễ có người vượt đèn đỏ. Chạy đều, giữ khoảng cách với nhóm xe đông, và nếu mệt thì nghỉ một nhịp ở điểm sáng đông người trước khi về tới nhà.
 
 ## Nếu bãi quá đông hoặc hết chỗ
 

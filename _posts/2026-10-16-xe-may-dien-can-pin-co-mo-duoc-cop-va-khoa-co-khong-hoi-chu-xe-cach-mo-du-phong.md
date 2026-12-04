@@ -15,7 +15,7 @@ writer: W1
 writer_session: s-claudec-w1
 ---
 
-Áo mưa, ví, giấy tờ và cả cục sạc đều nằm trong cốp, còn pin thì vừa về 0. Lúc đó câu hỏi "xe máy điện hết pin mở cốp được không" không còn là chuyện lý thuyết. Câu trả lời phụ thuộc vào loại khóa của chiếc xe bạn thuê: có xe vẫn mở bằng chìa cơ bình thường, có xe mở yên bằng điện, có xe không có ổ khóa nào. Bài này giúp bạn biết xe mình thuộc loại nào và cần hỏi chủ xe những gì trước khi đi.
+Xe máy điện hết pin mở cốp được không, khi áo mưa, ví, giấy tờ và cả cục sạc đều nằm trong cốp? Câu trả lời phụ thuộc vào loại khóa của chiếc xe bạn thuê: có xe vẫn mở bằng chìa cơ bình thường, có xe mở yên bằng điện, có xe không có ổ khóa nào. Xe chìa cơ như VinFast Evo vẫn mở cốp và khóa cổ bằng tay khi pin cạn; với xe yên điện như VinFast Theon, tài liệu của hãng không nêu cách mở yên bằng cơ khí, nên hãy hỏi chủ xe trước khi đi.
 
 ## Xe máy điện hết pin mở cốp được không: tùy loại khóa
 

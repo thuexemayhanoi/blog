@@ -15,7 +15,9 @@ writer: W3
 writer_session: s-claude-w3
 ---
 
-Lọc nhớt xe máy khi nào thay là câu hỏi của người tự lo xe và cả người thuê dài hạn khi thấy bảng bảo dưỡng ghi cả dầu động cơ lẫn một hàng khác là lưới lọc dầu. Nhiều người nghĩ thay nhớt là xong, trong khi lưới hay bộ lọc trong máy có một mục riêng. Bài giải thích gọn lưới lọc nhớt và lọc ly tâm là gì, vì sao dễ bị bỏ quên và nên hỏi tiệm điều gì khi đến kỳ thay nhớt ở Hà Nội. Đây là mô tả chung, không thay lời của tiệm.
+Lọc nhớt xe máy khi nào thay không có mốc chung: lưới lọc và lọc ly tâm được kiểm tra, vệ sinh, còn lõi lọc thì thay, đều theo mốc ghi trong bảng bảo dưỡng của đúng đời xe. Thay nhớt và vệ sinh lưới lọc nhớt là hai việc riêng.
+
+Đây là câu hỏi của người tự lo xe và cả người thuê dài hạn khi thấy bảng bảo dưỡng ghi cả dầu động cơ lẫn một hàng khác là lưới lọc dầu. Nhiều người nghĩ thay nhớt là xong, trong khi lưới hay bộ lọc trong máy có một mục riêng. Bài giải thích gọn lưới lọc nhớt và lọc ly tâm là gì, vì sao dễ bị bỏ quên và nên hỏi tiệm điều gì khi đến kỳ thay nhớt ở Hà Nội. Đây là mô tả chung, không thay lời của tiệm.
 
 Bài không biết xe của bạn dùng loại lọc nào, đã được vệ sinh khi nào và không có thông số cho từng đời xe. Những điều thuộc về tiệm đều là điều xác nhận trực tiếp.
 
@@ -27,7 +29,7 @@ Bảng bảo dưỡng trong sách Air Blade bản Việt Nam có hàng lưới l
 
 ## Lưới lọc dầu: một hàng riêng bên cạnh hàng dầu động cơ
 
-Trong bảng của hai cuốn sách ấy, dầu động cơ và lưới lọc dầu là hai hàng khác nhau, mỗi hàng có ký hiệu và mốc riêng. Điều đó cho thấy hãng coi hai việc là hai việc: thay dầu là một việc, kiểm tra hoặc vệ sinh lưới là một việc khác.
+Lưới lọc nhớt xe máy, sách hãng gọi là lưới lọc dầu động cơ, là tấm lưới chắn đặt trong máy để giữ cặn bẩn lại khi nhớt đi qua. Trong bảng của hai cuốn sách ấy, dầu động cơ và lưới lọc dầu là hai hàng khác nhau, mỗi hàng có ký hiệu và mốc riêng. Điều đó cho thấy hãng coi hai việc là hai việc: thay dầu là một việc, kiểm tra hoặc vệ sinh lưới là một việc khác.
 
 Ký hiệu trong ô cho biết việc gì, kiểm tra, vệ sinh hay thay thế. Bài không đọc được ký hiệu của xe bạn; hãy xem chú giải ở chân bảng trong sách của đúng xe, rồi so mốc với số ODO.
 
@@ -74,7 +76,7 @@ Với xe thuê, bạn không tự làm việc này. Hãy chụp ảnh phiếu sa
 
 ## Báo tiệm: số liên hệ và giờ làm việc
 
-Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942467674. Xe của tiệm dùng loại lọc nhớt nào, mỗi lần thay nhớt có vệ sinh lưới không, ai làm và ghi phiếu ra sao: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00 và không giao hay nhận xe ngoài khung giờ này; số liên hệ là 0942 467 674. Xe của tiệm dùng loại lọc nhớt nào, mỗi lần thay nhớt có vệ sinh lưới không, ai làm và ghi phiếu ra sao: bài không có dữ kiện về chính sách của tiệm, hãy hỏi và xác nhận trực tiếp, nhắn tin để có bằng chứng. Gọi hay nhắn khi xe đã dừng hẳn ở chỗ an toàn; đang chạy thì không dùng điện thoại.
 
 Đây là thông tin chung, có thể thay đổi, không thay tư vấn pháp lý riêng. Xem thêm các bài khác trong chuyên mục [bảo dưỡng xe](/xe-may/bao-duong-xe/) và trang [xe máy](/xe-may/).
 

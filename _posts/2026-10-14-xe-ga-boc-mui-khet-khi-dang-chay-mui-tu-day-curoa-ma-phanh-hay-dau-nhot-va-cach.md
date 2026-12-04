@@ -15,7 +15,7 @@ writer: W2
 writer_session: s-claude-w2
 ---
 
-Đang chạy thì thấy xe ga có mùi khét, nhất là sau một đoạn leo dốc cầu, nửa tiếng nhích từng chút trong dòng xe kẹt hay một quãng phải bóp phanh liên tục, phần lớn người lái đều giật mình và không biết nên đi tiếp hay dừng. Mùi khét trên xe tay ga thường đến từ ba nguồn: dây curoa trong hộp truyền động, má phanh, và dầu nhớt dính lên chỗ nóng. Nhận ra đúng nguồn giúp bạn biết khi nào chỉ cần nghỉ cho máy nguội, khi nào phải dừng hẳn và báo tiệm.
+Đang chạy thì thấy xe ga có mùi khét, nhất là sau một đoạn leo dốc cầu, nửa tiếng nhích từng chút trong dòng xe kẹt hay một quãng phải bóp phanh liên tục, nên đi tiếp hay dừng? Mùi khét trên xe tay ga thường đến từ ba nguồn: dây curoa trong hộp truyền động, má phanh, và dầu nhớt dính lên chỗ nóng. Mùi nhẹ rồi nhạt dần khi xe chạy đều thường chỉ cần nghỉ cho máy nguội; mùi nhựa, mùi dây điện cháy hoặc có khói thì phải dừng hẳn, tắt máy và báo tiệm.
 
 ## Vì sao xe ga có mùi khét dễ hơn xe số
 
@@ -89,6 +89,6 @@ Phần lớn mùi khét có thể tránh bằng cách chạy hợp lý:
 
 Với xe thuê, hãy báo sớm: mô tả loại mùi, tình huống xuất hiện, xe đang ở đâu và dấu hiệu đi kèm. Đừng tự tháo nắp hộp số, tự chỉnh phanh hay mang xe vào tiệm sửa bất kỳ khi chưa trao đổi.
 
-Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở từ 09:00 đến 21:00. Phương án hỗ trợ, thời gian và chi phí nếu có đều được xác nhận trước với bạn. Trong lúc chờ, để xe ở chỗ an toàn và đứng ra khỏi lòng đường.
+Tiệm Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở từ 09:00 đến 21:00 và không giao xe ngoài giờ. Phương án hỗ trợ, thời gian và chi phí nếu có đều được xác nhận trước với bạn. Trong lúc chờ, để xe ở chỗ an toàn và đứng ra khỏi lòng đường.
 
 Tóm lại, xe ga có mùi khét không phải lúc nào cũng là hỏng, nhưng luôn là lời nhắc dừng lại quan sát. Mùi cao su sau dốc thường do dây curoa nóng, mùi gắt ở bánh là má phanh, mùi dầu kèm khói là nhớt; còn mùi nhựa, dây điện hay có khói thì dừng hẳn. Các bài khác về loại xe này nằm trong chuyên mục [xe tay ga](/xe-may/xe-ga/), còn tổng quan về [thuê và đi xe máy ở Hà Nội](/xe-may/) được gom ở trang chuyên mục chính.

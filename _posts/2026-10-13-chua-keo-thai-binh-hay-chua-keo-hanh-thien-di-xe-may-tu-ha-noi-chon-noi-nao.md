@@ -15,11 +15,11 @@ writer: W1
 writer_session: s-mistral-w1
 ---
 
-Nhiều người nghe chùa Keo mà lầm hai nơi: một chùa ở Thái Bình, một chùa ở Nam Định, hai ngôi cùng gốc dòng họ Keo nhưng mỗi nơi một dáng. Chuyến chùa Keo Thái Bình bằng xe máy từ Hà Nội là cung gần hơn, chừng một trăm cây số theo quốc lộ 1, trong khi chùa Keo Hành Thiện nằm sâu hơn phía Nam Định, thêm gần một tiếng đường. Ai chỉ có một ngày và muốn xem gác chuông gỗ nổi tiếng thì chọn Thái Bình; ai đã đi nhiều cung phía nam hoặc muốn tránh khu đông khách thì chọn Hành Thiện. Bài này đặt hai ngôi chùa cạnh nhau về đường đi, phần xem và khung giờ, để bạn chọn nhanh.
+Nhắc tới chùa Keo, nhiều người lầm giữa hai nơi: chùa Keo Thái Bình ở Vũ Thư và chùa Keo Hành Thiện ở Xuân Trường, Nam Định, cùng mang tên Keo, chung một gốc tích nhưng mỗi nơi một dáng. Chuyến chùa Keo Thái Bình bằng xe máy từ Hà Nội là cung gần hơn, chừng một trăm cây số theo quốc lộ 1, trong khi chùa Keo Hành Thiện nằm sâu hơn phía Nam Định, thêm gần một tiếng đường. Ai chỉ có một ngày và muốn xem gác chuông gỗ nổi tiếng thì chọn Thái Bình; ai đã đi nhiều cung phía nam hoặc muốn tránh khu đông khách thì chọn Hành Thiện. Bài này đặt hai ngôi chùa cạnh nhau về đường đi, phần xem và khung giờ, để bạn chọn nhanh.
 
 ## Chùa Keo Thái Bình bằng xe máy: tuyến và khung giờ
 
-Chùa Keo Thái Bình nằm ở khu vực Vũ Thư, cạnh thành phố Thái Bình, tuyến thuận nhất từ Hà Nội theo quốc lộ 1 qua khu Hà Nam, tới ngã rẽ về Thái Bình rồi bám biển chỉ dẫn vào chùa. Tổng quãng một chiều chừng một trăm cây số, đường lớn rộng gần hết tuyến, đoạn cuối qua đường đồng thưa xe. Khung giờ nên theo: rời Hà Nội sáu giờ sáng, ăn sáng giữa tuyến, tới chùa khoảng tám giờ rưỡi lúc khách thưa; xem chùa và phần vườn trong hơn hai tiếng; trưa ăn món cá ruộng ven thị xã; về Hà Nội trước bốn giờ chiều.
+Chùa Keo Thái Bình nằm ở khu vực Vũ Thư, cạnh thành phố Thái Bình. Đường đi chùa Keo Thái Bình thuận nhất từ Hà Nội là theo quốc lộ 1 qua khu Hà Nam, tới ngã rẽ về Thái Bình rồi bám biển chỉ dẫn vào chùa. Tổng quãng một chiều chừng một trăm cây số, đường lớn rộng gần hết tuyến, đoạn cuối qua đường đồng thưa xe. Khung giờ nên theo: rời Hà Nội sáu giờ sáng, ăn sáng giữa tuyến, tới chùa khoảng tám giờ rưỡi lúc khách thưa; xem chùa và phần vườn trong hơn hai tiếng; trưa ăn món cá ruộng ven thị xã; về Hà Nội trước bốn giờ chiều.
 
 Vé vào khu di tích được thu tại cổng, xe gửi ở bãi trước, phần bãi có người trông giữ. Cuối tuần khách đông hơn hẳn ngày thường, nên ai mê chụp kiến trúc nên đi ngày trong tuần, còn ai muốn chứng không khí hương khói của chùa vùng quê thì cuối tuần cũng đáng.
 

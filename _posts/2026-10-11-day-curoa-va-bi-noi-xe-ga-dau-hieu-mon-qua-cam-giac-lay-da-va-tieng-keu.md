@@ -14,7 +14,9 @@ article_id: BLG-02167
 writer: W1
 ---
 
-Dây curoa xe ga mòn hay bi nồi mòn hiếm khi báo trước bằng đèn cảnh báo, mà lộ ra qua cảm giác ì mỗi lần lấy đà và những tiếng kêu lạ dưới sàn xe. Nhiều người đi xe ga hằng ngày nghe thấy nhưng không biết tiếng đó từ đâu ra, nên cứ chạy tiếp cho tới khi xe yếu hẳn. Bài viết giúp bạn hiểu hai chi tiết này làm gì, mòn thì xe nói gì với bạn, và lúc nào nên báo cửa hàng thay vì chịu đựng.
+Dây curoa xe ga mòn thường lộ ra qua tiếng rít khi vặn ga mạnh và cảm giác trượt: tua máy tăng mà xe không đi tương ứng. Bi nồi mòn thì xe ì khi lấy đà từ vạch dừng và rung nhẹ ở dải ga nhỏ.
+
+Hai chi tiết này hiếm khi báo trước bằng đèn cảnh báo, mà lộ ra qua cảm giác ì mỗi lần lấy đà và những tiếng kêu lạ dưới sàn xe. Nhiều người đi xe ga hằng ngày nghe thấy nhưng không biết tiếng đó từ đâu ra, nên cứ chạy tiếp cho tới khi xe yếu hẳn. Bài viết giúp bạn hiểu hai chi tiết này làm gì, mòn thì xe nói gì với bạn, và lúc nào nên báo cửa hàng thay vì chịu đựng.
 
 ## Dây curoa và bi nồi làm gì dưới sàn xe ga
 

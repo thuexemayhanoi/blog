@@ -60,7 +60,7 @@ Nhiều người nghe truyền miệng rằng tắt máy khi chờ đèn đỏ s
 
 ## Xe thuê: theo dõi xăng và hỏi tiệm những gì
 
-Khi thuê dài ngày, hãy tập ghi lại: chụp đồng hồ xăng lúc nhận xe, rồi mỗi lần đổ xăng ghi ngày đổ và vị trí kim sau khi đổ. Sau vài lần, bạn tự thấy xe hao nhanh hay chậm theo từng kiểu lịch trình.
+Khi thuê dài ngày, hãy tập ghi lại: chụp đồng hồ xăng lúc nhận xe, rồi mỗi lần đổ xăng ghi ngày đổ và vị trí kim sau khi đổ. Muốn biết mức tiêu hao xăng xe 50cc của chính chiếc xe đang thuê, hãy đổ đầy bình hai lần, ghi số km trên đồng hồ quãng đường mỗi lần, rồi lấy số km chạy được chia cho số lít đổ lần sau. Sau vài lần, bạn tự thấy xe hao nhanh hay chậm theo từng kiểu lịch trình.
 
 Đồng hồ xăng chỉ để tham khảo: kim có thể dao động khi xe nghiêng, xuống dốc hay phanh gấp. Hãy đọc kim lúc xe đứng thẳng và khóa điện đang bật. Cách đọc đồng hồ và chọn loại xăng cho xe thuê có trong bài [xe 50cc nên đổ xăng loại nào](/xe-may/2026/10/14/xe-50cc-nen-do-xang-loai-nao-doc-nap-binh-chon-cot-xang-va-luu-y-voi-xe-dang-thu/).
 
@@ -71,7 +71,7 @@ Những điều nên hỏi và xác nhận trực tiếp với tiệm:
 - Ai trả tiền xăng trong thời gian thuê, và nếu có tính thêm khi trả xe thì tính ra sao.
 - Mức hao thường thấy của chính chiếc xe đó, nếu tiệm biết.
 
-Giá thuê xe 50cc cũng xác nhận trực tiếp, bài này không nêu. Nên nhắn lại những điều đã thống nhất để hai bên cùng có bằng chứng.
+Xe tay ga 50cc ở Nguyễn Tú thuê 200.000 đồng/ngày, cọc 4.000.000 đồng; giá tuần và tháng báo riêng khi đặt xe. Nên nhắn lại những điều đã thống nhất để hai bên cùng có bằng chứng.
 
 Tiệm ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 đến 21:00 và không giao hay nhận xe ngoài giờ này; thời gian và chi phí giao nhận cần xác nhận trước khi đặt. Câu hỏi nào về xăng của chiếc xe sắp nhận, gọi 0942467674 trong giờ mở cửa.
 
