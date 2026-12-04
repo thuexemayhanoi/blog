@@ -171,3 +171,7 @@ Sửa 3 TODO P1, khắc phục hồi quy ISS-03 ngoài hàng gốc và xác minh
 ## Lô 17 (04/12/2026): đường đi, giấy tờ và sát hạch
 
 Đóng sáu TODO và chuyển hai mục ngoài quyền sang bảng chờ, trong đó một bài đã đính chính thân. Còn 136 TODO và 15 BLOCKED. Xem [nguồn và bằng chứng](autopilot/p1-p2-travel-papers-17-2026-12-04.md). Chưa phát hành.
+
+## Lô 18 (04/12/2026): Honda, gửi xe và nồng độ cồn
+
+Đóng 8 TODO, còn 128 (48 P1, 80 P2) và 15 BLOCKED. [Nguồn và QA](autopilot/p1-p2-honda-alcohol-18-2026-12-04.md). Chưa phát hành.

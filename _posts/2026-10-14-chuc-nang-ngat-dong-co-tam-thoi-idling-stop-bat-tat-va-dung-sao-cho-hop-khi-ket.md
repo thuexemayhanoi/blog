@@ -25,15 +25,15 @@ Idling stop, tiếng Việt hay gọi là ngắt động cơ tạm thời, là c
 
 Mục đích chính là bớt tốn xăng và bớt khí thải, tiếng ồn trong lúc chờ đèn đỏ hay dừng đón người. Trên những xe có chức năng này, việc nổ lại thường êm và nhanh, nên nếu không để ý đèn báo, nhiều người không nhận ra máy vừa tắt.
 
-Chức năng này thường không kích hoạt ngay khi vừa nổ máy. Trên nhiều đời xe, máy cần đủ ấm và xe phải chạy được một đoạn trước đó. Vì thế buổi sáng mới dắt xe ra khỏi nhà, có thể xe chưa tự ngắt; chạy một lúc thì mới thấy.
+Chức năng này thường không kích hoạt ngay khi vừa nổ máy. Ví dụ Vision 2026: phải khởi động bằng nút đề, máy đủ ấm và xe đã chạy trên 10 km/h. Các dòng khác xem sách của đúng đời xe. Vì thế buổi sáng mới dắt xe ra khỏi nhà, có thể xe chưa tự ngắt; chạy một lúc thì mới thấy.
 
 ## Nhận biết xe đang ở chế độ ngắt động cơ tạm thời
 
 Dấu hiệu dễ thấy nhất là đèn báo trên đồng hồ. Thông thường:
 
-- **Đèn sáng đứng** khi công tắc đang bật, nghĩa là chức năng sẵn sàng.
+- **Đèn sáng đứng** khi hệ thống đã sẵn sàng, không chỉ vì công tắc đang bật.
 - **Đèn nháy** khi máy đã được ngắt tạm thời, xe đang chờ bạn vặn ga.
-- **Đèn tắt** khi công tắc đang ở vị trí tắt chức năng.
+- **Đèn tắt** khi chức năng tắt hoặc chưa đáp ứng điều kiện kích hoạt.
 
 Cách hiển thị cụ thể có thể khác theo đời xe, nên lúc nhận xe hãy nhìn đồng hồ cùng nhân viên và hỏi đèn nào là đèn này.
 
@@ -53,7 +53,7 @@ Nếu bạn không muốn dùng chức năng này, cứ để công tắc ở v�
 
 ## Khi nào nên dùng, khi nào nên tắt khi kẹt xe
 
-Idling stop hợp nhất với những lần dừng hẳn và đủ lâu: chờ đèn đỏ dài ở nút giao Kim Mã, Ngã Tư Sở, hay dừng trước cổng trường chờ đón con. Máy im, xe đỡ tốn xăng, người ngồi trên xe cũng bớt nóng vì không có hơi máy phả lên.
+Idling stop hợp nhất với những lần dừng hẳn và đủ lâu: chờ đèn đỏ khi vẫn ngồi trên xe. Nếu rời xe hoặc chờ lâu ở chỗ đỗ, tắt khóa điện hẳn. Máy im, xe đỡ tốn xăng, người ngồi trên xe cũng bớt nóng vì không có hơi máy phả lên.
 
 Ngược lại, có những lúc nên tắt idling stop khi kẹt xe:
 
@@ -68,7 +68,7 @@ Không có quy tắc cứng; cứ thấy mình phải để ý tới chức năn
 
 ## Những hiểu lầm thường gặp với xe thuê
 
-**Xe im máy ở đèn đỏ là xe hỏng.** Không phải. Nhìn đèn báo trước. Nếu đèn đang nháy, vặn ga nhẹ là xe chạy. Đừng vội bấm đề hay xuống xe.
+**Xe im máy ở đèn đỏ là xe hỏng.** Không phải. Nhìn đèn báo trước. Nếu đèn đang nháy, động cơ có thể khởi động khi vặn ga. Chỉ vặn ga khi có thể đi an toàn, không thử ga khi đang dừng.
 
 **Đã tắt máy rồi thì xuống xe được.** Khi xe đang tạm ngắt, máy chưa tắt hẳn. Muốn dừng lâu hoặc rời xe, hãy tắt bằng núm hoặc chìa như bình thường và gạt chân chống.
 

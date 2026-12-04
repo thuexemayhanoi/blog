@@ -5,16 +5,16 @@
       "CONTENT_UPGRADE": 1,
       "DUPLICATE_REVIEW": 64,
       "KEEP": 7708,
-      "LEGAL_REVIEW": 82,
-      "OPTIMIZE": 53,
-      "QA_PASS": 604
+      "LEGAL_REVIEW": 79,
+      "OPTIMIZE": 48,
+      "QA_PASS": 612
     },
     "execution_status": {
       "BLOCKED": 15,
       "DEPLOYED": 166,
       "MONITORING": 7772,
-      "QA_PASS": 438,
-      "TODO": 136
+      "QA_PASS": 446,
+      "TODO": 128
     },
     "findings": {
       "CANNIBALIZATION_LEAD": 50,
@@ -62,5 +62,5 @@
   "urls": 8527,
   "urls_no_gsc_data": 3862,
   "urls_with_gsc_rows": 4665,
-  "refresh_scope": "Lô 17: đối chiếu 8 ID, QA cả 7 thân sửa, giữ snapshot GSC trước."
+  "refresh_scope": "Lô 18: tám URL chỉnh thân và QA bản dựng; giữ số GSC cũ"
 }

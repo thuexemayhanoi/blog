@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 1344,
+  "word_count": 1337,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-10-15-can-so-xe-so-bi-long-ro-hoac-khong-tu-bat-ve-sau-khi-dap-kiem-tra-nhanh-va-cach.md",
-  "content_sha256": "bc73be3b79da7a7e3b870bdcfef39b4ae71b4ffa11a409cc632e7a6d7231e29a",
+  "content_sha256": "2c9200279d036c02fd069a00ac1148b8f8d42edc9c5fed97ad52209c61144d26",
   "matrix_row_sha256": "21238388dda6cc1ef94bc0f4caea4274347b761743a1c42727766a13e2aecb7d",
   "result": "PASS",
   "grade": "EXCELLENT",
-  "published_at": "2026-10-17T02:27:18+00:00"
+  "published_at": "2026-10-17T02:27:18+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Lô 18: sửa hướng dẫn vận hành, gửi xe và luật nồng độ cồn",
+    "reason": "Đối chiếu Honda, Điều 18 và Điều 9 luật giao thông, NĐ168 đã sửa, NIAAA/CDC. Chỉ chỉnh thân bài.",
+    "approval_ref": "Chủ duyệt FINAL SEO AUTOPILOT ULTRA 04/12/2026 07:36 ICT: OPTIMIZE, pháp lý và sửa nội dung, không đổi trường khóa",
+    "batch_id": "20261204-p1-p2-honda-alcohol-18",
+    "revised_at": "2026-12-04T03:37:55+00:00",
+    "previous_evidence_sha256": "3f959ece999bf70203e1a00b67cefe40c29481501069d77f794266433db0417c",
+    "previous_content_sha256": "bc73be3b79da7a7e3b870bdcfef39b4ae71b4ffa11a409cc632e7a6d7231e29a",
+    "previous_matrix_row_sha256": "21238388dda6cc1ef94bc0f4caea4274347b761743a1c42727766a13e2aecb7d",
+    "new_content_sha256": "2c9200279d036c02fd069a00ac1148b8f8d42edc9c5fed97ad52209c61144d26",
+    "edit_count": 2,
+    "edits_sha256": "0ccf76106d772b2c38f08c66a629a2197fb4dbe396279163d07a4f11f26d52a4",
+    "chars_changed": 614,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 100,
+      "grade": "EXCELLENT"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "2a098a5459d9942bbb1c74177cc723a57faf4dc8",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "2e097a6d3fdde24b9fbd0427863ff65ede77918a38c700ed9c26862e89f5cf22",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

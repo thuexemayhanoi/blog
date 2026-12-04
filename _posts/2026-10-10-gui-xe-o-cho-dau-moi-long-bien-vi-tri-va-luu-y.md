@@ -25,19 +25,19 @@ Một điểm nữa: chợ đầu mối vắng dần sau buổi sáng, nên nế
 
 ## Vị trí gửi xe quanh chợ đầu mối Long Biên
 
-Bãi giữ xe ở chợ đầu mối thường mở ở khu vực quanh các cổng chính và dải lề đường giáp chợ. Vì chợ có nhiều lối vào, nên chọn bãi gần cổng vào gian hàng mình cần, đừng thấy bãi đầu tiên là gửi rồi đi bộ vòng vèo cùng hai tay hàng.
+Khi đến chợ, hỏi người trực điểm gửi xe hợp lệ đang mở và kiểm giá, giờ lấy xe trước khi gửi. Lề đường sát chợ không mặc nhiên là nơi được đỗ. Vì chợ có nhiều lối vào, nên chọn bãi gần cổng vào gian hàng mình cần, đừng thấy bãi đầu tiên là gửi rồi đi bộ vòng vèo cùng hai tay hàng.
 
-Khi chọn chỗ trong bãi, ưu tiên vị trí cách mép đường chừng vài bước xe, tránh gửi sát luồng xe tải đang dỡ hàng. Nhìn nhanh chốt giữ xe: bãi có người ngồi thường xuyên, có mái che và biển niêm yết giá là điểm cộng, nhất là vào những sáng trời nồm ẩm mặt đường trơn. Nếu bãi đầy, chớ nắc xe chen lên vỉa hè chắn lối đi: chợ đầu mối luôn có thêm bãi ven đường, đi bộ thêm một phút còn hơn gây ách tắc cả luồng xe phía sau.
+Khi chọn chỗ trong bãi, ưu tiên vị trí cách mép đường chừng vài bước xe, tránh gửi sát luồng xe tải đang dỡ hàng. Nhìn nhanh chốt giữ xe: bãi có người ngồi thường xuyên, có mái che và biển niêm yết giá là điểm cộng, nhất là vào những sáng trời nồm ẩm mặt đường trơn. Nếu bãi đầy, chớ nắc xe chen lên vỉa hè chắn lối đi: hỏi điểm gửi hợp lệ khác đang mở, tránh dừng ở lối xe tải ra vào.
 
 Ngoài bãi có người trông, nhiều nhà dân quanh chợ cũng mở dịch vụ gửi xe trong ngõ hoặc sân nhà. Đây thường là lựa chọn yên tĩnh hơn, xe ít bị cạ xát, nhưng cũng nên hỏi rõ giờ đóng cửa: nhiều ngõ đóng sớm hơn bãi chính, nếu đi chợ lâu mà về muộn có thể phải chờ chủ nhà mới lấy được xe.
 
 ## Cách giữ xe và giữ đồ khi đi chợ sớm
 
-Trong bãi đông, khóa cổ xe và rút chìa theo người là bắt buộc, có thể khóa thêm khóa từ cho yên tâm. Lấy vé xong nên xem kỹ số vé và vị trí xe, chụp lại nếu hay quên; nhiều bãi không trả xe khi vé mất mà không có gì để đối chiếu, nên giữ vé cẩn thận như giữ tiền lẻ.
+Trong bãi đông, nên khóa cổ xe và mang chìa theo người, có thể khóa thêm khóa từ cho yên tâm. Lấy vé xong nên xem kỹ số vé và vị trí xe, chụp lại nếu hay quên; nhiều bãi không trả xe khi vé mất mà không có gì để đối chiếu, nên giữ vé cẩn thận như giữ tiền lẻ.
 
 Đi chợ sớm thường mua nhiều: chia đồ vào giỏ mang trước, đồ nặng cột chắc chắn vào giá xe, không treo lủng lẳng vào tay lái. Trong bãi chật chội, người dắt xe chỉ nhìn lối đi chứ khó để ý giỏ hàng chĩa ra, nên một vòng chèn thêm cọt keo có khi làm văng cả giỏ. Buổi sáng sớm trời ẩm, mặt bãi gạch ẩm cũng trơn, đi chậm và không bóp phanh gấp khi dắt xe ra. Sáng sớm trời âm ẩm cũng là lúc mặt đường trơn, ai đi từ xa có thể xem thêm cách [đi xe máy trong mưa phùn](/ky-nang/2026/10/10/di-xe-may-trong-mua-phun-can-de-y-gi/) để chủ động hơn. Tổng hợp các lưu ý giữ xe ở nơi đông người được ghi trong mục [gửi xe và giữ xe](/ky-nang/gui-xe-va-giu-xe/).
 
-Mũ bảo hiểm nên cầm theo người thay vì để lồng lôn trên xe, vì ở bãi đông, mũ của người khác bị nhầm hoặc thiếu là chuyện thường. Trang phục đi chợ sớm nên gọn gàng: áo vạt rộng dễ vướng gác xe và giỏ hàng khi dắt xe trong lối đi hẹp. Với ai đi chợ bằng xe tay ga, cốp dưới yên là chỗ hợp lý cho ví và điện thoại; đồ mua nên phân loại trước khi chất, đồ dễ vỡ để trên cùng.
+Mũ bảo hiểm nên cầm theo người thay vì để lồng lôn trên xe, vì ở bãi đông, mũ của người khác bị nhầm hoặc thiếu là chuyện thường. Trang phục đi chợ sớm nên gọn gàng: áo vạt rộng dễ vướng gác xe và giỏ hàng khi dắt xe trong lối đi hẹp. Với ai đi chợ bằng xe tay ga, nên mang ví và điện thoại theo người, không để lại trong cốp; đồ mua nên phân loại trước khi chất, đồ dễ vỡ để trên cùng.
 
 ## Thuê xe máy để đi chợ Long Biên từ quận khác
 

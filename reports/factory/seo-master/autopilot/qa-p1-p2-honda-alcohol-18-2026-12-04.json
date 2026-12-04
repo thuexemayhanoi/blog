@@ -1,0 +1,142 @@
+{
+  "parent_sha": "2a098a5459d9942bbb1c74177cc723a57faf4dc8",
+  "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
+  "prior_quality_gate": {
+    "head": "2a098a5459d9942bbb1c74177cc723a57faf4dc8",
+    "id": 47254950215,
+    "conclusion": "success"
+  },
+  "canonical": {
+    "backup": "reports/qa-audit/revise/20261204-p1-p2-honda-alcohol-18.json",
+    "active_backups": 24,
+    "unique_ids": 101
+  },
+  "full_validation": {
+    "scope": "full",
+    "sections_run": [
+      "required_files",
+      "taxonomy",
+      "inventory_structure",
+      "inventory_legacy_urls",
+      "live_sitemap",
+      "layout_data",
+      "hubs",
+      "state_report",
+      "matrix_structure",
+      "slug_policy",
+      "matrix_legacy_inventory",
+      "matrix_published_files",
+      "qa_evidence",
+      "writer_registry"
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "blocked": 0,
+    "expect_txn_phase": null
+  },
+  "render": {
+    "BLG-01850": {
+      "url": "/ky-nang/2026/10/10/gui-xe-o-cho-dau-moi-long-bien-vi-tri-va-luu-y/",
+      "canonical": "https://blog.thuexemaynguyentu.com/ky-nang/2026/10/10/gui-xe-o-cho-dau-moi-long-bien-vi-tri-va-luu-y/",
+      "h1_count": 1,
+      "terms": [
+        "điểm gửi xe hợp lệ đang mở",
+        "không để lại trong cốp"
+      ]
+    },
+    "BLG-02348": {
+      "url": "/ky-nang/2026/10/11/dung-chan-chong-giua-xe-may-cach-lam-cho-nguoi-nho-con-khong-can-gong-suc/",
+      "canonical": "https://blog.thuexemaynguyentu.com/ky-nang/2026/10/11/dung-chan-chong-giua-xe-may-cach-lam-cho-nguoi-nho-con-khong-can-gong-suc/",
+      "h1_count": 1,
+      "terms": [
+        "tay phải giữ tay dắt sau",
+        "Không mượn đà",
+        "đổi sang chỗ đỗ bằng phẳng"
+      ]
+    },
+    "BLG-03114": {
+      "url": "/xe-may/2026/10/14/chuc-nang-ngat-dong-co-tam-thoi-idling-stop-bat-tat-va-dung-sao-cho-hop-khi-ket/",
+      "canonical": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/14/chuc-nang-ngat-dong-co-tam-thoi-idling-stop-bat-tat-va-dung-sao-cho-hop-khi-ket/",
+      "h1_count": 1,
+      "terms": [
+        "xe đã chạy trên 10 km/h",
+        "không chỉ vì công tắc đang bật",
+        "tắt khóa điện hẳn"
+      ]
+    },
+    "BLG-03884": {
+      "url": "/xe-may/2026/10/15/do-xang-honda-vision-thue-mo-yen-bang-chia-hoac-num-khoa-thong-minh-tim-nap-binh/",
+      "canonical": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/15/do-xang-honda-vision-thue-mo-yen-bang-chia-hoac-num-khoa-thong-minh-tim-nap-binh/",
+      "h1_count": 1,
+      "terms": [
+        "Không đổ vượt mép dưới cổ bình",
+        "hai dấu mũi tên thẳng hàng",
+        "Không nổ máy khi xăng chưa được xử lý"
+      ]
+    },
+    "BLG-04959": {
+      "url": "/xe-may/2026/10/15/can-so-xe-so-bi-long-ro-hoac-khong-tu-bat-ve-sau-khi-dap-kiem-tra-nhanh-va-cach/",
+      "canonical": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/15/can-so-xe-so-bi-long-ro-hoac-khong-tu-bat-ve-sau-khi-dap-kiem-tra-nhanh-va-cach/",
+      "h1_count": 1,
+      "terms": [
+        "giảm ga trước khi sang số",
+        "không chạy thử ngoài đường"
+      ]
+    },
+    "BLG-04437": {
+      "url": "/an-toan-phap-ly/2026/10/15/uong-bia-khong-con-roi-lai-xe-may-loai-ghi-00-va-loai-duoi-05-co-khac-nhau-khi-d/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/15/uong-bia-khong-con-roi-lai-xe-may-loai-ghi-00-va-loai-duoi-05-co-khac-nhau-khi-d/",
+      "h1_count": 1,
+      "terms": [
+        "không phải là công bố 0,0%",
+        "không phải kết quả kiểm tra của người lái"
+      ]
+    },
+    "BLG-05139": {
+      "url": "/an-toan-phap-ly/2026/10/17/lo-uong-phai-nuoc-trai-cay-tra-pha-ruou-o-bua-tiec-phat-hien-minh-da-co-con-thi/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/17/lo-uong-phai-nuoc-trai-cay-tra-pha-ruou-o-bua-tiec-phat-hien-minh-da-co-con-thi/",
+      "h1_count": 1,
+      "terms": [
+        "không phải mức được phép",
+        "Không dùng phép tính theo số ly hoặc số giờ",
+        "Không mặc định sáng hôm sau đã lái được"
+      ]
+    },
+    "BLG-05140": {
+      "url": "/an-toan-phap-ly/2026/10/17/cocktail-ngot-soju-trai-cay-hay-ruou-pha-nuoc-tang-luc-vi-sao-de-uong-qua-da-khi/",
+      "canonical": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/17/cocktail-ngot-soju-trai-cay-hay-ruou-pha-nuoc-tang-luc-vi-sao-de-uong-qua-da-khi/",
+      "h1_count": 1,
+      "terms": [
+        "Cảm giác tỉnh nhờ caffeine không làm thay đổi",
+        "không phải ngưỡng được phép lái"
+      ]
+    }
+  },
+  "html_pages": 8563,
+  "static": {
+    "links": "PASS",
+    "urls": "PASS",
+    "faq": "PASS",
+    "regression": "10/10"
+  },
+  "counts": {
+    "P0": {
+      "TODO": 0,
+      "BLOCKED": 0
+    },
+    "P1": {
+      "TODO": 48,
+      "BLOCKED": 4
+    },
+    "P2": {
+      "TODO": 80,
+      "BLOCKED": 11
+    },
+    "P3": {
+      "TODO": 0,
+      "BLOCKED": 0
+    }
+  },
+  "protected_fields_unchanged": true,
+  "status": "PARTIAL_BLOCKED"
+}

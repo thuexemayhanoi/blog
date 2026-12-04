@@ -21,7 +21,7 @@ writer_session: s-claude-w3
 
 Biểu hiện đầu tiên là độ rơ: cần xoay hoặc lắc nhiều hơn lúc nhận xe, đạp phải qua một đoạn hụt mới có lực. Biểu hiện thứ hai là cần không tự bật về. Theo cách nhiều người lái xe số mô tả, sau mỗi lần đạp cần trở về vị trí giữa để sẵn sàng cho lần kế tiếp; nhấc chân mà cần vẫn nằm thấp hoặc cao, hay về chậm và lưng chừng, là cần số không tự bật về. Biểu hiện thứ ba nằm ở dáng cần: nghiêng lạ so với gác chân, chạm vỏ máy, hoặc cong sau một lần xe đổ.
 
-Honda Wave đổi số bằng cần ở chân trái, không có tay côn; theo thông tin phổ biến, ly hợp là loại ly tâm tự động nên người lái chỉ nhả ga rồi đạp số (chi tiết từng đời xe xem hướng dẫn của hãng), và mũi giày là nơi báo lỗi sớm nhất.
+Theo sách Wave Alpha 110, giảm ga trước khi sang số và nhấc chân khỏi cần sau khi đạp. Cách trả số về N khác khi dừng và khi còn lăn bánh; không ép cần nếu thấy kẹt hoặc không hồi.
 
 Nguyên nhân có thể nhiều. Trên các diễn đàn người dùng xe máy, người ta hay nhắc chỗ cần gắn vào trục lỏng, bộ phận đưa cần về giữa yếu, hoặc cần cong sau va chạm; chỉ thợ xem trực tiếp mới biết nên bài này không đoán. Cần chỉ nặng hoặc kẹt nấc thì xem bài [sang số thấy nặng hoặc kẹt nấc](/xe-may/2026/10/14/sang-so-thay-nang-hoac-ket-nac-tren-xe-so-thue-kiem-tra-thao-tac-truoc-bao-cua-h/); có tiếng kêu thì xem [tiếng lạch cạch ở cần số](/xe-may/2026/10/14/tieng-lach-cach-o-can-so-va-hop-so-xe-so-phan-biet-voi-tieng-xich-de-bao-cua-han/).
 
@@ -49,7 +49,7 @@ Dừng hẳn và gọi cửa hàng nếu gặp một trong các dấu hiệu sau
 - Xe rú ga mà không đi, hoặc tự nhảy sang số khác khi đang chạy.
 - Có tiếng nghiến kim loại mỗi lần đạp.
 
-Nếu cần chỉ hơi rơ, vẫn vào và ra số dứt khoát, về giữa đều, bạn vẫn chưa nên tự kết luận. Hãy gọi cửa hàng và hỏi thẳng: đi tiếp được không, hay chờ hỗ trợ. Chỉ khi cửa hàng đồng ý mới chạy chậm một quãng ngắn, tránh đường đông, cầu và dốc dài.
+Nếu cần chỉ hơi rơ, vẫn vào và ra số dứt khoát, về giữa đều, bạn vẫn chưa nên tự kết luận. Hãy gọi cửa hàng và hỏi thẳng: đi tiếp được không, hay chờ hỗ trợ. Nếu chưa chắc cần số làm việc bình thường, không chạy thử ngoài đường; nhờ cửa hàng kiểm tra hoặc hỗ trợ đưa xe về.
 
 ## Đưa xe tới chỗ an toàn: dừng ở đâu, dắt thế nào
 

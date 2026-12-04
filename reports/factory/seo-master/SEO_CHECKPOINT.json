@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — continuation of wave 6 / PR #230–232",
-  "updated_at": "2026-12-04T09:51:12+07:00",
+  "updated_at": "2026-12-04T10:51:00+07:00",
   "branch": "dot/seo-backlog-20261203 (draft PR #233)",
   "base_main_sha": "ce40fc93c9907fbc939b2a496323e7d7f0e77999",
-  "last_commit_sha": "6ab5b01dae703c23165e51d1c2482b6f5638ac98 (sha cha; đọc HEAD thật PR #233)",
+  "last_commit_sha": "2a098a5459d9942bbb1c74177cc723a57faf4dc8 (sha cha; đọc HEAD thật PR #233)",
   "read_first": [
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
     "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
@@ -73,9 +73,9 @@
     "CONTENT_UPGRADE": 1,
     "DUPLICATE_REVIEW": 64,
     "KEEP": 7708,
-    "LEGAL_REVIEW": 82,
-    "OPTIMIZE": 53,
-    "QA_PASS": 604
+    "LEGAL_REVIEW": 79,
+    "OPTIMIZE": 48,
+    "QA_PASS": 612
   },
   "counters": {
     "urls_fixed": 64,
@@ -205,7 +205,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "136 TODO (53 P1 OPTIMIZE, 83 P2), 15 BLOCKED; ưu tiên P1 theo GSC và P2 theo nhóm văn bản; chưa phát hành.",
+  "next_batch": "128 TODO (48 P1, 80 P2), 15 BLOCKED; tiếp OPTIMIZE, cụm VNeID và nồng độ cồn. Chưa phát hành.",
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL."
@@ -249,11 +249,11 @@
     "content_fix_historical_flagged_ids_resolved": 78,
     "content_upgrade_historical_ids_with_evidence": 8,
     "artifact": "reports/factory/seo-master/autopilot/final-backlog-2026-12-03.md",
-    "quality_gate_pr_233": "PASS 47247305793 đúng 6ab5b01dae703c23165e51d1c2482b6f5638ac98 (lô 16); kiểm riêng HEAD lô 17",
+    "quality_gate_pr_233": "PASS 47254950215 đúng 2a098a5459d9942bbb1c74177cc723a57faf4dc8 (lô 17); kiểm riêng HEAD lô 18",
     "workbook_regeneration": "25 sheets; opens successfully; owner decisions last",
     "new_legacy_link_articles": 18,
     "new_internal_links": 18,
-    "local_full_validation": "PASS (0 lỗi, 0 cảnh báo, live sitemap), lô 17",
+    "local_full_validation": "PASS (0 lỗi, 0 cảnh báo, live sitemap), lô 18",
     "local_soak": "PASS: 20 rounds, 1 hermetic suite",
     "working_tree_secret_scan": "PASS, 0 findings; latest changes must be rescanned before release",
     "matrix_refresh": "Built from current UTC Jekyll; commit SHA and final acceptance recorded separately",
@@ -267,7 +267,7 @@
     },
     "technical_regression": "10/10 built PASS; fixed 1 false positive in UTC lastmod audit",
     "publish_verify": "Full rerun pending with PYTHONDONTWRITEBYTECODE=1",
-    "latest_evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-travel-papers-17-2026-12-04.json"
+    "latest_evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-honda-alcohol-18-2026-12-04.json"
   },
   "resumed_p1": {
     "todo": 204,
@@ -765,5 +765,30 @@
     "total_distinct_articles_revised": 114,
     "report": "reports/factory/seo-master/autopilot/p1-p2-travel-papers-17-2026-12-04.md",
     "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-travel-papers-17-2026-12-04.json"
+  },
+  "p1_p2_honda_alcohol_18": {
+    "todo": 128,
+    "blocked": 15,
+    "by_priority": {
+      "P0": {
+        "TODO": 0,
+        "BLOCKED": 0
+      },
+      "P1": {
+        "TODO": 48,
+        "BLOCKED": 4
+      },
+      "P2": {
+        "TODO": 80,
+        "BLOCKED": 11
+      },
+      "P3": {
+        "TODO": 0,
+        "BLOCKED": 0
+      }
+    },
+    "total_distinct_articles_revised": 122,
+    "report": "reports/factory/seo-master/autopilot/p1-p2-honda-alcohol-18-2026-12-04.md",
+    "evidence": "reports/factory/seo-master/autopilot/qa-p1-p2-honda-alcohol-18-2026-12-04.json"
   }
 }
