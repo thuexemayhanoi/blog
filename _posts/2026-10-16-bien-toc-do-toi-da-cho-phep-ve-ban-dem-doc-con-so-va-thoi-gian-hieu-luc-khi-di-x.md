@@ -19,13 +19,13 @@ Biển tốc độ tối đa ban đêm ít gặp hơn biển tốc độ thông 
 
 ## Biển tốc độ tối đa ban đêm P.127a là gì
 
-Báo hiệu đường bộ hiện áp dụng QCVN 41:2024/BGTVT, ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025. Trong nhóm biển cấm có biển P.127a "Tốc độ tối đa cho phép về ban đêm". Về hình thức, đây vẫn là biển tròn viền đỏ ghi con số km/h như biển P.127 quen thuộc, kèm khung giờ áp dụng thể hiện trên biển.
+Báo hiệu đường bộ hiện áp dụng QCVN 41:2024/BGTVT, ban hành kèm Thông tư 51/2024/TT-BGTVT, hiệu lực từ 01/01/2025. Trong nhóm biển cấm có biển P.127a "Tốc độ tối đa cho phép về ban đêm". Về hình thức, đây vẫn là biển tròn viền đỏ có chữ "ĐÊM" phía trên con số km/h, kèm khung giờ áp dụng thể hiện trên biển.
 
 Ba điểm cần nắm theo quy chuẩn:
 
 - **Thời gian:** biển chỉ có hiệu lực trong khoảng thời gian ghi trên biển.
 - **Vị trí:** biển thường đặt sau biển R.420 "Bắt đầu khu đông dân cư".
-- **Phạm vi:** hiệu lực từ chỗ đặt biển đến biển R.421 "Hết khu đông dân cư".
+- **Phạm vi:** hiệu lực từ chỗ đặt biển đến biển R.421 "Hết khu đông dân cư". Gặp biển P.127 trong đoạn này thì theo số ghi trên biển P.127.
 
 Biển này dùng khi cơ quan quản lý muốn đặt mức tốc độ ban đêm khác ban ngày cho một đoạn qua khu đông dân cư, vì lưu lượng xe về đêm thường giảm. Con số ban đêm vì thế có thể khác, thậm chí cao hơn mức ban ngày của chính đoạn đó.
 
@@ -33,7 +33,7 @@ Biển này dùng khi cơ quan quản lý muốn đặt mức tốc độ ban đ
 
 Khi gặp biển, đọc theo thứ tự sau:
 
-1. **Con số trong vòng tròn:** tốc độ tối đa, tính bằng km/h, áp dụng cho xe cơ giới trong khung giờ đêm.
+1. **Con số trong vòng tròn:** tốc độ tối đa, tính bằng km/h, áp dụng cho xe cơ giới trong khung giờ đêm; quy chuẩn không cho ghi quá 80 km/h.
 2. **Khung giờ ghi trên biển:** so với đồng hồ của bạn. Nằm trong khung giờ thì theo số này.
 3. **Ngoài khung giờ:** biển ban đêm không còn tác dụng. Bạn theo biển P.127 ban ngày nếu có, hoặc mức tối đa chung của Thông tư 38/2024/TT-BGTVT.
 4. **Biển R.421 phía trước:** qua biển hết khu đông dân cư thì biển ban đêm cũng hết hiệu lực.
@@ -85,12 +85,12 @@ Mặt đường ướt phản chiếu đèn, vạch sơn khó thấy, quãng pha
 
 ## Xử phạt và lưu ý khi thuê xe đi tối
 
-Chạy quá tốc độ ghi trên biển, kể cả biển ban đêm, bị xử phạt theo Nghị định 168/2024/NĐ-CP. Tôi không nêu mức tiền vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Camera giám sát làm việc cả ban đêm và lỗi có thể được gửi thông báo sau.
+Chạy quá tốc độ ghi trên biển, kể cả biển ban đêm, bị xử phạt theo Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP. Tôi không nêu mức tiền vì mức phạt và quy định có thể thay đổi, hãy kiểm tra văn bản mới nhất. Camera giám sát làm việc cả ban đêm và lỗi có thể được gửi thông báo sau.
 
 Cửa hàng Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên mở cửa 09:00–21:00 và không giao xe ngoài giờ này. Nếu định đi chơi khuya, hãy gọi 0942 467 674 để thống nhất giờ trả xe trước. Ôn thêm các nhóm biển khác ở trang [biển báo giao thông](/an-toan-phap-ly/bien-bao/) và chuyên mục [an toàn và pháp lý khi thuê xe máy](/an-toan-phap-ly/).
 
 ## Nguồn tham khảo
 
 - QCVN 41:2024/BGTVT, ban hành kèm Thông tư 51/2024/TT-BGTVT, phần biển P.127a, R.420, R.421: [toàn văn trên LuatVietnam](https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-412024-bgtvt-bao-hieu-duong-bo-376856-d3.html).
-- Luật số 36/2024/QH15, Thông tư 38/2024/TT-BGTVT, Nghị định 168/2024/NĐ-CP: [Cơ sở dữ liệu văn bản của Chính phủ](https://vanban.chinhphu.vn/).
+- Luật số 36/2024/QH15 (sửa đổi bởi Luật 118/2025/QH15), Thông tư 38/2024/TT-BGTVT, Nghị định 168/2024/NĐ-CP (sửa đổi bởi Nghị định 238/2026/NĐ-CP): [Cơ sở dữ liệu văn bản của Chính phủ](https://vanban.chinhphu.vn/).
 - Biển tại hiện trường là căn cứ trực tiếp; khung giờ và trị số trên biển có thể được điều chỉnh.

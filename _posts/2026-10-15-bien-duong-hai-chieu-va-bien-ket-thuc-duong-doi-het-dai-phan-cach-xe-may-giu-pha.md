@@ -21,7 +21,7 @@ writer_session: s-claude-w3
 
 Trước khi đọc biển, cần phân biệt ba kiểu đường mà người đi xe máy gặp hằng ngày:
 
-- Đường đôi: chiều đi và chiều về được tách bằng dải phân cách. Theo các bản tóm tắt QCVN 41:2024/BGTVT, đường chỉ chia hai chiều bằng vạch sơn không được coi là đường đôi.
+- Đường đôi: chiều đi và chiều về được tách bằng dải phân cách. Theo mục 3.10 QCVN 41:2024/BGTVT, đường chỉ chia hai chiều bằng vạch sơn không phải là đường đôi.
 - Đường hai chiều: xe hai chiều dùng chung một phần đường xe chạy, không có dải phân cách cứng ở giữa, thường chỉ có vạch sơn tim đường.
 - Đường một chiều: chỉ cho xe đi theo một hướng, rất phổ biến ở các phố cũ quận Hoàn Kiếm.
 
@@ -29,7 +29,7 @@ Khi chuyển từ đường đôi hoặc phố một chiều sang đường hai 
 
 ## Bốn biển cảnh báo đi cùng một tình huống
 
-Cả bốn biển dưới đây thuộc nhóm biển báo nguy hiểm và cảnh báo trong QCVN 41:2024/BGTVT, quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ ban hành kèm Thông tư 51/2024/TT-BGTVT, áp dụng từ 01/01/2025. Biển hình tam giác đều, viền đỏ, nền vàng, hình vẽ màu đen. Nội dung từng biển dưới đây tôi tóm tắt qua các nguồn tra cứu, chưa đối chiếu bản Công báo:
+Cả bốn biển dưới đây thuộc nhóm biển báo nguy hiểm và cảnh báo trong QCVN 41:2024/BGTVT, quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ ban hành kèm Thông tư 51/2024/TT-BGTVT, áp dụng từ 01/01/2025. Biển hình tam giác đều, viền đỏ, nền vàng, hình vẽ màu đen. Nội dung từng biển dưới đây tôi tóm tắt theo Phụ lục C của quy chuẩn, mục C.4, C.34, C.35 và C.36:
 
 - Biển số W.235 "Đường đôi": báo trước sắp vào đoạn đường có dải phân cách tách hai chiều.
 - Biển số W.236 "Kết thúc đường đôi": báo trước đoạn đường đôi sắp hết, phía sau là đường hai chiều dùng chung mặt đường. Đường hai chiều chỉ chia bằng vạch sơn thì không đặt biển này, và trong nội thành có thể không đặt.
@@ -80,7 +80,7 @@ Tốc độ ngoài khu đông dân cư phải theo con số trên biển hạn c
 - Chạy sát vạch tim đường để tránh ổ gà bên phải.
 - Ra khỏi phố một chiều mà chỉ nhìn một phía.
 
-Nghị định 168/2024/NĐ-CP có quy định xử phạt người điều khiển xe mô tô, xe gắn máy không đi bên phải theo chiều đi của mình hoặc không chấp hành báo hiệu đường bộ. Tôi không nêu số tiền vì quy định có thể được sửa đổi. Xe thuê hay xe nhà, người cầm lái vẫn chịu trách nhiệm.
+Nghị định 168/2024/NĐ-CP, đã được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP từ 15/08/2026, có quy định xử phạt người điều khiển xe mô tô, xe gắn máy không đi bên phải theo chiều đi của mình hoặc không chấp hành báo hiệu đường bộ. Tôi không nêu số tiền vì quy định có thể được sửa đổi. Xe thuê hay xe nhà, người cầm lái vẫn chịu trách nhiệm.
 
 Nếu xe gặp trục trặc giữa đường, hãy dắt vào lề an toàn rồi gọi Thuê Xe Máy Hà Nội Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, điện thoại 0942467674, mở cửa 09:00–21:00. Xem thêm các nhóm biển tại trang [biển báo giao thông](/an-toan-phap-ly/bien-bao/) và chuyên mục [an toàn và pháp lý khi thuê xe máy](/an-toan-phap-ly/).
 

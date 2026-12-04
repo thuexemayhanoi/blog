@@ -34,7 +34,7 @@ Vài quy định khác của cùng luật áp dụng thẳng vào chuyện đi n
 
 ## Dàn hàng ngang có bị phạt không
 
-Có. Việc xử phạt người điều khiển xe mô tô, xe gắn máy nằm ở Điều 7 Nghị định 168/2024/NĐ-CP, trong đó có hành vi điều khiển xe chạy dàn hàng ngang. Các văn bản xử phạt từ trước tới nay thường mô tả hành vi bị phạt là chạy dàn hàng ngang từ ba xe trở lên; mô tả chính xác và mức tiền hiện hành, hãy đọc nguyên văn nghị định. Các nhóm lỗi khác của xe máy có trong bài [nghị định xử phạt vi phạm giao thông xe máy](/an-toan-phap-ly/2026/09/28/nghi-dinh-xu-phat-vi-pham-giao-thong-xe-may/).
+Có. Việc xử phạt người điều khiển xe mô tô, xe gắn máy nằm ở Điều 7 Nghị định 168/2024/NĐ-CP, đã sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP. Điểm k khoản 3 Điều 7 phạt hành vi điều khiển xe chạy dàn hàng ngang từ 03 xe trở lên; Nghị định 238/2026/NĐ-CP không sửa điểm này. Mức tiền hiện hành, hãy đọc nguyên văn nghị định. Các nhóm lỗi khác của xe máy có trong bài [nghị định xử phạt vi phạm giao thông xe máy](/an-toan-phap-ly/2026/09/28/nghi-dinh-xu-phat-vi-pham-giao-thong-xe-may/).
 
 Đừng lấy ngưỡng số xe làm chỗ lách. Hai xe song song vẫn trái Điều 33 của luật, vẫn chặn lối xe sau vượt, và khi một xe loạng choạng thì xe kia không còn chỗ tránh.
 
@@ -77,7 +77,7 @@ Tấp hẳn vào chỗ rộng, ngoài phần đường xe chạy, xếp xe một
 
 Nhóm nên chọn xe cùng loại để nhịp chạy đều; trộn xe số và xe ga vẫn được, nhưng xe dẫn phải tính chênh lệch khi lên xuống dốc. Tại Thuê Xe Máy Hà Nội Nguyễn Tú, giá theo ngày: Honda Vision và Honda Air Blade 200.000 đ, Honda Wave 150.000 đ, Honda Click và Yamaha Mio 150.000 đ; xem đủ ở trang [bảng giá](/bang-gia/). Mỗi người cầm lái cần giấy phép lái xe phù hợp.
 
-Việc có kèm mũ bảo hiểm hay không, hãy hỏi cửa hàng khi đặt xe; tiền cọc cho nhiều xe xác nhận trực tiếp với cửa hàng. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, điện thoại 0942 467 674.
+Mũ bảo hiểm đi kèm xe khi nhận; tiền cọc cho nhiều xe xác nhận trực tiếp với cửa hàng. Cửa hàng ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00–21:00, điện thoại 0942 467 674.
 
 ## Nguồn đối chiếu
 

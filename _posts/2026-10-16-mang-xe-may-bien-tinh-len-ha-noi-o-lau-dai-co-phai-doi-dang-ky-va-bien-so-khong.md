@@ -34,7 +34,7 @@ Hai điều hay bị hiểu lầm:
 
 ## Chuyển nơi cư trú có phải đổi biển số và giấy đăng ký không
 
-Câu khó hơn là tờ chứng nhận đăng ký vẫn in địa chỉ quê. Khoản 3 Điều 39 Luật 36/2024 liệt kê các trường hợp đổi chứng nhận đăng ký xe, biển số xe, trong đó điểm a là giấy, biển bị mờ, hỏng và điểm b là xe cải tạo. Việc cập nhật địa chỉ trên giấy có bắt buộc trong trường hợp của bạn hay không, hãy đọc Thông tư 79/2024/TT-BCA cùng các văn bản sửa đổi, hoặc hỏi công an cấp xã nơi bạn đang cư trú.
+Câu khó hơn là tờ chứng nhận đăng ký vẫn in địa chỉ quê. Khoản 3 Điều 39 Luật 36/2024 liệt kê các trường hợp đổi chứng nhận đăng ký xe, biển số xe, trong đó điểm a là giấy, biển bị mờ, hỏng, điểm b là xe cải tạo và điểm c là khi chủ xe thay đổi địa chỉ và có nhu cầu đổi chứng nhận đăng ký xe. Khoản 4 Điều 18 Thông tư 79/2024/TT-BCA cũng ghi việc đổi giấy theo địa chỉ mới khi chủ xe có nhu cầu. Nghĩa là chuyển chỗ ở lên Hà Nội không buộc bạn đổi giấy đăng ký; muốn cập nhật địa chỉ thì hỏi thủ tục đổi ở công an cấp xã nơi bạn đang cư trú.
 
 Còn chuyện giấy có mất giá trị hay không thì khác. Các trường hợp thu hồi đăng ký ở khoản 6 Điều 39 gắn với việc xe đổi chủ, hồ sơ sai, xe hư hỏng, bị mất hoặc bị thải bỏ. Việc chủ xe chuyển chỗ ở được luật xử lý riêng ở điểm c khoản 3 Điều 36, theo hướng giữ lại biển. Chi tiết về hiệu lực của giấy đọc thêm ở bài [giấy đăng ký xe máy có thời hạn không](/an-toan-phap-ly/2026/10/16/giay-dang-ky-xe-may-co-thoi-han-khong-nhung-truong-hop-dang-ky-bi-thu-hoi-va-het/).
 

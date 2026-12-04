@@ -54,7 +54,7 @@ Có thể đề nghị cung cấp thông tin giao dịch bảo đảm theo số 
 ## Rủi ro pháp lý khi mua phải xe gian
 
 - **Mất xe dù mua ngay tình:** Bộ luật Dân sự, Điều 168, cho phép chủ sở hữu đòi lại động sản phải đăng ký quyền sở hữu, như xe máy, từ người chiếm hữu ngay tình. Người mua chỉ còn cách đòi tiền người bán.
-- **Bị tịch thu xe:** Nghị định 168/2024/NĐ-CP, Điều 32, tịch thu phương tiện đã bị cắt, hàn, đục sửa số khung, số máy khi đưa tham gia giao thông. Điều 14 xử phạt người lái dùng giấy đăng ký bị tẩy xóa, không đúng số khung, số máy hoặc không do cơ quan có thẩm quyền cấp.
+- **Bị tịch thu xe:** Nghị định 168/2024/NĐ-CP (sửa đổi bởi Nghị định 238/2026/NĐ-CP), điểm a khoản 17 Điều 32, tịch thu phương tiện đã bị cắt, hàn, đục sửa số khung, số máy khi đưa tham gia giao thông. Điều 14 xử phạt người lái dùng giấy đăng ký bị tẩy xóa, không đúng số khung, số máy hoặc không do cơ quan có thẩm quyền cấp.
 
 Ngoài thiệt hại về tiền và xe, còn có rủi ro hình sự:
 
@@ -72,7 +72,7 @@ Xe qua nhiều đời chủ có hướng dẫn riêng ở bài [xe máy mua lạ
 
 ## Ghi chú về nguồn
 
-Thông tin pháp lý theo Thông tư 79/2024/TT-BCA được sửa đổi bởi các thông tư năm 2025, 2026, [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194), Nghị định 168/2024/NĐ-CP, Thông tư 73/2024/TT-BCA, Bộ luật Dân sự 2015 và Bộ luật Hình sự 2015. Cảnh báo thủ đoạn theo VTV tháng 7/2026. Quy định có thể thay đổi. Bài không thay cho tư vấn pháp lý.
+Thông tin pháp lý theo Thông tư 79/2024/TT-BCA được sửa đổi bởi các thông tư năm 2025, 2026, [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194), Nghị định 168/2024/NĐ-CP, Thông tư 73/2024/TT-BCA (sửa đổi bởi Thông tư 13/2025/TT-BCA), Bộ luật Dân sự 2015 và Bộ luật Hình sự 2015. Cảnh báo thủ đoạn theo VTV tháng 7/2026. Quy định có thể thay đổi. Bài không thay cho tư vấn pháp lý.
 
 Cho Thuê Xe Máy Nguyễn Tú ở 112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, mở cửa 09:00 tới 21:00 tất cả các ngày trong tuần, điện thoại và Zalo 0942 467 674. Trên bảng giá, Honda Wave và Honda Click có giá ngày 150.000 đồng, Honda Vision và Honda Air Blade có giá ngày 200.000 đồng; tiền cọc tùy dòng xe và được xác nhận trực tiếp khi đặt.
 

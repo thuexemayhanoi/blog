@@ -17,7 +17,7 @@ Bảo hiểm xe thuê tai nạn chi trả phần nào là câu hỏi xuất hi�
 
 ## Lớp một: bảo hiểm bắt buộc trách nhiệm dân sự
 
-Mọi xe máy tham gia giao thông tại Việt Nam phải có bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe theo Nghị định 67/2023/NĐ-CP, hiệu lực từ ngày 06/09/2023. Lớp bảo hiểm này chi trả cho thiệt hại mà xe gây ra cho bên thứ ba: người đi đường bị thương, tài sản của người khác bị hư hại trong vụ tai nạn do xe gây ra. Nghị định quy định giới hạn trách nhiệm đối với thiệt hại về sức khỏe, tính mạng của mỗi người bị thiệt hại trong một vụ tai nạn là 150 triệu đồng, kèm giới hạn trách nhiệm đối với thiệt hại về tài sản theo quy định tại nghị định.
+Mọi xe máy tham gia giao thông tại Việt Nam phải có bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe theo Nghị định 67/2023/NĐ-CP, hiệu lực từ ngày 06/09/2023, đã được sửa đổi, bổ sung bởi Nghị định 220/2026/NĐ-CP nhưng không thay đổi giới hạn trách nhiệm bảo hiểm xe cơ giới. Lớp bảo hiểm này chi trả cho thiệt hại mà xe gây ra cho bên thứ ba: người đi đường bị thương, tài sản của người khác bị hư hại trong vụ tai nạn do xe gây ra. Điều 6 Nghị định 67/2023/NĐ-CP quy định giới hạn trách nhiệm đối với thiệt hại về sức khỏe, tính mạng của mỗi người bị thiệt hại trong một vụ tai nạn là 150 triệu đồng, kèm giới hạn trách nhiệm đối với thiệt hại về tài sản theo quy định tại nghị định.
 
 Điểm mấu chốt với xe thuê: hợp đồng bảo hiểm đứng tên chủ xe, tức cửa hàng cho thuê, nhưng khi xe gây tai nạn, người trực tiếp điều khiển là người thuê. Bảo hiểm chi trả phần trách nhiệm dân sự của chủ xe theo quy định; phần thiệt hại vượt quá giới hạn trách nhiệm bảo hiểm thì người gây thiệt hại phải bồi thường theo quy định của pháp luật dân sự. Chi tiết cơ chế này nằm trong bài [bảo hiểm trách nhiệm dân sự xe máy là gì](/an-toan-phap-ly/bao-hiem/).
 
@@ -33,7 +33,7 @@ Chủ xe có thể mua thêm các gói bảo hiểm tự nguyện, ví dụ bả
 
 Trình tự xử lý đúng trong những phút đầu quyết định việc chi trả sau này:
 
-- Giữ hiện trường nếu có người bị thương, gọi cấp cứu và cảnh sát giao thông theo quy trình xử lý tai nạn giao thông hiện hành; không di chuyển xe khi chưa được phép, trừ trường hợp bất khả kháng để cứu người.
+- Dừng xe, giữ nguyên hiện trường, trợ giúp người bị nạn và báo Công an theo khoản 1 Điều 80 Luật 36/2024/QH15; không di chuyển xe khi chưa được phép, trừ trường hợp bất khả kháng để cứu người.
 - Ghi lại thông tin người chứng kiến, chụp ảnh vị trí xe, vết bánh xe, giấy tờ của các bên liên quan.
 - Gọi ngay cho cửa hàng cho thuê để thông báo, vì hợp đồng bảo hiểm đứng tên chủ xe và cửa hàng cần có mặt trong các bước tiếp theo.
 - Không tự thỏa thuận tiền với bên bị hại khi có người bị thương, vì vụ việc lúc đó phải xử lý theo trình tự pháp luật.
@@ -43,7 +43,7 @@ Trường hợp va chạm nhẹ hai bên tự thỏa thuận, người thuê v�
 
 ## Phần người thuê luôn tự gánh
 
-Ba phần không có bảo hiểm nào chi trả thay bạn: tiền phạt vi phạm giao thông do lỗi của người lái, phần thiệt hại vượt giới hạn trách nhiệm bảo hiểm khi bạn là người gây thiệt hại, và chi phí theo thỏa thuận hư hỏng với cửa hàng trong hợp đồng thuê. Hiểu trước ba phần này giúp bạn điều chỉnh cách đi xe: giữ khoảng cách, không vượt đèn, và không điều khiển xe khi đã dùng đồ có cồn, bởi mọi thiệt hại phát sinh từ vi phạm cố ý có thể bị từ chối chi trả theo điều khoản hợp đồng bảo hiểm.
+Ba phần bảo hiểm bắt buộc không chi trả thay bạn: tiền phạt vi phạm giao thông do lỗi của người lái, phần thiệt hại vượt giới hạn trách nhiệm bảo hiểm khi bạn là người gây thiệt hại, và chi phí theo thỏa thuận hư hỏng với cửa hàng trong hợp đồng thuê. Hiểu trước ba phần này giúp bạn điều chỉnh cách đi xe: giữ khoảng cách, không vượt đèn, và không điều khiển xe khi đã dùng đồ có cồn, bởi khoản 2 Điều 7 Nghị định 67/2023/NĐ-CP loại trừ bồi thường khi cố ý gây thiệt hại, cố ý bỏ chạy không thực hiện trách nhiệm dân sự, người lái không có giấy phép lái xe hợp lệ phù hợp với loại xe, và với thiệt hại tài sản khi người lái có nồng độ cồn vượt quá mức trị số bình thường theo hướng dẫn của Bộ Y tế.
 
 Kiến thức nền về nhóm chủ đề này nằm trong trang [bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/).
 

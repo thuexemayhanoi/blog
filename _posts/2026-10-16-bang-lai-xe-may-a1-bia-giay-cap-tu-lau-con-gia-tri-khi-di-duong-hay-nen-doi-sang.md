@@ -21,7 +21,7 @@ writer_session: s-claudeb-w2
 
 Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 có hiệu lực từ ngày 01/01/2025. Khoản 1 Điều 89 nêu giấy phép lái xe cấp trước ngày luật có hiệu lực được tiếp tục sử dụng theo thời hạn ghi trên giấy phép. Bằng A1 bìa giấy ghi không thời hạn, nên nếu không bị thu hồi thì vẫn là giấy phép hợp lệ.
 
-Khoản 3 Điều 62 dùng chữ "khuyến khích" đổi giấy phép không thời hạn cấp trước ngày 01/7/2012 sang giấy phép theo luật mới. Khuyến khích không phải bắt buộc, và câu luật không ghi hạn chót. Tin "phải đổi bằng giấy trước cuối năm 2020" mà nhiều người còn nhớ là lộ trình của văn bản cũ, về sau không còn áp dụng bắt buộc.
+Khoản 3 Điều 62 dùng chữ "khuyến khích" đổi giấy phép không thời hạn cấp trước ngày 01/7/2012 sang giấy phép theo luật mới. Khuyến khích không phải bắt buộc, và câu luật không ghi hạn chót. Tin "bằng giấy phải đổi trước hạn chót" mà nhiều người còn nhớ là lộ trình của văn bản cũ, về sau không còn áp dụng bắt buộc.
 
 ### Còn giá trị nhưng vẫn phải đủ điều kiện
 
@@ -39,7 +39,7 @@ Hình dung một tối bạn chạy từ Hoàn Kiếm qua cầu Chương Dương
 
 Các bước tích hợp có ở bài [tích hợp giấy phép lái xe vào VNeID](/an-toan-phap-ly/2026/10/16/tich-hop-giay-phep-lai-xe-vao-vneid-cac-buoc-lam-truoc-khi-di-xe-may-o-ha-noi/). Cách xử sự khi bị dừng lúc đang đi xe thuê có trong bài [bị dừng kiểm tra giấy tờ khi đi xe máy thuê](/kinh%20nghi%E1%BB%87m/2026/09/19/bi-dung-kiem-tra-giay-to-khi-di-xe-thue/).
 
-Không mang bằng và không có bằng là hai lỗi khác nhau, xử lý riêng theo Nghị định 168/2024/NĐ-CP. Mình không nêu con số vì mức phạt có thể được điều chỉnh; xem thêm bài [thiếu giấy tờ xe máy bị xử lý ra sao](/an-toan-phap-ly/2026/09/28/thieu-giay-to-xe-may-bi-xu-ly-ra-sao/).
+Không mang bằng và không có bằng là hai chuyện khác nhau theo Nghị định 168/2024/NĐ-CP, đã sửa đổi bởi Nghị định 238/2026/NĐ-CP: không có giấy phép lái xe bị xử phạt theo Điều 18, còn lỗi không mang theo giấy phép lái xe ở điểm d khoản 2 Điều 18 chỉ quy định cho xe mô tô kinh doanh vận tải. Mình không nêu con số vì mức phạt có thể được điều chỉnh; xem thêm bài [thiếu giấy tờ xe máy bị xử lý ra sao](/an-toan-phap-ly/2026/09/28/thieu-giay-to-xe-may-bi-xu-ly-ra-sao/).
 
 ## Rủi ro thật của tấm bằng giấy cấp đã lâu
 

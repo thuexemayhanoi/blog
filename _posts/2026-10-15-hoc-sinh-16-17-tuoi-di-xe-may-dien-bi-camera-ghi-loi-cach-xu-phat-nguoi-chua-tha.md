@@ -30,7 +30,7 @@ Về độ tuổi, khoản 1 Điều 59 quy định:
 Điểm a khoản 1 Điều 57 ghi hạng A1 dành cho mô tô hai bánh có công suất động cơ điện đến 11 kW. Như vậy:
 
 - Xe máy điện đúng chuẩn xe gắn máy: con đủ 16 tuổi được lái, không cần giấy phép lái xe (khoản 4 Điều 56), nhưng vẫn phải hiểu quy tắc giao thông và có kỹ năng điều khiển.
-- Xe máy điện vượt 50 km/h hoặc vượt 04 kW: là mô tô, cần giấy phép A1, mà A1 chỉ cấp từ đủ 18 tuổi.
+- Xe máy điện vượt 50 km/h hoặc vượt 04 kW: là mô tô, cần giấy phép hạng A1 (hạng A nếu động cơ điện trên 11 kW), mà các hạng này chỉ cấp từ đủ 18 tuổi.
 
 Hãy xem thông số trên giấy đăng ký xe, đừng dựa vào lời người bán. Trường hợp xe xăng trên 50 cm3 được phân tích riêng trong bài [học sinh chưa đủ 18 tuổi đi xe máy trên 50cc](/an-toan-phap-ly/2026/10/15/hoc-sinh-chua-du-18-tuoi-di-xe-may-tren-50cc-loi-cua-con-va-trach-nhiem-cua-phu/).
 
@@ -44,12 +44,12 @@ Về xe máy điện có biển số và cách tra cứu, xem bài [xe máy đi�
 
 ## Người chưa thành niên bị phạt nguội được xử lý theo nguyên tắc nào
 
-Luật Xử lý vi phạm hành chính (năm 2012, đã qua các lần sửa đổi) có quy định riêng cho người chưa thành niên. Theo nội dung nhiều nguồn phổ biến pháp luật trích dẫn giống nhau, mà chúng tôi **chưa đối chiếu Công báo** hay bản hợp nhất mới nhất:
+Luật Xử lý vi phạm hành chính (năm 2012, đã qua các lần sửa đổi) có quy định riêng cho người chưa thành niên. Theo Văn bản hợp nhất số 171/2026/VBHN-LQ-VPQH ngày 30/9/2026 của luật này (điểm a khoản 1 Điều 5 và Điều 134):
 
 - Người từ đủ 16 tuổi trở lên bị xử phạt về mọi vi phạm hành chính; người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt về vi phạm do cố ý.
 - Việc xử lý người chưa thành niên nhằm giáo dục, giúp sửa chữa sai lầm, và phải bảo đảm lợi ích tốt nhất cho người chưa thành niên.
 - Hình thức và mức xử phạt nhẹ hơn so với người thành niên có cùng hành vi.
-- Theo khoản 3 Điều 134 như các nguồn trích: người từ đủ 14 đến dưới 16 tuổi không bị phạt tiền; người từ đủ 16 đến dưới 18 tuổi nếu bị phạt tiền thì mức phạt không quá một nửa mức áp dụng với người thành niên.
+- Theo khoản 3 Điều 134: người từ đủ 14 đến dưới 16 tuổi không bị phạt tiền; người từ đủ 16 đến dưới 18 tuổi nếu bị phạt tiền thì mức phạt không quá một nửa mức áp dụng với người thành niên.
 
 "Nhẹ hơn" không có nghĩa là bỏ qua: con vẫn là người bị xử phạt. Mức cụ thể của từng lỗi nằm ở nghị định xử phạt hiện hành.
 
@@ -57,7 +57,7 @@ Luật Xử lý vi phạm hành chính (năm 2012, đã qua các lần sửa đ�
 
 ### Nộp thay khi con không có tiền
 
-Cũng theo khoản 3 Điều 134 như nhiều nguồn trích (chưa đối chiếu Công báo): người từ đủ 16 đến dưới 18 tuổi bị phạt tiền mà không có tiền nộp phạt, hoặc không có khả năng khắc phục hậu quả, thì cha mẹ hoặc người giám hộ phải thực hiện thay. Đây là nghĩa vụ thay, bố mẹ không bị coi là người vi phạm.
+Cũng theo khoản 3 Điều 134: người từ đủ 16 đến dưới 18 tuổi bị phạt tiền mà không có tiền nộp phạt, hoặc không có khả năng khắc phục hậu quả, thì cha mẹ hoặc người giám hộ phải thực hiện thay. Đây là nghĩa vụ thay, bố mẹ không bị coi là người vi phạm.
 
 ### Lỗi riêng khi giao xe không đúng
 
@@ -86,7 +86,7 @@ Với xe máy điện thuê, người cầm lái cũng phải đủ tuổi và c
 Đây là thông tin tham khảo, quy định có thể thay đổi; hãy xác nhận với cơ quan đang giải quyết vụ việc.
 
 - [Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=211194) và [văn bản hợp nhất số 55/VBHN-VPQH](https://vanban.chinhphu.vn/?docid=217295&pageid=27160): Điều 9 khoản 1 và khoản 7, điểm e và g khoản 1 Điều 34, Điều 56 khoản 4, Điều 57 khoản 1, Điều 59 khoản 1, Điều 67 khoản 1.
-- Luật Xử lý vi phạm hành chính, nguyên tắc xử lý người chưa thành niên và khoản 3 Điều 134: tóm tắt từ nhiều nguồn, chưa đối chiếu Công báo.
+- Luật Xử lý vi phạm hành chính, nguyên tắc xử lý người chưa thành niên và khoản 3 Điều 134: đối chiếu Văn bản hợp nhất số 171/2026/VBHN-LQ-VPQH ngày 30/9/2026.
 - Bài không nêu mức phạt cụ thể của từng lỗi.
 
 ## Tóm lại
