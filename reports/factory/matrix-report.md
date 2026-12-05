@@ -22,7 +22,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 - Tổng hàng: 6423
 - Legacy EXISTING: 473 (giữ nguyên URL/mapping, không đổi ID)
 - Legacy REVIEW: 10 (giữ nguyên trạng thái, không tự PASS)
-- PLANNED mới: 62
+- PLANNED mới: 54
 - Năng lực danh nghĩa cũ: 10.000 hàng; tổng planned_target trong taxonomy: 6980
 
 ## Chống trùng (đã kiểm máy, tất cả PASS)
@@ -33,7 +33,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 
 ## Chênh lệch với chỉ tiêu — BÁO THIẾU, KHÔNG ĐỆM
 
-Seed chỉ đăng ký được 62 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
+Seed chỉ đăng ký được 54 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
 
 | Child | PLANNED đã có | planned_target (seed taxonomy) |
 |---|---|---|
@@ -49,7 +49,7 @@ Seed chỉ đăng ký được 62 hàng có giá trị riêng (mỗi hàng một
 | C-XE-SO | 0 | 160 |
 | C-XE-GA | 0 | 160 |
 | C-XE-50CC | 1 | 140 |
-| C-XE-DIEN | 1 | 160 |
+| C-XE-DIEN | 0 | 160 |
 | C-XE-DAP-DIEN | 2 | 100 |
 | C-HONDA-WAVE | 0 | 120 |
 | C-HONDA-VISION | 1 | 120 |
@@ -70,14 +70,14 @@ Seed chỉ đăng ký được 62 hàng có giá trị riêng (mỗi hàng một
 | C-HO-TAY | 0 | 100 |
 | C-LONG-BIEN | 0 | 110 |
 | C-NGOAI-THANH | 0 | 110 |
-| C-CD-NOI-THANH | 1 | 100 |
-| C-CD-CUOI-TUAN | 2 | 130 |
+| C-CD-NOI-THANH | 0 | 100 |
+| C-CD-CUOI-TUAN | 0 | 130 |
 | C-CD-MAI-CHAU | 0 | 80 |
 | C-CD-MOC-CHAU | 0 | 80 |
 | C-CD-HA-GIANG | 0 | 80 |
-| C-CD-PHO-BAC | 1 | 90 |
+| C-CD-PHO-BAC | 0 | 90 |
 | C-KY-NANG-CO-BAN | 0 | 180 |
-| C-KY-NANG-TINH-HUONG | 8 | 180 |
+| C-KY-NANG-TINH-HUONG | 7 | 180 |
 | C-KY-NANG-THOI-TIET | 1 | 150 |
 | C-KY-NANG-CHO-DO | 0 | 130 |
 | C-KY-NANG-GUI-XE | 0 | 120 |
@@ -89,7 +89,7 @@ Seed chỉ đăng ký được 62 hàng có giá trị riêng (mỗi hàng một
 | C-HD-SU-CO | 0 | 90 |
 | C-HD-NGUOI-MOI | 0 | 90 |
 | C-THUE-DOI-TUONG | 0 | 80 |
-| C-THUE-DIA-DIEM | 1 | 70 |
+| C-THUE-DIA-DIEM | 0 | 70 |
 | C-XE-LUA-CHON | 2 | 80 |
-| C-XE-KHAC-PHUC | 2 | 90 |
+| C-XE-KHAC-PHUC | 1 | 90 |
 | C-XE-SO-SANH | 0 | 90 |

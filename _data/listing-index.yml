@@ -1,8 +1,8 @@
 # Sinh bởi scripts/factory/generate-listing-pages.py. Không sửa tay.
 kinh-nghiem:
-  pages: 399
+  pages: 400
   size: 12
-  total: 4786
+  total: 4790
 chia-se:
   pages: 10
   size: 12
@@ -10,7 +10,7 @@ chia-se:
 du-lich:
   pages: 83
   size: 12
-  total: 985
+  total: 989
 topic:
   xe-may_bao-duong-xe:
     pages: 7
@@ -31,7 +31,7 @@ topic:
   cung-duong_cung-duong-cuoi-tuan:
     pages: 6
     size: 24
-    total: 142
+    total: 144
   cung-duong_ha-giang:
     pages: 3
     size: 24
@@ -47,11 +47,11 @@ topic:
   cung-duong_cung-duong-noi-thanh:
     pages: 5
     size: 24
-    total: 97
+    total: 98
   cung-duong_cung-duong-pho-bac:
     pages: 4
     size: 24
-    total: 75
+    total: 76
   du-lich_diem-den:
     pages: 9
     size: 24
@@ -131,7 +131,7 @@ topic:
   ky-nang_tinh-huong-giao-thong:
     pages: 9
     size: 24
-    total: 213
+    total: 214
   du-lich_long-bien:
     pages: 5
     size: 24
@@ -163,7 +163,7 @@ topic:
   thue-xe_thue-theo-dia-diem:
     pages: 2
     size: 24
-    total: 40
+    total: 41
   thue-xe_thue-theo-doi-tuong:
     pages: 3
     size: 24
@@ -211,7 +211,7 @@ topic:
   xe-may_xe-dien:
     pages: 8
     size: 24
-    total: 177
+    total: 178
   xe-may_xe-ga:
     pages: 7
     size: 24
@@ -219,7 +219,7 @@ topic:
   xe-may_xu-ly-su-co-xe:
     pages: 3
     size: 24
-    total: 64
+    total: 65
   xe-may_chon-loai-xe:
     pages: 3
     size: 24
