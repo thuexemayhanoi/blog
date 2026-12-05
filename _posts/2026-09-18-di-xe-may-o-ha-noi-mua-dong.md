@@ -17,7 +17,7 @@ Mùa đông Hà Nội, thường kéo dài từ tháng mười hai đến hết 
 
 Khác với mùa hè nóng và mưa to nhanh, mùa đông Hà Nội lạnh kéo dài, trời nhiều mây, có mưa phùn và sương mù, đặc biệt vào buổi sáng sớm và tối muộn. Nhiệt độ thấp nhất thường vào khoảng rạng sáng, và [nhiệt độ cảm nhận trên xe máy](/ky-nang/2026/10/15/gio-khi-chay-xe-khien-nguoi-lanh-hon-nhiet-do-du-bao-hieu-de-mac-du-am-truoc-khi/) còn thấp hơn so với số đo, vì gió lạnh thổi trực tiếp vào người. Độ ẩm cao khiến quần áo khó khô, và cũng khiến mặt đường hơi ẩm ngay cả khi không mưa.
 
-Điều này tạo ra một tình huống đặc thù: người lái vừa chịu lạnh vừa phải đối mặt với mặt đường bám kém hơn ngày khô. Kết hợp hai yếu tố này, các vụ ngã xe mùa đông thường xuất hiện nhiều nhất vào khung giờ sáng sớm, khi tay chân chưa quen với cái lạnh và sương mù làm giảm tầm nhìn.
+Tay bị tê hoặc cứng vì lạnh khiến việc bóp phanh và điều khiển tay ga kém chính xác. Nếu sương buổi sớm còn dày, hãy lùi giờ xuất phát để có tầm nhìn tốt hơn.
 
 ## Trang phục giữ ấm theo nhiều lớp
 
@@ -29,7 +29,7 @@ Cổ và cổ tay là hai chỗ mất nhiệt nhanh nhất: khăn quấn cổ v�
 
 Găng tay mùa đông cần đủ dày để chắn gió nhưng không được dày tới mức mất cảm giác tay ga và tay phanh. Găng bọc da hoặc găng dày có lớp lót là lựa chọn tốt; găng vải mỏng loại thường ngày gần như không giúp gì khi chạy trong gió lạnh. Nếu găng bị ướt vì mưa phùn, mang theo một đôi dự phòng, tay áo ướt cộng với lạnh sẽ làm tê tay rất nhanh.
 
-Giày kín cổ và tất dày giữ ấm bàn chân, bộ phận tiếp xúc trực tiếp với bàn giẫm và gió lùa từ dưới lên. Kính mũ bảo hiểm chống hơi mờ cũng đáng chuẩn bị, vì hơi thở mùa đông dễ làm mờ kính từ bên trong: một lớp dung dịch chống mờ hoặc việc hé kính một chút khi dừng đèn đỏ đều giúp ích.
+Giày kín cổ và tất dày giữ ấm bàn chân, bộ phận tiếp xúc trực tiếp với bàn giẫm và gió lùa từ dưới lên. Kính mũ bảo hiểm chống hơi mờ cũng đáng chuẩn bị, vì hơi thở mùa đông dễ làm mờ kính từ bên trong: một lớp dung dịch chống mờ hoặc xử lý kính mờ tại điểm dừng an toàn đều giúp ích.
 
 ## Lạnh ảnh hưởng đến người cầm lái
 
@@ -51,9 +51,9 @@ Cuối tuần đi chơi xa, xuất phát chín giờ mười giờ sáng vẫn k
 
 ## Sương mù và tầm nhìn buổi sáng
 
-Sương mù ở Hà Nội mùa đông thường dày nhất từ trước bình minh đến khoảng tám giờ, đặc biệt gần sông và các vùng trũng. Trong sương mù, mở đèn xe cả khi trời chưa tối, giảm tốc, và không vượt xe khi tầm nhìn dưới năm mươi mét. Kính mũ bị mờ hơi: hé kính một khe nhỏ khi dừng, hoặc tháo kính và đi chậm lại.
+Khi gặp sương mù, bật đèn chiếu sáng phù hợp, giảm tốc và tránh vượt khi tầm nhìn bị hạn chế. Nếu kính mờ đến mức khó nhìn, tìm nơi được phép dừng ngoài dòng xe để xử lý. Chỉ đi tiếp khi kính và tầm nhìn đã đủ rõ.
 
-Khoảng cách với xe phía trước trong sương mù phải dài hơn nhiều so với tầm nhìn hiện tại, vì bạn phản ứng theo những gì vừa nhìn thấy, không phải những gì sắp xuất hiện. Nếu sương quá dày trên đường đê hoặc đường trường, dừng ở điểm có mái che, uống nước ấm và chờ sương tan bớt là quyết định an toàn hơn là chạy tiếp.
+Tăng khoảng cách với xe phía trước và giảm tốc sao cho có thể dừng trong phần đường nhìn rõ. Nếu tầm nhìn tiếp tục giảm, tìm chỗ dừng an toàn ngoài phần đường xe chạy và chờ điều kiện cải thiện.
 
 ## Mưa phùn và độ bám đường
 
@@ -69,6 +69,8 @@ Mang theo một thermos nước nóng cũng đáng cân nhắc cho các chuyến
 
 ## Tóm lại
 
-Mùa đông không phải lý do bỏ xe máy ở Hà Nội, nhưng đòi hỏi chuẩn bị kỹ hơn: mặc nhiều lớp, găng tay dày, kính chống mờ, đèn sáng, và đi trong khung giờ ấm giữa ngày. Giả định mặt đường luôn ẩm, tăng khoảng cách, và tránh các khung sương mù rạng sáng. Những gợi ý sắp xếp lịch trình chuyến đi theo mùa được tổng hợp thêm trong chuyên mục [du lịch]( {{ '/du-lich/' | relative_url }} ), còn các lưu ý lái xe thường nhật nằm trong chuyên mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ).
+Mùa đông không phải lý do bỏ xe máy ở Hà Nội, nhưng đòi hỏi chuẩn bị kỹ hơn: mặc nhiều lớp, găng tay dày, kính chống mờ, đèn sáng, và đi trong khung giờ ấm giữa ngày. Giả định mặt đường luôn ẩm, tăng khoảng cách, và tránh các khung sương mù rạng sáng. Những gợi ý sắp xếp lịch trình chuyến đi theo mùa được tổng hợp thêm trong chuyên mục [du lịch]( {{ '/du-lich/' | relative_url }} ).
+
+Các lưu ý lái xe thường nhật nằm trong chuyên mục [kinh nghiệm]( {{ '/kinh-nghiem/' | relative_url }} ).
 
 Ngày mưa có những lưu ý riêng về áo mưa, phanh và vùng ngập, xem [đi xe máy ở Hà Nội ngày mưa: chuẩn bị và kỹ thuật giữ an toàn]({{ site.baseurl }}{% post_url 2026-09-18-di-xe-may-o-ha-noi-ngay-mua %}/).

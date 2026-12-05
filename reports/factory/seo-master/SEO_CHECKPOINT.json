@@ -1,9 +1,9 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — đã đóng 04/12/2026 (FINAL CLOSEOUT)",
-  "updated_at": "2026-12-04T18:20:46+07:00",
+  "updated_at": "2026-12-04",
   "branch": "claude/charming-feynman-8m7uq0 (PR hồ sơ đóng chiến dịch)",
-  "base_main_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97",
+  "base_main_sha": "5c478b1581c779d021963a4cff0e9d86479718b8",
   "last_commit_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97 (đầu main trước PR hồ sơ; đọc HEAD thật của main)",
   "read_first": [
     "reports/factory/seo-master/autopilot/closeout-final-2026-12-04.md",
@@ -252,7 +252,7 @@
     },
     "head_note": "PR hồ sơ đóng chỉ đổi reports/factory/** (ngoài paths Quality gate); Pages deploy chạy theo push main."
   },
-  "status": "OPEN_PENDING_PRODUCTION",
+  "status": "PARTIAL_BLOCKED",
   "approved_exceptions": [
     "ISS-21: BLG-00485 và BLG-00576 giữ nguyên URL, không di trú đ->d (docs/SLUG-URL-POLICY.md)",
     "URL cũ là trang HTTP 200 + meta refresh 0s + canonical, không phải HTTP 301 (GitHub Pages không có 301)"
@@ -866,17 +866,14 @@
     "report": "reports/factory/seo-master/autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md"
   },
   "locked": {
-    "locked_at": "2026-12-04",
-    "by": "autopilot closeout",
-    "rule": "Checkpoint đã khóa: Autopilot chiến dịch này kết thúc. Không mở lô mới, không sửa bài theo checkpoint này nếu không có chỉ thị mới của chủ website.",
-    "remaining": "44 mục chủ quyết định (autopilot/owner-decisions-final-2026-12-04.csv) + 10 hàng legacy REVIEW (reports/factory/review-pairs.md)"
+    "rule": "Lô cuối chờ CI và Watchdog. Không mở đợt SEO mới.",
+    "remaining": "19 mục trong FINAL OWNER REVIEW và nghiệm thu phát hành."
   },
   "classification_counts_execution": {
-    "DEPLOYED": 505,
-    "QA_PASS": 328,
-    "MONITORING": 7709,
-    "BLOCKED": 16,
-    "OWNER_REVIEW": 4
+    "DEPLOYED": 488,
+    "QA_PASS": 350,
+    "MONITORING": 7705,
+    "BLOCKED": 19
   },
   "closeout_2026_12_04": {
     "followup_233": {
@@ -930,7 +927,7 @@
   },
   "owner235": {
     "baseline_sha": "259cc223386dee50401a4ae116f862feb7c5c090",
-    "state": "REVIEWED_AWAITING_RELEASE_QA",
+    "state": "PAGES_DEPLOYED_WATCHDOG_PENDING",
     "scope_rows": 54,
     "article_bodies_revised": 22,
     "approved_meta_revised": 1,
@@ -945,6 +942,25 @@
     },
     "manifest": "reports/factory/seo-master/autopilot/owner-closeout-235/dispositions.csv",
     "baseline_release": "Pages 47324492573 + watchdog 47325219800 (259cc223; not acceptance for this branch)",
-    "production_verified": false
+    "production_verified": false,
+    "live_article_checks": {
+      "http_canonical": 23,
+      "sha": "5c478b1581c779d021963a4cff0e9d86479718b8",
+      "pages_deployment_id": 8288036122
+    }
+  },
+  "final_closeout_ultra": {
+    "phase": "AWAITING_RELEASE_QA",
+    "scope_rows": 31,
+    "checked_articles": 49,
+    "local_article_revisions": 11,
+    "verified_keep": 1,
+    "owner_exceptions": 19,
+    "production_posts": 6350,
+    "production_sitemap_urls": 7153,
+    "production_baseline_sha": "5c478b1581c779d021963a4cff0e9d86479718b8",
+    "production_watchdog_ci": "PENDING",
+    "owner_review": "autopilot/final-closeout-ultra/FINAL_OWNER_REVIEW.csv",
+    "final_report": "autopilot/final-closeout-ultra/FINAL_QA_REPORT.md"
   }
 }

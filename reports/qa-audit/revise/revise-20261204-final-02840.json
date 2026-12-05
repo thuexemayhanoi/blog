@@ -1,0 +1,105 @@
+{
+  "approval_ref": "BLOG FINAL SEO CLOSEOUT — chỉ thị sửa nội dung an toàn 2026-12-04",
+  "batch_id": "revise-20261204-final-02840",
+  "created_at": "2026-12-04T17:47:44+00:00",
+  "entries": {
+    "BLG-02840": {
+      "edits": [
+        {
+          "count": 1,
+          "new": "có thể gặp ví dụ minh họa",
+          "old": "dòng Honda Vision ghi"
+        },
+        {
+          "count": 1,
+          "new": "Ví dụ giá theo ngày.",
+          "old": "Giá ngày luôn là một con số."
+        },
+        {
+          "count": 1,
+          "new": "Một số gói tháng được ghi",
+          "old": "Một số gói tuần, tháng được ghi"
+        },
+        {
+          "count": 1,
+          "new": "tháng",
+          "old": "tuần 800.000–1.000.000 đồng, tháng"
+        },
+        {
+          "count": 1,
+          "new": "tháng 900.000",
+          "old": "tuần 600.000–700.000 đồng, tháng 1.000.000"
+        },
+        {
+          "count": 1,
+          "new": "tuần 1.000.000 đồng và gói tháng 1.500.000",
+          "old": "tuần 800.000 đồng và gói tháng 1.400.000"
+        },
+        {
+          "count": 1,
+          "new": "Vision cùng giá tuần với Air Blade. Wave, Click và Mio là 700.000 đồng/tuần.",
+          "old": "Gói tuần, tháng của Honda Wave cần liên hệ để xác nhận, xe máy điện và xe đạp điện cũng vậy."
+        },
+        {
+          "count": 1,
+          "new": "khoảng giá xuất hiện ở một số gói tháng",
+          "old": "khoảng giá chỉ xuất hiện ở gói dài ngày của hai dòng xe tay ga phổ biến"
+        },
+        {
+          "count": 1,
+          "new": "mọi chiếc Vision trong mọi tháng",
+          "old": "mọi chiếc Vision trong mọi tuần"
+        },
+        {
+          "count": 2,
+          "new": "tham khảo ở mức",
+          "old": "không vượt quá"
+        },
+        {
+          "count": 1,
+          "new": "Click hoặc Mio với gói tuần 700.000",
+          "old": "Click hoặc Mio với gói tuần 600.000–700.000"
+        },
+        {
+          "count": 1,
+          "new": "có thể gặp ở gói tháng",
+          "old": "chỉ xuất hiện ở một số gói tuần và tháng"
+        },
+        {
+          "count": 1,
+          "new": "là ví dụ đọc giá cho cả tuần",
+          "old": "là giá trọn tuần nằm giữa 800.000 và 1.000.000 đồng"
+        },
+        {
+          "count": 1,
+          "new": "](/hoi-dap/hoi-dap-gia/).\n\nXem thêm chuyên mục",
+          "old": "](/hoi-dap/hoi-dap-gia/) và chuyên mục"
+        },
+        {
+          "count": 1,
+          "new": "\"900k–1tr2\" nghĩa là từ 900.000 đến 1.200.000",
+          "old": "\"800k–1tr\" nghĩa là từ 800.000 đến 1.000.000"
+        },
+        {
+          "count": 1,
+          "new": "\"700k–1tr một tuần\" nghĩa là từ 700.000 đến 1.000.000",
+          "old": "\"600–700k một tuần\" nghĩa là từ 600.000 đến 700.000"
+        }
+      ],
+      "edits_sha256": "fe1eafa469d17c779012406b9a93174c6036f8c743e78bf2add6b35e47518bca",
+      "new_evidence_sha256": "cc32c0eafa32a927e4a195c537a5170f441f4180bb7edd371d4e1332752873f9",
+      "new_post_sha256": "48a62a4b84ef6e76ca0e2ce0e941e555b454a3477973359bf0ba1c371eb04a0e",
+      "old_evidence_sha256": "8029df76a7627974db1a5ed3de0201ae887d5f9cf86a61a8020d4a87e5957fc1",
+      "old_evidence_text": "{\n  \"article_id\": \"BLG-02840\",\n  \"title\": \"Bảng giá ghi khoảng như 800k–1tr một tuần: hiểu thế nào và hỏi gì\",\n  \"scored_at\": \"2026-10-14T16:16:59+00:00\",\n  \"scorer\": \"operator-qa-deterministic-v1\",\n  \"checks\": {\n    \"frontmatter_fields\": true,\n    \"draft_date\": true,\n    \"slug_match\": true,\n    \"permalink_canonical\": true,\n    \"word_count\": true,\n    \"title_match\": true,\n    \"description_length\": true,\n    \"description_keyword\": true,\n    \"h2_min\": true,\n    \"no_h1_in_body\": true,\n    \"headings_intent\": true,\n    \"links_matrix_required\": true,\n    \"links_parent_hub\": true,\n    \"links_count\": true,\n    \"links_routes_valid\": true,\n    \"no_hardcoded_blog\": true,\n    \"cannibalization\": true,\n    \"duplicate_title\": true,\n    \"duplicate_slug\": true,\n    \"intent_unique\": true,\n    \"intent_opening\": true,\n    \"hanoi_example\": true,\n    \"reads_naturally_proxy\": true,\n    \"no_placeholder\": true,\n    \"business_amounts\": true,\n    \"forbidden_claims\": true,\n    \"phone_ok\": true\n  },\n  \"word_count\": 1192,\n  \"word_target\": 1200,\n  \"bad_routes\": [],\n  \"cannibalization_clash\": [],\n  \"duplicate_title_clash\": [],\n  \"duplicate_slug_clash\": [],\n  \"intent_unique_clash\": [],\n  \"non_approved_amounts\": [],\n  \"forbidden_hits\": [],\n  \"quality\": 100,\n  \"seo\": 100,\n  \"business_fact\": \"PASS\",\n  \"legal\": \"NOT_REQUIRED\",\n  \"critical_failure\": false,\n  \"source_path\": \"_posts/2026-10-14-bang-gia-ghi-khoang-nhu-800k1tr-mot-tuan-hieu-the-nao-va-hoi-gi.md\",\n  \"content_sha256\": \"d45102f715f01a3ab8dd506d7f9bd7c545523dcbc9e71c01a166ad9960847b6a\",\n  \"matrix_row_sha256\": \"54bf50ff45580c3a1405cf97d58a8fcbe1f9de3479d31dd597f4861373c6e907\",\n  \"result\": \"PASS\",\n  \"grade\": \"EXCELLENT\",\n  \"published_at\": \"2026-10-14T16:17:03+00:00\"\n}",
+      "old_post_sha256": "d45102f715f01a3ab8dd506d7f9bd7c545523dcbc9e71c01a166ad9960847b6a",
+      "old_post_text": "---\ndate: 2026-10-14 09:00:00 +0700\nlayout: post\ntitle: \"Bảng giá ghi khoảng như 800k–1tr một tuần: hiểu thế nào và hỏi gì\"\nauthor: \"Nguyễn Tú\"\ndescription: \"Giá thuê xe máy ghi theo khoảng như 800k–1tr một tuần nghĩa là gì, vì sao gói tuần và tháng có hai mức, và nên hỏi gì để biết mức áp cho chiếc xe bạn nhận.\"\ncategories: [Hỏi đáp]\nlang: vi\ntags: [giá thuê xe máy ghi theo khoảng, 800k 1tr một tuần thuê xe, vì sao giá thuê xe có hai mức, hỏi đáp về giá]\npermalink: /hoi-dap/2026/10/14/bang-gia-ghi-khoang-nhu-800k1tr-mot-tuan-hieu-the-nao-va-hoi-gi/\nparent_id: P-HOI-DAP\nchild_id: C-HD-GIA\narticle_id: BLG-02840\nwriter: W2\nwriter_session: s-claude-w2\n---\n\nĐang xem bảng giá để chọn gói tuần hay gói tháng, bạn thấy dòng Honda Vision ghi \"800k–1tr một tuần\" và băn khoăn: giá thuê xe máy ghi theo khoảng như vậy thì rốt cuộc mình trả bao nhiêu, mức thấp hay mức cao, và ai quyết định? Đây là câu hỏi rất hay gặp ở người sắp ở Hà Nội một hai tuần hoặc cả tháng. Bài này giải thích những mức nào trong bảng được ghi thành khoảng, cách đọc cho đúng, vì sao một gói lại có hai mức, và những câu nên hỏi để biết con số áp cho chính chiếc xe bạn sẽ nhận.\n\n## Những mức giá thuê xe máy ghi theo khoảng trong bảng giá\n\nTrước hết, không phải mức nào cũng là khoảng. Theo [bảng giá](/bang-gia/) hiện tại của Nguyễn Tú ở 112 Nguyễn Văn Cừ, Long Biên, có thể chia làm ba nhóm.\n\n**Giá ngày luôn là một con số.** Honda Wave, Honda Click và Yamaha Mio là 150.000 đồng một ngày; Honda Vision và Honda Air Blade là 200.000 đồng một ngày.\n\n**Một số gói tuần, tháng được ghi thành khoảng:**\n\n- Honda Vision: tuần 800.000–1.000.000 đồng, tháng 1.800.000–2.000.000 đồng.\n- Honda Click, Yamaha Mio: tuần 600.000–700.000 đồng, tháng 1.000.000–1.200.000 đồng.\n\n**Một số gói tuần, tháng là một con số hoặc cần liên hệ.** Honda Air Blade có gói tuần 800.000 đồng và gói tháng 1.400.000 đồng, mỗi gói một mức. Gói tuần, tháng của Honda Wave cần liên hệ để xác nhận, xe máy điện và xe đạp điện cũng vậy.\n\nNhìn như vậy sẽ thấy khoảng giá chỉ xuất hiện ở gói dài ngày của hai dòng xe tay ga phổ biến, chứ không phải toàn bộ bảng đều \"lơ lửng\".\n\n## Đọc \"800k–1tr một tuần\" thế nào cho đúng\n\nCách viết tắt trên bảng và trong tin nhắn khá gọn, nhưng dễ đọc nhầm nếu chưa quen:\n\n- \"k\" là nghìn, \"tr\" là triệu. \"800k–1tr\" nghĩa là từ 800.000 đến 1.000.000 đồng.\n- \"1tr8–2tr một tháng\" nghĩa là từ 1.800.000 đến 2.000.000 đồng cho cả tháng.\n- \"600–700k một tuần\" nghĩa là từ 600.000 đến 700.000 đồng cho cả tuần.\n\nBa nhầm lẫn hay gặp nhất:\n\n1. **Tưởng con số là giá mỗi ngày.** Mức tuần là giá trọn gói cho cả tuần, không phải mỗi ngày trong tuần.\n2. **Coi mức thấp là mức chắc chắn.** Đầu dưới của khoảng là một khả năng, không phải lời hứa. Nếu ngân sách sát, đừng lấy mức thấp làm mốc duy nhất.\n3. **Coi khoảng là biên độ để mặc cả.** Khoảng giá phản ánh khác biệt giữa các trường hợp thuê, không phải lời mời trả giá xuống đầu dưới.\n\nNếu bạn thường nghe giá qua lời nói, kiểu \"tám trăm đến một triệu\", bài [đọc giá thuê xe máy bằng tiếng Việt](/thue-xe/2026/10/11/oc-gia-thue-xe-may-bang-tieng-viet-150k-1tr8-mot-tram-ruoi-la-bao-nhieu/) giải thích kỹ các cách nói tắt quen thuộc ở Hà Nội.\n\n## Vì sao giá thuê xe có hai mức cho cùng một gói\n\nCùng là Honda Vision, nhưng không phải chiếc nào cũng giống chiếc nào. Các xe có thể khác nhau về đời xe, tình trạng, và lịch thuê của mỗi chiếc vào thời điểm bạn đặt. Một con số chung duy nhất cho mọi chiếc Vision trong mọi tuần sẽ không phản ánh được những khác biệt đó, nên bảng giá ghi khoảng để cửa hàng báo mức phù hợp khi biết cụ thể bạn sẽ nhận chiếc nào, vào lúc nào.\n\nĐiểm quan trọng là khoảng giá có giới hạn rõ ở cả hai đầu. Gói tuần của Vision không vượt quá 1.000.000 đồng và gói tháng của Click, Mio không vượt quá 1.200.000 đồng theo bảng hiện tại. Bạn có thể lập kế hoạch chi tiêu dựa trên mức cao để yên tâm, rồi hỏi để biết con số chính xác.\n\nCách lập ngân sách theo mức thấp hay mức cao của một khoảng được bàn riêng trong bài [báo giá thuê xe máy là một khoảng](/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/). Bài này tập trung vào bước tiếp theo: hỏi gì để khoảng thu về một con số.\n\n## Hỏi gì để biết mức áp dụng cho chiếc xe bạn nhận\n\nNhững câu dưới đây ngắn, lịch sự, và giúp bạn đi từ khoảng giá tới một con số cụ thể trước khi chốt:\n\n1. **\"Chiếc xe em sẽ nhận áp mức nào trong khoảng ạ?\"** Đây là câu quan trọng nhất. Nêu rõ dòng xe, gói tuần hay tháng, ngày dự kiến nhận xe.\n\n2. **\"Mức đó tương ứng với chiếc xe nào, em xem xe trước được không?\"** Nếu đến tận nơi ở Long Biên, bạn có thể xem chiếc xe sẽ nhận, kiểm tra phanh, đèn, lốp trước khi chốt.\n\n3. **\"Gói tuần tính từ lúc nào đến lúc nào?\"** Hỏi rõ mốc bắt đầu và kết thúc để không lệch một ngày khi trả xe.\n\n4. **\"Nếu em ở thêm vài ngày sau gói tuần, hoặc trả sớm, thì tính thế nào?\"** Kế hoạch ở Hà Nội hay đổi, hỏi trước giúp bạn không bất ngờ.\n\n5. **\"Giá đã gồm những gì, đặt cọc ra sao?\"** Hỏi về mũ bảo hiểm, áo mưa. Mức cọc được xác nhận trực tiếp khi đặt xe.\n\n6. **\"Anh chị ghi giúp em con số đã chốt nhé.\"** Con số cuối cùng nên nằm trong tin nhắn hoặc [biên bản giao nhận xe](/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/), cùng ngày nhận và ngày trả.\n\n## Chọn gói tuần hay tháng khi giá là một khoảng\n\nKhi đã hiểu khoảng giá, việc chọn gói trở nên dễ hơn. Vài tình huống thực tế:\n\n- **Ở Hà Nội khoảng một tuần, chủ yếu đi trong phố.** Click hoặc Mio với gói tuần 600.000–700.000 đồng là lựa chọn gọn, đủ cho những chuyến từ Long Biên qua cầu Chương Dương sang Hoàn Kiếm hay lên Tây Hồ.\n- **Muốn biết chắc con số ngay khi đọc bảng.** Air Blade có gói tuần và gói tháng là một mức cố định, không cần hỏi thêm mức nào trong khoảng.\n- **Ở cả tháng, cần xe êm và cốp rộng.** Vision với gói tháng 1.800.000–2.000.000 đồng; hỏi mức áp dụng cho chiếc xe cụ thể trước khi chốt.\n\nNếu chỉ ở vài ngày lẻ, giá ngày là một con số rõ ràng, không cần bận tâm chuyện khoảng. Cách nhẩm chi phí cho một tuần thuê xe có trong bài [chi phí thuê xe máy một tuần ở Hà Nội tính thế nào](/hoi-dap/2026/10/04/chi-phi-thue-xe-may-mot-tuan-o-ha-noi-tinh-the-nao/).\n\n## Tóm lại\n\nGiá thuê xe máy ghi theo khoảng chỉ xuất hiện ở một số gói tuần và tháng, cụ thể là Vision, Click và Mio; giá ngày luôn là một con số. \"800k–1tr một tuần\" là giá trọn tuần nằm giữa 800.000 và 1.000.000 đồng, không phải giá mỗi ngày và cũng không phải lời mời trả giá. Cách làm đơn giản nhất là lập kế hoạch theo mức cao, rồi hỏi thẳng mức áp cho chiếc xe mình sẽ nhận và xin ghi lại con số đã chốt. Xem thêm các câu hỏi khác trong mục [hỏi đáp về giá](/hoi-dap/hoi-dap-gia/) và chuyên mục [hỏi đáp thuê xe máy](/hoi-dap/).\n",
+      "path": "_posts/2026-10-14-bang-gia-ghi-khoang-nhu-800k1tr-mot-tuan-hieu-the-nao-va-hoi-gi.md"
+    }
+  },
+  "head_at_apply": "295a9833f1fb0806c5eb7aa5df7de49018fa05a9",
+  "manifest_sha256": "997ce4176ccbc0752e81a9cb9f0bf40fa9bd7fcb7cbc1efb51e65b6084217cf8",
+  "purpose": "Đính chính cách đọc khoảng giá",
+  "reason": "Đối chiếu bảng giá Nguyễn Tú ngày 04/12/2026",
+  "schema": "revise-backup/1",
+  "tool_commit": "295a9833f1fb0806c5eb7aa5df7de49018fa05a9"
+}

@@ -217,3 +217,7 @@ Hàng đợi TODO trong phạm vi được phép: **0**. Phần còn lại là v
 Đã đối soát 44 mục + 10 bài REVIEW; 22 thân bài và 1 meta an toàn đã qua canonical QA; chỉ meta BLG-05025 được duyệt riêng thay đổi. Chi tiết: [sổ đối soát](autopilot/owner-closeout-235/dispositions.csv).
 
 Checkpoint mở, chưa nghiệm thu production. Không tính nghiệm thu cũ cho SHA mới.
+
+## Final SEO Closeout Ultra — 04/12/2026 UTC
+
+Đối chiếu 31 mục còn lại. 11 bài sửa trên nhánh ứng viên, 1 đề mục hoàn cọc được giữ sau đối chiếu, 19 mục cần quyết định. Kiểm tra 49 URL Production, gồm 23 URL PR #236. Sitemap có đủ 6.350 bài và 7.153 URL tổng cộng. Checkpoint PARTIAL_BLOCKED, chờ nghiệm thu ứng viên và Production Watchdog. [Đối soát](autopilot/final-closeout-ultra/final-dispositions.csv) · [FINAL OWNER REVIEW](autopilot/final-closeout-ultra/FINAL_OWNER_REVIEW.csv).
