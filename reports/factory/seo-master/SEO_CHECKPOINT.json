@@ -1,10 +1,10 @@
 {
   "schema": "seo-autopilot-checkpoint/1",
   "program": "FINAL SEO COMPLETION AUTOPILOT ULTRA — đã đóng 04/12/2026 (FINAL CLOSEOUT)",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "branch": "claude/charming-feynman-8m7uq0 (PR hồ sơ đóng chiến dịch)",
   "base_main_sha": "5c478b1581c779d021963a4cff0e9d86479718b8",
-  "last_commit_sha": "be1ff8260aa7fa1099a511e6e372114389e56c97 (đầu main trước PR hồ sơ; đọc HEAD thật của main)",
+  "last_commit_sha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
   "read_first": [
     "reports/factory/seo-master/autopilot/closeout-final-2026-12-04.md",
     "reports/factory/seo-master/autopilot/owner-decisions-final-2026-12-04.md",
@@ -207,7 +207,7 @@
       "backup": "reports/qa-audit/revise/revise-20261203-legal-high-01.json and -02.json"
     }
   ],
-  "next_batch": "Xác minh toàn bộ cổng phát hành trên bản thay đổi; giữ riêng quyết định chủ còn mở. Không tạo bài mới.",
+  "next_batch": null,
   "owner_gates": [
     "See bottom of autopilot/final-backlog-2026-12-03.md: locked article fields, PR232 owner-rewrites, real images, legacy REVIEW, no URL/branch changes. Preserve all approved exceptions.",
     "BLG-05025 · META: mô tả vẫn hướng dẫn “phích nóng chảy là phải rút ngay”. Cần duyệt sửa riêng mô tả BLG-05025 từ thao tác rút phích sang ngừng sạc an toàn; giữ title và URL.",
@@ -232,8 +232,8 @@
     "production: dispatch factory-liveness.yml với live_audit=true, stub_check=all (chỉ đọc); container agent không gọi thẳng được production"
   ],
   "production": {
-    "head_deployed": "be1ff8260aa7fa1099a511e6e372114389e56c97",
-    "deployment": "github-pages 8283666931 (sha be1ff826 = main sau merge PR #234)",
+    "head_deployed": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "deployment": "github-pages 8302252351 (success)",
     "pr_233": {
       "merge_sha": "daf27b24fdb6ff1207325127d05610da18277c94",
       "quality_gate_push": "47307312911 success",
@@ -250,9 +250,9 @@
       "pages": "47319548594 success",
       "production_check": "22/22 bài khớp bản dựng; 10 bài REVIEW 200, 53 liên kết thân bài"
     },
-    "head_note": "PR hồ sơ đóng chỉ đổi reports/factory/** (ngoài paths Quality gate); Pages deploy chạy theo push main."
+    "head_note": "SHA phát hành nội dung của PR #237. Báo cáo nghiệm thu tham chiếu bản phát hành này."
   },
-  "status": "PARTIAL_BLOCKED",
+  "status": "CLOSED_WITH_OWNER_EXCEPTIONS",
   "approved_exceptions": [
     "ISS-21: BLG-00485 và BLG-00576 giữ nguyên URL, không di trú đ->d (docs/SLUG-URL-POLICY.md)",
     "URL cũ là trang HTTP 200 + meta refresh 0s + canonical, không phải HTTP 301 (GitHub Pages không có 301)"
@@ -866,12 +866,13 @@
     "report": "reports/factory/seo-master/autopilot/p1-p2-traffic-alcohol-20-2026-12-04.md"
   },
   "locked": {
-    "rule": "Lô cuối chờ CI và Watchdog. Không mở đợt SEO mới.",
-    "remaining": "19 mục trong FINAL OWNER REVIEW và nghiệm thu phát hành."
+    "locked_at": "2026-12-05T02:22:50+00:00",
+    "rule": "Chiến dịch đã khóa và chuyển MONITORING. Mở lại chỉ khi có chỉ thị mới.",
+    "remaining": "19 quyết định trong FINAL OWNER REVIEW."
   },
   "classification_counts_execution": {
-    "DEPLOYED": 488,
-    "QA_PASS": 350,
+    "DEPLOYED": 499,
+    "QA_PASS": 339,
     "MONITORING": 7705,
     "BLOCKED": 19
   },
@@ -927,7 +928,7 @@
   },
   "owner235": {
     "baseline_sha": "259cc223386dee50401a4ae116f862feb7c5c090",
-    "state": "PAGES_DEPLOYED_WATCHDOG_PENDING",
+    "state": "PAGES_AND_WATCHDOG_VERIFIED",
     "scope_rows": 54,
     "article_bodies_revised": 22,
     "approved_meta_revised": 1,
@@ -942,15 +943,16 @@
     },
     "manifest": "reports/factory/seo-master/autopilot/owner-closeout-235/dispositions.csv",
     "baseline_release": "Pages 47324492573 + watchdog 47325219800 (259cc223; not acceptance for this branch)",
-    "production_verified": false,
+    "production_verified": true,
     "live_article_checks": {
       "http_canonical": 23,
       "sha": "5c478b1581c779d021963a4cff0e9d86479718b8",
       "pages_deployment_id": 8288036122
-    }
+    },
+    "production_watchdog_run": 47461546635
   },
   "final_closeout_ultra": {
-    "phase": "AWAITING_RELEASE_QA",
+    "phase": "MONITORING",
     "scope_rows": 31,
     "checked_articles": 49,
     "local_article_revisions": 11,
@@ -959,8 +961,14 @@
     "production_posts": 6350,
     "production_sitemap_urls": 7153,
     "production_baseline_sha": "5c478b1581c779d021963a4cff0e9d86479718b8",
-    "production_watchdog_ci": "PENDING",
+    "production_watchdog_ci": "CHƯA_CÓ_LƯỢT_TRÊN_SHA_KHI_NGHI_HỒ_SƠ",
     "owner_review": "autopilot/final-closeout-ultra/FINAL_OWNER_REVIEW.csv",
-    "final_report": "autopilot/final-closeout-ultra/FINAL_QA_REPORT.md"
+    "final_report": "autopilot/final-closeout-ultra/FINAL_QA_REPORT.md",
+    "candidate_sha": "63e5611e5df57b480ef1f5ebe0b7e2e1dfe6fe9b",
+    "deployed_sha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "articles_deployed": 11,
+    "todo_actionable": 0,
+    "production_watchdog_local": "PASS",
+    "quality_gate": 47393045774
   }
 }
