@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06398",
+  "status": "WRITING",
+  "title": "Hợp đồng chỉ ghi thuê một tuần hay một tháng, không ghi giờ trả: Bộ luật Dân sự tính ngày cuối và giờ kết thúc thế nào",
+  "intent": "Người dùng hỏi: «Giấy thuê ghi “thuê 1 tuần từ ngày 10/11”, không ghi giờ trả; vậy hạn chót là ngày nào, mấy giờ, và nếu rơi vào Chủ nhật hay ngày lễ thì sao?». Bài giải thích cách tính thời hạn của Bộ luật Dân sự 2015 chỉ áp dụng khi các bên không thỏa thuận khác (Điều 145): ngày đầu không tính (Điều 147 khoản 2), thời hạn tuần, tháng kết thúc ở ngày tương ứng (Điều 148 khoản 2, 3, kể cả tháng không có ngày tương ứng như tháng Hai), kết thúc lúc 24 giờ ngày cuối (khoản 6), ngày cuối là ngày nghỉ cuối tuần hoặc nghỉ lễ thì kết thúc ở ngày làm việc tiếp theo (khoản 5); vì sao trên thực tế vẫn nên chốt ngày giờ trả cụ thể trong giờ mở cửa 09:00–21:00 thay vì dựa vào quy định mặc định. Không nêu tiền phạt. Người đọc là người thuê xe theo tuần, tháng đang đọc hợp đồng, khác bài đếm gói tuần theo giờ nhận xe (BLG-03573), một tháng tính 30 ngày hay đến cùng ngày (BLG-02842) và ngày trả trùng hôm tiệm nghỉ lễ (BLG-04079) ở chỗ nêu quy định chung của Bộ luật Dân sự khi hợp đồng bỏ trống ngày giờ kết thúc.",
+  "primary_keyword": "cách tính thời hạn thuê xe theo luật",
+  "secondary_keywords": [
+    "Điều 147 Điều 148 Bộ luật Dân sự",
+    "hạn trả xe rơi vào ngày lễ",
+    "thuê xe không ghi giờ trả",
+    "thời hạn kết thúc lúc 24 giờ"
+  ],
+  "group": "HOI-DAP",
+  "taxonomy": {
+    "parent_id": "P-HOI-DAP",
+    "parent_hub": "Hỏi đáp thuê xe máy",
+    "parent_hub_url": "/hoi-dap/",
+    "child_id": "C-HD-THU-TUC",
+    "child_hub": "Hỏi đáp thủ tục",
+    "child_hub_url": "/hoi-dap/hoi-dap-thu-tuc/"
+  },
+  "expected_url": "/hoi-dap/2026/12/05/hop-dong-chi-ghi-thue-mot-tuan-hay-mot-thang-khong-ghi-gio-tra-bo-luat-dan-su-ti/",
+  "output_path": "_posts/{date}-hop-dong-chi-ghi-thue-mot-tuan-hay-mot-thang-khong-ghi-gio-tra-bo-luat-dan-su-ti.md",
+  "draft_path": "_drafts/2026-12-05-hop-dong-chi-ghi-thue-mot-tuan-hay-mot-thang-khong-ghi-gio-tra-bo-luat-dan-su-ti.md",
+  "canonical_url": "/hoi-dap/2026/12/05/hop-dong-chi-ghi-thue-mot-tuan-hay-mot-thang-khong-ghi-gio-tra-bo-luat-dan-su-ti/",
+  "internal_links_matrix": [
+    "/hoi-dap/hoi-dap-thu-tuc/",
+    "/hoi-dap/"
+  ],
+  "commercial_intent": "medium",
+  "cannibalization_key": "cach tinh thoi han thue xe theo luat",
+  "word_target": 1200,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "low",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00028",
+      "title": "Kinh nghiệm đổ xăng và nghỉ trên tuyến khi chạy xe đường trường",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/kinh-nghiem-do-xang-va-nghi-tuyen/"
+    },
+    {
+      "id": "BLG-00076",
+      "title": "Cần hỗ trợ ngoài giờ hoạt động thì xử lý thế nào",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/can-ho-tro-ngoai-gio-hoat-dong/"
+    },
+    {
+      "id": "BLG-00079",
+      "title": "Cấn xe trước 9 giờ sáng: nhận xe sớm như thế nào",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/can-xe-truoc-9-gio-sang/"
+    },
+    {
+      "id": "BLG-00104",
+      "title": "Chia sẻ vị trí với người thân khi đi khuya",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/chia-se-vi-tri-voi-nguoi-than-khi-di-khuya/"
+    },
+    {
+      "id": "BLG-00125",
+      "title": "Chở lồng chim đi dạo sáng ở Hà Nội",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/cho-long-chim-di-dao-sang/"
+    },
+    {
+      "id": "BLG-00174",
+      "title": "Đi nhóm nhiều xe máy và cách giữ liên lạc",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/di-nhom-nhieu-xe-may-giu-lien-lac/"
+    },
+    {
+      "id": "BLG-00223",
+      "title": "Đội bê tráp đám cưới sáng sớm với xe máy",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/doi-be-trap-dam-cuoi-sang-song-voi-xe-may/"
+    },
+    {
+      "id": "BLG-00225",
+      "title": "Đổi nơi làm việc giữa kỳ thuê xe máy: giữ di chuyển liền mạch",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/doi-noi-lam-viec-giua-ky-thue-xe-may/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "ffa5adc5b03605a2f8e51ce067027d210b9812f17fddb794765c217ccc166dea",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
