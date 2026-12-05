@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06324",
+  "status": "WRITING",
+  "title": "Dán phim, xịt phản quang hay gắn khung đèn khiến camera khó đọc biển số xe máy: lỗi được Nghị định 238/2026 bổ sung",
+  "intent": "Người dùng hỏi: «Ngoài chợ bán phim dán, bình xịt phản quang và khung biển số có đèn để camera phạt nguội không chụp rõ biển, dùng cho xe máy có sao không?». Bài giải thích Điều 4 Nghị định 238/2026/NĐ-CP (hiệu lực 15/8/2026) sửa điểm b khoản 3 Điều 14 Nghị định 168/2024/NĐ-CP, bổ sung hành vi sử dụng chất liệu, vật liệu, thiết bị làm thay đổi khả năng nhận diện thông tin biển số xe của phương tiện, thiết bị kỹ thuật nghiệp vụ; hình thức trừ điểm giấy phép lái xe tại điểm b khoản 8 Điều 14; đối chiếu khoản 17 Điều 9 Luật 36/2024/QH15 (cấm che lấp, làm thay đổi biển số); cách tự kiểm tra biển số xe đang đi hoặc xe thuê; không nêu số tiền phạt. Người đọc là người đi xe máy và người thuê xe ở Hà Nội; khác BLG-05269 (gắn biển sai vị trí, dán đè, mượn biển) và BLG-04501 (biển bẩn, cong, bị đồ treo che) ở chỗ nói về vật liệu, thiết bị chống camera mới bị bổ sung từ 15/8/2026.",
+  "primary_keyword": "dán phản quang biển số xe máy",
+  "secondary_keywords": [
+    "phim chống camera biển số",
+    "Nghị định 238/2026 biển số",
+    "khung biển số có đèn",
+    "trừ điểm lỗi biển số xe máy"
+  ],
+  "group": "PHAP-LY",
+  "taxonomy": {
+    "parent_id": "P-PHAP-LY",
+    "parent_hub": "An toàn & pháp lý",
+    "parent_hub_url": "/an-toan-phap-ly/",
+    "child_id": "C-PHAT-NGUOI",
+    "child_hub": "Phạt nguội",
+    "child_hub_url": "/an-toan-phap-ly/phat-nguoi/"
+  },
+  "expected_url": "/an-toan-phap-ly/2026/12/05/dan-phim-xit-phan-quang-hay-gan-khung-den-khien-camera-kho-doc-bien-so-xe-may-lo/",
+  "output_path": "_posts/{date}-dan-phim-xit-phan-quang-hay-gan-khung-den-khien-camera-kho-doc-bien-so-xe-may-lo.md",
+  "draft_path": "_drafts/2026-12-05-dan-phim-xit-phan-quang-hay-gan-khung-den-khien-camera-kho-doc-bien-so-xe-may-lo.md",
+  "canonical_url": "/an-toan-phap-ly/2026/12/05/dan-phim-xit-phan-quang-hay-gan-khung-den-khien-camera-kho-doc-bien-so-xe-may-lo/",
+  "internal_links_matrix": [
+    "/an-toan-phap-ly/phat-nguoi/",
+    "/an-toan-phap-ly/"
+  ],
+  "commercial_intent": "none",
+  "cannibalization_key": "dan phan quang bien so xe may",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": true,
+  "legal_risk": "high",
+  "research_class": "C",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00020",
+      "title": "Giấy tờ thuê xe máy ở Hà Nội: cần mang gì khi đến cửa hàng",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/giay-to-thue-xe-may-o-ha-noi-can-mang-gi/"
+    },
+    {
+      "id": "BLG-00059",
+      "title": "Bảo hiểm cho người thuê xe máy ở Hà Nội: những điều cần hiểu rõ",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bao-hiem-cho-nguoi-thue-xe-may-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00060",
+      "title": "Xe lún mềm bất thường sau mưa to",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bao-hiem-lun-mam-xe-sau-mua-to/"
+    },
+    {
+      "id": "BLG-00062",
+      "title": "Bảo vệ giấy tờ và tài liệu khỏi mưa khi đi xe máy ở Hà Nội",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bao-ve-giay-to-khoi-mua-khi-di-xe-may/"
+    },
+    {
+      "id": "BLG-00064",
+      "title": "Bị dừng kiểm tra giấy tờ khi đi xe máy thuê: nên làm gì",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bi-dung-kiem-tra-giay-to-khi-di-xe-thue/"
+    },
+    {
+      "id": "BLG-00065",
+      "title": "Bị kiểm tra giấy tờ khi đi xe máy thuê cần lưu ý gì",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bi-kiem-tra-giay-to-khi-di-xe-thue/"
+    },
+    {
+      "id": "BLG-00066",
+      "title": "Bị phạt nguội qua camera giữa kỳ thuê",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bi-phat-nguoi-qua-camera-giua-ky-thue/"
+    },
+    {
+      "id": "BLG-00068",
+      "title": "Biển báo giao thông thường gặp khi đi trong phố",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bien-bao-giao-thong-thuong-gap-khi-di-trong-pho/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "PASS"
+  },
+  "matrix_row_sha256": "342809db7b761baa7f11dd1ae6a9fa51ab5a34aa4e943a8394de2abcf4c87390",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}

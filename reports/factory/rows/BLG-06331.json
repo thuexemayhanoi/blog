@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06331",
+  "status": "WRITING",
+  "title": "Kiểm định khí thải xe máy ở Hà Nội từ 1/7/2027: xe mô tô đời nào phải đạt mức nào theo Quyết định 13/2026/QĐ-TTg",
+  "intent": "Người dùng hỏi: «Bao giờ xe máy ở Hà Nội phải đi kiểm định khí thải và chiếc xe số đời 2012 của tôi phải đạt mức nào?». Bài giải thích Quyết định 13/2026/QĐ-TTg (02/4/2026): Hà Nội bắt đầu kiểm định khí thải từ 01/7/2027; xe mô tô sản xuất trước 2008 áp mức 1, 2008–2016 mức 2, 2017–30/6/2026 mức 3, từ 01/7/2026 mức 4; từ 01/01/2028 xe tham gia giao thông tại Hà Nội phải đạt mức 2 trở lên; khoản 2 Điều 42 Luật 36/2024/QH15 (xe mô tô, xe gắn máy chỉ kiểm định khí thải); giới hạn CO, HC của QCVN 99:2025/BNNMT ban hành kèm Thông tư 92/2025/TT-BNNMT; chu kỳ kiểm định theo mục 8 Phụ lục V Thông tư 47/2024/TT-BGTVT; Công văn 3676/UBND-NNMT của Hà Nội về hệ thống cơ sở kiểm định. Không nêu tiền phạt. Người đọc là chủ xe máy ở Hà Nội; khác BLG-05272 (niên hạn sử dụng xe cũ) và BLG-01384 (quy định kiểm định chung) ở chỗ có mốc và mức áp dụng cụ thể theo đời xe.",
+  "primary_keyword": "kiểm định khí thải xe máy hà nội",
+  "secondary_keywords": [
+    "Quyết định 13/2026/QĐ-TTg",
+    "mức khí thải xe máy theo năm sản xuất",
+    "QCVN 99:2025/BNNMT",
+    "kiểm định khí thải từ 1/7/2027"
+  ],
+  "group": "PHAP-LY",
+  "taxonomy": {
+    "parent_id": "P-PHAP-LY",
+    "parent_hub": "An toàn & pháp lý",
+    "parent_hub_url": "/an-toan-phap-ly/",
+    "child_id": "C-QUY-DINH",
+    "child_hub": "Quy định giao thông",
+    "child_hub_url": "/an-toan-phap-ly/quy-dinh-giao-thong/"
+  },
+  "expected_url": "/an-toan-phap-ly/2026/12/05/kiem-dinh-khi-thai-xe-may-o-ha-noi-tu-172027-xe-mo-to-doi-nao-phai-dat-muc-nao-t/",
+  "output_path": "_posts/{date}-kiem-dinh-khi-thai-xe-may-o-ha-noi-tu-172027-xe-mo-to-doi-nao-phai-dat-muc-nao-t.md",
+  "draft_path": "_drafts/2026-12-05-kiem-dinh-khi-thai-xe-may-o-ha-noi-tu-172027-xe-mo-to-doi-nao-phai-dat-muc-nao-t.md",
+  "canonical_url": "/an-toan-phap-ly/2026/12/05/kiem-dinh-khi-thai-xe-may-o-ha-noi-tu-172027-xe-mo-to-doi-nao-phai-dat-muc-nao-t/",
+  "internal_links_matrix": [
+    "/an-toan-phap-ly/quy-dinh-giao-thong/",
+    "/an-toan-phap-ly/"
+  ],
+  "commercial_intent": "none",
+  "cannibalization_key": "kiem inh khi thai xe may ha noi",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": true,
+  "legal_risk": "high",
+  "research_class": "C",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00020",
+      "title": "Giấy tờ thuê xe máy ở Hà Nội: cần mang gì khi đến cửa hàng",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/giay-to-thue-xe-may-o-ha-noi-can-mang-gi/"
+    },
+    {
+      "id": "BLG-00059",
+      "title": "Bảo hiểm cho người thuê xe máy ở Hà Nội: những điều cần hiểu rõ",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bao-hiem-cho-nguoi-thue-xe-may-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00060",
+      "title": "Xe lún mềm bất thường sau mưa to",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bao-hiem-lun-mam-xe-sau-mua-to/"
+    },
+    {
+      "id": "BLG-00062",
+      "title": "Bảo vệ giấy tờ và tài liệu khỏi mưa khi đi xe máy ở Hà Nội",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bao-ve-giay-to-khoi-mua-khi-di-xe-may/"
+    },
+    {
+      "id": "BLG-00064",
+      "title": "Bị dừng kiểm tra giấy tờ khi đi xe máy thuê: nên làm gì",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bi-dung-kiem-tra-giay-to-khi-di-xe-thue/"
+    },
+    {
+      "id": "BLG-00065",
+      "title": "Bị kiểm tra giấy tờ khi đi xe máy thuê cần lưu ý gì",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bi-kiem-tra-giay-to-khi-di-xe-thue/"
+    },
+    {
+      "id": "BLG-00066",
+      "title": "Bị phạt nguội qua camera giữa kỳ thuê",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bi-phat-nguoi-qua-camera-giua-ky-thue/"
+    },
+    {
+      "id": "BLG-00068",
+      "title": "Biển báo giao thông thường gặp khi đi trong phố",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/19/bien-bao-giao-thong-thuong-gap-khi-di-trong-pho/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "PASS"
+  },
+  "matrix_row_sha256": "871e7a00877ef6f805105b4091d41cba73942010c53c681888751b4220cf7d78",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}

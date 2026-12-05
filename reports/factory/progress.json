@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T13:39:42+00:00",
+  "generated_at": "2026-12-05T15:57:22+00:00",
   "data_through": "2026-12-05",
-  "data_fingerprint": "25f132206c9eeb60ada2c0ea5581a41c1c4b4fca53d8532f7d5b4d455f3b903f",
-  "matrix_sha256": "d51935b7e2b703584263349e91761b6677a3f8cf2ffabd99ad5f399844ee83b5",
+  "data_fingerprint": "fb25a28054c72bf9d865900c3f9e6cbd89cc92107a5012b8ecb25a5acc8faae6",
+  "matrix_sha256": "ec205a03fda13bbb30d6de6ad82a1f4629f3046a48ff7233e33158212d1da637",
   "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
   "inventory_sha256": "6f49ba6547da9aae1824d5ab61ad4babfd01c8b8f2e30582f05cebf42036755f",
   "generated_by": "scripts/factory/generate-reports.py (từ dữ liệu thật, bảo toàn tiến độ)",
@@ -13,21 +13,21 @@
     "legacy_mapped": 483,
     "legacy_review": 10,
     "legacy_existing": 473,
-    "planned_total": 44,
+    "planned_total": 34,
     "writing": 0,
     "qa": 0,
     "pass": 0,
-    "published": 5895,
+    "published": 5905,
     "repair": 0,
     "blocked": 1,
     "fail": 0,
-    "planned_claimable": 44
+    "planned_claimable": 34
   },
   "taxonomy": {
     "parents": 7,
     "children": 56
   },
-  "published_through_factory": 5895,
+  "published_through_factory": 5905,
   "audit": {
     "repair_pending": 0,
     "review_pending": 10,
@@ -43,9 +43,9 @@
     "claims_stale": 0
   },
   "checkpoint_progress": {
-    "last_completed_article_id": "BLG-06410",
+    "last_completed_article_id": "BLG-06419",
     "last_batch_id": null,
-    "next_claimable_id": "BLG-06324",
+    "next_claimable_id": "BLG-06336",
     "in_progress_chunk": null
   },
   "resume_point": "Matrix TẠO MỚI đã được chủ xe duyệt (2026-09-27). Nhận cặp 2 hàng PLANNED (chunk_size trong data/factory/production-control.json) bắt đầu từ next_claimable_id; giữ nguyên 10 hàng legacy REVIEW. Resume từ last_completed_article_id + in_progress_chunk, không restart."
