@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06377",
+  "status": "WRITING",
+  "title": "Yamaha Sirius thuê đổ xăng E10 được không: bản FI, bản chế hòa khí từ 2017 và đời trước 2017 theo Yamaha Việt Nam",
+  "intent": "Người dùng hỏi: «Xe Sirius thuê ở Hà Nội đổ xăng E10 có hại máy không, hay phải tìm cột còn bán E5 RON 92?». Bài đối chiếu thông báo ngày 07/7/2026 của Yamaha Motor Việt Nam về tính tương thích với xăng E5, E10: xe phun xăng điện tử FI (gồm các mã Sirius FI) dùng được E10; xe chế hòa khí sản xuất từ năm 2017 (các mã Sirius B6A, BGY trong phụ lục) dùng được E10; xe chế hòa khí sản xuất trước 2017 được khuyến nghị dùng E5; cách tự nhận biết bản FI theo hãng (chữ FI trên tem hoặc đồng hồ, tiếng bơm xăng khoảng 3 giây khi bật khóa, đèn cảnh báo động cơ sáng rồi tắt) và xem năm sản xuất trên nhãn hàng hóa gắn trên xe; bối cảnh Thông tư 50/2025/TT-BCT (E10 bán toàn quốc từ 01/6/2026, E5 RON 92 duy trì đến hết năm 2030); hỏi tiệm trước khi bơm, không tự đổ phụ gia. Không nêu giá xăng, không nêu giá thuê Sirius. Người đọc là khách thuê Sirius đi phố và đi tỉnh, khác bài Honda Wave đổ E10 (BLG-06108) ở chỗ áp khuyến cáo riêng của Yamaha theo đời xe và hệ thống cấp nhiên liệu.",
+  "primary_keyword": "sirius đổ xăng e10 được không",
+  "secondary_keywords": [
+    "sirius chế hòa khí đổ xăng gì",
+    "sirius fi dùng xăng e10",
+    "xăng e5 ron 92 cho sirius",
+    "nhận biết sirius phun xăng điện tử"
+  ],
+  "group": "XE",
+  "taxonomy": {
+    "parent_id": "P-XE-MAY",
+    "parent_hub": "Xe máy & dòng xe",
+    "parent_hub_url": "/xe-may/",
+    "child_id": "C-YAMAHA-SIRIUS",
+    "child_hub": "Yamaha Sirius",
+    "child_hub_url": "/xe-may/yamaha-sirius/"
+  },
+  "expected_url": "/xe-may/2026/12/05/yamaha-sirius-thue-do-xang-e10-duoc-khong-ban-fi-ban-che-hoa-khi-tu-2017-va-doi/",
+  "output_path": "_posts/{date}-yamaha-sirius-thue-do-xang-e10-duoc-khong-ban-fi-ban-che-hoa-khi-tu-2017-va-doi.md",
+  "draft_path": "_drafts/2026-12-05-yamaha-sirius-thue-do-xang-e10-duoc-khong-ban-fi-ban-che-hoa-khi-tu-2017-va-doi.md",
+  "canonical_url": "/xe-may/2026/12/05/yamaha-sirius-thue-do-xang-e10-duoc-khong-ban-fi-ban-che-hoa-khi-tu-2017-va-doi/",
+  "internal_links_matrix": [
+    "/xe-may/yamaha-sirius/",
+    "/xe-may/"
+  ],
+  "commercial_intent": "medium",
+  "cannibalization_key": "sirius o xang e10 uoc khong",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "none",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00003",
+      "title": "Xe số, xe ga hay xe 50cc: Nên chọn loại nào?",
+      "url": "/chia%20s%E1%BA%BB/2026/09/13/xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao/"
+    },
+    {
+      "id": "BLG-00006",
+      "title": "Áp suất lốp xe máy: kiểm tra thế nào và vì sao quan trọng hơn bạn nghĩ",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/ap-suat-lop-xe-may-kiem-tra-the-nao/"
+    },
+    {
+      "id": "BLG-00016",
+      "title": "Đèn xe và tầm nhìn khi đi xe máy ban đêm",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/den-xe-va-tam-nhin-khi-di-xe-may-ban-dem/"
+    },
+    {
+      "id": "BLG-00033",
+      "title": "Xe đạp điện và xe máy điện khác nhau thế nào: chọn theo nhu cầu thực tế",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/phan-biet-xe-dap-dien-va-xe-may-dien/"
+    },
+    {
+      "id": "BLG-00036",
+      "title": "Sạc pin xe máy điện đúng cách",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/sac-pin-xe-may-dien-dung-cach/"
+    },
+    {
+      "id": "BLG-00037",
+      "title": "Thay nhớt định kỳ cho xe máy: kỳ hạn, dấu hiệu và ai chịu khi đi xe thuê",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/thay-nhot-dinh-ky-cho-xe-may/"
+    },
+    {
+      "id": "BLG-00039",
+      "title": "Thuê Honda Air Blade ở Hà Nội: dòng xe ga thể thao khác gì xe ga phổ thông",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/thue-honda-air-blade-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00040",
+      "title": "Thuê Honda Click và Yamaha Mio ở Hà Nội: dòng xe ga nhỏ gọn cho phố",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/thue-honda-click-va-yamaha-mio-o-ha-noi/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "55fe429e0cd2ff96cfe11dba98b8ea9681445aaba8e302129d4cdeed37e74226",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}

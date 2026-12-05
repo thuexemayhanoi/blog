@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06361",
+  "status": "WRITING",
+  "title": "Mùa đông 2026–2027 ấm hơn vì El Niño: rét đến muộn nhưng vẫn có đợt lạnh ngắn, đi xe máy ở Hà Nội chuẩn bị gì",
+  "intent": "Người dùng hỏi: «Nghe nói mùa đông năm nay ấm vì El Niño, đi xe máy ở Hà Nội có cần chuẩn bị đồ rét như mọi năm không?». Bài tóm tắt nhận định khí hậu mùa của Trung tâm Dự báo khí tượng thủy văn quốc gia (nhiệt độ tháng 11/2026 cao hơn trung bình 1–2°C, tháng 12/2026 và 1/2027 cao hơn 0,5–1,5°C; không khí lạnh yếu, rét đậm rét hại đến muộn và ít ngày hơn nhưng vẫn có đợt giảm nhiệt mạnh ngắn ngày, nhất là tháng 1/2027; tháng 11 Bắc Bộ mưa nhiều hơn trung bình; cuối đông ít mưa phùn hơn), rồi chuyển thành việc cụ thể khi đi xe máy: mặc nhiều lớp dễ cởi cho ngày nóng lạnh thất thường, luôn để áo gió trong cốp, theo dõi bản tin 1–3 ngày trước chuyến đi xa, không bỏ qua cảnh báo sương muối, băng giá vùng núi chỉ vì mùa đông ấm; không dự đoán ngày rét cụ thể. Người đọc là người đi xe máy hằng ngày và người định đi núi mùa đông, khác các bài mặc ấm ngày rét đậm ở chỗ trả lời theo dự báo riêng của mùa đông 2026–2027.",
+  "primary_keyword": "mùa đông 2026-2027 ở hà nội",
+  "secondary_keywords": [
+    "el nino mùa đông 2026",
+    "rét đậm rét hại đến muộn",
+    "dự báo khí hậu mùa đông",
+    "đợt lạnh ngắn ngày"
+  ],
+  "group": "KY-NANG",
+  "taxonomy": {
+    "parent_id": "P-KY-NANG",
+    "parent_hub": "Kỹ năng & tình huống",
+    "parent_hub_url": "/ky-nang/",
+    "child_id": "C-KY-NANG-THOI-TIET",
+    "child_hub": "Thời tiết & đường sá",
+    "child_hub_url": "/ky-nang/thoi-tiet-va-duong-sa/"
+  },
+  "expected_url": "/ky-nang/2026/12/05/mua-dong-20262027-am-hon-vi-el-nino-ret-den-muon-nhung-van-co-dot-lanh-ngan-di-x/",
+  "output_path": "_posts/{date}-mua-dong-20262027-am-hon-vi-el-nino-ret-den-muon-nhung-van-co-dot-lanh-ngan-di-x.md",
+  "draft_path": "_drafts/2026-12-05-mua-dong-20262027-am-hon-vi-el-nino-ret-den-muon-nhung-van-co-dot-lanh-ngan-di-x.md",
+  "canonical_url": "/ky-nang/2026/12/05/mua-dong-20262027-am-hon-vi-el-nino-ret-den-muon-nhung-van-co-dot-lanh-ngan-di-x/",
+  "internal_links_matrix": [
+    "/ky-nang/thoi-tiet-va-duong-sa/",
+    "/ky-nang/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "mua ong 20262027 o ha noi",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "medium",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00002",
+      "title": "Kinh nghiệm thuê xe máy tại Hà Nội: Những điều nên biết trước khi nhận xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/"
+    },
+    {
+      "id": "BLG-00011",
+      "title": "Chở hành lý an toàn trên xe máy: theo dung lượng, không theo cảm hứng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/cho-hanh-ly-an-toan-tren-xe-may/"
+    },
+    {
+      "id": "BLG-00013",
+      "title": "Chuẩn bị chuyến đi gần Hà Nội bằng xe máy: từng bước từ chọn tuyến đến kiểm tra xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/chuan-bi-chuyen-di-gan-ha-noi-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00019",
+      "title": "Đồ bảo hộ khi đi xe máy: chọn đúng mức cho từng loại chuyến đi",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/do-bao-ho-khi-di-xe-may/"
+    },
+    {
+      "id": "BLG-00021",
+      "title": "Gửi xe ở Hà Nội: mẹo thực tế để gửi và nhận xe thuận lợi",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/gui-xe-o-ha-noi-meo-thuc-te/"
+    },
+    {
+      "id": "BLG-00029",
+      "title": "Lái xe trong phố cổ giờ cao điểm: cách xử lý mật độ xe dày",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/lai-xe-trong-pho-co-gio-cao-diem/"
+    },
+    {
+      "id": "BLG-00031",
+      "title": "Nên thuê hay mua xe máy ở Hà Nội",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-hay-mua-xe-may-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00032",
+      "title": "Nên thuê xe máy tự lái hay đi xe công nghệ ở Hà Nội: so sánh theo tần suất di chuyển",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-xe-may-tu-lai-hay-di-xe-cong-nghe/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "126e6289c32f4f0eefc8a88672f208f6849f791ec9bb162cd7c27c132475b329",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}

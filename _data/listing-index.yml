@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 400
   size: 12
-  total: 4790
+  total: 4800
 chia-se:
   pages: 10
   size: 12
@@ -99,11 +99,11 @@ topic:
   xe-may_honda-click:
     pages: 4
     size: 24
-    total: 88
+    total: 89
   xe-may_honda-vision:
     pages: 5
     size: 24
-    total: 102
+    total: 103
   xe-may_honda-wave:
     pages: 5
     size: 24
@@ -127,11 +127,11 @@ topic:
   ky-nang_thoi-tiet-va-duong-sa:
     pages: 7
     size: 24
-    total: 159
+    total: 160
   ky-nang_tinh-huong-giao-thong:
     pages: 9
     size: 24
-    total: 214
+    total: 215
   du-lich_long-bien:
     pages: 5
     size: 24
@@ -207,7 +207,7 @@ topic:
   xe-may_xe-dap-dien:
     pages: 4
     size: 24
-    total: 74
+    total: 76
   xe-may_xe-dien:
     pages: 8
     size: 24
@@ -219,11 +219,11 @@ topic:
   xe-may_xu-ly-su-co-xe:
     pages: 3
     size: 24
-    total: 65
+    total: 66
   xe-may_chon-loai-xe:
     pages: 3
     size: 24
-    total: 50
+    total: 52
   xe-may_xe-so:
     pages: 7
     size: 24
@@ -235,4 +235,4 @@ topic:
   xe-may_yamaha-sirius:
     pages: 4
     size: 24
-    total: 78
+    total: 79
