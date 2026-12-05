@@ -1,0 +1,542 @@
+{
+  "candidate_sha": "63e5611e5df57b480ef1f5ebe0b7e2e1dfe6fe9b",
+  "tree": "ba3f22bce5829fd3245f203989a2b307ed537807",
+  "quality_gate": {
+    "databaseId": 47393045774,
+    "headSha": "63e5611e5df57b480ef1f5ebe0b7e2e1dfe6fe9b",
+    "conclusion": "success",
+    "url": "https://github.com/thuexemayhanoi/blog/actions/runs/47393045774"
+  },
+  "candidate_qa": {
+    "drift": true,
+    "secret-scan": true,
+    "canonical-revise": true,
+    "price-notices": true,
+    "factory-watchdog": true,
+    "refill": true,
+    "refill-selftest": true,
+    "sitemap-plan": true,
+    "jekyll": true,
+    "built-links": true,
+    "faq": true,
+    "slug-redirects": true,
+    "urls": true,
+    "regression": true,
+    "render": true,
+    "factory-publish-verify": true,
+    "soak-20": true,
+    "seo-aeo-geo": true,
+    "hub-pagination-and-draft": true,
+    "workbook": true
+  },
+  "browsers": {
+    "chromium": {
+      "version": "159.0.8154.6",
+      "functional": {
+        "PASS": 133,
+        "FAIL": 0
+      },
+      "changed_urls_pass": 11
+    },
+    "firefox": {
+      "version": "159.0",
+      "functional": {
+        "PASS": 133,
+        "FAIL": 0
+      },
+      "changed_urls_pass": 11
+    },
+    "webkit": {
+      "version": "27.2",
+      "functional": {
+        "PASS": 133,
+        "FAIL": 0
+      },
+      "changed_urls_pass": 11
+    }
+  },
+  "rendered_urls": {
+    "candidate_pass": 11,
+    "pr236_baseline_pass": 23
+  },
+  "build": {
+    "html_pages": 8563,
+    "sitemap_urls": 7153,
+    "articles": 6350
+  },
+  "known_qa_notes": [
+    "WebKit đầu tiên 132/133 do assert focus menu ở 600ms; cùng suite trên đúng SHA đạt 133/133 khi chạy lại, 15/15 lần kiểm focus đạt.",
+    "Markup menu và 6 tài nguyên liên quan giống Production từng byte.",
+    "BLG-02840 giữ thông báo giá do ví dụ trong title/meta bị bộ dò nhận dạng."
+  ],
+  "deployed_sha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+  "pages": {
+    "id": 8302252351,
+    "sha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "state": "success",
+    "created_at": "2026-12-05T02:06:26Z",
+    "log_url": "https://github.com/thuexemayhanoi/blog/actions/runs/47464720462/job/145500989210",
+    "environment_url": "https://blog.thuexemaynguyentu.com/"
+  },
+  "main_gate": {
+    "databaseId": 47464722059,
+    "headSha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "conclusion": "success",
+    "url": "https://github.com/thuexemayhanoi/blog/actions/runs/47464722059",
+    "createdAt": "2026-12-05T01:58:57Z",
+    "event": "push"
+  },
+  "local_watchdog": {
+    "verdict": "SYNC",
+    "message": "production chạy đúng đầu main 957a300d",
+    "deployed_sha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "build_status": "built",
+    "source": "pages/builds/latest",
+    "main_sha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "main_date": "2026-12-05T01:58:54Z",
+    "errors": []
+  },
+  "github_watchdog": null,
+  "articles": [
+    {
+      "id": "BLG-00005",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/an-toan-khi-chay-xe-duong-truong/",
+      "http": 200,
+      "redirect": false,
+      "links": 5,
+      "diff": [],
+      "targets": [
+        "/an-toan-phap-ly/2026/10/16/nhung-truong-hop-nguoi-di-xe-may-bat-buoc-giam-toc-do-cong-truong-cho-duong-hep/",
+        "/du-lich/",
+        "/kinh nghiệm/2026/09/19/an-toan-khi-chay-xe-may-o-ha-noi/",
+        "/kinh-nghiem/",
+        "/thue-xe/su-co/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00017",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/di-xe-may-o-ha-noi-mua-dong/",
+      "http": 200,
+      "redirect": false,
+      "links": 6,
+      "diff": [],
+      "targets": [
+        "/du-lich/",
+        "/kinh nghiệm/2026/09/18/di-xe-may-o-ha-noi-ngay-mua/",
+        "/kinh-nghiem/",
+        "/ky-nang/2026/10/15/gio-khi-chay-xe-khien-nguoi-lanh-hon-nhiet-do-du-bao-hieu-de-mac-du-am-truoc-khi/",
+        "/thue-xe/2026/10/14/mua-dong-ha-noi-di-lam-som-bang-xe-may-ret-buot-suong-mu-va-xe-kho-no-buoi-sang/",
+        "/thue-xe/nhan-tra-xe/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00018",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/di-xe-may-o-ha-noi-ngay-mua/",
+      "http": 200,
+      "redirect": false,
+      "links": 6,
+      "diff": [],
+      "targets": [
+        "/bang-gia-xe-dien/",
+        "/kinh nghiệm/2026/09/18/di-xe-may-o-ha-noi-mua-dong/",
+        "/kinh-nghiem/",
+        "/lien-he/",
+        "/thue-xe/nhan-tra-xe/",
+        "/xe-may/2026/10/14/xe-so-di-qua-doan-ngap-sau-mua-lon-giu-so-thap-va-ga-deu-de-nuoc-khong-tran-vao/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00053",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/an-toan-khi-chay-xe-may-o-ha-noi/",
+      "http": 200,
+      "redirect": false,
+      "links": 8,
+      "diff": [],
+      "targets": [
+        "/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/",
+        "/an-toan-phap-ly/2026/10/16/tac-duong-gio-cao-diem-lan-sang-phan-duong-nguoc-chieu-bang-xe-may-luat-coi-la-l/",
+        "/an-toan-phap-ly/noi-do-cong/",
+        "/du lịch/2026/09/13/goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi/",
+        "/kinh nghiệm/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/",
+        "/kinh nghiệm/2026/09/18/an-toan-khi-chay-xe-duong-truong/",
+        "/kinh-nghiem/",
+        "/lien-he/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00227",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/doi-xe-giua-ky-thue-khi-co-viec-doi/",
+      "http": 200,
+      "redirect": false,
+      "links": 3,
+      "diff": [],
+      "targets": [
+        "/kinh nghiệm/2026/09/19/doi-xe-giua-ky-thue-o-ha-noi/",
+        "/kinh-nghiem/",
+        "/lien-he/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00228",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/doi-xe-giua-ky-thue-o-ha-noi/",
+      "http": 200,
+      "redirect": false,
+      "links": 5,
+      "diff": [],
+      "targets": [
+        "/bang-gia/",
+        "/chia sẻ/2026/09/13/xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao/",
+        "/kinh nghiệm/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/",
+        "/kinh nghiệm/2026/09/19/doi-xe-giua-ky-thue-khi-co-viec-doi/",
+        "/lien-he/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00410",
+      "url": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/19/thue-xe-may-di-chup-anh-cuoi-da-ngoai/",
+      "http": 200,
+      "redirect": false,
+      "links": 5,
+      "diff": [],
+      "targets": [
+        "/du lịch/2026/09/19/thue-xe-may-di-chup-anh-ky-yeu-nhom-ban/",
+        "/kinh-nghiem/",
+        "/lien-he/",
+        "/thue-xe/2026/10/07/thue-xe-may-trong-ngay-cho-buoi-chup-anh-ngoai-thanh/",
+        "/thue-xe/thu-tuc/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00411",
+      "url": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/19/thue-xe-may-di-chup-anh-ky-yeu-nhom-ban/",
+      "http": 200,
+      "redirect": false,
+      "links": 3,
+      "diff": [],
+      "targets": [
+        "/du lịch/2026/09/19/thue-xe-may-di-chup-anh-cuoi-da-ngoai/",
+        "/kinh-nghiem/",
+        "/lien-he/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00423",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/thue-xe-may-o-ha-noi-cho-nhom-va-gia-dinh/",
+      "http": 200,
+      "redirect": false,
+      "links": 7,
+      "diff": [],
+      "targets": [
+        "/bang-gia/",
+        "/du-lich/2026/10/11/di-nhom-23-xe-quanh-long-bien-giu-doi-hinh-chon-diem-hen-va-tranh-lac-nhau/",
+        "/kinh nghiệm/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/",
+        "/kinh nghiệm/2026/09/19/thue-xe-may-o-ha-noi-cho-nu/",
+        "/ky-nang/gui-xe-va-giu-xe/",
+        "/lien-he/",
+        "/thue-xe/dat-coc/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-00424",
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/thue-xe-may-o-ha-noi-cho-nu/",
+      "http": 200,
+      "redirect": false,
+      "links": 5,
+      "diff": [],
+      "targets": [
+        "/bang-gia/",
+        "/gioi-thieu/",
+        "/kinh nghiệm/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/",
+        "/kinh nghiệm/2026/09/19/thue-xe-may-o-ha-noi-cho-nhom-va-gia-dinh/",
+        "/lien-he/"
+      ],
+      "pass": true
+    },
+    {
+      "id": "BLG-02840",
+      "url": "https://blog.thuexemaynguyentu.com/hoi-dap/2026/10/14/bang-gia-ghi-khoang-nhu-800k1tr-mot-tuan-hieu-the-nao-va-hoi-gi/",
+      "http": 200,
+      "redirect": false,
+      "links": 7,
+      "diff": [],
+      "targets": [
+        "/bang-gia/",
+        "/hoi-dap/",
+        "/hoi-dap/2026/10/04/chi-phi-thue-xe-may-mot-tuan-o-ha-noi-tinh-the-nao/",
+        "/hoi-dap/hoi-dap-gia/",
+        "/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/",
+        "/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/",
+        "/thue-xe/2026/10/11/oc-gia-thue-xe-may-bang-tieng-viet-150k-1tr8-mot-tram-ruoi-la-bao-nhieu/"
+      ],
+      "pass": true
+    }
+  ],
+  "internal_targets": [
+    {
+      "url": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/09/28/mu-bao-hiem-dat-chuan-khi-di-xe-may-chuan-nao/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/nhung-truong-hop-nguoi-di-xe-may-bat-buoc-giam-toc-do-cong-truong-cho-duong-hep/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/nhung-truong-hop-nguoi-di-xe-may-bat-buoc-giam-toc-do-cong-truong-cho-duong-hep/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/tac-duong-gio-cao-diem-lan-sang-phan-duong-nguoc-chieu-bang-xe-may-luat-coi-la-l/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/10/16/tac-duong-gio-cao-diem-lan-sang-phan-duong-nguoc-chieu-bang-xe-may-luat-coi-la-l/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/noi-do-cong/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/noi-do-cong/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/bang-gia-xe-dien/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/bang-gia-xe-dien/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/bang-gia/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/bang-gia/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/chia%20s%E1%BA%BB/2026/09/13/xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/chia%20s%E1%BA%BB/2026/09/13/xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/13/goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/13/goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/19/thue-xe-may-di-chup-anh-cuoi-da-ngoai/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/19/thue-xe-may-di-chup-anh-cuoi-da-ngoai/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/19/thue-xe-may-di-chup-anh-ky-yeu-nhom-ban/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/du%20l%E1%BB%8Bch/2026/09/19/thue-xe-may-di-chup-anh-ky-yeu-nhom-ban/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/du-lich/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/du-lich/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/du-lich/2026/10/11/di-nhom-23-xe-quanh-long-bien-giu-doi-hinh-chon-diem-hen-va-tranh-lac-nhau/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/du-lich/2026/10/11/di-nhom-23-xe-quanh-long-bien-giu-doi-hinh-chon-diem-hen-va-tranh-lac-nhau/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/gioi-thieu/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/gioi-thieu/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/hoi-dap/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/hoi-dap/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/hoi-dap/2026/10/04/chi-phi-thue-xe-may-mot-tuan-o-ha-noi-tinh-the-nao/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/hoi-dap/2026/10/04/chi-phi-thue-xe-may-mot-tuan-o-ha-noi-tinh-the-nao/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/hoi-dap/hoi-dap-gia/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/hoi-dap/hoi-dap-gia/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/an-toan-khi-chay-xe-duong-truong/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/an-toan-khi-chay-xe-duong-truong/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/di-xe-may-o-ha-noi-mua-dong/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/di-xe-may-o-ha-noi-mua-dong/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/di-xe-may-o-ha-noi-ngay-mua/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/18/di-xe-may-o-ha-noi-ngay-mua/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/an-toan-khi-chay-xe-may-o-ha-noi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/an-toan-khi-chay-xe-may-o-ha-noi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/doi-xe-giua-ky-thue-khi-co-viec-doi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/doi-xe-giua-ky-thue-khi-co-viec-doi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/doi-xe-giua-ky-thue-o-ha-noi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/doi-xe-giua-ky-thue-o-ha-noi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/thue-xe-may-o-ha-noi-cho-nhom-va-gia-dinh/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/thue-xe-may-o-ha-noi-cho-nhom-va-gia-dinh/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/thue-xe-may-o-ha-noi-cho-nu/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh%20nghi%E1%BB%87m/2026/09/19/thue-xe-may-o-ha-noi-cho-nu/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/kinh-nghiem/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/kinh-nghiem/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/ky-nang/2026/10/15/gio-khi-chay-xe-khien-nguoi-lanh-hon-nhiet-do-du-bao-hieu-de-mac-du-am-truoc-khi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/ky-nang/2026/10/15/gio-khi-chay-xe-khien-nguoi-lanh-hon-nhiet-do-du-bao-hieu-de-mac-du-am-truoc-khi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/ky-nang/gui-xe-va-giu-xe/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/ky-nang/gui-xe-va-giu-xe/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/lien-he/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/lien-he/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/07/thue-xe-may-trong-ngay-cho-buoi-chup-anh-ngoai-thanh/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/07/thue-xe-may-trong-ngay-cho-buoi-chup-anh-ngoai-thanh/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/11/oc-gia-thue-xe-may-bang-tieng-viet-150k-1tr8-mot-tram-ruoi-la-bao-nhieu/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/11/oc-gia-thue-xe-may-bang-tieng-viet-150k-1tr8-mot-tram-ruoi-la-bao-nhieu/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/14/mua-dong-ha-noi-di-lam-som-bang-xe-may-ret-buot-suong-mu-va-xe-kho-no-buoi-sang/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/2026/10/14/mua-dong-ha-noi-di-lam-som-bang-xe-may-ret-buot-suong-mu-va-xe-kho-no-buoi-sang/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/dat-coc/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/dat-coc/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/nhan-tra-xe/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/nhan-tra-xe/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/su-co/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/su-co/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/thu-tuc/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/thue-xe/thu-tuc/",
+      "pass_": true
+    },
+    {
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/14/xe-so-di-qua-doan-ngap-sau-mua-lon-giu-so-thap-va-ga-deu-de-nuoc-khong-tran-vao/",
+      "http": 200,
+      "final": "https://blog.thuexemaynguyentu.com/xe-may/2026/10/14/xe-so-di-qua-doan-ngap-sau-mua-lon-giu-so-thap-va-ga-deu-de-nuoc-khong-tran-vao/",
+      "pass_": true
+    }
+  ],
+  "verified_at": "2026-12-05T02:22:50+00:00",
+  "campaign_prs": {
+    "233-236_unique_posts": 352,
+    "233-237_unique_posts": 363
+  },
+  "scope": {
+    "rechecked_production_urls": 49,
+    "fixed_items": 11,
+    "keep_items": 1,
+    "owner_exceptions": 19
+  },
+  "production_watchdog_mode": "LOCAL_WORKFLOW_STEPS_ON_DEPLOYED_SHA",
+  "main_publish_verify": "PASS, gồm Soak 20 vòng trên SHA triển khai",
+  "phase": "MONITORING",
+  "status": "CLOSED_WITH_OWNER_EXCEPTIONS",
+  "rollback_ref": "5c478b1581c779d021963a4cff0e9d86479718b8",
+  "production_sitemap": {
+    "headSha": "957a300d767ccae3a0039a02658ebdf9d827fb6a",
+    "sitemap_urls": 7153,
+    "posts": 6350,
+    "robots_match": true
+  },
+  "protected_pages_regression": "10/10"
+}

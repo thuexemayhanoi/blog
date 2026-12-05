@@ -221,3 +221,7 @@ Checkpoint mở, chưa nghiệm thu production. Không tính nghiệm thu cũ ch
 ## Final SEO Closeout Ultra — 04/12/2026 UTC
 
 Đối chiếu 31 mục còn lại. 11 bài sửa trên nhánh ứng viên, 1 đề mục hoàn cọc được giữ sau đối chiếu, 19 mục cần quyết định. Kiểm tra 49 URL Production, gồm 23 URL PR #236. Sitemap có đủ 6.350 bài và 7.153 URL tổng cộng. Checkpoint PARTIAL_BLOCKED, chờ nghiệm thu ứng viên và Production Watchdog. [Đối soát](autopilot/final-closeout-ultra/final-dispositions.csv) · [FINAL OWNER REVIEW](autopilot/final-closeout-ultra/FINAL_OWNER_REVIEW.csv).
+
+## Nghiệm thu PR #237 — 2026-12-05 UTC
+
+11/11 URL khớp bản dựng sau khi triển khai 957a300d767ccae3a0039a02658ebdf9d827fb6a. Quality Gate và Engine Tests đạt. Production Watchdog chạy chỉ đọc trên SHA phát hành đạt SYNC. Checkpoint CLOSED_WITH_OWNER_EXCEPTIONS, còn 19 quyết định đã ghi trong FINAL OWNER REVIEW.
