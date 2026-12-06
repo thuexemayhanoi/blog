@@ -1,0 +1,386 @@
+{
+  "status": "IN_PROGRESS",
+  "phase": "new_publications_reconciled",
+  "source_count": 3680,
+  "baseline_reconciled": 3680,
+  "target_corpus_main": "53398428917ac9a6773af9dde0a6cc7dab7772b7",
+  "batch": 2,
+  "delta_document_count": 37,
+  "cumulative_delta_documents_checked": 87,
+  "delta_document_total": 87,
+  "missing_records": 0,
+  "errors": [],
+  "audit_rows_with_proven_published_identity": [
+    {
+      "source_stt": 127,
+      "source_id": "blog10k-20261129-0099",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06468",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/quantum-s1-s2-va-s3-chon-phien-ban-theo-cho-do-va-nguon-sac/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-quantum-s1-s2-va-s3-chon-phien-ban-theo-cho-do-va-nguon-sac.md"
+    },
+    {
+      "source_stt": 128,
+      "source_id": "blog10k-20261129-0101",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06469",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/tram-doi-pin-con-pin-hay-het-cach-kiem-tra-truoc-chuyen-di/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-tram-doi-pin-con-pin-hay-het-cach-kiem-tra-truoc-chuyen-di.md"
+    },
+    {
+      "source_stt": 138,
+      "source_id": "blog10k-20261129-0158",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06470",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/xe-vinfast-amio-tra-cau-hinh-nguon-dien-theo-phien-ban/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-xe-vinfast-amio-tra-cau-hinh-nguon-dien-theo-phien-ban.md"
+    },
+    {
+      "source_stt": 179,
+      "source_id": "blog10k-20261129-0157",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06471",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/nhan-nang-luong-xe-may-dien-doc-whkm-va-kieu-loai/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-nhan-nang-luong-xe-may-dien-doc-whkm-va-kieu-loai.md"
+    },
+    {
+      "source_stt": 141,
+      "source_id": "blog10k-20261129-0033",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06472",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/lop-bo-cheo-va-radial-doc-ket-cau-tren-hong-lop/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-lop-bo-cheo-va-radial-doc-ket-cau-tren-hong-lop.md"
+    },
+    {
+      "source_stt": 173,
+      "source_id": "blog10k-20261129-0127",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06473",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/momen-siet-trong-so-xe-doc-nm-va-xac-dinh-dung-vi-tri/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-momen-siet-trong-so-xe-doc-nm-va-xac-dinh-dung-vi-tri.md"
+    },
+    {
+      "source_stt": 118,
+      "source_id": "blog10k-20261129-0065",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06474",
+      "url": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/12/06/di-kiem-dinh-khi-thai-xe-may-doc-quy-trinh-trong-thong-tu-30/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-di-kiem-dinh-khi-thai-xe-may-doc-quy-trinh-trong-thong-tu-30.md"
+    },
+    {
+      "source_stt": 133,
+      "source_id": "blog10k-20261129-0130",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06475",
+      "url": "https://blog.thuexemaynguyentu.com/an-toan-phap-ly/2026/12/06/xe-may-kiem-khi-thai-chua-dat-doc-phieu-va-tra-buoc-tiep-theo/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-xe-may-kiem-khi-thai-chua-dat-doc-phieu-va-tra-buoc-tiep-theo.md"
+    },
+    {
+      "source_stt": 175,
+      "source_id": "blog10k-20261129-0135",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06476",
+      "url": "https://blog.thuexemaynguyentu.com/du-lich/2026/12/06/dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe.md"
+    },
+    {
+      "source_stt": 163,
+      "source_id": "blog10k-20261129-0091",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06477",
+      "url": "https://blog.thuexemaynguyentu.com/ky-nang/2026/12/06/so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao.md"
+    },
+    {
+      "source_stt": 137,
+      "source_id": "blog10k-20261129-0143",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06479",
+      "url": "https://blog.thuexemaynguyentu.com/thue-xe/2026/12/06/quan-ly-vai-xe-may-thue-dai-han-mau-nhat-ky-ban-giao-ca/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-quan-ly-vai-xe-may-thue-dai-han-mau-nhat-ky-ban-giao-ca.md"
+    },
+    {
+      "source_stt": 150,
+      "source_id": "blog10k-20261129-0048",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06480",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai.md"
+    },
+    {
+      "source_stt": 155,
+      "source_id": "blog10k-20261129-0056",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06481",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/tem-tieu-thu-nhien-lieu-xe-may-so-so-cong-bo-dung-cach/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-tem-tieu-thu-nhien-lieu-xe-may-so-so-cong-bo-dung-cach.md"
+    },
+    {
+      "source_stt": 165,
+      "source_id": "blog10k-20261129-0111",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06483",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe.md"
+    },
+    {
+      "source_stt": 168,
+      "source_id": "blog10k-20261129-0116",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06484",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu.md"
+    },
+    {
+      "source_stt": 177,
+      "source_id": "blog10k-20261129-0150",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06485",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/abs-khi-vao-cua-doc-khac-biet-voi-abs-thong-thuong/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-abs-khi-vao-cua-doc-khac-biet-voi-abs-thong-thuong.md"
+    },
+    {
+      "source_stt": 178,
+      "source_id": "blog10k-20261129-0151",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06486",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/abs-mot-kenh-va-hai-kenh-tra-thong-so-truoc-khi-chon-xe/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-abs-mot-kenh-va-hai-kenh-tra-thong-so-truoc-khi-chon-xe.md"
+    },
+    {
+      "source_stt": 146,
+      "source_id": "blog10k-20261129-0043",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06487",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/den-abs-sang-sau-thay-lop-ghi-nhan-gi-truoc-khi-di-kiem-tra/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-den-abs-sang-sau-thay-lop-ghi-nhan-gi-truoc-khi-di-kiem-tra.md"
+    },
+    {
+      "source_stt": 152,
+      "source_id": "blog10k-20261129-0050",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06488",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban.md"
+    },
+    {
+      "source_stt": 157,
+      "source_id": "blog10k-20261129-0058",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06489",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do.md"
+    },
+    {
+      "source_stt": 170,
+      "source_id": "blog10k-20261129-0118",
+      "prior_status": "ALREADY_QUEUED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06490",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/janus-grande-va-freego-chon-xe-theo-thao-tac-chong-chan/",
+      "reason": "FACTORY_ROW_NOW_PUBLISHED",
+      "source_path": "_posts/2026-12-06-janus-grande-va-freego-chon-xe-theo-thao-tac-chong-chan.md"
+    },
+    {
+      "source_stt": 224,
+      "source_id": "TDE-0044",
+      "prior_status": "REVIEW_REQUIRED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06491",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs.md"
+    },
+    {
+      "source_stt": 373,
+      "source_id": "TDE-0193",
+      "prior_status": "UNIQUE",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06492",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay.md"
+    },
+    {
+      "source_stt": 286,
+      "source_id": "TDE-0106",
+      "prior_status": "UNIQUE",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06493",
+      "url": "https://blog.thuexemaynguyentu.com/du-lich/2026/12/06/lang-co-te-luu-thuong-o-phu-xuyen-bang-xe-may-xem-dan-va-cho-do-ve/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-lang-co-te-luu-thuong-o-phu-xuyen-bang-xe-may-xem-dan-va-cho-do-ve.md"
+    },
+    {
+      "source_stt": 268,
+      "source_id": "TDE-0088",
+      "prior_status": "UNIQUE",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06494",
+      "url": "https://blog.thuexemaynguyentu.com/ky-nang/2026/12/06/mu-bao-hiem-ece-2206-doc-nhan-tren-mu-va-kinh-chan-gio/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-mu-bao-hiem-ece-2206-doc-nhan-tren-mu-va-kinh-chan-gio.md"
+    },
+    {
+      "source_stt": 456,
+      "source_id": "TDE-0276",
+      "prior_status": "REVIEW_REQUIRED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06495",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/vinfast-evo-grand-co-chong-nuoc-khong-doc-ip67-va-muc-ngap-05-m/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-vinfast-evo-grand-co-chong-nuoc-khong-doc-ip67-va-muc-ngap-05-m.md"
+    },
+    {
+      "source_stt": 602,
+      "source_id": "TDE-0422",
+      "prior_status": "CANNIBALIZATION_RISK",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06496",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/lop-xe-may-dien-co-sam-khong-tra-nhan-lop-va-thong-so-tung-mau/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-lop-xe-may-dien-co-sam-khong-tra-nhan-lop-va-thong-so-tung-mau.md"
+    },
+    {
+      "source_stt": 1055,
+      "source_id": "TDE-0875",
+      "prior_status": "REVIEW_REQUIRED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06497",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/xe-may-dien-yadea-co-chong-nuoc-khong-chi-so-ip-theo-tung-bo-phan/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-xe-may-dien-yadea-co-chong-nuoc-khong-chi-so-ip-theo-tung-bo-phan.md"
+    },
+    {
+      "source_stt": 2138,
+      "source_id": "TDE-1958",
+      "prior_status": "REVIEW_REQUIRED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06498",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/honda-future-co-phanh-abs-khong-thong-so-phanh-tung-phien-ban/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-honda-future-co-phanh-abs-khong-thong-so-phanh-tung-phien-ban.md"
+    },
+    {
+      "source_stt": 1548,
+      "source_id": "TDE-1368",
+      "prior_status": "UNIQUE",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06499",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/yamaha-grande-co-phanh-abs-khong-phan-biet-theo-phien-ban/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-yamaha-grande-co-phanh-abs-khong-phan-biet-theo-phien-ban.md"
+    },
+    {
+      "source_stt": 2062,
+      "source_id": "TDE-1882",
+      "prior_status": "CANNIBALIZATION_RISK",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06500",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/xe-may-dien-vinfast-co-phanh-tai-sinh-khong-kich-hoat-khi-bop-phanh/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-xe-may-dien-vinfast-co-phanh-tai-sinh-khong-kich-hoat-khi-bop-phanh.md"
+    },
+    {
+      "source_stt": 2156,
+      "source_id": "TDE-1976",
+      "prior_status": "CANNIBALIZATION_RISK",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06501",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/xe-may-dien-vinfast-co-cong-sac-dien-thoai-khong-tra-usb-theo-mau/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-xe-may-dien-vinfast-co-cong-sac-dien-thoai-khong-tra-usb-theo-mau.md"
+    },
+    {
+      "source_stt": 1435,
+      "source_id": "TDE-1255",
+      "prior_status": "REVIEW_REQUIRED",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06502",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/nhot-xe-may-co-han-su-dung-khong-doc-ngay-san-xuat-tren-chai/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-nhot-xe-may-co-han-su-dung-khong-doc-ngay-san-xuat-tren-chai.md"
+    },
+    {
+      "source_stt": 1624,
+      "source_id": "TDE-1444",
+      "prior_status": "CANNIBALIZATION_RISK",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06503",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/binh-ac-quy-xe-may-sac-bao-lau-tinh-theo-dung-luong-ah-va-dong-sac/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-binh-ac-quy-xe-may-sac-bao-lau-tinh-theo-dung-luong-ah-va-dong-sac.md"
+    },
+    {
+      "source_stt": 1605,
+      "source_id": "TDE-1425",
+      "prior_status": "UNIQUE",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06504",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/honda-future-125-fi-va-yamaha-jupiter-finn-so-thong-so-theo-nhu-cau/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-honda-future-125-fi-va-yamaha-jupiter-finn-so-thong-so-theo-nhu-cau.md"
+    },
+    {
+      "source_stt": 2536,
+      "source_id": "TDE-2356",
+      "prior_status": "CANNIBALIZATION_RISK",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06505",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/xe-may-dien-vinfast-bao-duong-khi-nao-lich-theo-km-va-thang-trong-so-tay/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-xe-may-dien-vinfast-bao-duong-khi-nao-lich-theo-km-va-thang-trong-so-tay.md"
+    },
+    {
+      "source_stt": 3068,
+      "source_id": "TDE-2888",
+      "prior_status": "UNIQUE",
+      "result": "ALREADY_PUBLISHED",
+      "article_id": "BLG-06506",
+      "url": "https://blog.thuexemaynguyentu.com/xe-may/2026/12/06/winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi/",
+      "reason": "FACTORY_LEDGER_TO_PUBLISHED",
+      "source_path": "_posts/2026-12-06-winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi.md"
+    }
+  ],
+  "next": "Finalize row QA, workbook and reports."
+}

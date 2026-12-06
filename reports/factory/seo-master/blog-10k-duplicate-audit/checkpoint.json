@@ -12,13 +12,13 @@
   "source_workbook_sha256": "3aabb2ee9c2ea8f56fb2f33ef3b6ecd872b29bd5953fe042db00c66bcb4f6f9e",
   "live_sitemap_urls": 7314,
   "live_sitemap_sha256": "7ba63126eebd8d6b040f4d3e33b6aaf363d8055d9c56464c87532d07d34d5f96",
-  "next": "Reconcile remaining changed articles.",
+  "next": "Finalize row QA, workbook and reports.",
   "source_count": 3680,
-  "batch": 1,
-  "delta_document_count": 50,
-  "cumulative_delta_documents_checked": 50,
+  "batch": 2,
+  "delta_document_count": 37,
+  "cumulative_delta_documents_checked": 87,
   "delta_document_total": 87,
   "missing_records": 0,
   "errors": [],
-  "source_log": "reports/factory/seo-master/blog-10k-duplicate-audit/delta-batch-01.json"
+  "source_log": "reports/factory/seo-master/blog-10k-duplicate-audit/delta-batch-02.json"
 }
