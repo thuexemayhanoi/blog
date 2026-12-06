@@ -1,8 +1,8 @@
 # Sinh bởi scripts/factory/generate-listing-pages.py. Không sửa tay.
 kinh-nghiem:
-  pages: 407
+  pages: 408
   size: 12
-  total: 4878
+  total: 4888
 chia-se:
   pages: 10
   size: 12
@@ -209,9 +209,9 @@ topic:
     size: 24
     total: 76
   xe-may_xe-dien:
-    pages: 8
+    pages: 9
     size: 24
-    total: 183
+    total: 193
   xe-may_xe-ga:
     pages: 8
     size: 24
