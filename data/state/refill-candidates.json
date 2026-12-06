@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-06T10:38:57+00:00",
-    "staged_at": "2026-12-06T10:38:51+00:00"
+    "materialized_at": "2026-12-06T10:58:39+00:00",
+    "staged_at": "2026-12-06T10:58:33+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -116292,6 +116292,75 @@
       "word_target": 1200,
       "materialized_at": "2026-12-06T10:38:57+00:00",
       "materialized_head": "fcb6eccd6e78c63bcdc30735e5baebb74adbcfaa"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-0276",
+      "child_id": "C-XE-DIEN",
+      "title": "VinFast Evo Grand có chống nước không: đọc IP67 và mức ngập 0,5 m",
+      "intent": "Trả lời Evo Grand chống nước tới đâu theo trang VinFast và sổ hướng dẫn: IP67 áp cho bộ phận nào, mức ngập 0,5 m trong 30 phút nghĩa là gì, so với khoảng sáng gầm 133 mm và vị trí pin dưới sàn, cách đi qua đoạn ngập và việc phải làm khi xe bị ngập.",
+      "kw": "Evo Grand có chống nước không",
+      "kw2": [
+        "Evo Grand IP67",
+        "Evo Grand đi qua đường ngập"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/tem-pin-bo-sac-xe-may-dien-ghi-ky-hieu-ip-chu-so-chong-nuoc-nghia-la-gi-va-vi-sa/",
+        "/xe-may/2026/10/15/loi-qua-doan-ngap-ma-xe-may-dien-van-chay-dau-hieu-chap-am-xuat-hien-muon-va-khi/"
+      ],
+      "subtopic": "tech-vinfast-evo-grand-chong-nuoc-ip67-muc-ngap",
+      "audience": "Người đi xe máy điện trong mùa mưa ngập",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T10:58:39+00:00",
+      "materialized_head": "c01d354bec675d63524fe95e9c918f25205304c0"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-0422",
+      "child_id": "C-XE-DIEN",
+      "title": "Lốp xe máy điện có săm không: tra nhãn lốp và thông số từng mẫu",
+      "intent": "Trả lời xe máy điện dùng lốp có săm hay không săm bằng cách đọc nhãn thông số lốp, ký hiệu TL trên hông lốp và bảng thông số của hãng cho một số mẫu phổ biến, rồi giải thích khác biệt khi thủng lốp, nhất là bánh sau có động cơ trong bánh.",
+      "kw": "lốp xe máy điện có săm không",
+      "kw2": [
+        "xe máy điện lốp không săm",
+        "nhãn lốp không săm xe điện"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/xe-may-dien-thung-lop-giua-duong-xu-ly-the-nao-o-ha-noi/",
+        "/xe-may/2026/10/11/lop-khong-sam-bi-dinh-va-dui-va-nam-khac-gi-va-khi-nao-phai-thay-lop/"
+      ],
+      "subtopic": "tech-lop-xe-may-dien-co-sam-hay-khong-sam",
+      "audience": "Người thuê hoặc dùng xe máy điện",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T10:58:39+00:00",
+      "materialized_head": "c01d354bec675d63524fe95e9c918f25205304c0"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-0875",
+      "child_id": "C-XE-DIEN",
+      "title": "Xe máy điện YADEA có chống nước không: chỉ số IP theo từng bộ phận",
+      "intent": "Trả lời xe máy điện YADEA chống nước tới đâu theo trang sản phẩm của YADEA Việt Nam: chỉ số IP khác nhau cho động cơ, pin, bộ điều khiển, đèn và màn hình, độ sâu lội nước hãng ghi, chỗ các trang ghi chưa thống nhất, và cách áp vào đoạn đường ngập ở Hà Nội.",
+      "kw": "xe máy điện YADEA có chống nước không",
+      "kw2": [
+        "YADEA IPX7",
+        "YADEA lội nước sâu bao nhiêu"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/tem-pin-bo-sac-xe-may-dien-ghi-ky-hieu-ip-chu-so-chong-nuoc-nghia-la-gi-va-vi-sa/",
+        "/xe-may/2026/12/06/yadea-voltguard-pl-doc-thong-so-pin-va-tam-chay/"
+      ],
+      "subtopic": "tech-yadea-chong-nuoc-chi-so-ip-tung-bo-phan",
+      "audience": "Người đi xe máy điện trong mùa mưa ngập",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T10:58:39+00:00",
+      "materialized_head": "c01d354bec675d63524fe95e9c918f25205304c0"
     }
   ]
 }
