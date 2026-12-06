@@ -25050,6 +25050,25 @@
           "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
           "location_scope": "Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Honda Future có phanh ABS không: thông số phanh từng phiên bản",
+          "intent": "Trả lời Honda Future 125 FI có ABS không theo thông số và sổ hướng dẫn của Honda Việt Nam: ba phiên bản đều phanh đĩa trước, tang trống sau, không có ABS; cách kiểm tra dầu phanh và độ mòn phanh theo sổ tay, và cách phanh xe số không ABS trên đường ướt.",
+          "kw": "Honda Future có phanh ABS không",
+          "kw2": [
+            "Future 125 FI phanh đĩa",
+            "Future phanh sau tang trống"
+          ],
+          "links": [
+            "/xe-may/xe-so/",
+            "/xe-may/",
+            "/xe-may/2026/10/14/xe-tay-ga-co-abs-va-khong-co-abs-khac-biet-khi-phanh-gap-tren-mat-duong-uot-o-ha/",
+            "/xe-may/2026/12/06/honda-future-125-fi-tra-so-loai-de-chon-so-tay-va-phu-tung/"
+          ],
+          "subtopic": "tech-honda-future-phanh-abs-tung-phien-ban",
+          "audience": "Người thuê hoặc chọn xe số",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -28040,6 +28059,25 @@
           ],
           "subtopic": "tech-kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay",
           "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Yamaha Grande có phanh ABS không: phân biệt theo phiên bản",
+          "intent": "Trả lời Yamaha Grande có ABS không theo trang Yamaha Motor Việt Nam: ABS chỉ có ở phiên bản Đặc biệt và Giới hạn, bản Tiêu chuẩn không có; ABS tác động bánh trước, phanh sau tang trống; cách nhận ra bản có ABS trên xe thật và cách phanh cho đúng.",
+          "kw": "Yamaha Grande có phanh ABS không",
+          "kw2": [
+            "Grande bản nào có ABS",
+            "Grande ABS bánh trước"
+          ],
+          "links": [
+            "/xe-may/xe-ga/",
+            "/xe-may/",
+            "/xe-may/2026/10/14/xe-tay-ga-co-abs-va-khong-co-abs-khac-biet-khi-phanh-gap-tren-mat-duong-uot-o-ha/",
+            "/xe-may/2026/12/06/yamaha-grande-hybrid-tro-luc-dien-o-giai-doan-nao/"
+          ],
+          "subtopic": "tech-yamaha-grande-phanh-abs-theo-phien-ban",
+          "audience": "Người thuê hoặc chọn xe tay ga",
           "location_scope": "Việt Nam",
           "word_target": 1200
         }
@@ -33566,6 +33604,44 @@
           "subtopic": "tech-yadea-chong-nuoc-chi-so-ip-tung-bo-phan",
           "audience": "Người đi xe máy điện trong mùa mưa ngập",
           "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Xe máy điện VinFast có phanh tái sinh không: kích hoạt khi bóp phanh",
+          "intent": "Trả lời xe máy điện VinFast có phanh tái sinh không theo sổ hướng dẫn sử dụng từng mẫu: bộ điều khiển có phanh tái sinh, tính năng chỉ chạy khi bóp tay phanh (công tắc phanh điện), còn thả tay ga thì xe chạy theo quán tính; ý nghĩa với quãng đường, cảm giác phanh và cách phanh an toàn.",
+          "kw": "xe máy điện VinFast có phanh tái sinh không",
+          "kw2": [
+            "VinFast phanh tái sinh hoạt động thế nào",
+            "VinFast nhả ga có nạp pin không"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/10/03/xe-dien-va-phanh-tai-sinh-lam-quen-lan-dau/",
+            "/xe-may/2026/12/06/vinfast-evo-grand-co-chong-nuoc-khong-doc-ip67-va-muc-ngap-05-m/"
+          ],
+          "subtopic": "tech-vinfast-phanh-tai-sinh-khi-bop-phanh",
+          "audience": "Người thuê hoặc dùng xe máy điện VinFast",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Xe máy điện VinFast có cổng sạc điện thoại không: tra USB theo mẫu",
+          "intent": "Trả lời xe máy điện VinFast nào có cổng sạc điện thoại theo sổ hướng dẫn từng mẫu: vị trí cổng USB-A và USB Type C, công suất định mức, điều kiện bật khóa điện, mẫu đời trước không có cổng, lưu ý khi trời mưa và rửa xe.",
+          "kw": "xe máy điện VinFast có cổng sạc điện thoại không",
+          "kw2": [
+            "VinFast cổng USB-C",
+            "cổng sạc USB xe máy điện VinFast"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/10/15/den-coi-va-cong-usb-sac-dien-thoai-tren-xe-may-dien-thiet-bi-nao-that-su-lam-hao/",
+            "/hoi-dap/2026/10/16/cong-sac-dien-thoai-tren-xe-thue-khong-ra-dien-tu-kiem-tra-gi-truoc-khi-bao-cua/"
+          ],
+          "subtopic": "tech-vinfast-cong-sac-usb-dien-thoai-theo-mau",
+          "audience": "Người thuê hoặc dùng xe máy điện VinFast",
+          "location_scope": "Việt Nam",
           "word_target": 1200
         }
       ]
@@ -45256,6 +45332,44 @@
           ],
           "subtopic": "tech-momen-siet-trong-so-xe-doc-nm-va-xac-dinh-dung-vi-tri",
           "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Nhớt xe máy có hạn sử dụng không: đọc ngày sản xuất trên chai",
+          "intent": "Trả lời chai nhớt xe máy chưa mở có hạn sử dụng không theo khuyến nghị chính thức của các hãng dầu nhớt (tính từ ngày sản xuất, điều kiện bảo quản), khác với chu kỳ thay nhớt trong máy; cách đọc ngày sản xuất trên chai, chai đã mở dùng trong bao lâu và dấu hiệu nhớt đã biến chất.",
+          "kw": "nhớt xe máy có hạn sử dụng không",
+          "kw2": [
+            "hạn sử dụng dầu nhớt chưa mở",
+            "nhớt để lâu có dùng được không"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/xe-may/2026/10/11/doc-nhan-nhot-xe-may-10w30-10w40-va-jaso-ma-mb-nghia-la-gi/",
+            "/xe-may/2026/09/27/dau-may-xe-may-doi-sau-bao-lau/"
+          ],
+          "subtopic": "tech-nhot-xe-may-han-su-dung-chai-chua-mo",
+          "audience": "Người tự mua nhớt hoặc mang xe đi thay nhớt",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Bình ắc quy xe máy sạc bao lâu: tính theo dung lượng Ah và dòng sạc",
+          "intent": "Trả lời bình ắc quy xe máy có sạc lại được không và sạc mất bao lâu theo hướng dẫn của các hãng ắc quy: dòng sạc bằng 1/10 dung lượng ghi trên bình, thời gian phụ thuộc mức điện còn lại, cách đo điện áp trước và sau sạc, lưu ý an toàn, và khi nào bình đã yếu cần thay; với xe thuê thì báo cửa hàng.",
+          "kw": "bình ắc quy xe máy sạc bao lâu",
+          "kw2": [
+            "sạc ắc quy xe máy dòng bao nhiêu",
+            "bình ắc quy xe máy có sạc lại được không"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/ky-nang/2026/10/11/xe-may-khong-de-duoc-sau-vai-ngay-dung-yen-ac-quy-yeu-hay-quen-tat-den/",
+            "/ky-nang/2026/10/05/bat-dau-xe-may-bang-dap-chan-khi-ac-quy-yeu/"
+          ],
+          "subtopic": "tech-binh-ac-quy-xe-may-sac-bao-lau",
+          "audience": "Người có xe máy để lâu, ắc quy yếu",
           "location_scope": "Việt Nam",
           "word_target": 1200
         }
@@ -100384,6 +100498,25 @@
           "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
           "location_scope": "Việt Nam",
           "word_target": 1500
+        },
+        {
+          "title": "Honda Future 125 FI và Yamaha Jupiter Finn: so thông số theo nhu cầu",
+          "intent": "So sánh hai xe số Honda Future 125 FI và Yamaha Jupiter Finn bằng thông số chính hãng: dung tích, công suất, mức tiêu hao nhiên liệu, bình xăng, chiều cao yên, khoảng sáng gầm, khối lượng, phanh (Jupiter Finn có phanh kết hợp UBS), cốp, lốp; rồi gợi ý xe nào hợp với nhu cầu đi lại nào.",
+          "kw": "so sánh Honda Future và Yamaha Jupiter Finn",
+          "kw2": [
+            "Future hay Jupiter Finn",
+            "Jupiter Finn phanh UBS"
+          ],
+          "links": [
+            "/xe-may/so-sanh-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/honda-future-125-fi-tra-so-loai-de-chon-so-tay-va-phu-tung/",
+            "/xe-may/2026/10/15/sirius-hay-honda-future-xe-so-gon-nhe-hay-xe-so-dam-hon-cho-nguoi-di-xa/"
+          ],
+          "subtopic": "compare-honda-future-125-yamaha-jupiter-finn",
+          "audience": "Người chọn xe số để thuê hoặc mua",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
         }
       ]
     }
