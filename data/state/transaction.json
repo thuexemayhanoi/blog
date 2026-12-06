@@ -1,28 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-06T11:31:18+00:00",
+  "updated_at": "2026-12-06T11:43:57+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06447",
-      "started_at": "2026-12-06T09:10:06+00:00",
-      "source": "_drafts/2026-12-06-den-tcs-yamaha-nvx-phan-biet-dang-hoat-dong-va-bao-loi.md",
-      "destination": "_posts/2026-12-06-den-tcs-yamaha-nvx-phan-biet-dang-hoat-dong-va-bao-loi.md",
-      "result": "PUBLISHED",
-      "commit_sha": "23d8b3cf1abc86f00f6f93b21228c67d64e0e1f2",
-      "finished_at": "2026-12-06T09:10:06+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06484",
-      "started_at": "2026-12-06T09:10:25+00:00",
-      "source": "_drafts/2026-12-06-pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu.md",
-      "destination": "_posts/2026-12-06-pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu.md",
-      "result": "PUBLISHED",
-      "commit_sha": "23d8b3cf1abc86f00f6f93b21228c67d64e0e1f2",
-      "finished_at": "2026-12-06T09:10:25+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06488",
       "started_at": "2026-12-06T09:10:25+00:00",
@@ -501,6 +481,26 @@
       "result": "PUBLISHED",
       "commit_sha": "a420346e6ad9071fe3f86ac91590f53440977de1",
       "finished_at": "2026-12-06T11:31:18+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06505",
+      "started_at": "2026-12-06T11:43:57+00:00",
+      "source": "_drafts/2026-12-06-xe-may-dien-vinfast-bao-duong-khi-nao-lich-theo-km-va-thang-trong-so-tay.md",
+      "destination": "_posts/2026-12-06-xe-may-dien-vinfast-bao-duong-khi-nao-lich-theo-km-va-thang-trong-so-tay.md",
+      "result": "PUBLISHED",
+      "commit_sha": "79d2eb145a33463e5decf45210450fcc95ff0445",
+      "finished_at": "2026-12-06T11:43:57+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06506",
+      "started_at": "2026-12-06T11:43:57+00:00",
+      "source": "_drafts/2026-12-06-winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi.md",
+      "destination": "_posts/2026-12-06-winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi.md",
+      "result": "PUBLISHED",
+      "commit_sha": "79d2eb145a33463e5decf45210450fcc95ff0445",
+      "finished_at": "2026-12-06T11:43:57+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
