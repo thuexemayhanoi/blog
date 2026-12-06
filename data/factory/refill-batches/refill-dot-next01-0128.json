@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "blog10k-20261129-0128",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Xe máy nhập khẩu: nối mẫu bán với hồ sơ số loại",
+      "kw": "xe nhập đọc số loại từ bản công khai nhiên liệu",
+      "kw2": [
+        "tra số loại xe máy nhập",
+        "hồ sơ công khai xe máy nhập"
+      ],
+      "intent": "Ví dụ kiểm tra tên thương mại, số loại, cấu hình và nguồn của lô nhập khẩu trước khi so thông số xe.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/an-toan-phap-ly/2026/10/15/mua-mo-to-phan-khoi-lon-nhap-khau-o-ha-noi-to-khai-hai-quan-giay-kiem-tra-chat-l/"
+      ],
+      "subtopic": "tech-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}
