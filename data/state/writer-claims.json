@@ -1,13 +1,12 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-06T17:16:38Z",
+  "updated_at": "2026-12-06T17:16:44Z",
   "leases": {
     "W7": {
       "ids": [
         "BLG-06356",
         "BLG-06357",
         "BLG-06425",
-        "BLG-06461",
         "BLG-06478",
         "BLG-06482"
       ],
