@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-06T10:19:43Z",
+  "updated_at": "2026-12-06T10:19:57Z",
   "leases": {
     "W6": {
       "ids": [
@@ -11,9 +11,9 @@
       "session": "s-claude-opus-w6",
       "epoch": 1,
       "claimed_at": "2026-12-06T10:19:43Z",
-      "heartbeat_at": "2026-12-06T10:19:43Z",
+      "heartbeat_at": "2026-12-06T10:19:57Z",
       "ttl_hours": 48.0,
-      "expires_at": "2026-12-08T10:19:43Z",
+      "expires_at": "2026-12-08T10:19:57Z",
       "label": "claude-opus"
     }
   }
