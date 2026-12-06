@@ -1,0 +1,3 @@
+Harmless GitHub write-permission test.
+Date: 2026-12-06
+No application code or configuration changed.
