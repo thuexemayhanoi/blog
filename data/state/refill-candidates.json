@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-06T17:31:37+00:00",
-    "staged_at": "2026-12-06T17:31:32+00:00"
+    "materialized_at": "2026-12-06T23:49:16+00:00",
+    "staged_at": "2026-12-06T23:49:10+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -116634,6 +116634,28 @@
       "word_target": 1200,
       "materialized_at": "2026-12-06T17:31:37+00:00",
       "materialized_head": "ec2a264c3943495824828e908af62c887fedac9c"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0128",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Xe máy nhập khẩu: nối mẫu bán với hồ sơ số loại",
+      "intent": "Ví dụ kiểm tra tên thương mại, số loại, cấu hình và nguồn của lô nhập khẩu trước khi so thông số xe.",
+      "kw": "xe nhập đọc số loại từ bản công khai nhiên liệu",
+      "kw2": [
+        "tra số loại xe máy nhập",
+        "hồ sơ công khai xe máy nhập"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/an-toan-phap-ly/2026/10/15/mua-mo-to-phan-khoi-lon-nhap-khau-o-ha-noi-to-khai-hai-quan-giay-kiem-tra-chat-l/"
+      ],
+      "subtopic": "tech-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T23:49:16+00:00",
+      "materialized_head": "a3061cb807a20eea1c02dada9f649d6272e7913e"
     }
   ]
 }
