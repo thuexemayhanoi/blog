@@ -2,34 +2,58 @@
   "schema_version": "2",
   "mode": "new",
   "queue": [
-    "BLG-06495",
-    "BLG-06496",
-    "BLG-06497"
+    "BLG-06498",
+    "BLG-06499",
+    "BLG-06500",
+    "BLG-06501",
+    "BLG-06502",
+    "BLG-06503",
+    "BLG-06504"
   ],
   "pair_size": 2,
-  "started": "2026-12-06T11:04:44Z",
-  "finished": "2026-12-06T11:05:08Z",
+  "started": "2026-12-06T11:30:29Z",
+  "finished": "2026-12-06T11:31:21Z",
   "pairs": [
     {
       "pair_index": 1,
       "ids": [
-        "BLG-06495",
-        "BLG-06496"
+        "BLG-06498",
+        "BLG-06499"
       ],
       "status": "published"
     },
     {
       "pair_index": 2,
       "ids": [
-        "BLG-06497"
+        "BLG-06500",
+        "BLG-06501"
+      ],
+      "status": "published"
+    },
+    {
+      "pair_index": 3,
+      "ids": [
+        "BLG-06502",
+        "BLG-06503"
+      ],
+      "status": "published"
+    },
+    {
+      "pair_index": 4,
+      "ids": [
+        "BLG-06504"
       ],
       "status": "published"
     }
   ],
   "published": [
-    "BLG-06495",
-    "BLG-06496",
-    "BLG-06497"
+    "BLG-06498",
+    "BLG-06499",
+    "BLG-06500",
+    "BLG-06501",
+    "BLG-06502",
+    "BLG-06503",
+    "BLG-06504"
   ],
   "recoverable": [],
   "deferred": [],
