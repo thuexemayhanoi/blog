@@ -1,5 +1,16 @@
 # AGENTS — thuexemayhanoi/blog (Hanoi motorbike rental, mục tiêu 10K bài)
 
+## BLOG 10K — hàng đợi nguồn 3.680 tiêu đề (2026-12-06)
+
+Chủ website đã duyệt đưa toàn bộ 3.680 tiêu đề trong Excel vào hàng đợi quản lý chủ đề. Nguồn chuẩn: `data/source/BLOG-10K-QUEUE.csv` (3.680 hàng dữ liệu, bảo toàn STT, mã, tiêu đề, danh mục, lô và trạng thái nguồn); đối chiếu với `data/source/BLOG-10K-3680-TIEU-DE.xlsx` (Git blob be26621b4b956cdc75271ee2e3323762102b74ef). Khi cần bổ sung chủ đề, ưu tiên đọc nguồn này, không phát sinh danh sách mới hoặc nạp trùng các dòng đã có trong Factory.
+
+- `EXISTING_FACTORY_TRACK` (92): các ID Factory đã cấp trong snapshot nguồn; kiểm tra matrix hiện tại, không tạo ID mới hay ghi đè trạng thái hiện hành.
+- `READY_RECHECK` (88): đã QA chủ đề ở snapshot nghiên cứu; đọc brief B10K-01/B10K-02 tại nhánh `research/blog-10k-keyword-matrix-2026-11-29`, đối chiếu main hiện hành và chạy lại G1–G9, kiểm intent/ngữ nghĩa và nguồn trước khi nạp.
+- `PENDING_QA` (3.500): chỉ là hàng đợi nghiên cứu, không được claim viết cho tới khi có brief thật và đạt các gate hiện hành. Xử lý theo lô tối đa 50 chủ đề, ghi kết quả và lý do loại/trùng, ưu tiên nguồn này khi cần refill.
+
+CSV nguồn không phải `data/content-matrix.csv` và không tự kích hoạt xuất bản. Chỉ refill qua quy trình Factory chính thức, theo ngưỡng năng lực hiện hành (min_ready_queue/refill_target), giữ nguyên lock, QA và cơ chế publisher. Không tự đánh dấu PASS/PLANNED, không tạo bài đệm hoặc thay đổi title/meta/homepage/URL đã xuất bản. Tôn trọng checkpoint và các writer lease đang hoạt động.
+
+
 ## Quyết định chủ website 2026-10-29 — mở lại viết bài
 
 Chủ repository đã yêu cầu **mở lại chuẩn bị và sản xuất bài viết**: `data/factory/production-control.json` có `enabled: true` và giữ `chunk_size: 2`. Đây là ủy quyền tiếp tục nhận lease, viết draft, QA và đưa bản đạt chuẩn qua publisher hiện có; **không** phải ủy quyền hạ quality gate, tự sửa trực tiếp `_posts/`, cưỡng ép merge PR cũ hay thay đổi URL lịch sử.
