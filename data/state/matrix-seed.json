@@ -33662,6 +33662,24 @@
           "audience": "Người thuê hoặc dùng xe máy điện VinFast",
           "location_scope": "Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Honda ICON e: đối chiếu hai cách sạc theo sách hãng",
+          "intent": "So sánh hai cách sạc Honda ICON e: theo sách hướng dẫn Honda Việt Nam: cắm bộ sạc vào cổng sạc trên xe hoặc tháo pin ra sạc rời, các bước, ý nghĩa đèn LED bộ sạc, thời gian và nhiệt độ sạc, và chọn cách nào theo chỗ ở.",
+          "kw": "cách sạc Honda ICON e",
+          "kw2": [
+            "ICON e sạc rời pin",
+            "ICON e sạc trên xe"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/10/15/mang-pin-thao-roi-len-phong-de-sac-suc-nang-cach-xach-va-cho-dat-pin-xe-may-dien/"
+          ],
+          "subtopic": "ev-honda-icon-e-doi-chieu-hai-cach-sac-theo-sach-hang",
+          "audience": "Người dùng hoặc người thuê xe máy điện Honda ICON e:",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -45389,6 +45407,42 @@
           ],
           "subtopic": "tech-binh-ac-quy-xe-may-sac-bao-lau",
           "audience": "Người có xe máy để lâu, ắc quy yếu",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Coolant premix trên xe máy: đọc nhãn và sổ xe",
+          "intent": "Giải nghĩa dung dịch làm mát pha sẵn và loại cô đặc phải pha, đọc tỷ lệ chất chống đông, chữ dành cho động cơ nhôm trên nhãn, đối chiếu với loại sổ hướng dẫn Honda chỉ định và dấu hiệu nên đưa xe đi kiểm tra hệ thống làm mát.",
+          "kw": "coolant premix xe máy",
+          "kw2": [
+            "nước làm mát pha sẵn",
+            "đọc nhãn nước làm mát xe máy"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/xe-may/2026/10/15/ket-nuoc-xe-ga-hut-dung-dich-do-tam-nuoc-la-co-duoc-khong-va-vi-sao-nen-dung-dun/"
+          ],
+          "subtopic": "maint-coolant-premix-xe-may-doc-nhan-va-so-xe",
+          "audience": "Chủ xe tay ga làm mát bằng dung dịch và người thuê xe dài ngày",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Đọc mã bugi NGK trước khi mua phụ tùng xe máy",
+          "intent": "Giải mã từng ký tự trong mã bugi NGK theo bảng của NGK (đường kính ren, cấu tạo, điện trở, chỉ số nhiệt, chiều dài ren, khe hở), đối chiếu với mã bugi tiêu chuẩn trong sổ hướng dẫn Honda cho Wave, Future, Air Blade, SH Mode, Vario và lưu ý khi mua bugi thay thế.",
+          "kw": "đọc mã bugi NGK",
+          "kw2": [
+            "mã bugi NGK nghĩa là gì",
+            "ký hiệu bugi NGK xe máy"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/xe-may/2026/10/29/bugi-yeu-tren-xe-thue-dai-ngay-dau-hieu-kho-no-may-rung-khi-de-khong-tai-hut-ga/"
+          ],
+          "subtopic": "maint-doc-ma-bugi-ngk-truoc-khi-mua-phu-tung",
+          "audience": "Chủ xe máy tự mua phụ tùng hoặc đọc phiếu bảo dưỡng",
           "location_scope": "Việt Nam",
           "word_target": 1200
         }
