@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 410
   size: 12
-  total: 4914
+  total: 4919
 chia-se:
   pages: 10
   size: 12
@@ -119,7 +119,7 @@ topic:
   ky-nang_gui-xe-va-giu-xe:
     pages: 6
     size: 24
-    total: 123
+    total: 124
   ky-nang_suc-khoe-khi-lai-xe:
     pages: 5
     size: 24
@@ -131,7 +131,7 @@ topic:
   ky-nang_tinh-huong-giao-thong:
     pages: 10
     size: 24
-    total: 218
+    total: 220
   du-lich_long-bien:
     pages: 5
     size: 24
@@ -195,7 +195,7 @@ topic:
   thue-xe_thu-tuc:
     pages: 8
     size: 24
-    total: 181
+    total: 182
   thue-xe_thue-tuan:
     pages: 7
     size: 24
@@ -223,7 +223,7 @@ topic:
   xe-may_chon-loai-xe:
     pages: 3
     size: 24
-    total: 58
+    total: 59
   xe-may_xe-so:
     pages: 7
     size: 24

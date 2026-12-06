@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06357",
+  "status": "WRITING",
+  "title": "Quốc lộ 1A Văn Điển – Ngọc Hồi mở rộng 8 làn: xe máy chọn làn, quay đầu ở đâu khi dải phân cách còn là hàng rào tạm",
+  "intent": "Người dùng hỏi: «Quốc lộ 1A đoạn Văn Điển – Ngọc Hồi mới mở rộng thành 8 làn, đi xe máy nên chạy làn nào cạnh xe tải, quay đầu ở đâu khi dải phân cách giữa chỉ là hàng rào sắt tạm?». Bài dựa trên việc thông tuyến khoảng cuối tháng 1/2026 đoạn dài 3,8 km từ Nghĩa trang Liệt sĩ Ngọc Hồi đến chùa Yên Phú, mặt cắt gần 40 m, và ghi nhận báo chí tháng 3/2026 (vỉa hè còn dở, dải phân cách tạm bằng hàng rào sắt bị xô lệch, người sang đường, quay đầu tùy ý, đi ngược chiều); hướng dẫn giữ làn bên phải, tránh điểm mù xe tải, chỉ quay đầu ở điểm mở hợp lệ, cảnh giác người cắt ngang và đoạn vỉa hè đang thi công. Không nêu tổng vốn. Người đọc là người ở trọ, đi làm quanh Văn Điển, Ngọc Hồi, Tứ Hiệp bằng xe máy thuê, khác bài BLG-03683 (đi làm theo trục Giải Phóng: giờ đi và đoạn hay ùn) ở chỗ tập trung vào đoạn quốc lộ vừa mở rộng và tổ chức làn tạm.",
+  "primary_keyword": "quốc lộ 1A Văn Điển Ngọc Hồi 8 làn",
+  "secondary_keywords": [
+    "quốc lộ 1a mở rộng thanh trì",
+    "xe máy đi quốc lộ 1a ngọc hồi",
+    "dải phân cách tạm quốc lộ 1a",
+    "quay đầu quốc lộ 1a văn điển"
+  ],
+  "group": "KY-NANG",
+  "taxonomy": {
+    "parent_id": "P-KY-NANG",
+    "parent_hub": "Kỹ năng & tình huống",
+    "parent_hub_url": "/ky-nang/",
+    "child_id": "C-KY-NANG-TINH-HUONG",
+    "child_hub": "Tình huống giao thông",
+    "child_hub_url": "/ky-nang/tinh-huong-giao-thong/"
+  },
+  "expected_url": "/ky-nang/2026/12/06/quoc-lo-1a-van-dien-ngoc-hoi-mo-rong-8-lan-xe-may-chon-lan-quay-dau-o-dau-khi-da/",
+  "output_path": "_posts/{date}-quoc-lo-1a-van-dien-ngoc-hoi-mo-rong-8-lan-xe-may-chon-lan-quay-dau-o-dau-khi-da.md",
+  "draft_path": "_drafts/2026-12-06-quoc-lo-1a-van-dien-ngoc-hoi-mo-rong-8-lan-xe-may-chon-lan-quay-dau-o-dau-khi-da.md",
+  "canonical_url": "/ky-nang/2026/12/06/quoc-lo-1a-van-dien-ngoc-hoi-mo-rong-8-lan-xe-may-chon-lan-quay-dau-o-dau-khi-da/",
+  "internal_links_matrix": [
+    "/ky-nang/tinh-huong-giao-thong/",
+    "/ky-nang/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "quoc lo 1a van ien ngoc hoi 8 lan",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "medium",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00002",
+      "title": "Kinh nghiệm thuê xe máy tại Hà Nội: Những điều nên biết trước khi nhận xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/"
+    },
+    {
+      "id": "BLG-00011",
+      "title": "Chở hành lý an toàn trên xe máy: theo dung lượng, không theo cảm hứng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/cho-hanh-ly-an-toan-tren-xe-may/"
+    },
+    {
+      "id": "BLG-00013",
+      "title": "Chuẩn bị chuyến đi gần Hà Nội bằng xe máy: từng bước từ chọn tuyến đến kiểm tra xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/chuan-bi-chuyen-di-gan-ha-noi-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00019",
+      "title": "Đồ bảo hộ khi đi xe máy: chọn đúng mức cho từng loại chuyến đi",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/do-bao-ho-khi-di-xe-may/"
+    },
+    {
+      "id": "BLG-00021",
+      "title": "Gửi xe ở Hà Nội: mẹo thực tế để gửi và nhận xe thuận lợi",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/gui-xe-o-ha-noi-meo-thuc-te/"
+    },
+    {
+      "id": "BLG-00029",
+      "title": "Lái xe trong phố cổ giờ cao điểm: cách xử lý mật độ xe dày",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/lai-xe-trong-pho-co-gio-cao-diem/"
+    },
+    {
+      "id": "BLG-00031",
+      "title": "Nên thuê hay mua xe máy ở Hà Nội",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-hay-mua-xe-may-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00032",
+      "title": "Nên thuê xe máy tự lái hay đi xe công nghệ ở Hà Nội: so sánh theo tần suất di chuyển",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-xe-may-tu-lai-hay-di-xe-cong-nghe/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "4893d139bac1bdb3251d281fbc803508a3b5ab0277c94785b6d702adb8271f95",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}

@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06356",
+  "status": "WRITING",
+  "title": "Từ Vành đai 2,5 muốn rẽ vào phố Định Công gần hầm Kim Đồng: quay đầu đúng chỗ thay vì đi ngược chiều cả trăm mét",
+  "intent": "Người dùng hỏi: «Đang chạy trên Vành đai 2,5 hướng ra Giải Phóng mà muốn vào phố Định Công thì quay đầu ở đâu, có được đi ngược chiều một đoạn ngắn như nhiều người không?». Bài dựa trên ghi nhận của báo chí ngày 19/3/2026 tại đoạn Vành đai 2,5 qua phố Định Công sau khi hầm chui Kim Đồng thông xe: xe phải tới điểm quay đầu trước chung cư Sky Central, nhiều xe máy cắt ngang dòng rồi đi ngược chiều khoảng 100 m, quay đầu ở hai đầu đoạn phía trên hầm, người dắt xe băng qua cửa hầm; bài hướng dẫn đi tới điểm quay đầu hợp lệ, chờ khoảng trống, nhập dòng bên phải rồi rẽ, vì sao đối đầu dòng xe đi lên từ hầm rất nguy hiểm, không dừng xe trong hầm để xem điện thoại. Không nêu mức phạt. Người đọc là người mới thuê xe ở khu Định Công, Hoàng Mai, khác bài BLG-04493 (quay đầu ở nút giao có biển cấm theo góc camera) ở chỗ xử lý một điểm rẽ cụ thể trên đoạn đường mới.",
+  "primary_keyword": "rẽ vào phố Định Công từ vành đai 2,5",
+  "secondary_keywords": [
+    "đi ngược chiều gần hầm kim đồng",
+    "quay đầu trước sky central định công",
+    "vào phố định công bằng xe máy",
+    "cửa hầm chui kim đồng"
+  ],
+  "group": "KY-NANG",
+  "taxonomy": {
+    "parent_id": "P-KY-NANG",
+    "parent_hub": "Kỹ năng & tình huống",
+    "parent_hub_url": "/ky-nang/",
+    "child_id": "C-KY-NANG-TINH-HUONG",
+    "child_hub": "Tình huống giao thông",
+    "child_hub_url": "/ky-nang/tinh-huong-giao-thong/"
+  },
+  "expected_url": "/ky-nang/2026/12/06/tu-vanh-dai-25-muon-re-vao-pho-dinh-cong-gan-ham-kim-dong-quay-dau-dung-cho-thay/",
+  "output_path": "_posts/{date}-tu-vanh-dai-25-muon-re-vao-pho-dinh-cong-gan-ham-kim-dong-quay-dau-dung-cho-thay.md",
+  "draft_path": "_drafts/2026-12-06-tu-vanh-dai-25-muon-re-vao-pho-dinh-cong-gan-ham-kim-dong-quay-dau-dung-cho-thay.md",
+  "canonical_url": "/ky-nang/2026/12/06/tu-vanh-dai-25-muon-re-vao-pho-dinh-cong-gan-ham-kim-dong-quay-dau-dung-cho-thay/",
+  "internal_links_matrix": [
+    "/ky-nang/tinh-huong-giao-thong/",
+    "/ky-nang/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "re vao pho inh cong tu vanh ai 25",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "medium",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00002",
+      "title": "Kinh nghiệm thuê xe máy tại Hà Nội: Những điều nên biết trước khi nhận xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/"
+    },
+    {
+      "id": "BLG-00011",
+      "title": "Chở hành lý an toàn trên xe máy: theo dung lượng, không theo cảm hứng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/cho-hanh-ly-an-toan-tren-xe-may/"
+    },
+    {
+      "id": "BLG-00013",
+      "title": "Chuẩn bị chuyến đi gần Hà Nội bằng xe máy: từng bước từ chọn tuyến đến kiểm tra xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/chuan-bi-chuyen-di-gan-ha-noi-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00019",
+      "title": "Đồ bảo hộ khi đi xe máy: chọn đúng mức cho từng loại chuyến đi",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/do-bao-ho-khi-di-xe-may/"
+    },
+    {
+      "id": "BLG-00021",
+      "title": "Gửi xe ở Hà Nội: mẹo thực tế để gửi và nhận xe thuận lợi",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/gui-xe-o-ha-noi-meo-thuc-te/"
+    },
+    {
+      "id": "BLG-00029",
+      "title": "Lái xe trong phố cổ giờ cao điểm: cách xử lý mật độ xe dày",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/lai-xe-trong-pho-co-gio-cao-diem/"
+    },
+    {
+      "id": "BLG-00031",
+      "title": "Nên thuê hay mua xe máy ở Hà Nội",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-hay-mua-xe-may-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00032",
+      "title": "Nên thuê xe máy tự lái hay đi xe công nghệ ở Hà Nội: so sánh theo tần suất di chuyển",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-xe-may-tu-lai-hay-di-xe-cong-nghe/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "a83532c9d3007e3d81755b7a0d5aa4d5d40e15e966ebb20d024e3e4c7a5f361e",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
