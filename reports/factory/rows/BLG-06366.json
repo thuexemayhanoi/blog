@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06366",
+  "status": "WRITING",
+  "title": "Đi xe máy về ngủ nhờ nhà bạn ở ngoại thành: từ 1/7/2026 ai phải thông báo lưu trú và làm qua VNeID thế nào",
+  "intent": "Người dùng hỏi: «Cuối tuần đi xe máy về Sóc Sơn ngủ nhờ nhà bạn một đêm, nghe nói giờ phải khai báo lưu trú, ai khai và khai lúc nào?». Bài giải thích Điều 30 Luật Cư trú 2020 được sửa bởi khoản 9 Điều 4 Luật 118/2025/QH15 (hiệu lực 01/7/2026): thành viên hộ gia đình thông báo khi có người lưu trú qua đêm, nếu họ không có mặt thì người đến lưu trú tự thông báo; nội dung gồm họ tên, ngày sinh, số định danh, lý do, thời gian, địa chỉ; thời hạn trước 23 giờ hoặc trước 08 giờ sáng hôm sau nếu đến sau 23 giờ; hình thức qua VNeID, điện thoại, Cổng dịch vụ công theo Thông tư 116/2026/TT-BCA. Không nêu tiền phạt. Người đọc là người đi xe máy chơi xa, ở lại nhà người quen; khác BLG-04606 (homestay khai báo lưu trú) ở chỗ áp dụng cho nhà dân và trường hợp chủ nhà vắng.",
+  "primary_keyword": "thông báo lưu trú khi ngủ nhờ",
+  "secondary_keywords": [
+    "Luật Cư trú sửa đổi 2026 lưu trú",
+    "khai báo lưu trú qua VNeID",
+    "ngủ nhờ nhà bạn có phải khai báo",
+    "thông báo lưu trú trước 23 giờ"
+  ],
+  "group": "HOI-DAP",
+  "taxonomy": {
+    "parent_id": "P-HOI-DAP",
+    "parent_hub": "Hỏi đáp thuê xe máy",
+    "parent_hub_url": "/hoi-dap/",
+    "child_id": "C-HD-PHAP-LY",
+    "child_hub": "Hỏi đáp pháp lý",
+    "child_hub_url": "/hoi-dap/hoi-dap-phap-ly/"
+  },
+  "expected_url": "/hoi-dap/2026/12/06/di-xe-may-ve-ngu-nho-nha-ban-o-ngoai-thanh-tu-172026-ai-phai-thong-bao-luu-tru-v/",
+  "output_path": "_posts/{date}-di-xe-may-ve-ngu-nho-nha-ban-o-ngoai-thanh-tu-172026-ai-phai-thong-bao-luu-tru-v.md",
+  "draft_path": "_drafts/2026-12-06-di-xe-may-ve-ngu-nho-nha-ban-o-ngoai-thanh-tu-172026-ai-phai-thong-bao-luu-tru-v.md",
+  "canonical_url": "/hoi-dap/2026/12/06/di-xe-may-ve-ngu-nho-nha-ban-o-ngoai-thanh-tu-172026-ai-phai-thong-bao-luu-tru-v/",
+  "internal_links_matrix": [
+    "/hoi-dap/hoi-dap-phap-ly/",
+    "/hoi-dap/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "thong bao luu tru khi ngu nho",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": true,
+  "legal_risk": "high",
+  "research_class": "C",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00028",
+      "title": "Kinh nghiệm đổ xăng và nghỉ trên tuyến khi chạy xe đường trường",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/kinh-nghiem-do-xang-va-nghi-tuyen/"
+    },
+    {
+      "id": "BLG-00076",
+      "title": "Cần hỗ trợ ngoài giờ hoạt động thì xử lý thế nào",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/can-ho-tro-ngoai-gio-hoat-dong/"
+    },
+    {
+      "id": "BLG-00079",
+      "title": "Cấn xe trước 9 giờ sáng: nhận xe sớm như thế nào",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/can-xe-truoc-9-gio-sang/"
+    },
+    {
+      "id": "BLG-00104",
+      "title": "Chia sẻ vị trí với người thân khi đi khuya",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/chia-se-vi-tri-voi-nguoi-than-khi-di-khuya/"
+    },
+    {
+      "id": "BLG-00125",
+      "title": "Chở lồng chim đi dạo sáng ở Hà Nội",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/cho-long-chim-di-dao-sang/"
+    },
+    {
+      "id": "BLG-00174",
+      "title": "Đi nhóm nhiều xe máy và cách giữ liên lạc",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/di-nhom-nhieu-xe-may-giu-lien-lac/"
+    },
+    {
+      "id": "BLG-00223",
+      "title": "Đội bê tráp đám cưới sáng sớm với xe máy",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/doi-be-trap-dam-cuoi-sang-song-voi-xe-may/"
+    },
+    {
+      "id": "BLG-00225",
+      "title": "Đổi nơi làm việc giữa kỳ thuê xe máy: giữ di chuyển liền mạch",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/doi-noi-lam-viec-giua-ky-thue-xe-may/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "PASS"
+  },
+  "matrix_row_sha256": "6fa0b58dc72e219dd50fb99d7ca4a57e1822b163b57ca4690ff7fe33aafc8c06",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
