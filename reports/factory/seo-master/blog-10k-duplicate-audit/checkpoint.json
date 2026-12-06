@@ -1,0 +1,16 @@
+{
+  "status": "IN_PROGRESS",
+  "phase": "baseline_recovered",
+  "baseline_audit_commit": "ae7c7ff86ff1cf3353cabd61be17e0338011f889",
+  "baseline_corpus_main": "fe6303d68791a8880bb41e13794b100e249f9059",
+  "target_corpus_main": "53398428917ac9a6773af9dde0a6cc7dab7772b7",
+  "pull_request": 239,
+  "expected": 3680,
+  "baseline_reconciled": 3680,
+  "current_corpus_qa": 0,
+  "source_queue_sha256": "08752cc9f8622995b7b88bd1dda2238b4dd052ae485397752d7236269b8e42d8",
+  "source_workbook_sha256": "3aabb2ee9c2ea8f56fb2f33ef3b6ecd872b29bd5953fe042db00c66bcb4f6f9e",
+  "live_sitemap_urls": 7314,
+  "live_sitemap_sha256": "7ba63126eebd8d6b040f4d3e33b6aaf363d8055d9c56464c87532d07d34d5f96",
+  "next": "Audit Matrix, Factory and content deltas against all 3,680 queue rows."
+}
