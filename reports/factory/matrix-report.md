@@ -22,7 +22,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 - Tổng hàng: 6490
 - Legacy EXISTING: 473 (giữ nguyên URL/mapping, không đổi ID)
 - Legacy REVIEW: 10 (giữ nguyên trạng thái, không tự PASS)
-- PLANNED mới: 81
+- PLANNED mới: 73
 - Năng lực danh nghĩa cũ: 10.000 hàng; tổng planned_target trong taxonomy: 6980
 
 ## Chống trùng (đã kiểm máy, tất cả PASS)
@@ -33,7 +33,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 
 ## Chênh lệch với chỉ tiêu — BÁO THIẾU, KHÔNG ĐỆM
 
-Seed chỉ đăng ký được 81 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
+Seed chỉ đăng ký được 73 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
 
 | Child | PLANNED đã có | planned_target (seed taxonomy) |
 |---|---|---|
@@ -57,7 +57,7 @@ Seed chỉ đăng ký được 81 hàng có giá trị riêng (mỗi hàng một
 | C-HONDA-CLICK | 0 | 100 |
 | C-YAMAHA-SIRIUS | 0 | 100 |
 | C-BAO-DUONG | 2 | 140 |
-| C-GPLX | 5 | 150 |
+| C-GPLX | 0 | 150 |
 | C-BAO-HIEM | 0 | 130 |
 | C-NOI-DO-CONG | 0 | 120 |
 | C-PHAT-NGUOI | 0 | 120 |
@@ -77,7 +77,7 @@ Seed chỉ đăng ký được 81 hàng có giá trị riêng (mỗi hàng một
 | C-CD-HA-GIANG | 0 | 80 |
 | C-CD-PHO-BAC | 0 | 90 |
 | C-KY-NANG-CO-BAN | 0 | 180 |
-| C-KY-NANG-TINH-HUONG | 6 | 180 |
+| C-KY-NANG-TINH-HUONG | 3 | 180 |
 | C-KY-NANG-THOI-TIET | 0 | 150 |
 | C-KY-NANG-CHO-DO | 1 | 130 |
 | C-KY-NANG-GUI-XE | 1 | 120 |

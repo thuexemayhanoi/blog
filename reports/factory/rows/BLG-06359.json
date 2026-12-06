@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06359",
+  "status": "WRITING",
+  "title": "Đường song hành Vành đai 4 đoạn đê Hữu Hồng – Đại lộ Thăng Long mới thông: xe máy đi chiều nào, qua đê Tả Đáy thế nào",
+  "intent": "Người dùng hỏi: «Đường song hành Vành đai 4 qua Đan Phượng, Hoài Đức vừa thông xe, đi xe máy được không, mỗi bên chạy một chiều ra sao, tới đê Tả Đáy và chỗ nối Đại lộ Thăng Long thì rẽ thế nào?». Bài dựa trên thông báo tổ chức giao thông tạm thời của Sở Xây dựng Hà Nội từ 10/10/2026 cho đoạn 15 km từ đê Hữu Hồng (cầu Hồng Hà, Km14+850) đến Đại lộ Thăng Long (Km29+200): mỗi đường song hành chạy một chiều cho mọi loại xe; 5 nút có đèn tín hiệu (ven kênh Đan Hoài, Hạ Mỗ – Tân Hội, Tân Hội, quốc lộ 32, đường tỉnh 422 tức đường 79 cũ); tại đê Tả Đáy (Km27+400) hai đầu đoạn đê bị rào, xe theo hướng đê phải rẽ phải nhập song hành rồi quay đầu ở vị trí gần nhất; xe máy từ song hành phải ra đường gom Đại lộ Thăng Long bắt buộc rẽ phải tại khoảng Km28+040 theo đường hiện trạng hướng cầu Phương Bản; vào song hành trái qua nhánh N5. Bài nhắc tổ chức giao thông là tạm thời, đọc biển tại chỗ. Người đọc là người ở Hoài Đức, Đan Phượng, Phúc Thọ đi xe máy, khác bài BLG-04630 (xe máy chỉ chạy đường song hành Đại lộ Thăng Long lên Hòa Lạc) ở chỗ tuyến song hành Vành đai 4 mới.",
+  "primary_keyword": "đường song hành vành đai 4 xe máy",
+  "secondary_keywords": [
+    "vành đai 4 thông xe 10/10/2026",
+    "đê tả đáy vành đai 4 quay đầu",
+    "song hành vành đai 4 ra đại lộ thăng long",
+    "đường song hành vành đai 4 đan phượng"
+  ],
+  "group": "KY-NANG",
+  "taxonomy": {
+    "parent_id": "P-KY-NANG",
+    "parent_hub": "Kỹ năng & tình huống",
+    "parent_hub_url": "/ky-nang/",
+    "child_id": "C-KY-NANG-TINH-HUONG",
+    "child_hub": "Tình huống giao thông",
+    "child_hub_url": "/ky-nang/tinh-huong-giao-thong/"
+  },
+  "expected_url": "/ky-nang/2026/12/06/duong-song-hanh-vanh-dai-4-doan-de-huu-hong-dai-lo-thang-long-moi-thong-xe-may-d/",
+  "output_path": "_posts/{date}-duong-song-hanh-vanh-dai-4-doan-de-huu-hong-dai-lo-thang-long-moi-thong-xe-may-d.md",
+  "draft_path": "_drafts/2026-12-06-duong-song-hanh-vanh-dai-4-doan-de-huu-hong-dai-lo-thang-long-moi-thong-xe-may-d.md",
+  "canonical_url": "/ky-nang/2026/12/06/duong-song-hanh-vanh-dai-4-doan-de-huu-hong-dai-lo-thang-long-moi-thong-xe-may-d/",
+  "internal_links_matrix": [
+    "/ky-nang/tinh-huong-giao-thong/",
+    "/ky-nang/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "uong song hanh vanh ai 4 xe may",
+  "word_target": 1300,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "medium",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00002",
+      "title": "Kinh nghiệm thuê xe máy tại Hà Nội: Những điều nên biết trước khi nhận xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/13/kinh-nghiem-thue-xe-may-ha-noi/"
+    },
+    {
+      "id": "BLG-00011",
+      "title": "Chở hành lý an toàn trên xe máy: theo dung lượng, không theo cảm hứng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/cho-hanh-ly-an-toan-tren-xe-may/"
+    },
+    {
+      "id": "BLG-00013",
+      "title": "Chuẩn bị chuyến đi gần Hà Nội bằng xe máy: từng bước từ chọn tuyến đến kiểm tra xe",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/chuan-bi-chuyen-di-gan-ha-noi-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00019",
+      "title": "Đồ bảo hộ khi đi xe máy: chọn đúng mức cho từng loại chuyến đi",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/do-bao-ho-khi-di-xe-may/"
+    },
+    {
+      "id": "BLG-00021",
+      "title": "Gửi xe ở Hà Nội: mẹo thực tế để gửi và nhận xe thuận lợi",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/gui-xe-o-ha-noi-meo-thuc-te/"
+    },
+    {
+      "id": "BLG-00029",
+      "title": "Lái xe trong phố cổ giờ cao điểm: cách xử lý mật độ xe dày",
+      "url": "/kinh%20nghi%E1%BB%87m/2026/09/18/lai-xe-trong-pho-co-gio-cao-diem/"
+    },
+    {
+      "id": "BLG-00031",
+      "title": "Nên thuê hay mua xe máy ở Hà Nội",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-hay-mua-xe-may-o-ha-noi/"
+    },
+    {
+      "id": "BLG-00032",
+      "title": "Nên thuê xe máy tự lái hay đi xe công nghệ ở Hà Nội: so sánh theo tần suất di chuyển",
+      "url": "/chia%20s%E1%BA%BB/2026/09/18/nen-thue-xe-may-tu-lai-hay-di-xe-cong-nghe/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "bf04b51b375405ffc81db9cf479f41bbc127ffaedfbace4ec6d3ef646decdb4b",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
