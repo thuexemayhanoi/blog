@@ -1,48 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-06T10:20:51+00:00",
+  "updated_at": "2026-12-06T10:48:28+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06436",
-      "started_at": "2026-12-06T08:52:19+00:00",
-      "source": "_drafts/2026-12-06-cach-doc-muc-tieu-hao-nhien-lieu-trong-yamaha-yconnect.md",
-      "destination": "_posts/2026-12-06-cach-doc-muc-tieu-hao-nhien-lieu-trong-yamaha-yconnect.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:19+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06437",
-      "started_at": "2026-12-06T08:52:34+00:00",
-      "source": "_drafts/2026-12-06-yconnect-hien-canh-bao-loi-xe-luu-du-lieu-gi-cho-hang.md",
-      "destination": "_posts/2026-12-06-yconnect-hien-canh-bao-loi-xe-luu-du-lieu-gi-cho-hang.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:34+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06438",
-      "started_at": "2026-12-06T08:52:34+00:00",
-      "source": "_drafts/2026-12-06-roadsync-va-yconnect-so-tinh-nang-theo-tung-mau-xe.md",
-      "destination": "_posts/2026-12-06-roadsync-va-yconnect-so-tinh-nang-theo-tung-mau-xe.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:35+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06439",
-      "started_at": "2026-12-06T08:52:50+00:00",
-      "source": "_drafts/2026-12-06-yconnect-nhac-bao-duong-cai-va-doc-nguong-theo-so-xe.md",
-      "destination": "_posts/2026-12-06-yconnect-nhac-bao-duong-cai-va-doc-nguong-theo-so-xe.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:50+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06440",
       "started_at": "2026-12-06T08:52:50+00:00",
@@ -501,6 +461,46 @@
       "result": "PUBLISHED",
       "commit_sha": "f75af92eb05f79868291007ebcdf6a8a952a42bb",
       "finished_at": "2026-12-06T10:20:51+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06491",
+      "started_at": "2026-12-06T10:48:08+00:00",
+      "source": "_drafts/2026-12-06-honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs.md",
+      "destination": "_posts/2026-12-06-honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs.md",
+      "result": "PUBLISHED",
+      "commit_sha": "c25c9ead60065c60397e29328083752cc9af9d6e",
+      "finished_at": "2026-12-06T10:48:08+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06492",
+      "started_at": "2026-12-06T10:48:08+00:00",
+      "source": "_drafts/2026-12-06-kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay.md",
+      "destination": "_posts/2026-12-06-kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay.md",
+      "result": "PUBLISHED",
+      "commit_sha": "c25c9ead60065c60397e29328083752cc9af9d6e",
+      "finished_at": "2026-12-06T10:48:09+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06493",
+      "started_at": "2026-12-06T10:48:28+00:00",
+      "source": "_drafts/2026-12-06-lang-co-te-luu-thuong-o-phu-xuyen-bang-xe-may-xem-dan-va-cho-do-ve.md",
+      "destination": "_posts/2026-12-06-lang-co-te-luu-thuong-o-phu-xuyen-bang-xe-may-xem-dan-va-cho-do-ve.md",
+      "result": "PUBLISHED",
+      "commit_sha": "c25c9ead60065c60397e29328083752cc9af9d6e",
+      "finished_at": "2026-12-06T10:48:28+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06494",
+      "started_at": "2026-12-06T10:48:28+00:00",
+      "source": "_drafts/2026-12-06-mu-bao-hiem-ece-2206-doc-nhan-tren-mu-va-kinh-chan-gio.md",
+      "destination": "_posts/2026-12-06-mu-bao-hiem-ece-2206-doc-nhan-tren-mu-va-kinh-chan-gio.md",
+      "result": "PUBLISHED",
+      "commit_sha": "c25c9ead60065c60397e29328083752cc9af9d6e",
+      "finished_at": "2026-12-06T10:48:28+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
