@@ -1,21 +1,19 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-06T17:16:44Z",
+  "updated_at": "2026-12-06T17:33:03Z",
   "leases": {
     "W7": {
       "ids": [
-        "BLG-06356",
-        "BLG-06357",
-        "BLG-06425",
-        "BLG-06478",
-        "BLG-06482"
+        "BLG-06507",
+        "BLG-06508",
+        "BLG-06509"
       ],
       "session": "s-claude-opus-w7",
       "epoch": 1,
-      "claimed_at": "2026-12-06T17:03:59Z",
-      "heartbeat_at": "2026-12-06T17:16:38Z",
-      "ttl_hours": 12.0,
-      "expires_at": "2026-12-07T05:16:38Z",
+      "claimed_at": "2026-12-06T17:33:03Z",
+      "heartbeat_at": "2026-12-06T17:33:03Z",
+      "ttl_hours": 48.0,
+      "expires_at": "2026-12-08T17:33:03Z",
       "label": "claude-opus"
     }
   }
