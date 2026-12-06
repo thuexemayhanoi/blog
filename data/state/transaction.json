@@ -1,38 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-06T17:17:44+00:00",
+  "updated_at": "2026-12-06T17:37:14+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06454",
-      "started_at": "2026-12-06T09:34:00+00:00",
-      "source": "_drafts/2026-12-06-honda-cuv-e-dung-tram-doi-pin-can-chuan-bi-gi.md",
-      "destination": "_posts/2026-12-06-honda-cuv-e-dung-tram-doi-pin-can-chuan-bi-gi.md",
-      "result": "PUBLISHED",
-      "commit_sha": "105ff4a8e8c0547417ddea6d4fdae825840c71b0",
-      "finished_at": "2026-12-06T09:34:00+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06455",
-      "started_at": "2026-12-06T09:34:00+00:00",
-      "source": "_drafts/2026-12-06-honda-uc3-va-cuv-e-chon-theo-cach-nap-nang-luong.md",
-      "destination": "_posts/2026-12-06-honda-uc3-va-cuv-e-chon-theo-cach-nap-nang-luong.md",
-      "result": "PUBLISHED",
-      "commit_sha": "105ff4a8e8c0547417ddea6d4fdae825840c71b0",
-      "finished_at": "2026-12-06T09:34:00+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06480",
-      "started_at": "2026-12-06T09:34:18+00:00",
-      "source": "_drafts/2026-12-06-adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai.md",
-      "destination": "_posts/2026-12-06-adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai.md",
-      "result": "PUBLISHED",
-      "commit_sha": "105ff4a8e8c0547417ddea6d4fdae825840c71b0",
-      "finished_at": "2026-12-06T09:34:18+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06483",
       "started_at": "2026-12-06T09:34:18+00:00",
@@ -501,6 +471,36 @@
       "result": "PUBLISHED",
       "commit_sha": "5e25b30f75993a5586f65fa92ba619cb9f4eabd6",
       "finished_at": "2026-12-06T17:17:44+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06507",
+      "started_at": "2026-12-06T17:36:59+00:00",
+      "source": "_drafts/2026-12-06-honda-icon-e-doi-chieu-hai-cach-sac-theo-sach-hang.md",
+      "destination": "_posts/2026-12-06-honda-icon-e-doi-chieu-hai-cach-sac-theo-sach-hang.md",
+      "result": "PUBLISHED",
+      "commit_sha": "42d0410a58efd7b677fddc9dad037f7db34c0e27",
+      "finished_at": "2026-12-06T17:36:59+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06508",
+      "started_at": "2026-12-06T17:36:59+00:00",
+      "source": "_drafts/2026-12-06-coolant-premix-tren-xe-may-doc-nhan-va-so-xe.md",
+      "destination": "_posts/2026-12-06-coolant-premix-tren-xe-may-doc-nhan-va-so-xe.md",
+      "result": "PUBLISHED",
+      "commit_sha": "42d0410a58efd7b677fddc9dad037f7db34c0e27",
+      "finished_at": "2026-12-06T17:36:59+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06509",
+      "started_at": "2026-12-06T17:37:14+00:00",
+      "source": "_drafts/2026-12-06-doc-ma-bugi-ngk-truoc-khi-mua-phu-tung-xe-may.md",
+      "destination": "_posts/2026-12-06-doc-ma-bugi-ngk-truoc-khi-mua-phu-tung-xe-may.md",
+      "result": "PUBLISHED",
+      "commit_sha": "42d0410a58efd7b677fddc9dad037f7db34c0e27",
+      "finished_at": "2026-12-06T17:37:14+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
