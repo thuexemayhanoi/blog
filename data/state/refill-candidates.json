@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-06T11:14:42+00:00",
-    "staged_at": "2026-12-06T11:14:38+00:00"
+    "materialized_at": "2026-12-06T11:38:58+00:00",
+    "staged_at": "2026-12-06T11:38:54+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -116522,6 +116522,52 @@
       "word_target": 1200,
       "materialized_at": "2026-12-06T11:14:42+00:00",
       "materialized_head": "9ed93a6ba9e6d8932e69602a8f726445c78a0fe5"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-2356",
+      "child_id": "C-XE-DIEN",
+      "title": "Xe máy điện VinFast bảo dưỡng khi nào: lịch theo km và tháng trong sổ tay",
+      "intent": "Trả lời xe máy điện VinFast cần bảo dưỡng khi nào theo bảng bảo dưỡng định kỳ trong sổ hướng dẫn sử dụng các mẫu: mốc 1000 km hoặc tháng thứ 1, sau đó mỗi 5000 km hoặc 6 tháng tùy điều kiện nào đến trước; các hạng mục kiểm tra, bôi trơn, thay thế ở từng mốc (dầu phanh, phớt động cơ, cổng sạc USB, lốp); khi nào nên bảo dưỡng sớm hơn.",
+      "kw": "xe máy điện VinFast bảo dưỡng khi nào",
+      "kw2": [
+        "lịch bảo dưỡng xe máy điện VinFast",
+        "VinFast thay dầu phanh khi nào"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/xe-may-dien-khong-co-nhot-may-thi-bao-duong-dinh-ky-gom-nhung-gi-phanh-lop-giac/",
+        "/xe-may/2026/10/15/bang-bao-duong-dinh-ky-trong-so-huong-dan-xe-may-doc-cac-ky-hieu-kiem-tra-lam-sa/"
+      ],
+      "subtopic": "tech-vinfast-lich-bao-duong-theo-km-va-thang",
+      "audience": "Người thuê hoặc dùng xe máy điện VinFast",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T11:38:58+00:00",
+      "materialized_head": "15d52bb173376f3dc83d7a39e99f66c3c1976055"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-2888",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Winner X hay Exciter 155: so động cơ, bình xăng, phanh và tư thế ngồi",
+      "intent": "So sánh Honda Winner X và Yamaha Exciter 155 VVA bằng thông số chính hãng: dung tích, công suất, mô men xoắn, tiêu hao nhiên liệu, bình xăng, chiều cao yên, khoảng sáng gầm, trọng lượng, ABS theo phiên bản, lốp không săm, khóa thông minh; lưu ý Winner X đã được Winner R thay thế từ 9/2025 và Exciter có thế hệ TCS 2026; gợi ý xe nào hợp nhu cầu nào.",
+      "kw": "so sánh Winner X và Exciter 155",
+      "kw2": [
+        "Winner X hay Exciter 155",
+        "Winner R và Exciter 155"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/exciter-155-so-trang-bi-tcs-va-abs-theo-ma-phien-ban/",
+        "/ky-nang/2026/10/15/nha-con-xe-con-tay-lan-dau-khong-chet-may-diem-bat-con-va-phoi-hop-ga/"
+      ],
+      "subtopic": "compare-honda-winner-x-yamaha-exciter-155",
+      "audience": "Người chọn xe côn tay để thuê hoặc mua",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T11:38:58+00:00",
+      "materialized_head": "15d52bb173376f3dc83d7a39e99f66c3c1976055"
     }
   ]
 }
