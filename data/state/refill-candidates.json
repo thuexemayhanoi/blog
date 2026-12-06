@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-11-29T15:11:20+00:00",
-    "staged_at": "2026-11-29T15:11:14+00:00"
+    "materialized_at": "2026-12-06T07:36:32+00:00",
+    "staged_at": "2026-12-06T07:36:28+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -114761,6 +114761,1449 @@
       "word_target": 1200,
       "materialized_at": "2026-11-29T15:11:20+00:00",
       "materialized_head": "18617b1099e585c9645519530b4f29dbf05fbaa7"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0001",
+      "child_id": "C-XE-GA",
+      "title": "Honda RoadSync không hiện chỉ đường: kiểm tra 4 lớp kết nối",
+      "intent": "Sơ đồ tương thích xe, phiên bản app, quyền vị trí và kết nối đồng hồ. Phân biệt mất hướng dẫn rẽ với mất định vị.",
+      "kw": "Honda RoadSync không hiện chỉ đường",
+      "kw2": [
+        "RoadSync lỗi GPS",
+        "RoadSync không hiện ngã rẽ"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "dig-honda-roadsync-khong-hien-chi-duong-kiem-tra-4-lop-ket-noi",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0002",
+      "child_id": "C-XE-GA",
+      "title": "Đổi chủ xe có Yamaha Y-Connect: bàn giao kết nối thế nào?",
+      "intent": "Quy trình bàn giao liên kết ứng dụng khi mua bán xe, phân biệt xóa cặp Bluetooth và quản lý dữ liệu. Chỉ dùng tùy chọn hãng xác nhận.",
+      "kw": "chuyển chủ Yamaha Y-Connect",
+      "kw2": [
+        "xóa xe khỏi Y-Connect",
+        "Y-Connect xe cũ"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "dig-doi-chu-xe-co-yamaha-yconnect-ban-giao-ket-noi-the-nao",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0003",
+      "child_id": "C-XE-GA",
+      "title": "Y-Connect báo đã kết nối: gỡ lỗi khi dùng hai điện thoại",
+      "intent": "Ma trận lỗi giữa cặp Bluetooth, tài khoản và kết nối đang hoạt động, hướng dẫn khôi phục theo tài liệu hãng.",
+      "kw": "Y Connect báo xe đang kết nối điện thoại khác",
+      "kw2": [
+        "Y-Connect đổi điện thoại",
+        "Y-Connect lỗi ghép nối"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "dig-yconnect-bao-da-ket-noi-go-loi-khi-dung-hai-dien-thoai",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0004",
+      "child_id": "C-XE-GA",
+      "title": "Cách đọc mức tiêu hao nhiên liệu trong Yamaha Y-Connect",
+      "intent": "Giải nghĩa đơn vị, thời điểm đồng bộ và so sánh với phép tính từ số km và hóa đơn đổ nhiên liệu.",
+      "kw": "Y Connect báo tiêu hao nhiên liệu",
+      "kw2": [
+        "fuel consumption Y-Connect",
+        "theo dõi nhiên liệu Yamaha"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "dig-cach-doc-muc-tieu-hao-nhien-lieu-trong-yamaha-yconnect",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0005",
+      "child_id": "C-XE-GA",
+      "title": "Y-Connect hiện cảnh báo lỗi xe: lưu dữ liệu gì cho hãng?",
+      "intent": "Phân biệt lỗi kỹ thuật với nhắc bảo dưỡng và lỗi liên lạc, chuẩn bị ảnh đồng hồ cùng mốc xuất hiện lỗi.",
+      "kw": "Y Connect cảnh báo lỗi xe",
+      "kw2": [
+        "Y-Connect malfunction notification",
+        "Y-Connect lỗi đồng hồ"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "dig-yconnect-hien-canh-bao-loi-xe-luu-du-lieu-gi-cho-hang",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0006",
+      "child_id": "C-XE-GA",
+      "title": "RoadSync và Y-Connect: so tính năng theo từng mẫu xe",
+      "intent": "Bảng tính năng trên mẫu tương thích và phân biệt chỉ đường với báo cáo sử dụng, tránh suy diễn mọi phiên bản tương đương.",
+      "kw": "RoadSync và Y Connect khác gì",
+      "kw2": [
+        "so sánh Honda RoadSync Yamaha Y-Connect",
+        "ứng dụng kết nối xe máy"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "dig-roadsync-va-yconnect-so-tinh-nang-theo-tung-mau-xe",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0009",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Kiểm tra chữ ký điện tử trên hợp đồng thuê xe máy",
+      "intent": "Minh họa cách đọc người ký, trạng thái tài liệu và thời điểm ký, định hướng lưu bộ chứng từ theo luật và tài liệu xác thực.",
+      "kw": "xác thực chữ ký điện tử hợp đồng thuê xe máy",
+      "kw2": [
+        "hợp đồng thuê xe điện tử",
+        "kiểm tra tài liệu PDF đã ký"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/"
+      ],
+      "subtopic": "dig-kiem-tra-chu-ky-dien-tu-tren-hop-dong-thue-xe-may",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0010",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Gửi giấy tờ để thuê xe qua mạng: chia sẻ dữ liệu nào?",
+      "intent": "Bảng dữ liệu cần cho từng giai đoạn, các câu hỏi về mục đích và thời hạn lưu, quy trình gửi tối thiểu theo pháp luật hiện hành.",
+      "kw": "ẩn thông tin khi gửi ảnh giấy tờ thuê xe máy",
+      "kw2": [
+        "ảnh CCCD thuê xe qua app",
+        "bảo mật hồ sơ thuê xe"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/",
+        "/hoi-dap/2026/10/10/can-mang-giay-to-gi-khi-thue-xe-may-o-ha-noi/"
+      ],
+      "subtopic": "dig-gui-giay-to-de-thue-xe-qua-mang-chia-se-du-lieu-nao",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0012",
+      "child_id": "C-XE-DIEN",
+      "title": "Mua xe điện cũ: bàn giao tài khoản quản lý xe thế nào?",
+      "intent": "Tách hồ sơ xe, ứng dụng, quyền chia sẻ và quyền quản lý gói pin. Đưa danh sách kiểm tra dựa trên tính năng có tài liệu công khai.",
+      "kw": "tài khoản xe máy điện khi mua lại xe cũ",
+      "kw2": [
+        "chuyển tài khoản xe điện",
+        "quản lý xe điện sau chuyển chủ"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/ung-dung-ket-noi-tren-xe-may-dien-thue-xem-muc-pin-dinh-vi-xe-va-nhung-dieu-nen/"
+      ],
+      "subtopic": "dig-mua-xe-dien-cu-ban-giao-tai-khoan-quan-ly-xe-the-nao",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0013",
+      "child_id": "C-XE-DIEN",
+      "title": "Tủ đổi pin VinFast không mở ngăn: kiểm tra gì trên ứng dụng?",
+      "intent": "Đọc mã phiên giao dịch, phân biệt ngăn chưa mở với lỗi thao tác và mô tả dữ liệu gửi hỗ trợ theo quy trình nhà vận hành.",
+      "kw": "VinFast đổi pin tủ báo ngăn không mở",
+      "kw2": [
+        "tủ đổi pin báo lỗi",
+        "giao dịch đổi pin chưa xong"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/doi-pin-xe-may-dien-thue-giua-chuyen-quy-trinh-va-chi-phi/"
+      ],
+      "subtopic": "pin-tu-doi-pin-vinfast-khong-mo-ngan-kiem-tra-gi-tren-ung-dung",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0014",
+      "child_id": "C-XE-DIEN",
+      "title": "Xe điện VinFast nào dùng được tủ đổi pin?",
+      "intent": "Bảng dòng xe, cấu hình pin và điều kiện dịch vụ chỉ từ danh sách hãng, kèm ngày chốt phiên bản và cách xác minh số pin.",
+      "kw": "VinFast tương thích pin đổi theo mẫu xe",
+      "kw2": [
+        "mẫu xe đổi pin VinFast",
+        "đổi pin xe VinFast hai pin"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/sac-xe-may-dien-thue-o-ha-noi-tram-doi-pin-va-o-sac/"
+      ],
+      "subtopic": "pin-xe-dien-vinfast-nao-dung-duoc-tu-doi-pin",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0015",
+      "child_id": "C-XE-DIEN",
+      "title": "Cách đọc gói pin Selex: phí kỳ, lượt đổi và năng lượng",
+      "intent": "Mô hình bảng tính từ điều khoản công khai, kiểm tra từng gói có thu theo kỳ, lượt hay năng lượng và điểm hòa vốn giả định.",
+      "kw": "chi phí đổi pin Selex theo kWh",
+      "kw2": [
+        "gói đổi pin Selex",
+        "chi phí thuê pin Selex"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/doi-pin-xe-may-dien-thue-giua-chuyen-quy-trinh-va-chi-phi/"
+      ],
+      "subtopic": "pin-cach-doc-goi-pin-selex-phi-ky-luot-doi-va-nang-luong",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0016",
+      "child_id": "C-XE-DIEN",
+      "title": "Honda CUV e: dùng trạm đổi pin cần chuẩn bị gì?",
+      "intent": "Lập luồng từ đăng ký dịch vụ qua xác định trạm và bàn giao, chỉ ra thông tin cần lấy từ công bố Honda hiện hành.",
+      "kw": "đổi pin Honda CUV e cần chuẩn bị gì",
+      "kw2": [
+        "trạm đổi pin Honda CUV e",
+        "Honda Mobile Power Pack"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/sac-xe-may-dien-thue-o-ha-noi-tram-doi-pin-va-o-sac/"
+      ],
+      "subtopic": "pin-honda-cuv-e-dung-tram-doi-pin-can-chuan-bi-gi",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0018",
+      "child_id": "C-XE-DIEN",
+      "title": "Honda UC3 và CUV e: chọn theo cách nạp năng lượng",
+      "intent": "Bảng khác biệt sạc và đổi pin, kịch bản nhà không có chỗ sạc, và câu hỏi cần xác minh theo mạng lưới thực tế.",
+      "kw": "phân biệt Honda UC3 và CUV e hệ pin",
+      "kw2": [
+        "Honda UC3 sạc ở đâu",
+        "so sánh pin UC3 CUV e"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-honda-uc3-va-cuv-e-chon-theo-cach-nap-nang-luong",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0019",
+      "child_id": "C-XE-DIEN",
+      "title": "Selex Camel và Camel 2: đọc tải trọng và cấu hình pin",
+      "intent": "Đối chiếu mục thông số công bố, phân biệt tải bao gồm người và hàng, phân tích tác động của số pin đến ca vận hành.",
+      "kw": "Selex Camel 2 và Camel khác tải",
+      "kw2": [
+        "tải trọng Selex Camel 2",
+        "pin Selex Camel"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-selex-camel-va-camel-2-doc-tai-trong-va-cau-hinh-pin",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0021",
+      "child_id": "C-XE-DIEN",
+      "title": "SOC và SOH cho biết gì khi xem xe máy điện cũ?",
+      "intent": "Bảng phân biệt chỉ số, nơi lấy dữ liệu có thể kiểm chứng và giới hạn dùng SOC để suy ra chất lượng pin.",
+      "kw": "SOC và SOH pin xe máy điện",
+      "kw2": [
+        "mức sạc SOC pin xe",
+        "SOH pin xe điện"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/pin-thao-roi-hay-pin-co-dinh-chon-xe-may-dien-nao-khi-thue-o-ha-noi/"
+      ],
+      "subtopic": "pin-soc-va-soh-cho-biet-gi-khi-xem-xe-may-dien-cu",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0022",
+      "child_id": "C-XE-DIEN",
+      "title": "Ước tiền điện mỗi 100 km cho Dat Bike Quantum S1",
+      "intent": "Ví dụ tính bằng công tơ và quãng đường thực, nêu rõ biến đầu vào là giá điện và chu kỳ sạc đo được.",
+      "kw": "chi phí sạc Dat Bike Quantum S1",
+      "kw2": [
+        "Dat Bike Quantum tiêu thụ điện",
+        "cách đo kWh sạc Quantum"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/09/29/chi-phi-chay-xe-dien-va-xe-xang-khi-thue-theo-thang/"
+      ],
+      "subtopic": "pin-uoc-tien-dien-moi-100-km-cho-dat-bike-quantum-s1",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0023",
+      "child_id": "C-XE-DIEN",
+      "title": "YADEA Voltguard P-L: đọc thông số pin và tầm chạy",
+      "intent": "Rà đơn vị, điều kiện thử của nhà sản xuất, và bảng so với quãng đường hằng ngày để người mua tự thay đầu vào.",
+      "kw": "Voltguard P L pin lithium công bố",
+      "kw2": [
+        "tầm chạy YADEA Voltguard P-L",
+        "thông số pin Voltguard"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-yadea-voltguard-pl-doc-thong-so-pin-va-tam-chay",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0024",
+      "child_id": "C-XE-DIEN",
+      "title": "Nâng cấp pin YADEA: xác minh xe tương thích trước khi mua",
+      "intent": "Danh sách đối chiếu mã xe và chính sách hãng, số liệu chỉ lấy từ công bố đúng đợt, đặt câu hỏi về bảo hành.",
+      "kw": "pin lithium nâng cấp YADEA tương thích",
+      "kw2": [
+        "xe YADEA nâng cấp pin",
+        "chính sách đổi pin lithium YADEA"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-nang-cap-pin-yadea-xac-minh-xe-tuong-thich-truoc-khi-mua",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0025",
+      "child_id": "C-XE-DIEN",
+      "title": "Mua xe điện cũ: xem giấy bảo hành pin và lịch sử thay pin",
+      "intent": "Phân biệt bảo hành xe, pin và bộ sạc. Checklist số serial, ngày kích hoạt, bằng chứng bảo dưỡng và điều kiện chuyển quyền.",
+      "kw": "giấy bảo hành pin xe máy điện khi mua cũ",
+      "kw2": [
+        "bảo hành pin xe điện sang tay",
+        "serial pin khi mua xe"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/chia%20s%E1%BA%BB/2026/09/18/sac-pin-xe-may-dien-dung-cach/"
+      ],
+      "subtopic": "pin-mua-xe-dien-cu-xem-giay-bao-hanh-pin-va-lich-su-thay-pin",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0026",
+      "child_id": "C-XE-DIEN",
+      "title": "Mất điện khi đang sạc xe máy điện: cách kiểm tra phiên sạc",
+      "intent": "Đối chiếu chỉ báo của bộ sạc, app và trạm, xử lý theo mẫu. Chỉ dẫn tình huống cần liên hệ hãng.",
+      "kw": "pin xe điện mất điện sạc lại sau mất điện",
+      "kw2": [
+        "phiên sạc xe điện gián đoạn",
+        "trạm sạc mất điện"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/khu-nha-bi-cat-dien-theo-lich-chuan-bi-pin-xe-may-dien-thue-va-tim-cho-sac-du-ph/"
+      ],
+      "subtopic": "pin-mat-dien-khi-dang-sac-xe-may-dien-cach-kiem-tra-phien-sac",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0029",
+      "child_id": "C-XE-DIEN",
+      "title": "Cất xe điện lâu ngày: lập lịch kiểm tra pin theo sổ xe",
+      "intent": "So sánh các hướng dẫn có nguồn cho mức pin, nhiệt độ và thời gian kiểm tra. Thêm mẫu nhật ký theo dõi thay cho một ngưỡng chung.",
+      "kw": "nhiệt độ bảo quản pin xe máy điện lâu ngày",
+      "kw2": [
+        "bảo quản pin khi không đi xe",
+        "để xe điện dài ngày"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/xe-may-dien-de-ngoai-nang-lau-kiem-tra-pin-truoc-khi-di/"
+      ],
+      "subtopic": "pin-cat-xe-dien-lau-ngay-lap-lich-kiem-tra-pin-theo-so-xe",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0030",
+      "child_id": "C-XE-DIEN",
+      "title": "Hóa đơn sạc xe máy điện: đối chiếu thời lượng và điện năng",
+      "intent": "Mẫu đối chiếu từng dòng trên giao dịch với mã trạm, mốc thời gian, đơn vị và cách gửi yêu cầu tra soát.",
+      "kw": "đọc hóa đơn trạm sạc xe máy điện",
+      "kw2": [
+        "đối soát phí sạc xe điện",
+        "mã giao dịch sạc xe máy"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-hoa-don-sac-xe-may-dien-doi-chieu-thoi-luong-va-dien-nang",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0065",
+      "child_id": "C-QUY-DINH",
+      "title": "Đi kiểm định khí thải xe máy: đọc quy trình trong Thông tư 30",
+      "intent": "Lập danh sách giấy tờ, tra điểm kiểm định và cơ chế nhận kết quả chỉ từ văn bản có hiệu lực vào ngày viết.",
+      "kw": "thủ tục kiểm định khí thải xe máy thông tư 30 2026",
+      "kw2": [
+        "kiểm khí thải xe máy hồ sơ",
+        "quy trình thử khí thải xe gắn máy"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/xe-may/2026/11/01/xe-50cc-co-phai-kiem-dinh-khi-thai-o-ha-noi-khong-lo-trinh-rieng-cua-xe-gan-may/"
+      ],
+      "subtopic": "law-di-kiem-dinh-khi-thai-xe-may-doc-quy-trinh-trong-thong-tu-30",
+      "audience": "Người sử dụng xe máy cần tra quy định",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0083",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Mất quyền truy cập ứng dụng giữa kỳ thuê xe điện",
+      "intent": "Các bước thu thập mã xe, thông báo lỗi và đầu mối xử lý có thẩm quyền. Làm rõ chức năng xe còn dùng được theo tài liệu.",
+      "kw": "mất quyền app trong kỳ thuê xe điện",
+      "kw2": [
+        "thuê xe điện app khóa quyền",
+        "xe điện thuê đổi điện thoại"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/xe-may/2026/10/15/ung-dung-ket-noi-tren-xe-may-dien-thue-xem-muc-pin-dinh-vi-xe-va-nhung-dieu-nen/"
+      ],
+      "subtopic": "rent-mat-quyen-truy-cap-ung-dung-giua-ky-thue-xe-dien",
+      "audience": "Khách thuê xe hoặc người quản lý xe thuê",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0094",
+      "child_id": "C-XE-DIEN",
+      "title": "Viper và Evo Grand II: đối chiếu khoang pin và cốp",
+      "intent": "Đặt hai bảng hãng cạnh nhau, mô tả tùy chọn cấu hình, phần dung tích hữu dụng và chỉ tiêu thử của từng mẫu.",
+      "kw": "VinFast Viper Evo Grand II bố trí hai pin",
+      "kw2": [
+        "so sánh Viper Evo Grand II",
+        "VinFast Viper dung tích cốp"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/xe-may-dien-co-hai-khay-pin-dung-pin-thu-hai-the-nao-de-keo-dai-quang-duong-tron/"
+      ],
+      "subtopic": "pin-viper-va-evo-grand-ii-doi-chieu-khoang-pin-va-cop",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0095",
+      "child_id": "C-XE-DIEN",
+      "title": "Feliz 2025: chọn một hay hai pin theo lịch chạy tuần",
+      "intent": "Bảng chi phí và lịch nạp phụ thuộc cấu hình hãng công bố, nêu giới hạn đi tiếp khi còn một pin theo đúng tài liệu.",
+      "kw": "VinFast Feliz 2025 một pin hai pin chọn",
+      "kw2": [
+        "Feliz cấu hình hai pin",
+        "VinFast Feliz 2025 pin phụ"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/xe-may-dien-co-hai-khay-pin-dung-pin-thu-hai-the-nao-de-keo-dai-quang-duong-tron/"
+      ],
+      "subtopic": "pin-feliz-2025-chon-mot-hay-hai-pin-theo-lich-chay-tuan",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0096",
+      "child_id": "C-XE-50CC",
+      "title": "Amio S2 và Zgoo: kiểm tra chiều cao yên, trọng lượng và cốp",
+      "intent": "Bảng so đúng bản công bố và hướng dẫn thử thao tác dắt xe, để đồ; chỉ gọi xe gắn máy khi căn cứ phân loại đủ.",
+      "kw": "VinFast Amio S2 Zgoo khác ngăn chứa",
+      "kw2": [
+        "so sánh Zgoo Amio S2",
+        "dắt xe điện học sinh"
+      ],
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-amio-s2-va-zgoo-kiem-tra-chieu-cao-yen-trong-luong-va-cop",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0098",
+      "child_id": "C-XE-DIEN",
+      "title": "YADEA Orla: tra thông tin sạc theo bộ sạc đúng phiên bản",
+      "intent": "Bảng mã phiên bản, dữ liệu pin và nhãn bộ sạc. Hướng dẫn đối chiếu khi nhận xe cũ và chỗ nào cần xác nhận với hãng.",
+      "kw": "Yadea Orla đối chiếu thời gian sạc theo bộ sạc",
+      "kw2": [
+        "thời gian sạc YADEA Orla",
+        "bộ sạc Orla 2024"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-yadea-orla-tra-thong-tin-sac-theo-bo-sac-dung-phien-ban",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0099",
+      "child_id": "C-XE-DIEN",
+      "title": "Quantum S1, S2 và S3: chọn phiên bản theo chỗ đỗ và nguồn sạc",
+      "intent": "Tập trung vòng quay chỗ đỗ, nguồn sạc và điều kiện theo mẫu, không gộp số liệu các đời. Có bảng lựa chọn hai tình huống.",
+      "kw": "Dat Bike S1 S2 S3 so sạc và chỗ đỗ",
+      "kw2": [
+        "so sánh Dat Bike Quantum S1 S2 S3",
+        "điều kiện sạc Quantum"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/"
+      ],
+      "subtopic": "pin-quantum-s1-s2-va-s3-chon-phien-ban-theo-cho-do-va-nguon-sac",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0101",
+      "child_id": "C-XE-DIEN",
+      "title": "Trạm đổi pin còn pin hay hết: cách kiểm tra trước chuyến đi",
+      "intent": "Mẫu chọn tuyến có trạm dự phòng và cách xác nhận trạng thái trong app theo nhà vận hành; không công bố tồn pin từ bản đồ tĩnh.",
+      "kw": "điểm đổi pin trên app và tình trạng thực tế",
+      "kw2": [
+        "trạm đổi pin xe máy còn pin",
+        "tra trạm pin dự phòng"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/sac-xe-may-dien-thue-o-ha-noi-tram-doi-pin-va-o-sac/"
+      ],
+      "subtopic": "pin-tram-doi-pin-con-pin-hay-het-cach-kiem-tra-truoc-chuyen-di",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0104",
+      "child_id": "C-XE-GA",
+      "title": "Y-Connect nhắc bảo dưỡng: cài và đọc ngưỡng theo sổ xe",
+      "intent": "Đối chiếu mốc hãng, dữ liệu đồng hồ với nhắc do người dùng cài, chỉ dẫn cách cập nhật sau khi bảo dưỡng.",
+      "kw": "Y Connect nhắc thay dầu cài nhắc theo km",
+      "kw2": [
+        "Y-Connect maintenance reminder",
+        "lịch nhớt Y-Connect"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/chu-oil-change-hoac-hinh-co-le-hien-tren-bang-dong-ho-nhac-thay-nhot-hay-bao-loi/"
+      ],
+      "subtopic": "dig-yconnect-nhac-bao-duong-cai-va-doc-nguong-theo-so-xe",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0105",
+      "child_id": "C-XE-GA",
+      "title": "Vị trí đỗ cuối trong Y-Connect được ghi khi nào?",
+      "intent": "Minh họa điều kiện lưu vị trí từ tài liệu, giới hạn khi không kết nối, và kịch bản người dùng quay lại bãi xe.",
+      "kw": "định vị vị trí cuối Yamaha Y Connect",
+      "kw2": [
+        "parking location Y-Connect",
+        "Y-Connect tìm chỗ đỗ"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/ky-nang/2026/10/15/hoi-gio-dong-cong-bai-gui-xe-truoc-khi-de-xe-ghi-vao-dien-thoai-luu-so-lien-he-v/"
+      ],
+      "subtopic": "dig-vi-tri-do-cuoi-trong-yconnect-duoc-ghi-khi-nao",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0106",
+      "child_id": "C-XE-GA",
+      "title": "Lọc thông báo cuộc gọi trên RoadSync trước khi chạy",
+      "intent": "Minh họa màn hình và quyền cần thiết, phân biệt cấu hình điện thoại với thao tác cho phép từ công tắc hãng.",
+      "kw": "Honda RoadSync cài thông báo cuộc gọi",
+      "kw2": [
+        "RoadSync cuộc gọi đến",
+        "Honda RoadSync thông báo"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/kinh%20nghi%E1%BB%87m/2026/09/19/dung-ban-do-an-toan-tren-xe-may/"
+      ],
+      "subtopic": "dig-loc-thong-bao-cuoc-goi-tren-roadsync-truoc-khi-chay",
+      "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0130",
+      "child_id": "C-QUY-DINH",
+      "title": "Xe máy kiểm khí thải chưa đạt: đọc phiếu và tra bước tiếp theo",
+      "intent": "Ví dụ đọc trường kết quả nếu có mẫu chính thức, nêu quy trình tiếp theo từ văn bản hiệu lực với mốc rõ ràng.",
+      "kw": "kiểm khí thải xe máy không đạt tái kiểm",
+      "kw2": [
+        "xe máy không đạt khí thải",
+        "kiểm định lại khí thải xe máy"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/xe-may/2026/11/01/xe-50cc-co-phai-kiem-dinh-khi-thai-o-ha-noi-khong-lo-trinh-rieng-cua-xe-gan-may/"
+      ],
+      "subtopic": "law-xe-may-kiem-khi-thai-chua-dat-doc-phieu-va-tra-buoc-tiep-theo",
+      "audience": "Người sử dụng xe máy cần tra quy định",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0142",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Kết thúc kỳ thuê xe điện: đối chiếu hợp đồng xe và gói pin",
+      "intent": "Mẫu quyết toán tách phí xe, pin, giao dịch tồn và hủy quyền ứng dụng. Chỉ nêu điều kiện theo chứng từ mỗi đơn vị.",
+      "kw": "trả xe pin thuê phân biệt hợp đồng điện và hợp đồng xe",
+      "kw2": [
+        "trả xe điện chốt gói pin",
+        "hủy gói pin khi trả xe thuê"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/xe-may/2026/10/14/tra-xe-may-dien-thue-muc-pin-khi-ban-giao-bo-sac-phu-kien-va-nhung-diem-chu-xe-s/"
+      ],
+      "subtopic": "rent-ket-thuc-ky-thue-xe-dien-doi-chieu-hop-dong-xe-va-goi-pin",
+      "audience": "Khách thuê xe hoặc người quản lý xe thuê",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0143",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Quản lý vài xe máy thuê dài hạn: mẫu nhật ký bàn giao ca",
+      "intent": "Thiết kế một bảng theo dõi người sử dụng, hiện trạng, công-tơ-mét, giao việc và sự cố, không yêu cầu dữ liệu cá nhân dư thừa.",
+      "kw": "đội xe máy thuê dài hạn mẫu nhật ký vận hành",
+      "kw2": [
+        "nhật ký xe máy thuê đội nhóm",
+        "biên bản bàn giao ca xe thuê"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/",
+        "/kinh%20nghi%E1%BB%87m/2026/09/19/quan-ly-giay-to-xe-trong-ky-thue-dai-han/"
+      ],
+      "subtopic": "rent-quan-ly-vai-xe-may-thue-dai-han-mau-nhat-ky-ban-giao-ca",
+      "audience": "Khách thuê xe hoặc người quản lý xe thuê",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0158",
+      "child_id": "C-XE-DIEN",
+      "title": "Xe VinFast Amio: tra cấu hình nguồn điện theo phiên bản",
+      "intent": "Dùng tài liệu hệ Amio để phân biệt cấu hình theo mã phiên bản; chỉ ra thay đổi khi phải đỗ xa ổ điện.",
+      "kw": "VinFast Amio pin sạc cấu hình một hai phiên bản",
+      "kw2": [
+        "Amio S2 dùng pin gì",
+        "xe máy điện Amio cấu hình"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/xe-may-dien-co-hai-khay-pin-dung-pin-thu-hai-the-nao-de-keo-dai-quang-duong-tron/"
+      ],
+      "subtopic": "pin-xe-vinfast-amio-tra-cau-hinh-nguon-dien-theo-phien-ban",
+      "audience": "Người tìm hiểu xe máy điện và dịch vụ pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0033",
+      "child_id": "C-BAO-DUONG",
+      "title": "Lốp bố chéo và radial: đọc kết cấu trên hông lốp",
+      "intent": "Sơ đồ vị trí ký hiệu và bảng điều kiện thay thế theo thiết kế bánh; đối chiếu chiều rộng và vòng vành.",
+      "kw": "lốp bố chéo và radial xe máy",
+      "kw2": [
+        "lốp radial xe máy",
+        "lốp bố chéo xe máy"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/doc-thong-so-tren-lop-xe-may-809014-nghia-la-gi-va-vi-sao-khong-tu-doi-co/"
+      ],
+      "subtopic": "tech-lop-bo-cheo-va-radial-doc-ket-cau-tren-hong-lop",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0043",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đèn ABS sáng sau thay lốp: ghi nhận gì trước khi đi kiểm tra?",
+      "intent": "Mô tả các thành phần có thể bị ảnh hưởng và kiểm tra quan sát được, lợi ích của ghi thời điểm xảy ra lỗi cho thợ.",
+      "kw": "vòng răng ABS xe máy lỗi sau thay lốp",
+      "kw2": [
+        "vòng tín hiệu ABS",
+        "đèn ABS báo sau thay bánh"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/den-abs-tren-dong-ho-xe-may-sang-khi-dang-chay-phanh-con-dung-duoc-khong-va-can/"
+      ],
+      "subtopic": "tech-den-abs-sang-sau-thay-lop-ghi-nhan-gi-truoc-khi-di-kiem-tra",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0044",
+      "child_id": "C-XE-GA",
+      "title": "YECVT điều khiển tỷ số truyền ra sao trên Yamaha NVX?",
+      "intent": "Sơ đồ so cơ chế điều khiển và ý nghĩa chế độ lái cụ thể, giới hạn phiên bản có YECVT theo công bố Yamaha.",
+      "kw": "bộ truyền YECVT khác CVT xe tay ga",
+      "kw2": [
+        "YECVT là gì",
+        "NVX YECVT và CVT"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-yecvt-dieu-khien-ty-so-truyen-ra-sao-tren-yamaha-nvx",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0045",
+      "child_id": "C-XE-GA",
+      "title": "Yamaha Grande Hybrid trợ lực điện ở giai đoạn nào?",
+      "intent": "Bảng chức năng hệ trợ lực và điều kiện hoạt động theo hãng; tách vai trò khi đề, khởi hành và đóng mở ga.",
+      "kw": "Yamaha Grande hybrid trợ lực điện là gì",
+      "kw2": [
+        "Blue Core Hybrid Grande",
+        "Grande trợ lực điện"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-yamaha-grande-hybrid-tro-luc-dien-o-giai-doan-nao",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0046",
+      "child_id": "C-XE-GA",
+      "title": "HSTC trên xe Honda: đọc đèn và nhận biết lúc can thiệp",
+      "intent": "Mô tả chức năng kiểm soát lực kéo theo từng mẫu và điều kiện, tách đèn can thiệp với đèn báo lỗi trong sổ tay.",
+      "kw": "Honda HSTC hoạt động trên xe tay ga",
+      "kw2": [
+        "Honda Selectable Torque Control",
+        "đèn HSTC xe máy"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-hstc-tren-xe-honda-doc-den-va-nhan-biet-luc-can-thiep",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0048",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ADV350 chở hành lý: đọc giới hạn cốp, giá sau và tổng tải",
+      "intent": "Bảng tra mục tải của sổ đúng đời, ví dụ tính người và đồ trong giới hạn hãng, chú ý kích thước cốp khác tải của cốp.",
+      "kw": "Honda ADV350 tải cốp và tổng tải",
+      "kw2": [
+        "tải trọng cốp ADV350",
+        "giới hạn giá sau ADV350"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/cop-xe-tay-ga-chua-duoc-nhung-gi-xep-do-chuan-tung-dong/"
+      ],
+      "subtopic": "tech-adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0049",
+      "child_id": "C-XE-SO",
+      "title": "Yamaha PG-1: làm quen bộ số bằng tài liệu đúng phiên bản",
+      "intent": "Giải thích kiểu thao tác và hiển thị trên xe, trình bày chi tiết có điều kiện theo trang hãng và sổ tay.",
+      "kw": "sang số Yamaha PG 1 hiển thị số",
+      "kw2": [
+        "hộp số Yamaha PG-1",
+        "PG-1 số vòng"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/cach-vao-so-yamaha-sirius-cho-nguoi-moi-so-tron-so-n-va-thu-tu-len-xuong-so/"
+      ],
+      "subtopic": "tech-yamaha-pg1-lam-quen-bo-so-bang-tai-lieu-dung-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0050",
+      "child_id": "C-XE-SO-SANH",
+      "title": "PG-1 ABS và bản thường: đối chiếu đúng phiên bản",
+      "intent": "Bảng đối chiếu phanh, trang bị, mã xe, khối lượng và phiên bản hãng có dữ liệu; tránh kết luận từ ảnh đại lý.",
+      "kw": "Yamaha PG 1 ABS và bản thường trang bị",
+      "kw2": [
+        "PG-1 phanh ABS",
+        "so sánh các phiên bản PG-1"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0052",
+      "child_id": "C-XE-SO",
+      "title": "Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng",
+      "intent": "Bảng trường nhận dạng số loại, tên thương mại, phiên bản và nguồn sổ hãng. Dùng cho nhận diện, tránh tự suy năm xuất xưởng.",
+      "kw": "nhận biết Honda Future 125 FI theo số loại",
+      "kw2": [
+        "mã kiểu loại Future FI",
+        "sách hướng dẫn Honda Future"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-honda-future-125-fi-tra-so-loai-de-chon-so-tay-va-phu-tung",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0054",
+      "child_id": "C-XE-GA",
+      "title": "Janus và FreeGo: so vị trí tiếp nhiên liệu và tiện ích",
+      "intent": "So các thao tác mở nắp, để hành lý, sạc điện thoại theo đời có nguồn, từ góc dùng xe hằng ngày.",
+      "kw": "Janus và FreeGo khác bố trí nắp bình xăng",
+      "kw2": [
+        "nắp bình xăng FreeGo",
+        "bình xăng Yamaha Janus"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-janus-va-freego-so-vi-tri-tiep-nhien-lieu-va-tien-ich",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0056",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Tem tiêu thụ nhiên liệu xe máy: so số công bố đúng cách",
+      "intent": "Bảng đối chiếu mã kiểu loại và điều kiện thử, ví dụ chuyển lít/100 km sang chi phí thực theo dữ liệu người đọc nhập.",
+      "kw": "đọc nhãn tiêu thụ nhiên liệu xe máy",
+      "kw2": [
+        "nhãn năng lượng mô tô",
+        "mức tiêu hao nhiên liệu công bố"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/honda-wave-tieu-hao-xang-bao-nhieu-tren-100km/"
+      ],
+      "subtopic": "tech-tem-tieu-thu-nhien-lieu-xe-may-so-so-cong-bo-dung-cach",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0057",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Tra số khung xe máy để kiểm tra diện triệu hồi",
+      "intent": "Cách tìm nguồn Cục Đăng kiểm và hãng, đối chiếu kiểu loại, khoảng số khung, mã chương trình và tình trạng xử lý.",
+      "kw": "xe máy thuộc diện triệu hồi kiểm tra số vin",
+      "kw2": [
+        "tra cứu triệu hồi xe máy",
+        "dải số khung triệu hồi"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/thue-xe/2026/10/29/dang-thue-xe-thang-thi-hang-thong-bao-trieu-hoi-dung-dong-xe-kiem-tra-so-khung-b/"
+      ],
+      "subtopic": "tech-tra-so-khung-xe-may-de-kiem-tra-dien-trieu-hoi",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0058",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Kymco Like 50 và SYM Elite 50: so kích thước và chỗ chứa đồ",
+      "intent": "Đối chiếu kích thước, chiều cao yên và các thông số hãng công bố, ghi rõ mục nào cần đo trên xe thật.",
+      "kw": "Kymco Like 50 và SYM Elite 50 thông số",
+      "kw2": [
+        "SYM Elite 50 cốp",
+        "Kymco Like 50 chiều cao yên"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0059",
+      "child_id": "C-XE-50CC",
+      "title": "SYM Elegant 50 và Galaxy 50: đọc khác biệt từ bảng thông số",
+      "intent": "Bảng khung gầm, thông số bánh, phanh và cấu hình xe số theo phiên bản nhà sản xuất, dẫn đường tra tài liệu.",
+      "kw": "SYM Elegant 50 và Galaxy 50 kiểu dáng thông số",
+      "kw2": [
+        "SYM Galaxy 50 thông số",
+        "so sánh SYM 50cc"
+      ],
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-sym-elegant-50-va-galaxy-50-doc-khac-biet-tu-bang-thong-so",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0062",
+      "child_id": "C-XE-SO",
+      "title": "XSR155 và Exciter 155: cùng dung tích, tra tỷ số truyền ở đâu?",
+      "intent": "So sách hướng dẫn và tài liệu kỹ thuật đúng thị trường, nêu thông số thực sự có nguồn và khác biệt về tư thế, cấu hình.",
+      "kw": "XSR155 và Exciter 155 hệ truyền động",
+      "kw2": [
+        "hộp số XSR155",
+        "so sánh Exciter 155 VVA XSR155"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-xsr155-va-exciter-155-cung-dung-tich-tra-ty-so-truyen-o-dau",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0075",
+      "child_id": "C-KY-NANG-GUI-XE",
+      "title": "Vé gửi xe điện tử: đối chiếu lượt vào, lượt ra và giao dịch",
+      "intent": "Đưa mẫu lưu mã, thời điểm và chứng từ; trình bày kịch bản mất mạng hoặc thanh toán trùng để hỏi bãi xe.",
+      "kw": "vé gửi xe máy QR Hà Nội xử lý trùng giao dịch",
+      "kw2": [
+        "vé gửi xe QR bị lỗi",
+        "biên nhận gửi xe máy điện tử"
+      ],
+      "links": [
+        "/ky-nang/gui-xe-va-giu-xe/",
+        "/ky-nang/"
+      ],
+      "subtopic": "local-ve-gui-xe-dien-tu-doi-chieu-luot-vao-luot-ra-va-giao-dich",
+      "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0091",
+      "child_id": "C-KY-NANG-CHO-DO",
+      "title": "Số lít cốp và tải trọng cốp xe máy khác nhau thế nào?",
+      "intent": "Bảng phép đo sức chứa, tải tối đa, hình dáng mũ và hướng đối chiếu sổ tay xe thực tế.",
+      "kw": "đọc tải cốp xe máy và sức chứa lít",
+      "kw2": [
+        "cốp xe máy bao nhiêu kg",
+        "cốp xe ga tính lít"
+      ],
+      "links": [
+        "/ky-nang/cho-do-va-hanh-ly/",
+        "/ky-nang/",
+        "/xe-may/2026/10/11/cop-xe-tay-ga-chua-duoc-nhung-gi-xep-do-chuan-tung-dong/"
+      ],
+      "subtopic": "ride-so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao",
+      "audience": "Người sử dụng xe máy cần hướng dẫn thao tác",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0110",
+      "child_id": "C-XE-GA",
+      "title": "Honda Lead ABS: đọc bảng khác biệt theo phiên bản",
+      "intent": "Đối chiếu hỗ trợ phanh, dung tích chứa đồ và mã đời từ hãng, bổ sung danh sách thông tin khi kiểm tra xe thực tế.",
+      "kw": "Lead ABS thông số khoang nắp xăng và động cơ",
+      "kw2": [
+        "Lead ABS và CBS khác nhau",
+        "Honda Lead bản ABS"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-honda-lead-abs-doc-bang-khac-biet-theo-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0111",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Đọc mức tiêu hao Honda Future theo số loại và đời xe",
+      "intent": "Dùng hồ sơ hãng làm mốc và lập nhật ký thực tế để người đọc tự kiểm, tránh gắn số tiêu hao của đời khác.",
+      "kw": "Honda Future nhãn nhiên liệu và chạy thực tế đọc sao",
+      "kw2": [
+        "Honda Future lít 100 km",
+        "số loại Honda Future"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0114",
+      "child_id": "C-XE-GA",
+      "title": "Đèn TCS Yamaha NVX: phân biệt đang hoạt động và báo lỗi",
+      "intent": "Bảng trạng thái từ sổ đúng bản, ảnh minh họa theo catalogue và câu hỏi cần gửi kỹ thuật viên khi đèn sáng kéo dài.",
+      "kw": "cách đọc đèn TCS Yamaha NVX",
+      "kw2": [
+        "TCS Yamaha NVX hoạt động",
+        "đèn TCS xe ga"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/den-abs-tren-dong-ho-xe-may-sang-khi-dang-chay-phanh-con-dung-duoc-khong-va-can/"
+      ],
+      "subtopic": "tech-den-tcs-yamaha-nvx-phan-biet-dang-hoat-dong-va-bao-loi",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0115",
+      "child_id": "C-XE-SO",
+      "title": "Exciter 155: so trang bị TCS và ABS theo mã phiên bản",
+      "intent": "Bảng tra mã, cảm biến và khi nào tính năng được trang bị; dẫn tài liệu từng bản để tránh lấy thông số từ màu sơn.",
+      "kw": "Exciter 155 TCS ABS chọn phiên bản",
+      "kw2": [
+        "Exciter 155 có ABS không",
+        "Exciter 155 TCS phiên bản"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-exciter-155-so-trang-bi-tcs-va-abs-theo-ma-phien-ban",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0116",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "PG-1 đi phố: tra tư thế ngồi và thao tác dắt thử",
+      "intent": "Mẫu thử chiều cao, khoảng xoay tay lái và vị trí chân chống theo thông số thực. Dùng tiêu chí phù hợp người lái.",
+      "kw": "Yamaha PG 1 tư thế ngồi chân chống dùng phố",
+      "kw2": [
+        "PG-1 chiều cao yên",
+        "Yamaha PG-1 đi phố có tiện"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0117",
+      "child_id": "C-XE-SO",
+      "title": "Yamaha PG-1: tra loại vành và săm trước khi đặt lốp",
+      "intent": "Đối chiếu phiên bản, dấu trên vành và loại lốp chính hãng. Nêu điều phải kiểm thực tế khi xe đã thay bánh.",
+      "kw": "bộ vành Yamaha PG 1 có săm hay không",
+      "kw2": [
+        "PG-1 dùng lốp có săm",
+        "vành PG-1 lốp thay thế"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-yamaha-pg1-tra-loai-vanh-va-sam-truoc-khi-dat-lop",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0118",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Janus, Grande và FreeGo: chọn xe theo thao tác chống chân",
+      "intent": "Bảng mẫu đúng đời, vị trí yên và quy trình thử chống chân, quay xe trong chỗ hẹp. Chiều cao ghế là đầu vào tham khảo.",
+      "kw": "Yamaha Janus Grande FreeGo chiều cao yên",
+      "kw2": [
+        "xe ga Yamaha cho người thấp",
+        "chiều cao yên Yamaha"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "tech-janus-grande-va-freego-chon-xe-theo-thao-tac-chong-chan",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0127",
+      "child_id": "C-BAO-DUONG",
+      "title": "Mô-men siết trong sổ xe: đọc N·m và xác định đúng vị trí",
+      "intent": "Giải nghĩa đơn vị, ví dụ đọc một bảng hãng và chỉ ra những mục nên giao thợ theo sổ dịch vụ.",
+      "kw": "đọc mô men siết trong sách xe máy Nm",
+      "kw2": [
+        "mô men siết Nm xe máy",
+        "tra torque sách xe máy"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/hoi-dap/2026/10/11/thay-oc-hoac-bu-long-long-mat-tren-xe-thue-tu-siet-hay-bao-cua-hang/"
+      ],
+      "subtopic": "tech-momen-siet-trong-so-xe-doc-nm-va-xac-dinh-dung-vi-tri",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0135",
+      "child_id": "C-DIEM-DEN",
+      "title": "Dùng Hà Nội Go để xác minh điểm đến và lối vào làng nghề",
+      "intent": "Từng bước từ hồ sơ địa điểm tới địa chỉ và đầu mối. Ghi bằng chứng khi giờ đón khách và chỗ đỗ thiếu nguồn chính thức.",
+      "kw": "Hà Nội Go tra địa chỉ bãi xe làng nghề",
+      "kw2": [
+        "Hà Nội Go làng nghề",
+        "bản đồ làng nghề xe máy"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/lang-may-tre-dan-phu-vinh-o-chuong-my-bang-xe-may-di-xem-tho-dan-the-nao/"
+      ],
+      "subtopic": "local-dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe",
+      "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0150",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ABS khi vào cua: đọc khác biệt với ABS thông thường",
+      "intent": "Tách chức năng theo hệ thống, dữ liệu tư thế xe và cách xác nhận mẫu được trang bị. Tránh coi là hướng dẫn phanh gấp khi nghiêng.",
+      "kw": "cornering abs và abs xe máy khác gì",
+      "kw2": [
+        "cornering ABS là gì",
+        "Bosch MSC xe máy"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/xe-tay-ga-co-abs-va-khong-co-abs-khac-biet-khi-phanh-gap-tren-mat-duong-uot-o-ha/"
+      ],
+      "subtopic": "tech-abs-khi-vao-cua-doc-khac-biet-voi-abs-thong-thuong",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0151",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ABS một kênh và hai kênh: tra thông số trước khi chọn xe",
+      "intent": "Bảng kênh ABS, bánh được hỗ trợ và số liệu hãng theo phiên bản, phân biệt cảm biến điều khiển và dấu hiệu quan sát.",
+      "kw": "ABS một kênh và hai kênh nhận biết",
+      "kw2": [
+        "ABS 1 kênh 2 kênh xe máy",
+        "ABS bánh sau"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/air-blade-160-co-abs-banh-truoc-van-phai-dung-phanh-sau-va-cam-giac-rung-tay-pha/"
+      ],
+      "subtopic": "tech-abs-mot-kenh-va-hai-kenh-tra-thong-so-truoc-khi-chon-xe",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
+    },
+    {
+      "candidate_id": "blog10k-20261129-0157",
+      "child_id": "C-XE-DIEN",
+      "title": "Nhãn năng lượng xe máy điện: đọc Wh/km và kiểu loại",
+      "intent": "Tách năng lượng/số km theo điều kiện công bố, so với kWh tại ổ sạc và yêu cầu khớp số loại khi so xe.",
+      "kw": "đọc nhãn năng lượng xe máy điện Cục đăng kiểm Wh km",
+      "kw2": [
+        "Wh trên km xe máy điện",
+        "tem năng lượng xe máy điện"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/doc-thong-so-xe-may-dien-dien-ap-ah-va-cong-suat-noi-gi-ve-quang-duong/"
+      ],
+      "subtopic": "tech-nhan-nang-luong-xe-may-dien-doc-whkm-va-kieu-loai",
+      "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+      "location_scope": "Việt Nam",
+      "word_target": 1500,
+      "materialized_at": "2026-12-06T07:36:32+00:00",
+      "materialized_head": "17c9af605dc94a08253c6c45325dd492b8ad35bb"
     }
   ]
 }
