@@ -1,38 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-06T10:09:58+00:00",
+  "updated_at": "2026-12-06T10:20:51+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06433",
-      "started_at": "2026-12-06T08:52:03+00:00",
-      "source": "_drafts/2026-12-06-honda-roadsync-khong-hien-chi-duong-kiem-tra-4-lop-ket-noi.md",
-      "destination": "_posts/2026-12-06-honda-roadsync-khong-hien-chi-duong-kiem-tra-4-lop-ket-noi.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:03+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06434",
-      "started_at": "2026-12-06T08:52:03+00:00",
-      "source": "_drafts/2026-12-06-doi-chu-xe-co-yamaha-yconnect-ban-giao-ket-noi-the-nao.md",
-      "destination": "_posts/2026-12-06-doi-chu-xe-co-yamaha-yconnect-ban-giao-ket-noi-the-nao.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:03+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06435",
-      "started_at": "2026-12-06T08:52:18+00:00",
-      "source": "_drafts/2026-12-06-yconnect-bao-da-ket-noi-go-loi-khi-dung-hai-dien-thoai.md",
-      "destination": "_posts/2026-12-06-yconnect-bao-da-ket-noi-go-loi-khi-dung-hai-dien-thoai.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:18+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06436",
       "started_at": "2026-12-06T08:52:19+00:00",
@@ -501,6 +471,36 @@
       "result": "PUBLISHED",
       "commit_sha": "d9890c1c334f412171efa22df3c59d10faca7f30",
       "finished_at": "2026-12-06T10:09:58+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06464",
+      "started_at": "2026-12-06T10:20:34+00:00",
+      "source": "_drafts/2026-12-06-hoa-don-sac-xe-may-dien-doi-chieu-thoi-luong-va-dien-nang.md",
+      "destination": "_posts/2026-12-06-hoa-don-sac-xe-may-dien-doi-chieu-thoi-luong-va-dien-nang.md",
+      "result": "PUBLISHED",
+      "commit_sha": "f75af92eb05f79868291007ebcdf6a8a952a42bb",
+      "finished_at": "2026-12-06T10:20:35+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06469",
+      "started_at": "2026-12-06T10:20:35+00:00",
+      "source": "_drafts/2026-12-06-tram-doi-pin-con-pin-hay-het-cach-kiem-tra-truoc-chuyen-di.md",
+      "destination": "_posts/2026-12-06-tram-doi-pin-con-pin-hay-het-cach-kiem-tra-truoc-chuyen-di.md",
+      "result": "PUBLISHED",
+      "commit_sha": "f75af92eb05f79868291007ebcdf6a8a952a42bb",
+      "finished_at": "2026-12-06T10:20:35+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06479",
+      "started_at": "2026-12-06T10:20:51+00:00",
+      "source": "_drafts/2026-12-06-quan-ly-vai-xe-may-thue-dai-han-mau-nhat-ky-ban-giao-ca.md",
+      "destination": "_posts/2026-12-06-quan-ly-vai-xe-may-thue-dai-han-mau-nhat-ky-ban-giao-ca.md",
+      "result": "PUBLISHED",
+      "commit_sha": "f75af92eb05f79868291007ebcdf6a8a952a42bb",
+      "finished_at": "2026-12-06T10:20:51+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],

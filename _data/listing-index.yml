@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 409
   size: 12
-  total: 4897
+  total: 4900
 chia-se:
   pages: 10
   size: 12
@@ -167,7 +167,7 @@ topic:
   thue-xe_thue-theo-doi-tuong:
     pages: 3
     size: 24
-    total: 54
+    total: 55
   thue-xe_gia-thue:
     pages: 5
     size: 24
@@ -211,7 +211,7 @@ topic:
   xe-may_xe-dien:
     pages: 9
     size: 24
-    total: 197
+    total: 199
   xe-may_xe-ga:
     pages: 8
     size: 24
