@@ -1,38 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-06T10:48:28+00:00",
+  "updated_at": "2026-12-06T11:05:05+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06440",
-      "started_at": "2026-12-06T08:52:50+00:00",
-      "source": "_drafts/2026-12-06-vi-tri-do-cuoi-trong-yconnect-duoc-ghi-khi-nao.md",
-      "destination": "_posts/2026-12-06-vi-tri-do-cuoi-trong-yconnect-duoc-ghi-khi-nao.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:52:50+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06441",
-      "started_at": "2026-12-06T08:53:05+00:00",
-      "source": "_drafts/2026-12-06-loc-thong-bao-cuoc-goi-tren-roadsync-truoc-khi-chay.md",
-      "destination": "_posts/2026-12-06-loc-thong-bao-cuoc-goi-tren-roadsync-truoc-khi-chay.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:53:06+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06444",
-      "started_at": "2026-12-06T08:53:06+00:00",
-      "source": "_drafts/2026-12-06-hstc-tren-xe-honda-doc-den-va-nhan-biet-luc-can-thiep.md",
-      "destination": "_posts/2026-12-06-hstc-tren-xe-honda-doc-den-va-nhan-biet-luc-can-thiep.md",
-      "result": "PUBLISHED",
-      "commit_sha": "1664dd8872b6364b496364c0062c70f0072ce183",
-      "finished_at": "2026-12-06T08:53:06+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06428",
       "started_at": "2026-12-06T09:09:08+00:00",
@@ -501,6 +471,36 @@
       "result": "PUBLISHED",
       "commit_sha": "c25c9ead60065c60397e29328083752cc9af9d6e",
       "finished_at": "2026-12-06T10:48:28+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06495",
+      "started_at": "2026-12-06T11:04:53+00:00",
+      "source": "_drafts/2026-12-06-vinfast-evo-grand-co-chong-nuoc-khong-doc-ip67-va-muc-ngap-05-m.md",
+      "destination": "_posts/2026-12-06-vinfast-evo-grand-co-chong-nuoc-khong-doc-ip67-va-muc-ngap-05-m.md",
+      "result": "PUBLISHED",
+      "commit_sha": "3291235c541a19fb67c1d918cc0c6040c814ffe4",
+      "finished_at": "2026-12-06T11:04:54+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06496",
+      "started_at": "2026-12-06T11:04:54+00:00",
+      "source": "_drafts/2026-12-06-lop-xe-may-dien-co-sam-khong-tra-nhan-lop-va-thong-so-tung-mau.md",
+      "destination": "_posts/2026-12-06-lop-xe-may-dien-co-sam-khong-tra-nhan-lop-va-thong-so-tung-mau.md",
+      "result": "PUBLISHED",
+      "commit_sha": "3291235c541a19fb67c1d918cc0c6040c814ffe4",
+      "finished_at": "2026-12-06T11:04:54+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06497",
+      "started_at": "2026-12-06T11:05:05+00:00",
+      "source": "_drafts/2026-12-06-xe-may-dien-yadea-co-chong-nuoc-khong-chi-so-ip-theo-tung-bo-phan.md",
+      "destination": "_posts/2026-12-06-xe-may-dien-yadea-co-chong-nuoc-khong-chi-so-ip-theo-tung-bo-phan.md",
+      "result": "PUBLISHED",
+      "commit_sha": "3291235c541a19fb67c1d918cc0c6040c814ffe4",
+      "finished_at": "2026-12-06T11:05:05+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
