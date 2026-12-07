@@ -1,18 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-07T00:44:20+00:00",
+  "updated_at": "2026-12-07T03:48:17+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06489",
-      "started_at": "2026-12-06T09:34:34+00:00",
-      "source": "_drafts/2026-12-06-kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do.md",
-      "destination": "_posts/2026-12-06-kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do.md",
-      "result": "PUBLISHED",
-      "commit_sha": "105ff4a8e8c0547417ddea6d4fdae825840c71b0",
-      "finished_at": "2026-12-06T09:34:34+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06490",
       "started_at": "2026-12-06T09:34:34+00:00",
@@ -501,6 +491,16 @@
       "result": "PUBLISHED",
       "commit_sha": "2b243e004f240b8ab45f9a4a9b0740fcbdc11ae9",
       "finished_at": "2026-12-07T00:44:20+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06511",
+      "started_at": "2026-12-07T03:48:17+00:00",
+      "source": "_drafts/2026-12-07-qua-pha-mai-xa-kiem-tra-ben-con-chay-truoc-khi-di.md",
+      "destination": "_posts/2026-12-07-qua-pha-mai-xa-kiem-tra-ben-con-chay-truoc-khi-di.md",
+      "result": "PUBLISHED",
+      "commit_sha": "c901a702662dd1f8cc3d7d94ab00a7f68dd1da17",
+      "finished_at": "2026-12-07T03:48:17+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
