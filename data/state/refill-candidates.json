@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-07T02:48:57+00:00",
-    "staged_at": "2026-12-07T02:48:53+00:00"
+    "materialized_at": "2026-12-07T07:38:23+00:00",
+    "staged_at": "2026-12-07T07:38:18+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -116679,6 +116679,52 @@
       "word_target": 1200,
       "materialized_at": "2026-12-07T02:48:57+00:00",
       "materialized_head": "dc1bb7a303cd50396010c8176570ea596ba6a11d"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-2528",
+      "child_id": "C-XE-DIEN",
+      "title": "VinFast Sadie và Rasad kết nối điện thoại thế nào?",
+      "intent": "Giúp người mua Sadie hoặc Rasad phân biệt hai luồng: Bluetooth để xem điều hướng và thông báo cuộc gọi trên TFT; ứng dụng VinFast e-Scooter cho thông tin xe như vị trí và pin từ xa. Hướng dẫn yêu cầu hai màn demo riêng khi xe đứng yên, đối chiếu đúng bản xe và điện thoại, hỏi quy trình bàn giao quyền ứng dụng; không khẳng định tương thích mọi thiết bị, thao tác ghép đôi chưa được OEM xác nhận hay giá hiện hành.",
+      "kw": "VinFast Sadie Rasad kết nối điện thoại",
+      "kw2": [
+        "Bluetooth màn hình TFT Sadie Rasad",
+        "VinFast e-Scooter kiểm tra pin",
+        "kiểm tra kết nối xe trước khi mua"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/ung-dung-ket-noi-tren-xe-may-dien-thue-xem-muc-pin-dinh-vi-xe-va-nhung-dieu-nen/"
+      ],
+      "subtopic": "ev-vinfast-sadie-rasad-tft-va-e-scooter-demo-truoc-khi-mua",
+      "audience": "Người cân nhắc mua VinFast Sadie hoặc Rasad có nhu cầu điều hướng và xem mức pin",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T07:38:23+00:00",
+      "materialized_head": "2fa327dcba65f733478334688a4851210f15eae0"
+    },
+    {
+      "candidate_id": "blog10k-dot-r2-yamaha-nmaxe-xentere",
+      "child_id": "C-XE-DIEN",
+      "title": "Yamaha NMAX E và XENTER E: đã có lịch bán tại Việt Nam?",
+      "intent": "Giúp người đang chờ mua đọc công bố Yamaha ngày 4/11/2026: nhà máy Việt Nam được nêu cho cả hai mẫu nhưng công bố không nêu ngày bán trong nước. Phân biệt NMAX E với NMAX chạy xăng có trong danh mục Việt Nam, hai định hướng xe điện và ba mức bằng chứng trước khi quyết định chờ: thông cáo mẫu toàn cầu, danh mục đúng phiên bản từ Yamaha Việt Nam, xác nhận xe và giao hàng từ đại lý. Không suy diễn giá, đặt cọc, hàng sẵn, ngày bán hay thiết bị sạc tương thích.",
+      "kw": "Yamaha NMAX E XENTER E mở bán Việt Nam",
+      "kw2": [
+        "NMAX E sản xuất tại Việt Nam",
+        "XENTER E thông tin Yamaha",
+        "phân biệt NMAX E và NMAX chạy xăng"
+      ],
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "ev-yamaha-nmax-e-xenter-e-phan-biet-san-xuat-va-lich-ban",
+      "audience": "Người đi làm tại Việt Nam đang cân nhắc mua xe điện và muốn biết nên chờ hai mẫu Yamaha hay mua xe đang bán",
+      "location_scope": "Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T07:38:23+00:00",
+      "materialized_head": "2fa327dcba65f733478334688a4851210f15eae0"
     }
   ]
 }

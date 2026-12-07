@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T03:48:17+00:00",
+  "generated_at": "2026-12-07T07:38:24+00:00",
   "data_through": "2026-12-07",
-  "data_fingerprint": "a024881ecb348a4f306b1400f9c554ef6c019ea5d485a80fdaadde0753ed946f",
-  "matrix_sha256": "3f7dcd2191d37f5d06cef06944425fb6a9feff239e0b148a9cc3af95b2c30af4",
+  "data_fingerprint": "c5fc015716ae7c0ec58367b8e49b21191aa6f914a1293700bba2a11e9cf3a435",
+  "matrix_sha256": "2dd8cf4e28489146e5f1fb430f2df96e6e6e7f1d8988cd7a5457050345cad24a",
   "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
   "inventory_sha256": "6f49ba6547da9aae1824d5ab61ad4babfd01c8b8f2e30582f05cebf42036755f",
   "generated_by": "scripts/factory/generate-reports.py (từ dữ liệu thật, bảo toàn tiến độ)",
@@ -13,7 +13,7 @@
     "legacy_mapped": 483,
     "legacy_review": 10,
     "legacy_existing": 473,
-    "planned_total": 5,
+    "planned_total": 7,
     "writing": 0,
     "qa": 0,
     "pass": 0,
@@ -21,7 +21,7 @@
     "repair": 0,
     "blocked": 1,
     "fail": 0,
-    "planned_claimable": 5
+    "planned_claimable": 7
   },
   "taxonomy": {
     "parents": 7,
