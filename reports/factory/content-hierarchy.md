@@ -27,20 +27,20 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-XE-MAY | Honda Air Blade (C-HONDA-AIR-BLADE) | 1 | 105 | 110 | /xe-may/honda-air-blade/ |
 | P-XE-MAY | Honda Click (C-HONDA-CLICK) | 1 | 88 | 100 | /xe-may/honda-click/ |
 | P-XE-MAY | Yamaha Sirius (C-YAMAHA-SIRIUS) | 0 | 80 | 100 | /xe-may/yamaha-sirius/ |
-| P-XE-MAY | Bảo dưỡng xe máy (C-BAO-DUONG) | 13 | 150 | 140 | /xe-may/bao-duong-xe/ |
+| P-XE-MAY | Bảo dưỡng xe máy (C-BAO-DUONG) | 13 | 154 | 140 | /xe-may/bao-duong-xe/ |
 | P-PHAP-LY | Giấy phép lái xe (C-GPLX) | 2 | 120 | 150 | /an-toan-phap-ly/giay-phep-lai-xe/ |
 | P-PHAP-LY | Bảo hiểm xe máy (C-BAO-HIEM) | 10 | 99 | 130 | /an-toan-phap-ly/bao-hiem/ |
 | P-PHAP-LY | Nồng độ cồn (C-NOI-DO-CONG) | 2 | 90 | 120 | /an-toan-phap-ly/noi-do-cong/ |
 | P-PHAP-LY | Phạt nguội (C-PHAT-NGUOI) | 2 | 97 | 120 | /an-toan-phap-ly/phat-nguoi/ |
-| P-PHAP-LY | Biển báo giao thông (C-BIEN-BAO) | 1 | 109 | 100 | /an-toan-phap-ly/bien-bao/ |
+| P-PHAP-LY | Biển báo giao thông (C-BIEN-BAO) | 1 | 115 | 100 | /an-toan-phap-ly/bien-bao/ |
 | P-PHAP-LY | Giấy tờ xe & cá nhân (C-GIAY-TO) | 8 | 96 | 110 | /an-toan-phap-ly/giay-to/ |
 | P-PHAP-LY | Quy định giao thông (C-QUY-DINH) | 13 | 118 | 150 | /an-toan-phap-ly/quy-dinh-giao-thong/ |
-| P-DU-LICH | Điểm đến Hà Nội (C-DIEM-DEN) | 11 | 198 | 170 | /du-lich/diem-den/ |
-| P-DU-LICH | Bảo tàng (C-BAO-TANG) | 0 | 109 | 90 | /du-lich/bao-tang/ |
+| P-DU-LICH | Điểm đến Hà Nội (C-DIEM-DEN) | 11 | 199 | 170 | /du-lich/diem-den/ |
+| P-DU-LICH | Bảo tàng (C-BAO-TANG) | 0 | 112 | 90 | /du-lich/bao-tang/ |
 | P-DU-LICH | Phố cổ Hoàn Kiếm (C-PHO-CO) | 3 | 96 | 110 | /du-lich/pho-co/ |
 | P-DU-LICH | Hồ Tây & lân cận (C-HO-TAY) | 2 | 91 | 100 | /du-lich/ho-tay/ |
 | P-DU-LICH | Long Biên & Gia Lâm (C-LONG-BIEN) | 0 | 108 | 110 | /du-lich/long-bien/ |
-| P-DU-LICH | Ngoại thành Hà Nội (C-NGOAI-THANH) | 1 | 128 | 110 | /du-lich/ngoai-thanh/ |
+| P-DU-LICH | Ngoại thành Hà Nội (C-NGOAI-THANH) | 1 | 135 | 110 | /du-lich/ngoai-thanh/ |
 | P-CUNG-DUONG | Cung đường nội thành (C-CD-NOI-THANH) | 1 | 97 | 100 | /cung-duong/cung-duong-noi-thanh/ |
 | P-CUNG-DUONG | Cung đường cuối tuần (C-CD-CUOI-TUAN) | 10 | 135 | 130 | /cung-duong/cung-duong-cuoi-tuan/ |
 | P-CUNG-DUONG | Mai Châu (C-CD-MAI-CHAU) | 0 | 55 | 80 | /cung-duong/mai-chau/ |
@@ -61,11 +61,11 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-HOI-DAP | Hỏi đáp người mới (C-HD-NGUOI-MOI) | 18 | 54 | 90 | /hoi-dap/hoi-dap-nguoi-moi/ |
 | P-THUE-XE | Thuê xe theo đối tượng (C-THUE-DOI-TUONG) | 0 | 55 | 80 | /thue-xe/thue-theo-doi-tuong/ |
 | P-THUE-XE | Thuê xe theo địa điểm (C-THUE-DIA-DIEM) | 0 | 41 | 70 | /thue-xe/thue-theo-dia-diem/ |
-| P-XE-MAY | Chọn loại xe khi thuê (C-XE-LUA-CHON) | 0 | 67 | 80 | /xe-may/chon-loai-xe/ |
-| P-XE-MAY | Xử lý sự cố xe máy thuê (C-XE-KHAC-PHUC) | 0 | 75 | 90 | /xe-may/xu-ly-su-co-xe/ |
+| P-XE-MAY | Chọn loại xe khi thuê (C-XE-LUA-CHON) | 0 | 70 | 80 | /xe-may/chon-loai-xe/ |
+| P-XE-MAY | Xử lý sự cố xe máy thuê (C-XE-KHAC-PHUC) | 0 | 77 | 90 | /xe-may/xu-ly-su-co-xe/ |
 | P-XE-MAY | So sánh khi thuê xe máy (C-XE-SO-SANH) | 0 | 102 | 90 | /xe-may/so-sanh-xe/ |
 
 ## Cảnh báo
 
 - REVIEW (cặp cannibalization legacy, cần đọc nội dung để xử lý): BLG-00005, BLG-00017, BLG-00018, BLG-00053, BLG-00227, BLG-00228, BLG-00410, BLG-00411, BLG-00423, BLG-00424
-- Matrix TẠO MỚI có 6146 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
+- Matrix TẠO MỚI có 6172 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
