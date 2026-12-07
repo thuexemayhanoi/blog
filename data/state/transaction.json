@@ -1,18 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-07T07:42:42+00:00",
+  "updated_at": "2026-12-07T08:31:40+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06452",
-      "started_at": "2026-12-06T09:50:42+00:00",
-      "source": "_drafts/2026-12-06-xe-dien-vinfast-nao-dung-duoc-tu-doi-pin.md",
-      "destination": "_posts/2026-12-06-xe-dien-vinfast-nao-dung-duoc-tu-doi-pin.md",
-      "result": "PUBLISHED",
-      "commit_sha": "574011a1b93f86eb5b7c48ee4ed78549da77cb56",
-      "finished_at": "2026-12-06T09:50:42+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06456",
       "started_at": "2026-12-06T09:50:58+00:00",
@@ -501,6 +491,16 @@
       "result": "PUBLISHED",
       "commit_sha": "7a5a4d9fade5818e2f15f4e214fa2b963bfa2b83",
       "finished_at": "2026-12-07T07:42:42+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06461",
+      "started_at": "2026-12-07T08:31:40+00:00",
+      "source": "_drafts/2026-12-07-mua-xe-dien-cu-xem-giay-bao-hanh-pin-va-lich-su-thay-pin.md",
+      "destination": "_posts/2026-12-07-mua-xe-dien-cu-xem-giay-bao-hanh-pin-va-lich-su-thay-pin.md",
+      "result": "PUBLISHED",
+      "commit_sha": "238f32706661668fe1513e3b3dd55816bcf36dcf",
+      "finished_at": "2026-12-07T08:31:40+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
