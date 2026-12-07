@@ -1,0 +1,759 @@
+{
+  "_meta": {
+    "source": "Tài liệu sơ cấp và nhóm bài liên quan trong main/nguồn BLOG-10K; rà từng đề ngày 07/12/2026.",
+    "sources": [
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf",
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53155-1-20241363-136451-2024-tt-bgtvt.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/transalp-2025",
+      "https://cdn.honda.com.vn/motorbike-manual/February2025/XOWLDSnFf8CmHG8XtquJ.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/cl500",
+      "https://cdn.honda.com.vn/motorbike-manual/February2025/Fjf13vU86M8afDIfL1oN.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/ct125",
+      "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/cbr150r",
+      "https://cdn.honda.com.vn/motorbike-manual/March2024/0T6nT2KrQvRP9v8S94NK.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/cb650r-2026",
+      "https://cdn.honda.com.vn/motorbike-manual/October2026/3T4vFBJF81G6Pz66RZEQ.pdf",
+      "https://hoangthanhthanglong.vn/phat-hien-cung-truong-lac-tai-hoang-thanh-thang-long/",
+      "https://hoangthanhthanglong.vn/dau-tich-kien-truc-la-hinh-tron-thoi-tran-moi-phat-hien-tai-khu-vuc-chinh-dien-kinh-thien/",
+      "https://hoangthanhthanglong.vn/phat-hien-lien-hoan-he-thong-lo-nung-gach-ngoi-tai-thon-mach-trang-co-loa-dong-anh-ha-noi/",
+      "https://dsvh.gov.vn/tri-thuc-canh-tac-hoc-da-cua-cu-dan-cao-nguyen-da-ha-giang-1088",
+      "https://dsvh.gov.vn/nghe-chang-slaw-lam-tranh-cat-giay-cua-nguoi-nung-din-o-muong-khuong,-lao-cai-1103",
+      "https://dsvh.gov.vn/nghe-cham-khac-bac-cua-nguoi-mong-o-sapa,-lao-cai-1104",
+      "https://vanmieu.gov.vn/visit/exhibition/origins-of-confucian-learning",
+      "https://vanmieu.gov.vn/visit/exhibition/first-national-university"
+    ],
+    "qa_decisions": {
+      "codex-reserve-i406-p132-xe-da-vao-doan-hep": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Mục E.6 ghi chiều ưu tiên vẫn phải nhường xe cơ giới hoặc thô sơ đã vào, chiều ngược đặt P.132.",
+        "reason": "Các bài gặp xe ngược chiều nói thao tác chung, chưa đọc cặp biển và ngoại lệ có xe đã vào.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-w216b-duong-tran-va-cot-thuy-chi": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "C.16 quy định hai biến thể, biển chữ LŨ khi cần và cột báo mức nước ở hai đầu.",
+        "reason": "Các đề qua nước ngập chủ yếu kỹ năng, chưa giải cặp biển và cách nhận cột thủy chí.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-i419-doc-ly-trinh-dia-gioi": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Mục E.19 ghi lý trình làm tròn đến mét, biển b trên tuyến đối ngoại, có thể đặt bên trái hoặc phải.",
+        "reason": "Đề I.439 đọc vị trí một cây cầu; I.419 là ranh hành chính và điều kiện đặt cả hai bên.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-i422-ven-duong-di-tich": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "E.22 cho dùng I.422 cho di tích, danh lam thắng cảnh và nơi tham quan; b dành cho tuyến đối ngoại hoặc nhiều khách nước ngoài.",
+        "reason": "Các bài đi từng di tích không tra ý nghĩa biểu trưng và phạm vi của I.422.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-i425-i426-benh-vien-cap-cuu": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "E.26 nhắc đi chậm và không còi cho I.425; E.27 chỉ vị trí có trạm cấp cứu riêng.",
+        "reason": "BLG-04577 nhận cơ bản biển bệnh viện giữa ba dịch vụ, chưa đối chiếu hình và chức năng I.426.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-i428-ba-hinh-nhien-lieu-sac": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "E.30 chia ba mã tương ứng cửa hàng xăng dầu, trạm nạp điện hoặc cùng cả hai.",
+        "reason": "BLG-04577 nói chung biển cây xăng; đề này tách bộ hình có nạp điện và phạm vi suy luận.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-i433-leu-nha-luu-dong-nha-tro": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "E.35b–c tách ba mẫu cắm trại và nhà lưu động với e nhà trọ; F.13 có S.G,7 và S.G,8.",
+        "reason": "Chủ đề chọn nơi cắm trại thường nói địa điểm; câu hỏi này là nhận đúng nhu cầu từ các hình.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-s503-nhac-cam-parallel-ngang": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "F.3 liệt kê a–c vuông góc, d–f song song và e nhắc cấm ở cả trước lẫn sau biển.",
+        "reason": "Các bài về biển cấm theo giờ hoặc vạch bó vỉa không tách hai hệ tọa độ của biển phụ.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-sg12-lan-khong-luu-thong": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "F.16 ghi cả hai hình chỉ làn không lưu thông; F.15 yêu cầu số mũi tên khớp số làn cùng hướng.",
+        "reason": "Bài phân làn theo loại xe không xử lý ký hiệu đóng làn hoặc biển đếm làn trong GMS.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-sh6-except-nhom-doi-tuong": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53152-1-20241361-136251-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "F.17 quy định thể hiện nhóm đối tượng được loại trừ cùng dòng “Except - Ngoại lệ”.",
+        "reason": "Nhóm bài biển cấm chung không giải cách ghép ngoại lệ song ngữ với đối tượng của lệnh chính.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-vach-92-chu-m-do-dung-bus-taxi": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53155-1-20241363-136451-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Mục vạch 9.2 ghi nét vàng gãy khúc, dành xe chở khách công cộng và phạm vi 15 m về hai phía.",
+        "reason": "BLG-05954 nhận biển điểm dừng; đề này tập trung hình sơn và cách đọc hai đầu vùng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-transalp-self-cancel-xi-nhan": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/transalp-2025",
+          "https://cdn.honda.com.vn/motorbike-manual/February2025/XOWLDSnFf8CmHG8XtquJ.pdf"
+        ],
+        "source_evidence": "Trang 51 và 82 ghi ON/OFF, tự tắt qua mốc khoảng 7 giây hoặc 150 m và có thể sớm muộn.",
+        "reason": "BLG-06529 đọc nháy hai bên do phanh gấp; đề này về xi nhan một bên và tự hủy khi đổi làn.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-transalp-trip-a-reset-after-fuel": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/transalp-2025",
+          "https://cdn.honda.com.vn/motorbike-manual/February2025/XOWLDSnFf8CmHG8XtquJ.pdf"
+        ],
+        "source_evidence": "Sổ ghi tăng hơn hai vạch nhiên liệu rồi đi 0,1 km có thể đặt lại bộ ba dữ liệu của Trip A.",
+        "reason": "Các bài ghi ODO giao nhận không mô tả điều kiện tự đặt lại gắn với lần đổ xăng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cl500-chain-slider-limit": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/cl500",
+          "https://cdn.honda.com.vn/motorbike-manual/February2025/Fjf13vU86M8afDIfL1oN.pdf"
+        ],
+        "source_evidence": "Sổ dành riêng mục đệm đỡ, yêu cầu thay khi mòn tới vạch và khuyến nghị để Honda thực hiện.",
+        "reason": "Đề RSX đọc mòn guốc phanh; các bài chỉnh sên đo độ chùng không đọc vạch trên đệm.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-ct125-fuel-e-versus-fault": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/ct125",
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "source_evidence": "Trang 23 ghi khoảng 1,0 L khi vạch E bắt đầu nhấp nháy; trang 73 minh họa trạng thái báo lỗi.",
+        "reason": "Bài hộp dụng cụ CT125 không xử lý nhiên liệu; các bài hụt xăng không đọc hai mẫu hiển thị hãng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cbr150r-fuel-decimal-dash": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/cbr150r",
+          "https://cdn.honda.com.vn/motorbike-manual/March2024/0T6nT2KrQvRP9v8S94NK.pdf"
+        ],
+        "source_evidence": "Trang 19 ghi dưới 6 km/h cho mức tức thời, AVG mới đặt lại và dấu gạch TOTAL cần kiểm.",
+        "reason": "BLG-06375 đọc số điện áp Air Blade, còn bài này đọc hai trường tiêu hao và dấu gạch ở CBR.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cb650r-chain-measure-rear-arm": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/cb650r-2026",
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/3T4vFBJF81G6Pz66RZEQ.pdf"
+        ],
+        "source_evidence": "Trang 136 ghi đo giữa xích và càng tại điểm cuối đệm, 43–48 mm, không chạy nếu vượt 53 mm.",
+        "reason": "Đề CL500 đọc dấu hao mòn đệm; đề này xác định đúng vị trí và giới hạn của phép đo độ chùng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cung-truong-lac-bat-co-chu": {
+        "source": [
+          "https://hoangthanhthanglong.vn/phat-hien-cung-truong-lac-tai-hoang-thanh-thang-long/"
+        ],
+        "source_evidence": "Hồ sơ nêu hai dòng chữ Trường Lạc cung và Trường Lạc khố, đồng thời ghi một phần móng ở khu A.",
+        "reason": "Đề bản đồ Cấm thành định vị các khu, đề này giải mối chứng từ dòng chữ và nền cung cụ thể.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-nen-tron-tran-kinh-thien": {
+        "source": [
+          "https://hoangthanhthanglong.vn/dau-tich-kien-truc-la-hinh-tron-thoi-tran-moi-phat-hien-tai-khu-vuc-chinh-dien-kinh-thien/"
+        ],
+        "source_evidence": "Trung tâm ghi phát hiện 2021 ở lớp Trần sâu 1,95 m, hai hàng so le và đường kính ngoài trên 5 m.",
+        "reason": "Đề bậc rồng Kính Thiên là di tích trên nền, không trình bày hố và tầng tròn thời Trần.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-lo-nung-mach-trang-cua-lang": {
+        "source": [
+          "https://hoangthanhthanglong.vn/phat-hien-lien-hoan-he-thong-lo-nung-gach-ngoi-tai-thon-mach-trang-co-loa-dong-anh-ha-noi/"
+        ],
+        "source_evidence": "Ban quản lý ghi khảo sát sau tin tháng 10/2015, có dấu vách lò ở Cửa Lăng–Gốc Gia và đất nung ở Đầm Cầu.",
+        "reason": "Đề đình chùa Mạch Tràng hướng khách giữa hai di tích thờ; đề này dựa vào hai vị trí phát hiện lò.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-vo-khoi-thu-hoach-hoc-da": {
+        "source": [
+          "https://dsvh.gov.vn/tri-thuc-canh-tac-hoc-da-cua-cu-dan-cao-nguyen-da-ha-giang-1088"
+        ],
+        "source_evidence": "Cục Di sản ghi cư dân xếp đá giữ đất, gùi đất vào hốc tự nhiên và trồng xen cây hoa màu.",
+        "reason": "Các bài cung đèo và mùa hoa không giải thích kỹ thuật canh tác đứng sau cảnh quan nương đá.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-chang-slaw-tranh-le-nung-din": {
+        "source": [
+          "https://dsvh.gov.vn/nghe-chang-slaw-lam-tranh-cat-giay-cua-nguoi-nung-din-o-muong-khuong,-lao-cai-1103"
+        ],
+        "source_evidence": "Cục Di sản ghi lễ tang là ngữ cảnh chính, nhiều loại vật phẩm và hai cách đục trực tiếp hoặc qua khuôn mẫu.",
+        "reason": "Đề làng giấy và tranh Đông Hồ không giải vật phẩm Chàng slaw của cộng đồng Nùng Dín.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-mong-sa-pa-vong-bac-hai-tiet-dien": {
+        "source": [
+          "https://dsvh.gov.vn/nghe-cham-khac-bac-cua-nguoi-mong-o-sapa,-lao-cai-1104"
+        ],
+        "source_evidence": "Hồ sơ mô tả vòng bản dẹt và tiết diện tròn, hoa lá, bướm, cùng tên vòng vía khác mục vòng tay.",
+        "reason": "Các bài đường Sa Pa và đồ lưu niệm chưa so hai tiết diện và ngữ cảnh các tên vòng trong hồ sơ.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-van-mieu-hau-duong-khoi-nguon": {
+        "source": [
+          "https://vanmieu.gov.vn/visit/exhibition/origins-of-confucian-learning"
+        ],
+        "source_evidence": "Trung tâm đặt trưng bày tại Hậu đường Thái Học, hơn 300 tài liệu và hiện vật, chia bốn phần.",
+        "reason": "BLG-03376 nói chương trình đêm; đề này định vị và đọc một trưng bày theo mô tả của di tích.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-van-mieu-trung-bay-quoc-hoc-dong-thoi-gian": {
+        "source": [
+          "https://vanmieu.gov.vn/visit/exhibition/first-national-university"
+        ],
+        "source_evidence": "Trang trưng bày ghi tường niên đại ở khu mở và bảng viết bằng bút lông cùng ống nhòm ở cuối.",
+        "reason": "Khơi nguồn đạo học ở Hậu đường và kể theo nhân vật, khác hành trình thời gian và công cụ của trưng bày này.",
+        "checked_on": "2026-12-07"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-reserve-i406-p132-xe-da-vao-doan-hep",
+      "child_id": "C-BIEN-BAO",
+      "title": "Có biển I.406 mà xe đối diện đã vào đoạn hẹp thì ai nhường?",
+      "kw": "biển I.406 ưu tiên qua đường hẹp khi xe đối diện đã vào",
+      "kw2": [
+        "P.132 phía còn lại",
+        "xe thô sơ đã tới trong đoạn hẹp",
+        "hai mũi tên đối diện"
+      ],
+      "intent": "Giải thích quyền đi trước khi đầu kia còn trống và ngoại lệ phải nhường khi xe đối diện đã ở trong phần hẹp. So nhận diện cặp I.406/P.132, áp dụng với xe cơ giới và xe thô sơ đã vào trước.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+      ],
+      "subtopic": "i406-p132-xe-da-vao-doan-hep",
+      "audience": "Người đi xe máy gặp đoạn hẹp có biển điều tiết hai hướng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-w216b-duong-tran-va-cot-thuy-chi",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển W.216 có chữ LŨ và cột số hai đầu đường tràn báo gì?",
+      "kw": "W.216a W.216b đường ngầm có nguy cơ lũ quét",
+      "kw2": [
+        "cột thủy chí hai đầu",
+        "biển phụ LŨ",
+        "dấu đường tràn qua suối"
+      ],
+      "intent": "Dùng C.16 phân biệt hai hình, giải thích khi nào thêm bảng chữ LŨ và cột thủy chí đứng ở đâu. Nhắc xác nhận cảnh báo, rào và đường vòng; không suy ra một mức nước cho phép đi xe máy qua.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+      ],
+      "subtopic": "w216b-duong-tran-va-cot-thuy-chi",
+      "audience": "Người đi xe tới đường tràn vùng ngoại thành hoặc miền núi",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-i419-doc-ly-trinh-dia-gioi",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển địa giới I.419 ghi số km lẻ tới mét để chỉ gì?",
+      "kw": "biển I.419 chỉ dẫn địa giới đọc lý trình đến mét",
+      "kw2": [
+        "biển I.419a và I.419b",
+        "ranh giới trên quốc lộ",
+        "địa danh thay đổi sau sắp xếp"
+      ],
+      "intent": "Dùng hình E.19 đọc tên hai bên và lý trình điểm ranh, nhận hai mẫu và khả năng đặt trái hoặc phải. Tách nhận diện địa giới trên tuyến khỏi biển ghi tên cầu, không coi địa giới cũ trên ảnh là địa chỉ hiện hành.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/bien-cau-vuot-lien-thong-o-nut-giao-khac-muc-xe-may-muon-re-trai-phai-di-theo-nh/"
+      ],
+      "subtopic": "i419-doc-ly-trinh-dia-gioi",
+      "audience": "Người cần ghi vị trí đi đường ở ranh địa bàn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-i422-ven-duong-di-tich",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển I.422 ở ven đường có thể dẫn tới thắng cảnh nào ngoài di tích?",
+      "kw": "biển I.422a I.422b chỉ dẫn di tích hoặc danh lam",
+      "kw2": [
+        "thông tin địa điểm tham quan ven đường",
+        "biển di tích đường đối ngoại",
+        "phân biệt bảng chỉ hướng"
+      ],
+      "intent": "Dựa E.22 giải thích phạm vi từ di tích đến danh lam và nơi tham quan, rồi nhận mẫu a và b qua hình. Giúp người đi đường xác minh đúng lối tiếp cận và chỗ dừng mà không đọc biển thành chỉ dẫn bãi đỗ.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/du-lich/2026/09/28/den-hoang-thanh-thang-long-bang-xe-may-gui-xe-va-duong-di/"
+      ],
+      "subtopic": "i422-ven-duong-di-tich",
+      "audience": "Người đi xe gặp biển khu tham quan trên đường liên tỉnh",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-i425-i426-benh-vien-cap-cuu",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển bệnh viện I.425 và biển trạm cấp cứu I.426 khác nhau ở đâu?",
+      "kw": "biển I.425 bệnh viện và I.426 trạm cấp cứu gần đường",
+      "kw2": [
+        "không dùng còi ở biển bệnh viện",
+        "đọc chỉ dẫn trạm cấp cứu",
+        "cơ sở điều trị gần đường"
+      ],
+      "intent": "Đặt hai hình E.26–27 cạnh nhau, giải thích cơ sở điều trị và trạm cấp cứu là hai chỉ dẫn khác. Nêu đi chậm, quan sát, không dùng còi theo mục I.425 và xác nhận lối vào cơ sở khi đã dừng an toàn.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-chi-dan-cua-hang-xang-dau-tram-sua-chua-va-benh-vien-nhan-ra-som-khi-di-xe/"
+      ],
+      "subtopic": "i425-i426-benh-vien-cap-cuu",
+      "audience": "Người đi xe cần nhận đúng chỉ dẫn y tế ven đường",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-i428-ba-hinh-nhien-lieu-sac",
+      "child_id": "C-BIEN-BAO",
+      "title": "Ba hình I.428 báo có xăng, chỗ nạp điện hay cả hai?",
+      "kw": "biển I.428b trạm nạp điện và I.428c có cả xăng",
+      "kw2": [
+        "ba mẫu I.428a b c",
+        "kiểm loại cổng nạp",
+        "biển dịch vụ nhiên liệu"
+      ],
+      "intent": "Đọc bộ hình E.30 để phân biệt loại dịch vụ trước khi rẽ. Nêu các câu hỏi về xe máy điện, loại đầu sạc và cơ sở vận hành phải kiểm riêng vì biển chỉ thông báo dịch vụ ở khu vực đó.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-chi-dan-cua-hang-xang-dau-tram-sua-chua-va-benh-vien-nhan-ra-som-khi-di-xe/"
+      ],
+      "subtopic": "i428-ba-hinh-nhien-lieu-sac",
+      "audience": "Người đi xe xăng hoặc điện cân nhắc dừng tiếp năng lượng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-i433-leu-nha-luu-dong-nha-tro",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển I.433 hình lều, nhà lưu động và nhà trọ chỉ cùng chỗ?",
+      "kw": "cách đọc biển I.433b c d e nơi cắm trại và nhà trọ",
+      "kw2": [
+        "hình lều và nhà lưu động",
+        "chỉ dẫn S.G,7 S.G,8",
+        "đường đối ngoại"
+      ],
+      "intent": "Căn cứ E.35 và F.13 so bốn mẫu, đọc đúng dịch vụ lều, nhà lưu động, tổ hợp hoặc nhà trọ. Phân biệt nhóm chỉ báo sắp đến với biển chỉ đường và xác nhận điều kiện ghé trước khi đi.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-chi-dan-cua-hang-xang-dau-tram-sua-chua-va-benh-vien-nhan-ra-som-khi-di-xe/"
+      ],
+      "subtopic": "i433-leu-nha-luu-dong-nha-tro",
+      "audience": "Người chạy xe đường dài tìm dịch vụ lưu trú hoặc cắm trại",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-s503-nhac-cam-parallel-ngang",
+      "child_id": "C-BIEN-BAO",
+      "title": "Hai mũi tên phụ dưới biển cấm đỗ chỉ trước sau hay trái phải?",
+      "kw": "biển S.503e cấm dừng cấm đỗ trước sau vị trí đặt",
+      "kw2": [
+        "S.503b tác dụng trái phải",
+        "mũi tên song song với chiều đi",
+        "biển nhắc lại cấm đỗ"
+      ],
+      "intent": "Dùng F.3 để tách nhóm mũi tên vuông góc và song song chiều đi. Đọc riêng S.503e nhắc hiệu lực hai phía trước sau nơi đặt biển khi đi tìm chỗ dừng, đối chiếu biển chính và sơ đồ làn thực tế.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/bien-gop-lan-theo-phuong-tien-r415-ve-o-to-xe-may-tren-tung-lan-xe-may-duoc-di-l/"
+      ],
+      "subtopic": "s503-nhac-cam-parallel-ngang",
+      "audience": "Người đi xe máy cần biết biển cấm dừng đỗ tác dụng về phía nào",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-sg12-lan-khong-luu-thong",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển S.G,12 gạch một làn cho biết làn nào không lưu thông?",
+      "kw": "biển S.G,12a S.G,12b làn đường không lưu thông",
+      "kw2": [
+        "đọc hình F.16",
+        "phân biệt S.G,11 số làn",
+        "thay đổi hướng theo biển thực tế"
+      ],
+      "intent": "Dùng F.15–16 để giải nghĩa hình báo một làn không dùng, phân biệt với biển đếm số làn và hướng từng làn. Giải thích kiểm lại đèn, rào và đừng chuyển làn đột ngột khi ký hiệu ở hướng mình đang chạy.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/bien-gop-lan-theo-phuong-tien-r415-ve-o-to-xe-may-tren-tung-lan-xe-may-duoc-di-l/"
+      ],
+      "subtopic": "sg12-lan-khong-luu-thong",
+      "audience": "Người đi xe gặp sơ đồ làn có một hướng bị đánh dấu không lưu thông",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-sh6-except-nhom-doi-tuong",
+      "child_id": "C-BIEN-BAO",
+      "title": "Biển phụ “Except – Ngoại lệ” gỡ lệnh cấm cho nhóm nào?",
+      "kw": "biển phụ S.H,6 Except Ngoại lệ nhóm phương tiện",
+      "kw2": [
+        "đọc biển cấm kèm ngoại lệ",
+        "tên nhóm đối tượng",
+        "không suy ngoại lệ từ thời gian"
+      ],
+      "intent": "Dùng F.17 tách câu trên biển chính khỏi danh sách nhóm dưới biển phụ, nhận ngoại lệ chỉ cho nhóm được ghi. Nêu cách kiểm trường hợp xe thuê và các biển đồng thời mà không suy mọi xe máy đều được đi.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/bien-gop-lan-theo-phuong-tien-r415-ve-o-to-xe-may-tren-tung-lan-xe-may-duoc-di-l/"
+      ],
+      "subtopic": "sh6-except-nhom-doi-tuong",
+      "audience": "Người đi xe gặp biển cấm hoặc hạn chế có bảng ngoại lệ song ngữ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-vach-92-chu-m-do-dung-bus-taxi",
+      "child_id": "C-BIEN-BAO",
+      "title": "Vạch vàng hình chữ M ở mép đường dành cho ai dừng?",
+      "kw": "vạch 9.2 vàng gãy khúc chữ M điểm dừng xe buýt taxi",
+      "kw2": [
+        "phạm vi vạch 9.2",
+        "mốc 15 mét hai phía",
+        "phân biệt vạch vàng bó vỉa"
+      ],
+      "intent": "Từ G4 nhận vạch nhiều đỉnh và chức năng vị trí dừng phương tiện vận tải hành khách công cộng. Đọc phạm vi 15 m dọc đường tính từ vạch và phân biệt với nét liền thẳng dọc bó vỉa.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-diem-dung-xe-buyt-va-vach-son-o-tram-xe-may-dung-don-tra-nguoi-tai-do-co-bi/"
+      ],
+      "subtopic": "vach-92-chu-m-do-dung-bus-taxi",
+      "audience": "Người đi xe máy tìm chỗ dừng gần điểm đón khách",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-transalp-self-cancel-xi-nhan",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Xi nhan Transalp tự tắt sau khi đổi làn dựa vào mốc nào?",
+      "kw": "Honda Transalp tự tắt đèn báo rẽ khi chuyển làn",
+      "kw2": [
+        "SELF CANCELLING TURN SIGNALS",
+        "7 giây hoặc 150 m",
+        "xi nhan tắt tay"
+      ],
+      "intent": "Tách cách xe tự ngắt sau khi rẽ với trường hợp chuyển làn và tùy chọn bật tắt trong sổ. Nêu vì sao các mốc chỉ gần đúng, hướng dẫn xác nhận đèn đã tắt và tự tắt khi vẫn nháy.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-adv350-nhay-hai-den-khi-phanh-gap-tin-hieu-gi/"
+      ],
+      "subtopic": "transalp-self-cancel-xi-nhan",
+      "audience": "Người mới sử dụng Transalp nhận thấy xi nhan hết nháy mà chưa ấn nút",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-transalp-trip-a-reset-after-fuel",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Đổ xăng xong Trip A trên Transalp về 0 thì số ODO có đổi?",
+      "kw": "Trip A tự đặt lại sau khi đổ xăng Honda Transalp",
+      "kw2": [
+        "TRIP A AUTO RESET",
+        "tăng hơn hai vạch",
+        "Trip A khác ODO"
+      ],
+      "intent": "Dùng trang 42 và mục cài đặt phân biệt bộ đếm chặng A và các giá trị đi kèm với tổng ODO. Giải thích điều kiện tăng số vạch và đi 0,1 km, cách xác nhận tùy chọn khi xe đã đỗ.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/ky-nang/2026/10/15/chup-cong-to-met-va-vach-xang-truoc-khi-gui-xe-qua-dem-so-lai-sang-hom-sau-de-ye/"
+      ],
+      "subtopic": "transalp-trip-a-reset-after-fuel",
+      "audience": "Người vừa tiếp nhiên liệu và thấy dữ liệu chuyến đi tính lại",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cl500-chain-slider-limit",
+      "child_id": "C-BAO-DUONG",
+      "title": "Vạch mòn trên đệm đỡ xích tải CL500 kiểm bộ phận nào?",
+      "kw": "vạch giới hạn độ mòn đệm đỡ xích tải Honda CL500",
+      "kw2": [
+        "đệm trượt xích trên càng sau",
+        "đo độ chùng khác vạch",
+        "kiểm tra trước khi thay"
+      ],
+      "intent": "Từ hình ở trang 81 nhận ra vạch giới hạn trên đệm và phân biệt với phép đo độ võng xích. Chỉ mô tả quan sát để báo kỹ thuật viên, không hướng dẫn tháo đệm hoặc tiếp tục chạy với đồ đã mòn quá giới hạn.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+      ],
+      "subtopic": "cl500-chain-slider-limit",
+      "audience": "Người thấy xích chạm vào miếng đệm ở càng sau CL500",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-ct125-fuel-e-versus-fault",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "CT125 nhấp nháy vạch E hay hiện mẫu báo lỗi xăng?",
+      "kw": "đồng hồ xăng Honda CT125 vạch E nhấp nháy và mẫu báo lỗi",
+      "kw2": [
+        "đèn báo xăng còn khoảng 1 lít",
+        "báo lỗi đồng hồ xăng",
+        "ảnh chụp trước khi đi kiểm"
+      ],
+      "intent": "Dùng hình sổ để nhận phần nhấp nháy tương ứng gần cạn với kiểu báo lỗi. Ghi mức còn lại chỉ là ước lượng và xử lý phù hợp khi không đọc được nhiên liệu, không chẩn đoán phao hoặc dây từ ảnh.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hop-dung-cu-honda-ct125-mo-bang-chia-nao/"
+      ],
+      "subtopic": "ct125-fuel-e-versus-fault",
+      "audience": "Người đi CT125 thấy cụm vạch thay đổi bất thường",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cbr150r-fuel-decimal-dash",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "CBR150R hiện dấu gạch ở mức tiêu hao lúc chạy chậm có phải hỏng?",
+      "kw": "CBR150R dấu gạch mức tiêu hao dưới 6 km/h và AVG A B",
+      "kw2": [
+        "hiển thị --.- ở mức tức thời",
+        "trip A/B mới đặt lại",
+        "ghi màn hình trước khi báo Honda"
+      ],
+      "intent": "Đọc các trường hợp dấu gạch bình thường ở màn hình tức thời và AVG sau khi đặt lại, rồi tách dấu gạch TOTAL. Giúp ghi đúng tên trường và điều kiện khi dấu gạch còn ngoài các trường hợp hãng liệt kê.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/03/so-dien-ap-ac-quy-tren-man-hinh-honda-air-blade-doi-moi-doc-luc-nhan-xe-khi-bam/"
+      ],
+      "subtopic": "cbr150r-fuel-decimal-dash",
+      "audience": "Người chạy CBR150R thấy số tiêu hao chưa hiện dù xe đã khởi động",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cb650r-chain-measure-rear-arm",
+      "child_id": "C-BAO-DUONG",
+      "title": "Đo độ chùng xích CB650R ở điểm nào trên càng sau?",
+      "kw": "điểm đo độ chùng xích Honda CB650R cuối đệm càng sau",
+      "kw2": [
+        "độ chùng CB650R 43 tới 48 mm theo sổ",
+        "kiểm các điểm xích",
+        "đọc giới hạn 53 mm"
+      ],
+      "intent": "Dùng hình sổ xác định thao tác đo ở cuối đệm, tư thế xe và vì sao cần kiểm nhiều đoạn xích. Giải thích khi nào nên dừng sử dụng và gọi xưởng dựa trên sổ theo đúng bản, không hướng dẫn tăng xích.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+      ],
+      "subtopic": "cb650r-chain-measure-rear-arm",
+      "audience": "Người lấy số đo để báo kỹ thuật viên nhưng đang đo sai điểm",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cung-truong-lac-bat-co-chu",
+      "child_id": "C-BAO-TANG",
+      "title": "Chữ trên bát khai quật ở 18 Hoàng Diệu giúp nhận diện cung nào?",
+      "kw": "bát ghi Trường Lạc cung và Trường Lạc khố ở Hoàng thành",
+      "kw2": [
+        "dấu chữ trên đồ gốm",
+        "khu A 18 Hoàng Diệu",
+        "móng Cung Trường Lạc"
+      ],
+      "intent": "Đọc ảnh và hồ sơ để kết nối hai nhóm chứng cứ, chữ trên bát với dấu nền khu A. Phân biệt phần nền đã được nhận diện và phần có thể kéo dài chưa xác nhận; không hứa bát đang được bày.",
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "cung-truong-lac-bat-co-chu",
+      "audience": "Người tìm hiểu cách khảo cổ xác định tên công trình từ hiện vật",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-nen-tron-tran-kinh-thien",
+      "child_id": "C-BAO-TANG",
+      "title": "Nền gạch hình tròn dưới Kính Thiên thuộc thời nào?",
+      "kw": "dấu tích kiến trúc tròn thời Trần ở Chính điện Kính Thiên",
+      "kw2": [
+        "hố khai quật năm 2021",
+        "hai hàng gạch so le",
+        "1,95 m dưới mặt nền"
+      ],
+      "intent": "Dùng mặt cắt và ảnh hồ sơ giải thích vị trí dưới các lớp Lê và Nguyễn, nhận hai hàng gạch xếp vòng. Chú thích phần công năng còn trao đổi và tránh gọi hình tròn này là phần bậc rồng nhìn thấy trên mặt đất.",
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "nen-tron-tran-kinh-thien",
+      "audience": "Khách thấy ảnh khai quật và muốn đọc đúng lớp trong Hoàng thành",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-lo-nung-mach-trang-cua-lang",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Lò gạch ngói Cổ Loa được phát hiện ở phần nào của Mạch Tràng?",
+      "kw": "lò nung gạch ngói Mạch Tràng Cửa Lăng Gốc Gia",
+      "kw2": [
+        "dấu đất nung bờ ruộng",
+        "lò gạch Đầm Cầu",
+        "hồ sơ khảo cổ Cổ Loa"
+      ],
+      "intent": "Giải thích dấu tích nào khiến dân và ban quản lý nhận diện lò, tách Cửa Lăng–Gốc Gia với Đầm Cầu. Dùng vị trí mô tả trong hồ sơ để đọc chuyện làng, tránh chỉ lối vào đất ruộng hoặc điểm chưa đón khách.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/co-loa-bang-xe-may-tu-noi-thanh-toi-khu-di-tich-di-duong-nao-va-ghe-diem-nao/"
+      ],
+      "subtopic": "lo-nung-mach-trang-cua-lang",
+      "audience": "Khách đọc về lịch sử nghề gạch quanh thôn Mạch Tràng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-vo-khoi-thu-hoach-hoc-da",
+      "child_id": "C-CD-HA-GIANG",
+      "title": "Nương ngô giữa đá ở Đồng Văn vì sao có các vòng đá nhỏ?",
+      "kw": "thổ canh hốc đá trồng ngô ở Cao nguyên đá Hà Giang",
+      "kw2": [
+        "giữ đất chống rửa trôi",
+        "gùi đất vào hốc",
+        "đọc cảnh quan Đồng Văn Mèo Vạc"
+      ],
+      "intent": "Từ hồ sơ di sản giải thích vòng đá giữ đất và sự khác nhau giữa hốc tự nhiên được thêm đất với phần bờ nương. Gợi cách đọc cảnh quan từ nơi dừng an toàn và xin phép khi chụp, không đi vào nương.",
+      "links": [
+        "/cung-duong/ha-giang/",
+        "/cung-duong/"
+      ],
+      "subtopic": "vo-khoi-thu-hoach-hoc-da",
+      "audience": "Khách đi Hà Giang thấy ngô mọc xen đá và muốn hiểu cảnh quan",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-chang-slaw-tranh-le-nung-din",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Tranh Chàng slaw ở Mường Khương dùng vào dịp nào?",
+      "kw": "nghề tranh cắt giấy Chàng slaw người Nùng Dín Mường Khương",
+      "kw2": [
+        "bộ tranh lễ tang Nùng Dín",
+        "nhà táng rân sả",
+        "đục trực tiếp và qua khuôn"
+      ],
+      "intent": "Giải thích công dụng của bộ tranh trong lễ qua các hình thức do hồ sơ nêu và cách nghệ nhân tạo hình ở mức quan sát. Tách thực hành tín ngưỡng khỏi ý tưởng xem biểu diễn hoặc mua đồ trang trí, xác nhận sự đồng ý nếu đi tìm hiểu.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "chang-slaw-tranh-le-nung-din",
+      "audience": "Khách tìm hiểu nghề giấy bản và di sản Nùng Dín phía Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-mong-sa-pa-vong-bac-hai-tiet-dien",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Vòng bạc người Mông ở Sa Pa có bản dẹt và bản tròn khác nhau ra sao?",
+      "kw": "vòng tay bạc bản dẹt và tiết diện tròn người Mông Sa Pa",
+      "kw2": [
+        "vòng tay pâux tês",
+        "hoa lá và bướm chạm khắc",
+        "so tên vòng vía"
+      ],
+      "intent": "Giúp khách gọi đúng vòng tay, so bề mặt và kiểu tiết diện trong tài liệu, phân biệt với vòng có chức năng nghi lễ. Nêu cách hỏi người bán hoặc nghệ nhân về chất liệu, không kết luận hàm lượng bạc chỉ từ họa tiết.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "mong-sa-pa-vong-bac-hai-tiet-dien",
+      "audience": "Người ghé Sa Pa muốn tìm hiểu đồ chạm bạc và hỏi đúng tên",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-van-mieu-hau-duong-khoi-nguon",
+      "child_id": "C-DIEM-DEN",
+      "title": "“Khơi nguồn đạo học” nằm ở nhà nào trong khu Thái Học?",
+      "kw": "Khơi nguồn đạo học Hậu đường Thái Học Văn Miếu",
+      "kw2": [
+        "bốn phần Khơi nguồn đạo học",
+        "hiện vật và mô hình phục dựng",
+        "trưng bày Hậu đường"
+      ],
+      "intent": "Giúp khách nhận đúng Hậu đường và đọc bốn phần theo nhóm minh quân, danh sư và hiền tài, dùng ví dụ Chu Văn An và Lê Văn Thịnh. Tách hiện vật thật với mô hình khi đọc chú thích, kiểm lịch trên trang di tích trước khi đi.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/van-mieu-buoi-toi-voi-chuong-trinh-tinh-hoa-dao-hoc-di-xe-may-gui-xe-va-gio-vao/"
+      ],
+      "subtopic": "van-mieu-hau-duong-khoi-nguon",
+      "audience": "Khách đã tới khu Thái Học và muốn tìm đúng trưng bày Văn Miếu",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-van-mieu-trung-bay-quoc-hoc-dong-thoi-gian",
+      "child_id": "C-DIEM-DEN",
+      "title": "Bức tường niên đại ở trưng bày Trường Quốc học đầu tiên đọc thế nào?",
+      "kw": "Quốc Tử Giám Trường Quốc học đầu tiên bức tường niên đại",
+      "kw2": [
+        "Văn Miếu khu Đại Thành",
+        "bảng magic cuối trưng bày",
+        "ống nhòm trải nghiệm"
+      ],
+      "intent": "Dựa vào mô tả trưng bày để nối phần mở đầu theo mốc thời gian với khu tương tác cuối, chỉ rõ vị trí tương đối của bảng viết và ống nhòm. Giúp người đi gia đình chọn mạch xem, kiểm tiện ích có hoạt động trong ngày.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/10/den-van-mieu-quoc-tu-giam-bang-xe-may-gio-di-va-gui-xe/"
+      ],
+      "subtopic": "van-mieu-trung-bay-quoc-hoc-dong-thoi-gian",
+      "audience": "Khách muốn một cách xem trưng bày Quốc Tử Giám ở khu Đại Thành",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    }
+  ]
+}

@@ -1,0 +1,696 @@
+{
+  "_meta": {
+    "source": "Tài liệu sơ cấp và nhóm bài liên quan trong main/nguồn BLOG-10K; rà từng đề ngày 07/12/2026.",
+    "sources": [
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf",
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53155-1-20241363-136451-2024-tt-bgtvt.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125",
+      "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125",
+      "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/winner-r",
+      "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf",
+      "https://yamaha-motor.com.vn/xe/wr155r-b3mf/",
+      "https://yamaha-motor.com.vn/xe/xmax-mau-moi-dr91/",
+      "https://yamaha-motor.com.vn/xe/pg-1-abs-moi-phien-ban-gioi-han-dg12-2/",
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf",
+      "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf"
+    ],
+    "qa_decisions": {
+      "codex-reserve-bien-tam-thoi-khac-mau-cu": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Điều 14.3 ghi người tham gia giao thông phải chấp hành biển tạm và bố trí biển phụ TẠM THỜI.",
+        "reason": "BLG-04576 chỉ so biển điện tử đang đổi thông tin, chưa hướng dẫn nhận biển tạm qua bảng phụ.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cung-cot-ba-bien-va-bang-ghep": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Điều 18 nêu tối đa ba biển khi ghép cùng cột, thứ tự nhóm và trường hợp một bảng ghép hình chữ nhật.",
+        "reason": "BLG-06387 giải các loại xe trên làn R.415, chưa giải hai cách bố trí biển ở cùng vị trí.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-den-hinh-phuong-tien-do-cung-xanh": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "QCVN nêu tín hiệu xanh chỉ cho loại xe trong hình, tín hiệu đỏ riêng cấm loại đó dù đèn chính xanh.",
+        "reason": "Các bài về đỏ toàn nút hoặc mũi tên rẽ không giải biểu tượng áp riêng loại phương tiện.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-dung-den-do-khi-khong-vach": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "QCVN quy định trước đèn theo chiều đi, vị trí đặt đèn gần nhất coi là vạch nếu không có vạch.",
+        "reason": "BLG-04613 xét bánh xe đang chạm vạch sơn, đề này giải điều kiện hoàn toàn thiếu vạch.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cay-chan-co-do-den-do-khan-cap": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Điều 76 nêu thanh ngang có cờ hoặc vải đỏ, ban đêm dùng đèn đỏ, có thể có người gác.",
+        "reason": "Đề I.440 và I.441 là biển cảnh báo thi công theo tuyến, không giải tín hiệu đóng đường khẩn cấp.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-rao-cong-truong-lan-con-lai-hai-chieu": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Điều 77.3 yêu cầu biển phù hợp ở rào, 77.5 yêu cầu cảnh báo từ xa nếu hai chiều dùng chung một làn.",
+        "reason": "Đề sơ đồ S.G,12 nhận ký hiệu một làn không lưu thông, chưa giải cách điều tiết hai chiều ở làn duy nhất.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-moc-lo-gioi-phan-biet-coc-h": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53148-1-20241359-136051-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Điều 68–69 ghi ranh đất dành cho đường bộ và chữ MỐC LỘ GIỚI, điều 67 là cọc 100 m.",
+        "reason": "BLG-04561 ghép cột kilômét và cọc H để báo vị trí; đề này giải loại cọc gần giống nhưng mang thông tin khác.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-vach-96-xe-dap-lan-rieng": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43387/53155-1-20241363-136451-2024-tt-bgtvt.pdf"
+        ],
+        "source_evidence": "Phụ lục G đặt 9.6 trên làn xe đạp dành riêng; hình G.53 là khung vạch xe đạp qua đường.",
+        "reason": "Đề vạch 7.4 trả lời chỗ qua ngang; đề này phân biệt sơn biểu tượng dọc làn với chữ viết.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-airblade-den-cop-20-60-giay": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/air-blade-160125",
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "source_evidence": "Trang 74 nêu khoảng 20 giây khi ấn hoặc vặn OFF và khoảng 60 giây ở trường hợp nút định vị theo sổ.",
+        "reason": "Bài BLG-06541 giải tấm ngăn nhựa; BLG-03909 hỏi tìm xe giữa bãi, không giải bộ hẹn đèn trong cốp.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-shmode-bar-vong-tua": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125",
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "source_evidence": "Trang 26 ghi đồng hồ tốc độ động cơ xuất hiện khi DISPLAY TYPE là BAR.",
+        "reason": "Bài thay đèn điều khiển ở SH350i đọc kết nối, đề này xác định trường vòng tua bị ẩn do giao diện.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-shmode-gioi-han-gia-cop-moc": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/sh-mode-125",
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "source_evidence": "Nhãn có các mức riêng hộc 1 kg, móc 1,5 kg, cốp 10 kg và giá sau 3 kg.",
+        "reason": "Đề Africa Twin đọc gói cài giảm xóc khi đổi tải, bài này là giới hạn vật lý riêng ở từng vị trí SH Mode.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-winner-r-hanh-trinh-tu-do-tay-con": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/winner-r",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf"
+        ],
+        "source_evidence": "Sổ mục Ly hợp nêu hành trình tự do 10–20 mm và kiểm dây côn xoắn hoặc có dấu mòn.",
+        "reason": "Đề SCAS Satria nói trợ lực tay, không giải phép kiểm độ rơ cơ học ở Winner R.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-wr155r-880mm-tu-the-do-ngang": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/wr155r-b3mf/"
+        ],
+        "source_evidence": "Trang hãng nêu yên 880 mm và hệ thống treo hành trình dài, là hai dữ kiện để thử tư thế.",
+        "reason": "Bài PG-1 tập dắt một xe khác; đề này tập trung tác động của hành trình dài và độ võng khi lên WR155R.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-xmax-dr91-tay-lai-dich-20mm": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/xmax-mau-moi-dr91/"
+        ],
+        "source_evidence": "Trang DR91 công bố tay lái có thể chỉnh gần người hơn 20 mm.",
+        "reason": "Đề màn hình Garmin XMAX nói chỉ đường, đề ADV350 điều chỉnh kính, cả hai không xét tầm với tay lái.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-pg1-chu-h-ti-phuoc-hanh-trinh": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/pg-1-abs-moi-phien-ban-gioi-han-dg12-2/"
+        ],
+        "source_evidence": "Hãng ghi thiết kế chữ H với ti 30 mm và hành trình 130 mm.",
+        "reason": "Các đề PG-1 nhận bản ABS và thao tác dắt, không giải hai số đo cùng đơn vị của bộ phuộc.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tnds-duoi-nam-dang-ky-tam": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf"
+        ],
+        "source_evidence": "Điều 9 đặt mốc tối thiểu một năm, tối đa ba năm và liệt kê trường hợp dưới một năm.",
+        "reason": "Đề mua trùng bảo hiểm nói hợp đồng nào bồi thường; đề này giải độ dài hợp đồng và ngoại lệ đăng ký tạm.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tnds-nhieu-xe-dong-ngay": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf"
+        ],
+        "source_evidence": "Khoản 2 Điều 9 cho thời hạn chuyển tiếp bằng thời gian còn lại của hợp đồng ký đầu tiên trong năm đó.",
+        "reason": "Đề thời hạn thuê ngắn hỏi một xe mua theo ngày; đề này là đồng bộ lịch nhiều xe cùng chủ.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tnds-giay-sai-mot-so-may": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf"
+        ],
+        "source_evidence": "Điều 10 yêu cầu biển số, số khung và số máy, chứng nhận điện tử vẫn phải phản ánh đủ các trường.",
+        "reason": "BLG-04404 hướng dẫn mất giấy hoặc tra bản điện tử, không xử lý một trường định danh sai trên giấy đang cầm.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-quy-bao-hiem-ho-tro-nhan-dao-khong-ro-xe": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf"
+        ],
+        "source_evidence": "Điểm a khoản 1 Điều 17 nêu trường hợp không xác định xe và các ngưỡng hỗ trợ theo tỷ lệ tổn thương.",
+        "reason": "BLG-04393 hỏi tạm ứng của doanh nghiệp bảo hiểm, đề này hỏi nguồn Quỹ và điều kiện hỗ trợ nhân đạo.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-nd151-bon-hinh-hoc-sinh-xe-gan-may": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "source_evidence": "Điều 5 liệt kê số 8, đường thẳng, đường có vạch cản, đường gồ ghề và các nội dung thực hành.",
+        "reason": "BLG-06204 trả lời chế tài và tuổi, đề này giải nội dung chương trình hướng dẫn thực tế.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-nd151-cam-ket-giao-xe-hoc-sinh": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "source_evidence": "Điều 6 quy định cam kết không giao khi chưa đủ điều kiện và trách nhiệm phối hợp, trao đổi của gia đình.",
+        "reason": "Đề bốn hình thực hành cho biết học gì, đề này giải các bên, điều kiện và việc ký cam kết.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-den-pha-gap-nguoi-vach-va-doi-huong": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf"
+        ],
+        "source_evidence": "Điểm d khoản 2 Điều 20 quy định tắt chiếu xa, bật chiếu gần khi chuyển hướng tại nơi giao nhau.",
+        "reason": "BLG-03297 mô tả dùng đèn Air Blade khi đường thiếu sáng, đề này giải một nghĩa vụ cụ thể ở nút.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-dung-xe-nguoc-oto-do-20-40": {
+        "source": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf"
+        ],
+        "source_evidence": "Điểm e khoản 4 Điều 18 ghi các mốc dưới 20 m và dưới 40 m cho hai loại đường.",
+        "reason": "Đề vạch chữ M tính vùng đón khách 15 m, đề này giải vị trí tương quan với ô tô đỗ đối diện.",
+        "checked_on": "2026-12-07"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-reserve-bien-tam-thoi-khac-mau-cu",
+      "child_id": "C-BIEN-BAO",
+      "title": "Khi biển có bảng “TẠM THỜI” khác biển có sẵn, theo biển nào?",
+      "kw": "biển phụ TẠM THỜI hiệu lực khác biển có sẵn",
+      "kw2": [
+        "điều 14.3 QCVN 41",
+        "phân biệt biển tạm và bảng điện tử",
+        "đọc đúng đoạn bị hạn chế"
+      ],
+      "intent": "Đọc điều 14.3 để nhận biển mang tính tạm thời và quy tắc ưu tiên nếu ý nghĩa khác biển cũ tại chỗ. Dùng một tình huống đổi hướng hoặc cấm lối, tách biển tạm vật lý khỏi màn hình điện tử thay đổi.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-bao-dien-tu-thay-doi-noi-dung-tren-duong-lon-hieu-luc-ra-sao-khi-khac-bien/"
+      ],
+      "subtopic": "bien-tam-thoi-khac-mau-cu",
+      "audience": "Người đi xe gặp hai tín hiệu khác nhau quanh đoạn đang điều chỉnh giao thông",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cung-cot-ba-bien-va-bang-ghep",
+      "child_id": "C-BIEN-BAO",
+      "title": "Ba biển xếp trên một cột và các hình in chung một bảng đọc thế nào?",
+      "kw": "ghép biển báo cùng một cột tối đa ba và bảng ghép riêng",
+      "kw2": [
+        "thứ tự cấm hiệu lệnh cảnh báo chỉ dẫn",
+        "biển chính và hình biển phụ",
+        "điều 18 QCVN 41"
+      ],
+      "intent": "Dùng hình 3 và khoản 18.3–18.5 để phân biệt biển riêng treo thành nhóm với biển ghép có nhiều hình. Giúp đọc hết thông tin có liên quan đến hướng và loại xe, không hiểu thứ tự treo là chỉ phải tuân biển trên cùng.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/bien-gop-lan-theo-phuong-tien-r415-ve-o-to-xe-may-tren-tung-lan-xe-may-duoc-di-l/"
+      ],
+      "subtopic": "cung-cot-ba-bien-va-bang-ghep",
+      "audience": "Người đi xe gặp một cột có nhiều biển hoặc bảng có nhiều vòng tròn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-den-hinh-phuong-tien-do-cung-xanh",
+      "child_id": "C-QUY-DINH",
+      "title": "Đèn chính xanh nhưng biểu tượng xe máy đỏ thì xe máy có được đi?",
+      "kw": "đèn hình phương tiện đỏ khi đèn chính xanh",
+      "kw2": [
+        "QCVN 41 khoản 6.4.5",
+        "đèn đỏ riêng loại phương tiện",
+        "làn chờ riêng theo tín hiệu"
+      ],
+      "intent": "Giải khoản 6.4.2 và 6.4.5 bằng hai trường hợp biểu tượng xanh hoặc đỏ áp riêng một loại xe. Phân biệt tín hiệu riêng theo phương tiện với mũi tên theo hướng và giữ xe trong làn chờ đúng.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/den-chuyen-do-khi-banh-xe-vua-cham-vach-dung-the-nao-moi-bi-coi-la-vuot-den-do-k/"
+      ],
+      "subtopic": "den-hinh-phuong-tien-do-cung-xanh",
+      "audience": "Người đi xe máy thấy đèn hình phương tiện cạnh đèn tròn chung",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-dung-den-do-khi-khong-vach",
+      "child_id": "C-QUY-DINH",
+      "title": "Nút giao không có vạch dừng thì gặp đèn đỏ phải dừng ở đâu?",
+      "kw": "dừng đèn đỏ khi không có vạch dừng trước đèn gần nhất",
+      "kw2": [
+        "khoản 6.3.3 6.3.4 QCVN 41",
+        "đèn gần nhất theo chiều đi",
+        "nút có đèn lặp lại"
+      ],
+      "intent": "Dùng hai khoản làm rõ mốc dừng khi không có vạch và cách nhận đèn gần nhất theo chiều đi. Nêu tình huống có đèn xa hơn trong tầm mắt và việc chọn đúng tín hiệu điều khiển hướng mình.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/den-chuyen-do-khi-banh-xe-vua-cham-vach-dung-the-nao-moi-bi-coi-la-vuot-den-do-k/"
+      ],
+      "subtopic": "dung-den-do-khi-khong-vach",
+      "audience": "Người đi xe tới nút có sơn mất hoặc không có vạch dừng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cay-chan-co-do-den-do-khan-cap",
+      "child_id": "C-QUY-DINH",
+      "title": "Thanh chắn treo cờ đỏ trước đoạn tắc có hiệu lực khi chưa có biển?",
+      "kw": "báo hiệu cấm đường khẩn cấp cây chắn cờ đỏ đèn đỏ",
+      "kw2": [
+        "điều 76 QCVN 41",
+        "vải đỏ giữa thanh chắn",
+        "hiệu lệnh người gác"
+      ],
+      "intent": "Giải thích tín hiệu ngăn đường tạm trong tình huống khẩn cấp chưa bố trí kịp hệ chính thức. Nhận biết cờ ban ngày, đèn đỏ ban đêm và người hướng dẫn, tìm thông tin đường vòng sau khi dừng hợp lệ.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+      ],
+      "subtopic": "cay-chan-co-do-den-do-khan-cap",
+      "audience": "Người đến đoạn có sự cố, rào tạm và chưa thấy biển cấm quen thuộc",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-rao-cong-truong-lan-con-lai-hai-chieu",
+      "child_id": "C-QUY-DINH",
+      "title": "Một làn của đường hai làn bị rào thì xe hai chiều đọc điều tiết ra sao?",
+      "kw": "cấm từng phần mặt đường một làn còn lại cho hai chiều",
+      "kw2": [
+        "điều 77.5 QCVN 41",
+        "rào quanh phần sửa",
+        "biện pháp cảnh báo từ xa"
+      ],
+      "intent": "Giải tình huống một làn bị chiếm hết và hai hướng phải dùng chung làn còn lại, đọc cụm báo từ xa và hiệu lệnh tại chỗ. Tách khỏi trường hợp cả đường cấm và không tự lách qua rào.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+      ],
+      "subtopic": "rao-cong-truong-lan-con-lai-hai-chieu",
+      "audience": "Người đi xe gặp đoạn sửa chữa chiếm nguyên một làn ở đường hai làn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-moc-lo-gioi-phan-biet-coc-h",
+      "child_id": "C-BIEN-BAO",
+      "title": "Cọc trắng đầu đỏ ghi “MỐC LỘ GIỚI” có dùng báo số km được không?",
+      "kw": "cọc mốc lộ giới chữ đỏ khác cọc H báo lý trình",
+      "kw2": [
+        "mép đất dành cho đường bộ",
+        "hành lang an toàn đường bộ",
+        "nhận đúng cọc chữ chìm"
+      ],
+      "intent": "Dùng điều 68–70 và điều 67 để phân biệt mục đích, chữ trên mặt và cách đặt hai loại. Giúp người đi đường chọn mốc có lý trình khi báo vị trí, không suy quyền sử dụng đất từ một ảnh cọc.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/cot-kilomet-va-coc-h-tren-quoc-lo-doc-vi-tri-de-bao-dung-cho-khi-xe-may-thue-gap/"
+      ],
+      "subtopic": "moc-lo-gioi-phan-biet-coc-h",
+      "audience": "Người dừng ven quốc lộ thấy nhiều cọc trắng đầu đỏ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-vach-96-xe-dap-lan-rieng",
+      "child_id": "C-BIEN-BAO",
+      "title": "Hình xe đạp trắng sơn dọc làn báo khác hai hàng vạch qua đường ra sao?",
+      "kw": "vạch 9.6 hình xe đạp trên làn dành riêng",
+      "kw2": [
+        "vạch hình G.82",
+        "chữ XE ĐẠP vạch 9.5e",
+        "phân biệt với khung vạch cắt ngang"
+      ],
+      "intent": "Dùng hình G.82 và nhóm chữ để nhận dấu làn dành riêng rồi so với hình G.53 khi đi ngang qua giao lộ. Hướng dẫn đối chiếu biển, hướng chạy và mép làn thực tế trước khi đổi hướng.",
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/bien-gop-lan-theo-phuong-tien-r415-ve-o-to-xe-may-tren-tung-lan-xe-may-duoc-di-l/"
+      ],
+      "subtopic": "vach-96-xe-dap-lan-rieng",
+      "audience": "Người đi xe đạp hoặc xe máy thấy biểu tượng xe đạp trên phần đường chạy",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-airblade-den-cop-20-60-giay",
+      "child_id": "C-HONDA-AIR-BLADE",
+      "title": "Đèn cốp Honda Air Blade sáng 20 hay 60 giây tùy thao tác nào?",
+      "kw": "thời gian đèn ngăn đựng đồ Air Blade 20 và 60 giây",
+      "kw2": [
+        "đèn cốp khi chuyển khóa OFF",
+        "đèn cốp và nút định vị",
+        "đèn tắt khi khóa ON"
+      ],
+      "intent": "Ghép mỗi mốc trong sổ với đúng sự kiện núm khóa hoặc nút điều khiển, sau đó kiểm trạng thái đèn tắt khi khóa ON hoặc đã khóa. Giúp xác định đèn tắt theo thời gian trước khi kết luận hỏng.",
+      "links": [
+        "/xe-may/honda-air-blade/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/tam-ngan-cop-honda-air-blade-de-lam-gi-va-mo-the-nao/"
+      ],
+      "subtopic": "airblade-den-cop-20-60-giay",
+      "audience": "Người mở cốp Air Blade và thấy đèn có lúc tắt rất sớm",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-shmode-bar-vong-tua",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đồng hồ SH Mode mất dòng vòng tua sau khi đổi giao diện?",
+      "kw": "SH Mode đồng hồ vòng tua chỉ hiện ở màn hình BAR",
+      "kw2": [
+        "SH Mode đổi DISPLAY TYPE",
+        "màn hình dạng cột",
+        "phân biệt tốc độ động cơ và tốc độ xe"
+      ],
+      "intent": "Dựa sổ đúng đời đọc hai dạng hiển thị và trường vòng tua chỉ xuất hiện ở dạng cột. Nêu cách kiểm cài đặt tại chỗ cùng tên các mục, ghi biểu hiện nếu chọn BAR mà trường vẫn thiếu.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i/"
+      ],
+      "subtopic": "shmode-bar-vong-tua",
+      "audience": "Người thấy cụm SH Mode đổi giao diện sau khi cho người khác đi",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-shmode-gioi-han-gia-cop-moc",
+      "child_id": "C-KY-NANG-CHO-DO",
+      "title": "Nhãn tải SH Mode ghi 3 kg ở giá sau và 10 kg ở cốp để tính gì?",
+      "kw": "giới hạn tải SH Mode 3 kg giá sau 10 kg cốp theo nhãn",
+      "kw2": [
+        "tải móc treo và hộc trước",
+        "không cộng thành tải xe",
+        "kiểm đúng mã thị trường"
+      ],
+      "intent": "Dùng nhãn của nhóm xe được ghi để phân biệt tải từng vị trí với giới hạn toàn xe. Giúp chia đồ phù hợp vị trí và xác nhận lại nhãn trên xe thật, không suy ra số chung cho mọi SH Mode.",
+      "links": [
+        "/ky-nang/cho-do-va-hanh-ly/",
+        "/ky-nang/",
+        "/xe-may/2026/12/07/tam-ngan-cop-honda-air-blade-de-lam-gi-va-mo-the-nao/"
+      ],
+      "subtopic": "shmode-gioi-han-gia-cop-moc",
+      "audience": "Người chở đồ bằng SH Mode đang cân giữa móc, cốp và giá sau",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-winner-r-hanh-trinh-tu-do-tay-con",
+      "child_id": "C-BAO-DUONG",
+      "title": "Số đo 10–20 mm trong sổ Winner R là độ rơ chỗ nào?",
+      "kw": "hành trình tự do tay côn Winner R 10 tới 20 mm",
+      "kw2": [
+        "đo ở đầu tay côn",
+        "kiểm dây côn trơn tru",
+        "phân biệt với khe hở ở cơ cấu dưới"
+      ],
+      "intent": "Dùng hình sổ giúp người dùng chỉ đúng đoạn tay côn đi tự do trước khi có lực. Giải thích báo số đo cùng dấu hiệu kẹt hoặc sợi dây hư cho xưởng, không tự chỉnh dây để tiếp tục chạy nếu côn hoạt động bất thường.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+      ],
+      "subtopic": "winner-r-hanh-trinh-tu-do-tay-con",
+      "audience": "Chủ Winner R muốn đọc đúng số đo trước khi hẹn bảo dưỡng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-wr155r-880mm-tu-the-do-ngang",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Yên 880 mm và phuộc hành trình dài của WR155R ảnh hưởng việc chống chân thế nào?",
+      "kw": "WR155R B3MF yên 880 mm và cách kiểm chống chân",
+      "kw2": [
+        "phuộc dài WR155R",
+        "độ võng khi lên yên",
+        "chọn xe để xoay trở ở điểm dừng"
+      ],
+      "intent": "Giúp người đọc dùng số yên hãng làm điểm bắt đầu rồi thử ở bãi bằng với đúng giày, quan sát độ võng cùng người hỗ trợ. Tách khỏi lời hứa yên cao hay thấp sẽ phù hợp chỉ từ chiều cao người lái.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/pg1-di-pho-tra-tu-the-ngoi-va-thao-tac-dat-thu/"
+      ],
+      "subtopic": "wr155r-880mm-tu-the-do-ngang",
+      "audience": "Người cân nhắc WR155R và lo chống chân, quay xe lúc dừng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-xmax-dr91-tay-lai-dich-20mm",
+      "child_id": "C-XE-GA",
+      "title": "Tay lái XMAX DR91 có thể chỉnh gần người thêm bao nhiêu?",
+      "kw": "Yamaha XMAX DR91 chỉnh tay lái gần người 20 mm",
+      "kw2": [
+        "điểm tiếp xúc tay người lái",
+        "thử tư thế và góc quay khi dừng",
+        "phân biệt chỉnh tay lái với chỉnh kính"
+      ],
+      "intent": "Dùng dữ kiện 20 mm và hình hãng để người dùng phân biệt đổi vị trí tay lái với đổi độ cao kính. Gợi cách ngồi thử hai tư thế cùng kỹ thuật viên, kiểm vướng tay và giữ tư thế tự nhiên khi xe đứng vững.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay/"
+      ],
+      "subtopic": "xmax-dr91-tay-lai-dich-20mm",
+      "audience": "Người chọn XMAX DR91 để đi xa và muốn thử tầm với tay lái",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-pg1-chu-h-ti-phuoc-hanh-trinh",
+      "child_id": "C-XE-SO",
+      "title": "Thông số 30 và 130 mm của phuộc trước PG-1 chỉ hai kích thước gì?",
+      "kw": "Yamaha PG-1 DG12 ti phuộc 30 mm hành trình 130 mm",
+      "kw2": [
+        "đường kính và hành trình phuộc",
+        "cụm chữ H Yamaha",
+        "đối chiếu đúng mã trước khi hỏi phụ tùng"
+      ],
+      "intent": "Tách đường kính ti với hành trình trong hình và thông tin bản DG12. Giúp người xem ghi đúng thông số khi hỏi phụ tùng, không chọn cổ phuộc hay món thay thế chỉ theo số 30 hoặc hoán đổi cấu hình.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban/"
+      ],
+      "subtopic": "pg1-chu-h-ti-phuoc-hanh-trinh",
+      "audience": "Người xem thông số hoặc hỏi thợ về phuộc trước PG-1 ABS",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tnds-duoi-nam-dang-ky-tam",
+      "child_id": "C-BAO-HIEM",
+      "title": "Thuê xe vài ngày có mua bảo hiểm TNDS riêng theo ngày được không?",
+      "kw": "thời hạn TNDS xe máy tối thiểu một năm và ngoại lệ",
+      "kw2": [
+        "xe đăng ký tạm có thể dưới một năm",
+        "thời hạn thuê khác thời hạn hợp đồng bảo hiểm",
+        "kiểm giấy của chủ xe"
+      ],
+      "intent": "Dùng Điều 9 tách thời hạn thuê vài ngày khỏi thời hạn hợp đồng bắt buộc của xe. Giải các ngoại lệ như xe đăng ký tạm, rồi hướng dẫn người thuê kiểm ngày hiệu lực trên giấy chủ xe cung cấp.",
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/lo-mua-hai-giay-bao-hiem-tnds-cho-cung-mot-xe-may-hop-dong-nao-duoc-dung-de-boi/"
+      ],
+      "subtopic": "tnds-duoi-nam-dang-ky-tam",
+      "audience": "Khách thuê ngắn hạn muốn hiểu lời mời mua bảo hiểm TNDS theo ngày",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tnds-nhieu-xe-dong-ngay",
+      "child_id": "C-BAO-HIEM",
+      "title": "Nhiều xe hết bảo hiểm lệch ngày có thể đưa về cùng ngày gia hạn?",
+      "kw": "gộp ngày hiệu lực bảo hiểm bắt buộc cho nhiều xe khoản 2 Điều 9",
+      "kw2": [
+        "cùng thời điểm quản lý nhiều xe",
+        "hợp đồng đầu tiên trong năm",
+        "kỳ chuyển tiếp dưới một năm"
+      ],
+      "intent": "Dùng ví dụ cho chủ sở hữu vài xe đọc từng ngày còn hiệu lực và hiểu điều kiện kỳ chuyển tiếp trong năm tiếp theo. Nêu xác nhận bằng văn bản với doanh nghiệp bảo hiểm, giữ từng giấy riêng theo từng xe.",
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/lo-mua-hai-giay-bao-hiem-tnds-cho-cung-mot-xe-may-hop-dong-nao-duoc-dung-de-boi/"
+      ],
+      "subtopic": "tnds-nhieu-xe-dong-ngay",
+      "audience": "Chủ đội xe nhỏ đang quản lý hạn bảo hiểm khác nhau",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tnds-giay-sai-mot-so-may",
+      "child_id": "C-BAO-HIEM",
+      "title": "Giấy bảo hiểm TNDS đúng biển nhưng sai số máy thì cần đối chiếu gì?",
+      "kw": "giấy bảo hiểm TNDS sai số khung hoặc số máy dù đúng biển",
+      "kw2": [
+        "ba thông tin định danh xe trên giấy TNDS",
+        "bản điện tử khoản 3 Điều 10",
+        "yêu cầu xác nhận đính chính"
+      ],
+      "intent": "Dùng Điều 10 lập ba trường đối chiếu với giấy xe và giấy điện tử, hướng dẫn báo đúng trường sai cho bên phát hành. Tách sai dữ liệu khỏi mất giấy, tránh tự sửa tệp hoặc khẳng định tình trạng bồi thường trước xác minh.",
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/mat-giay-chung-nhan-bao-hiem-xe-may-ban-giay-xin-cap-lai-hay-tra-cuu-ban-dien-tu/"
+      ],
+      "subtopic": "tnds-giay-sai-mot-so-may",
+      "audience": "Người nhận xe hoặc chủ xe thấy thông tin trên chứng nhận không khớp",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-quy-bao-hiem-ho-tro-nhan-dao-khong-ro-xe",
+      "child_id": "C-BAO-HIEM",
+      "title": "Không xác định xe gây tai nạn, Quỹ bảo hiểm có cơ chế nào cho người bị nạn?",
+      "kw": "hỗ trợ nhân đạo Quỹ bảo hiểm xe cơ giới khi không xác định xe",
+      "kw2": [
+        "hỗ trợ nhân đạo và bồi thường TNDS",
+        "Điều 17 Nghị định 67",
+        "điều kiện theo tỷ lệ tổn thương"
+      ],
+      "intent": "Giải thích trường hợp không xác định xe gây tai nạn và phạm vi hỗ trợ nhân đạo ghi trong Nghị định, phân biệt với yêu cầu bồi thường theo hợp đồng. Dùng tỷ lệ theo điều khoản để giải cách tính, không cam kết hồ sơ sẽ được duyệt.",
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/tam-ung-boi-thuong-bao-hiem-tnds-khi-tai-nan-xe-may-co-nguoi-bi-thuong-nang-ai-d/"
+      ],
+      "subtopic": "quy-bao-hiem-ho-tro-nhan-dao-khong-ro-xe",
+      "audience": "Người thân nạn nhân cần xác định loại hỗ trợ có thể hỏi",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-nd151-bon-hinh-hoc-sinh-xe-gan-may",
+      "child_id": "C-XE-50CC",
+      "title": "Bốn bài thực hành xe gắn máy an toàn cho học sinh gồm những gì?",
+      "kw": "bốn hình mẫu hướng dẫn lái xe gắn máy an toàn cho học sinh số 8",
+      "kw2": [
+        "Điều 5 Nghị định 151",
+        "đi qua vạch cản",
+        "tập trong khung chương trình của trường"
+      ],
+      "intent": "Dùng Điều 5 trình bày bốn hình và các phần khởi hành, dừng xe, bảo hộ trong chương trình. Giúp phụ huynh hỏi lịch hướng dẫn của trường, phân biệt chương trình kỹ năng với sát hạch cấp giấy phép hạng A1.",
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/",
+        "/an-toan-phap-ly/2026/10/30/tu-1582026-hoc-sinh-16-17-tuoi-di-xe-50cc-co-bi-phat-khong-nghi-dinh-2382026-chi/"
+      ],
+      "subtopic": "nd151-bon-hinh-hoc-sinh-xe-gan-may",
+      "audience": "Phụ huynh chuẩn bị cho học sinh bắt đầu THPT hoặc giáo dục nghề nghiệp",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-nd151-cam-ket-giao-xe-hoc-sinh",
+      "child_id": "C-QUY-DINH",
+      "title": "Cam kết giao xe cho học sinh gồm trách nhiệm nào của gia đình?",
+      "kw": "cam kết gia đình không giao xe học sinh chưa đủ điều kiện Điều 6 Nghị định 151",
+      "kw2": [
+        "nhà trường và cha mẹ ký cam kết",
+        "hoàn thành hướng dẫn xe gắn máy",
+        "khác điều kiện lái mô tô"
+      ],
+      "intent": "Dùng khoản 4–5 để phân vai trường, học sinh và gia đình trong cam kết, tách mô tô khỏi xe gắn máy. Giúp phụ huynh biết cần xác nhận điều kiện và ghi nhận hoàn thành chương trình với trường trước khi giao xe.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/30/tu-1582026-hoc-sinh-16-17-tuoi-di-xe-50cc-co-bi-phat-khong-nghi-dinh-2382026-chi/"
+      ],
+      "subtopic": "nd151-cam-ket-giao-xe-hoc-sinh",
+      "audience": "Cha mẹ nhận mẫu cam kết giao thông từ trường",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-den-pha-gap-nguoi-vach-va-doi-huong",
+      "child_id": "C-QUY-DINH",
+      "title": "Có phải chuyển về đèn chiếu gần khi rẽ ở giao lộ dù không có xe đối diện?",
+      "kw": "tắt đèn chiếu xa khi chuyển hướng tại nơi đường giao nhau",
+      "kw2": [
+        "Điều 20 Luật trật tự an toàn giao thông",
+        "đèn gần tại nút",
+        "nhường người đi bộ qua đường"
+      ],
+      "intent": "Giải khoản 2 về các tình huống phải chuyển đèn, tập trung rẽ ở nút ngay cả khi chưa có xe ngược chiều. Dùng trường hợp gặp người đi bộ và đoạn có chiếu sáng để tách các căn cứ, tránh coi đèn pha là đèn xin rẽ.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/xe-may/2026/10/14/chay-honda-air-blade-buoi-toi-o-ha-noi-den-chieu-gan-den-chieu-xa-va-tuyen-duong/"
+      ],
+      "subtopic": "den-pha-gap-nguoi-vach-va-doi-huong",
+      "audience": "Người đi xe máy buổi tối hay giữ pha khi rẽ từ đường nhánh",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-dung-xe-nguoc-oto-do-20-40",
+      "child_id": "C-QUY-DINH",
+      "title": "Dừng xe đối diện ô tô đang đỗ, khi nào phải chừa 20 hoặc 40 mét?",
+      "kw": "dừng đỗ đối diện ô tô 20 mét đường phố hẹp 40 mét một làn",
+      "kw2": [
+        "điểm e khoản 4 Điều 18",
+        "xe ô tô đỗ ngược chiều",
+        "xác định đường có một làn cơ giới mỗi chiều"
+      ],
+      "intent": "Đọc điều cấm theo bề rộng và số làn của tuyến, tách ô tô đỗ ngược chiều với xe đỗ song song cùng chiều. Dùng sơ đồ gần đúng để người đi xe chọn vị trí khác khi khó đánh giá khoảng trống.",
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bien-diem-dung-xe-buyt-va-vach-son-o-tram-xe-may-dung-don-tra-nguoi-tai-do-co-bi/"
+      ],
+      "subtopic": "dung-xe-nguoc-oto-do-20-40",
+      "audience": "Người đi xe máy định đứng chờ ở phía đối diện một ô tô đỗ trên phố hẹp",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}

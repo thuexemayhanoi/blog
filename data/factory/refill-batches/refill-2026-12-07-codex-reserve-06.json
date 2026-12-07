@@ -1,0 +1,753 @@
+{
+  "_meta": {
+    "source": "Tài liệu sơ cấp và nhóm bài liên quan trong main/nguồn BLOG-10K; rà từng đề ngày 07/12/2026.",
+    "sources": [
+      "https://dsvh.gov.vn/di-tich-lich-su-va-khao-co-khu-trung-tam-hoang-thanh-thang-long-ha-noi-2945",
+      "https://hoangthanhthanglong.vn/do-gom-trong-hoang-thanh-thang-long-gom-thoi-tran/",
+      "https://hoangthanhthanglong.vn/do-gom-trong-hoang-thanh-thang-long-gom-thoi-le/",
+      "https://vanmieu.gov.vn/visit/exhibition/stone-steles-of-achievement",
+      "https://dsvh.gov.vn/khu-di-tich-lich-su-nha-tran-tai-dong-trieu-2972",
+      "https://dsvh.gov.vn/di-tich-lich-su-nha-tu-son-la-2987",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-pho-hien-2992",
+      "https://dsvh.gov.vn/di-tich-lich-su-chien-truong-dien-bien-phu-bo-sung-23-diem-di-tich-1537",
+      "https://dsvh.gov.vn/danh-lam-thang-canh-quan-dao-cat-ba-huyen-cat-hai-thanh-pho-hai-phong-2982",
+      "https://dsvh.gov.vn/di-tich-khao-co-hang-con-moong-va-cac-di-tich-phu-can-1284",
+      "https://baotanglichsu.vn/vi/Articles/3146/trung-bay-ngoai-troi",
+      "https://hoangthanhthanglong.vn/phat-hien-moi-ve-mui-ten-dong-thanh-co-loa/",
+      "https://yamaha-motor.com.vn/xe/pg-1-abs-moi-phien-ban-gioi-han-dg12-2/",
+      "https://suzuki.com.vn/bike/satria",
+      "https://suzuki.com.vn/pages/bao-duong-dinh-ky-xe-may",
+      "https://yamaha-motor.com.vn/xe/lexi-155-vva-abs-phien-ban-cao-cap-moi-bvy4/",
+      "https://yamaha-motor.com.vn/xe/grande-phien-ban-gioi-han-mau-moi-nhat-2025-bjjf/",
+      "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/",
+      "https://yamaha-motor.com.vn/xe/xs155r-2025-bpj2/",
+      "https://chuyenmy.hanoi.gov.vn/kinh-te-tai-chinh/nuc-danh-lang-nghe-kham-trai-chuon-ngo-nghin-nam-anh-xa-cu-ben-song-nhue-2701261204163501494.htm",
+      "https://yamaha-motor.com.vn/xe/gear-125-hybrid-phien-ban-cao-cap-df94/"
+    ],
+    "qa_decisions": {
+      "codex-reserve-hoang-thanh-cong-tuong-hanh-cung-nguyen": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-khao-co-khu-trung-tam-hoang-thanh-thang-long-ha-noi-2945"
+        ],
+        "source_evidence": "Cục Di sản ghi nhà Nguyễn xây tường năm 1805 và còn tám cổng cùng hệ thống tường gạch vồ.",
+        "reason": "Bài Đoan Môn và Bắc Môn mỗi bài nhận mặt một cổng; đề này giải phạm vi và chức năng cả vòng hành cung.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-gom-tran-hoa-nau-thap-sen": {
+        "source": [
+          "https://hoangthanhthanglong.vn/do-gom-trong-hoang-thanh-thang-long-gom-thoi-tran/"
+        ],
+        "source_evidence": "Hồ sơ tách gốm độc sắc với hoa nâu; nhóm hoa nâu có thạp nắp hoa sen, vò và chậu dây lá.",
+        "reason": "Đề gốm Ai Cập hỏi nguồn ngoại nhập; đề này đọc họa tiết trên một nhóm gốm Trần.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-gom-le-binh-voi-quai-cau": {
+        "source": [
+          "https://hoangthanhthanglong.vn/do-gom-trong-hoang-thanh-thang-long-gom-thoi-le/"
+        ],
+        "source_evidence": "Hồ sơ ghi bình vôi ăn trầu có quai tua cau, quả cau nhỏ; cùng mục liệt kê đĩa đèn dầu lạc.",
+        "reason": "Đề Cung Trường Lạc đọc chữ trên bát làm chứng cứ tên cung, khác bình vôi và công dụng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-van-mieu-su-da-luu-danh-doc-bia": {
+        "source": [
+          "https://vanmieu.gov.vn/visit/exhibition/stone-steles-of-achievement"
+        ],
+        "source_evidence": "Trang di tích ghi trưng bày cố định, công cụ tương tác và mốc khởi dựng bia năm 1484.",
+        "reason": "Đề bức tường niên đại đọc lịch sử trường, đề này trả lời cách đọc họ tên và văn bia.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-dong-trieu-den-an-sinh-lang-tu-phuc": {
+        "source": [
+          "https://dsvh.gov.vn/khu-di-tich-lich-su-nha-tran-tai-dong-trieu-2972"
+        ],
+        "source_evidence": "Cục Di sản xếp riêng đền An Sinh và lăng Tư Phúc, lăng gắn với Trần Thái Tông, Trần Thánh Tông.",
+        "reason": "BLG-03998 ghé hai chùa ở Tây Yên Tử, chưa phân biệt hai điểm Trại Lốc trong quần thể.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-son-la-goc-oi-ban-heo": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-nha-tu-son-la-2987"
+        ],
+        "source_evidence": "Hồ sơ ghi nghĩa địa Gốc Ổi cách nhà tù khoảng 400 m và cây đa là hạng mục liên lạc lịch sử riêng.",
+        "reason": "BLG-02764 chọn dừng nghỉ và ghé nhà tù trên đường dài, không phân biệt ba hạng mục.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-pho-hien-xich-dang-chuong-khanh": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-pho-hien-2992"
+        ],
+        "source_evidence": "Cục Di sản mô tả Văn Miếu dựng trên nền chùa Nguyệt Đường, trùng tu 1839, có lầu chuông và lầu khánh.",
+        "reason": "BLG-00981 dành một ngày cho cả Phố Hiến, chưa giải cấu trúc và hai lầu của Văn Miếu.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-pho-hien-hai-thien-hau": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-pho-hien-2992"
+        ],
+        "source_evidence": "Mục 10 mô tả đền Thiên Hậu, mục 14 mô tả hội quán thờ Tam Thánh và Thiên Hậu Cung riêng.",
+        "reason": "Các bài lộ trình Phố Hiến không tháo gỡ hai địa điểm cùng có tên Thiên Hậu.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-pho-hien-chuong-tu-thuy": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-pho-hien-2992"
+        ],
+        "source_evidence": "Hồ sơ Cục Di sản mô tả chùa Chuông có bố cục liên hoàn nội công ngoại quốc cùng tứ thủy quy đường.",
+        "reason": "Đề về hai nơi thờ Thiên Hậu giải tên dễ nhầm; đề chùa Chuông tập trung thuật ngữ kiến trúc tại một điểm.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-dien-bien-doi-d-phan-nhom": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-chien-truong-dien-bien-phu-bo-sung-23-diem-di-tich-1537"
+        ],
+        "source_evidence": "Hồ sơ phân biệt D1 đã xếp hạng thành phần với D2, D3 có khu vực bảo vệ được mô tả riêng.",
+        "reason": "BLG-02762 chọn A1, bảo tàng và hầm Đờ Cát, không giải nhóm ký hiệu D.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cat-ba-trung-trang-thung-lung-va-dong": {
+        "source": [
+          "https://dsvh.gov.vn/danh-lam-thang-canh-quan-dao-cat-ba-huyen-cat-hai-thanh-pho-hai-phong-2982"
+        ],
+        "source_evidence": "Hồ sơ mô tả tên Trung Trang cùng thung lũng khoảng 300 ha, hang khoảng 300 m và rừng kim giao.",
+        "reason": "Các bài đi tàu, phà hoặc theo lịch đảo không giải cách gọi thung lũng và động ở cùng địa danh.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-con-moong-lop-cu-tru": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-khao-co-hang-con-moong-va-cac-di-tich-phu-can-1284"
+        ],
+        "source_evidence": "Cục Di sản trình bày riêng hang Con Moong và các di tích phụ cận, kèm nhận định nghiên cứu về trầm tích và cư trú.",
+        "reason": "Các bài cung đường rừng Cúc Phương nói tuyến và điểm dừng, chưa đọc chuỗi lớp khảo cổ Con Moong.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-bao-tang-lich-su-san-trang-tien-hai-suu-tap": {
+        "source": [
+          "https://baotanglichsu.vn/vi/Articles/3146/trung-bay-ngoai-troi"
+        ],
+        "source_evidence": "Trang bảo tàng nêu hơn 100 hiện vật thể khối, một phần Lý–Nguyễn và một phần bia ký, điêu khắc Chămpa.",
+        "reason": "BLG-03403 chọn cơ sở và lộ trình, đề này hướng dẫn đọc đúng hai cụm ngoài trời.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-co-loa-mui-ten-va-huyen-tich": {
+        "source": [
+          "https://hoangthanhthanglong.vn/phat-hien-moi-ve-mui-ten-dong-thanh-co-loa/"
+        ],
+        "source_evidence": "Trung tâm ghi phân tích thành phần kim loại tương tự trống Đông Sơn và trình bày truyền thuyết riêng.",
+        "reason": "Đề đá cuội ở Đường Cả nói thời tiền sử, bài tuyến đi Cổ Loa không đọc báo cáo hiện vật đồng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-pg1-dg12-cap-xang-yen-truoc": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/pg-1-abs-moi-phien-ban-gioi-han-dg12-2/"
+        ],
+        "source_evidence": "Hãng ghi yên tách phần trước và sau, nắp dưới phần trước và bình 5,1 lít.",
+        "reason": "BLG-06484 hỏi tư thế khi dắt; BLG-06488 kiểm khác biệt bản ABS, không giải vị trí tiếp xăng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-satria-scas-tay-con-co-khi": {
+        "source": [
+          "https://suzuki.com.vn/bike/satria"
+        ],
+        "source_evidence": "Suzuki mô tả SCAS hỗ trợ tăng giảm tốc và giảm nhẹ lực bóp côn.",
+        "reason": "Đề CBR500R E-Clutch nói côn tự điều khiển; Satria vẫn có tay côn có trợ lực.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-satria-pro-ride-connect-os": {
+        "source": [
+          "https://suzuki.com.vn/bike/satria"
+        ],
+        "source_evidence": "Chú thích của hãng nói Ride Connect chỉ có trên Pro, Android 13 trở lên và iOS 16 trở lên.",
+        "reason": "Đề Yamaha Gear đọc Y-On, đề này kiểm điều kiện hỗ trợ của app Suzuki và bản xe Pro.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-suzuki-bao-duong-tien-cong-va-han": {
+        "source": [
+          "https://suzuki.com.vn/pages/bao-duong-dinh-ky-xe-may"
+        ],
+        "source_evidence": "Suzuki nêu nhóm xe máy 7 lần trong 36 tháng/24.000 km, mô tô lớn 3 lần trong 24 tháng/12.000 km.",
+        "reason": "Bài lịch nhớt và vệ sinh xe thuê không giải điều kiện hỗ trợ tiền công theo hai nhóm chính hãng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-lexi-bvy4-binh-dau-phuoc": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/lexi-155-vva-abs-phien-ban-cao-cap-moi-bvy4/"
+        ],
+        "source_evidence": "Trang bản cao cấp nêu phuộc lò xo có bình dầu thủy lực, ảnh xác định vị trí cạnh giảm xóc.",
+        "reason": "Đề Africa Twin là tải trước điện tử, bài này nhận diện chi tiết vật lý ở một xe ga khác.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-grande-bjjf-stop-start-hai-che-do": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/grande-phien-ban-gioi-han-mau-moi-nhat-2025-bjjf/"
+        ],
+        "source_evidence": "Trang BJJF ghi hai chế độ thông thường, đường đông và động cơ tái khởi động khi tăng ga.",
+        "reason": "Các bài Idling Stop xe Honda giải lỗi không kích hoạt, đề này đọc hai tùy chọn vận hành riêng của Grande.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-jupiter-ubs-phan-bo-phanh-chan": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/jupiter-finn-phien-ban-cao-cap-mau-moi-bpc6/"
+        ],
+        "source_evidence": "Yamaha ghi khi đạp phanh sau, hệ thống UBS phân bổ lực giữa bánh trước và sau.",
+        "reason": "BLG-06504 so Future và Finn theo thông số, đề này giải đúng đầu vào bàn đạp và đầu ra hai bánh.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-xs155r-retro-dong-ho-lcd": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/xs155r-2025-bpj2/"
+        ],
+        "source_evidence": "Trang BPJ2 xác định mặt đồng hồ bo tròn nhưng dùng LCD và hiển thị tốc độ, quãng đường, lượng xăng.",
+        "reason": "Bài K-Pipe đọc vòng tua LCD trên xe 50 cc; đề này định hướng ba trường trên bảng đồng hồ có hình retro.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-chuon-ngo-doc-man-kham-trai": {
+        "source": [
+          "https://chuyenmy.hanoi.gov.vn/kinh-te-tai-chinh/nuc-danh-lang-nghe-kham-trai-chuon-ngo-nghin-nam-anh-xa-cu-ben-song-nhue-2701261204163501494.htm"
+        ],
+        "source_evidence": "Trang xã nêu vỏ trai, vỏ ốc khảm trên gỗ và giải thích cách có thể phối sơn ta, bạc, vàng, vỏ trứng.",
+        "reason": "BLG-02662 cung cấp cách chạy xe xem nghề; đề này tập trung nhận chất liệu và câu hỏi ở xưởng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-gear-df94-khoang-chan-ba-ga": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/gear-125-hybrid-phien-ban-cao-cap-df94/"
+        ],
+        "source_evidence": "Trang đúng mã ghi cốp dưới yên 17,4 lít, sàn rộng và yên dài phẳng.",
+        "reason": "Đề DF92 áp dụng Y-On; đề này đánh giá không gian đặt chân và chứa đồ thật của bản DF94.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-satria-abs-kep-hai-piston": {
+        "source": [
+          "https://suzuki.com.vn/bike/satria"
+        ],
+        "source_evidence": "Hãng mô tả kẹp phanh trước hai piston và đánh dấu ABS bằng chú thích theo trang bị.",
+        "reason": "Đề PG-1 phân biệt bản ABS theo thông số xe số khác; Satria tập trung hai thuật ngữ cùng quảng cáo kẹp trước.",
+        "checked_on": "2026-12-07"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-reserve-hoang-thanh-cong-tuong-hanh-cung-nguyen",
+      "child_id": "C-DIEM-DEN",
+      "title": "Tám cổng hành cung thời Nguyễn là vòng nào trong Hoàng thành?",
+      "kw": "tám cổng hành cung và tường bao thời Nguyễn Hoàng thành",
+      "kw2": [
+        "tường gạch vồ quanh nội điện",
+        "hành cung Bắc tuần",
+        "phân biệt cổng thành phía Bắc"
+      ],
+      "intent": "Dựa hồ sơ di tích nhận phạm vi tường bao hành cung từ Đoan Môn quanh nội điện và vai trò khi vua Bắc tuần. Tách cổng trong vòng này khỏi Bắc Môn, nói vị trí xem từ lối khách được phép.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "hoang-thanh-cong-tuong-hanh-cung-nguyen",
+      "audience": "Khách xem sơ đồ di tích và dễ gộp các cổng với nhau",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-gom-tran-hoa-nau-thap-sen",
+      "child_id": "C-BAO-TANG",
+      "title": "Thạp nắp hoa sen thuộc nhóm gốm hoa nâu thời Trần nào?",
+      "kw": "thạp nắp hoa sen gốm hoa nâu thời Trần Hoàng thành",
+      "kw2": [
+        "hoa nâu trên thân gốm",
+        "vò chậu dây lá",
+        "phân biệt tên men nâu"
+      ],
+      "intent": "Giúp người xem nhận nhóm hoa nâu qua các đồ án sen và dây lá được ghi ở dải khai quật, đối chiếu với tên men nâu độc sắc trong cùng hồ sơ. Dùng ảnh chú thích chính thức khi hiện vật không được bày.",
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "gom-tran-hoa-nau-thap-sen",
+      "audience": "Người đọc hồ sơ gốm Trần ở Hoàng thành",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-gom-le-binh-voi-quai-cau",
+      "child_id": "C-BAO-TANG",
+      "title": "Quai hình tua cau trên bình vôi thời Lê giúp nhận ra đồ dùng gì?",
+      "kw": "bình vôi quai tua cau gốm Lê ở 18 Hoàng Diệu",
+      "kw2": [
+        "quả cau nhỏ trên quai bình",
+        "gốm ăn trầu thời Lê",
+        "phân biệt đĩa đèn dầu lạc"
+      ],
+      "intent": "Dùng mô tả sưu tập ven sông khu A để nhận dáng quai và công dụng của bình vôi, tách khỏi đĩa đèn nhỏ trong cùng ngữ cảnh khai quật. Không mặc định mọi bình đều cùng kiểu quai hoặc đang được trưng bày.",
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "gom-le-binh-voi-quai-cau",
+      "audience": "Người xem ảnh đồ sinh hoạt thời Lê và muốn đọc tên hiện vật",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-van-mieu-su-da-luu-danh-doc-bia",
+      "child_id": "C-DIEM-DEN",
+      "title": "Ở “Sử đá lưu danh”, đọc tên người đỗ và nội dung bia bằng cách nào?",
+      "kw": "trưng bày Sử đá lưu danh tra tên và nội dung bia tiến sĩ",
+      "kw2": [
+        "mốc khởi dựng bia 1484",
+        "Đăng khoa lục và bia đá",
+        "tương tác đọc văn bia"
+      ],
+      "intent": "Dựa hồ sơ Văn Miếu giải thích vì sao khắc bia và cách dùng phần tương tác để tìm người đỗ, sau đó đọc trên ảnh hoặc bản giới thiệu. Tách việc tìm thông tin khoa thi khỏi thao tác chạm, chà mặt bia gốc.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/10/den-van-mieu-quoc-tu-giam-bang-xe-may-gio-di-va-gui-xe/"
+      ],
+      "subtopic": "van-mieu-su-da-luu-danh-doc-bia",
+      "audience": "Khách muốn tra một người đỗ hay hiểu nội dung văn bia tại Văn Miếu",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-dong-trieu-den-an-sinh-lang-tu-phuc",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đền An Sinh và lăng Tư Phúc ở Đông Triều thờ, ghi nhớ ai?",
+      "kw": "đền An Sinh và lăng Tư Phúc Trại Lốc Đông Triều",
+      "kw2": [
+        "điện An Sinh thời Trần",
+        "lăng trên đồi An Bài",
+        "dấu nền lăng Tư Phúc"
+      ],
+      "intent": "Tách nơi thờ nhiều vua khỏi lăng gắn với hai vua theo danh mục di tích, dùng Trại Lốc và đồi An Bài làm định vị trong hồ sơ. Người đọc biết nơi chỉ còn phế tích và kiểm điều kiện tới trước khi chạy xe.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/16/chua-ngoa-van-va-chua-quynh-lam-dong-trieu-bang-xe-may-theo-dau-truc-lam-phia-ta/"
+      ],
+      "subtopic": "dong-trieu-den-an-sinh-lang-tu-phuc",
+      "audience": "Khách thăm cụm nhà Trần muốn phân biệt lăng và nơi thờ",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-son-la-goc-oi-ban-heo",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Nghĩa địa Gốc Ổi và cây đa bản Hẹo ở cùng khu Nhà tù Sơn La?",
+      "kw": "nghĩa địa Gốc Ổi và cây đa bản Hẹo Nhà tù Sơn La",
+      "kw2": [
+        "nghĩa trang liệt sĩ cách nhà tù",
+        "di tích cây đa bản Hẹo",
+        "ba hạng mục Khau Cả"
+      ],
+      "intent": "Dựa hồ sơ tách ba hạng mục trong một tên di tích và khoảng cách nghĩa trang với nhà tù. Nêu vai trò riêng của cây đa, nhắc xác nhận đường tiếp cận hiện tại và các nghi thức khi ghé nghĩa trang.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/dung-o-thanh-pho-son-la-tren-duong-len-dien-bien-nha-tu-son-la-va-cho-nghi-dem/"
+      ],
+      "subtopic": "son-la-goc-oi-ban-heo",
+      "audience": "Khách dừng Sơn La muốn hiểu các điểm quanh nhà tù trước khi chọn nơi ghé",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-pho-hien-xich-dang-chuong-khanh",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Văn Miếu Xích Đằng còn hai lầu chuông, khánh nào trước khu bia?",
+      "kw": "lầu chuông lầu khánh Văn Miếu Xích Đằng Hưng Yên",
+      "kw2": [
+        "Văn miếu trên nền chùa Nguyệt Đường",
+        "mốc trùng tu 1839",
+        "phân biệt bia đá Phố Hiến"
+      ],
+      "intent": "Dùng sơ đồ danh mục hạng mục để đọc cổng, hai lầu và khu nội tự, giải thích tên khánh và chuông giúp nhận đúng nơi. Đối chiếu mốc trùng tu trên nền chùa cũ và nhận cụm bia sau khi vào khu thăm được.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/09/30/thue-xe-may-mot-ngay-di-pho-hien-hung-yen/"
+      ],
+      "subtopic": "pho-hien-xich-dang-chuong-khanh",
+      "audience": "Người đi Phố Hiến tìm cách đọc các điểm ở riêng Văn Miếu Xích Đằng",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-pho-hien-hai-thien-hau",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đền Thiên Hậu và Đông Đô Quảng Hội – Thiên Hậu Cung có phải một nơi?",
+      "kw": "đền Thiên Hậu và Thiên Hậu Cung Đông Đô Quảng Hội khác nhau",
+      "kw2": [
+        "địa chỉ theo hồ sơ Phố Hiến",
+        "Đông Đô Quảng Hội thờ Tam Thánh",
+        "Lâm Tức Mặc"
+      ],
+      "intent": "Dùng hai mục hồ sơ để phân biệt địa điểm và hai chức năng ở cụm Đông Đô, giải thích vì sao cùng thấy tên bà Lâm Tức Mặc. Giúp người đi kiểm tên và điểm trên bản đồ địa phương trước khi rẽ.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/09/30/thue-xe-may-mot-ngay-di-pho-hien-hung-yen/"
+      ],
+      "subtopic": "pho-hien-hai-thien-hau",
+      "audience": "Khách tìm nơi thờ Thiên Hậu tại Phố Hiến và thấy hai mục tương tự",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-pho-hien-chuong-tu-thuy",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "“Tứ thủy quy đường” ở chùa Chuông mô tả phần nào của kiến trúc?",
+      "kw": "Tứ thủy quy đường chùa Chuông Phố Hiến Hưng Yên",
+      "kw2": [
+        "bố cục nội công ngoại quốc",
+        "sân trong chùa Chuông",
+        "phân biệt với cửa tam quan"
+      ],
+      "intent": "Dùng cách mô tả của hồ sơ chùa để đọc bố cục công trình và xác định điểm nên quan sát trong khuôn viên cho khách. Giữ giải thích ở cấp kiến trúc nhìn được và tránh diễn dịch tín ngưỡng khi nguồn không nêu.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/09/30/thue-xe-may-mot-ngay-di-pho-hien-hung-yen/"
+      ],
+      "subtopic": "pho-hien-chuong-tu-thuy",
+      "audience": "Khách ghé chùa Chuông và muốn hiểu chú thích về bố cục",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-dien-bien-doi-d-phan-nhom",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đồi D1, D2 và D3 ở Điện Biên Phủ được ghi thành những điểm nào?",
+      "kw": "phân biệt đồi D1 D2 D3 trong hồ sơ Điện Biên Phủ",
+      "kw2": [
+        "cụm đồi D Mường Thanh",
+        "phạm vi xếp hạng bổ sung",
+        "đọc sơ đồ di tích"
+      ],
+      "intent": "Tách D1 vốn được ghi vào cụm di tích và D2, D3 là hai điểm bổ sung trong hồ sơ. Dẫn khách đọc tên dựa trên sơ đồ và xác nhận lối tham quan hiện hành ở điểm có tổ chức, tránh tự đi tìm dấu tích.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/tham-quan-dien-bien-phu-mot-ngay-bang-xe-may-doi-a1-ham-do-cat-bao-tang/"
+      ],
+      "subtopic": "dien-bien-doi-d-phan-nhom",
+      "audience": "Khách tham quan Điện Biên thấy nhiều ký hiệu đồi D trên bản đồ",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cat-ba-trung-trang-thung-lung-va-dong",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đến Trung Trang ở Cát Bà là tìm thung lũng hay tìm cửa động?",
+      "kw": "động Trung Trang và thung lũng Trung Trang Cát Bà",
+      "kw2": [
+        "rừng kim giao tự nhiên",
+        "hang xuyên núi Trung Trang",
+        "phân biệt tên điểm và vùng"
+      ],
+      "intent": "Giải thích hai phạm vi được dùng chung địa danh qua hồ sơ về thung lũng, động dài xuyên núi và cụm rừng. Giúp khách chọn đúng điểm ghé hoặc hỏi nơi đón khách, xác nhận tiếp cận theo công bố của đơn vị quản lý.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "cat-ba-trung-trang-thung-lung-va-dong",
+      "audience": "Khách ở Cát Bà cần chọn hoạt động quanh Trung Trang",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-con-moong-lop-cu-tru",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Vì sao khảo cổ hang Con Moong dùng các lớp đất để đọc lịch sử cư trú?",
+      "kw": "tầng văn hóa hang Con Moong và các di tích phụ cận",
+      "kw2": [
+        "trầm tích lớp cư trú",
+        "phân biệt hang Con Moong với Hang Lai",
+        "Cúc Phương Thanh Hóa Ninh Bình"
+      ],
+      "intent": "Dùng hồ sơ giải thích đọc dấu tích cư trú theo lớp, phân biệt hang chính với các địa điểm cùng vùng được khoanh riêng. Hướng người đọc tới ảnh tư liệu, không chỉ đường vào hang khảo cổ hay khu chưa mở cho khách.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "con-moong-lop-cu-tru",
+      "audience": "Người đi vùng Cúc Phương học về di sản khảo cổ và bối rối vì nhiều tên hang",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-bao-tang-lich-su-san-trang-tien-hai-suu-tap",
+      "child_id": "C-BAO-TANG",
+      "title": "Sân Bảo tàng Lịch sử Quốc gia ở 1 Tràng Tiền có hai nhóm hiện vật nào?",
+      "kw": "trưng bày ngoài trời Bảo tàng Lịch sử Quốc gia 1 Tràng Tiền",
+      "kw2": [
+        "điêu khắc đá Chămpa ngoài sân",
+        "sưu tập Lý đến Nguyễn",
+        "chất liệu đá đất nung"
+      ],
+      "intent": "Dựa trang trưng bày ngoài trời để giải hai phần hiện vật và chọn dấu hiệu vật liệu hoặc chức năng khi đọc chú thích. Nhắc xác nhận khu sân đang mở, không pha địa chỉ với cơ sở trưng bày lịch sử cận hiện đại.",
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/bao-tang-lich-su-quoc-gia-o-trang-tien-va-tong-dan-di-xe-may-gui-xe-va-xem-gi-tr/"
+      ],
+      "subtopic": "bao-tang-lich-su-san-trang-tien-hai-suu-tap",
+      "audience": "Khách đã chọn cơ sở Tràng Tiền và muốn dành thêm thời gian ngoài sân",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-co-loa-mui-ten-va-huyen-tich",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Mũi tên đồng Cổ Loa cho phép hiểu gì về chuyện nỏ thần?",
+      "kw": "mũi tên đồng Cổ Loa chứng cứ khảo cổ và huyền tích nỏ thần",
+      "kw2": [
+        "thành phần hợp kim được phân tích",
+        "liên hệ trống Đông Sơn",
+        "giới hạn suy luận từ hiện vật"
+      ],
+      "intent": "Trình bày công bố về phân tích hiện vật và điều gì có thể suy ra về thời kỳ sử dụng, tách câu chuyện dân gian khỏi chứng cứ vật chất. Dùng hình và chú thích hồ sơ, không đề cập cách chế tạo hoặc sử dụng.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/co-loa-bang-xe-may-tu-noi-thanh-toi-khu-di-tich-di-duong-nao-va-ghe-diem-nao/"
+      ],
+      "subtopic": "co-loa-mui-ten-va-huyen-tich",
+      "audience": "Khách Cổ Loa biết chuyện Kim Quy và muốn hiểu chứng cứ khảo cổ",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-pg1-dg12-cap-xang-yen-truoc",
+      "child_id": "C-XE-SO",
+      "title": "Nắp xăng PG-1 DG12 nằm dưới yên trước hay yên sau?",
+      "kw": "nắp bình xăng Yamaha PG-1 ABS dưới yên trước DG12",
+      "kw2": [
+        "yên tách đôi PG-1",
+        "bình xăng 5,1 lít",
+        "kiểm bố trí hành lý chuôi yên"
+      ],
+      "intent": "Dùng hình hãng phân biệt hai phần yên và tìm đúng nắp ở nửa trước. Giúp người chở đồ sắp lại dây để còn tiếp nhiên liệu, kiểm nắp và yên đóng đúng trước khi lên xe.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban/"
+      ],
+      "subtopic": "pg1-dg12-cap-xang-yen-truoc",
+      "audience": "Người thuê hoặc mới mua PG-1 ABS yên chia hai phần",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-satria-scas-tay-con-co-khi",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Satria có SCAS thì lúc sang số còn phải dùng tay côn?",
+      "kw": "Suzuki Satria SCAS và thao tác tay côn cơ khí",
+      "kw2": [
+        "hỗ trợ ly hợp Suzuki",
+        "giảm lực bóp tay côn",
+        "phân biệt assist với E-Clutch"
+      ],
+      "intent": "Dùng tên và mô tả chức năng của hãng để phân biệt trợ lực ly hợp với hệ điều khiển côn điện tử. Giúp người nhận xe thử cảm giác tay côn tại chỗ, hỏi đúng cấu hình, giữ thao tác theo sổ.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi/"
+      ],
+      "subtopic": "satria-scas-tay-con-co-khi",
+      "audience": "Người thử Satria và đang so các tên công nghệ ly hợp",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-satria-pro-ride-connect-os",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Satria có đồng hồ kỹ thuật số mà không ghép được Ride Connect vì sao?",
+      "kw": "Suzuki Ride Connect Satria Pro Android 13 iOS 16",
+      "kw2": [
+        "Satria thường và bản Pro",
+        "yêu cầu hệ điều hành Suzuki",
+        "xác nhận ứng dụng chính thức"
+      ],
+      "intent": "Kiểm lần lượt bản xe hỗ trợ, phiên bản hệ điều hành và đúng tên app theo chú thích hãng. Nêu những thông tin cần lưu khi vẫn không ghép được và kiểm việc ghép khi đỗ xe, không yêu cầu cấp quyền không liên quan.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i/"
+      ],
+      "subtopic": "satria-pro-ride-connect-os",
+      "audience": "Người dùng Satria có điện thoại nhưng không tìm ra tính năng ghép",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-suzuki-bao-duong-tien-cong-va-han",
+      "child_id": "C-BAO-DUONG",
+      "title": "Lịch bảo dưỡng Suzuki miễn tiền công tính theo tháng hay số km trước?",
+      "kw": "bảo dưỡng định kỳ Suzuki 7 lần công miễn phí theo tháng hoặc km",
+      "kw2": [
+        "Suzuki mô tô lớn 3 lần",
+        "phân biệt công với phụ tùng",
+        "đọc sổ bảo hành Suzuki"
+      ],
+      "intent": "Dùng trang dịch vụ phân biệt điều kiện đến trước theo thời gian hoặc quãng đường và quyền theo nhóm xe. Lập ví dụ kiểm lịch với sổ, hỏi báo giá công ngoài kỳ và vật tư, không áp chung một quyền cho mọi xe cũ.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+      ],
+      "subtopic": "suzuki-bao-duong-tien-cong-va-han",
+      "audience": "Chủ xe Suzuki mới đọc giấy bảo hành để đặt lịch đúng hạn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-lexi-bvy4-binh-dau-phuoc",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Bình cạnh lò xo trên Yamaha Lexi BVY4 thuộc hệ thống nào?",
+      "kw": "bình dầu giảm xóc Yamaha Lexi BVY4 cạnh phuộc sau",
+      "kw2": [
+        "phuộc lò xo bình dầu thủy lực",
+        "phân biệt với bình nước làm mát",
+        "đọc đúng bản Lexi"
+      ],
+      "intent": "Dùng ảnh hãng định vị bình cạnh cụm giảm xóc, tách khỏi bình chất lỏng người dùng thường kiểm trên xe. Cho biết nên ghi gì khi thấy rò quanh cụm, không hướng dẫn siết chỉnh, nạp bình hoặc đánh giá độ an toàn qua ảnh.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/coolant-premix-tren-xe-may-doc-nhan-va-so-xe/"
+      ],
+      "subtopic": "lexi-bvy4-binh-dau-phuoc",
+      "audience": "Người xem Lexi cũ hoặc đọc các trang bị khác nhau giữa bản xe",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-grande-bjjf-stop-start-hai-che-do",
+      "child_id": "C-XE-GA",
+      "title": "Grande BJJF có hai chế độ ngắt động cơ khi dừng để làm gì?",
+      "kw": "Yamaha Grande BJJF Stop Start hai chế độ thường và đường đông",
+      "kw2": [
+        "Stop Start thường và đường đông",
+        "tái khởi động khi tăng ga",
+        "phân biệt với trợ lực Hybrid"
+      ],
+      "intent": "Đọc mô tả của hãng tách hai trạng thái lựa chọn của hệ ngắt chờ và trợ lực điện lúc khởi hành. Giải thích điểm hãng công bố và điểm phải tra sổ từng xe, không tự gán thời gian ngắt hoặc cách bật theo xe khác.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-adv350-nhay-hai-den-khi-phanh-gap-tin-hieu-gi/"
+      ],
+      "subtopic": "grande-bjjf-stop-start-hai-che-do",
+      "audience": "Người đi Grande hỗn hợp phố thoáng và đoạn dồn dừng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-jupiter-ubs-phan-bo-phanh-chan",
+      "child_id": "C-XE-SO",
+      "title": "Đạp phanh sau Jupiter Finn có tác động cả bánh trước?",
+      "kw": "Yamaha Jupiter Finn UBS phân lực khi đạp phanh chân",
+      "kw2": [
+        "phanh kết hợp UBS Jupiter Finn",
+        "phanh chân tác động tới hai bánh",
+        "phân biệt với ABS"
+      ],
+      "intent": "Đọc mô tả phanh chân trên bản BPC6 để hiểu phân bổ lực qua hai bánh và vì sao UBS khác chống bó cứng. Giúp người chuyển từ xe số khác nhận đúng kiểu phanh, kiểm xe tại chỗ và thử trên khu vực an toàn.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-future-125-fi-va-yamaha-jupiter-finn-so-thong-so-theo-nhu-cau/"
+      ],
+      "subtopic": "jupiter-ubs-phan-bo-phanh-chan",
+      "audience": "Người quen phanh chân điều khiển riêng bánh sau đang xem Jupiter Finn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-xs155r-retro-dong-ho-lcd",
+      "child_id": "C-XE-SO",
+      "title": "Đồng hồ tròn XS155R đọc số điện tử hay nhìn kim?",
+      "kw": "đồng hồ tròn Yamaha XS155R BPJ2 LCD đọc thông tin",
+      "kw2": [
+        "đồng hồ retro kỹ thuật số",
+        "phân biệt tốc độ và quãng đường",
+        "vạch nhiên liệu XS155R"
+      ],
+      "intent": "Dùng ảnh và mô tả Yamaha để lập cách đọc tốc độ, công tơ mét và nhiên liệu trên mặt đồng hồ tròn. Tránh suy luận rằng kiểu vỏ tròn có kim hoặc gán tính năng của đồng hồ trên biến thể khác.",
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "xs155r-retro-dong-ho-lcd",
+      "audience": "Người quen đồng hồ kim làm quen với mặt tròn XS155R",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-chuon-ngo-doc-man-kham-trai",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Khi xem khảm trai Chuôn Ngọ, phân biệt mảnh xà cừ với nền sơn qua đâu?",
+      "kw": "khảm trai Chuôn Ngọ nhận xà cừ và nền sơn mài",
+      "kw2": [
+        "vỏ trai vỏ ốc trên gỗ",
+        "công đoạn vạch khảm",
+        "hỏi xem mẫu ở Chuyên Mỹ"
+      ],
+      "intent": "Giúp người đến làng đọc vật liệu và công đoạn nhìn được ở sản phẩm khảm gỗ và khảm sơn mài. Đưa câu hỏi lịch sự về mảnh xà cừ, nền và thời gian làm, không định giá theo màu ánh.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/lang-kham-trai-chuyen-my-o-phu-xuyen-bang-xe-may-chay-xuong-phia-nam-xem-nghe/"
+      ],
+      "subtopic": "chuon-ngo-doc-man-kham-trai",
+      "audience": "Khách ghé Chuyên Mỹ muốn xem và hỏi thợ về chất liệu",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-gear-df94-khoang-chan-ba-ga",
+      "child_id": "C-XE-GA",
+      "title": "Sàn phẳng và cốp 17,4 lít trên GEAR DF94 hợp đựng gì?",
+      "kw": "Yamaha GEAR 125 Hybrid DF94 phân biệt sàn và cốp 17,4 lít",
+      "kw2": [
+        "kiểm hình dạng cốp DF94",
+        "sàn phẳng để chân",
+        "yên dài khi có người ngồi sau"
+      ],
+      "intent": "Dùng mô tả hãng xác nhận dung tích và thiết kế sàn, tách cách đánh giá khả năng đặt đồ theo hình dạng với chỗ phải để chân thoải mái. Hướng dẫn thử xếp khi xe dừng, không hứa cốp vừa một loại mũ bất kỳ.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/"
+      ],
+      "subtopic": "gear-df94-khoang-chan-ba-ga",
+      "audience": "Người chọn GEAR để đi làm với đồ cá nhân và đôi lúc chở thêm người",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-satria-abs-kep-hai-piston",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Kẹp phanh hai piston và ABS trên Satria là hai trang bị khác nhau?",
+      "kw": "phanh trước Suzuki Satria hai piston và phiên bản ABS",
+      "kw2": [
+        "hình kẹp đĩa trước Satria",
+        "kiểm dấu ABS đúng bản",
+        "hai piston không xác nhận ABS"
+      ],
+      "intent": "Dùng mô tả hãng và ghi chú theo bản để giúp người xem nhận kiểu kẹp phanh trước và xác nhận có ABS bằng thông số. Nêu khi chưa xác định được bản phải hỏi lại, không suy từ số piston hoặc hình kẹp.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/pg1-abs-va-ban-thuong-doi-chieu-dung-phien-ban/"
+      ],
+      "subtopic": "satria-abs-kep-hai-piston",
+      "audience": "Người so Satria và Satria Pro hoặc kiểm chiếc rao đã qua sử dụng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}

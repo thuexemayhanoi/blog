@@ -1,0 +1,1029 @@
+{
+  "_meta": {
+    "source": "Tài liệu sơ cấp và nhóm bài liên quan trong main/nguồn BLOG-10K; rà từng đề ngày 07/12/2026.",
+    "sources": [
+      "https://www.honda.com.vn/xe-may/san-pham/adv350",
+      "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf",
+      "https://kymco.com.vn/san-pham/like-50.html",
+      "https://kymco.com.vn/san-pham/sky-town-150.html",
+      "https://kymco.com.vn/san-pham/people-r-125.html",
+      "https://yamaha-motor.com.vn/xe/wr155r-b3mf/",
+      "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i",
+      "https://cdn.honda.com.vn/motorbike-manual/October2026/iQUwAustClg5O92rnTpi.pdf",
+      "https://www.honda.com.vn/xe-may/san-pham/lead-abs",
+      "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf",
+      "https://dsvh.gov.vn/di-tich-lich-su-khu-luu-niem-chu-tich-ho-chi-minh-tai-phu-chu-tich-2938",
+      "https://dsvh.gov.vn/di-tich-lich-su-nhung-dia-diem-khoi-nghia-yen-the-2955",
+      "https://dsvh.gov.vn/di-tich-lich-su-an-toan-khu-atk-dinh-hoa-2948",
+      "https://dsvh.gov.vn/danh-lam-thang-canh-trang-an-tam-coc-bich-dong-2946",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-den-tran-va-chua-pho-minh-2959",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-yen-tu-2962",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-lam-kinh-2961",
+      "https://dsvh.gov.vn/di-tich-lich-su-den-hat-mon-2971",
+      "https://dsvh.gov.vn/di-tich-lich-su-rung-tran-hung-dao-2973",
+      "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983",
+      "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-tran-2984",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-thay-va-khu-vuc-nui-da-sai-son-hoang-xa-phuong-cach-2991",
+      "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-tay-phuong-1257",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-den-tran-thuong-1313",
+      "https://dsvh.gov.vn/di-tich-lich-su-dèn-thò-nguyẽn-bỉnh-khiem-2993",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-tay-thien-tam-dao-1491",
+      "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-keo-hanh-thien-2997",
+      "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-bo-da-2998",
+      "https://dsvh.gov.vn/di-tich-tich-lich-su-an-toan-khu-atk-cho-don-3000",
+      "https://dsvh.gov.vn/nghe-thuat-mua-khen-cua-nguoi-mong-3146",
+      "https://vietnam.travel/things-to-do/ha-giang-adventures/"
+    ],
+    "qa_decisions": {
+      "codex-reserve-adv350-air-temp-dash-outside-range": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/adv350",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "source_evidence": "Sổ ghi dải từ -5 đến 40 độ C, ngoài dải hiện dấu gạch nhấp nháy; nhiệt mặt đường có thể ảnh hưởng dưới 30 km/h.",
+        "reason": "Đề CBR150R xử lý dấu gạch ở tiêu hao hoặc ODO, không liên quan ngưỡng đo nhiệt môi trường.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-adv350-restore-default-pham-vi": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/adv350",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "source_evidence": "Sổ liệt kê TRIP A AUTO RESET, kiểu hiển thị, độ sáng, nền, mục ưa thích, đơn vị và ngôn ngữ.",
+        "reason": "Đề SH Mode kiểm một trường vòng tua, đề này hỏi tác động của một thao tác khôi phục nhiều tùy chọn.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-like50-gac-chan-nut-bat": {
+        "source": [
+          "https://kymco.com.vn/san-pham/like-50.html"
+        ],
+        "source_evidence": "Kymco ghi ấn nút dưới yên thì gác chân sau tự bật ra.",
+        "reason": "Đề Hermosa giải mở nắp bình xăng; bài này là cơ cấu gác chân chở người trên Like 50.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-skytown150-abs-tcs-trang-bi": {
+        "source": [
+          "https://kymco.com.vn/san-pham/sky-town-150.html"
+        ],
+        "source_evidence": "Kymco liệt kê ABS hai kênh giúp ngăn bó cứng và TCS giúp hạn chế bánh xe trượt quay.",
+        "reason": "Đề Satria phân biệt loại kẹp phanh và ABS; Sky Town tách hai hệ thống làm việc ở hai tình huống khác.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-people-r-125-thu-mu-full-face": {
+        "source": [
+          "https://kymco.com.vn/san-pham/people-r-125.html"
+        ],
+        "source_evidence": "Kymco công bố 28 lít và mô tả chứa một mũ full-face cùng một số vật dụng.",
+        "reason": "Đề People R 125 nói hai cổng sạc; đề DF94 nói sàn và cốp, đây là phép thử mũ kín đầu tại một mẫu khác.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-wr155r-hai-banh-co-lop": {
+        "source": [
+          "https://yamaha-motor.com.vn/xe/wr155r-b3mf/"
+        ],
+        "source_evidence": "Bảng xe ghi 2.75-21 45P trước, 4.10-18 59P sau; cả hai là loại có săm.",
+        "reason": "Đề WR155R yên 880 mm chọn tư thế chống chân, bài này đọc ký hiệu thay lốp từng bánh.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-sh160-auto-restart-sau-chong-nghieng": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/sh-160i125i",
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/iQUwAustClg5O92rnTpi.pdf"
+        ],
+        "source_evidence": "Mục khắc phục ghi hạ chống nghiêng khi dừng bằng Idling Stop sẽ hủy hệ thống và vặn ga không khởi động lại.",
+        "reason": "BLG-06374 xử lý Idling Stop trong ngập trên Vision; đề này nhận một trạng thái hủy do hạ chống ở SH.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-lead-abs-oil-change-lamp-not-level": {
+        "source": [
+          "https://www.honda.com.vn/xe-may/san-pham/lead-abs",
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf"
+        ],
+        "source_evidence": "Sổ tách mục đèn THAY DẦU và mục kiểm mức dầu, nói đèn nhắc sáng theo quãng đường.",
+        "reason": "Các đề thay dầu cấp độ nhớt nói loại dầu, bài này giải câu hỏi đọc đúng chỉ báo thời điểm.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-phu-chu-tich-nha-54-nha-67": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khu-luu-niem-chu-tich-ho-chi-minh-tai-phu-chu-tich-2938"
+        ],
+        "source_evidence": "Hồ sơ ghi Nhà 54 dùng để ở và làm việc; Nhà 67 sau nhà sàn, khánh thành 1967, dùng họp và điều trị.",
+        "reason": "BLG-03366 ưu tiên nhà sàn, ao cá và gửi xe; đề này so hai nhà có chức năng và thời điểm khác nhau.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-yen-the-dinh-dinh-thep-chua-leo": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-nhung-dia-diem-khoi-nghia-yen-the-2955"
+        ],
+        "source_evidence": "Cục Di sản gắn đình với hội nghị 1888, chùa với vị trí liên lạc và đón khách của nghĩa quân.",
+        "reason": "Đề này đọc chức năng hai di tích cụ thể, khác các hành trình chung tới Yên Thế.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-atk-dinh-hoa-na-nhau-lang-quang": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-an-toan-khu-atk-dinh-hoa-2948"
+        ],
+        "source_evidence": "Hồ sơ ghi sự kiện diễn ra ở Nà Nhậu trước đình làng Quặng, về sau dựng bia và phục dựng đình.",
+        "reason": "BLG-02768 quyết định đi về hay ở lại, chưa giải tương quan của ba dấu mốc tại điểm thành phần.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-atk-dinh-hoa-cho-chu-dau-nen": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-an-toan-khu-atk-dinh-hoa-2948"
+        ],
+        "source_evidence": "Cục Di sản ghi xây 1916, nâng cấp 1942, hai nền song song lần lượt nhà giam và nhà ăn.",
+        "reason": "Đề Nà Nhậu định vị nơi làm lễ năm 1945, khác di tích Nhà tù Chợ Chu và dấu nền.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-trang-an-hang-toi-hang-sang-vom": {
+        "source": [
+          "https://dsvh.gov.vn/danh-lam-thang-canh-trang-an-tam-coc-bich-dong-2946"
+        ],
+        "source_evidence": "Điều tra Cục Di sản mô tả Hang Tối 320 m có vòm hẹp, Hang Sáng 120 m và thoáng hơn.",
+        "reason": "Bài chọn cung Tràng An và Tam Cốc giúp chạy xe tới nơi; đề này so hai đoạn cụ thể trên thuyền.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-trang-an-hang-nau-ruou-ten-goi": {
+        "source": [
+          "https://dsvh.gov.vn/danh-lam-thang-canh-trang-an-tam-coc-bich-dong-2946"
+        ],
+        "source_evidence": "Hồ sơ nêu chum, vò sành, nậm được kể là tìm thấy khi làm ruộng, và dùng từ tương truyền cho vua Đinh.",
+        "reason": "Bài Hang Tối và Sáng so hình dạng và độ sáng, đề này giải tên hang khác qua tư liệu hiện vật.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-den-tran-nam-dinh-ba-den": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-den-tran-va-chua-pho-minh-2959"
+        ],
+        "source_evidence": "Cục Di sản ghi Thiên Trường chính giữa, Cố Trạch phía đông thờ Trần Quốc Tuấn và Trùng Hoa phía tây.",
+        "reason": "BLG-02687 lên vòng cả đền và chùa, đề mới tập trung đọc tên và vị trí ba đền trong một khu.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-yen-tu-suoi-tam-bi-thuong": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-yen-tu-2962"
+        ],
+        "source_evidence": "Hồ sơ liệt kê riêng Bí Thượng có mốc dựng lại 1993 và chùa dưới núi sát bờ suối Tắm.",
+        "reason": "Các bài chọn tuyến Yên Tử và Tây Yên Tử thiên về lịch cả ngày, không phân biệt hai điểm này.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-lam-kinh-he-nuoc-ho-nhu-ang": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-lam-kinh-2961"
+        ],
+        "source_evidence": "Hồ sơ ghi tận dụng khe suối vùng trũng để đào kênh dẫn nước về hồ Tây cấp cho khu Lam Kinh.",
+        "reason": "Đề tham quan miền tây Thanh Hóa ghép nhiều điểm, chưa giải vai trò các hạng mục nước Lam Kinh.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-hat-mon-quan-tien-mieu-tam-ngu": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-den-hat-mon-2971"
+        ],
+        "source_evidence": "Hồ sơ ghi Quán Tiên bằng gạch cửa vòm, miếu Tạm ngự trước bên phải đền chính và mặt bằng chữ Đinh.",
+        "reason": "BLG-02656 hướng dẫn tuyến và gửi xe ngày lễ hội, đề này đọc kiến trúc cụ thể sau khi đến.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-rung-tran-hung-dao-lan-mo-nuoc": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-rung-tran-hung-dao-2973"
+        ],
+        "source_evidence": "Hồ sơ gọi lán nghỉ là mô phỏng, còn mỏ nước chảy liên tục cách khu lán bếp khoảng 50 m theo lối nhỏ.",
+        "reason": "Các bài cung Cao Bằng và lịch sử tổng quan chưa so phần tái hiện với mỏ nước tự nhiên.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-den-do-thuy-dinh-ho-ban-nguyet": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983"
+        ],
+        "source_evidence": "Hồ sơ mô tả thủy đình nổi trên hồ bán nguyệt, ba gian hình vuông và hai tầng tám mái.",
+        "reason": "BLG-02213 ưu tiên lịch đi Bắc Ninh nhiều điểm, chưa hướng dẫn nhận thủy đình qua mặt bằng và mái.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tam-duong-den-thanh-khu-lang-tran": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-tran-2984"
+        ],
+        "source_evidence": "Hồ sơ gắn nơi đặt mộ tổ với thôn Tam Đường và mô tả Đền Thánh trong quần thể di tích.",
+        "reason": "Đề An Sinh và Tư Phúc ở Đông Triều; bài đền Trần Nam Định ghé một cụm khác.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-sai-son-boi-am-dinh-son": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-thay-va-khu-vuc-nui-da-sai-son-hoang-xa-phuong-cach-2991"
+        ],
+        "source_evidence": "Hồ sơ ghi Bối Am dưới chân núi và Chùa Cao ở lưng chừng, nối Chùa Cả qua cầu Nguyệt Tiên.",
+        "reason": "Các bài chùa Thầy chọn cung và giờ ghé, đề này phân biệt hai chùa thành phần theo tên chữ và địa hình.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-hoang-xa-quan-va-den-van-xuong": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-thay-va-khu-vuc-nui-da-sai-son-hoang-xa-phuong-cach-2991"
+        ],
+        "source_evidence": "Hồ sơ phân riêng Quán Hoàng Xá sát trục đường, có đôi rồng đá và Đền Văn Xương trên đỉnh núi.",
+        "reason": "Đề Sài Sơn Một Mái và chùa Cao nói hai chùa khác; bài này xử lý hai điểm trong cụm Hoàng Xá.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tay-phuong-tam-quan-ha-thuong": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-tay-phuong-1257"
+        ],
+        "source_evidence": "Cục Di sản ghi tam quan hạ sát chân núi có bốn trụ, tam quan thượng có nền đá ong giật ba cấp.",
+        "reason": "BLG-02266 ghép hai chùa một ngày, chưa giải dấu hiệu nhận hai cổng trong chùa Tây Phương.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tran-thuong-bon-gieng": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-den-tran-thuong-1313"
+        ],
+        "source_evidence": "Hồ sơ mô tả hai giếng tròn trước đền, một giếng phía bắc và một giếng hình thoi phía tây.",
+        "reason": "BLG-04155 ghép đền với làng Đại Hoàng, chưa định vị bốn giếng theo hình dáng và phương hướng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-trang-trinh-nghi-mon-hai-mat": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-dèn-thò-nguyẽn-bỉnh-khiem-2993"
+        ],
+        "source_evidence": "Hồ sơ ghi mặt ngoài “Trung Am từ”, mặt trong “Trình Quốc Công”, am Bạch Vân là hạng mục khác.",
+        "reason": "BLG-06227 ghé đình Thanh Am ở Hà Nội, đề này giải chữ ở cổng của đền thờ tại quê nhà.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-tay-thien-den-cau-co-doc-suoi": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-tay-thien-tam-dao-1491"
+        ],
+        "source_evidence": "Hồ sơ nêu đền Cậu sau đền Thõng hơn 1 km, đền Cô cách đền Cậu khoảng 2 km gần thác Bạc.",
+        "reason": "BLG-02775 hướng tới thiền viện và giờ đi; bài này đọc thứ tự hai điểm dọc suối.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-keo-hanh-thien-trong-ngoai-ten-chu": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-keo-hanh-thien-2997"
+        ],
+        "source_evidence": "Hồ sơ phân Thần Quang là Keo trong, Đĩnh Lan là Keo ngoài và mô tả thêm thờ Quan Âm Nam Hải.",
+        "reason": "BLG-02689 chủ yếu so Thái Bình và Hành Thiện; đề này giải hai tên và dấu hiệu ở riêng Hành Thiện.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-bo-da-tuong-dat-va-loi-noi-thong": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-bo-da-2998"
+        ],
+        "source_evidence": "Hồ sơ gọi kết cấu nội thông ngoại bế, có tường trình đất, tre bao ngoài và 92 gian liên hoàn.",
+        "reason": "BLG-02690 so hai chùa có mộc bản, đề này tập trung cấu trúc và chất liệu tường ở Bổ Đà.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-cho-don-doi-pu-co-va-lan": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-tich-lich-su-an-toan-khu-atk-cho-don-3000"
+        ],
+        "source_evidence": "Hồ sơ ghi đồi Pù Cọ là nơi gặp hai đoàn, lán gần đồi hiện chỉ còn dấu nền và bia.",
+        "reason": "Đề Nà Nhậu và Nhà tù Chợ Chu thuộc ATK Định Hóa, khác cụm Bản Bẳng và mốc 1943.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-mong-mua-khen-nghi-le-va-san-khau": {
+        "source": [
+          "https://dsvh.gov.vn/nghe-thuat-mua-khen-cua-nguoi-mong-3146"
+        ],
+        "source_evidence": "Hồ sơ liệt kê múa khèn trong tang, giỗ, lễ hội và cho biết nay còn được trình diễn trong sinh hoạt văn hóa.",
+        "reason": "Đề chạm bạc và tranh giấy nói nghề và vật phẩm, đề này là cách chọn bối cảnh xem diễn xướng.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-don-cao-pho-co-dong-van-di-bo": {
+        "source": [
+          "https://vietnam.travel/things-to-do/ha-giang-adventures/"
+        ],
+        "source_evidence": "Trang du lịch chính thức gợi đi bộ khoảng 20 phút từ Đồng Văn lên Đồn Cao để nhìn toàn cảnh.",
+        "reason": "BLG-02737 nói nhịp phố cổ buổi tối và sáng, đề này chọn một chặng đi bộ tới địa điểm cụ thể.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-lam-kinh-thai-mieu-chin-toa": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-lam-kinh-2961"
+        ],
+        "source_evidence": "Hồ sơ ghi khảo cổ có chín tòa và ở thời điểm công bố đã phục hồi tòa 3 đến 7.",
+        "reason": "Đề hồ và kênh Lam Kinh là hệ cấp nước, bài này giải quá trình đọc và phục hồi nơi thờ.",
+        "checked_on": "2026-12-07"
+      },
+      "codex-reserve-den-do-nha-bia-co-phap-dien-tao": {
+        "source": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983"
+        ],
+        "source_evidence": "Hồ sơ ghi nhà bia bên trái chứa Cổ Pháp Điện Tạo Bi, bia cao 1,9 m và có lưỡng long trên trán.",
+        "reason": "Đề thủy đình giải nhà trên hồ và khu ngoài, đề này xác định một bia và công trình chứa bia ở khu trong.",
+        "checked_on": "2026-12-07"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-reserve-adv350-air-temp-dash-outside-range",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "ADV350 hiện dấu gạch ở AIR TEMP là lỗi cảm biến hay ngoài dải đo?",
+      "kw": "ADV350 AIR TEMP nhấp nháy dấu gạch ngoài dải -5 đến 40 độ",
+      "kw2": [
+        "nhiệt độ môi trường trên ADV350",
+        "ảnh hưởng nhiệt mặt đường",
+        "cập nhật sau vài phút"
+      ],
+      "intent": "Dựa vào dải hiển thị trong sổ, giải thích dấu gạch ở ngoài dải và vì sao khi chạy chậm chỉ số có thể chịu ảnh hưởng luồng nhiệt. Tách nhiệt ngoài trời khỏi nhiệt dung dịch làm mát và chỉ ghi lại triệu chứng nếu kéo dài.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-adv350-nhay-hai-den-khi-phanh-gap-tin-hieu-gi/"
+      ],
+      "subtopic": "adv350-air-temp-dash-outside-range",
+      "audience": "Chủ ADV350 thấy số nhiệt đứng yên hoặc xuất hiện dấu gạch",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-adv350-restore-default-pham-vi",
+      "child_id": "C-XE-GA",
+      "title": "Khôi phục mặc định ADV350 sẽ đặt lại những mục hiển thị nào?",
+      "kw": "RESTORE DEFAULT trên Honda ADV350 đổi những cài đặt nào",
+      "kw2": [
+        "kiểu hiển thị độ sáng và nền",
+        "đơn vị ngôn ngữ sau khôi phục",
+        "lưu cài đặt ưa thích"
+      ],
+      "intent": "Dùng danh sách trong sổ để cùng người đọc ghi lại tùy chọn hiển thị trước khi đặt lại, giải nghĩa từng mục trong thông báo. Giới hạn kết luận ở danh sách hãng nêu và tra quy trình khác riêng nếu cần đổi điện thoại.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-adv350-nhay-hai-den-khi-phanh-gap-tin-hieu-gi/"
+      ],
+      "subtopic": "adv350-restore-default-pham-vi",
+      "audience": "Người vừa nhận ADV350 đã dùng và cân nhắc khôi phục giao diện",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-like50-gac-chan-nut-bat",
+      "child_id": "C-XE-50CC",
+      "title": "Gác chân sau Kymco Like 50 bật ra bằng nút ở đâu?",
+      "kw": "nút mở gác chân sau dưới yên Kymco Like 50",
+      "kw2": [
+        "nhận nút dưới yên và gác chân",
+        "kiểm chỗ để chân người ngồi sau",
+        "mở khi xe đứng yên"
+      ],
+      "intent": "Dùng ảnh hãng để chỉ vị trí tương đối của nút và kiểm đã bật đủ hai gác khi xe đứng chắc. Giúp người chở đúng đối tượng theo quy định, không dùng lực nạy cụm nếu một bên không mở.",
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/cop-xe-50cc-nho-khong-vua-mu-bao-hiem-moc-mu-duoi-yen-khoa-mu-hay-mang-theo-khi/"
+      ],
+      "subtopic": "like50-gac-chan-nut-bat",
+      "audience": "Người nhận Like 50 và không thấy gác chân sau ở vị trí thò sẵn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-skytown150-abs-tcs-trang-bi",
+      "child_id": "C-XE-GA",
+      "title": "Kymco Sky Town 150 có ABS hai kênh và TCS làm hai việc gì?",
+      "kw": "Kymco Sky Town 150 ABS hai kênh và TCS khác chức năng",
+      "kw2": [
+        "chống bó cứng khi phanh",
+        "hạn chế bánh quay trượt khi tăng ga",
+        "đọc đúng bản xe"
+      ],
+      "intent": "Dùng trang hãng phân biệt đầu vào phanh và tăng ga, giải nghĩa hai kênh ABS và vai trò riêng của TCS. Giúp người xem hỏi đúng trang bị trên xe thực tế, không thử kích hoạt chủ động ngoài đường.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-adv350-nhay-hai-den-khi-phanh-gap-tin-hieu-gi/"
+      ],
+      "subtopic": "skytown150-abs-tcs-trang-bi",
+      "audience": "Người so xe tay ga 150 cc có cả hai tên công nghệ trên bảng thông số",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-people-r-125-thu-mu-full-face",
+      "child_id": "C-XE-GA",
+      "title": "Cốp People R 125 ghi 28 lít thì thử mũ full-face thế nào?",
+      "kw": "thử mũ full face trong cốp Kymco People R 125 28 lít",
+      "kw2": [
+        "hình dạng vỏ và gờ cốp",
+        "kiểm khe đóng yên",
+        "thông số cốp một mũ kín đầu"
+      ],
+      "intent": "Dùng công bố 28 lít và mô tả hãng làm điểm xuất phát, hướng dẫn đặt mũ thử khi không có đồ khác và kiểm yên chốt nhẹ. Tách thể tích khỏi hình khối của từng cỡ mũ để tránh đóng ép.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/cop-xe-50cc-nho-khong-vua-mu-bao-hiem-moc-mu-duoi-yen-khoa-mu-hay-mang-theo-khi/"
+      ],
+      "subtopic": "people-r-125-thu-mu-full-face",
+      "audience": "Người cân nhắc People R 125 vì cần cất mũ bảo hiểm kín đầu",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-wr155r-hai-banh-co-lop",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Vì sao hai cỡ bánh WR155R khác nhau dù cùng một mẫu xe?",
+      "kw": "WR155R B3MF cỡ lốp trước 21 sau 18 đọc thông số",
+      "kw2": [
+        "cỡ vành và chiều rộng lốp",
+        "mã lốp trước sau WR155R",
+        "hỏi đúng phụ tùng"
+      ],
+      "intent": "Dùng bảng hãng tách từng hàng cỡ lốp trước sau và cách đọc số chỉ vành với bề rộng. Giúp người tìm phụ tùng ghi thêm thông tin hông lốp và loại săm theo sổ, không mua cỡ giống cho hai bánh.",
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/yamaha-pg1-tra-loai-vanh-va-sam-truoc-khi-dat-lop/"
+      ],
+      "subtopic": "wr155r-hai-banh-co-lop",
+      "audience": "Người cần đọc thông số hai bánh WR155R trước lịch kiểm tra lốp",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-sh160-auto-restart-sau-chong-nghieng",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "SH đang Idling Stop mà vừa hạ chống nghiêng thì vặn ga có tự nổ lại?",
+      "kw": "Honda SH160i Idling Stop bị hủy khi hạ chân chống nghiêng",
+      "kw2": [
+        "đèn Idling Stop tắt hoặc sáng liên tục",
+        "điều kiện khởi động lại",
+        "phân biệt động cơ dừng chờ và bị hủy"
+      ],
+      "intent": "Giải tình huống đèn Idling Stop tắt hoặc chuyển sang sáng liên tục sau khi hạ chân chống, tách khỏi đèn còn nhấp nháy. Dùng sổ để xác nhận điều kiện khởi động lại, kiểm an toàn khi xe dừng và không sửa công tắc chống.",
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/05/honda-vision-co-idling-stop-gap-doan-duong-ngap-tat-tinh-nang-truoc-khi-loi-nuoc/"
+      ],
+      "subtopic": "sh160-auto-restart-sau-chong-nghieng",
+      "audience": "Người lái SH160i hoặc SH125i đã gạt chống trong lúc dừng chờ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-lead-abs-oil-change-lamp-not-level",
+      "child_id": "C-BAO-DUONG",
+      "title": "Đèn THAY DẦU trên Lead ABS là nhắc lịch hay báo mức dầu?",
+      "kw": "đèn THAY DẦU Honda Lead ABS nhắc theo quãng đường",
+      "kw2": [
+        "đèn nhắc bảo dưỡng theo sổ Lead",
+        "công tơ mét và lịch thay dầu",
+        "kiểm mức dầu riêng"
+      ],
+      "intent": "Dùng mục đèn nhắc của sổ tách bộ đếm quãng đường khỏi quy trình xem mức dầu. Giúp người dùng biết ghi đồng hồ và lần thay, hỏi cửa hàng cách xác nhận đúng lịch trước khi đặt lại nhắc.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+      ],
+      "subtopic": "lead-abs-oil-change-lamp-not-level",
+      "audience": "Người nhận Honda Lead ABS thấy chữ THAY DẦU sáng khi xe vẫn chạy bình thường",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-phu-chu-tich-nha-54-nha-67",
+      "child_id": "C-BAO-TANG",
+      "title": "Nhà 54 và Nhà 67 ở Phủ Chủ tịch khác nhau về chức năng thế nào?",
+      "kw": "Nhà 54 và Nhà 67 Khu lưu niệm Phủ Chủ tịch",
+      "kw2": [
+        "ba phòng Nhà 54",
+        "Nhà 67 sau Nhà sàn",
+        "phân biệt Nhà 67 với nhà hầm D67"
+      ],
+      "intent": "Dựa hồ sơ đọc hai nhà theo công năng và giai đoạn, định vị tương đối với ao và Nhà sàn. Tách Nhà 67 ở Phủ Chủ tịch khỏi D67 ở Hoàng thành, kiểm tuyến mở cho khách trong ngày.",
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/khu-di-tich-phu-chu-tich-nha-san-bac-ho-ao-ca-duong-xoai-di-xe-may-va-gui-xe-the/"
+      ],
+      "subtopic": "phu-chu-tich-nha-54-nha-67",
+      "audience": "Khách tới Khu lưu niệm dễ gộp các nhà có số hiệu",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-yen-the-dinh-dinh-thep-chua-leo",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đình Dĩnh Thép và chùa Lèo kể hai câu chuyện nào về Yên Thế?",
+      "kw": "đình Dĩnh Thép và chùa Lèo trong di tích khởi nghĩa Yên Thế",
+      "kw2": [
+        "hội nghị năm 1888",
+        "nơi liên lạc chùa Lèo",
+        "hồ sơ các điểm di tích thành phần"
+      ],
+      "intent": "Dùng danh mục di tích để phân biệt nơi diễn ra hội nghị và nơi liên lạc, đón khách trong một giai đoạn khác. Giúp người đi nhận đúng tên hai công trình, xác nhận điểm mở trước khi ghé và đọc chức năng theo tư liệu.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "yen-the-dinh-dinh-thep-chua-leo",
+      "audience": "Khách muốn chọn hai điểm ít được nhắc trong cụm Yên Thế",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-atk-dinh-hoa-na-nhau-lang-quang",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Nà Nhậu và đình làng Quặng ở ATK Định Hóa ghi dấu cùng sự kiện?",
+      "kw": "thửa ruộng Nà Nhậu đình làng Quặng ATK Định Hóa",
+      "kw2": [
+        "bia sự kiện 15 tháng 5 năm 1945",
+        "đình làng phục dựng",
+        "phân biệt thửa ruộng và đình"
+      ],
+      "intent": "Tách vị trí thửa ruộng trước đình với đình phục dựng và tấm bia ghi dấu, giải thích mốc sự kiện theo hồ sơ. Nêu cách hỏi đúng tên khi đọc bản đồ ATK và tôn trọng lối tiếp cận đang được hướng dẫn.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/atk-dinh-hoa-bang-xe-may-tu-ha-noi-di-trong-ngay-hay-o-lai-thai-nguyen-mot-dem/"
+      ],
+      "subtopic": "atk-dinh-hoa-na-nhau-lang-quang",
+      "audience": "Khách thăm Định Hóa muốn nhận đúng điểm ghi dấu sự kiện 1945",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-atk-dinh-hoa-cho-chu-dau-nen",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Hai nền nhà song song ở di tích Nhà tù Chợ Chu từng dùng vào việc gì?",
+      "kw": "hai nền Nhà tù Chợ Chu nhà giam và nhà ăn",
+      "kw2": [
+        "tên Chợ Chu ATK Định Hóa",
+        "nền nhà gác",
+        "phần xây 1916 và nâng cấp 1942"
+      ],
+      "intent": "Dùng hồ sơ đọc tương quan nền ngoài, nền trong và bốt gác, kể phần được ghi còn trong di tích và mốc xây nâng cấp. Người đọc hình dung được điểm xem từ đường tham quan, không suy tất cả công trình còn nguyên.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/atk-dinh-hoa-bang-xe-may-tu-ha-noi-di-trong-ngay-hay-o-lai-thai-nguyen-mot-dem/"
+      ],
+      "subtopic": "atk-dinh-hoa-cho-chu-dau-nen",
+      "audience": "Khách học về địa điểm Chợ Chu trước hoặc trong chuyến Định Hóa",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-trang-an-hang-toi-hang-sang-vom",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Hang Tối và Hang Sáng ở Tràng An khác nhau thế nào khi đi thuyền?",
+      "kw": "Hang Tối và Hang Sáng Tràng An độ dài mái vòm",
+      "kw2": [
+        "320 m và 120 m theo hồ sơ",
+        "vòm thấp nhũ đá",
+        "kiểm tuyến thuyền đang bán"
+      ],
+      "intent": "Dùng số đo và mô tả vòm để giải vì sao cảm giác sáng tối khác, đưa câu hỏi thuyền có qua cả hai khi mua vé. Chuẩn bị tư thế cúi khi hướng dẫn yêu cầu, không cam kết tuyến hiện thời theo hồ sơ di tích.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/09/28/ha-noi-di-tam-coc-trang-an-bang-xe-may-cung-duong-va-thoi-gian/"
+      ],
+      "subtopic": "trang-an-hang-toi-hang-sang-vom",
+      "audience": "Khách Tràng An muốn biết sẽ trải nghiệm gì nếu tuyến đi qua hai hang",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-trang-an-hang-nau-ruou-ten-goi",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Tên Hang Nấu Rượu ở Tràng An gắn với những dấu tích nào?",
+      "kw": "tên Hang Nấu Rượu Tràng An chum vò và truyền thuyết",
+      "kw2": [
+        "vòm hang khoảng 250 m chiều dài",
+        "nậm rượu theo hồ sơ",
+        "đọc chuyện vua Đinh"
+      ],
+      "intent": "Dùng mô tả hồ sơ tách chuyện người dân tìm chum, vò và nậm với truyền thuyết vua Đinh. Giúp khách hỏi chú giải và tuyến đang đi, không khẳng định hoạt động sản xuất hay có đồ vật nguyên chỗ để xem.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/09/28/ha-noi-di-tam-coc-trang-an-bang-xe-may-cung-duong-va-thoi-gian/"
+      ],
+      "subtopic": "trang-an-hang-nau-ruou-ten-goi",
+      "audience": "Người nghe giới thiệu tên Hang Nấu Rượu và muốn phân biệt truyền tích với chứng cứ",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-den-tran-nam-dinh-ba-den",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Thiên Trường, Cố Trạch và Trùng Hoa nằm bên nào trong đền Trần?",
+      "kw": "ba đền Thiên Trường Cố Trạch Trùng Hoa khu đền Trần Nam Định",
+      "kw2": [
+        "Thiên Trường giữa khu",
+        "Cố Trạch bên đông",
+        "phân biệt ba đền với chùa Phổ Minh"
+      ],
+      "intent": "Đọc sơ đồ dựa trên vị trí Thiên Trường ở giữa, phân biệt chức năng và tương quan hai đền bên. Gợi cách xem từng nơi sau khi qua cổng, xác nhận lối đang mở nếu vào đúng ngày có lễ.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/den-tran-va-chua-pho-minh-nam-dinh-bang-xe-may-mot-ngay-theo-dau-nha-tran/"
+      ],
+      "subtopic": "den-tran-nam-dinh-ba-den",
+      "audience": "Khách đã tới khu đền Trần muốn phân biệt tên từng tòa",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-yen-tu-suoi-tam-bi-thuong",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Chùa Bí Thượng và chùa bên suối Tắm có phải hai điểm ở chân núi Yên Tử?",
+      "kw": "phân biệt chùa Bí Thượng và chùa Suối Tắm Yên Tử",
+      "kw2": [
+        "Bí Thượng dựng lại năm 1993",
+        "chùa sát bờ suối Tắm",
+        "đọc các cụm trước khi lên núi"
+      ],
+      "intent": "Dùng tên và mô tả hiện trạng hai chùa ở phần thấp của quần thể Yên Tử để tránh nhầm một điểm. Giúp khách chọn chặng ghé phù hợp, tra lối tại nơi đón khách trước khi chạy xe lên núi.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/16/chua-ngoa-van-va-chua-quynh-lam-dong-trieu-bang-xe-may-theo-dau-truc-lam-phia-ta/"
+      ],
+      "subtopic": "yen-tu-suoi-tam-bi-thuong",
+      "audience": "Khách tìm các chùa thấp trước chặng Hoa Yên hoặc chùa Đồng",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-lam-kinh-he-nuoc-ho-nhu-ang",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Hồ Như Áng và hồ Tây ở Lam Kinh nối với nhau để làm gì?",
+      "kw": "hệ thống dẫn nước hồ Như Áng kênh đập nhà Lê hồ Tây Lam Kinh",
+      "kw2": [
+        "Dòng nước cấp cho Lam Kinh",
+        "hồ Tây trong hồ sơ Lam Kinh",
+        "địa thế vùng trũng"
+      ],
+      "intent": "Dùng bản mô tả hệ nước giải chức năng kênh, đập và hồ, phân biệt hồ Tây ở Lam Kinh với tên hồ tại Hà Nội. Hướng người xem nhận địa danh trên sơ đồ chứ không tìm đường ven bờ chưa xác minh.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/10/15/mot-tuan-di-pu-luong-va-mien-tay-thanh-hoa-bang-xe-may-thue-tu-ha-noi-mai-chau-b/"
+      ],
+      "subtopic": "lam-kinh-he-nuoc-ho-nhu-ang",
+      "audience": "Khách đi Lam Kinh muốn hiểu hồ và kênh ngoài các tòa điện",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-hat-mon-quan-tien-mieu-tam-ngu",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Quán Tiên và miếu Tạm ngự ở đền Hát Môn nhận theo dấu nào?",
+      "kw": "Quán Tiên và miếu Tạm ngự đền Hát Môn Phúc Thọ",
+      "kw2": [
+        "quán gạch cửa vòm ba bậc",
+        "miếu ở trước phải đền",
+        "tích bánh trôi theo thần tích"
+      ],
+      "intent": "So hai hạng mục qua dạng cửa, quy mô và vị trí đối với đền chính. Tách chuyện bánh trôi trong thần tích khỏi dấu hiệu kiến trúc, hỏi đúng lối tham quan và giữ ứng xử ở không gian thờ.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/den-hat-mon-o-phuc-tho-bang-xe-may-cung-duong-va-gui-xe-ngay-le-hoi/"
+      ],
+      "subtopic": "hat-mon-quan-tien-mieu-tam-ngu",
+      "audience": "Khách đã đi tới đền Hát Môn và muốn nhận đúng các điểm trước đền",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-rung-tran-hung-dao-lan-mo-nuoc",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Lán và mỏ nước trong rừng Trần Hưng Đạo có phải đều là công trình phục dựng?",
+      "kw": "mỏ nước và lán nghỉ rừng Trần Hưng Đạo Cao Bằng",
+      "kw2": [
+        "nhà bia điểm thành lập",
+        "lán mô phỏng",
+        "mỏ nước sinh hoạt trong rừng"
+      ],
+      "intent": "Dùng hồ sơ đọc thứ tự nhà bia, lán bếp và mỏ nước, giải rõ cái nào là mô phỏng và cái nào là dấu tích tự nhiên. Khách đi theo lối tham quan được hướng dẫn và xem vị trí từ chú thích.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "rung-tran-hung-dao-lan-mo-nuoc",
+      "audience": "Khách thăm rừng Trần Hưng Đạo muốn phân biệt mô hình với dấu tích",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-den-do-thuy-dinh-ho-ban-nguyet",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Nhà thủy đình ở đền Đô đứng ở phần nào của hồ bán nguyệt?",
+      "kw": "thủy đình trên hồ bán nguyệt đền Đô Đình Bảng",
+      "kw2": [
+        "ba gian hình vuông",
+        "chồng diêm hai tầng tám mái",
+        "khu ngoài và khu thờ"
+      ],
+      "intent": "Dùng hồ sơ vị trí, số lớp mái và cấu trúc để nhận thủy đình khi bước vào khu đền Đô. Phân biệt với nhà chuyển bồng và phương đình bên trong, kiểm khu sân khách được đứng quan sát.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/10/11/thue-xe-may-mot-ngay-di-bac-ninh-den-do-chua-but-thap-lang-tranh-dong-ho/"
+      ],
+      "subtopic": "den-do-thuy-dinh-ho-ban-nguyet",
+      "audience": "Khách ghé đền Đô muốn nhận đúng nhà trên nước",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tam-duong-den-thanh-khu-lang-tran",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Tới Tam Đường ở vùng Hưng Hà, phân biệt đền và các lăng vua Trần ra sao?",
+      "kw": "khu lăng mộ và đền thờ vua Trần Tam Đường Hưng Hà",
+      "kw2": [
+        "Long Hưng Tinh Cương",
+        "Đền Thánh và nơi tưởng niệm vua Trần",
+        "khác cụm nhà Trần Đông Triều"
+      ],
+      "intent": "Dùng danh mục địa điểm nhận đúng Tam Đường, phân loại dấu mộ và không gian thờ tại điểm ghé. Nhắc đối chiếu tên cũ trong hồ sơ với chỉ dẫn hiện tại, không gộp các lăng ở Quảng Ninh vào cùng điểm.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/den-tran-va-chua-pho-minh-nam-dinh-bang-xe-may-mot-ngay-theo-dau-nha-tran/"
+      ],
+      "subtopic": "tam-duong-den-thanh-khu-lang-tran",
+      "audience": "Khách tìm cụm đền Trần vùng Hưng Hà và thấy nhiều kết quả cùng tên",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-sai-son-boi-am-dinh-son",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Chùa Một Mái và chùa Cao ở Sài Sơn có phải hai điểm riêng?",
+      "kw": "chùa Một Mái Bối Am tự và chùa Cao Đỉnh Sơn tự Sài Sơn",
+      "kw2": [
+        "nhà lưu niệm Bác Hồ tại Bối Am",
+        "cầu Nguyệt Tiên lên chùa Cao",
+        "phân biệt chân núi và lưng chừng"
+      ],
+      "intent": "Từ hồ sơ định vị hai chùa theo chân núi và sườn núi, gắn từng tên chữ và hạng mục riêng. Giúp khách hỏi đúng lối đi bộ đang mở, không gộp hai nơi thành một vì cùng trong quần thể chùa Thầy.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/01/chay-xe-di-chua-thay-gui-xe-va-thoi-diem-dep/"
+      ],
+      "subtopic": "sai-son-boi-am-dinh-son",
+      "audience": "Khách tới chùa Thầy muốn đọc đúng tên các chùa phụ ở Sài Sơn",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-hoang-xa-quan-va-den-van-xuong",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Quán Hoàng Xá và đền Văn Xương ở cùng một cao độ trên núi?",
+      "kw": "Quán Hoàng Xá bên đường và đền Văn Xương trên núi Hoàng Xá Quốc Oai",
+      "kw2": [
+        "đôi rồng đá Quán Hoàng Xá",
+        "Hoàng Xá Tượng Linh",
+        "phân biệt đền cùng tên ở Sài Sơn"
+      ],
+      "intent": "Đọc hồ sơ để tách quán ở trục đường, lưng tựa núi với đền trên đỉnh núi Hoàng Xá. Giúp khách hỏi điểm tiếp cận phù hợp và tránh nhầm với đền Văn Xương được liệt kê trong cụm Sài Sơn.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/01/chay-xe-di-chua-thay-gui-xe-va-thoi-diem-dep/"
+      ],
+      "subtopic": "hoang-xa-quan-va-den-van-xuong",
+      "audience": "Khách tìm điểm ở núi Hoàng Xá thay vì chỉ ghé khu chùa Thầy",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tay-phuong-tam-quan-ha-thuong",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Tam quan hạ và tam quan thượng chùa Tây Phương nhận ra qua chân nền nào?",
+      "kw": "tam quan hạ và tam quan thượng chùa Tây Phương núi Câu Lậu",
+      "kw2": [
+        "cổng dưới chân núi",
+        "nền kẻ đá ong giật cấp",
+        "trụ biểu và búp sen"
+      ],
+      "intent": "Dùng hồ sơ so cổng chân núi và cổng nền đá ong theo trụ, hình trang trí và vị trí. Giúp khách đọc trình tự trước khi lên các tòa chính, không tự đoán cổng theo số bậc của bài giới thiệu.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/11/chua-thay-va-chua-tay-phuong-trong-mot-ngay-bang-xe-may-tu-ha-noi/"
+      ],
+      "subtopic": "tay-phuong-tam-quan-ha-thuong",
+      "audience": "Khách đã gửi xe ở Tây Phương muốn nhận đúng hai lớp cổng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tran-thuong-bon-gieng",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Bốn giếng ở đền Trần Thương nằm ở các phía nào?",
+      "kw": "bốn giếng nước đền Trần Thương giếng tròn và giếng hình thoi",
+      "kw2": [
+        "hai giếng trước hướng nam",
+        "giếng sau phía bắc",
+        "giếng bên tây không nước"
+      ],
+      "intent": "Đọc sơ đồ bốn giếng và hình lòng giếng theo từng phía để khách phân biệt hồ Giếng Hồ Khẩu với các giếng khác nếu hồ sơ dùng tên riêng. Nhắc quan sát từ sân được phép, không đứng sát mép hoặc xuống bậc.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/10/15/thue-xe-may-mot-ngay-ve-ly-nhan-vieng-den-tran-thuong-va-tham-lang-dai-hoang-que/"
+      ],
+      "subtopic": "tran-thuong-bon-gieng",
+      "audience": "Khách đi đền Trần Thương muốn hiểu các khoảng nước trong khuôn viên",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-trang-trinh-nghi-mon-hai-mat",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Trung Am từ và Trình Quốc Công là hai mặt của cổng nào?",
+      "kw": "Trung Am từ và Trình Quốc Công nghi môn nội đền Nguyễn Bỉnh Khiêm",
+      "kw2": [
+        "Hai mặt đại tự trên cổng",
+        "nghi môn hai tầng tám mái",
+        "phân biệt Am Bạch Vân"
+      ],
+      "intent": "Chỉ khách đọc chữ quay ra và quay vào của nghi môn nội cùng hình mái, phân biệt với am Bạch Vân từng là nơi ở và dạy học. Dùng tài liệu ảnh cho phần chữ khó đọc, giữ nguyên nghĩa và không buộc cách đọc biển từ xa.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/du-lich/2026/10/31/dinh-thanh-am-o-thuong-thanh-bang-xe-may-noi-tho-trang-trinh-nguyen-binh-khiem-c/"
+      ],
+      "subtopic": "trang-trinh-nghi-mon-hai-mat",
+      "audience": "Khách tìm đền Trạng Trình ở Hải Phòng và gặp tên Trung Am",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-tay-thien-den-cau-co-doc-suoi",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đền Cậu và đền Cô Tây Thiên nằm theo thứ tự nào dọc suối?",
+      "kw": "đền Cậu đền Cô Tây Thiên theo thứ tự từ đền Thõng",
+      "kw2": [
+        "men suối Trường Sinh",
+        "đền Cô gần thác Bạc",
+        "chặng đi bộ ở Tây Thiên"
+      ],
+      "intent": "Đọc vị trí tương đối theo hồ sơ để phân biệt đoạn từ đền Thõng tới đền Cậu với đoạn gần thác Bạc tới đền Cô. Nhắc kiểm lối bộ, thời tiết và hướng dẫn tại chỗ trước khi chọn đi tiếp.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/11/tay-thien-chan-nui-tam-dao-bang-xe-may-thien-vien-truc-lam-va-nen-di-gio-nao/"
+      ],
+      "subtopic": "tay-thien-den-cau-co-doc-suoi",
+      "audience": "Người đã tới chân Tây Thiên và muốn chọn một đoạn đi bộ",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-keo-hanh-thien-trong-ngoai-ten-chu",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Thần Quang tự và Đĩnh Lan tự là hai chùa nào ở Hành Thiện?",
+      "kw": "chùa Keo trong Thần Quang và chùa Keo ngoài Đĩnh Lan Hành Thiện",
+      "kw2": [
+        "Đĩnh Lan thờ Quan âm Nam Hải",
+        "gác chuông kiêm tam quan",
+        "phân biệt hai nơi trong một làng"
+      ],
+      "intent": "Đối chiếu tên chữ và hạng mục nổi bật do hồ sơ mô tả để xác định hai chùa trong làng. Tách lựa chọn địa điểm ghé với câu hỏi so Chùa Keo của hai vùng khác nhau, kiểm hướng dẫn ở địa phương.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/chua-keo-thai-binh-hay-chua-keo-hanh-thien-di-xe-may-tu-ha-noi-chon-noi-nao/"
+      ],
+      "subtopic": "keo-hanh-thien-trong-ngoai-ten-chu",
+      "audience": "Khách đã chọn Hành Thiện nhưng thấy hai địa điểm mang tên Chùa Keo",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-bo-da-tuong-dat-va-loi-noi-thong",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Tường trình đất ở chùa Bổ Đà cho thấy kiểu “nội thông ngoại bế” ra sao?",
+      "kw": "tường trình đất chùa Bổ Đà và kiến trúc nội thông ngoại bế",
+      "kw2": [
+        "rặng tre ngoài quần thể",
+        "sân và dãy nhà liên hoàn",
+        "phân biệt tường đất với gạch"
+      ],
+      "intent": "Dùng hồ sơ giải nghĩa cấu trúc phía ngoài bao kín và hệ gian nối nhau bên trong, nhận tường trình và các lớp cổng. Hướng khách quan sát từ lối được mở, không trèo tường hay đi vào khu hành lễ.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/chua-vinh-nghiem-va-chua-bo-da-bac-giang-hai-chua-co-moc-ban-trong-mot-ngay/"
+      ],
+      "subtopic": "bo-da-tuong-dat-va-loi-noi-thong",
+      "audience": "Người đi chùa Bổ Đà muốn hiểu bố cục ngoài câu chuyện mộc bản",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-cho-don-doi-pu-co-va-lan",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đồi Pù Cọ và dấu nền lán ở Bản Bẳng ghi hai việc gì?",
+      "kw": "Đồi Pù Cọ và dấu lán Võ Nguyên Giáp ATK Chợ Đồn",
+      "kw2": [
+        "Bản Bẳng Nghĩa Tá theo hồ sơ",
+        "bia Pù Cọ",
+        "phân biệt ATK Chợ Đồn và Định Hóa"
+      ],
+      "intent": "Đọc tên hai điểm gần nhau trong danh mục, tách mốc gặp hai đoàn năm 1943 khỏi nơi ở và làm việc. Giúp khách tra đúng ATK Chợ Đồn và tình trạng chỉ còn nền, không đi tìm nhà lán nguyên gốc.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/atk-dinh-hoa-bang-xe-may-tu-ha-noi-di-trong-ngay-hay-o-lai-thai-nguyen-mot-dem/"
+      ],
+      "subtopic": "cho-don-doi-pu-co-va-lan",
+      "audience": "Khách khám phá vùng Chợ Đồn và dễ gộp các điểm ATK ở hai tỉnh",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-mong-mua-khen-nghi-le-va-san-khau",
+      "child_id": "C-CD-HA-GIANG",
+      "title": "Ở Hà Giang, xem múa khèn khi nào là chương trình đón khách?",
+      "kw": "múa khèn người Mông trong lễ hội và nghi lễ riêng Hà Giang",
+      "kw2": [
+        "ngữ cảnh trình diễn công cộng",
+        "ngữ cảnh tín ngưỡng riêng",
+        "hỏi trước khi quay chụp"
+      ],
+      "intent": "Dùng hồ sơ di sản phân biệt diễn xướng tại lễ hội với vai trò trong tang, giỗ. Hướng du khách tìm thông báo công khai về tiết mục và hỏi chủ nhà, tránh tự coi mọi tiếng khèn là lời mời dự hoặc ghi hình.",
+      "links": [
+        "/cung-duong/ha-giang/",
+        "/cung-duong/"
+      ],
+      "subtopic": "mong-mua-khen-nghi-le-va-san-khau",
+      "audience": "Khách qua bản người Mông muốn xem múa khèn có ngữ cảnh phù hợp",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-don-cao-pho-co-dong-van-di-bo",
+      "child_id": "C-CD-HA-GIANG",
+      "title": "Từ phố cổ Đồng Văn lên Đồn Cao nên gửi xe để đi bộ từ đâu?",
+      "kw": "lên Đồn Cao Đồng Văn đi bộ từ khu phố cổ",
+      "kw2": [
+        "pháo đài Đồn Cao và điểm nhìn",
+        "chặng đi bộ khoảng 20 phút trong giới thiệu",
+        "kế hoạch trời mưa"
+      ],
+      "intent": "Dựa gợi ý của Cục Du lịch tách chặng xe tới thị trấn và chặng đi bộ lên Đồn Cao. Tính thời gian chỉ là tham chiếu và yêu cầu hỏi lối công khai, thời tiết, chỗ gửi trước khi leo.",
+      "links": [
+        "/cung-duong/ha-giang/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/pho-co-dong-van-buoi-toi-va-sang-som-o-lai-mot-dem-de-thay-gi/"
+      ],
+      "subtopic": "don-cao-pho-co-dong-van-di-bo",
+      "audience": "Khách ở Đồng Văn muốn chọn điểm ngắm cảnh gần chỗ nghỉ",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-lam-kinh-thai-mieu-chin-toa",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Thái miếu Lam Kinh có chín tòa theo khảo cổ, đã phục hồi những tòa nào?",
+      "kw": "chín tòa Thái miếu Lam Kinh và năm tòa phục hồi",
+      "kw2": [
+        "khu thờ tiên đế và hoàng thái hậu",
+        "Thái miếu khác chính điện",
+        "các tòa số 3 tới 7"
+      ],
+      "intent": "Dùng hồ sơ để tách quy mô nền khảo cổ với danh sách phục hồi tại thời điểm công bố, giúp người xem đọc chú thích số tòa. Xác nhận hiện trạng qua đơn vị di tích nếu có công trình mới sau mốc tài liệu.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/10/15/mot-tuan-di-pu-luong-va-mien-tay-thanh-hoa-bang-xe-may-thue-tu-ha-noi-mai-chau-b/"
+      ],
+      "subtopic": "lam-kinh-thai-mieu-chin-toa",
+      "audience": "Khách đi Lam Kinh thắc mắc vì số tòa nhìn được khác số tòa trên sơ đồ",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-reserve-den-do-nha-bia-co-phap-dien-tao",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Bia Cổ Pháp Điện Tạo Bi nằm trong nhà bia bên nào ở đền Đô?",
+      "kw": "nhà bia Cổ Pháp Điện Tạo Bi bên trái đền Đô",
+      "kw2": [
+        "nhà bia hai tầng tám mái",
+        "lưỡng long chầu nguyệt trán bia",
+        "xác định góc nhìn từ sơ đồ"
+      ],
+      "intent": "Dùng mục nhà bia trong hồ sơ để tách tên bia, dáng cửa và vị trí trái phải theo cách mô tả của khu. Chỉ khách xem chữ trên ảnh chú thích khi hạn chế lại gần và phân biệt hai nhà có hình thức gần giống.",
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/thue-xe/2026/10/11/thue-xe-may-mot-ngay-di-bac-ninh-den-do-chua-but-thap-lang-tranh-dong-ho/"
+      ],
+      "subtopic": "den-do-nha-bia-co-phap-dien-tao",
+      "audience": "Khách muốn tìm đúng bia của đền Đô thay vì xem nhầm nhà bia đối diện",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    }
+  ]
+}
