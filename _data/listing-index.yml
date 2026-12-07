@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 413
   size: 12
-  total: 4950
+  total: 4952
 chia-se:
   pages: 10
   size: 12
@@ -10,7 +10,7 @@ chia-se:
 du-lich:
   pages: 84
   size: 12
-  total: 1000
+  total: 1008
 topic:
   xe-may_bao-duong-xe:
     pages: 7
@@ -21,9 +21,9 @@ topic:
     size: 24
     total: 109
   du-lich_bao-tang:
-    pages: 4
+    pages: 5
     size: 24
-    total: 95
+    total: 97
   an-toan-phap-ly_bien-bao:
     pages: 4
     size: 24
@@ -137,9 +137,9 @@ topic:
     size: 24
     total: 104
   du-lich_ngoai-thanh:
-    pages: 5
+    pages: 6
     size: 24
-    total: 120
+    total: 126
   an-toan-phap-ly_noi-do-cong:
     pages: 4
     size: 24
@@ -215,7 +215,7 @@ topic:
   xe-may_xe-ga:
     pages: 8
     size: 24
-    total: 191
+    total: 192
   xe-may_xu-ly-su-co-xe:
     pages: 3
     size: 24
@@ -227,7 +227,7 @@ topic:
   xe-may_xe-so:
     pages: 7
     size: 24
-    total: 167
+    total: 168
   xe-may_so-sanh-xe:
     pages: 5
     size: 24
