@@ -6,10 +6,10 @@
 |---|---|---|
 | HARD_CAPACITY | 10000 | Trần kỹ thuật của factory, KHÔNG phải chỉ tiêu biên tập. |
 | EDITORIAL_TARGET | 6980 | Tổng planned_target trong taxonomy — chỉ tiêu chủ đề đã kiểm chứng. |
-| CURRENT_VALID_ROWS | 6584 | Số hàng hiện tại, tất cả là ý định hợp lệ (không hàng đệm). |
-| CURRENT_SEEDED_ROWS | 6101 | Hàng planned mới đã có ý định riêng. |
-| RESERVED_CAPACITY | 3416 | HARD_CAPACITY trừ legacy và seed — chỉ dành cho chủ đề MỚI thật. |
-| MISSING_VALID_TOPIC_SPACE | 879 | Thiếu so với EDITORIAL_TARGET — BÁO THIẾU, không đệm. |
+| CURRENT_VALID_ROWS | 6606 | Số hàng hiện tại, tất cả là ý định hợp lệ (không hàng đệm). |
+| CURRENT_SEEDED_ROWS | 6123 | Hàng planned mới đã có ý định riêng. |
+| RESERVED_CAPACITY | 3394 | HARD_CAPACITY trừ legacy và seed — chỉ dành cho chủ đề MỚI thật. |
+| MISSING_VALID_TOPIC_SPACE | 857 | Thiếu so với EDITORIAL_TARGET — BÁO THIẾU, không đệm. |
 
 Lưu ý trung thực: 483 (legacy) + 6980 (EDITORIAL_TARGET) = 7463 < HARD_CAPACITY 10000. Taxonomy hiện tại KHÔNG THỂ đạt 10.000 hàng. Muốn tăng phải mở rộng seed bằng chủ đề thật (khác biệt ý định, không hoán đổi tên/từ). Đạt HARD_CAPACITY không phải điều kiện hoàn thành của matrix; điều kiện là mọi hàng đều hợp lệ và chống trùng PASS.
 
@@ -19,10 +19,10 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 
 ## Tổng quan
 
-- Tổng hàng: 6584
+- Tổng hàng: 6606
 - Legacy EXISTING: 473 (giữ nguyên URL/mapping, không đổi ID)
 - Legacy REVIEW: 10 (giữ nguyên trạng thái, không tự PASS)
-- PLANNED mới: 26
+- PLANNED mới: 48
 - Năng lực danh nghĩa cũ: 10.000 hàng; tổng planned_target trong taxonomy: 6980
 
 ## Chống trùng (đã kiểm máy, tất cả PASS)
@@ -33,7 +33,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 
 ## Chênh lệch với chỉ tiêu — BÁO THIẾU, KHÔNG ĐỆM
 
-Seed chỉ đăng ký được 26 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
+Seed chỉ đăng ký được 48 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
 
 | Child | PLANNED đã có | planned_target (seed taxonomy) |
 |---|---|---|
@@ -66,20 +66,20 @@ Seed chỉ đăng ký được 26 hàng có giá trị riêng (mỗi hàng một
 | C-QUY-DINH | 0 | 150 |
 | C-DIEM-DEN | 6 | 170 |
 | C-BAO-TANG | 5 | 90 |
-| C-PHO-CO | 1 | 110 |
+| C-PHO-CO | 2 | 110 |
 | C-HO-TAY | 0 | 100 |
-| C-LONG-BIEN | 1 | 110 |
+| C-LONG-BIEN | 2 | 110 |
 | C-NGOAI-THANH | 3 | 110 |
 | C-CD-NOI-THANH | 0 | 100 |
 | C-CD-CUOI-TUAN | 0 | 130 |
 | C-CD-MAI-CHAU | 0 | 80 |
 | C-CD-MOC-CHAU | 0 | 80 |
-| C-CD-HA-GIANG | 0 | 80 |
-| C-CD-PHO-BAC | 0 | 90 |
+| C-CD-HA-GIANG | 1 | 80 |
+| C-CD-PHO-BAC | 9 | 90 |
 | C-KY-NANG-CO-BAN | 0 | 180 |
 | C-KY-NANG-TINH-HUONG | 1 | 180 |
 | C-KY-NANG-THOI-TIET | 0 | 150 |
-| C-KY-NANG-CHO-DO | 0 | 130 |
+| C-KY-NANG-CHO-DO | 1 | 130 |
 | C-KY-NANG-GUI-XE | 0 | 120 |
 | C-KY-NANG-SUC-KHOE | 0 | 110 |
 | C-HD-GIA | 1 | 90 |
@@ -90,6 +90,6 @@ Seed chỉ đăng ký được 26 hàng có giá trị riêng (mỗi hàng một
 | C-HD-NGUOI-MOI | 0 | 90 |
 | C-THUE-DOI-TUONG | 0 | 80 |
 | C-THUE-DIA-DIEM | 0 | 70 |
-| C-XE-LUA-CHON | 2 | 80 |
-| C-XE-KHAC-PHUC | 0 | 90 |
+| C-XE-LUA-CHON | 4 | 80 |
+| C-XE-KHAC-PHUC | 7 | 90 |
 | C-XE-SO-SANH | 0 | 90 |

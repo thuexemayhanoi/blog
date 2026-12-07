@@ -63995,6 +63995,25 @@
           "audience": "người Hà Nội và khách muốn xem Lễ hội Thiết kế Sáng tạo 2026 trong phố cổ bằng xe máy",
           "location_scope": "Hà Nội",
           "word_target": 1300
+        },
+        {
+          "title": "Tháp Bút, Đài Nghiên và cổng Đắc Nguyệt theo thứ tự nào?",
+          "intent": "Giúp khách đọc thứ tự cổng, tháp, đài, cầu và cổng trên đảo từ hồ sơ di tích. Phân biệt vật đứng ngoài với hạng mục sau cầu, tra phạm vi vào cửa và giờ theo thông báo.",
+          "kw": "Tháp Bút Đài Nghiên và cổng Đắc Nguyệt",
+          "kw2": [
+            "đi bộ qua cầu Thê Húc",
+            "nghi môn nội đền Ngọc Sơn",
+            "biểu tượng bút và nghiên ven hồ"
+          ],
+          "links": [
+            "/du-lich/pho-co/",
+            "/du-lich/",
+            "/du-lich/2026/10/15/thap-hoa-phong-va-buu-dien-bo-ho-dao-phia-dong-ho-guom-bang-xe-may-va-cho-dung/"
+          ],
+          "subtopic": "ngoc-son-study-symbols-path",
+          "audience": "Khách đã gửi xe ở Hoàn Kiếm muốn nhận các mốc khi đi bộ",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -67284,6 +67303,25 @@
           ],
           "subtopic": "long-bien-thuong-hoi-two-buildings",
           "audience": "Khách đi xe máy muốn đến đúng cụm di tích ở Long Biên",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Đền Hạ và Cố viên ngoài đê ở Phù Đổng có phải một điểm?",
+          "intent": "Dùng hồ sơ để phân biệt Đền Hạ còn gọi Đền Mẫu với Cố viên trên đất bãi, mô tả mối liên hệ với truyện làng Gióng. Hỏi lối đi bộ và điều kiện đường bãi theo ngày.",
+          "kw": "Đền Hạ và Cố viên Phù Đổng",
+          "kw2": [
+            "Đền Mẫu ngoài đê sông Đuống",
+            "vườn cà làng Gióng",
+            "miếu Cố viên"
+          ],
+          "links": [
+            "/du-lich/long-bien/",
+            "/du-lich/",
+            "/du-lich/2026/10/16/chua-kien-so-canh-den-phu-dong-noi-khoi-dau-thien-phai-vo-ngon-thong-va-cach-ghe/"
+          ],
+          "subtopic": "phu-dong-den-ha-and-co-vien",
+          "audience": "Khách đi cụm Phù Đổng muốn phân biệt hai điểm ngoài đê",
           "location_scope": "Hà Nội",
           "word_target": 1200
         }
@@ -76266,6 +76304,25 @@
           "audience": "người mới bắt đầu chạy vòng Hà Giang bằng xe máy thuê",
           "location_scope": "Hà Nội",
           "word_target": 1300
+        },
+        {
+          "title": "Tết Khu Cù Tê ở Hoàng Su Phì có cùng ngày ở các bản?",
+          "intent": "Hiểu sự khác biệt mốc âm lịch của các bản qua hồ sơ Cục Di sản; tra lại lịch đương thời và xin phép trước khi dự hay chụp ảnh. Giữ tên cụ thể cho từng bản, không suy chương trình du lịch chung tại vùng ruộng.",
+          "kw": "Tết Khu Cù Tê có cùng ngày ở các bản",
+          "kw2": [
+            "người La Chí Hoàng Su Phì",
+            "lịch âm Khu Cù Tê",
+            "hỏi phần sinh hoạt mở cho khách"
+          ],
+          "links": [
+            "/cung-duong/ha-giang/",
+            "/cung-duong/",
+            "/cung-duong/2026/10/14/xang-cho-vong-cung-ha-giang-uoc-luong-bao-nhieu-lit-va-do-o-thi-tran-nao/"
+          ],
+          "subtopic": "hoang-su-phi-khu-cu-te",
+          "audience": "Khách cung Hà Giang gặp tên Khu Cù Tê cần tra đúng bản và ngày",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -77325,6 +77382,177 @@
           "audience": "người ở Hà Nội muốn đi xe máy lên Bắc Sơn mùa quýt chín và chở quýt về làm quà Tết",
           "location_scope": "Hà Nội",
           "word_target": 1300
+        },
+        {
+          "title": "Chùa Nhất Trụ ở Hoa Lư: tìm đúng cột kinh đá năm 995",
+          "intent": "Dùng hồ sơ Cục Di sản nhận đúng chùa Nhất Trụ trong Cố đô Hoa Lư và cột kinh dựng năm 995, giải thích vì sao tên Một Cột xuất hiện trong tư liệu. Hỏi lối tham quan thực tế, không nhập với chùa cùng tên tại Hà Nội.",
+          "kw": "cột kinh đá chùa Nhất Trụ Hoa Lư",
+          "kw2": [
+            "chùa Một Cột Hoa Lư",
+            "cột kinh trước sân",
+            "di tích Nhất Trụ Ninh Bình"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/thue-xe/2026/10/15/mot-tuan-vong-dong-bang-bang-xe-may-thue-tu-ha-noi-pho-hien-chua-keo-den-tran-na/"
+          ],
+          "subtopic": "hoa-lu-nhat-tru-pillar-995",
+          "audience": "Người lên lịch xe máy đi Hoa Lư muốn xem hiện vật đúng chỗ",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Thanh Hư động ở Côn Sơn là thung lũng hay hang đá?",
+          "intent": "Dùng hồ sơ Cục Di sản để đọc chữ động theo không gian thung lũng giữa hai núi, đặt vị trí suối, cầu, nền nhà và đền. Hỏi lối đi bộ hiện mở và tránh hứa có lối xuống một hang.",
+          "kw": "Thanh Hư động ở Côn Sơn là thung lũng",
+          "kw2": [
+            "suối Côn Sơn và núi Ngũ Nhạc",
+            "dấu nền nhà Trần Nguyên Đán",
+            "cầu Thấu Ngọc"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/thue-xe/2026/10/15/mot-tuan-vong-dong-bang-bang-xe-may-thue-tu-ha-noi-pho-hien-chua-keo-den-tran-na/"
+          ],
+          "subtopic": "con-son-thanh-hu-dong-place",
+          "audience": "Người chọn điểm xem ở Côn Sơn tưởng Thanh Hư là một hang sâu",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Hai tam quan chùa Keo Vũ Thư nằm hai bên hồ nào?",
+          "intent": "Đọc tuyến kiến trúc từ sân lát đá đến tam quan ngoại, hồ vuông rồi tam quan nội. Dùng cấu kiện bộ cửa gỗ để nhận đúng lớp cổng, xác nhận đợt tu bổ và khả năng tiếp cận khi đến.",
+          "kw": "tam quan nội và ngoại chùa Keo Vũ Thư",
+          "kw2": [
+            "hồ vuông chùa Keo",
+            "bộ cửa gỗ trung quan",
+            "đi bộ qua lớp cổng"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/cung-duong/2026/10/13/chua-keo-thai-binh-hay-chua-keo-hanh-thien-di-xe-may-tu-ha-noi-chon-noi-nao/"
+          ],
+          "subtopic": "chua-keo-inner-outer-gates",
+          "audience": "Khách đã chọn chùa Keo Vũ Thư và muốn hiểu bố cục từ cổng",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Tích Thiện am và tháp Cửu phẩm ở chùa Bút Tháp nằm đâu?",
+          "intent": "Tách tên gian kiến trúc Tích Thiện am và hiện vật tháp được ghi bên trong, đọc cấu trúc ba tầng từ hồ sơ. Nhắc xác nhận khu vực quan sát, giữ khoảng cách và không chạm hay thử làm chuyển động hiện vật.",
+          "kw": "Tích Thiện am và tháp Cửu phẩm chùa Bút Tháp",
+          "kw2": [
+            "tòa ba tầng Bút Tháp",
+            "Cửu phẩm liên hoa",
+            "quan sát kiến trúc gỗ Bút Tháp"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/xe-may/2026/10/17/yamaha-sirius-di-chua-dau-chua-but-thap-o-thuan-thanh-duong-lien-tinh-duong-lang/"
+          ],
+          "subtopic": "but-thap-tich-thien-am-cuu-pham",
+          "audience": "Khách Bút Tháp muốn nhận đúng am và hiện vật khi có thể xem",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Tháp Hòa Phong ở chùa Dâu vì sao còn ba tầng?",
+          "intent": "Phân biệt ghi chép tháp chín tầng thời Trần với kiến trúc ba tầng theo hồ sơ, nhận vị trí giữa sân. Đối chiếu tên giống Tháp Hòa Phong ở Hà Nội, tránh suy cơ chế mất tầng khi hồ sơ không xác nhận.",
+          "kw": "tháp Hòa Phong chùa Dâu còn ba tầng",
+          "kw2": [
+            "tháp giữa sân chùa Dâu",
+            "tháp thời Lê Trung Hưng",
+            "phân biệt tháp Hòa Phong bờ Hồ"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/du-lich/2026/10/15/thap-hoa-phong-va-buu-dien-bo-ho-dao-phia-dong-ho-guom-bang-xe-may-va-cho-dung/"
+          ],
+          "subtopic": "chua-dau-hoa-phong-towers",
+          "audience": "Người đọc hai cách mô tả chiều cao và số tầng tháp ở chùa Dâu",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Đình Nông Lục ở Bắc Sơn dựng sàn gỗ khác đình đồng bằng ra sao?",
+          "intent": "Dùng hồ sơ Cục Di sản mô tả cao độ sàn, mái và vị trí gần đường tỉnh 241, giải thích cách nhìn bên ngoài và vai trò địa điểm trong cụm di tích. Hỏi lối vào và địa chỉ xã hiện hành trước khi đi.",
+          "kw": "sàn gỗ đình Nông Lục Bắc Sơn",
+          "kw2": [
+            "đình Nông Lục kiểu nhà sàn",
+            "di tích khởi nghĩa Bắc Sơn",
+            "đường tỉnh 241"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/thue-xe/2026/10/15/mot-tuan-vong-dong-bang-bang-xe-may-thue-tu-ha-noi-pho-hien-chua-keo-den-tran-na/"
+          ],
+          "subtopic": "bac-son-nong-luc-stilt-hall",
+          "audience": "Khách chạy xe lên Bắc Sơn muốn xem một đình gỗ địa phương",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Hai nhà bia Mao Điền dựng năm nào và khắc thông tin gì?",
+          "intent": "Dùng hồ sơ xác định năm 2002, hai bia giới thiệu lịch sử và 12 bia đề danh theo nguồn; phân biệt mốc dựng nhà bia với thời điểm hình thành Văn miếu trấn. Hỏi sơ đồ trước khi ghé.",
+          "kw": "hai nhà bia tiến sĩ Văn miếu Mao Điền",
+          "kw2": [
+            "bia đề danh trấn Hải Dương",
+            "hai nhà bia năm 2002",
+            "phân biệt nhà bia với Văn miếu"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/thue-xe/2026/10/15/thue-xe-may-mot-ngay-di-van-mieu-mao-dien-theo-quoc-lo-5-xem-nha-bia-tien-si-va/"
+          ],
+          "subtopic": "mao-dien-2002-steles",
+          "audience": "Khách đã chọn Mao Điền và muốn đọc nhà bia đúng thứ tự",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Đình Thổ Tang: xem ván nong chạm ở phần mái nào?",
+          "intent": "Giải thích vị trí kẻ và ván nong trong Đại bái theo hồ sơ, dùng ảnh và mô tả để biết chi tiết nhìn từ dưới. Tách chuyện vị thần Lân Hổ với niên đại cấu kiện, tránh nói giờ mở chưa có nguồn.",
+          "kw": "chạm ván nong đình Thổ Tang",
+          "kw2": [
+            "kẻ và ván nong Thổ Tang",
+            "Lân Hổ ở đình Thổ Tang",
+            "bố cục Đại bái"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/du-lich/2026/12/07/dinh-chau-mai-o-dan-hoa-xem-cong-tu-tru-va-cham-go/"
+          ],
+          "subtopic": "tho-tang-carvings-vannong",
+          "audience": "Khách đi xe máy ghé Thổ Tang quan tâm chạm gỗ",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Ngày Thìn tháng Giêng ở Tả Van: tra lịch hội Roóng Poọc thế nào?",
+          "intent": "Giải nghĩa mốc truyền thống ngày Thìn tháng Giêng và vì sao cần xem công bố từng năm. Nêu tục xuống đồng và tôn trọng không gian nghi lễ. Hỏi hoạt động mở cho khách và điều kiện đường từ Sa Pa.",
+          "kw": "lịch hội Roóng Poọc Tả Van theo ngày Thìn",
+          "kw2": [
+            "hội xuống đồng người Giáy",
+            "ngày Thìn tháng Giêng",
+            "nhận đúng Tả Van Giáy"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-pho-bac/",
+            "/cung-duong/",
+            "/thue-xe/2026/10/15/mot-tuan-di-hoi-dau-xuan-thang-gieng-quanh-ha-noi-chia-ngay-chua-huong-den-soc-h/"
+          ],
+          "subtopic": "ta-van-roong-pooc-calendar",
+          "audience": "Khách đi xe máy muốn xác nhận lịch hội trước khi lên đường",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -85771,6 +85999,25 @@
           "subtopic": "ride-so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao",
           "audience": "Người sử dụng xe máy cần hướng dẫn thao tác",
           "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biểu tượng PRELOAD trên Africa Twin có mấy kiểu chở?",
+          "intent": "Giải thích bảng bốn dạng người lái, hành lý và người ngồi sau của các mã được hỗ trợ, tách lựa chọn tải trước khỏi thông số tải trọng. Dùng sổ để xác định đúng nhóm bản và kiểm trước khi chạy.",
+          "kw": "biểu tượng PRELOAD Africa Twin chở người và hành lý",
+          "kw2": [
+            "tải trước điện tử CRF1100",
+            "bốn biểu tượng người và hành lý",
+            "phân biệt preload với tải cho phép"
+          ],
+          "links": [
+            "/ky-nang/cho-do-va-hanh-ly/",
+            "/ky-nang/",
+            "/ky-nang/2026/12/06/so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao/"
+          ],
+          "subtopic": "africa-twin-preload-passenger-icons",
+          "audience": "Người chuẩn bị đi hai người trên Africa Twin có giảm xóc điện tử",
+          "location_scope": "Hà Nội",
           "word_target": 1200
         }
       ]
@@ -98998,6 +99245,44 @@
           "audience": "Người mới dùng R15M muốn hiểu tại sao tính năng không sẵn mọi lúc",
           "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Bóp tay côn trên CBR500R E-Clutch thì đèn tắt vì sao?",
+          "intent": "Chỉ giải thích hiện tượng tạm ngừng khi can thiệp tay côn và điều kiện hệ thống trở lại theo sổ, tách xe đứng yên với xe đang lăn. Hướng dẫn quan sát ở nơi đỗ và ghi lại nếu đèn không trở lại.",
+          "kw": "CBR500R E-Clutch tạm ngừng khi bóp côn",
+          "kw2": [
+            "đèn tự động điều khiển côn CBR500R",
+            "E-Clutch sau khi thả tay côn",
+            "tác động tay côn thủ công"
+          ],
+          "links": [
+            "/xe-may/chon-loai-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/tay-con-honda-winner-r-nhan-biet-hanh-trinh-tu-do/"
+          ],
+          "subtopic": "cbr500r-eclutch-manual-override",
+          "audience": "Người mới dùng CBR500RAC muốn xác định đèn côn tắt tạm thời",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Rebel 1100 đã bật cruise control hay đã lưu tốc độ?",
+          "intent": "Đọc chỉ báo chính khi hệ thống sẵn sàng và số tốc độ đặt trước khi điều kiện được đáp ứng. Nêu khác biệt dải số bản côn và DCT, giới hạn theo tài liệu, tránh chỉ đường đạt ngưỡng tốc độ.",
+          "kw": "Rebel 1100 cruise control đã lưu tốc độ",
+          "kw2": [
+            "đèn chính điều khiển hành trình Rebel 1100",
+            "tốc độ đặt trước CMX1100",
+            "số vận hành DCT và bản côn"
+          ],
+          "links": [
+            "/xe-may/chon-loai-xe/",
+            "/xe-may/",
+            "/xe-may/2026/10/16/xe-may-dien-tu-chay-hoac-tu-giu-ga-phan-biet-che-do-ga-tu-dong-voi-loi-tay-ga-va/"
+          ],
+          "subtopic": "rebel-cruise-main-vs-set",
+          "audience": "Người xem bảng đồng hồ Rebel muốn biết xe đã lưu tốc độ hay chưa",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -100229,6 +100514,139 @@
           ],
           "subtopic": "cbr150r-dash-in-gear-position-display",
           "audience": "Người đi CBR150R nhìn dấu gạch ở ô báo số cần biết đó là tín hiệu nào",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Gold Wing hiện dấu gạch, đèn non lốp hay đèn TPMS?",
+          "intent": "Dùng sổ để tách ba dấu hiệu gồm FR/RR chưa hiện khi chậm, đèn lốp thấp và đèn TPMS lỗi hệ thống. Chỉ cách kiểm áp suất lúc nguội, xử lý an toàn và lấy đúng mã Việt Nam.",
+          "kw": "Gold Wing dấu gạch và đèn TPMS",
+          "kw2": [
+            "áp suất FR RR trên Gold Wing",
+            "đèn áp suất thấp và lỗi TPMS",
+            "kiểm lốp nguội Honda"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/den-abs-sang-sau-thay-lop-ghi-nhan-gi-truoc-khi-di-kiem-tra/"
+          ],
+          "subtopic": "gold-wing-fr-rr-tpms-three-readings",
+          "audience": "Chủ Honda Gold Wing muốn đọc màn hình lốp trước chuyến đi",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Gold Wing báo OPEN: kiểm cốp sau hay hộp hông?",
+          "intent": "Từ sổ Honda phân biệt đèn OPEN và biểu tượng vị trí hộp tùy kiểu, kiểm nắp hông và cốp được khóa khi đang đỗ. Không xử lý bằng lực mạnh hay suy máy báo lỗi khi nắp còn mở.",
+          "kw": "Gold Wing báo OPEN cốp sau và hộp hông",
+          "kw2": [
+            "biểu tượng cốp sau Gold Wing",
+            "đèn hộp hông mở",
+            "kiểm nắp trước khi chạy"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/tam-ngan-cop-honda-air-blade-de-lam-gi-va-mo-the-nao/"
+          ],
+          "subtopic": "gold-wing-open-luggage-icons",
+          "audience": "Chủ Gold Wing thấy chỉ báo OPEN sau khi xếp hành lý",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Đèn HSA Gold Wing màu trắng hay hổ phách: đọc thế nào?",
+          "intent": "Tách chỉ báo trắng lúc dừng với chỉ báo hổ phách có thể là lỗi khi đang chạy theo sổ. Hướng dẫn xác nhận đúng đèn và giữ xe bằng phanh, không khuyên thử hệ thống trên dốc thật.",
+          "kw": "đèn HSA Gold Wing màu trắng và hổ phách",
+          "kw2": [
+            "hỗ trợ khởi hành dốc Gold Wing",
+            "đèn HSA sáng khi dừng",
+            "đèn HSA vàng khi xe chạy"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/den-ap-suat-dau-thap-honda-adv350-sang-can-lam-gi/"
+          ],
+          "subtopic": "gold-wing-hsa-lamp-white-amber",
+          "audience": "Người dùng Gold Wing muốn hiểu hai màu đèn hỗ trợ khởi hành ngang dốc",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Rebel 1100 DCT nhả phanh đỗ rồi cần kiểm gì?",
+          "intent": "Từ sổ Rebel xác định đèn báo và cần riêng trên nhóm CMX1100D/D2/D3, kiểm đèn tắt và bánh đã nhả trước khi đi. Khi cần hoặc nút kẹt, giữ xe an toàn và không coi bật đèn là đã nhả.",
+          "kw": "đèn phanh đỗ Rebel 1100 DCT",
+          "kw2": [
+            "cần phanh đỗ CMX1100D",
+            "nút nhả phanh Rebel",
+            "bánh sau vẫn dính phanh"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/lay-khoa-phanh-sau-honda-vision-gai-va-nha-luc-nao/"
+          ],
+          "subtopic": "rebel-dct-parking-brake-lamp",
+          "audience": "Chủ Rebel DCT cần xác nhận phanh đỗ đã nhả",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Africa Twin còn báo tắt ABS bánh sau sau khi dừng?",
+          "intent": "Tra sổ Honda để hiểu trạng thái CANCEL còn giữ nếu chỉ ngắt máy bằng công tắc, cách xác nhận ACTIVE qua chế độ đường thường và khởi động khóa đúng quy trình. Không hướng dẫn cố tình vô hiệu ABS.",
+          "kw": "đèn tắt ABS bánh sau Africa Twin",
+          "kw2": [
+            "ABS RR Africa Twin",
+            "khác công tắc ngắt máy và khóa điện",
+            "kiểm ACTIVE trước đường thường"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/den-abs-honda-winner-r-sang-khi-mo-khoa-va-khi-dang-chay/"
+          ],
+          "subtopic": "africa-twin-rear-abs-reset-on-road",
+          "audience": "Người đi Africa Twin muốn xác nhận ABS hai bánh trước khi chạy đường thường",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Đèn HESD Fireblade SP sáng khi đang chạy báo gì?",
+          "intent": "Đọc biểu tượng HESD và vị trí trên các kiểu màn hình theo sổ, phân biệt đèn giảm chấn tay lái với đèn ABS và kiểm soát lực kéo. Theo chỉ dẫn hãng giảm tốc và nhờ kiểm tra, không tự chỉnh hoặc thử tốc độ.",
+          "kw": "đèn HESD Fireblade SP sáng",
+          "kw2": [
+            "HESD Honda CBR1000RR-R",
+            "đèn giảm chấn tay lái",
+            "phân biệt HESD và ABS"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/den-abs-honda-winner-r-sang-khi-mo-khoa-va-khi-dang-chay/"
+          ],
+          "subtopic": "fireblade-hesd-warning",
+          "audience": "Người dùng Fireblade SP gặp đèn HESD lần đầu",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Đèn ECO Honda GB350S không sáng: kiểm cài đặt nào?",
+          "intent": "Dựa vào mục ECO Indicator Setting để xem bật/tắt đèn ECO, giải thích đây là cài đặt hiển thị, đọc theo điều kiện mô tả trong sổ. Hướng dẫn xác minh lúc đỗ và phân biệt với đèn MIL.",
+          "kw": "đèn ECO Honda GB350S không sáng",
+          "kw2": [
+            "cài đặt đèn ECO GB350S",
+            "nút SEL SET trên GB350S",
+            "phân biệt ECO với đèn lỗi"
+          ],
+          "links": [
+            "/xe-may/xu-ly-su-co-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+          ],
+          "subtopic": "gb350s-eco-display-option",
+          "audience": "Chủ GB350S nhận xe cũ muốn biết vì sao không thấy đèn ECO",
           "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
         }
