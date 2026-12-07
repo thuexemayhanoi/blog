@@ -1,0 +1,161 @@
+{
+  "article_id": "BLG-06585",
+  "status": "WRITING",
+  "title": "Tháp Bút, Đài Nghiên và cổng Đắc Nguyệt theo thứ tự nào?",
+  "intent": "Giúp khách đọc thứ tự cổng, tháp, đài, cầu và cổng trên đảo từ hồ sơ di tích. Phân biệt vật đứng ngoài với hạng mục sau cầu, tra phạm vi vào cửa và giờ theo thông báo.",
+  "primary_keyword": "Tháp Bút Đài Nghiên và cổng Đắc Nguyệt",
+  "secondary_keywords": [
+    "đi bộ qua cầu Thê Húc",
+    "nghi môn nội đền Ngọc Sơn",
+    "biểu tượng bút và nghiên ven hồ"
+  ],
+  "group": "DU-LICH",
+  "taxonomy": {
+    "parent_id": "P-DU-LICH",
+    "parent_hub": "Du lịch Hà Nội",
+    "parent_hub_url": "/du-lich/",
+    "child_id": "C-PHO-CO",
+    "child_hub": "Phố cổ Hoàn Kiếm",
+    "child_hub_url": "/du-lich/pho-co/"
+  },
+  "expected_url": "/du-lich/2026/12/07/thap-but-dai-nghien-va-cong-dac-nguyet-theo-thu-tu-nao/",
+  "output_path": "_posts/{date}-thap-but-dai-nghien-va-cong-dac-nguyet-theo-thu-tu-nao.md",
+  "draft_path": "_drafts/2026-12-07-thap-but-dai-nghien-va-cong-dac-nguyet-theo-thu-tu-nao.md",
+  "canonical_url": "/du-lich/2026/12/07/thap-but-dai-nghien-va-cong-dac-nguyet-theo-thu-tu-nao/",
+  "internal_links_matrix": [
+    "/du-lich/pho-co/",
+    "/du-lich/",
+    "/du-lich/2026/10/15/thap-hoa-phong-va-buu-dien-bo-ho-dao-phia-dong-ho-guom-bang-xe-may-va-cho-dung/"
+  ],
+  "commercial_intent": "low",
+  "cannibalization_key": "thap but ai nghien va cong ac nguyet",
+  "word_target": 1200,
+  "business_facts": {
+    "source": "data/business-facts.json",
+    "approved_pricing": {
+      "Honda Wave": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": "2000000 - 3000000"
+      },
+      "Honda Vision": {
+        "day": 200000,
+        "week": 1000000,
+        "month": "1800000 - 2000000",
+        "deposit": "4000000 - 5000000"
+      },
+      "Honda Air Blade": {
+        "day": 200000,
+        "week": 1000000,
+        "month": 1500000,
+        "deposit": 3000000
+      },
+      "Honda Click / Yamaha Mio": {
+        "day": 150000,
+        "week": 700000,
+        "month": "900000 - 1200000",
+        "deposit": 2000000
+      },
+      "Xe tay ga 50cc": {
+        "day": 200000,
+        "week": null,
+        "month": null,
+        "note": "Giá tuần và tháng: báo giá riêng",
+        "deposit": 4000000
+      },
+      "Xe máy điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      },
+      "Xe đạp điện": {
+        "day": null,
+        "week": null,
+        "month": null,
+        "note": "Liên hệ Nguyễn Tú để kiểm tra giá hiện tại",
+        "deposit": "Xác nhận theo mẫu xe"
+      }
+    },
+    "verified_facts": {
+      "brand": "Nguyễn Tú",
+      "display_name": "Thuê Xe Máy Hà Nội Nguyễn Tú",
+      "address": "112 Nguyễn Văn Cừ, Bồ Đề, Long Biên, Hà Nội, Việt Nam",
+      "phone": "0942 467 674",
+      "hours": "09:00 - 21:00",
+      "main_website": "https://thuexemaynguyentu.com/",
+      "vehicle_types": [
+        "Xe số",
+        "Xe tay ga",
+        "Xe 50cc",
+        "Xe máy điện",
+        "Xe đạp điện"
+      ]
+    },
+    "forbidden_claims": [
+      "khuyến mại, giảm giá",
+      "phí giao xe cố định",
+      "số lượng khách đã phục vụ",
+      "số năm kinh nghiệm",
+      "xếp hạng, top, giải thưởng",
+      "cam kết hoàn tiền, bảo hành",
+      "hỗ trợ 24/7",
+      "đánh giá khách hàng bịa"
+    ]
+  },
+  "source_required": false,
+  "legal_risk": "none",
+  "research_class": "B",
+  "internal_link_candidates": [
+    {
+      "id": "BLG-00001",
+      "title": "Gợi ý khám phá Hà Nội bằng xe máy cho người mới",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/13/goi-y-kham-pha-ha-noi-bang-xe-may-cho-nguoi-moi/"
+    },
+    {
+      "id": "BLG-00022",
+      "title": "Gia Lâm và ven sông Hồng bằng xe máy: đường đê, đồng ruộng và làng gốm",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/kham-pha-gia-lam-va-ven-song-hong-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00023",
+      "title": "Khám phá khu Ba Đình bằng xe máy: điểm đến và lưu ý gửi xe quanh khu di tích",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/kham-pha-khu-ba-dinh-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00024",
+      "title": "Khám phá khu Hoàn Kiếm bằng xe máy: lịch trình, gửi xe và những trải nghiệm đáng giá",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/kham-pha-khu-hoan-kiem-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00025",
+      "title": "Khám phá khu Tây Hồ bằng xe máy: đường ven hồ và những thời điểm đẹp nhất",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/kham-pha-khu-tay-ho-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00026",
+      "title": "Khám phá Phố Cổ Hà Nội bằng xe máy: cách đi, gửi xe và thời điểm hợp lý",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/18/kham-pha-pho-co-ha-noi-bang-xe-may/"
+    },
+    {
+      "id": "BLG-00107",
+      "title": "Chở bánh kẹo đi hội làng",
+      "url": "/chia%20s%E1%BA%BB/2026/09/19/cho-banh-keo-dai-hoi-lang-xom/"
+    },
+    {
+      "id": "BLG-00231",
+      "title": "Lịch trình khám phá Hà Nội một tuần bằng xe máy thuê",
+      "url": "/du%20l%E1%BB%8Bch/2026/09/19/du-lich-ha-noi-mot-tuan-bang-xe-may/"
+    }
+  ],
+  "qa_thresholds": {
+    "quality_min": 75,
+    "seo_min": 70,
+    "business_fact": "PASS",
+    "legal": "NOT_REQUIRED"
+  },
+  "matrix_row_sha256": "469c6c9d80feaf94beff01da86a02ee9c9cf9d48e6b5e894d814761e6f4bfea4",
+  "notes": "Writer ngoài viết draft đúng draft_path, tuân theo docs/ARTICLE-RULES.md, docs/SOURCE-RESEARCH.md, docs/INTERNAL-LINKING.md, docs/QUALITY-RUBRIC.md. QA op chấm deterministic; publish chỉ qua publish-gate.py."
+}
