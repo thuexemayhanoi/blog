@@ -1,0 +1,303 @@
+{
+  "_meta": {
+    "source": "Sổ Honda ADV350, Dat Bike ERA và hồ sơ thành phố Hà Nội; rà theo cụm liên quan trên main 0ef1e4c3d",
+    "sources": [
+      "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf",
+      "https://dat.bike/huong-dan-su-dung-xe-era/",
+      "https://hanoi.gov.vn/di-tich-danh-thang/di-tich-quoc-gia-dinh-lang-gie-ha-huyen-phu-xuyen-42839551.htm",
+      "https://luatvietnam.vn/co-cau-to-chuc/nghi-quyet-1656-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-ha-noi-403020-d1.html",
+      "https://hanoi.gov.vn/di-tich-danh-thang/di-tich-dinh-den-phuc-thuy-huyen-thanh-oai-42839553.htm",
+      "https://hanoi.gov.vn/di-tich-danh-thang/di-tich-lich-su-dinh-lang-chau-mai-huyen-thanh-oai-42838827.htm",
+      "https://hanoi.gov.vn/tin-tuc-su-kien-noi-bat/thong-tin-chi-dao-dieu-hanh-cua-ubnd-thanh-pho-chu-tich-ubnd-thanh-pho-ha-noi-ngay-04-12-2026-4261204184426365.htm",
+      "https://danhoa.hanoi.gov.vn/gioi-thieu-chung",
+      "https://danhoa.hanoi.gov.vn/di-tich-lich-su-va-van-hoa/dan-hoa-hoan-thanh-gan-52-ma-qr-gioi-thieu-di-tich-lich-su-van-hoa-2765260518184116068.htm",
+      "https://danhoa.hanoi.gov.vn/van-hoa-y-te-giao-duc/dinh-mieu-que-son-2765260514235643133.htm"
+    ],
+    "qa_decisions": {
+      "codex-adv350-emergency-stop-signal": {
+        "source": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "reason": "Sổ có hành vi tự động và điều kiện riêng; kho không có bài về tín hiệu trên ADV350, các bài xi nhan và ABS giải quyết thao tác/sự cố khác."
+      },
+      "codex-adv350-oil-pressure-warning": {
+        "source": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "reason": "Sổ có quy trình dừng xe cụ thể cho ADV350; BLG-06518 nói cài nhắc trên SH Mode, không xử lý cảnh báo áp suất dầu."
+      },
+      "codex-adv350-trunk-lamp-auto-off": {
+        "source": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "reason": "Sổ trang 112 có hai thời lượng và điều khiển tương ứng. BLG-06480 cùng cốp nhưng nói tải, giá sau và dung tích; không mô tả đèn."
+      },
+      "codex-era-integrated-charging-motor-noise": {
+        "source": [
+          "https://dat.bike/huong-dan-su-dung-xe-era/"
+        ],
+        "reason": "BLG-05025 nói quạt/tiếng rè ở bộ sạc ngoài. ERA sạc tích hợp, tài liệu ghi rõ hành vi khác và cảnh báo còi riêng; BLG-06526 chọn công suất, không chẩn đoán âm."
+      },
+      "codex-era-dash-distance-since-charge-vs-range": {
+        "source": [
+          "https://dat.bike/huong-dan-su-dung-xe-era/"
+        ],
+        "reason": "HOLD_G1: nguồn và ý định xác nhận được, nhưng phân bổ C-XE-DIEN lên 219/218 nếu đưa cả hai đề ERA. Giữ nguyên taxonomy và ngưỡng; không tính là đề đã duyệt đủ điều kiện nạp."
+      },
+      "codex-dinh-gie-ha-phu-xuyen": {
+        "source": [
+          "https://hanoi.gov.vn/di-tich-danh-thang/di-tich-quoc-gia-dinh-lang-gie-ha-huyen-phu-xuyen-42839551.htm",
+          "https://luatvietnam.vn/co-cau-to-chuc/nghi-quyet-1656-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-ha-noi-403020-d1.html"
+        ],
+        "reason": "Kho có Quốc lộ 1A và làng cỏ tế nhưng không có đình Giẽ Hạ. Hồ sơ thành phố nêu hồ, bia và bức cốn, nghị quyết đối chiếu đúng xã Phú Yên cũ."
+      },
+      "codex-phuc-thuy-dinh-den-hanoi": {
+        "source": [
+          "https://hanoi.gov.vn/di-tich-danh-thang/di-tich-dinh-den-phuc-thuy-huyen-thanh-oai-42839553.htm",
+          "https://luatvietnam.vn/co-cau-to-chuc/nghi-quyet-1656-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-ha-noi-403020-d1.html",
+          "https://danhoa.hanoi.gov.vn/gioi-thieu-chung"
+        ],
+        "reason": "Không có bài trùng điểm. Hồ sơ chính thức xác nhận hai vị trí khác nhau; BLG-04743 nói đền Nội Bình Đà, một điểm khác."
+      },
+      "codex-chau-mai-communal-house-carvings": {
+        "source": [
+          "https://hanoi.gov.vn/di-tich-danh-thang/di-tich-lich-su-dinh-lang-chau-mai-huyen-thanh-oai-42838827.htm",
+          "https://luatvietnam.vn/co-cau-to-chuc/nghi-quyet-1656-nq-ubtvqh15-2025-sap-xep-don-vi-hanh-chinh-cap-xa-ha-noi-403020-d1.html",
+          "https://danhoa.hanoi.gov.vn/gioi-thieu-chung"
+        ],
+        "reason": "Kho chưa có Châu Mai; hồ sơ có chi tiết cổng và chạm động vật vùng đồng chiêm. Đề Phúc Thụy xử lý định vị hai điểm khác nhau, không dùng lại trang xem kiến trúc Châu Mai."
+      },
+      "codex-hanoi-20h03-dec19-local-tribute": {
+        "source": [
+          "https://hanoi.gov.vn/tin-tuc-su-kien-noi-bat/thong-tin-chi-dao-dieu-hanh-cua-ubnd-thanh-pho-chu-tich-ubnd-thanh-pho-ha-noi-ngay-04-12-2026-4261204184426365.htm"
+        ],
+        "reason": "Công văn công bố 4/12 xác nhận mốc tiếp sóng và tổ chức cơ sở; BLG-06341 là tuyến tham quan lịch sử Vạn Phúc–Pháo đài Láng–Liên khu 1, không trả lời việc theo dõi tại địa phương."
+      },
+      "codex-dan-hoa-heritage-qr-reading": {
+        "source": [
+          "https://danhoa.hanoi.gov.vn/di-tich-lich-su-va-van-hoa/dan-hoa-hoan-thanh-gan-52-ma-qr-gioi-thieu-di-tich-lich-su-van-hoa-2765260518184116068.htm",
+          "https://danhoa.hanoi.gov.vn/di-tich-lich-su-va-van-hoa"
+        ],
+        "reason": "Thông báo chính thức nêu 52 điểm, mỗi mã dẫn trực tiếp hồ sơ riêng có địa chỉ và bản đồ. Khác BLG-06476 tra Hà Nội Go trước chuyến và BLG-06362 quét mã thanh toán gửi xe."
+      },
+      "codex-que-son-dinh-mieu-500m-walk": {
+        "source": [
+          "https://danhoa.hanoi.gov.vn/van-hoa-y-te-giao-duc/dinh-mieu-que-son-2765260514235643133.htm"
+        ],
+        "reason": "Hồ sơ xã 2026 xác nhận hai điểm cách nhau khoảng 500 m, mô tả mốc nhà văn hóa/cánh đồng của đình và ngõ/ao của miếu. Kho chưa có Quế Sơn; đề tập trung để xe một lần rồi đi bộ theo mốc đã xác minh."
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-adv350-emergency-stop-signal",
+      "child_id": "C-XE-GA",
+      "title": "Honda ADV350 nháy hai đèn khi phanh gấp: tín hiệu gì?",
+      "kw": "tín hiệu dừng khẩn cấp Honda ADV350",
+      "kw2": [
+        "hai đèn xi nhan nháy khi phanh ADV350",
+        "phân biệt xi nhan cảnh báo nguy hiểm",
+        "đèn phanh và tín hiệu dừng khẩn cấp"
+      ],
+      "intent": "Giúp người lái ADV350 nhận ra tín hiệu dừng khẩn cấp khi phanh gấp: sổ hãng trang 101–102 nêu điều kiện khoảng 50 km/h trở lên, tín hiệu nháy nhanh hai đèn báo rẽ cùng đèn phanh và các sự kiện khiến nó ngừng. Phân biệt với nút cảnh báo nguy hiểm do người lái bật, lưu ý điều kiện liên quan ABS, không hướng dẫn tạo thử tình huống phanh gấp.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/kinh-chan-gio-adv350-chinh-4-nac-va-anh-huong-khi-chay/"
+      ],
+      "subtopic": "adv350-emergency-stop-signal-not-hazard-button",
+      "audience": "Người lái hoặc người đang xem ADV350 muốn hiểu hiện tượng hai đèn nháy nhanh khi phanh",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-adv350-oil-pressure-warning",
+      "child_id": "C-BAO-DUONG",
+      "title": "Đèn áp suất dầu thấp Honda ADV350 sáng: cần làm gì?",
+      "kw": "đèn áp suất dầu thấp Honda ADV350",
+      "kw2": [
+        "đèn cảnh báo dầu động cơ ADV350",
+        "phân biệt nhắc thay dầu và áp suất dầu",
+        "dừng xe khi ADV350 báo áp suất dầu"
+      ],
+      "intent": "Tra sổ ADV350 trang 152 để xử lý khi đèn áp suất dầu sáng khi chạy: vào lề an toàn, tắt máy, đối chiếu cách xem mực dầu theo sổ, chỉ tiếp tục nếu đèn tắt theo quy trình và liên hệ Honda nếu đèn còn sáng dù mực đúng. Phân biệt biểu tượng cảnh báo với mốc nhắc thay dầu, ghi nguyên nhân là chưa biết nếu chỉ có đèn, không hướng dẫn sửa hệ thống hoặc chạy thử để tái hiện.",
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-mode-phan-biet-nhac-bao-duong-va-nhac-thay-dau/"
+      ],
+      "subtopic": "adv350-oil-pressure-alert-vs-oil-reminder",
+      "audience": "Chủ Honda ADV350 thấy đèn bất thường và cần phân biệt cảnh báo áp suất với hẹn dịch vụ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-adv350-trunk-lamp-auto-off",
+      "child_id": "C-XE-GA",
+      "title": "Đèn cốp Honda ADV350 tự tắt: bật và kiểm thế nào?",
+      "kw": "đèn cốp Honda ADV350 tự tắt",
+      "kw2": [
+        "bật đèn hộp đựng đồ ADV350",
+        "đèn cốp theo núm khóa điện",
+        "đèn cốp ADV350 và nút tìm xe"
+      ],
+      "intent": "Dùng trang 112 sổ hãng để chỉ ra đèn hộp đựng đồ có thể bật cùng vòng ổ khóa, khoảng 20 giây theo núm khóa ở trạng thái được nêu hoặc 60 giây theo nút đúng loại trên điều khiển; các điều kiện tự tắt và cách kiểm lại an toàn khi xe đỗ. Không khuyên mở hệ thống khóa khẩn cấp, can thiệp dây điện hay tự kết luận hỏng bình.",
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai/"
+      ],
+      "subtopic": "adv350-trunk-light-timed-by-ignition-or-fob",
+      "audience": "Người dùng ADV350 thấy đèn dưới yên tắt nhanh và muốn đối chiếu cách bật đúng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-era-integrated-charging-motor-noise",
+      "child_id": "C-XE-DIEN",
+      "title": "Dat Bike ERA có tiếng động cơ khi sạc: kiểm dấu hiệu nào?",
+      "kw": "Dat Bike ERA có tiếng động cơ khi sạc",
+      "kw2": [
+        "tiếng động khi sạc tích hợp ERA",
+        "còi Dat Bike ERA tự kêu khi sạc",
+        "động cơ ERA nóng trong phiên sạc"
+      ],
+      "intent": "Theo mục 2.15 sổ hãng, động cơ có thể phát tiếng và ấm lên khi sạc tích hợp, còn còi tự kích hoạt trong phiên là dấu hiệu hãng yêu cầu ngừng và liên hệ. Giúp phân biệt vị trí âm phát ra, ghi thời điểm và trạng thái màn hình, ưu tiên giữ xe đứng yên và không thử tác động khi đang cắm điện. Không đưa ngưỡng âm tự đo hoặc kết luận mọi tiếng đều bình thường.",
+      "links": [
+        "/xe-may/xe-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/17/bo-sac-xe-may-dien-keu-re-co-tieng-quat-hoac-nong-am-khi-sac-muc-nao-binh-thuong/"
+      ],
+      "subtopic": "dat-bike-era-integrated-charging-motor-noise-vs-horn",
+      "audience": "Chủ Dat Bike ERA ngạc nhiên vì nghe tiếng từ động cơ trong phiên sạc tích hợp",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-dinh-gie-ha-phu-xuyen",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Giẽ Hạ bằng xe máy: nhận đúng cổng và xem chạm gỗ",
+      "kw": "đi đình Giẽ Hạ bằng xe máy",
+      "kw2": [
+        "đình Giẽ Hạ xã Chuyên Mỹ",
+        "hồ đình hình bán nguyệt Giẽ Hạ",
+        "bức chạm rồng mẫu tử đình Giẽ Hạ"
+      ],
+      "intent": "Giúp khách đi xe máy tìm đúng đình Giẽ Hạ của xã Phú Yên cũ (nay thuộc xã Chuyên Mỹ theo khoản 62 nghị quyết 1656), nhận diện hồ đình, ba bia đá và gian đại bái có chạm rồng mẫu tử nếu được phép vào. Dẫn cổng Hà Nội cho kiến trúc và phân biệt truyền tụng dựng đình với mốc xếp hạng 1994; hỏi người quản lý ngày mở, chỗ dừng, không hứa bãi hoặc phí.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/quoc-lo-1a-cu-qua-thuong-tin-phu-xuyen-bang-xe-may-xe-tai-cho-ven-duong-va-cho-r/"
+      ],
+      "subtopic": "hanoi-gie-ha-communal-house-mother-dragon-carving",
+      "audience": "Khách Hà Nội muốn tự đi xe máy xem kiến trúc đình Giẽ Hạ",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-phuc-thuy-dinh-den-hanoi",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình và đền Phúc Thụy: tìm đúng hai điểm ở Dân Hòa",
+      "kw": "đình và đền Phúc Thụy",
+      "kw2": [
+        "đình làng Chảy Dân Hòa",
+        "đền Chảy bãi Gấu",
+        "xã Tân Ước cũ Thanh Oai"
+      ],
+      "intent": "Giúp khách xác định hồ sơ thành phố phân biệt đình làng Chảy ở khu làng và đền Chảy ở bãi Gấu; cả hai cùng gắn với thờ Lữ Gia theo thần phả. Dùng cặp tên nôm và tên hồ sơ khi kiểm điểm bản đồ, tên xã Tân Ước cũ nay vào Dân Hòa theo khoản 67. Đọc hồ sơ để chọn thứ tự trước khi đi xe máy, hỏi đường vào bãi và nơi dừng, không khẳng định đường ven sông luôn đi được, giờ mở hoặc phí.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/den-noi-binh-da-o-thanh-oai-bang-xe-may-noi-tho-lac-long-quan-va-le-hoi-dau-than/"
+      ],
+      "subtopic": "hanoi-phuc-thuy-communal-house-and-temple-two-locations",
+      "audience": "Khách muốn ghé cụm đình đền Phúc Thụy và tránh chọn nhầm điểm chỉ vì cùng tên Chảy",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-chau-mai-communal-house-carvings",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Châu Mai ở Dân Hòa: xem cổng tứ trụ và chạm gỗ",
+      "kw": "đi đình Châu Mai bằng xe máy",
+      "kw2": [
+        "đình Châu Mai xã Dân Hòa",
+        "cổng tứ trụ đình Châu Mai",
+        "chạm gỗ cá cua ở đình Châu Mai"
+      ],
+      "intent": "Giúp người đi xe máy tìm đúng đình Châu Mai (xã Liên Châu cũ nay vào Dân Hòa), biết các điểm xem từ cổng tứ trụ, hai dãy tả hữu vu đến chạm gỗ cá cua chuột nếu được vào. Dẫn hồ sơ thành phố cho mốc thượng lương 1904, xếp hạng 1995, không nhầm với đình đền làng khác trong cùng xã; hỏi trước giờ mở, khả năng vào và chỗ gửi xe.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/06/dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe/"
+      ],
+      "subtopic": "hanoi-chau-mai-communal-house-carving-and-gate",
+      "audience": "Khách đi xe máy muốn xem chi tiết kiến trúc và chạm gỗ ở đình Châu Mai",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-hanoi-20h03-dec19-local-tribute",
+      "child_id": "C-DIEM-DEN",
+      "title": "Hoạt động tri ân 20 giờ 03 phút ngày 19/12/2026 ở Hà Nội",
+      "kw": "tri ân 20 giờ 03 phút ngày 19/12/2026",
+      "kw2": [
+        "Hà Nội tiếp sóng Lời kêu gọi Toàn quốc kháng chiến",
+        "tri ân tại phường xã ngày 19/12",
+        "theo dõi thông báo chương trình 80 năm"
+      ],
+      "intent": "Người ở Hà Nội muốn biết mốc 20 giờ 03 phút và có phải đi tới trung tâm để theo dõi. Dùng Công văn 6769/UBND-KGVX công bố 4/12, phân biệt việc giao xã phường tiếp sóng đài và sinh hoạt tri ân tại cơ sở với lễ cấp quốc gia đang chuẩn bị; hướng dẫn tra thông báo phường xã và phân luồng nếu định đi xe máy. Không đặt tên bãi, điểm tập trung, tuyến cấm, lịch công chúng khi chưa có thông báo sau.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/cung-duong/2026/12/05/theo-dau-mua-dong-1946-bang-xe-may-dip-80-nam-toan-quoc-khang-chien-van-phuc-pha/"
+      ],
+      "subtopic": "hanoi-dec19-2026-local-commemoration-broadcast",
+      "audience": "Người dân muốn theo dõi hoạt động tri ân tối 19/12 và bố trí việc đi lại quanh nơi ở",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-dan-hoa-heritage-qr-reading",
+      "child_id": "C-DIEM-DEN",
+      "title": "Quét mã QR di tích ở Dân Hòa để xem địa chỉ và bản đồ",
+      "kw": "quét mã QR di tích ở Dân Hòa",
+      "kw2": [
+        "52 mã QR di tích xã Dân Hòa",
+        "đọc địa chỉ di tích trên cổng xã",
+        "xác nhận lối vào di tích Dân Hòa"
+      ],
+      "intent": "Giúp khách tới xã Dân Hòa dùng đúng bảng QR tại di tích để mở hồ sơ địa chỉ, hình ảnh và bản đồ theo thông báo xã về 52 mã. Hướng dẫn dừng xe ở chỗ an toàn rồi đối chiếu tên trên bảng, dùng trang xã nếu không quét được, phân biệt mã tra cứu với mã thanh toán và xác nhận giờ mở/lối vào riêng. Không đi tìm mã của từng điểm khi nguồn chưa có danh sách đầy đủ.",
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/06/dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe/"
+      ],
+      "subtopic": "dan-hoa-52-heritage-qr-on-site-record-lookup",
+      "audience": "Người đi xe máy lần đầu tới di tích Dân Hòa muốn tra đúng trang tại chỗ",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-que-son-dinh-mieu-500m-walk",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình và miếu Quế Sơn bằng xe máy rồi đi bộ nối hai điểm",
+      "kw": "đi đình và miếu Quế Sơn bằng xe máy",
+      "kw2": [
+        "đình Quế Sơn ở Dân Hòa",
+        "miếu Quế Sơn ven ao",
+        "đi bộ giữa đình miếu Quế Sơn"
+      ],
+      "intent": "Giúp khách ghé Quế Sơn ở Dân Hòa tìm đúng đình cạnh nhà văn hóa nhìn ra đồng và miếu trong làng cạnh ao. Trang xã ghi hai điểm cách khoảng 500 m; hướng dẫn hỏi nơi để xe hợp lệ một lần và đi bộ đoạn cuối nếu đường phù hợp, đối chiếu hai sơ đồ, đọc thờ tự Cao Vương qua sắc phong mà không suy tiểu sử thiếu nguồn. Không bịa đường rẽ, vị trí bãi, giờ mở hay phí.",
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/06/dung-ha-noi-go-de-xac-minh-diem-den-va-loi-vao-lang-nghe/"
+      ],
+      "subtopic": "dan-hoa-que-son-two-sites-short-walking-link",
+      "audience": "Khách Dân Hòa muốn xem cả đình và miếu Quế Sơn trong một lần dừng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    }
+  ]
+}
