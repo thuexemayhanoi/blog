@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 413
   size: 12
-  total: 4952
+  total: 4956
 chia-se:
   pages: 10
   size: 12
@@ -213,21 +213,21 @@ topic:
     size: 24
     total: 216
   xe-may_xe-ga:
-    pages: 8
+    pages: 9
     size: 24
-    total: 192
+    total: 193
   xe-may_xu-ly-su-co-xe:
     pages: 3
     size: 24
-    total: 67
+    total: 68
   xe-may_chon-loai-xe:
     pages: 3
     size: 24
     total: 63
   xe-may_xe-so:
-    pages: 7
+    pages: 8
     size: 24
-    total: 168
+    total: 170
   xe-may_so-sanh-xe:
     pages: 5
     size: 24

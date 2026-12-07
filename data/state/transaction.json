@@ -1,48 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-07T10:01:43+00:00",
+  "updated_at": "2026-12-07T10:14:46+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06510",
-      "started_at": "2026-12-07T00:44:20+00:00",
-      "source": "_drafts/2026-12-07-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai.md",
-      "destination": "_posts/2026-12-07-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai.md",
-      "result": "PUBLISHED",
-      "commit_sha": "2b243e004f240b8ab45f9a4a9b0740fcbdc11ae9",
-      "finished_at": "2026-12-07T00:44:20+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06511",
-      "started_at": "2026-12-07T03:48:17+00:00",
-      "source": "_drafts/2026-12-07-qua-pha-mai-xa-kiem-tra-ben-con-chay-truoc-khi-di.md",
-      "destination": "_posts/2026-12-07-qua-pha-mai-xa-kiem-tra-ben-con-chay-truoc-khi-di.md",
-      "result": "PUBLISHED",
-      "commit_sha": "c901a702662dd1f8cc3d7d94ab00a7f68dd1da17",
-      "finished_at": "2026-12-07T03:48:17+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06512",
-      "started_at": "2026-12-07T07:42:42+00:00",
-      "source": "_drafts/2026-12-07-vinfast-sadie-va-rasad-ket-noi-dien-thoai-the-nao.md",
-      "destination": "_posts/2026-12-07-vinfast-sadie-va-rasad-ket-noi-dien-thoai-the-nao.md",
-      "result": "PUBLISHED",
-      "commit_sha": "7a5a4d9fade5818e2f15f4e214fa2b963bfa2b83",
-      "finished_at": "2026-12-07T07:42:42+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-06513",
-      "started_at": "2026-12-07T07:42:42+00:00",
-      "source": "_drafts/2026-12-07-yamaha-nmax-e-va-xenter-e-da-co-lich-ban-tai-viet-nam.md",
-      "destination": "_posts/2026-12-07-yamaha-nmax-e-va-xenter-e-da-co-lich-ban-tai-viet-nam.md",
-      "result": "PUBLISHED",
-      "commit_sha": "7a5a4d9fade5818e2f15f4e214fa2b963bfa2b83",
-      "finished_at": "2026-12-07T07:42:42+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06461",
       "started_at": "2026-12-07T08:31:40+00:00",
@@ -501,6 +461,46 @@
       "result": "PUBLISHED",
       "commit_sha": "ec93d4d6aa481609d5b99ea476484ee76a54bd8b",
       "finished_at": "2026-12-07T10:01:43+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06559",
+      "started_at": "2026-12-07T10:14:26+00:00",
+      "source": "_drafts/2026-12-07-hop-dung-cu-honda-ct125-mo-bang-chia-nao.md",
+      "destination": "_posts/2026-12-07-hop-dung-cu-honda-ct125-mo-bang-chia-nao.md",
+      "result": "PUBLISHED",
+      "commit_sha": "04cf681957994a9f78d25f19a1e8d60f2aedb280",
+      "finished_at": "2026-12-07T10:14:26+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06560",
+      "started_at": "2026-12-07T10:14:26+00:00",
+      "source": "_drafts/2026-12-07-super-cub-c125-de-lau-bam-nut-tim-xe-sao-khong-keu.md",
+      "destination": "_posts/2026-12-07-super-cub-c125-de-lau-bam-nut-tim-xe-sao-khong-keu.md",
+      "result": "PUBLISHED",
+      "commit_sha": "04cf681957994a9f78d25f19a1e8d60f2aedb280",
+      "finished_at": "2026-12-07T10:14:26+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06561",
+      "started_at": "2026-12-07T10:14:45+00:00",
+      "source": "_drafts/2026-12-07-hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i.md",
+      "destination": "_posts/2026-12-07-hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i.md",
+      "result": "PUBLISHED",
+      "commit_sha": "04cf681957994a9f78d25f19a1e8d60f2aedb280",
+      "finished_at": "2026-12-07T10:14:45+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06562",
+      "started_at": "2026-12-07T10:14:46+00:00",
+      "source": "_drafts/2026-12-07-dong-ho-cbr150r-hien-dau-gach-o-so-doc-the-nao.md",
+      "destination": "_posts/2026-12-07-dong-ho-cbr150r-hien-dau-gach-o-so-doc-the-nao.md",
+      "result": "PUBLISHED",
+      "commit_sha": "04cf681957994a9f78d25f19a1e8d60f2aedb280",
+      "finished_at": "2026-12-07T10:14:46+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
