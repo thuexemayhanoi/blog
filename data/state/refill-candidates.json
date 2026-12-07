@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-07T09:31:52+00:00",
-    "staged_at": "2026-12-07T09:31:48+00:00"
+    "materialized_at": "2026-12-07T09:50:50+00:00",
+    "staged_at": "2026-12-07T09:50:44+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -117530,6 +117530,236 @@
       "word_target": 1200,
       "materialized_at": "2026-12-07T09:31:52+00:00",
       "materialized_head": "774edf3491e345c258936cf644e90fe394f195d0"
+    },
+    {
+      "candidate_id": "codex-hnm-mua-dong-1946-reading",
+      "child_id": "C-BAO-TANG",
+      "title": "Xem Mùa đông lịch sử 1946 ở 216 Trần Quang Khải",
+      "intent": "Xác nhận địa chỉ 216 Trần Quang Khải và thời gian 23/11–23/12/2026 theo bảo tàng. Giúp khách đọc ba mạch Hòa bình, Kháng chiến, Ký ức và Tri ân qua vài tài liệu, nhật ký và không gian tương tác đã công bố; hỏi lịch trải nghiệm, không hứa giờ hoạt động hoặc điểm đỗ cụ thể.",
+      "kw": "trưng bày Mùa đông lịch sử 1946",
+      "kw2": [
+        "Mùa đông 1946 Bảo tàng Lịch sử Quốc gia",
+        "216 Trần Quang Khải tháng 12",
+        "tài liệu Toàn quốc kháng chiến"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/cung-duong/2026/12/05/theo-dau-mua-dong-1946-bang-xe-may-dip-80-nam-toan-quoc-khang-chien-van-phuc-pha/"
+      ],
+      "subtopic": "vietnam-history-museum-mua-dong-1946-exhibition-guide",
+      "audience": "Khách đi xe máy muốn xem một trưng bày lịch sử tháng 12",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-dong-son-rennes-where-to-check",
+      "child_id": "C-BAO-TANG",
+      "title": "Trống Đông Sơn từ Pháp về: bảo tàng đã cho xem chưa?",
+      "intent": "Dùng hồ sơ của Bảo tàng Lịch sử Quốc gia tách lễ công bố, ngày bàn giao hiện vật 4/11/2026 và kế hoạch trưng bày. Nêu hoa văn 12 tia và bốn quai theo mô tả để độc giả nhận đúng hiện vật, giải thích cách kiểm lịch trước khi ghé, không đồng nhất nơi bàn giao với địa chỉ trưng bày hoặc hứa hiện vật mở xem.",
+      "kw": "trống đồng Đông Sơn tiếp nhận từ Pháp",
+      "kw2": [
+        "trống Đông Sơn Rennes",
+        "lịch xem trống đồng ở Hà Nội",
+        "trống Heger I nhóm B hồi hương"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/bao-tang-lich-su-quoc-gia-o-trang-tien-va-tong-dan-di-xe-may-gui-xe-va-xem-gi-tr/"
+      ],
+      "subtopic": "dong-son-drum-rennes-display-status-check",
+      "audience": "Người muốn xem đúng chiếc trống được tiếp nhận trong năm 2026",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-lai-yen-two-stone-tombs",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Hai lăng đá Lại Yên: phân biệt Huệ Linh và Hiển Linh",
+      "intent": "Đối chiếu hai hồ sơ thành phố và khoản 104 Nghị quyết 1656. Phân biệt khu Huệ Linh từ hướng Đông của Phạm Mẫn Trực với Hiển Linh từ của Phạm Đôn Nghị có linh đạo và cổng phụ còn chữ Hiển linh môn; dùng tên người, tên chữ và xã hiện hành khi hỏi, tránh bịa lối cổng mở.",
+      "kw": "hai lăng đá Lại Yên",
+      "kw2": [
+        "lăng Phạm Mẫn Trực Huệ Linh từ",
+        "lăng Phạm Đôn Nghị Hiển Linh từ",
+        "Lại Yên xã Sơn Đồng"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/lang-tac-tuong-son-dong-o-hoai-duc-bang-xe-may-duong-vao-lang-va-cach-xem-xuong/"
+      ],
+      "subtopic": "lai-yen-stone-tombs-hue-linh-hien-linh",
+      "audience": "Khách về vùng Hoài Đức cũ muốn nhận đúng hai lăng đá",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-ang-ha-dinh-restoration-2026",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Áng Hạ sau đợt tu bổ tháng 12/2026",
+      "intent": "Từ thông tin xã ngày 5/12, tách mốc khởi dựng theo hồ sơ và hồi cố, mốc xếp hạng 2005 và công trình tu bổ gắn biển 2026. Chỉ nêu các hạng mục có công bố, dùng biển và tên thôn để hỏi đúng địa điểm; không suy lễ khánh thành thành lịch tham quan.",
+      "kw": "đình Áng Hạ sau đợt tu bổ",
+      "kw2": [
+        "đình thôn Áng Hạ xã Hồng Sơn",
+        "biển công trình đình Áng Hạ",
+        "khánh thành đình Áng Hạ 5 tháng 12"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/07/hoat-dong-tri-an-20-gio-03-phut-ngay-19122026-o-ha-noi/"
+      ],
+      "subtopic": "hong-son-ang-ha-dinh-restoration-2026",
+      "audience": "Người đọc tin khánh thành muốn xác định đình và hiểu biển công trình",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-ha-quat-bell-pha-coc",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Chùa Hạ Quất và dấu mốc trên chuông Phả Cốc tự",
+      "intent": "Tìm đúng Phả Cốc tự thôn Hạ Quất, phân biệt đình cách chùa khoảng 500 m theo hồ sơ và chùa Phú La cùng xã. Dùng chuông năm 1813 làm chứng cứ chùa đã tồn tại, phân biệt với năm dựng chưa rõ và các lớp kiến trúc phục dựng; gợi ý xin phép hỏi vị trí chuông.",
+      "kw": "chuông Phả Cốc tự chùa Hạ Quất",
+      "kw2": [
+        "chùa Hạ Quất Hồng Sơn",
+        "chuông đồng Gia Long năm 1813",
+        "đình Hạ Quất và chùa Hạ Quất"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/quoc-lo-21b-xuong-thanh-oai-ung-hoa-my-duc-bang-xe-may-thi-tran-cho-ven-duong-va/"
+      ],
+      "subtopic": "ha-quat-pha-coc-bell-and-reconstruction",
+      "audience": "Người đi Mỹ Đức cũ muốn hiểu chiếc chuông và tìm đúng chùa",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-thuong-linh-nhac-old-new-tam-bao",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Chùa Thượng Hồng Sơn: Tam bảo cũ nay ở đâu?",
+      "intent": "Nhận chùa Linh Nhạc tự tại thôn Thượng Xuy Xá cũ qua tên trên cổng. Giải thích Tam bảo hiện tại ở vị trí xây dựng năm 2014 và vị trí Tam bảo cũ thành nhà Mẫu, tách tượng cũ với niên đại kiến trúc tu bổ, nhắc không nhầm quán Thượng, tránh suy giờ vào.",
+      "kw": "Tam bảo cũ của chùa Thượng Hồng Sơn",
+      "kw2": [
+        "Linh Nhạc tự thôn Thượng",
+        "nhà Mẫu chùa Thượng Xuy Xá",
+        "Tam bảo chùa Thượng năm 2014"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/quoc-lo-21b-xuong-thanh-oai-ung-hoa-my-duc-bang-xe-may-thi-tran-cho-ven-duong-va/"
+      ],
+      "subtopic": "linh-nhac-thuong-tam-bao-location-history",
+      "audience": "Khách ở Hồng Sơn tìm hiểu lịch sử hai vị trí Tam bảo",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-le-xa-side-gate-and-old-hau-cung",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Lê Xá ở Hồng Sơn có cổng bên vì sao?",
+      "intent": "Giải thích vị trí cổng bên trái theo địa hình hồ, vườn và đường làng trong hồ sơ xã. Phân biệt cổng với trục Đại đình–Hậu cung và tòa Hậu cung còn dấu cổ, nhận diện hoa văn nếu được xem và tôn trọng nơi đóng cửa.",
+      "kw": "cổng bên đình Lê Xá",
+      "kw2": [
+        "Nghi môn đình Lê Xá",
+        "Hậu cung cổ đình Lê Xá",
+        "đình Lê Xá Hồng Sơn"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/07/dinh-chau-mai-o-dan-hoa-xem-cong-tu-tru-va-cham-go/"
+      ],
+      "subtopic": "le-xa-side-gate-in-historical-site-plan",
+      "audience": "Khách muốn hiểu lối vào lệch trục của đình Lê Xá",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-vinh-an-dinh-thanh-binh-address",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Tìm đình Vĩnh An ở thôn Thanh Bình, xã Hồng Sơn",
+      "intent": "Hồ sơ xã ghi tên đình Vĩnh An nhưng địa chỉ ở thôn Thanh Bình. Giúp định vị bằng tên hiện hành và dấu hiệu cổng sát đường liên thôn, giải thích đình chuyển năm 1906 và chuyện ba vị Thành hoàng theo thần phả, không khuyến nghị tự tìm nền cũ hay suy giờ mở.",
+      "kw": "đình Vĩnh An thôn Thanh Bình",
+      "kw2": [
+        "đình Vĩnh An chuyển vị trí năm 1906",
+        "Tam vị Thành hoàng Vĩnh An",
+        "đình Vĩnh An xã Hồng Sơn"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/13/ho-tuy-lai-o-my-duc-bang-xe-may-duong-di-va-cho-dung-ngam-ho/"
+      ],
+      "subtopic": "vinh-an-dinh-thanh-binh-location-and-1906-move",
+      "audience": "Người ghé Hồng Sơn muốn tìm đúng đình có tên khác tên thôn",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-honda-ct125-gear4-neutral-stop",
+      "child_id": "C-XE-SO",
+      "title": "Honda CT125 từ số 4 về N được khi nào?",
+      "intent": "Sổ Honda CT125 trang 32–33 tách cơ cấu sang vòng số 4 sang N khi đã đứng yên và cơ cấu trả số khi xe còn di chuyển. Giải nghĩa hai sơ đồ, cách đọc đèn N và điểm cần báo kỹ thuật viên nếu thao tác khi dừng có dấu hiệu bất thường, không khuyên thử về N khi xe đang lăn.",
+      "kw": "Honda CT125 từ số 4 về N",
+      "kw2": [
+        "hộp số vòng Honda CT125",
+        "CT125 về N khi đã dừng",
+        "sơ đồ sang số Honda CT125"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/o-kim-va-xich-xe-may-cang-dung-cach/"
+      ],
+      "subtopic": "ct125-fourth-to-neutral-stationary-gear-pattern",
+      "audience": "Người sử dụng CT125 lần đầu gặp hai sơ đồ hộp số",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-sh125-160-coolant-display-comparison",
+      "child_id": "C-XE-GA",
+      "title": "Honda SH 125i và 160i báo nhiệt cao khác nhau ra sao?",
+      "intent": "Sổ SH tháng 10/2026 trang 63, 66 và 151: so màn hình có vạch H của nhóm SH125D/AD và số độ C của SH160D/AD, giải nghĩa dấu gạch khi số còn dưới khoảng hiển thị, hướng dẫn đọc kèm đèn, dừng và xử lý theo sổ. Không suy kết quả từ phiên bản khác và không mở hệ thống khi nóng.",
+      "kw": "cảnh báo nhiệt độ Honda SH 125i và 160i",
+      "kw2": [
+        "vạch H nhấp nháy SH 125i",
+        "số độ C nhấp nháy SH 160i",
+        "WATER TEMP Honda SH"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/den-ap-suat-dau-thap-honda-adv350-sang-can-lam-gi/"
+      ],
+      "subtopic": "sh125-160-water-temperature-display-comparison",
+      "audience": "Người lái Honda SH gặp cảnh báo nhiệt độ trên hai kiểu đồng hồ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T09:50:50+00:00",
+      "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
     }
   ]
 }

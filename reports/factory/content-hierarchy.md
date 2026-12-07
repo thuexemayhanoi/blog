@@ -17,8 +17,8 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-THUE-XE | Thuê xe cho khách quốc tế (C-THUE-QUOC-TE) | 5 | 132 | 140 | /thue-xe/khach-quoc-te/ |
 | P-THUE-XE | Nhận xe & trả xe (C-THUE-NHAN-TRA) | 24 | 173 | 180 | /thue-xe/nhan-tra-xe/ |
 | P-THUE-XE | Sự cố khi thuê xe (C-THUE-SU-CO) | 31 | 165 | 180 | /thue-xe/su-co/ |
-| P-XE-MAY | Xe số (C-XE-SO) | 3 | 164 | 160 | /xe-may/xe-so/ |
-| P-XE-MAY | Xe tay ga (C-XE-GA) | 6 | 185 | 160 | /xe-may/xe-ga/ |
+| P-XE-MAY | Xe số (C-XE-SO) | 3 | 165 | 160 | /xe-may/xe-so/ |
+| P-XE-MAY | Xe tay ga (C-XE-GA) | 6 | 186 | 160 | /xe-may/xe-ga/ |
 | P-XE-MAY | Xe 50cc (C-XE-50CC) | 3 | 134 | 140 | /xe-may/xe-50cc/ |
 | P-XE-MAY | Xe máy điện (C-XE-DIEN) | 11 | 207 | 160 | /xe-may/xe-dien/ |
 | P-XE-MAY | Xe đạp điện (C-XE-DAP-DIEN) | 3 | 73 | 100 | /xe-may/xe-dap-dien/ |
@@ -36,11 +36,11 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-PHAP-LY | Giấy tờ xe & cá nhân (C-GIAY-TO) | 8 | 96 | 110 | /an-toan-phap-ly/giay-to/ |
 | P-PHAP-LY | Quy định giao thông (C-QUY-DINH) | 13 | 118 | 150 | /an-toan-phap-ly/quy-dinh-giao-thong/ |
 | P-DU-LICH | Điểm đến Hà Nội (C-DIEM-DEN) | 11 | 192 | 170 | /du-lich/diem-den/ |
-| P-DU-LICH | Bảo tàng (C-BAO-TANG) | 0 | 96 | 90 | /du-lich/bao-tang/ |
+| P-DU-LICH | Bảo tàng (C-BAO-TANG) | 0 | 98 | 90 | /du-lich/bao-tang/ |
 | P-DU-LICH | Phố cổ Hoàn Kiếm (C-PHO-CO) | 3 | 95 | 110 | /du-lich/pho-co/ |
 | P-DU-LICH | Hồ Tây & lân cận (C-HO-TAY) | 2 | 91 | 100 | /du-lich/ho-tay/ |
 | P-DU-LICH | Long Biên & Gia Lâm (C-LONG-BIEN) | 0 | 104 | 110 | /du-lich/long-bien/ |
-| P-DU-LICH | Ngoại thành Hà Nội (C-NGOAI-THANH) | 1 | 119 | 110 | /du-lich/ngoai-thanh/ |
+| P-DU-LICH | Ngoại thành Hà Nội (C-NGOAI-THANH) | 1 | 125 | 110 | /du-lich/ngoai-thanh/ |
 | P-CUNG-DUONG | Cung đường nội thành (C-CD-NOI-THANH) | 1 | 97 | 100 | /cung-duong/cung-duong-noi-thanh/ |
 | P-CUNG-DUONG | Cung đường cuối tuần (C-CD-CUOI-TUAN) | 10 | 135 | 130 | /cung-duong/cung-duong-cuoi-tuan/ |
 | P-CUNG-DUONG | Mai Châu (C-CD-MAI-CHAU) | 0 | 55 | 80 | /cung-duong/mai-chau/ |
@@ -68,4 +68,4 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 ## Cảnh báo
 
 - REVIEW (cặp cannibalization legacy, cần đọc nội dung để xử lý): BLG-00005, BLG-00017, BLG-00018, BLG-00053, BLG-00227, BLG-00228, BLG-00410, BLG-00411, BLG-00423, BLG-00424
-- Matrix TẠO MỚI có 6065 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
+- Matrix TẠO MỚI có 6075 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
