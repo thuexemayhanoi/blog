@@ -2,22 +2,25 @@
   "schema_version": "2",
   "mode": "new",
   "queue": [
-    "BLG-06511"
+    "BLG-06512",
+    "BLG-06513"
   ],
   "pair_size": 2,
-  "started": "2026-12-07T03:48:02Z",
-  "finished": "2026-12-07T03:48:21Z",
+  "started": "2026-12-07T07:42:32Z",
+  "finished": "2026-12-07T07:42:45Z",
   "pairs": [
     {
       "pair_index": 1,
       "ids": [
-        "BLG-06511"
+        "BLG-06512",
+        "BLG-06513"
       ],
       "status": "published"
     }
   ],
   "published": [
-    "BLG-06511"
+    "BLG-06512",
+    "BLG-06513"
   ],
   "recoverable": [],
   "deferred": [],
