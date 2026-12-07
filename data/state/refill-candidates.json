@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-07T10:10:02+00:00",
-    "staged_at": "2026-12-07T10:09:56+00:00"
+    "materialized_at": "2026-12-07T10:23:32+00:00",
+    "staged_at": "2026-12-07T10:23:27+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -117852,6 +117852,512 @@
       "word_target": 1200,
       "materialized_at": "2026-12-07T10:10:02+00:00",
       "materialized_head": "189023a5914efdd4d5226e0a3b3200e5820c81ba"
+    },
+    {
+      "candidate_id": "codex-reserve-doan-mon-five-arches",
+      "child_id": "C-DIEM-DEN",
+      "title": "Đoan Môn có năm lối vòm, nên quan sát từ đâu?",
+      "intent": "Giải thích hình năm lối vòm, vị trí trục Cột cờ–Kính Thiên, tầng vọng lâu và phần vật liệu nhìn được từ sân. Hướng dẫn đối chiếu mô tả thay vì suy quyền đi qua từng lối hoặc giờ mở.",
+      "kw": "năm lối vòm Đoan Môn",
+      "kw2": [
+        "Đoan Môn thẳng trục Kính Thiên",
+        "cổng giữa lòng thành",
+        "gạch vồ Đoan Môn"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "doan-mon-five-arches",
+      "audience": "Khách vào Hoàng thành muốn biết đọc mặt cổng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-bac-mon-street-face",
+      "child_id": "C-DIEM-DEN",
+      "title": "Bắc Môn nhìn từ phố Phan Đình Phùng: nhận đúng mặt cổng",
+      "intent": "Nối vị trí mặt phố Phan Đình Phùng với vai trò cửa thành thời Nguyễn, đọc dấu tích tấn công từ nguồn bảo tồn và tìm điểm nhìn hợp lệ. Không mặc định cổng là lối bán vé vào toàn khu.",
+      "kw": "mặt cổng Bắc Môn phố Phan Đình Phùng",
+      "kw2": [
+        "Cửa Bắc Thành Hà Nội",
+        "dấu vết trên cổng Cửa Bắc",
+        "phân biệt Bắc Môn và Đoan Môn"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/nhung-luu-y-khi-chay-xe-quanh-hoang-thanh-thang-long/"
+      ],
+      "subtopic": "bac-mon-street-face",
+      "audience": "Khách đứng ngoài Hoàng thành muốn xác định Cửa Bắc",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-hau-lau-name-dating",
+      "child_id": "C-DIEM-DEN",
+      "title": "Hậu Lâu, Tĩnh Bắc Lâu và Lầu Công chúa cùng chỉ nơi nào?",
+      "intent": "Dùng hồ sơ bảo tồn để nhận diện ba tên, giải thích tách giả thuyết về nơi sinh hoạt với công trình và lớp tu sửa hiện hữu. Đặt mốc Hậu Lâu so với Kính Thiên và Bắc Môn.",
+      "kw": "tên gọi Hậu Lâu và Tĩnh Bắc Lâu",
+      "kw2": [
+        "Hoàng thành Lầu Công chúa",
+        "Hậu Lâu phía bắc Điện Kính Thiên",
+        "cách đọc lớp tu bổ"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/09/di-chuyen-giua-cac-di-tich-hoang-thanh-bang-xe-may/"
+      ],
+      "subtopic": "hau-lau-name-dating",
+      "audience": "Khách có bản đồ cũ và mới muốn tìm đúng công trình",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-kinh-thien-steps-remains",
+      "child_id": "C-DIEM-DEN",
+      "title": "Bậc rồng Điện Kính Thiên thuộc phần nào còn thấy?",
+      "intent": "Dùng lý lịch Điện Kính Thiên để tách nền, các thềm đá và công trình về sau, nhận diện điêu khắc tại chỗ được phép. Không suy diễn công trình tái dựng hay thời điểm mở các vùng khảo cổ.",
+      "kw": "bậc rồng nền Điện Kính Thiên",
+      "kw2": [
+        "thềm đá Kính Thiên",
+        "đọc nền điện Hoàng thành",
+        "rồng đá thời Lê sơ"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "kinh-thien-steps-remains",
+      "audience": "Khách có ảnh thềm rồng và muốn nhận đúng ở Hoàng thành",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-d67-house-bunker-exhibit",
+      "child_id": "C-BAO-TANG",
+      "title": "Nhà và Hầm D67: phòng họp phía trên khác gì phần hầm?",
+      "intent": "Đọc sơ đồ tòa nhà năm 1967 và khu hầm qua các mốc tham quan được đơn vị quản lý nêu; tách nhà họp và phần công trình bên dưới. Hỏi điều kiện tiếp cận cầu thang, không hứa mọi khu mở.",
+      "kw": "phân biệt Nhà D67 và Hầm D67",
+      "kw2": [
+        "phòng họp Nhà D67",
+        "Hoàng thành khu D67",
+        "hiện vật ở Nhà D67"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/10/09/di-chuyen-giua-cac-di-tich-hoang-thanh-bang-xe-may/"
+      ],
+      "subtopic": "d67-house-bunker-exhibit",
+      "audience": "Người đi Hoàng thành cùng người lớn tuổi cần biết phần nào có bậc",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-cam-thanh-18-hoang-dieu-map",
+      "child_id": "C-BAO-TANG",
+      "title": "Khu khảo cổ 18 Hoàng Diệu nằm đâu trên bản đồ Cấm thành?",
+      "intent": "Đối chiếu tọa độ tương đối giữa 18 Hoàng Diệu, nền Kính Thiên và trục Đoan Môn. Giải thích vì sao hình nghiên cứu dựa trên tài liệu và dấu tích thực địa khác sơ đồ khách hôm nay. Nhắc hỏi lối nối thực tế.",
+      "kw": "đọc bản đồ Cấm thành ở 18 Hoàng Diệu",
+      "kw2": [
+        "quan hệ khu khảo cổ và Đoan Môn",
+        "Kính Thiên trên bản đồ Cấm thành",
+        "dấu vết các lớp khai quật"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/den-hoang-thanh-thang-long-bang-xe-may-gui-xe-va-duong-di/"
+      ],
+      "subtopic": "cam-thanh-18-hoang-dieu-map",
+      "audience": "Khách đang đối chiếu sơ đồ tham quan với bản đồ khảo cổ",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-dau-rong-tran-label",
+      "child_id": "C-BAO-TANG",
+      "title": "Đầu Rồng thời Trần ở Hoàng thành: nhận ra trong ảnh nào?",
+      "intent": "Dựa mô tả của đơn vị quản lý để phân biệt khối tượng đầu rồng tìm ở 18 Hoàng Diệu với thềm rồng Điện Kính Thiên. Đọc kích thước, mào và chi tiết miệng, hỏi vị trí trưng bày hiện tại.",
+      "kw": "nhận diện Đầu Rồng thời Trần Hoàng thành",
+      "kw2": [
+        "bảo vật Đầu Rồng 18 Hoàng Diệu",
+        "tượng rồng cao 60 cm",
+        "ngọc báu trong miệng rồng"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/kinh-nghiem-ghe-tham-hoang-thanh-thang-long-nua-ngay/"
+      ],
+      "subtopic": "dau-rong-tran-label",
+      "audience": "Khách muốn xem đúng bảo vật từng thấy trong ảnh",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-mai-lam-thai-binh-dien-phuc",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Thái Bình và chùa Diên Phúc: nhận đúng hai cổng ở gần đê",
+      "intent": "Dùng hồ sơ cụm di tích và khoản 114 Nghị quyết 1656 để xác định vùng Mai Lâm cũ vào xã Đông Anh mới. Tách nghi môn đình, tam quan chùa và nhân vật thờ, ghi chỉ dẫn tiếp cận có nguồn.",
+      "kw": "đình Thái Bình và chùa Diên Phúc Đông Anh",
+      "kw2": [
+        "Diên Phúc ở vùng Mai Lâm",
+        "cổng đình và tam quan chùa",
+        "làng Thái Bình Hà Nội"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/lang-tac-tuong-son-dong-o-hoai-duc-bang-xe-may-duong-vao-lang-va-cach-xem-xuong/"
+      ],
+      "subtopic": "mai-lam-thai-binh-dien-phuc",
+      "audience": "Người đi xe máy tìm cụm đình chùa vùng Mai Lâm",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-lo-giao-carved-wood",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Lỗ Giao có chạm gỗ hai mặt ở đâu?",
+      "intent": "Giải thích bức cốn và vị trí mảng chạm hai mặt, đối chiếu bộ vì với hồ sơ, phân biệt thờ Ả Nương và Cao Sơn Quý Minh. Hỏi xã hiện hành theo địa chỉ thôn, vì Việt Hùng cũ được chia.",
+      "kw": "chạm gỗ hai mặt đình Lỗ Giao",
+      "kw2": [
+        "bức cốn đình Lỗ Giao",
+        "đình Lỗ Giao vùng Việt Hùng cũ",
+        "Ả Nương đình Lỗ Giao"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/07/dinh-gie-ha-bang-xe-may-nhan-dung-cong-va-xem-cham-go/"
+      ],
+      "subtopic": "lo-giao-carved-wood",
+      "audience": "Khách muốn tìm mảng chạm đặc trưng khi được phép vào đình",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-den-chua-to-cho-to",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Chợ Tó, đền Tó và chùa Tó: hỏi đường theo tên nào?",
+      "intent": "Tách tên chợ và cụm thờ tự theo hồ sơ đường Cao Lỗ, giới thiệu An Dương Vương và Triệu Việt Vương tại đền. Đối chiếu địa chỉ hiện hành vì Uy Nỗ cũ được chia, tránh coi chợ là bãi gửi đã xác minh.",
+      "kw": "đền chùa Tó cạnh chợ Tó",
+      "kw2": [
+        "đền Tó đường Cao Lỗ",
+        "chùa Tó trong cụm di tích",
+        "Uy Nỗ Đông Anh cũ"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/lang-tac-tuong-son-dong-o-hoai-duc-bang-xe-may-duong-vao-lang-va-cach-xem-xuong/"
+      ],
+      "subtopic": "den-chua-to-cho-to",
+      "audience": "Người muốn ghé cụm Tó bằng xe máy và không nhầm chợ với cổng",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-go-choi-wooden-find-display",
+      "child_id": "C-BAO-TANG",
+      "title": "Hai hiện vật gỗ Gò Chói đã được Bảo tàng Hà Nội tiếp nhận ở đâu?",
+      "intent": "Hồ sơ phân biệt cách gọi hình thuyền với nhận định bước đầu có thể là cối/đuống gỗ. Tra đơn vị tiếp nhận, lý do phải khảo sát thêm, kiểm lịch trưng bày mà không khẳng định niên đại hoặc quyền tiếp cận hiện trường.",
+      "kw": "hai hiện vật gỗ Gò Chói Bảo tàng Hà Nội",
+      "kw2": [
+        "hiện vật hình thuyền Yên Xuân",
+        "cối gỗ Gò Chói",
+        "kiểm lịch trưng bày hiện vật gỗ"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/ghe-bao-tang-ha-noi-bang-xe-may-gui-xe-va-gio-mo-cua/"
+      ],
+      "subtopic": "go-choi-wooden-find-display",
+      "audience": "Độc giả muốn biết có thể xem đúng hiện vật ở bảo tàng hay chỉ xem tư liệu",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-long-bien-thuong-hoi-two-buildings",
+      "child_id": "C-LONG-BIEN",
+      "title": "Đình và đền Thượng Hội được tu bổ cùng đợt ở Long Biên",
+      "intent": "Đọc thông tin của phường để phân biệt hai công trình trong dự án, hạng mục đã thực hiện và nơi cần hỏi khi ghé. Giữ riêng mốc gắn biển với lịch dành cho khách.",
+      "kw": "đình đền Thượng Hội Long Biên",
+      "kw2": [
+        "công trình Thượng Hội phường Long Biên",
+        "tìm đúng đình và đền",
+        "khánh thành di tích Thượng Hội"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/12/07/dinh-va-mieu-que-son-bang-xe-may-roi-di-bo-noi-hai-diem/"
+      ],
+      "subtopic": "long-bien-thuong-hoi-two-buildings",
+      "audience": "Khách đi xe máy muốn đến đúng cụm di tích ở Long Biên",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-cong-vi-le-mat-temple",
+      "child_id": "C-DIEM-DEN",
+      "title": "Đình Cống Vị thờ Lệ Mật ở Ngọc Hà: đọc mốc tu bổ",
+      "intent": "Giúp khách phân biệt đình Cống Vị thờ Hoàng Lệ Mật với làng Lệ Mật phía đông Hà Nội. Dùng mốc tu bổ 2025–2026, tên Đại đình, Nghi môn, Nhà Mẫu để đặt câu hỏi đúng khi ghé.",
+      "kw": "đình Cống Vị thờ Hoàng Lệ Mật",
+      "kw2": [
+        "Đại đình Cống Vị",
+        "Lệ Mật ở Ngọc Hà",
+        "công trình hoàn thành năm 2026"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/07/dinh-chau-mai-o-dan-hoa-xem-cong-tu-tru-va-cham-go/"
+      ],
+      "subtopic": "cong-vi-le-mat-temple",
+      "audience": "Khách gặp hai kết quả Lệ Mật khác nhau khi tra bản đồ",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-ky-uc-ha-noi-floor-plan",
+      "child_id": "C-DIEM-DEN",
+      "title": "Không gian Ký ức Hà Nội ở Ba Đình: nên xem tầng nào?",
+      "intent": "Dùng mô tả vận hành của phường để giải thích thứ tự tầng 1, 2, 3 và 6 theo chủ đề, lựa chọn theo sở thích. Tra địa chỉ, lịch và hoạt động mới trước khi đi; không suy giờ từ lễ khai trương.",
+      "kw": "các tầng không gian Ký ức Hà Nội Ba Đình",
+      "kw2": [
+        "di sản phố Hàng tầng 1",
+        "không gian bao cấp tầng 3",
+        "điểm văn hóa đêm Ba Đình"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/nhung-luu-y-khi-chay-xe-quanh-hoang-thanh-thang-long/"
+      ],
+      "subtopic": "ky-uc-ha-noi-floor-plan",
+      "audience": "Khách muốn chọn một hoặc hai tầng phù hợp trước buổi ghé",
+      "location_scope": "Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-hermosa-50-fuel-keyless-vs-key",
+      "child_id": "C-XE-50CC",
+      "title": "Hermosa 50 và 50Fi mở nắp xăng bằng chìa hay nút?",
+      "intent": "Đối chiếu hai trang Kymco để nhận ổ khóa đa năng xoay chìa của Hermosa 50 và nút mở phía trước của 50Fi với cụm Keyless. Hỏi cách thử đúng đời xe khi đang đỗ, tránh suy cơ chế khi thiếu chìa.",
+      "kw": "Hermosa 50 và 50Fi mở nắp bình xăng",
+      "kw2": [
+        "ổ khóa cơ Hermosa 50",
+        "Keyless trên Hermosa 50Fi",
+        "nắp bình xăng trước Kymco"
+      ],
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/kymco-like-50-va-sym-elite-50-so-kich-thuoc-va-cho-chua-do/"
+      ],
+      "subtopic": "hermosa-50-fuel-keyless-vs-key",
+      "audience": "Người nhận xe 50 cc muốn biết cách mở đúng nắp trước khi đi đổ xăng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-kpipe-50-lcd-tach-v-speed",
+      "child_id": "C-XE-50CC",
+      "title": "Đồng hồ K-Pipe 50 có số tốc độ và vòng tua khác gì?",
+      "intent": "Khởi đầu từ hình đồng hồ LCD trên trang Kymco để tách tốc độ, vòng tua và nhiên liệu. Hướng dẫn xác nhận ký hiệu trên ảnh/xe đứng yên, nêu ý nghĩa và tránh bịa một mốc sang số.",
+      "kw": "đồng hồ LCD Kymco K-Pipe 50",
+      "kw2": [
+        "vòng tua K-Pipe 50",
+        "đồng hồ tốc độ xe số 50",
+        "báo nhiên liệu K-Pipe"
+      ],
+      "links": [
+        "/xe-may/xe-50cc/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/bang-dong-ho-sirius-doc-kim-xang-den-bao-so-va-den-xi-nhan-khi-dang-chay/"
+      ],
+      "subtopic": "kpipe-50-lcd-tach-v-speed",
+      "audience": "Người làm quen K-Pipe 50 lần đầu và hay nhầm hai thang đo",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-people-front-rear-usb-layout",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Hai vị trí sạc trên People R 125: trước xe và trong cốp",
+      "intent": "Gắn cách chọn chỗ sạc với hai vị trí hãng công bố. Khi xem xe đứng yên, xác nhận đầu cắm tại từng chỗ, cách giữ thiết bị và phần dây có thể vướng. Không đoán cổng nào dùng A hay C nếu trang không chỉ rõ.",
+      "kw": "cổng sạc trước và trong cốp People R 125",
+      "kw2": [
+        "Kymco People R Type A và C",
+        "hộc trước hay cốp",
+        "luồn dây an toàn"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-vario-125-va-160-dung-cong-sac-usb-loai-nao/"
+      ],
+      "subtopic": "people-front-rear-usb-layout",
+      "audience": "Người chọn People R 125 muốn bố trí điện thoại và dây tại chỗ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-xmax-dr91-dual-display-garmin",
+      "child_id": "C-XE-GA",
+      "title": "XMAX DR91 xem chỉ đường ở màn hình nào?",
+      "intent": "Giải thích bảng kép 4,2 inch TFT và LCD 3,2 inch theo trang Yamaha, ứng dụng Garmin StreetCross dùng cho điều hướng còn Y-Connect dùng khía cạnh kết nối khác. Hướng dẫn xác nhận đời trước khi dùng và thao tác lúc đỗ.",
+      "kw": "màn hình chỉ đường Yamaha XMAX DR91",
+      "kw2": [
+        "TFT 4,2 inch XMAX",
+        "Garmin StreetCross XMAX",
+        "màn LCD tốc độ XMAX"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/roadsync-va-yconnect-so-tinh-nang-theo-tung-mau-xe/"
+      ],
+      "subtopic": "xmax-dr91-dual-display-garmin",
+      "audience": "Người dùng XMAX DR91 thấy hai màn nhưng chưa xác định chỗ bản đồ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-gear-df92-y-on",
+      "child_id": "C-XE-GA",
+      "title": "GEAR 125 Hybrid DF92 dùng ứng dụng nào để nhận cuộc gọi?",
+      "intent": "Làm rõ tên Y-On theo mã DF92, phần SCCU chuyển thông báo cuộc gọi tin nhắn sang LCD, phần dữ liệu ở điện thoại. Đọc đúng trang phiên bản, kiểm ứng dụng đang công bố, thao tác khi xe đỗ và không hứa điều hướng.",
+      "kw": "Yamaha GEAR 125 Hybrid DF92 ứng dụng Y-On",
+      "kw2": [
+        "Y-On trên DF92",
+        "SCCU GEAR 125",
+        "hiện thông báo màn LCD DF92"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/roadsync-va-yconnect-so-tinh-nang-theo-tung-mau-xe/"
+      ],
+      "subtopic": "gear-df92-y-on",
+      "audience": "Chủ GEAR 125 DF92 tìm đúng app được hãng ghi",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-freego-12v-socket-adapter",
+      "child_id": "C-XE-GA",
+      "title": "FreeGo S B4UC có ổ 12 V, dùng dây USB trực tiếp được không?",
+      "intent": "Dùng trang Yamaha để xác nhận ổ 12 V dưới đầu xe và bên nắp xăng, phân biệt ổ cấp nguồn với USB và hỏi đúng bộ chuyển/phụ kiện theo xe. Đưa cách kiểm nắp và dây khi xe đỗ, không suy mức W hoặc chuẩn sạc nhanh.",
+      "kw": "ổ 12 V Yamaha FreeGo S B4UC",
+      "kw2": [
+        "Yamaha FreeGo cổng sạc phía trước",
+        "đầu cắm 12 V và USB",
+        "hộc trên sàn để chân"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-vario-125-va-160-dung-cong-sac-usb-loai-nao/"
+      ],
+      "subtopic": "freego-12v-socket-adapter",
+      "audience": "Người dùng FreeGo lần đầu tìm dây phù hợp với ổ nguồn",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-r15m-bnd2-quick-shift-conditions",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "R15M BND2 có hỗ trợ sang số nhanh ở điều kiện nào?",
+      "intent": "Giải thích thông số Yamaha trên trang BND2 về điều kiện tối thiểu đang công bố, vẫn tra sổ để kiểm hướng tác động và đời xe. Tách cơ chế sang số nhanh với ly hợp trợ lực, không khuyến khích thử tốc độ trên đường công cộng.",
+      "kw": "điều kiện Quick Shift Yamaha R15M BND2",
+      "kw2": [
+        "ngưỡng Quick Shift R15M",
+        "R15M vẫn dùng tay côn",
+        "kiểm đúng phiên bản Yamaha"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi/"
+      ],
+      "subtopic": "r15m-bnd2-quick-shift-conditions",
+      "audience": "Người mới dùng R15M muốn hiểu tại sao tính năng không sẵn mọi lúc",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
+    },
+    {
+      "candidate_id": "codex-reserve-janus-usb-phone-caution",
+      "child_id": "C-XE-GA",
+      "title": "Vì sao Yamaha dặn không để điện thoại trong cốp khi sạc Janus?",
+      "intent": "Đọc chú thích cụ thể của hãng với Janus BJ7X về điện thoại/pin trong cốp khi sạc, so cách chuẩn bị dây và nơi cất thiết bị không vướng. Không giả định kiểu USB hay khả năng chống nước khi trang không nêu.",
+      "kw": "sạc trên Yamaha Janus và lưu ý không để điện thoại trong cốp",
+      "kw2": [
+        "cổng sạc Janus BJ7X",
+        "vị trí để pin khi sạc trên xe",
+        "kiểm lại lưu ý Yamaha"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-vario-125-va-160-dung-cong-sac-usb-loai-nao/"
+      ],
+      "subtopic": "janus-usb-phone-caution",
+      "audience": "Chủ Janus muốn dùng USB nhưng chưa rõ lưu ý để thiết bị",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:23:32+00:00",
+      "materialized_head": "fd4cb46ac9586a865d8a481b8ab003f53301275a"
     }
   ]
 }
