@@ -1,18 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-06T17:37:14+00:00",
+  "updated_at": "2026-12-07T00:44:20+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-06483",
-      "started_at": "2026-12-06T09:34:18+00:00",
-      "source": "_drafts/2026-12-06-doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe.md",
-      "destination": "_posts/2026-12-06-doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe.md",
-      "result": "PUBLISHED",
-      "commit_sha": "105ff4a8e8c0547417ddea6d4fdae825840c71b0",
-      "finished_at": "2026-12-06T09:34:18+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-06489",
       "started_at": "2026-12-06T09:34:34+00:00",
@@ -501,6 +491,16 @@
       "result": "PUBLISHED",
       "commit_sha": "42d0410a58efd7b677fddc9dad037f7db34c0e27",
       "finished_at": "2026-12-06T17:37:14+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06510",
+      "started_at": "2026-12-07T00:44:20+00:00",
+      "source": "_drafts/2026-12-07-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai.md",
+      "destination": "_posts/2026-12-07-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai.md",
+      "result": "PUBLISHED",
+      "commit_sha": "2b243e004f240b8ab45f9a4a9b0740fcbdc11ae9",
+      "finished_at": "2026-12-07T00:44:20+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
