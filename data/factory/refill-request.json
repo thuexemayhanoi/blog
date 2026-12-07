@@ -1,5 +1,5 @@
 {
-  "seq": 182,
-  "requested_at": "2026-12-07T08:38:13Z",
-  "note": "Codex: 5 Honda Vision and SH Mode briefs verified against OEM manuals and related corpus; local G1-G9 PASS."
+  "seq": 183,
+  "requested_at": "2026-12-07T08:54:02Z",
+  "note": "Codex: 10 source-verified Honda and Dat Bike briefs, with distinct intents and internal routes checked; local G1-G9 PASS."
 }
