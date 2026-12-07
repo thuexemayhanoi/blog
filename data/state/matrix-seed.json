@@ -54592,6 +54592,272 @@
           "audience": "Người đi xe máy ở ngoại thành Hà Nội gặp đường ngang không có người gác",
           "location_scope": "Hà Nội",
           "word_target": 1300
+        },
+        {
+          "title": "Ba vạch chéo trước đường sắt giao xiên báo còn bao xa?",
+          "intent": "Dùng ba hình W.243 để đọc khoảng cách tới ray gần nhất khi đường sắt giao xiên và không có rào hay người gác. Phân biệt vạch chéo trên mặt biển với vạch sơn và chuẩn bị quan sát trước điểm giao.",
+          "kw": "ba vạch chéo W.243 đường sắt giao xiên",
+          "kw2": [
+            "W.243a W.243b W.243c",
+            "còn 50 100 hay 150 m tới ray",
+            "giao cắt không rào chắn"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+          ],
+          "subtopic": "rail-w243-offset-distance",
+          "audience": "Người đi xe máy gặp chuỗi biển vạch chéo gần đường sắt",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Tấm biển đỏ chú ý đường sắt đặt trước lối rẽ báo gì?",
+          "intent": "Giải thích S.510b báo có giao cắt sau khi rẽ vào nhánh và cự ly áp dụng trong Phụ lục F. Phân biệt với chỉ báo ba cự ly W.243, nhận diện biển trên đường đang đi và tầm quan sát sau rẽ.",
+          "kw": "biển S.510b chú ý đường sắt khi rẽ nhánh",
+          "kw2": [
+            "biển phụ nền đỏ đường sắt",
+            "lối rẽ cách ray dưới 100 m",
+            "đọc biển trước khi đổi hướng"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+          ],
+          "subtopic": "rail-s510b-branch-warning",
+          "audience": "Người đi xe máy muốn biết cảnh báo dành cho nhánh nào",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển W.226 cảnh báo xe đạp cắt ngang ở đoạn nào?",
+          "intent": "Dùng C.26 phân biệt hai tình huống xe đạp cắt ngang từ đường nhỏ và nhập từ đường dành cho xe đạp. Hướng dẫn đọc hướng trên thực địa, giảm tốc và quan sát hai phía, không suy rằng hình xe đạp đánh dấu làn riêng.",
+          "kw": "biển W.226 xe đạp cắt ngang",
+          "kw2": [
+            "đường xe đạp nhập đường ô tô",
+            "xe đạp từ đường nhỏ cắt ngang",
+            "phân biệt biển người đi bộ"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/xe-may/2026/10/15/muon-sang-ben-kia-duong-lon-bang-xe-dap-dien-xuong-dat-qua-cho-nguoi-di-bo-hay-c/"
+          ],
+          "subtopic": "cycle-w226-merge",
+          "audience": "Người đi xe máy thấy tam giác có hình xe đạp",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Hình người đi bộ I.423c báo bắt đầu đường đi bộ ở đâu?",
+          "intent": "Từ E.23a–b phân biệt vị trí sang ngang với điểm bắt đầu đoạn dành cho người đi bộ. Nối biển với vạch giao cắt và chỉ dẫn tại chỗ, tránh dùng một hình người để suy xe máy có thể chạy vào lối đó.",
+          "kw": "biển I.423c điểm bắt đầu đường đi bộ",
+          "kw2": [
+            "I.423a I.423b vị trí sang ngang",
+            "phân biệt đường đi bộ và chỗ cắt ngang",
+            "I.423 ở trước điểm đi"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+          ],
+          "subtopic": "i423-walk-start-vs-crossing",
+          "audience": "Người đi xe máy chuẩn bị dừng trước lối đi bộ Hà Nội",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển I.440 và I.441 phân biệt sắp đến hay đã vào đoạn sửa đường?",
+          "intent": "Giải thích I.441 báo trước bằng các cự ly trong quy chuẩn và có thể điều chỉnh, còn I.440 ở đầu đoạn thi công. Đọc với biển bổ sung hoặc rào thật, không suy địa điểm đã đóng xe máy.",
+          "kw": "biển I.440 và I.441 đoạn thi công",
+          "kw2": [
+            "500 m 100 m 50 m trước công trường",
+            "biển W.227 đi kèm",
+            "đọc lý trình I.440"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/ky-nang/2026/10/15/di-qua-doan-duong-dang-thi-cong-tam-thep-lot-duong-rao-chan-va-lan-bi-thu-hep/"
+          ],
+          "subtopic": "i440-i441-roadwork-distance",
+          "audience": "Người đi xe máy muốn phân biệt biển báo trước và vị trí bắt đầu",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển tên cầu I.439 có số lý trình: đọc để báo đúng chỗ thế nào?",
+          "intent": "Dùng E.42 đọc ba trường tên cầu, lý trình và tên đường. Đưa mẫu ghi vị trí khi xe đã dừng hợp lệ ở ngoài cầu, phân biệt lý trình với khoảng cách còn tới cầu và hỏi thêm hướng xe chạy.",
+          "kw": "biển tên cầu I.439 và số lý trình",
+          "kw2": [
+            "tên cầu tên đường và km",
+            "mốc hai đầu cầu",
+            "báo vị trí khi xe hỏng"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/thue-xe/2026/10/15/nga-xe-vi-ho-cong-trinh-hoac-o-ga-khong-co-rao-chan-ghi-nhan-hien-truong-va-phan/"
+          ],
+          "subtopic": "bridge-i439-kilometre-marker",
+          "audience": "Người đi xa cần nói chính xác cầu nào khi gọi trợ giúp",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Số mét trên biển tam giác W.239b là chiều cao gì?",
+          "intent": "Dùng C.39 và Phụ lục F để phân biệt chiều cao thực tế dưới vật cản, chiều cao an toàn dưới cáp và biển cấm P.117. Nêu cách nhận diện từ xa ở lối hầm nhỏ, không suy kích thước hoặc ráng chui qua.",
+          "kw": "chiều cao tĩnh không thực tế W.239b",
+          "kw2": [
+            "W.239a đường cáp điện",
+            "S.509a chiều cao an toàn",
+            "phân biệt biển tam giác với P.117"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+          ],
+          "subtopic": "w239-clearance-height",
+          "audience": "Người đi xe máy thấy số mét trên biển tam giác ở đường dân sinh",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển trạm dừng nghỉ I.431 có hình gì để biết có xăng?",
+          "intent": "Từ E.33 và E.47 giải thích tại sao biểu tượng ăn uống, nhiên liệu phụ thuộc dịch vụ có tại trạm; phân biệt biển trạm nghỉ với biển rẽ vào một trạm xăng riêng. Chuẩn bị điểm dừng trên tuyến xe máy được đi.",
+          "kw": "biểu tượng dịch vụ trên biển I.431 trạm dừng nghỉ",
+          "kw2": [
+            "biển I.444h vào trạm xăng",
+            "chọn điểm nghỉ quốc lộ",
+            "kiểm dịch vụ trước khi rẽ"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/ky-nang/2026/11/01/dung-an-trua-o-quan-ven-quoc-lo-khi-di-xe-may-xa-tu-ha-noi-giu-xe-va-hanh-ly-dan/"
+          ],
+          "subtopic": "i431-rest-services-icons",
+          "audience": "Người đi quốc lộ bằng xe máy cần chọn nơi vừa nghỉ vừa tiếp nhiên liệu",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển S.G,9b chỉ chỗ đỗ để đi phương tiện công cộng nghĩa là gì?",
+          "intent": "Dùng mục F.14 chỉ đúng chức năng định hướng tới điểm đỗ cho người chuyển sang phương tiện công cộng. Phân biệt với biển bãi tại chỗ và tra loại xe được nhận, giờ trả khi chọn phương án nối chuyến.",
+          "kw": "biển S.G,9b đỗ xe để đi phương tiện công cộng",
+          "kw2": [
+            "biển chuyển tiếp gửi xe",
+            "đỗ xe đi tàu hoặc buýt",
+            "xác minh bãi nhận xe máy"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/du-lich/2026/10/15/nha-tu-hoa-lo-bang-xe-may-di-tu-pho-co-gui-xe-va-nen-danh-bao-lau-de-tham-quan/"
+          ],
+          "subtopic": "park-ride-sg9b",
+          "audience": "Người kết hợp xe máy với phương tiện công cộng gặp biển chỉ dẫn",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển I.416 chỉ đường tránh: nhìn đâu để biết xe máy đi lối nào?",
+          "intent": "Dùng E.16 nhận biển chỉ lối vòng trước đoạn có hạn chế, đối chiếu biển cấm áp dụng cho phương tiện nào và xem hướng nhập lại. Trình bày tình huống có đường tránh nhưng không mặc định mọi xe bị cấm.",
+          "kw": "biển I.416 chỉ đường tránh và biển cấm",
+          "kw2": [
+            "đường vòng khi cầu tắc hoặc sửa",
+            "kiểm loại xe trên biển cấm",
+            "nhận lối quay lại tuyến chính"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/16/bien-chi-huong-duong-phai-di-cho-tung-loai-xe-khi-o-to-di-mot-huong-xe-may-re-lo/"
+          ],
+          "subtopic": "i416-detour-closure-limits",
+          "audience": "Người đi xe máy gặp biển vòng qua đường hoặc cầu đang sửa",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển S.507 đứng riêng ở chỗ rẽ gấp chỉ hướng gì?",
+          "intent": "Giải thích S.507 là trường hợp biển phụ được sử dụng độc lập để chỉ hướng rẽ khó nhìn, vì sao hai hướng có biển riêng. Tách cảnh báo sớm W.201/W.202 khỏi chỉ dẫn tại khúc rẽ.",
+          "kw": "biển S.507 hướng rẽ đứng độc lập",
+          "kw2": [
+            "phân biệt S.507 với biển cua W.201",
+            "tiêu phản quang đường cong",
+            "đặt hai biển ngược chiều"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/ky-nang/2026/10/16/nhin-cham-cham-vao-o-ga-lai-lao-thang-vao-no-tap-dua-mat-ve-loi-thoat-khi-di-xe/"
+          ],
+          "subtopic": "s507-hairpin-independent",
+          "audience": "Người lái xe máy muốn đọc bảng hướng ở một khúc rẽ khuất tầm nhìn",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển I.414 ghi hai địa danh cùng một hướng, đọc dòng nào trước?",
+          "intent": "Dùng E.14 đọc tên tuyến, khoảng cách, quy tắc địa danh xa đặt dưới và cách ghi đoạn dưới 1 km. Phân biệt khoảng cách đến từng địa danh với thứ tự rẽ, thực hành đọc trước trong hành trình liên tỉnh hợp lệ.",
+          "kw": "biển I.414 hai địa danh cùng hướng",
+          "kw2": [
+            "chỉ hướng đường tới địa danh xa hơn",
+            "tên đường và cự ly",
+            "đọc bảng chỉ hướng ở nút giao"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/16/bien-cau-vuot-lien-thong-o-nut-giao-khac-muc-xe-may-muon-re-trai-phai-di-theo-nh/"
+          ],
+          "subtopic": "i414-two-destinations-distance",
+          "audience": "Người đi xe máy ra khỏi Hà Nội muốn chọn nhánh theo biển địa danh",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển I.446 cạnh ký hiệu P dành chỗ đỗ cho ai?",
+          "intent": "Đọc trường hợp I.446 dùng một mình hoặc kết hợp I.408/P.131a. Hướng dẫn nhận phạm vi vị trí đang chỉ, ưu tiên giữ lối tiếp cận và hỏi khu xe máy, không suy mức phạt hay chính sách một bãi cụ thể.",
+          "kw": "biển I.446 nơi đỗ cho người khuyết tật",
+          "kw2": [
+            "biển I.408 kết hợp I.446",
+            "vạch chỗ đỗ dành riêng",
+            "hỏi lối gửi xe máy thay thế"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/16/bien-phu-ghi-so-met-va-mui-ten-duoi-bien-chinh-khoang-cach-toi-cho-bao-hieu-hay/"
+          ],
+          "subtopic": "i446-parking-accessibility",
+          "audience": "Người vào bãi xe muốn tránh chiếm chỗ dành riêng",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Biển I.448 lặp trước đường cứu nạn trên đèo: đọc các cự ly thế nào?",
+          "intent": "Giải thích chuỗi cự ly chỉ dẫn và mũi tên tại nơi tách nhánh, nhận đường chính khi sơ đồ thay đổi. Giữ nhánh cứu nạn thông thoáng và không lái vào chỉ để nghỉ hoặc đỗ ngắm cảnh.",
+          "kw": "biển I.448 cự ly đến làn cứu nạn",
+          "kw2": [
+            "biển 2 km 1 km 300 m trước làn cứu nạn",
+            "phân biệt nhánh thoát khẩn cấp và chỗ dừng",
+            "đọc mũi tên ở chỗ rẽ"
+          ],
+          "links": [
+            "/an-toan-phap-ly/bien-bao/",
+            "/an-toan-phap-ly/",
+            "/an-toan-phap-ly/2026/10/15/bien-mui-ten-cheo-nen-xanh-o-dau-dai-phan-cach-va-dao-giao-thong-xe-may-phai-di/"
+          ],
+          "subtopic": "i448-escape-ramp-reading",
+          "audience": "Người đi mô tô trên đèo thấy các biển chỉ dẫn lặp lại",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -62384,6 +62650,139 @@
           "audience": "Độc giả muốn biết có thể xem đúng hiện vật ở bảo tàng hay chỉ xem tư liệu",
           "location_scope": "Hà Nội",
           "word_target": 1200
+        },
+        {
+          "title": "Cây bàng tình nghĩa ở Hỏa Lò gắn với những vật dụng nào?",
+          "intent": "Dựa vào hồ sơ di tích để nhận đúng câu chuyện sân có cây bàng và các vật dụng làm từ cành. Phân biệt lời kể cựu tù về nguồn gốc với thông tin quan sát tại chỗ, hỏi lối được phép khi tham quan.",
+          "kw": "cây bàng tình nghĩa Nhà tù Hỏa Lò",
+          "kw2": [
+            "sân có cây bàng Hỏa Lò",
+            "vật làm từ cành và lá bàng",
+            "xem thuyết minh tại di tích"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/10/13/den-di-tich-nha-tu-hoa-lo-bang-xe-may-duong-vao-khu-pho-cu-va-cho-dung-xe/"
+          ],
+          "subtopic": "hoa-lo-bang-shelter-crafts",
+          "audience": "Khách ghé Hỏa Lò muốn hiểu ý nghĩa cây bàng trong tuyến đi bộ",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Cổng Mông Phụ trong sân Bảo tàng Hà Nội là cổng nào?",
+          "intent": "Giải thích năm phục chế được bảo tàng công bố, vị trí trong sân vườn và mối liên hệ với cổng tại làng gốc. Gợi ý đối chiếu ảnh trên hai hành trình riêng và hỏi tuyến mở trước khi đi.",
+          "kw": "cổng Mông Phụ phục chế ở Bảo tàng Hà Nội",
+          "kw2": [
+            "cổng làng Đường Lâm nguyên mẫu",
+            "khu trưng bày ngoài trời Hà Nội",
+            "phân biệt hai địa chỉ"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/09/28/ghe-bao-tang-ha-noi-bang-xe-may-gui-xe-va-gio-mo-cua/"
+          ],
+          "subtopic": "hn-museum-mong-phu-replica",
+          "audience": "Người nhìn hình cổng Mông Phụ nhưng chưa biết ở bảo tàng hay làng cổ",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Đọc tích Vinh qui bái tổ trên chiếc chóe gốm của Vũ Thắng",
+          "intent": "Dùng hồ sơ hiện vật để đọc tên, hình dáng hũ có nắp và tác dụng chồng lớp men trên hoa văn. Tách đề tài truyền thống với tác phẩm đương đại, xác nhận vị trí trưng bày đang mở trước khi ghé.",
+          "kw": "chóe gốm Vinh qui bái tổ Vũ Thắng",
+          "kw2": [
+            "men chồng của chóe Vinh qui",
+            "khắc chìm trên chóe",
+            "hồ sơ Bát Tràng Museum"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/10/15/bao-tang-gom-bat-trang-bang-xe-may-tim-toa-nha-gui-xe-va-xem-trung-bay-trong-mot/"
+          ],
+          "subtopic": "bat-trang-museum-vinh-qui-choe",
+          "audience": "Khách Bát Tràng muốn xem hoặc tra lại đúng chiếc chóe đã thấy ảnh",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Đôi giày gốm ở Bát Tràng Museum từ ý tưởng thời trang nào?",
+          "intent": "Đọc sự nối kết giữa dáng bốt hiện đại, hoa văn cổ truyền và gốm kết hợp khắc đồng, nạm bạc. Tách chiếc đôi được ghi nhận và bộ 12 chiếc theo hồ sơ, hỏi hiện vật có trưng hay chỉ xem ảnh.",
+          "kw": "đôi giày gốm Bát Tràng Museum",
+          "kw2": [
+            "Đẹp Fashion Show 10 và gốm",
+            "bộ 12 chiếc giày",
+            "Giày Gốm Vũ Thắng"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/10/13/chay-xe-may-tu-noi-thanh-toi-bao-tang-gom-bat-trang-chon-duong-va-cho-do-xe/"
+          ],
+          "subtopic": "battrang-museum-vu-thang-shoes",
+          "audience": "Người yêu thời trang và gốm muốn hiểu thiết kế cụ thể trong bộ bảo tàng",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Xem Tâm – Đẹp – Vui ở Bảo tàng Phụ nữ, nên đọc theo mạch nào?",
+          "intent": "Dùng mục trưng bày của đơn vị quản lý để đọc chủ đề trước khi đến, phân biệt câu chuyện người thực hành và vật trưng bày với một buổi nghi lễ. Gợi ý đối chiếu tên chủ đề, hỏi tuyến và hình thức được xem.",
+          "kw": "trưng bày Tâm Đẹp Vui Bảo tàng Phụ nữ",
+          "kw2": [
+            "tín ngưỡng thờ Mẫu tại bảo tàng",
+            "tiếng nói người thực hành",
+            "đọc trang phục minh họa"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/10/13/mot-buoi-sang-bang-xe-may-bao-tang-phu-nu-hoa-lo-va-lich-su-quoc-gia/"
+          ],
+          "subtopic": "women-tam-dep-vui-first-visit",
+          "audience": "Khách muốn tìm hiểu thờ Mẫu qua trưng bày trong một buổi ghé Hà Nội",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Chiếc cặp ba lá của Lê Thị Ngọc Tiến được ghi lại ra sao?",
+          "intent": "Đi từ hồ sơ bảo tàng đến câu hỏi chiếc cặp gắn với ai, công việc quân y và điều gì về xuất xứ được ghi rõ. Yêu cầu đối chiếu lịch trưng bày, giữ chi tiết mất mát ở mức cần thiết cho bối cảnh.",
+          "kw": "chiếc cặp ba lá Lê Thị Ngọc Tiến",
+          "kw2": [
+            "hiện vật Bảo tàng Phụ nữ",
+            "tài liệu về nữ chiến sĩ quân y",
+            "đọc nhãn hiện vật"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/10/13/mot-buoi-sang-bang-xe-may-bao-tang-phu-nu-hoa-lo-va-lich-su-quoc-gia/"
+          ],
+          "subtopic": "women-museum-ngoc-tien-bag",
+          "audience": "Khách biết tên hiện vật muốn đọc đúng câu chuyện trước khi tới bảo tàng",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Phòng Khám phá ở Bảo tàng Phụ nữ có gì cho trẻ tham gia?",
+          "intent": "Dùng mô tả của bảo tàng tách phòng tương tác với phòng chỉ xem trưng bày, đưa ví dụ Chuyện hạt gạo và việc gia đình nên hỏi trước để chọn hoạt động phù hợp lứa tuổi. Không cam kết lượt mở hoặc giá.",
+          "kw": "Phòng Khám phá Bảo tàng Phụ nữ cho trẻ",
+          "kw2": [
+            "hoạt động tương tác cho trẻ",
+            "Chuyện hạt gạo bảo tàng",
+            "xem trước cho gia đình"
+          ],
+          "links": [
+            "/du-lich/bao-tang/",
+            "/du-lich/",
+            "/du-lich/2026/10/13/dua-con-nho-di-bao-tang-bang-xe-may-chuan-bi-chang-duong-va-gio-nghi/"
+          ],
+          "subtopic": "women-discovery-room-family-visit",
+          "audience": "Gia đình ghé bảo tàng bằng xe máy muốn chuẩn bị lượt tham gia cụ thể",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -67322,6 +67721,44 @@
           ],
           "subtopic": "phu-dong-den-ha-and-co-vien",
           "audience": "Khách đi cụm Phù Đổng muốn phân biệt hai điểm ngoài đê",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Tuyến trải nghiệm Kim Lan – Văn Đức đã công bố hay còn đề xuất?",
+          "intent": "Dùng cổng xã để phân biệt hai tuyến riêng và tuyến liên kết gốm cổ với nông nghiệp, xác định phần đã khảo sát và phần đang hoàn thiện. Hỏi tình trạng tổ chức, đón khách và chỗ xe trước chuyến đi.",
+          "kw": "tour Kim Lan Văn Đức gốm và vùng rau",
+          "kw2": [
+            "tuyến gốm cổ Kim Lan",
+            "vùng rau Văn Đức",
+            "đề xuất ba tuyến Bát Tràng"
+          ],
+          "links": [
+            "/du-lich/long-bien/",
+            "/du-lich/",
+            "/du-lich/2026/10/15/lang-gom-kim-lan-o-gia-lam-bang-xe-may-chay-duong-de-va-tranh-nham-voi-bat-trang/"
+          ],
+          "subtopic": "kim-lan-van-duc-tour-proposal",
+          "audience": "Người đi Gia Lâm muốn biết có thể đặt chuyến kết hợp hai điểm chưa",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Xem bản vẽ quy hoạch ga S14.19 tại nhà văn hóa nào?",
+          "intent": "Giúp người đọc phân biệt bản vẽ niêm yết với ga đang khai thác; liệt kê đúng các nhà văn hóa nêu trong thông báo và mở bản trên cổng xã. Khi cần đi xem, xác nhận nhà văn hóa theo tên thôn và giờ mở.",
+          "kw": "xem bản vẽ quy hoạch ga S14.19 Bát Tràng",
+          "kw2": [
+            "ga tuyến số 14 xã Bát Tràng",
+            "hồ sơ tỷ lệ 1/500",
+            "xem quy hoạch ở Đồng Dư và Đa Tốn"
+          ],
+          "links": [
+            "/du-lich/long-bien/",
+            "/du-lich/",
+            "/du-lich/2026/10/15/bao-tang-gom-bat-trang-bang-xe-may-tim-toa-nha-gui-xe-va-xem-trung-bay-trong-mot/"
+          ],
+          "subtopic": "bat-trang-s1419-planning-display",
+          "audience": "Người muốn xem bản vẽ xã công bố trước khi chọn điểm đến",
           "location_scope": "Hà Nội",
           "word_target": 1200
         }
