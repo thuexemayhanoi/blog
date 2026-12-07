@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "source": "BLOG-10K-NEXT-919.csv NEXT-03 review 150 (TDE-0277)",
+    "qa_decisions": {
+      "TDE-0277": "REOPEN: no named ferry previously; UBND xã Đại Xuyên identifies Mai Xá and dates a suspension. Distinct from boarding safety BLG-01855/06003; don't assert current status or travel time without fresh confirmation.",
+      "TDE-0022": "DEFER: overlapping fallback branch, not a separate article without verified distance/time data."
+    },
+    "sources": [
+      "https://daixuyen.hanoi.gov.vn/tin-tuc-su-kien/xa-dai-xuyen-tang-cuong-kiem-tra-xu-ly-vi-pham-tai-khu-vuc-ven-song-hong-2699260612214759665.htm"
+    ]
+  },
+  "candidates": [
+    {
+      "candidate_id": "blog10k-nc-TDE-0277",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Qua phà Mai Xá: kiểm tra bến còn chạy trước khi đi",
+      "kw": "kiểm tra hoạt động bến phà Mai Xá",
+      "kw2": [
+        "bến phà Mai Xá Đại Xuyên",
+        "xác minh chuyến phà sông Hồng",
+        "đường vòng khi bến phà dừng"
+      ],
+      "intent": "Lập chuyến xe máy qua khu vực bến Mai Xá: đọc thông báo tạm dừng ngày 12/6/2026 của xã Đại Xuyên như mốc lịch sử, kiểm đúng đầu bến và xin xác nhận giờ hoạt động, tiếp nhận xe máy, chuyến cuối trước khi khởi hành; chưa có xác nhận mới thì lên phương án đi cầu phù hợp và so tổng thời gian theo điểm đến thực tế. Không khẳng định hiện trạng, giờ, giá hay quãng đường cố định.",
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/ky-nang/2026/10/10/qua-pha-song-hong-bang-xe-may-xep-hang-va-giu-xe-tren-pha/"
+      ],
+      "subtopic": "route-mai-xa-kiem-tra-hoat-dong-ben-pha-truoc-khi-di",
+      "audience": "Người đi xe máy từ Hà Nội lên lịch qua sông Hồng ở khu vực Đại Xuyên",
+      "location_scope": "Mai Xá, xã Đại Xuyên, Hà Nội",
+      "word_target": 1200
+    }
+  ]
+}
