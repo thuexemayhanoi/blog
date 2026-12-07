@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "source": "BLOG-10K-QUEUE.csv (TDE-0616, blog10k-20261129-0126) và sổ hướng dẫn chính thức Honda Vision, Honda SH Mode 125; đối chiếu nhóm nội dung liên quan trên main 25da395d7",
+    "sources": [
+      "https://cdn.honda.com.vn/motorbike-manual/September2025/vax6VIxISbzWmEpEfkZX.pdf",
+      "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+    ],
+    "qa_decisions": {
+      "TDE-0616": "REOPEN: tài liệu Honda Vision trang 59, 65 và 88 cho biết chính xác tên ống, phần trong suốt để quan sát cặn, trường hợp kiểm tra thêm sau mưa/rửa/đổ xe và hệ quả nếu cặn tràn. Chuyển mẫu kiểm lịch sử mua xe cũ chung chung thành câu hỏi nhận diện cặn trên Vision đang dùng; BLG-06316 nói về đường thông hơi bình nhiên liệu, BLG-05877 về lưới lọc dầu.",
+      "blog10k-20261129-0126": "REOPEN: sổ Vision trang 58–59 và 69 xác nhận tấm giấy nhờn và cấm vệ sinh, kể cả thổi khí; đây là tình huống chốt thay hay từ chối dịch vụ thổi lọc đúng mẫu hãng, khác BLG-02166 giải thích dấu hiệu lọc bẩn và phân nhóm vệ sinh/thay chung.",
+      "codex-vision-rear-brake-latch": "ACCEPT: sổ Vision trang 38, 43, 46–47, 83 có thao tác gài/nhả và điều kiện chỉnh phanh. BLG-03277 nói khởi động lạnh và BLG-05067 nói hành trình tay phanh; không bài nào hướng dẫn lẫy gài/nhả hay nhận biết khóa còn giữ bánh.",
+      "codex-shmode-display-bar-simple": "ACCEPT: sổ SH Mode 125 trang 22–26, 37, 39, 43 xác nhận hai bố cục, có vòng tua ở BAR và trình tự đổi trên cùng đồng hồ. BLG-06491 so trang bị phanh giữa phiên bản, các bài đọc đồng hồ Vision/Air Blade không chỉ dẫn bố cục trên SH Mode.",
+      "codex-shmode-two-service-reminders": "ACCEPT: sổ SH Mode 125 trang 52–58 và 60 xác nhận hai lời nhắc lập trình riêng với ngưỡng hiện khác nhau. BLG-05891 đọc bảng lịch trong sổ, BLG-06439 cài ứng dụng Yamaha Y-Connect, khác màn hình và câu hỏi về hai lời nhắc Honda SH Mode."
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "blog10k-nc-TDE-0616",
+      "child_id": "C-HONDA-VISION",
+      "title": "Ống thông hơi vách máy Honda Vision: khi nào cần kiểm cặn?",
+      "intent": "Người đi Honda Vision nhìn thấy cặn ở đoạn ống trong suốt dưới xe và muốn biết đó là ống nào, khi nào cần nhờ kiểm tra. Dùng sơ đồ và hướng dẫn Honda để phân biệt với đường thông hơi bình xăng, giải thích mốc kiểm cặn quan sát được và các tình huống mưa, rửa hoặc đổ xe cần xem lại. Chỉ dẫn chụp ảnh khi xe nguội, tắt máy và trao đổi với điểm dịch vụ nếu cặn tràn; không chẩn đoán rò dầu chỉ qua một ảnh.",
+      "kw": "ống thông hơi vách máy Honda Vision",
+      "kw2": [
+        "cặn trong ống trong suốt xe Vision",
+        "kiểm tra thông hơi vách máy sau mưa",
+        "phân biệt ống thông hơi bình xăng"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/lo-lam-do-honda-vision-khi-dat-hoac-dung-xe-cach-dung-lai-kiem-tra-guong-tay-pha/"
+      ],
+      "subtopic": "honda-vision-crankcase-breather-visible-deposit",
+      "audience": "Người đang sử dụng Honda Vision muốn hiểu ống trong suốt và báo đúng hạng mục cho cửa hàng sửa xe",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "blog10k-20261129-0126",
+      "child_id": "C-BAO-DUONG",
+      "title": "Lọc gió giấy nhờn Honda Vision có được thổi sạch không?",
+      "intent": "Giúp người đang được đề nghị dùng khí nén làm sạch lọc gió Honda Vision xác minh loại tấm lọc bằng sổ xe và hiểu căn cứ hãng yêu cầu thay. Dẫn trang 69 sổ Honda để phân biệt giấy nhờn với cách bảo dưỡng loại lọc khác, đọc ghi chú môi trường ẩm/bụi trên lịch, kiểm đúng mã phụ tùng và lưu ngày thay. Không diễn giải mọi tấm lọc giấy đều như nhau và không đưa lịch chung cho các đời.",
+      "kw": "lọc gió giấy nhờn Honda Vision",
+      "kw2": [
+        "không thổi khí lọc gió Vision",
+        "thay tấm lọc giấy nhờn",
+        "lịch lọc gió Honda Vision"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/loc-gio-xe-may-ban-dau-hieu-khi-di-xe-va-luc-nao-can-ve-sinh-hay-thay/"
+      ],
+      "subtopic": "honda-vision-viscous-paper-filter-no-compressed-air",
+      "audience": "Chủ xe Honda Vision chuẩn bị bảo dưỡng và muốn biết có nên chấp nhận vệ sinh bằng khí nén",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-vision-rear-brake-latch",
+      "child_id": "C-HONDA-VISION",
+      "title": "Lẫy khóa phanh sau Honda Vision: gài và nhả lúc nào?",
+      "intent": "Giải thích thao tác dành riêng cho lẫy cơ ở tay phanh sau trên Honda Vision theo sổ hãng: nhận diện lẫy, giữ bánh khi dựng chống đứng chuẩn bị khởi động, nhả khi xe đã ổn định và trước khi chạy, xác nhận tay phanh đã hồi. Phân biệt lẫy đang giữ với phanh bị bó hoặc phanh chỉnh sai khi lẫy không gài được. Không hướng dẫn gài khi xe đang lăn, tự chỉnh phanh hoặc dùng lẫy thay khóa chống trộm.",
+      "kw": "lẫy khóa phanh sau Honda Vision",
+      "kw2": [
+        "gài khóa phanh Vision lúc khởi động",
+        "nhả khóa phanh Honda Vision",
+        "tay phanh sau Vision không gài được"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/khoi-dong-honda-vision-sang-mua-dong-ha-noi-bop-phanh-cho-may-em-va-khong-van-ga/"
+      ],
+      "subtopic": "honda-vision-rear-brake-lock-when-stationary",
+      "audience": "Người mới sử dụng Honda Vision có cần khóa ở tay phanh sau",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-shmode-display-bar-simple",
+      "child_id": "C-XE-GA",
+      "title": "Đổi màn hình BAR và SIMPLE trên Honda SH Mode thế nào?",
+      "intent": "Giúp người dùng SH Mode có đồng hồ đúng loại chọn bố cục dễ đọc theo sổ tiếng Việt tháng 9/2026. So hai sơ đồ BAR và SIMPLE: BAR mặc định và có vòng tua theo dạng cột, SIMPLE bố trí lại và không hiện đồng hồ vòng tua. Chỉ dẫn tìm mục loại màn hình khi xe đứng yên, xác nhận quay về màn hình thường; tách bố cục khỏi màu nền và khỏi khác biệt ABS/CBS. Xác minh đúng kiểu đồng hồ trước khi thao tác, không quy kết mọi đời có tính năng.",
+      "kw": "màn hình BAR và SIMPLE trên Honda SH Mode",
+      "kw2": [
+        "đổi loại màn hình SH Mode",
+        "đồng hồ vòng tua SH Mode",
+        "màn hình dạng cột và đơn giản"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs/"
+      ],
+      "subtopic": "honda-shmode-2026-bar-simple-display-layout",
+      "audience": "Người sử dụng SH Mode có màn hình hai bố cục muốn chọn cách hiển thị dễ đọc",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-shmode-two-service-reminders",
+      "child_id": "C-BAO-DUONG",
+      "title": "Honda SH Mode: phân biệt nhắc bảo dưỡng và nhắc thay dầu",
+      "intent": "Giải quyết việc SH Mode có hai mục nhắc trông giống nhau trên màn hình: kiểm tra định kỳ và thay dầu động cơ. Sổ tháng 9/2026 trang 52–58 cho biết mục Dịch vụ, các trường tháng/năm và quãng đường, điều kiện hiện cửa sổ 500 km trước kiểm tra, 100 km trước thay dầu hoặc một tháng trước tháng đã cài. Minh họa đối chiếu mốc từ sổ dịch vụ, không biến các giá trị cài được thành chu kỳ kỹ thuật và không xóa lời nhắc khi chưa xác nhận việc đã làm.",
+      "kw": "nhắc bảo dưỡng Honda SH Mode",
+      "kw2": [
+        "nhắc thay dầu Honda SH Mode",
+        "mục dịch vụ trên màn hình SH Mode",
+        "cài ngày và số km trên SH Mode"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/bang-bao-duong-dinh-ky-trong-so-huong-dan-xe-may-doc-cac-ky-hieu-kiem-tra-lam-sa/"
+      ],
+      "subtopic": "honda-shmode-service-menu-two-independent-reminders",
+      "audience": "Chủ Honda SH Mode đúng loại đồng hồ muốn đọc hoặc thiết lập hai mốc dịch vụ sau bảo dưỡng",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}
