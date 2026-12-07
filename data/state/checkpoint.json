@@ -1,7 +1,7 @@
 {
   "factory_version": 2,
   "capacity": 10000,
-  "updated_at": "2026-12-07T10:01:43+00:00",
+  "updated_at": "2026-12-07T10:10:03+00:00",
   "last_run_id": "publish-gate-BLG-06558",
   "status": "PARTIAL_BLOCKED",
   "matrix_status": "PRESENT_CREATED_NEW",
@@ -14,7 +14,7 @@
     "legacy_total": 483,
     "existing": 473,
     "review": 10,
-    "planned": 4,
+    "planned": 8,
     "writing": 0,
     "qa": 0,
     "pass": 0,

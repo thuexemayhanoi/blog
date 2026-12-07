@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-07T09:50:50+00:00",
-    "staged_at": "2026-12-07T09:50:44+00:00"
+    "materialized_at": "2026-12-07T10:10:02+00:00",
+    "staged_at": "2026-12-07T10:09:56+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -117760,6 +117760,98 @@
       "word_target": 1200,
       "materialized_at": "2026-12-07T09:50:50+00:00",
       "materialized_head": "bd43fe8facfffe918d9f95847329d7de348e8880"
+    },
+    {
+      "candidate_id": "codex-ct125-toolcase-hex-key",
+      "child_id": "C-XE-SO",
+      "title": "Hộp dụng cụ Honda CT125 mở bằng chìa nào?",
+      "intent": "Chỉ đúng sự tách biệt giữa cờ-lê lục giác 5 mm để dưới yên và hộp dụng cụ có túi tài liệu, dây treo mũ. Dựa sổ trang 36–38, 54, hướng dẫn quan sát hộp và kiểm nắp sau khi đóng, không dùng dây treo khi đang lái, tránh biến hộp nhỏ thành lời khuyên chở hành lý.",
+      "kw": "hộp dụng cụ Honda CT125",
+      "kw2": [
+        "lục giác 5 mm Honda CT125",
+        "dây treo mũ và túi tài liệu CT125",
+        "kiểm tra nắp hộp CT125"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/o-kim-va-xich-xe-may-cang-dung-cach/"
+      ],
+      "subtopic": "ct125-toolcase-and-underseat-hex-key",
+      "audience": "Người mới nhận Honda CT125 cần lấy tài liệu và phục hồi vị trí dụng cụ",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:10:02+00:00",
+      "materialized_head": "189023a5914efdd4d5226e0a3b3200e5820c81ba"
+    },
+    {
+      "candidate_id": "codex-super-cub-c125-find-after-storage",
+      "child_id": "C-XE-SO",
+      "title": "Super Cub C125 để lâu, bấm nút tìm xe sao không kêu?",
+      "intent": "Sổ C125 trang 46–47 xác nhận phạm vi câu hỏi khi xe để OFF/LOCK trên 10 ngày, nút không làm việc khi khóa ON, bình xe yếu cũng có thể gây lỗi và bật ON một lần với khóa hợp lệ để thiết lập lại. Phân biệt xác định vị trí tại chỗ, điều kiện bảo quản và báo động; không hướng dẫn mở xe thiếu chìa.",
+      "kw": "nút tìm xe Super Cub C125",
+      "kw2": [
+        "Super Cub C125 để quá 10 ngày",
+        "tìm xe C125 bằng FOB sau khi cất",
+        "khóa OFF LOCK và chức năng tìm xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/tim-xe-ga-trong-bai-gui-lon-bang-nut-dinh-vi-tren-smartkey-dung-o-ham-trung-tam/"
+      ],
+      "subtopic": "super-cub-c125-answerback-expiration",
+      "audience": "Chủ Super Cub C125 quay lại xe sau thời gian dài và nút tìm xe không phản hồi",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:10:02+00:00",
+      "materialized_head": "189023a5914efdd4d5226e0a3b3200e5820c81ba"
+    },
+    {
+      "candidate_id": "codex-cbr150r-gear-indicator-dash",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đồng hồ CBR150R hiện dấu gạch ở số: đọc thế nào?",
+      "intent": "Dùng sổ Honda CBR150R trang 17, 23 và thao tác sang số ở trang 30 để tách dấu gạch chỉ vị trí số chưa vào đúng, đèn N và ký hiệu gạch của mục nhiên liệu. Hướng dẫn đánh giá khi đã dựng xe an toàn, ghi hiện tượng lặp, không gợi đạp mạnh cần số hoặc tự chẩn đoán cảm biến.",
+      "kw": "đèn báo số CBR150R hiện dấu gạch",
+      "kw2": [
+        "vị trí số Honda CBR150R",
+        "dấu gạch cạnh tốc độ CBR150R",
+        "phân biệt dấu gạch với đèn N"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/29/den-bao-vi-tri-so-tren-dong-ho-xe-so-hien-sai-so-nhay-lung-tung-hoac-tat-han-di/"
+      ],
+      "subtopic": "cbr150r-dash-in-gear-position-display",
+      "audience": "Người đi CBR150R nhìn dấu gạch ở ô báo số cần biết đó là tín hiệu nào",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:10:02+00:00",
+      "materialized_head": "189023a5914efdd4d5226e0a3b3200e5820c81ba"
+    },
+    {
+      "candidate_id": "codex-sh350i-phone-bluetooth-two-icons",
+      "child_id": "C-XE-GA",
+      "title": "Hai biểu tượng kết nối điện thoại trên Honda SH350i",
+      "intent": "Sổ SH350i trang 74–75 và 128–129 tách icon Bluetooth báo điện thoại kết nối và icon điện thoại báo ứng dụng được kết nối. Chỉ rõ gián đoạn khi đề và giới hạn một điện thoại, đối chiếu app hỗ trợ theo sổ, không hứa điều hướng hay trộn sang hệ thống RoadSync của mẫu khác.",
+      "kw": "biểu tượng Bluetooth trên Honda SH350i",
+      "kw2": [
+        "biểu tượng điện thoại Honda SH350i",
+        "hai trạng thái kết nối SH350i",
+        "Bluetooth tự nối lại sau khi đề SH350i"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-roadsync-khong-hien-chi-duong-kiem-tra-4-lop-ket-noi/"
+      ],
+      "subtopic": "sh350i-connection-icons-and-engine-start",
+      "audience": "Chủ SH350i thấy Bluetooth bật nhưng chưa rõ ứng dụng đã nhận chưa",
+      "location_scope": "Hà Nội và Việt Nam",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T10:10:02+00:00",
+      "materialized_head": "189023a5914efdd4d5226e0a3b3200e5820c81ba"
     }
   ]
 }
