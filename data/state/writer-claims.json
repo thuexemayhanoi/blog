@@ -1,19 +1,18 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-07T07:41:22Z",
+  "updated_at": "2026-12-07T08:26:40Z",
   "leases": {
-    "W1": {
+    "W7": {
       "ids": [
-        "BLG-06512",
-        "BLG-06513"
+        "BLG-06461"
       ],
-      "session": "s-dot-blog-w8",
+      "session": "s-codex-w7",
       "epoch": 1,
-      "claimed_at": "2026-12-07T07:39:13Z",
-      "heartbeat_at": "2026-12-07T07:41:22Z",
-      "ttl_hours": 48.0,
-      "expires_at": "2026-12-09T07:41:22Z",
-      "label": "dot-blog"
+      "claimed_at": "2026-12-07T08:26:40Z",
+      "heartbeat_at": "2026-12-07T08:26:40Z",
+      "ttl_hours": 12.0,
+      "expires_at": "2026-12-07T20:26:40Z",
+      "label": "codex"
     }
   }
 }
