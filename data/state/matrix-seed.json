@@ -28099,6 +28099,25 @@
           "audience": "Người sử dụng SH Mode có màn hình hai bố cục muốn chọn cách hiển thị dễ đọc",
           "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Vì sao Honda SH Mode tự đặt lại hành trình A sau khi đổ xăng?",
+          "intent": "Giải thích tại sao số hành trình A và các số tiêu thụ gắn với A tự đặt lại sau lần đổ xăng trên đồng hồ trong sổ SH Mode tháng 9/2026: khi tính năng đã bật, mức báo xăng tăng từ hai vạch và xe đi 0,1 km. Hướng dẫn kiểm trạng thái mục Hành trình A tự đặt lại khi xe dừng, phân biệt số tổng và Hành trình B, chọn cách lưu số cho chuyến nhiều lần đổ. Không áp điều kiện này cho đồng hồ đời khác.",
+          "kw": "Honda SH Mode tự đặt lại hành trình A",
+          "kw2": [
+            "hành trình A SH Mode về 0",
+            "tắt đặt lại tự động SH Mode",
+            "phân biệt hành trình A và B SH Mode"
+          ],
+          "links": [
+            "/xe-may/xe-ga/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs/"
+          ],
+          "subtopic": "honda-sh-mode-auto-reset-after-refueling",
+          "audience": "Người thấy dữ liệu hành trình A biến mất sau khi đổ xăng",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -33736,6 +33755,158 @@
           "subtopic": "ev-yamaha-nmax-e-xenter-e-phan-biet-san-xuat-va-lich-ban",
           "audience": "Người đi làm tại Việt Nam đang cân nhắc mua xe điện và muốn biết nên chờ hai mẫu Yamaha hay mua xe đang bán",
           "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Chế độ Turtle trên Dat Bike Quantum S báo gì?",
+          "intent": "Đọc chỉ thị bảo vệ Turtle ở mục 2.5 và 2.13 sổ Quantum S. Giải thích tình huống dòng xả cao lúc mức pin thấp, vì sao có thể gặp khi lên dốc, cách hạ yêu cầu ga, tấp vào chỗ an toàn để đọc thông tin và bố trí nạp điện. Phân biệt chỉ thị Turtle với giữ tốc độ, cảnh báo lỗi hệ thống và mức pin; không hướng dẫn lặp thao tác tắt bảo vệ để kéo thêm quãng đường.",
+          "kw": "chế độ Turtle trên Dat Bike Quantum S",
+          "kw2": [
+            "chỉ thị Turtle Dat Bike Quantum S",
+            "bảo vệ pin yếu khi tải cao",
+            "Dat Bike hiện Turtle khi leo dốc"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/quantum-s1-s2-va-s3-chon-phien-ban-theo-cho-do-va-nguon-sac/"
+          ],
+          "subtopic": "dat-bike-quantum-s-turtle-low-charge-indicator",
+          "audience": "Người lái Quantum S có chỉ thị T khi cần lực kéo lớn",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Hill Assist trên Dat Bike Quantum S hoạt động lúc nào?",
+          "intent": "Dùng mục 2.5 và 2.14 sổ Quantum S để giải thích điều kiện cảm biến nhận biết xe đang lên dốc, xe dừng hẳn rồi người lái nhả tay phanh, động cơ tạo lực hỗ trợ và xe có thể nhích nhẹ. Giúp người mới đọc biểu tượng và bố trí khoảng trống ở dốc bãi xe; giữ chủ động phanh, không coi hệ thống như phanh đỗ và không khuyên thử trên dốc đông xe.",
+          "kw": "Hill Assist trên Dat Bike Quantum S",
+          "kw2": [
+            "hỗ trợ lên dốc Quantum S",
+            "dừng rồi khởi hành trên dốc Dat Bike",
+            "đèn chỉ thị xe lên dốc"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/10/11/xe-ga-khoi-hanh-lai-giua-doc-cau-vuot-giu-phanh-va-ga-de-khong-tut-lui/"
+          ],
+          "subtopic": "dat-bike-quantum-s-hill-assist-stationary-activation",
+          "audience": "Người dùng Quantum S muốn hiểu hỗ trợ khởi hành ở dốc bãi xe",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Đèn bộ sạc Dat Bike Quantum S1 khác S2 và S3 thế nào?",
+          "intent": "Đọc hai bảng đèn riêng trong mục 2.18.2 của sổ Quantum S cho bộ kèm S1 và S2/S3. Đối chiếu nhận dạng trên thân bộ sạc, phân biệt vừa có điện lưới, đang sạc và hoàn tất; xanh của S2/S3 xuất hiện cả khi có điện lưới và khi đầy. Xác nhận từ chỉ thị sạc của xe và nhãn thiết bị nếu khác hình, không thử bộ không rõ tương thích hay tự mở bộ sạc.",
+          "kw": "đèn bộ sạc Dat Bike Quantum S",
+          "kw2": [
+            "đèn vàng bộ sạc Quantum S1",
+            "đèn đỏ nhấp nháy Quantum S2 S3",
+            "đèn xanh trước khi sạc Dat Bike"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/quantum-s1-s2-va-s3-chon-phien-ban-theo-cho-do-va-nguon-sac/"
+          ],
+          "subtopic": "dat-bike-quantum-s-charger-led-interpretation-by-variant",
+          "audience": "Người đang quan sát đèn của đúng bộ sạc Quantum S",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Dat Bike Quantum S không nhận sạc sau chuyến đi nóng: kiểm gì?",
+          "intent": "Phân biệt cơ chế từ chối bắt đầu sạc khi nhiệt độ bên trong pin cao với gián đoạn nguồn và lỗi bộ sạc. Dẫn mục 2.5, 2.18.2–2.18.3 sổ Quantum S, nêu hãng mô tả ngưỡng nhiệt pin riêng và hoàn cảnh tải nặng hoặc dốc liên tục; hướng dẫn chọn chỗ khô thoáng, chờ nguội, quan sát chỉ thị mà không tháo thiết bị hoặc tự làm lạnh. Báo hãng nếu không trở lại bình thường hoặc có dấu hiệu hư hỏng.",
+          "kw": "Dat Bike Quantum S không nhận sạc khi pin nóng",
+          "kw2": [
+            "nhiệt độ pin Quantum S khi sạc",
+            "pin Dat Bike từ chối sạc để bảo vệ",
+            "màn hình báo nhiệt độ pin Quantum S"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/mat-dien-khi-dang-sac-xe-may-dien-cach-kiem-tra-phien-sac/"
+          ],
+          "subtopic": "dat-bike-quantum-s-over-temperature-charge-inhibit",
+          "audience": "Người dùng Quantum S vừa kết thúc chuyến tải cao và chưa khởi đầu được phiên sạc",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Dat Bike Quantum S: nhả ga và bóp phanh khác nhau thế nào?",
+          "intent": "Đọc mục 2.7–2.9 sổ Quantum S để phân biệt nhả tay ga tạo lực ghì qua động cơ ở D/S với bóp phanh tay và ngắt truyền lực điện. Giải thích kiểm soát tốc độ khi giảm nhẹ so với phanh cần dừng xe. Không khẳng định mức năng lượng thu hồi, không gợi ý chỉ dùng phanh tái sinh thay phanh tay và không thử phanh gấp để đo tác dụng.",
+          "kw": "phanh tái sinh Dat Bike Quantum S",
+          "kw2": [
+            "phanh động cơ theo góc nhả ga Quantum S",
+            "bóp phanh ngắt động cơ Quantum S",
+            "phanh động cơ chỉ ở chế độ D và S"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/10/03/xe-dien-va-phanh-tai-sinh-lam-quen-lan-dau/"
+          ],
+          "subtopic": "dat-bike-quantum-s-throttle-regeneration-with-hand-brake-distinction",
+          "audience": "Người mới chuyển sang Quantum S muốn hiểu phản ứng xe khi nhả ga",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Dat Bike Quantum S1, S2 và S3: bản nào có phanh CBS?",
+          "intent": "Giúp người chọn xe đọc mục 2.16 trong sổ Quantum S áp dụng CBS riêng cho S1, và đối chiếu bảng trang bị S1/S2/S3 trên trang hãng. Tách phân phối lực phanh CBS khỏi mô tả phanh thủy lực, khỏi nghĩa ABS và khỏi phanh tái sinh. Hướng dẫn xác nhận phiên bản thực tế và nhờ giải thích khi xem xe, không suy cấu hình từ tên Quantum chung hoặc thông điệp hạn chế bó cứng.",
+          "kw": "phanh CBS trên Dat Bike Quantum S",
+          "kw2": [
+            "Quantum S1 phanh kết hợp",
+            "Quantum S2 S3 phanh thủy lực",
+            "phân biệt CBS và ABS trên Quantum S"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/10/14/phanh-cbs-tren-xe-ga-la-gi-va-nguoi-moi-co-nen-uu-tien-khi-chon-xe-thue/"
+          ],
+          "subtopic": "dat-bike-quantum-s-cbs-only-s1-spec-verification",
+          "audience": "Người đang so ba bản Quantum S theo trang bị phanh",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Chọn sạc Tiêu chuẩn, Nhanh hay Boost trên Dat Bike ERA E1?",
+          "intent": "Giúp chủ ERA E1 quyết định dùng sạc Tiêu chuẩn, Nhanh hoặc Boost với bộ tích hợp, dựa vào chế độ tối đa theo sổ 1200, 1800, 2700 W, điều kiện ổ cắm và việc kiểm tra nguồn phù hợp. Chỉ dẫn phân biệt mức hiển thị, xác nhận đúng E1 và khi nào chưa đủ thông tin về ổ cắm để chọn. Không quy đổi thành cam kết số km trong một thời gian cố định, không tư vấn tự sửa hệ thống điện.",
+          "kw": "chế độ sạc trên Dat Bike ERA E1",
+          "kw2": [
+            "chế độ sạc Boost ERA E1",
+            "chọn công suất sạc ERA E1",
+            "nhận biết trạng thái sạc ERA trên màn hình"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/hoa-don-sac-xe-may-dien-doi-chieu-thoi-luong-va-dien-nang/"
+          ],
+          "subtopic": "dat-bike-era-e1-integrated-charging-power-choice",
+          "audience": "Người dùng Dat Bike ERA E1 phân vân mức sạc tại nhà hoặc nơi làm việc",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Mở và thoát màn hình kỹ thuật trên Dat Bike ERA thế nào?",
+          "intent": "Giúp người sử dụng ERA làm theo mục 2.12 sổ hãng để nhận biết màn hình kỹ thuật, mở khi xe đứng yên và quay về bố cục mặc định sau thời gian được sổ nêu. Giải thích mục đích đọc thông tin, dùng ảnh khi trao đổi với hãng và ví dụ tài liệu bảo quản yêu cầu nhìn giá trị Min; không tự đặt thông số điện, can thiệp bộ điều khiển hoặc đo điện ở đầu pin.",
+          "kw": "màn hình kỹ thuật trên Dat Bike ERA",
+          "kw2": [
+            "về màn hình mặc định Dat Bike ERA",
+            "công tắc đèn và phanh trên Era",
+            "đọc giá trị Min khi cất xe ERA"
+          ],
+          "links": [
+            "/xe-may/xe-dien/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/cat-xe-dien-lau-ngay-lap-lich-kiem-tra-pin-theo-so-xe/"
+          ],
+          "subtopic": "dat-bike-era-technical-lcd-view-switch",
+          "audience": "Chủ Dat Bike ERA muốn đọc hoặc thoát phần dữ liệu kỹ thuật trên đồng hồ",
+          "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
         }
       ]
@@ -40258,6 +40429,25 @@
           "audience": "khách thuê Honda Air Blade đời mới",
           "location_scope": "Hà Nội",
           "word_target": 1300
+        },
+        {
+          "title": "Honda Air Blade hiện AVG FUEL CONS: đọc và đo thế nào?",
+          "intent": "Giúp người dùng Air Blade có đồng hồ như sổ tháng 9/2025 hiểu số tiêu hao trung bình của xe tính từ lúc đặt lại Hành trình A, cách phân biệt ODO và Hành trình A/B, khi nào số tạm thời chỉ là dấu gạch và so hai chặng tương đương. Dẫn trang 23–24 và giữ đơn vị km/L, không suy ra còn đi bao xa hoặc tiêu hao chuẩn công bố từ một số.",
+          "kw": "AVG FUEL CONS trên Honda Air Blade",
+          "kw2": [
+            "mức tiêu hao trung bình trên Air Blade",
+            "đặt lại hành trình A Air Blade",
+            "đọc đơn vị km/L trên Air Blade"
+          ],
+          "links": [
+            "/xe-may/honda-air-blade/",
+            "/xe-may/",
+            "/xe-may/2026/10/14/doc-dong-ho-honda-air-blade-thue-muc-xang-den-bao-va-khi-nao-nen-dung-xe-hoi-tie/"
+          ],
+          "subtopic": "honda-air-blade-average-fuel-trip-a-restart",
+          "audience": "Người lái Air Blade muốn đo tiêu hao trung bình trên chuyến đi",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
         }
       ]
     },
