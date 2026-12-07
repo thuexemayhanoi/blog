@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 411
   size: 12
-  total: 4923
+  total: 4928
 chia-se:
   pages: 10
   size: 12
@@ -15,7 +15,7 @@ topic:
   xe-may_bao-duong-xe:
     pages: 7
     size: 24
-    total: 158
+    total: 160
   an-toan-phap-ly_bao-hiem:
     pages: 5
     size: 24
@@ -103,7 +103,7 @@ topic:
   xe-may_honda-vision:
     pages: 5
     size: 24
-    total: 103
+    total: 105
   xe-may_honda-wave:
     pages: 5
     size: 24
@@ -215,7 +215,7 @@ topic:
   xe-may_xe-ga:
     pages: 8
     size: 24
-    total: 185
+    total: 186
   xe-may_xu-ly-su-co-xe:
     pages: 3
     size: 24
