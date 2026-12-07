@@ -8,9 +8,9 @@ chia-se:
   size: 12
   total: 112
 du-lich:
-  pages: 85
+  pages: 86
   size: 12
-  total: 1012
+  total: 1022
 topic:
   xe-may_bao-duong-xe:
     pages: 7
@@ -23,7 +23,7 @@ topic:
   du-lich_bao-tang:
     pages: 5
     size: 24
-    total: 97
+    total: 101
   an-toan-phap-ly_bien-bao:
     pages: 4
     size: 24
@@ -55,7 +55,7 @@ topic:
   du-lich_diem-den:
     pages: 9
     size: 24
-    total: 207
+    total: 209
   an-toan-phap-ly_giay-to:
     pages: 5
     size: 24
@@ -135,11 +135,11 @@ topic:
   du-lich_long-bien:
     pages: 5
     size: 24
-    total: 104
+    total: 105
   du-lich_ngoai-thanh:
     pages: 6
     size: 24
-    total: 126
+    total: 129
   an-toan-phap-ly_noi-do-cong:
     pages: 4
     size: 24
