@@ -28156,6 +28156,44 @@
           "audience": "Người dùng ADV350 thấy đèn dưới yên tắt nhanh và muốn đối chiếu cách bật đúng",
           "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Honda Vario 160 bản nào có ABS, đọc mã ACB160 ra sao?",
+          "intent": "Giúp người mua Vario 160 ở Việt Nam nối tên bản với mã kiểu xe trong sổ, phân biệt nhóm phanh kết hợp ACB160CBT và ABS trước ACB160CAT theo sổ, ghi thông tin xác nhận từ bảng hãng và xe thật. Hỏi tài liệu phù hợp nếu xe nhập khẩu, không suy trang bị theo màu tem hoặc tên Vario chung.",
+          "kw": "Honda Vario 160 bản nào có ABS",
+          "kw2": [
+            "ACB160CBT phanh CBS Vario",
+            "ACB160CAT phanh ABS Vario",
+            "kiểm phiên bản phanh Vario 160 tại Việt Nam"
+          ],
+          "links": [
+            "/xe-may/xe-ga/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs/"
+          ],
+          "subtopic": "honda-vario160-acb160-brake-code-check",
+          "audience": "Người xem Vario 160 mới/cũ cần nhận đúng hệ thống phanh",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Honda Vario 125 hiện số V và đèn bình: đọc khác nhau thế nào?",
+          "intent": "Dùng sổ Vario tháng 8/2026 trang 24–25 và 110 để phân biệt số V hiện thời với cảnh báo trạng thái sạc khi đang lái, hướng dẫn ghi điều kiện quan sát và không đoán sức khỏe bình chỉ từ một số. Tra phần Idling Stop khi bình yếu, không tự chập đo hay nêu ngưỡng ngoài sổ.",
+          "kw": "điện áp bình điện Honda Vario 125",
+          "kw2": [
+            "mục V trên đồng hồ Vario 125",
+            "đèn báo trạng thái sạc bình điện",
+            "bình yếu và Idling Stop Vario"
+          ],
+          "links": [
+            "/xe-may/xe-ga/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/binh-ac-quy-xe-may-sac-bao-lau-tinh-theo-dung-luong-ah-va-dong-sac/"
+          ],
+          "subtopic": "honda-vario125-live-voltage-vs-charging-light",
+          "audience": "Người dùng Vario 125 muốn hiểu một số V và đèn bình trên bảng",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -40505,6 +40543,25 @@
           "audience": "Người lái Air Blade muốn đo tiêu hao trung bình trên chuyến đi",
           "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Tấm ngăn cốp Honda Air Blade để làm gì và mở thế nào?",
+          "intent": "Tra sổ Air Blade tháng 9/2025 trang 65–66 về tấm ngăn cốp có rãnh và lẫy, giải thích chọn chia khoang hay để khoang rộng để sắp vật dụng, thao tác ở xe đang đỗ, cất đồ không ép yên. Giữ giới hạn tải theo sổ, phân biệt với dung tích và không khẳng định đời nào cũng có.",
+          "kw": "tấm ngăn cốp Honda Air Blade",
+          "kw2": [
+            "chia hai ngăn cốp Air Blade",
+            "chỉnh lẫy tấm ngăn dưới yên",
+            "kiểm cốp trước khi đóng yên"
+          ],
+          "links": [
+            "/xe-may/honda-air-blade/",
+            "/xe-may/",
+            "/ky-nang/2026/12/06/so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao/"
+          ],
+          "subtopic": "honda-air-blade-underseat-divider-workflow",
+          "audience": "Người sử dụng Air Blade có tấm ngăn muốn biết cách xếp đồ đúng cấu hình",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -45842,6 +45899,44 @@
           ],
           "subtopic": "adv350-oil-pressure-alert-vs-oil-reminder",
           "audience": "Chủ Honda ADV350 thấy đèn bất thường và cần phân biệt cảnh báo áp suất với hẹn dịch vụ",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Tay côn Honda Winner R: nhận biết hành trình tự do",
+          "intent": "Giúp người mới phân biệt khoảng dịch chuyển ban đầu với lực bóp của ly hợp hỗ trợ. Sổ Winner R trang 89 nêu cách đọc hành trình tự do 10–20 mm ở vị trí minh họa và kiểm dây xoắn/mòn; mô tả ghi nhận khi xe tắt máy và khi nào nhờ kỹ thuật viên, không chỉ dẫn tự nới ốc hoặc chạy thử khi côn bất thường.",
+          "kw": "hành trình tự do tay côn Honda Winner R",
+          "kw2": [
+            "tay côn Winner R đi bao nhiêu trước khi căng",
+            "dấu hiệu dây côn Winner R mòn",
+            "côn hỗ trợ và chống trượt Winner R"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/winner-x-hay-exciter-155-so-dong-co-binh-xang-phanh-va-tu-the-ngoi/"
+          ],
+          "subtopic": "winner-r-clutch-free-play-reading",
+          "audience": "Chủ Winner R thấy điểm bắt thay đổi và muốn báo đúng hạng mục",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Đèn ABS Honda Winner R sáng khi mở khóa và khi đang chạy",
+          "intent": "Dùng sổ Winner R phần đèn và trang 98 để phân biệt sáng khi mở khóa rồi tắt khi xe chạy, tình huống đèn không sáng lúc khởi động hoặc còn sáng/nháy khi chạy ở bản FS150FA, và ngoại lệ xe vừa quay bánh sau khi nâng. Hướng dẫn đối chiếu bản có ABS bánh trước và báo kỹ thuật viên theo tình huống, không cố tăng tốc hoặc phanh gấp để thử.",
+          "kw": "đèn ABS Honda Winner R",
+          "kw2": [
+            "đèn ABS vị trí FS150FA",
+            "Winner R đèn ABS không tắt",
+            "đèn ABS khi quay bánh sau trên giá"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/den-abs-sang-sau-thay-lop-ghi-nhan-gi-truoc-khi-di-kiem-tra/"
+          ],
+          "subtopic": "winner-r-abs-dashboard-fs150fa-state",
+          "audience": "Chủ Winner R bản có ABS cần đọc đèn đúng điều kiện",
           "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
         }
@@ -60430,6 +60525,25 @@
           "audience": "Người đi xe máy lần đầu tới di tích Dân Hòa muốn tra đúng trang tại chỗ",
           "location_scope": "Hà Nội",
           "word_target": 1200
+        },
+        {
+          "title": "Khu tưởng niệm Hoàng Văn Thụ ở Tương Mai bằng xe máy",
+          "intent": "Giúp người Hà Nội xác định đúng khu tưởng niệm ở vùng Tương Mai được hồ sơ thành phố mô tả, phân biệt với nghĩa trang Mai Dịch nơi hài cốt được chuyển năm 1958 và địa danh ở Lạng Sơn. Xác nhận lại tên/phần phường từ nguồn hiện hành trước khi khẳng định địa chỉ hành chính, không đoán số nhà. Hướng dẫn hỏi lối vào, chỗ dừng, tìm nhà bia và tượng nếu được vào.",
+          "kw": "đi khu tưởng niệm Hoàng Văn Thụ bằng xe máy",
+          "kw2": [
+            "khu tưởng niệm Hoàng Văn Thụ Tương Mai",
+            "nhà bia và tượng Hoàng Văn Thụ",
+            "phân biệt khu tưởng niệm và Mai Dịch"
+          ],
+          "links": [
+            "/du-lich/diem-den/",
+            "/du-lich/",
+            "/cung-duong/2026/12/05/theo-dau-mua-dong-1946-bang-xe-may-dip-80-nam-toan-quoc-khang-chien-van-phuc-pha/"
+          ],
+          "subtopic": "hanoi-hoang-van-thu-memorial-tuong-mai-site-check",
+          "audience": "Khách đi xe máy muốn ghé khu tưởng niệm Hoàng Văn Thụ tại Hà Nội",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -68701,6 +68815,25 @@
           ],
           "subtopic": "dan-hoa-que-son-two-sites-short-walking-link",
           "audience": "Khách Dân Hòa muốn xem cả đình và miếu Quế Sơn trong một lần dừng",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Chùa Hưng Phúc thôn Văn Hội còn gọi là chùa Dối",
+          "intent": "Giúp khách đi xe máy tra đúng chùa Hưng Phúc (tiền thân chùa Dối) ở thôn Văn Hội, xã Phượng Dực. Nguồn xã xác nhận đợt khánh thành ngày 22/5/2026 và tượng đất nung cũ được nhắc tới; phân biệt ngôi chùa tọa ở Văn Hội với chùa Linh Quy ở Đồng Tiến. Không hứa được xem hiện vật, không suy cổ tự được lập năm 2026, không bịa giờ mở và điểm gửi.",
+          "kw": "đi chùa Hưng Phúc thôn Văn Hội bằng xe máy",
+          "kw2": [
+            "chùa Dối xã Phượng Dực",
+            "chùa Hưng Phúc khánh thành năm 2026",
+            "tìm đúng chùa thôn Văn Hội"
+          ],
+          "links": [
+            "/du-lich/ngoai-thanh/",
+            "/du-lich/",
+            "/du-lich/2026/12/06/lang-co-te-luu-thuong-o-phu-xuyen-bang-xe-may-xem-dan-va-cho-do-ve/"
+          ],
+          "subtopic": "hanoi-hung-phuc-chua-doi-van-hoi-renovation",
+          "audience": "Khách đi Phượng Dực muốn tìm đúng chùa Văn Hội và hỏi cách tham quan",
           "location_scope": "Hà Nội",
           "word_target": 1200
         }
@@ -98142,6 +98275,63 @@
           "subtopic": "tech-xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai",
           "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
           "location_scope": "Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Honda Vario 125 và 160 dùng cổng sạc USB loại nào?",
+          "intent": "Đối chiếu trang Honda Việt Nam và sổ hai mẫu: Vario 125 đời được giới thiệu dùng USB-C, Vario 160 dùng USB-A tối đa 10,5 W trong hộc có nắp. Đặt câu hỏi mua dây nào, kiểm đúng đời xe, chỗ để thiết bị, không kẹp dây hoặc dùng khi ẩm; không khẳng định sạc nhanh chuẩn nào khi hãng không ghi hoặc dùng dữ liệu thị trường nhập khẩu.",
+          "kw": "cổng sạc USB Honda Vario 125 và 160",
+          "kw2": [
+            "USB-C Vario 125 bản Việt",
+            "USB-A Vario 160 công suất 10,5 W",
+            "hộc đựng đồ phía trước Vario"
+          ],
+          "links": [
+            "/xe-may/chon-loai-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/06/xe-may-dien-vinfast-co-cong-sac-dien-thoai-khong-tra-usb-theo-mau/"
+          ],
+          "subtopic": "honda-vario-125-160-vietnam-usb-connector-compatibility",
+          "audience": "Người chọn Vario để sạc điện thoại cần biết cách tra đầu nối và dây",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Yamaha Gear 125 có hai móc treo, nên để đồ ở đâu?",
+          "intent": "Từ trang Gear 125 Hybrid bản Cao cấp của Yamaha Việt Nam, phân biệt hai móc trước, hộc nhỏ, cốp 17,4 L và móc dưới tay nắm sau. Đưa cách thử xếp một túi thực tế tại nơi đứng yên, ưu tiên chân và tay lái không bị vướng; không suy mức tải từ dung tích, không khuyên chở hàng cồng kềnh.",
+          "kw": "hai móc treo trên Yamaha Gear 125",
+          "kw2": [
+            "hộc trước Yamaha Gear 125",
+            "cốp Gear 125 dung tích 17,4 lít",
+            "móc dưới tay nắm sau Gear 125"
+          ],
+          "links": [
+            "/xe-may/chon-loai-xe/",
+            "/xe-may/",
+            "/ky-nang/2026/12/06/so-lit-cop-va-tai-trong-cop-xe-may-khac-nhau-the-nao/"
+          ],
+          "subtopic": "yamaha-gear125-storage-by-position",
+          "audience": "Người chọn Gear 125 muốn xếp túi nhỏ khi đi làm hoặc đi chợ",
+          "location_scope": "Hà Nội và Việt Nam",
+          "word_target": 1200
+        },
+        {
+          "title": "Yamaha NMAX DC31 có giữ yên khi mở để thử cất mũ?",
+          "intent": "Giúp người xem NMAX xăng DC31 thử giữ yên mở và cất đúng chiếc mũ trùm kín. Yamaha Việt Nam giới thiệu yên hai tầng, cơ chế giữ vị trí khi mở và khả năng chứa mũ full-face; đề hướng dẫn đọc ý nghĩa, tránh khẳng định mọi mũ đều vừa, thử mà không ép yên và phân biệt mẫu NMAX E chưa cùng cấu hình.",
+          "kw": "cơ chế giữ yên khi mở trên Yamaha NMAX",
+          "kw2": [
+            "yên hai tầng NMAX DC31",
+            "thử mũ trùm kín trong cốp NMAX",
+            "NMAX xăng bản Việt Nam"
+          ],
+          "links": [
+            "/xe-may/chon-loai-xe/",
+            "/xe-may/",
+            "/xe-may/2026/12/07/yamaha-nmax-e-va-xenter-e-da-co-lich-ban-tai-viet-nam/"
+          ],
+          "subtopic": "yamaha-nmax-dc31-seat-hold-and-helmet-fit",
+          "audience": "Người tính mua NMAX xăng DC31 thường cất mũ bảo hiểm trong cốp",
+          "location_scope": "Hà Nội và Việt Nam",
           "word_target": 1200
         }
       ]
