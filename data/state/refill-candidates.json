@@ -6,8 +6,8 @@
     "status": "MATERIALIZED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
-    "materialized_at": "2026-12-06T23:49:16+00:00",
-    "staged_at": "2026-12-06T23:49:10+00:00"
+    "materialized_at": "2026-12-07T02:48:57+00:00",
+    "staged_at": "2026-12-07T02:48:53+00:00"
   },
   "candidates": [],
   "rejected": [
@@ -116656,6 +116656,29 @@
       "word_target": 1200,
       "materialized_at": "2026-12-06T23:49:16+00:00",
       "materialized_head": "a3061cb807a20eea1c02dada9f649d6272e7913e"
+    },
+    {
+      "candidate_id": "blog10k-nc-TDE-0277",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Qua phà Mai Xá: kiểm tra bến còn chạy trước khi đi",
+      "intent": "Lập chuyến xe máy qua khu vực bến Mai Xá: đọc thông báo tạm dừng ngày 12/6/2026 của xã Đại Xuyên như mốc lịch sử, kiểm đúng đầu bến và xin xác nhận giờ hoạt động, tiếp nhận xe máy, chuyến cuối trước khi khởi hành; chưa có xác nhận mới thì lên phương án đi cầu phù hợp và so tổng thời gian theo điểm đến thực tế. Không khẳng định hiện trạng, giờ, giá hay quãng đường cố định.",
+      "kw": "kiểm tra hoạt động bến phà Mai Xá",
+      "kw2": [
+        "bến phà Mai Xá Đại Xuyên",
+        "xác minh chuyến phà sông Hồng",
+        "đường vòng khi bến phà dừng"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/ky-nang/2026/10/10/qua-pha-song-hong-bang-xe-may-xep-hang-va-giu-xe-tren-pha/"
+      ],
+      "subtopic": "route-mai-xa-kiem-tra-hoat-dong-ben-pha-truoc-khi-di",
+      "audience": "Người đi xe máy từ Hà Nội lên lịch qua sông Hồng ở khu vực Đại Xuyên",
+      "location_scope": "Mai Xá, xã Đại Xuyên, Hà Nội",
+      "word_target": 1200,
+      "materialized_at": "2026-12-07T02:48:57+00:00",
+      "materialized_head": "dc1bb7a303cd50396010c8176570ea596ba6a11d"
     }
   ]
 }

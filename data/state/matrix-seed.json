@@ -71922,6 +71922,25 @@
           "audience": "người Hà Nội đi xe máy sang Bắc Ninh dự hội Lim giữa tuần năm 2027",
           "location_scope": "Hà Nội",
           "word_target": 1300
+        },
+        {
+          "title": "Qua phà Mai Xá: kiểm tra bến còn chạy trước khi đi",
+          "intent": "Lập chuyến xe máy qua khu vực bến Mai Xá: đọc thông báo tạm dừng ngày 12/6/2026 của xã Đại Xuyên như mốc lịch sử, kiểm đúng đầu bến và xin xác nhận giờ hoạt động, tiếp nhận xe máy, chuyến cuối trước khi khởi hành; chưa có xác nhận mới thì lên phương án đi cầu phù hợp và so tổng thời gian theo điểm đến thực tế. Không khẳng định hiện trạng, giờ, giá hay quãng đường cố định.",
+          "kw": "kiểm tra hoạt động bến phà Mai Xá",
+          "kw2": [
+            "bến phà Mai Xá Đại Xuyên",
+            "xác minh chuyến phà sông Hồng",
+            "đường vòng khi bến phà dừng"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-cuoi-tuan/",
+            "/cung-duong/",
+            "/ky-nang/2026/10/10/qua-pha-song-hong-bang-xe-may-xep-hang-va-giu-xe-tren-pha/"
+          ],
+          "subtopic": "route-mai-xa-kiem-tra-hoat-dong-ben-pha-truoc-khi-di",
+          "audience": "Người đi xe máy từ Hà Nội lên lịch qua sông Hồng ở khu vực Đại Xuyên",
+          "location_scope": "Mai Xá, xã Đại Xuyên, Hà Nội",
+          "word_target": 1200
         }
       ]
     },
