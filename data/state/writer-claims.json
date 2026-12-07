@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-07T03:46:06Z",
+  "updated_at": "2026-12-07T03:47:00Z",
   "leases": {
     "W1": {
       "ids": [
@@ -9,9 +9,9 @@
       "session": "s-dot-blog-w8",
       "epoch": 1,
       "claimed_at": "2026-12-07T03:46:06Z",
-      "heartbeat_at": "2026-12-07T03:46:06Z",
+      "heartbeat_at": "2026-12-07T03:47:00Z",
       "ttl_hours": 48.0,
-      "expires_at": "2026-12-09T03:46:06Z",
+      "expires_at": "2026-12-09T03:47:00Z",
       "label": "dot-blog"
     }
   }
