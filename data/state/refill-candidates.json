@@ -3,13 +3,34 @@
     "note": "Staging tu data/factory/refill-batches/ boi stage-refill-batch.py: candidate phai qua gate G1-G9 cua refill-queue.py --verify; FAIL thi rollback nguyen ven. Materialize boi refill-queue.py --refill --yes.",
     "created": "2026-09-27",
     "smoke_test": true,
-    "status": "MATERIALIZED",
+    "status": "STAGED",
     "verify_script": "scripts/factory/refill-queue.py --verify",
     "commit_script": "scripts/factory/refill-queue.py --commit --yes",
     "materialized_at": "2026-12-07T14:06:54+00:00",
-    "staged_at": "2026-12-07T14:06:46+00:00"
+    "staged_at": "2026-12-08T18:06:56+00:00"
   },
-  "candidates": [],
+  "candidates": [
+    {
+      "candidate_id": "blog10k-nc-TDE-0064",
+      "child_id": "C-LONG-BIEN",
+      "title": "Đền Mẫu và Chùa Kim Trúc ở Bát Tràng: cách nhận đúng hai di tích",
+      "intent": "Giúp khách đến làng Bát Tràng phân biệt Đền Mẫu và Chùa Kim Trúc theo hai hồ sơ Hà Nội Go. Đối chiếu tên, loại di tích, ghi nhận về xếp hạng và địa chỉ được công bố. Chỉ cách so tên trên bản đồ và xác nhận lối tiếp cận trước khi ghé cả hai nơi. Nêu mục địa chỉ chưa thống nhất của hồ sơ Đền Mẫu để người đọc biết điều gì cần hỏi lại.",
+      "kw": "Đền Mẫu và Chùa Kim Trúc Bát Tràng",
+      "kw2": [
+        "phân biệt Đền Mẫu Bát Tràng và Chùa Kim Trúc",
+        "nhận diện hai di tích ở làng Bát Tràng"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/16/dinh-bat-trang-van-chi-va-nha-co-trong-lang-goc-di-san-it-nguoi-ghe-khi-di-xe-ma/"
+      ],
+      "subtopic": "den-mau-va-chua-kim-truc-bat-trang",
+      "audience": "Khách đi xe máy đến Bát Tràng muốn nhận đúng Đền Mẫu và Chùa Kim Trúc",
+      "location_scope": "Làng Bát Tràng, Hà Nội",
+      "word_target": 1200
+    }
+  ],
   "rejected": [
     {
       "candidate_id": "CAND-2026-001-R01",
