@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "created": "2026-12-09",
+    "source": "BLOG-10K-3680-TIEU-DE.xlsx, TIEU_DE_3680 và RA_SOAT, mã TDE-0064. Danh sách NEXT-919 tại 57fd28873 khớp 919/919 mã và tiêu đề trong Excel.",
+    "reviewed_against": "6ec11f0b03706c2116c2eca14e44e401eab48b90",
+    "qa_decisions": {
+      "TDE-0064": "Mở lại từ UNVERIFIABLE trong lô NC0104. Hai hồ sơ Hà Nội Go đã kiểm tra ngày 2026-12-09 xác nhận tên và quyết định xếp hạng khác nhau. BLG-04724 chỉ gợi ý ghé thêm hai di tích trong bài về đình và Văn Chỉ. Bài mới giúp xác định đúng từng di tích và đọc thông tin cần đối chiếu trước chuyến đi. Chưa đủ căn cứ công bố tọa độ Đền Mẫu, hướng rẽ, giờ mở cửa hay giờ trông xe."
+    },
+    "source_references": {
+      "TDE-0064": [
+        "https://hanoigo.hanoi.gov.vn/place/den-mau-bat-trang-e7tic",
+        "https://hanoigo.hanoi.gov.vn/place/chua-kim-truc-bat-trang-88d1u"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "blog10k-nc-TDE-0064",
+      "child_id": "C-LONG-BIEN",
+      "title": "Đền Mẫu và Chùa Kim Trúc ở Bát Tràng: cách nhận đúng hai di tích",
+      "intent": "Giúp khách đến làng Bát Tràng phân biệt Đền Mẫu và Chùa Kim Trúc theo hai hồ sơ Hà Nội Go. Đối chiếu tên, loại di tích, ghi nhận về xếp hạng và địa chỉ được công bố. Chỉ cách so tên trên bản đồ và xác nhận lối tiếp cận trước khi ghé cả hai nơi. Nêu mục địa chỉ chưa thống nhất của hồ sơ Đền Mẫu để người đọc biết điều gì cần hỏi lại.",
+      "kw": "Đền Mẫu và Chùa Kim Trúc Bát Tràng",
+      "kw2": [
+        "phân biệt Đền Mẫu Bát Tràng và Chùa Kim Trúc",
+        "nhận diện hai di tích ở làng Bát Tràng"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/16/dinh-bat-trang-van-chi-va-nha-co-trong-lang-goc-di-san-it-nguoi-ghe-khi-di-xe-ma/"
+      ],
+      "subtopic": "den-mau-va-chua-kim-truc-bat-trang",
+      "audience": "Khách đi xe máy đến Bát Tràng muốn nhận đúng Đền Mẫu và Chùa Kim Trúc",
+      "location_scope": "Làng Bát Tràng, Hà Nội",
+      "word_target": 1200
+    }
+  ]
+}
