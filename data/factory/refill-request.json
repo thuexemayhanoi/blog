@@ -1,5 +1,5 @@
 {
-  "seq": 193,
-  "requested_at": "2026-12-08T18:06:27Z",
-  "note": "BLOG 10K: đưa TDE-0064 đã đạt G1–G9 vào Factory qua refill chuẩn. Hai hồ sơ Hà Nội Go xác nhận hai di tích độc lập. Danh sách 919 nằm hoàn toàn trong Excel 3.680 dòng. Áp dụng ngưỡng hiện hành của Factory."
+  "seq": 194,
+  "requested_at": "2026-12-09T08:02:55Z",
+  "note": "Refill theo yêu cầu ngày 09/12/2026: 200 đề mới sau đối chiếu cùng TDE-0064 đã STAGED. Operator đã cấp ID bằng lệnh refill có khóa, đồng bộ checkpoint. PLANNED 104 -> 305."
 }

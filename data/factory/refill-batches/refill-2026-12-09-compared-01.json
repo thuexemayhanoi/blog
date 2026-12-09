@@ -1,0 +1,1387 @@
+{
+  "_meta": {
+    "created": "2026-12-09",
+    "reviewed_against": "c116dade00ed99e73f5312d1532c272624d5cac7",
+    "source": "So với Master Matrix, tiêu đề nguồn BLOG 10K, và ledger. Lô bổ sung 2026-12-09.",
+    "source_references": {
+      "codex-add-03a739418743": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-06103",
+        "closest_workbook": "TDE-2733"
+      },
+      "codex-add-e646734dc9c2": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00858",
+        "closest_workbook": "TDE-2855"
+      },
+      "codex-add-7f0e6125de90": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02849",
+        "closest_workbook": "blog10k-20261129-0142"
+      },
+      "codex-add-ffdac38d5999": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00501",
+        "closest_workbook": "TDE-1316"
+      },
+      "codex-add-c1d27a61cb25": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-06292",
+        "closest_workbook": "TDE-0211"
+      },
+      "codex-add-7b91f2503c79": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00982",
+        "closest_workbook": "TDE-1237"
+      },
+      "codex-add-61eb9d96347b": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-03685",
+        "closest_workbook": "TDE-3418"
+      },
+      "codex-add-dbc56c28f9c6": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-03829",
+        "closest_workbook": "TDE-2312"
+      },
+      "codex-add-c893001abce0": {
+        "links": [
+          "data/business-facts.json",
+          "https://vanban.chinhphu.vn/?docid=214590&pageid=27160"
+        ],
+        "closest_matrix": "BLG-01111",
+        "closest_workbook": "TDE-1541"
+      },
+      "codex-add-6265a2be16e3": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02036",
+        "closest_workbook": "TDE-2610"
+      },
+      "codex-add-b58d8c38b8d2": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02971",
+        "closest_workbook": "TDE-2171"
+      },
+      "codex-add-48399e7a4860": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01351",
+        "closest_workbook": "TDE-1523"
+      },
+      "codex-add-e2bf7b16d37a": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02963",
+        "closest_workbook": "TDE-1604"
+      },
+      "codex-add-20cd73c60ed2": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01085",
+        "closest_workbook": "TDE-0341"
+      },
+      "codex-add-59920aeb3e1b": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-04131",
+        "closest_workbook": "TDE-2510"
+      },
+      "codex-add-772c652953e2": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-05936",
+        "closest_workbook": "TDE-0032"
+      },
+      "codex-add-6a8259c66a45": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-03665",
+        "closest_workbook": "TDE-0732"
+      },
+      "codex-add-f81f3767649f": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00522",
+        "closest_workbook": "TDE-0971"
+      },
+      "codex-add-242d92689d31": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-03168",
+        "closest_workbook": "TDE-2781"
+      },
+      "codex-add-ddd45923ec6a": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02399",
+        "closest_workbook": "TDE-0218"
+      },
+      "codex-add-458e9e95837f": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00498",
+        "closest_workbook": "TDE-1012"
+      },
+      "codex-add-a5ebd0c940d4": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02227",
+        "closest_workbook": "TDE-1161"
+      },
+      "codex-add-45687efa609c": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01511",
+        "closest_workbook": "TDE-3444"
+      },
+      "codex-add-9ba6fecd1b90": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01949",
+        "closest_workbook": "TDE-0191"
+      },
+      "codex-add-aed74603a691": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-04230",
+        "closest_workbook": "TDE-1066"
+      },
+      "codex-add-c8ca2f990b4a": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01689",
+        "closest_workbook": "TDE-3192"
+      },
+      "codex-add-59c8d2fc0185": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02111",
+        "closest_workbook": "TDE-2855"
+      },
+      "codex-add-0843289d7b84": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01351",
+        "closest_workbook": "TDE-3440"
+      },
+      "codex-add-48b4f41358e5": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/MH5fTCCnQTQdevJFd0yg.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/1BQ3Dyy7RcwaMiKL0sIZ.pdf"
+        ],
+        "closest_matrix": "BLG-06752",
+        "closest_workbook": "TDE-0141"
+      },
+      "codex-add-9b85c10032a1": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00543",
+        "closest_workbook": "TDE-0179"
+      },
+      "codex-add-60bf38c694c5": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01367",
+        "closest_workbook": "TDE-1915"
+      },
+      "codex-add-8cd2c0868b93": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-01995",
+        "closest_workbook": "TDE-1053"
+      },
+      "codex-add-3758d02e5c7d": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02391",
+        "closest_workbook": "TDE-2421"
+      },
+      "codex-add-0c972eae27ff": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-03686",
+        "closest_workbook": "TDE-0137"
+      },
+      "codex-add-60f752cd243e": {
+        "links": [
+          "data/business-facts.json",
+          "https://www.michelin.vn/motorbike/loi-khuyen/thong-tin-co-ban-ve-lop/cach-doc-thong-so-lop-xe-may"
+        ],
+        "closest_matrix": "BLG-03176",
+        "closest_workbook": "TDE-3172"
+      },
+      "codex-add-31a58611ec80": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00279",
+        "closest_workbook": "TDE-3166"
+      },
+      "codex-add-de2900eee63b": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/February2025/epfx1GW1V1VHQ3GalpNf.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/February2025/Fjf13vU86M8afDIfL1oN.pdf"
+        ],
+        "closest_matrix": "BLG-06669",
+        "closest_workbook": "blog10k-20261129-0116"
+      },
+      "codex-add-41101d90683b": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-00544",
+        "closest_workbook": "TDE-1774"
+      },
+      "codex-add-af953e89adb5": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "closest_matrix": "BLG-05093",
+        "closest_workbook": "TDE-1746"
+      },
+      "codex-add-6e7d6a31f76b": {
+        "links": [
+          "data/business-facts.json",
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "closest_matrix": "BLG-01077",
+        "closest_workbook": "TDE-0437"
+      },
+      "codex-add-1319a580d5c4": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-03050",
+        "closest_workbook": "TDE-2648"
+      },
+      "codex-add-5a36e9163d16": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "closest_matrix": "BLG-06373",
+        "closest_workbook": "TDE-1594"
+      },
+      "codex-add-5ff14e27939a": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "closest_matrix": "BLG-03269",
+        "closest_workbook": "TDE-3380"
+      },
+      "codex-add-6273da7991d4": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "closest_matrix": "BLG-02148",
+        "closest_workbook": "TDE-0699"
+      },
+      "codex-add-704f84e7f958": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "closest_matrix": "BLG-06559",
+        "closest_workbook": "TDE-2868"
+      },
+      "codex-add-3788a8cbd16e": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02041",
+        "closest_workbook": "TDE-2434"
+      },
+      "codex-add-a5b209f15a8f": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02984",
+        "closest_workbook": "TDE-2456"
+      },
+      "codex-add-bc3c770854ff": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "closest_matrix": "BLG-02148",
+        "closest_workbook": "TDE-2393"
+      },
+      "codex-add-5cffc156b353": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "closest_matrix": "BLG-06516",
+        "closest_workbook": "TDE-1652"
+      },
+      "codex-add-288b95d839f1": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "closest_matrix": "BLG-01686",
+        "closest_workbook": "TDE-1576"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-add-03a739418743",
+      "child_id": "C-THUE-NGAY",
+      "title": "Có cùng một ngày rảnh nhưng ba khung giờ chồng nhau, thuê xe theo mốc di chuyển nào?",
+      "intent": "Dùng lịch gồm hẹn cố định, hẹn linh hoạt và thời gian lấy xe. Xác định mốc bắt buộc giữ xe, phương án đi chặng đầu/cuối, và thời gian để kiểm xe lúc nhận.",
+      "kw": "chọn khung giờ thuê xe máy trong lịch có ba cuộc hẹn",
+      "kw2": [
+        "xếp lịch nhận xe",
+        "khung giờ thuê theo ngày",
+        "lịch hẹn chồng"
+      ],
+      "links": [
+        "/thue-xe/thue-ngay/",
+        "/thue-xe/"
+      ],
+      "subtopic": "co-cung-mot-ngay-ranh-nhung-ba-khung-gio-chong-nhau-thue-xe-theo-moc-di-chuyen-n",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-e646734dc9c2",
+      "child_id": "C-THUE-GIA",
+      "title": "Nhận số tiền tổng cho nhiều kỳ thuê xe, đối chiếu khoản ứng trước và khoản chốt kỳ thế nào?",
+      "intent": "Dùng hóa đơn hoặc xác nhận mẫu có kỳ gối nhau. Tách số kỳ, giao dịch ứng trước, phần đã dịch vụ và công nợ còn mở. Không dùng giá mô phỏng để mô tả chính sách.",
+      "kw": "đối chiếu tiền thuê xe báo gộp nhiều kỳ",
+      "kw2": [
+        "đối chiếu nhiều kỳ thuê",
+        "số tiền tổng nhiều kỳ",
+        "tạm ứng tiền thuê"
+      ],
+      "links": [
+        "/thue-xe/gia-thue/",
+        "/thue-xe/"
+      ],
+      "subtopic": "nhan-so-tien-tong-cho-nhieu-ky-thue-xe-doi-chieu-khoan-ung-truoc-va-khoan-chot-k",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-7f0e6125de90",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Thuê xe máy nhưng chưa biết ngày kết thúc dự án, ghi điều kiện nối kỳ thế nào?",
+      "intent": "So ngày kết thúc cố định với quyền đề nghị nối kỳ. Chốt mốc báo, cách ghi giá kỳ mới và cách xử lý nếu xe đã có lịch khác. Dùng ví dụ dòng thời gian.",
+      "kw": "thuê xe chưa rõ ngày kết thúc dự án",
+      "kw2": [
+        "ngày kết thúc chưa rõ",
+        "nối kỳ thuê",
+        "dự án kéo dài"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/"
+      ],
+      "subtopic": "thue-xe-may-nhung-chua-biet-ngay-ket-thuc-du-an-ghi-dieu-kien-noi-ky-the-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-ffdac38d5999",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Người trả tiền và người đứng tên hợp đồng thuê xe máy khác nhau, ghi nhận thế nào?",
+      "intent": "Phân biệt ba vai người chuyển tiền, người ký và người nhận xe. Dùng ví dụ bên thứ ba thanh toán, hỏi cách đối soát khoản đã trả và ai được xác nhận hoàn trả.",
+      "kw": "người trả tiền khác người đứng tên thuê xe",
+      "kw2": [
+        "người trả tiền khác",
+        "người chuyển khoản hộ",
+        "người đứng tên"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/thue-xe-may-can-hop-dong-khong/"
+      ],
+      "subtopic": "nguoi-tra-tien-va-nguoi-dung-ten-hop-dong-thue-xe-may-khac-nhau-ghi-nhan-the-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c1d27a61cb25",
+      "child_id": "C-THUE-DIA-DIEM",
+      "title": "Đặt xe máy giao ở khu đông người, ghi tên cửa ga và ghim bản đồ thế nào?",
+      "intent": "Dùng một tình huống có nhiều cửa cùng địa chỉ, đối chiếu tên cửa, hướng tiếp cận và ghim, kèm xác nhận bên giao và điểm hẹn dự phòng.",
+      "kw": "hẹn giao xe máy ở cửa ga trong khu đông người",
+      "kw2": [
+        "giao xe",
+        "điểm hẹn giao xe",
+        "cửa ga"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-dia-diem/",
+        "/thue-xe/"
+      ],
+      "subtopic": "dat-xe-may-giao-o-khu-dong-nguoi-ghi-ten-cua-ga-va-ghim-ban-do-the-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-7b91f2503c79",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Đội hiện trường muốn chừa một xe máy dự phòng, tính thuê ngay hay chỉ hỏi phương án thay thế?",
+      "intent": "So giá và rủi ro của việc nhận thêm xe với việc chốt đường liên hệ đổi xe. Dùng ca có xe không đủ phục vụ, xét thời gian ngừng, địa điểm đổi và điều kiện xác nhận cụ thể.",
+      "kw": "tính xe máy thuê dự phòng cho đội hiện trường",
+      "kw2": [
+        "xe dự phòng",
+        "đội hiện trường",
+        "thuê thêm một xe"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/"
+      ],
+      "subtopic": "doi-hien-truong-muon-chua-mot-xe-may-du-phong-tinh-thue-ngay-hay-chi-hoi-phuong",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-61eb9d96347b",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Nhận ba giấy báo cùng một đơn thuê xe, phân biệt đặt chỗ, thu tiền và bàn giao thế nào?",
+      "intent": "Giải thích mục đích riêng của ba chứng từ theo chuỗi. Đưa một tình huống đã có biên nhận nhưng ngày giao chưa chốt, và một tình huống có lịch giao nhưng cọc chưa được xác nhận.",
+      "kw": "phân biệt giấy đặt chỗ và biên nhận thuê xe",
+      "kw2": [
+        "giấy đặt chỗ",
+        "biên nhận thuê xe",
+        "xác nhận giao xe"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/nho-nguoi-khac-mang-xe-thue-di-tra-ho-bao-truoc-va-ban-giao-the-nao-cho-dung/"
+      ],
+      "subtopic": "nhan-ba-giay-bao-cung-mot-don-thue-xe-phan-biet-dat-cho-thu-tien-va-ban-giao-the",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-dbc56c28f9c6",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Khách nước ngoài đổi SIM khi tới Hà Nội, xác minh lại kênh liên hệ cho đơn thuê xe ra sao?",
+      "intent": "Tách số cá nhân cũ, số hiện có và kênh xác nhận đơn. Đề nghị cập nhật qua kênh chính thức, kiểm mã đơn và hạn chế chia sẻ giấy tờ qua số lạ.",
+      "kw": "đổi số liên lạc đơn thuê xe máy khi đổi SIM",
+      "kw2": [
+        "đổi SIM đơn thuê xe",
+        "đổi số liên hệ thuê xe",
+        "khách quốc tế đổi SIM"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/"
+      ],
+      "subtopic": "khach-nuoc-ngoai-doi-sim-khi-toi-ha-noi-xac-minh-lai-kenh-lien-he-cho-don-thue-x",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c893001abce0",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Không muốn gửi số giấy tờ qua tin nhắn trước khi thuê xe máy, có thể đề nghị cách nào?",
+      "intent": "So ba phương án đề nghị là đối chiếu trực tiếp, xác nhận kênh tiếp nhận chính thức và hỏi loại thông tin tối thiểu. Phân biệt chuẩn bị trước đặt với yêu cầu sau kết thúc thuê.",
+      "kw": "thuê xe máy không muốn gửi số giấy tờ qua tin nhắn",
+      "kw2": [
+        "giấy tờ qua tin nhắn",
+        "ảnh căn cước",
+        "đối chiếu trực tiếp khi nhận xe"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/03/dat-xe-thue-qua-tin-nhan-chot-nhung-gi-bang-van-ban/"
+      ],
+      "subtopic": "khong-muon-gui-so-giay-to-qua-tin-nhan-truoc-khi-thue-xe-may-co-the-de-nghi-cach",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6265a2be16e3",
+      "child_id": "C-THUE-THANG",
+      "title": "Hợp đồng xe máy theo tháng bắt đầu giữa tháng, lập lịch thanh toán và hoàn xe thế nào?",
+      "intent": "Phân biệt tháng lịch và kỳ tính đã thỏa thuận. Minh họa bằng lịch có tháng 28, 30, 31 ngày, các mốc ghi nhận và thời điểm đối chiếu cuối kỳ.",
+      "kw": "lịch thanh toán thuê xe bắt đầu giữa tháng",
+      "kw2": [
+        "bắt đầu giữa tháng",
+        "lịch thanh toán thuê tháng",
+        "mốc thanh toán tháng"
+      ],
+      "links": [
+        "/thue-xe/thue-thang/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/hop-dong-thue-xe-may-theo-thang-dieu-khoan-nen-co/"
+      ],
+      "subtopic": "hop-dong-xe-may-theo-thang-bat-dau-giua-thang-lap-lich-thanh-toan-va-hoan-xe-the",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-b58d8c38b8d2",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Đặt nhiều xe một lần nhưng cửa hàng chỉ xác nhận một phần, đọc trạng thái từng xe thế nào?",
+      "intent": "Dùng bảng loại xe, số lượng, thời điểm và tiền giữ chỗ. Tách dòng đã xác nhận, chờ và không còn xe. Soạn câu hỏi đóng từng dòng trước khi dựa vào số lượng cho chuyến đi.",
+      "kw": "xác nhận một phần đơn thuê nhiều xe",
+      "kw2": [
+        "xác nhận một phần",
+        "đặt nhiều xe",
+        "thiếu số lượng xe"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/thue-nhieu-xe-may-cung-luc-chung-mot-hop-dong-hay-moi-xe-mot-hop-dong/"
+      ],
+      "subtopic": "dat-nhieu-xe-mot-lan-nhung-cua-hang-chi-xac-nhan-mot-phan-doc-trang-thai-tung-xe",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-48399e7a4860",
+      "child_id": "C-THUE-TUAN",
+      "title": "Lịch công tác một tuần có hai lần ra khỏi Hà Nội bằng tàu, tính giữ xe hay chia lượt thuê?",
+      "intent": "So bằng lịch cụ thể giai đoạn đi tàu và đi nội đô. Đối chiếu gửi xe, giờ giao lại và chi phí di chuyển không dùng xe, không nhập giả định hoàn tiền.",
+      "kw": "chia lượt thuê xe một tuần khi đi tàu giữa kỳ",
+      "kw2": [
+        "thuê tuần đi tàu giữa kỳ",
+        "chia kỳ thuê",
+        "giữ xe ở ga"
+      ],
+      "links": [
+        "/thue-xe/thue-tuan/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/mot-tuan-thue-xe-co-hai-chuyen-qua-dem-chia-lich-giua-ha-noi-va-ngoai-tinh/"
+      ],
+      "subtopic": "lich-cong-tac-mot-tuan-co-hai-lan-ra-khoi-ha-noi-bang-tau-tinh-giu-xe-hay-chia-l",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-e2bf7b16d37a",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Đội khảo sát phải luân chuyển xe máy giữa hai ca, lập sổ bàn giao theo xe hay theo người?",
+      "intent": "Thiết kế khóa đối soát theo xe và cặp người giao–nhận. Nêu cách ghi chìa, số km, nhiên liệu, giờ ca và lỗi chưa xử lý. Phân biệt chuyển ca nội bộ với đổi xe từ đơn vị cho thuê.",
+      "kw": "sổ bàn giao xe máy thuê giữa ca khảo sát",
+      "kw2": [
+        "chuyển ca xe thuê",
+        "bàn giao đội xe",
+        "thuê xe khảo sát"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/"
+      ],
+      "subtopic": "doi-khao-sat-phai-luan-chuyen-xe-may-giua-hai-ca-lap-so-ban-giao-theo-xe-hay-the",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-20cd73c60ed2",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Đoàn có người lái được xe số và người chỉ quen xe ga, phân xe thuê trước chuyến đi thế nào?",
+      "intent": "Lập ma trận người lái, người ngồi sau, hành lý và phần đường. Xử lý khi xe khác loại với bản đã chọn. So việc đổi người với việc xin đổi xe trước xuất phát.",
+      "kw": "phân xe số và xe ga cho một đoàn thuê xe",
+      "kw2": [
+        "phân xe cho đoàn",
+        "đoàn thuê xe",
+        "quen xe ga"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/"
+      ],
+      "subtopic": "doan-co-nguoi-lai-duoc-xe-so-va-nguoi-chi-quen-xe-ga-phan-xe-thue-truoc-chuyen-d",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-59920aeb3e1b",
+      "child_id": "C-THUE-GIA",
+      "title": "Lập dự toán thuê xe máy có ba ngày làm việc dự phòng, nên tính khoản đó ở đâu?",
+      "intent": "Xây hai kịch bản tuyến và lịch làm việc cố định, thêm chậm tiến độ theo mốc thông báo. So phần tiền đã cam kết với mức dự trù chứ không tự giả thiết điều khoản gia hạn.",
+      "kw": "dự toán thuê xe máy có ngày dự phòng",
+      "kw2": [
+        "thuê xe ngày dự phòng",
+        "lịch công tác thay đổi",
+        "dự toán số ngày thuê"
+      ],
+      "links": [
+        "/thue-xe/gia-thue/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/lap-du-toan-tien-thue-xe-may-cho-de-tai-du-an-hay-dot-khao-sat-lay-gia-ngay-tuan/"
+      ],
+      "subtopic": "lap-du-toan-thue-xe-may-co-ba-ngay-lam-viec-du-phong-nen-tinh-khoan-do-o-dau",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-772c652953e2",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Thuê xe máy cho một hoạt động có người thay phiên nhau lái, chốt danh sách thế nào?",
+      "intent": "Tách người ký, người được phép lái và người mượn tạm. Hướng dẫn xin bên thuê xác nhận cơ chế bổ sung hoặc rút người lái, lưu thời điểm và việc giới hạn theo xe.",
+      "kw": "danh sách người thay phiên lái xe máy thuê",
+      "kw2": [
+        "người lái thay",
+        "thay phiên lái",
+        "người được phép lái"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/"
+      ],
+      "subtopic": "thue-xe-may-cho-mot-hoat-dong-co-nguoi-thay-phien-nhau-lai-chot-danh-sach-the-na",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6a8259c66a45",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Đoàn thuê nhiều xe máy nhưng ngày bắt đầu khác nhau, lập một bảng theo dõi thế nào?",
+      "intent": "Đối chiếu từng dòng xe theo mốc bắt đầu, kết thúc, người dùng, xe chưa giao và khoản đã chốt. Cho ví dụ hai nhóm đến khác ngày, tránh lấy giờ nhận của đoàn buộc mọi xe.",
+      "kw": "quản lý đoàn thuê xe máy lệch ngày bắt đầu",
+      "kw2": [
+        "thuê nhiều xe",
+        "đoàn thuê xe",
+        "lệch ngày"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/"
+      ],
+      "subtopic": "doan-thue-nhieu-xe-may-nhung-ngay-bat-dau-khac-nhau-lap-mot-bang-theo-doi-the-na",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-f81f3767649f",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Đội thuê xe đi nhiều điểm cần chứng từ theo mã dự án hay theo mỗi người lái?",
+      "intent": "So cách lưu giao dịch theo mã dự án, kỳ thuê hoặc người. Đưa bản mẫu phân bổ khi một xe dùng cho hai đầu việc. Hỏi đơn vị cho thuê về chứng từ trước khi đặt.",
+      "kw": "chứng từ thuê xe máy theo mã dự án",
+      "kw2": [
+        "chứng từ thuê xe",
+        "mã dự án",
+        "phân bổ tiền thuê"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/"
+      ],
+      "subtopic": "doi-thue-xe-di-nhieu-diem-can-chung-tu-theo-ma-du-an-hay-theo-moi-nguoi-lai",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-242d92689d31",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Đoàn khách dùng chung lịch bay nhưng mỗi người trả xe tối khác nhau, chốt thông tin bằng hai ngôn ngữ thế nào?",
+      "intent": "Lập bảng song ngữ biển số, ngày theo ISO, giờ địa phương, người trả và kênh liên hệ. Dùng ví dụ nhầm AM/PM và ngày bay sau nửa đêm, kiểm lại với bên cho thuê.",
+      "kw": "xác nhận giờ trả nhiều xe cho đoàn khách quốc tế",
+      "kw2": [
+        "giờ trả xe khách quốc tế",
+        "giờ am pm thuê xe",
+        "lịch trả xe đoàn"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/nhom-ban-nuoc-ngoai-thue-nhieu-xe-may-cung-luc-o-ha-noi-chia-nguoi-lai-va-sap-li/"
+      ],
+      "subtopic": "doan-khach-dung-chung-lich-bay-nhung-moi-nguoi-tra-xe-toi-khac-nhau-chot-thong-t",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-ddd45923ec6a",
+      "child_id": "C-THUE-GIA",
+      "title": "Hai báo giá thuê xe khác cách tính giờ bắt đầu, đưa về cùng mốc so ra sao?",
+      "intent": "Giữ cùng giờ di chuyển thực tế, đưa lên trục thời gian khi mỗi bên tính từ lúc giao hoặc từ một mốc đã thỏa thuận. So tiền thuê và các khoản chưa được xác nhận.",
+      "kw": "so báo giá thuê xe khác giờ bắt đầu",
+      "kw2": [
+        "báo giá khác giờ",
+        "cùng mốc bắt đầu",
+        "cách tính thời gian thuê"
+      ],
+      "links": [
+        "/thue-xe/gia-thue/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/cach-doc-bao-gia-thue-xe-may-con-so-nao-la-con-so-that/"
+      ],
+      "subtopic": "hai-bao-gia-thue-xe-khac-cach-tinh-gio-bat-dau-dua-ve-cung-moc-so-ra-sao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-458e9e95837f",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Nhận báo giá thuê xe máy nhiều lần, làm sao biết bản nào đã được hai bên chốt?",
+      "intent": "Dùng cuộc trao đổi có thay đổi giờ giao và điểm trả. Lập bảng đối chiếu theo thời điểm, nội dung được xác nhận và thay đổi còn mở, rồi soạn tin nhắn chốt một bản.",
+      "kw": "đối chiếu phiên bản báo giá thuê xe máy",
+      "kw2": [
+        "báo giá thuê xe",
+        "báo giá thay đổi",
+        "phiên bản báo giá"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/so-sanh-bao-gia-hai-cua-hang-thue-xe-may-hoi-gi-de-so-cho-cong-bang/"
+      ],
+      "subtopic": "nhan-bao-gia-thue-xe-may-nhieu-lan-lam-sao-biet-ban-nao-da-duoc-hai-ben-chot",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a5ebd0c940d4",
+      "child_id": "C-THUE-GIA",
+      "title": "Lập ngân sách thuê xe máy với ngân sách tiền phải có ngày nhận xe khác nhau ra sao?",
+      "intent": "Đưa hai bảng chi phí thực chi và số tiền chuẩn bị trước chuyến. So khoản cọc riêng, khoản đã chuyển và phần xác nhận tại chỗ mà không lấy ví dụ làm chính sách cố định.",
+      "kw": "ngân sách thuê xe và dòng tiền ngày nhận",
+      "kw2": [
+        "ngân sách ngày nhận xe",
+        "dòng tiền tiền cọc",
+        "tách chi phí và cọc"
+      ],
+      "links": [
+        "/thue-xe/gia-thue/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/bao-gia-thue-xe-may-la-mot-khoang-lap-ngan-sach-theo-muc-thap-hay-muc-cao/"
+      ],
+      "subtopic": "lap-ngan-sach-thue-xe-may-voi-ngan-sach-tien-phai-co-ngay-nhan-xe-khac-nhau-ra-s",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-45687efa609c",
+      "child_id": "C-THUE-THU-TUC",
+      "title": "Đặt xe máy bằng tài khoản dùng chung của nhóm, làm sao giữ được lịch sử xác nhận?",
+      "intent": "Thiết kế chỗ lưu bản xác nhận ngoài tài khoản nhóm, chỉ định một người phụ trách cập nhật và ghi mốc mỗi thay đổi. Phân biệt xác nhận của cửa hàng với nhắc việc nội bộ.",
+      "kw": "lưu xác nhận đặt xe máy trên tài khoản nhóm",
+      "kw2": [
+        "tài khoản dùng chung",
+        "lịch sử xác nhận",
+        "đặt xe cho nhóm"
+      ],
+      "links": [
+        "/thue-xe/thu-tuc/",
+        "/thue-xe/"
+      ],
+      "subtopic": "dat-xe-may-bang-tai-khoan-dung-chung-cua-nhom-lam-sao-giu-duoc-lich-su-xac-nhan",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-9ba6fecd1b90",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Cửa hàng nói cấn tiền cọc kỳ cũ vào kỳ mới, cần ghi gì để hai bên đối soát?",
+      "intent": "Mô phỏng biên nhận hai kỳ, khoản cũ đã chốt, phần chuyển tiếp, phần bổ sung nếu có và khoản còn tranh luận. Hỏi xác nhận từng khoản trước khi kết thúc kỳ cũ.",
+      "kw": "cấn cọc kỳ thuê xe cũ sang kỳ mới",
+      "kw2": [
+        "cấn cọc",
+        "chuyển tiền cọc sang kỳ mới",
+        "gia hạn cọc"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/tiem-de-nghi-bo-sung-coc-giua-ky-thue-hoi-ly-do-ghi-nhan-bang-van-ban-va-giu-bie/"
+      ],
+      "subtopic": "cua-hang-noi-can-tien-coc-ky-cu-vao-ky-moi-can-ghi-gi-de-hai-ben-doi-soat",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-aed74603a691",
+      "child_id": "C-HD-GIA",
+      "title": "Phí giao nhận của cả nhóm được báo chung, chia cho từng xe thuê thế nào để dễ đối soát?",
+      "intent": "Lập ví dụ một điểm nhận, hai điểm trả, phí báo theo chuyến và theo xe. Chỉ ra khi nào nên giữ một khoản chung, cách đối soát ai trả thay và giới hạn của phép chia.",
+      "kw": "phân bổ phí giao nhận nhóm thuê xe",
+      "kw2": [
+        "chia phí giao nhận",
+        "phí giao nhiều xe",
+        "giá giao nhận"
+      ],
+      "links": [
+        "/hoi-dap/hoi-dap-gia/",
+        "/hoi-dap/"
+      ],
+      "subtopic": "phi-giao-nhan-cua-ca-nhom-duoc-bao-chung-chia-cho-tung-xe-thue-the-nao-de-de-doi",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c8ca2f990b4a",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Xe thuê bị lỗi lúc có lúc không, quay bằng chứng khi xe đứng yên nên ghi gì?",
+      "intent": "Lập mẫu giờ, đồng hồ, đèn báo và âm thanh khi xe đứng yên hoặc do người hỗ trợ ghi. Tách lỗi lặp được với lỗi không tái hiện, tránh tự thử bằng thao tác nguy hiểm.",
+      "kw": "ghi bằng chứng lỗi gián đoạn của xe máy thuê",
+      "kw2": [
+        "lỗi gián đoạn xe thuê",
+        "quay bằng chứng lỗi xe",
+        "ghi video khi xe đứng yên"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/"
+      ],
+      "subtopic": "xe-thue-bi-loi-luc-co-luc-khong-quay-bang-chung-khi-xe-dung-yen-nen-ghi-gi",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-59c8d2fc0185",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Một người nhận hoàn cọc thay cả nhóm thuê xe, cần đối chiếu khoản nào trước?",
+      "intent": "Đối chiếu người chuyển tiền, người ký và người nhận hoàn. Lập bảng tách khoản của từng xe, cách gửi xác nhận có thể tra lại và nội dung nào đã hoàn.",
+      "kw": "hoàn cọc xe máy cho đại diện nhóm",
+      "kw2": [
+        "hoàn cọc đại diện nhóm",
+        "hoàn cọc nhiều xe",
+        "người nhận hoàn cọc"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/tiem-hen-hoan-coc-nhung-qua-han-van-chua-thay-tien-nhan-nhac-lich-su-gom-bang-ch/"
+      ],
+      "subtopic": "mot-nguoi-nhan-hoan-coc-thay-ca-nhom-thue-xe-can-doi-chieu-khoan-nao-truoc",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-0843289d7b84",
+      "child_id": "C-HD-GIA",
+      "title": "Giá báo theo xe nhưng đội thuê chỉ biết số chuyến, quy đổi chi phí làm việc thế nào?",
+      "intent": "Dùng hai phương án số xe và số ngày, cải tiến phép tính nếu có xe rỗng hoặc nhiều người đổi ca. Tách cọc và khoản ứng cho công việc khi so dự toán.",
+      "kw": "tính chi phí thuê xe theo số chuyến của đội",
+      "kw2": [
+        "chi phí mỗi chuyến",
+        "đội thuê xe",
+        "phân bổ chuyến xe"
+      ],
+      "links": [
+        "/hoi-dap/hoi-dap-gia/",
+        "/hoi-dap/",
+        "/hoi-dap/2026/10/04/chi-phi-thue-xe-may-mot-tuan-o-ha-noi-tinh-the-nao/"
+      ],
+      "subtopic": "gia-bao-theo-xe-nhung-doi-thue-chi-biet-so-chuyen-quy-doi-chi-phi-lam-viec-the-n",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-48b4f41358e5",
+      "child_id": "C-XE-SO-SANH",
+      "title": "So CB500 Hornet và NX500 khi chọn xe, độ cao yên và góc đặt chân ảnh hưởng thế nào?",
+      "intent": "Tách chiều cao danh định khỏi bề ngang, hành trình giảm xóc và tầm tay ở tư thế thử. Hướng dẫn đọc thông số cho người muốn dùng hằng ngày.",
+      "kw": "so chiều cao yên CB500 Hornet với NX500",
+      "kw2": [
+        "Hornet 500 NX500 chiều cao",
+        "so CB500 Hornet NX500"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "so-cb500-hornet-va-nx500-khi-chon-xe-do-cao-yen-va-goc-dat-chan-anh-huong-the-na",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-9b85c10032a1",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Đến nhận xe đúng lịch nhưng chiếc xe chưa vệ sinh xong, cần chốt lại mốc nào?",
+      "intent": "Tách thời điểm đến, lúc xem tình trạng và lúc bắt đầu kỳ thuê. Ghi cách xác nhận giờ bàn giao nếu khách chọn chờ hoặc hẹn lại, không suy ra thay đổi phí.",
+      "kw": "nhận xe thuê đang vệ sinh chốt giờ bắt đầu",
+      "kw2": [
+        "chờ nhận xe",
+        "thời điểm bắt đầu kỳ thuê",
+        "chưa chuẩn bị xe"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/nen-nhan-xe-luc-nao-va-kiem-tra-nhung-gi/"
+      ],
+      "subtopic": "den-nhan-xe-dung-lich-nhung-chiec-xe-chua-ve-sinh-xong-can-chot-lai-moc-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-60bf38c694c5",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Thợ sửa giao xe thuê thẳng cho người dùng, ai xác nhận xe đã sẵn sàng chạy lại?",
+      "intent": "Phân vai đơn vị cho thuê, nơi sửa và người sử dụng. Lập mẫu xác nhận phạm vi sửa, kiểm tra trước giao và cách báo tình trạng còn bất thường.",
+      "kw": "nhận lại xe thuê từ thợ sửa trực tiếp",
+      "kw2": [
+        "nhận lại xe từ thợ",
+        "xe thuê sửa xong",
+        "bàn giao sau sửa"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/cua-hang-muon-xe-de-thay-nhot-thay-lop-giua-ky-thue-thang-nhan-lai-thi-kiem-phan/"
+      ],
+      "subtopic": "tho-sua-giao-xe-thue-thang-cho-nguoi-dung-ai-xac-nhan-xe-da-san-sang-chay-lai",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-8cd2c0868b93",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Hai phiếu kiểm xe thuê ghi tình trạng khác nhau, xác nhận lại trước khi nhận xe thế nào?",
+      "intent": "Dùng ca vết xước và số km. Giữ hai mô tả gốc, kiểm lại cùng vị trí, ghi điều quan sát được và điều chưa biết, dùng phụ lục có giờ và xác nhận của hai bên.",
+      "kw": "phiếu kiểm xe thuê ghi khác nhau",
+      "kw2": [
+        "hai phiếu kiểm xe",
+        "biên bản bàn giao",
+        "tình trạng xe khác nhau"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/kiem-tra-den-phanh-xe-may-thue-truoc-khi-nhan-xe/"
+      ],
+      "subtopic": "hai-phieu-kiem-xe-thue-ghi-tinh-trang-khac-nhau-xac-nhan-lai-truoc-khi-nhan-xe-t",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-3758d02e5c7d",
+      "child_id": "C-HD-THU-TUC",
+      "title": "Gọi điện xác nhận xe thuê nhưng chat ghi một thông tin khác, lấy gì làm bản chốt?",
+      "intent": "Dùng ví dụ khác ngày và địa điểm. Làm mẫu nhắn lại tóm tắt sau cuộc gọi, yêu cầu phản hồi của đúng bên giao. Ấn định phụ lục trao đổi cho thông tin chưa chốt.",
+      "kw": "xác nhận xe thuê khác giữa cuộc gọi và chat",
+      "kw2": [
+        "cuộc gọi và chat",
+        "thông tin xác nhận khác nhau",
+        "đặt xe gọi điện"
+      ],
+      "links": [
+        "/hoi-dap/hoi-dap-thu-tuc/",
+        "/hoi-dap/"
+      ],
+      "subtopic": "goi-dien-xac-nhan-xe-thue-nhung-chat-ghi-mot-thong-tin-khac-lay-gi-lam-ban-chot",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-0c972eae27ff",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Chuyển tiền cọc gộp cho nhiều xe, xin biên nhận tách theo từng xe thế nào?",
+      "intent": "Lập bảng tổng giao dịch và phân bổ theo xe, cách hiệu chỉnh khi một xe bị hủy hay đổi, và trách nhiệm của người nhận tiền. Không suy định mức hay thời hạn hoàn cọc.",
+      "kw": "biên nhận cọc gộp cho nhiều xe máy",
+      "kw2": [
+        "cọc gộp",
+        "cọc nhiều xe",
+        "biên nhận cọc từng xe"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/duoc-de-nghi-ky-bien-nhan-coc-con-de-trong-vi-sao-nen-tu-choi-va-dien-du-truoc-k/"
+      ],
+      "subtopic": "chuyen-tien-coc-gop-cho-nhieu-xe-xin-bien-nhan-tach-theo-tung-xe-the-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-60f752cd243e",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Đổi lốp giữa kỳ thuê xe máy, phiếu kiểm sau thay nên ghi những gì?",
+      "intent": "Đưa mẫu ghi cỡ lốp, vị trí, tình trạng và kết quả đối chiếu tem xe. Tách việc bên thuê cần duyệt, xác nhận đã hoàn tất và hẹn kiểm lại nếu xưởng yêu cầu.",
+      "kw": "phiếu kiểm xe sau khi thay lốp trong kỳ thuê",
+      "kw2": [
+        "kiểm xe sau khi thay lốp",
+        "thay lốp trong kỳ thuê",
+        "phiếu kiểm tra xe"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/cua-hang-muon-xe-de-thay-nhot-thay-lop-giua-ky-thue-thang-nhan-lai-thi-kiem-phan/"
+      ],
+      "subtopic": "doi-lop-giua-ky-thue-xe-may-phieu-kiem-sau-thay-nen-ghi-nhung-gi",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-31a58611ec80",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Không có hóa đơn khi phải nhờ hỗ trợ di chuyển xe thuê, ghi lại sự việc và chi phí thế nào?",
+      "intent": "Đưa checklist giờ, điểm đưa đi và tới, thông tin người cung cấp tự nguyện, bằng chứng thanh toán và xác nhận trước khi phát sinh thêm khoản. Không cam kết hoàn phí.",
+      "kw": "ghi chứng từ hỗ trợ di chuyển xe thuê không hóa đơn",
+      "kw2": [
+        "không có hóa đơn cứu hộ",
+        "chi phí di chuyển xe thuê",
+        "chứng từ hỗ trợ"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/"
+      ],
+      "subtopic": "khong-co-hoa-don-khi-phai-nho-ho-tro-di-chuyen-xe-thue-ghi-lai-su-viec-va-chi-ph",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-de2900eee63b",
+      "child_id": "C-XE-SO-SANH",
+      "title": "So Rebel 500 và CL500 theo dáng ngồi, nhìn chân ga chân số và tầm với ở đâu?",
+      "intent": "Đối chiếu sổ và tài liệu hai xe, tách cao yên, vị trí gác chân, tay lái cùng thử với người thật. Dùng tình huống đi phố và quay đầu, không suy xe ở cửa hàng.",
+      "kw": "so tư thế ngồi Honda Rebel 500 và CL500",
+      "kw2": [
+        "Rebel 500 CL500 tư thế ngồi",
+        "so sánh rebel 500 cl500"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "so-rebel-500-va-cl500-theo-dang-ngoi-nhin-chan-ga-chan-so-va-tam-voi-o-dau",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-41101d90683b",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Xe thuê đang ở bãi giữ xe lúc hai bên hẹn trả, cần xác nhận quyền lấy xe thế nào?",
+      "intent": "Tách chìa khóa, vé hoặc định danh bãi và việc có mặt của chủ vé. Nêu hai phương án hẹn nhận tại bãi hoặc ra một điểm khác, xác nhận giờ và ai hoàn tất lấy xe.",
+      "kw": "trả xe thuê đang gửi trong bãi",
+      "kw2": [
+        "trả xe ở bãi",
+        "quyền lấy xe",
+        "vé gửi xe bàn giao"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/tra-xe-viec-can-lam-30-phut-cuoi/"
+      ],
+      "subtopic": "xe-thue-dang-o-bai-giu-xe-luc-hai-ben-hen-tra-can-xac-nhan-quyen-lay-xe-the-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-af953e89adb5",
+      "child_id": "C-HONDA-AIR-BLADE",
+      "title": "Trên sổ Air Blade, một dòng dầu ghi API và JASO để loại trừ những nhãn nào?",
+      "intent": "Đối chiếu cấp chất lượng, độ nhớt và loại ma sát. Chỉ cách đọc ghi chú loại trừ Energy Conserving hoặc Resource Conserving trên đúng giả định, so nhãn ví dụ.",
+      "kw": "đọc chuẩn dầu API JASO trong sổ Air Blade",
+      "kw2": [
+        "API JASO Air Blade",
+        "Energy Conserving Air Blade",
+        "dầu phù hợp Air Blade"
+      ],
+      "links": [
+        "/xe-may/honda-air-blade/",
+        "/xe-may/"
+      ],
+      "subtopic": "tren-so-air-blade-mot-dong-dau-ghi-api-va-jaso-de-loai-tru-nhung-nhan-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6e7d6a31f76b",
+      "child_id": "C-KY-NANG-CHO-DO",
+      "title": "Đeo bao giày đi mưa trên xe số, thử vướng cần số khi xe đứng yên thế nào?",
+      "intent": "So mép đế và độ bám, khoảng trống tại gác chân và cần số. Hướng dẫn kiểm tra khi xe đứng yên, phân biệt bao giày mỏng với vật liệu có đế.",
+      "kw": "chọn bao giày chống mưa đi xe máy",
+      "kw2": [
+        "bao giày",
+        "bao giày chống mưa",
+        "giày chống mưa"
+      ],
+      "links": [
+        "/ky-nang/cho-do-va-hanh-ly/",
+        "/ky-nang/"
+      ],
+      "subtopic": "deo-bao-giay-di-mua-tren-xe-so-thu-vuong-can-so-khi-xe-dung-yen-the-nao",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-1319a580d5c4",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Xe thuê hỏng giữa lượt bàn giao qua ca, lập một báo cáo sự cố dùng cho cả hai người thế nào?",
+      "intent": "Lập dòng thời gian ai lái, ai nhận ca, mốc bắt đầu thấy lỗi và vị trí giữ xe. Chia phần quan sát được cho cả hai và cách cập nhật trạng thái cho bên cho thuê.",
+      "kw": "báo hỏng xe máy thuê khi đang chuyển ca",
+      "kw2": [
+        "sự cố xe thuê chuyển ca",
+        "đang bàn giao xe thì hỏng",
+        "báo sự cố theo ca"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/10/xe-thue-hong-giua-chuyen-trinh-tu-goi-ho-tro/"
+      ],
+      "subtopic": "xe-thue-hong-giua-luot-ban-giao-qua-ca-lap-mot-bao-cao-su-co-dung-cho-ca-hai-ngu",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-5a36e9163d16",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Một bóng đèn hậu Wave RSX ghi 18/5 W là vì sao có hai giá trị?",
+      "intent": "Đọc dòng đèn phanh và đèn hậu dùng cùng bóng, giải thích hai chế độ quan sát với xe đứng yên, đối chiếu loại đui theo tài liệu.",
+      "kw": "bóng đèn Wave RSX 18 5 W",
+      "kw2": [
+        "đèn hậu Wave RSX 18 5",
+        "bóng hai tim Wave RSX"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/03/hoc-ubox-honda-wave-rsx-cach-mo-yen-va-thu-xep-mu-nua-dau-ao-mua/"
+      ],
+      "subtopic": "mot-bong-den-hau-wave-rsx-ghi-185-w-la-vi-sao-co-hai-gia-tri",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-5ff14e27939a",
+      "child_id": "C-HONDA-VISION",
+      "title": "Thắng sau Honda Vision sáng đèn nhưng tay phanh đã thả, nên kiểm tra gì trên xe đứng yên?",
+      "intent": "Dùng mục phanh và đèn để phân biệt công tắc, hồi vị và quan sát bằng người hỗ trợ. Chỉ ghi dấu hiệu và đem kiểm nếu vẫn còn sáng.",
+      "kw": "đèn phanh sau Vision còn sáng khi thả tay phanh",
+      "kw2": [
+        "đèn phanh Vision còn sáng",
+        "tay phanh Vision"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/chay-honda-vision-buoi-toi-kiem-tra-den-pha-xi-nhan-coi-truoc-khi-ra-duong-vanh/"
+      ],
+      "subtopic": "thang-sau-honda-vision-sang-den-nhung-tay-phanh-da-tha-nen-kiem-tra-gi-tren-xe-d",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6273da7991d4",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Tra phanh đùm Wave Alpha phải đọc vạch guốc hay đo hành trình bàn phanh?",
+      "intent": "Đặt hai phép kiểm trên cùng sơ đồ, tách mòn vật liệu với độ rơ trước khi phanh tác dụng. Chỉ cách mô tả kết quả cho xưởng.",
+      "kw": "vạch guốc và hành trình bàn phanh Wave Alpha",
+      "kw2": [
+        "vạch guốc Wave Alpha",
+        "hành trình bàn phanh Wave Alpha"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/wave-alpha-hay-wave-rsx-nhan-biet-ban-xe-dang-thue-qua-phanh-va-vanh/"
+      ],
+      "subtopic": "tra-phanh-dum-wave-alpha-phai-doc-vach-guoc-hay-do-hanh-trinh-ban-phanh",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-704f84e7f958",
+      "child_id": "C-XE-SO",
+      "title": "CT125 có nhãn tải cho baga lớn, tính chung với tải toàn xe thế nào?",
+      "intent": "Tạo ví dụ giả định một người và hộp đựng đồ, so hai điều kiện độc lập và cách kiểm chi tiết ràng buộc theo đúng sổ.",
+      "kw": "tải trọng baga CT125 và tải toàn xe",
+      "kw2": [
+        "tải baga CT125",
+        "tải trọng CT125"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hop-dung-cu-honda-ct125-mo-bang-chia-nao/"
+      ],
+      "subtopic": "ct125-co-nhan-tai-cho-baga-lon-tinh-chung-voi-tai-toan-xe-the-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-3788a8cbd16e",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Tiền cọc đã được hoàn từng phần, lưu bảng đối soát thế nào cho kỳ thuê dài?",
+      "intent": "Dùng ca có nhiều giao dịch hoàn theo từng mốc. Tách số đã hoàn, còn chờ và khoản giữ theo biên bản. Giải thích cách so sao kê với xác nhận của cửa hàng.",
+      "kw": "đối soát tiền cọc thuê xe hoàn từng phần",
+      "kw2": [
+        "hoàn cọc từng phần",
+        "đối soát hoàn cọc",
+        "sao kê cọc"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/hoan-tien-coc-khi-tra-xe-may-thue-kiem-dem-va-xac-nhan/"
+      ],
+      "subtopic": "tien-coc-da-duoc-hoan-tung-phan-luu-bang-doi-soat-the-nao-cho-ky-thue-dai",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a5b209f15a8f",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Đổi xe thuê mà giữ lại phụ kiện từ xe cũ, ghi nhận phần nào trên phiếu mới?",
+      "intent": "Lập hai cột phụ kiện chuyển theo người và phụ kiện trả theo xe. Chỉ ra cách ghi mũ, khóa, bộ sạc hoặc đồ rời khi hai lần đổi diễn ra khác giờ.",
+      "kw": "ghi phụ kiện giữ lại khi đổi xe thuê",
+      "kw2": [
+        "đổi xe giữ phụ kiện",
+        "đổi xe giữa kỳ",
+        "phụ kiện đi kèm"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/phu-kien-di-kem-xe-thue-dem-ao-mua-khoa-dia-day-chang-va-moc-treo-khi-nhan-va-kh/"
+      ],
+      "subtopic": "doi-xe-thue-ma-giu-lai-phu-kien-tu-xe-cu-ghi-nhan-phan-nao-tren-phieu-moi",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-bc3c770854ff",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Cầu chì chính và cầu chì khác trên Wave Alpha có định mức giống nhau không?",
+      "intent": "Đọc bảng định mức và sơ đồ đúng đời. Phân biệt nguyên nhân chưa biết với nhãn mạch để báo xưởng, giải thích tại sao tránh thay cầu chì lớn hơn.",
+      "kw": "phân biệt cầu chì chính và phụ Wave Alpha",
+      "kw2": [
+        "cầu chì chính Wave Alpha",
+        "cầu chì phụ Wave Alpha"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/wave-alpha-hay-wave-rsx-nhan-biet-ban-xe-dang-thue-qua-phanh-va-vanh/"
+      ],
+      "subtopic": "cau-chi-chinh-va-cau-chi-khac-tren-wave-alpha-co-dinh-muc-giong-nhau-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-5cffc156b353",
+      "child_id": "C-HONDA-VISION",
+      "title": "Vision có bóng xi nhan trước và sau giống nhau không, đọc bảng nào?",
+      "intent": "Lấy tài liệu đúng phiên bản, đối chiếu vị trí và thông số ở bảng kỹ thuật. Giải thích trong trường hợp nào hỏi bóng hay hỏi cụm, tránh mua theo hình.",
+      "kw": "tra bóng đèn xi nhan trước sau Honda Vision",
+      "kw2": [
+        "xi nhan trước sau Vision",
+        "bóng đèn Vision"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/lay-khoa-phanh-sau-honda-vision-gai-va-nha-luc-nao/"
+      ],
+      "subtopic": "vision-co-bong-xi-nhan-truoc-va-sau-giong-nhau-khong-doc-bang-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-288b95d839f1",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào?",
+      "intent": "So hàng người lái và có người ngồi sau, ghi trong điều kiện lốp nguội. Dùng sơ đồ tách trục trước và sau, đối chiếu tem xe thay vì đoán theo tải đồ.",
+      "kw": "áp suất lốp sau Wave Alpha có chở người",
+      "kw2": [
+        "áp suất Wave Alpha chở hai",
+        "lốp sau Wave Alpha"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/wave-alpha-hay-wave-rsx-nhan-biet-ban-xe-dang-thue-qua-phanh-va-vanh/"
+      ],
+      "subtopic": "so-wave-alpha-ghi-hai-muc-ap-suat-lop-sau-theo-tai-doc-cung-so-nguoi-the-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}

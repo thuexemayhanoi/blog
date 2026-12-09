@@ -1,0 +1,1356 @@
+{
+  "_meta": {
+    "created": "2026-12-09",
+    "reviewed_against": "c116dade00ed99e73f5312d1532c272624d5cac7",
+    "source": "So với Master Matrix, tiêu đề nguồn BLOG 10K, và ledger. Lô bổ sung 2026-12-09.",
+    "source_references": {
+      "codex-add-dc235206dc64": {
+        "links": [
+          "https://hoangthanhthanglong.vn/dinh-lo-giao/"
+        ],
+        "closest_matrix": "BLG-06581",
+        "closest_workbook": "TDE-0795"
+      },
+      "codex-add-59b4ed049ca3": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "closest_matrix": "BLG-02869",
+        "closest_workbook": "TDE-1301"
+      },
+      "codex-add-4ab691e51ba7": {
+        "links": [
+          "https://battrang.museum/"
+        ],
+        "closest_matrix": "BLG-03454",
+        "closest_workbook": "TDE-0064"
+      },
+      "codex-add-12634d3f9fbd": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-den-tran-va-chua-pho-minh-2959"
+        ],
+        "closest_matrix": "BLG-02687",
+        "closest_workbook": "TDE-0277"
+      },
+      "codex-add-3882c40ab28f": {
+        "links": [
+          "https://battrang.museum/collection/choe-gom-vinh-qui-bai-to/",
+          "https://battrang.museum/collection/chum-gom-mau-lam/"
+        ],
+        "closest_matrix": "BLG-03454",
+        "closest_workbook": "TDE-0064"
+      },
+      "codex-add-efda8b8088ba": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-thap-binh-son-1294"
+        ],
+        "closest_matrix": "BLG-03999",
+        "closest_workbook": "TDE-3159"
+      },
+      "codex-add-cd2d081c501e": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "closest_matrix": "BLG-06314",
+        "closest_workbook": "TDE-0245"
+      },
+      "codex-add-fe9f651b5eb7": {
+        "links": [
+          "https://hoangthanhthanglong.vn/den-kim-lien-tran-nam-thanh-thang-long/"
+        ],
+        "closest_matrix": "BLG-03381",
+        "closest_workbook": "TDE-2589"
+      },
+      "codex-add-ea2cf00a87df": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-dinh-tay-dang-huyen-ba-vi-thanh-pho-ha-noi-2979"
+        ],
+        "closest_matrix": "BLG-06739",
+        "closest_workbook": "BLG-06348"
+      },
+      "codex-add-e20fd968e05d": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-tay-phuong-1257"
+        ],
+        "closest_matrix": "BLG-00982",
+        "closest_workbook": "TDE-0345"
+      },
+      "codex-add-e8f98f01910b": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/MH5fTCCnQTQdevJFd0yg.pdf"
+        ],
+        "closest_matrix": "BLG-06509",
+        "closest_workbook": "TDE-0151"
+      },
+      "codex-add-33253cda0655": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khoi-nghia-bac-son-1593"
+        ],
+        "closest_matrix": "BLG-06593",
+        "closest_workbook": "TDE-1140"
+      },
+      "codex-add-33d8722e31a7": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/3T4vFBJF81G6Pz66RZEQ.pdf"
+        ],
+        "closest_matrix": "BLG-06598",
+        "closest_workbook": "TDE-1616"
+      },
+      "codex-add-83aed7e4e1c5": {
+        "links": [
+          "https://hoangthanhthanglong.vn/gieng-nuoc-co-trong-hoang-thanh/"
+        ],
+        "closest_matrix": "BLG-01706",
+        "closest_workbook": "BLG-06354"
+      },
+      "codex-add-cb2ba0c9314c": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-vinh-nghiem-1312"
+        ],
+        "closest_matrix": "BLG-02690",
+        "closest_workbook": "blog10k-20261129-0078"
+      },
+      "codex-add-6f3b15fe6db5": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/1BQ3Dyy7RcwaMiKL0sIZ.pdf"
+        ],
+        "closest_matrix": "BLG-03862",
+        "closest_workbook": "TDE-0183"
+      },
+      "codex-add-6263047af059": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/eDb3G0jq4b4zsA6HK1oY.pdf"
+        ],
+        "closest_matrix": "BLG-06598",
+        "closest_workbook": "TDE-0441"
+      },
+      "codex-add-377413223572": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "closest_matrix": "BLG-06530",
+        "closest_workbook": "TDE-1044"
+      },
+      "codex-add-11ba16a80a1b": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/June2026/IHYB80WvhyAskHv3PJt3.pdf"
+        ],
+        "closest_matrix": "BLG-06604",
+        "closest_workbook": "TDE-2628"
+      },
+      "codex-add-23caed8dab10": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "closest_matrix": "BLG-01097",
+        "closest_workbook": "TDE-2499"
+      },
+      "codex-add-6f93759a58f0": {
+        "links": [
+          "https://dsvh.gov.vn/chua-phat-tich-tinh-bac-ninh-3208"
+        ],
+        "closest_matrix": "BLG-02267",
+        "closest_workbook": "BLG-06341"
+      },
+      "codex-add-317791cb5a3e": {
+        "links": [
+          "https://phudong.hanoi.gov.vn/tin-tuc-su-kien/nhan-dan-phat-tu-xa-phu-dong-to-chuc-don-ruoc-tuong-duc-vua-duc-phat-hoang-tran-nhan-tong-ve-chua-kien-so-27042612062130106.htm"
+        ],
+        "closest_matrix": "BLG-04721",
+        "closest_workbook": "TDE-2073"
+      },
+      "codex-add-4ba255489619": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/nnG1CltdFBAHurndoatp.pdf"
+        ],
+        "closest_matrix": "BLG-01686",
+        "closest_workbook": "TDE-2299"
+      },
+      "codex-add-9c5547fb842c": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/nnG1CltdFBAHurndoatp.pdf"
+        ],
+        "closest_matrix": "BLG-06601",
+        "closest_workbook": "TDE-1370"
+      },
+      "codex-add-0520555cd52f": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "closest_matrix": "BLG-06761",
+        "closest_workbook": "TDE-3461"
+      },
+      "codex-add-317172fe215d": {
+        "links": [
+          "https://ngocha.hanoi.gov.vn/thong-tin-cong-khai-khac/lay-y-kien-xay-dung-nghi-quyet-cua-hdnd-thanh-pho-ve-viec-bo-sung-tuyen-duong-sat-do-thi-so-5-van-cao-hoa-lac-2802261207124812097.htm"
+        ],
+        "closest_matrix": "BLG-06345",
+        "closest_workbook": "BLG-06345"
+      },
+      "codex-add-53ccfac9d424": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/nnG1CltdFBAHurndoatp.pdf"
+        ],
+        "closest_matrix": "BLG-01682",
+        "closest_workbook": "TDE-2519"
+      },
+      "codex-add-c4c78e7b42d8": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/nnG1CltdFBAHurndoatp.pdf"
+        ],
+        "closest_matrix": "BLG-06651",
+        "closest_workbook": "TDE-3299"
+      },
+      "codex-add-42b57ca1fb1a": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43378/53130-1-20241355-135638-2024-tt-bgtvt.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf"
+        ],
+        "closest_matrix": "BLG-01035",
+        "closest_workbook": "TDE-2340"
+      },
+      "codex-add-0211465261d3": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "closest_matrix": "BLG-05168",
+        "closest_workbook": "TDE-1886"
+      },
+      "codex-add-fa6605fee3b1": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/June2026/2mZwJNgc0dHj5d3RJDAe.pdf"
+        ],
+        "closest_matrix": "BLG-06604",
+        "closest_workbook": "TDE-2001"
+      },
+      "codex-add-50985f0183f1": {
+        "links": [
+          "https://yamaha-motor.com.vn/xe/"
+        ],
+        "closest_matrix": "BLG-03319",
+        "closest_workbook": "TDE-2444"
+      },
+      "codex-add-a0cdb2384150": {
+        "links": [
+          "https://baotangphunu.org.vn/trung-bay-thuong-xuyen-2/"
+        ],
+        "closest_matrix": "BLG-03404",
+        "closest_workbook": "TDE-2213"
+      },
+      "codex-add-0439b4d20b9c": {
+        "links": [
+          "https://www.michelin.vn/motorbike/loi-khuyen/thong-tin-co-ban-ve-lop/chi-so-toc-do-chi-so-tai-trong-lop-xe-may",
+          "https://www.michelin.vn/motorbike/loi-khuyen/thong-tin-co-ban-ve-lop/cach-doc-thong-so-lop-xe-may"
+        ],
+        "closest_matrix": "BLG-00654",
+        "closest_workbook": "TDE-2106"
+      },
+      "codex-add-645aa95bfcf4": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-00255",
+        "closest_workbook": "TDE-3283"
+      },
+      "codex-add-801c0973cbab": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf",
+          "https://hoankiem.hanoi.gov.vn/thong-bao/thong-bao-dieu-chinh-thoi-gian-hoat-dong-cac-khong-gian-di-bo-tren-dia-ban-phuong-hoan-kiem-trong-thoi-gian-nghi-le-30-4-01-5-2812260425103624261.htm"
+        ],
+        "closest_matrix": "BLG-05473",
+        "closest_workbook": "TDE-0951"
+      },
+      "codex-add-07f8b2f5e331": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43378/53130-1-20241355-135638-2024-tt-bgtvt.pdf",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2024-tt-bgtvt-43387.htm"
+        ],
+        "closest_matrix": "BLG-05363",
+        "closest_workbook": "TDE-1759"
+      },
+      "codex-add-bce78ede5c34": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/jQioPMkX8sZMihFfuOaQ.pdf"
+        ],
+        "closest_matrix": "BLG-06606",
+        "closest_workbook": "TDE-1273"
+      },
+      "codex-add-8e1a18c33e50": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-01687",
+        "closest_workbook": "TDE-1050"
+      },
+      "codex-add-2abb4e777381": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-05168",
+        "closest_workbook": "TDE-2095"
+      },
+      "codex-add-6e6036295be3": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf",
+          "https://sotaichinh.hanoi.gov.vn/Medias/2/11/2026/6/25/96edcc37-6565-4617-9cb4-b10d715070aa.pdf"
+        ],
+        "closest_matrix": "BLG-00642",
+        "closest_workbook": "TDE-3199"
+      },
+      "codex-add-2b241ce880c5": {
+        "links": [
+          "https://www.michelin.vn/motorbike/loi-khuyen/thong-tin-co-ban-ve-lop/cach-doc-thong-so-lop-xe-may",
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "closest_matrix": "BLG-06364",
+        "closest_workbook": "TDE-1227"
+      },
+      "codex-add-c8d6246ae46b": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42555/51486-1-2024977-97836-2024-qh15.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "closest_matrix": "BLG-02780",
+        "closest_workbook": "TDE-3181"
+      },
+      "codex-add-3143c6cb9410": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-05176",
+        "closest_workbook": "TDE-2205"
+      },
+      "codex-add-8b79202d24f8": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-04489",
+        "closest_workbook": "TDE-2793"
+      },
+      "codex-add-2134bd58884e": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-04605",
+        "closest_workbook": "TDE-2926"
+      },
+      "codex-add-c29bedb8728f": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-04350",
+        "closest_workbook": "TDE-2566"
+      },
+      "codex-add-fbe30dc43343": {
+        "links": [
+          "https://www.hondamotopub.com/HVN/",
+          "https://yamaha-motor.com.vn/dich-vu/lich-bao-duong-mien-phi/"
+        ],
+        "closest_matrix": "BLG-00498",
+        "closest_workbook": "TDE-2881"
+      },
+      "codex-add-3f5c28ca6b76": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "closest_matrix": "BLG-06147",
+        "closest_workbook": "TDE-0721"
+      },
+      "codex-add-f839dc17befd": {
+        "links": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf"
+        ],
+        "closest_matrix": "BLG-05760",
+        "closest_workbook": "TDE-2812"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-add-dc235206dc64",
+      "child_id": "C-LONG-BIEN",
+      "title": "Đại đình và hậu cung đình Lỗ Giao nối nhau ra sao trên mặt bằng chữ Đinh?",
+      "intent": "Nối vị trí phía bắc làng với bố cục năm gian hai dĩ và hậu cung. Chỉ mốc quan sát từ sân bằng hồ sơ quản lý, không quảng bá lối vào khu thờ.",
+      "kw": "đình Lỗ Giao mặt bằng chữ Đinh",
+      "kw2": [
+        "đình lỗ giao",
+        "việt hùng lỗ giao"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/16/dinh-dinh-bang-o-tu-son-ngam-ngoi-dinh-go-lim-co-di-xe-may-tu-long-bien-va-cho-g/"
+      ],
+      "subtopic": "dai-dinh-va-hau-cung-dinh-lo-giao-noi-nhau-ra-sao-tren-mat-bang-chu-dinh",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-59b4ed049ca3",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Xe có cốp dưới yên và xe có baga cố định, chọn theo tần suất lấy đồ giữa chuyến ra sao?",
+      "intent": "So chỗ lấy đồ, dung tích hoặc tải, mức cần xuống xe, kiểu khóa và việc đưa đồ ra trong lối hẹp. Tách điều kiện thuê phụ kiện và dùng đúng nơi quy định.",
+      "kw": "so cốp dưới yên với baga khi hay lấy đồ",
+      "kw2": [
+        "cốp dưới yên và baga",
+        "chọn baga hay cốp"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "xe-co-cop-duoi-yen-va-xe-co-baga-co-dinh-chon-theo-tan-suat-lay-do-giua-chuyen-r",
+      "audience": "Người sử dụng hoặc thuê xe máy cần kiểm tra an toàn cho tình huống được nêu",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-4ab691e51ba7",
+      "child_id": "C-LONG-BIEN",
+      "title": "Gốm của nghệ nhân Vũ Thắng ở Bát Tràng, hệ trưng bày tư nhân và chợ làng gốm khác gì?",
+      "intent": "Phân biệt bảo tàng tư nhân, không gian tác phẩm và nơi mua gốm. Dùng nguồn quản lý hiện vật và chỉ đặt lịch sau khi xác nhận cách tiếp cận và giờ.",
+      "kw": "xem gốm Vũ Thắng tại bảo tàng Bát Tràng",
+      "kw2": [
+        "nghệ nhân vũ thắng",
+        "bảo tàng gốm vũ thắng"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/bao-tang-gom-bat-trang-bang-xe-may-tim-toa-nha-gui-xe-va-xem-trung-bay-trong-mot/"
+      ],
+      "subtopic": "gom-cua-nghe-nhan-vu-thang-o-bat-trang-he-trung-bay-tu-nhan-va-cho-lang-gom-khac",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-12634d3f9fbd",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đi đền Trần Nam Định rồi sang chùa Phổ Minh, cần phân biệt tháp với ba đền trong cụm ra sao?",
+      "intent": "Tách không gian chùa và đền, vật liệu và vai trò của tháp được mô tả. Xếp hai phần đi bộ theo điểm và không sao lại bài so ba tòa đền.",
+      "kw": "tháp Phổ Minh và đền Trần trên tuyến Tức Mặc",
+      "kw2": [
+        "tháp phổ minh đền trần",
+        "tức mặc chùa phổ minh"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/"
+      ],
+      "subtopic": "di-den-tran-nam-dinh-roi-sang-chua-pho-minh-can-phan-biet-thap-voi-ba-den-trong",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-3882c40ab28f",
+      "child_id": "C-LONG-BIEN",
+      "title": "Ché Vinh quy bái tổ và chum men lam Bát Tràng khác nhau ở nét khắc nào?",
+      "intent": "Đặt hai trang hiện vật cạnh nhau, so thân ché cổ, cách chồng men và chi tiết chạm. Đối chiếu hồ sơ sưu tập để xác nhận nơi trưng bày thay vì đoán.",
+      "kw": "phân biệt ché và chum bảo tàng gốm Bát Tràng",
+      "kw2": [
+        "chum ché bảo tàng gốm",
+        "ché bát tràng chum"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/bao-tang-gom-bat-trang-bang-xe-may-tim-toa-nha-gui-xe-va-xem-trung-bay-trong-mot/"
+      ],
+      "subtopic": "che-vinh-quy-bai-to-va-chum-men-lam-bat-trang-khac-nhau-o-net-khac-nao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-efda8b8088ba",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Lối trước và tòa Tam bảo cũ ở tháp Bình Sơn, đọc hồ sơ chùa Then trước khi ghé thế nào?",
+      "intent": "Dùng lý lịch gọi đồng thời tháp Then và Vĩnh Khánh, tách phần tháp và thời điểm phục dựng tòa khác. Chỉ rõ mốc đọc địa chỉ khi lập chuyến đi.",
+      "kw": "tháp Bình Sơn chùa Then và tòa Tam bảo",
+      "kw2": [
+        "tháp bình sơn chùa then",
+        "tam bảo chùa then"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/16/thap-binh-son-lap-thach-bang-xe-may-thap-gach-co-ven-song-lo-va-nua-ngay-o-vinh/"
+      ],
+      "subtopic": "loi-truoc-va-toa-tam-bao-cu-o-thap-binh-son-doc-ho-so-chua-then-truoc-khi-ghe-th",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-cd2d081c501e",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Chọn xe có tay phanh chỉnh khoảng với, điều này khác như thế nào với xe có tay phanh cố định?",
+      "intent": "So một cặp mẫu đã kiểm có và không có chỉnh, thử tầm ngón khi xe đứng yên và phân biệt độ rơ kỹ thuật. Không suy phân loại ABS từ kiểu tay.",
+      "kw": "so tay phanh chỉnh tầm với và tay phanh cố định",
+      "kw2": [
+        "tay phanh chỉnh tầm với cố định",
+        "so tay phanh chỉnh nấc"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "chon-xe-co-tay-phanh-chinh-khoang-voi-dieu-nay-khac-nhu-the-nao-voi-xe-co-tay-ph",
+      "audience": "Người sử dụng hoặc thuê xe máy cần kiểm tra an toàn cho tình huống được nêu",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-fe9f651b5eb7",
+      "child_id": "C-DIEM-DEN",
+      "title": "Bia thần tích đền Kim Liên có ghi tên Cao Sơn, đọc hiện vật này như thế nào?",
+      "intent": "Nối vị trí trấn Nam với thông tin bia và chức năng thờ, nêu nơi nên tra bản giới thiệu nếu chưa thể đọc trực tiếp. Không suy thêm tình trạng trưng bày.",
+      "kw": "bia Cao Sơn đền Kim Liên Hà Nội",
+      "kw2": [
+        "bia cao sơn kim liên",
+        "bia đá đền kim liên"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/chua-kim-son-o-73-kim-ma-bang-xe-may-noi-gan-voi-nghia-quan-tay-son-tu-tran-o-do/"
+      ],
+      "subtopic": "bia-than-tich-den-kim-lien-co-ghi-ten-cao-son-doc-hien-vat-nay-nhu-the-nao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-ea2cf00a87df",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Đình Tây Đằng có hồ bán nguyệt và giếng đình, nhận hai mốc qua sơ đồ thế nào?",
+      "intent": "Dùng bố cục hồ sơ di sản, tách mặt trước, tả hữu mạc và giếng. Dùng để đọc sơ đồ và tổ chức phần đi bộ trước khi xem đại đình.",
+      "kw": "hồ bán nguyệt và giếng đình Tây Đằng",
+      "kw2": [
+        "đình tây đằng hồ bán nguyệt",
+        "giếng đình tây đằng"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/dinh-tay-dang-o-ba-vi-bang-xe-may-ghe-ngoi-dinh-go-co-tren-duong-len-nui/"
+      ],
+      "subtopic": "dinh-tay-dang-co-ho-ban-nguyet-va-gieng-dinh-nhan-hai-moc-qua-so-do-the-nao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-e20fd968e05d",
+      "child_id": "C-DIEM-DEN",
+      "title": "Tượng La Hán chùa Tây Phương nằm trong phần nào của cụm ba tòa chùa?",
+      "intent": "Đọc ba nếp nhà và vị trí tượng qua hồ sơ, phân biệt La Hán, Tổ và nhóm tượng khác nếu tài liệu gọi khác nhau. Đặt mốc quan sát phù hợp.",
+      "kw": "xem tượng La Hán ở chùa Tây Phương",
+      "kw2": [
+        "tượng la hán chùa tây phương",
+        "ba tòa chùa tây phương"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/11/chua-thay-va-chua-tay-phuong-trong-mot-ngay-bang-xe-may-tu-ha-noi/"
+      ],
+      "subtopic": "tuong-la-han-chua-tay-phuong-nam-trong-phan-nao-cua-cum-ba-toa-chua",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-e8f98f01910b",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "CB500 Hornet đọc nhãn màu ở đâu trước khi mua phụ tùng ốp sơn?",
+      "intent": "Đọc hình vị trí nhãn màu, tách mã màu, mã phiên bản và số khung. Dùng một phụ tùng có nhiều phối màu để minh họa đối chiếu trước khi đặt.",
+      "kw": "nhãn mã màu Honda CB500 Hornet",
+      "kw2": [
+        "nhãn màu CB500 Hornet",
+        "mã màu Hornet 500"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "cb500-hornet-doc-nhan-mau-o-dau-truoc-khi-mua-phu-tung-op-son",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-33253cda0655",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Những điểm di tích Khởi nghĩa Bắc Sơn có phải đều nằm cạnh đình Nông Lục?",
+      "intent": "Lập phân nhóm điểm theo sự kiện và địa bàn từ hồ sơ. Cắt chuyến theo cụm có thể ghé, tách di tích nằm xa và cách xác nhận đường đi.",
+      "kw": "đình Nông Lục và các điểm di tích Khởi nghĩa Bắc Sơn",
+      "kw2": [
+        "đình nông lục",
+        "khởi nghĩa bắc sơn di tích"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/dinh-nong-luc-o-bac-son-dung-san-go-khac-dinh-dong-bang-ra-sao/"
+      ],
+      "subtopic": "nhung-diem-di-tich-khoi-nghia-bac-son-co-phai-deu-nam-canh-dinh-nong-luc",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-33d8722e31a7",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "CB650R E-Clutch hiện đèn hỗ trợ nhưng vẫn sang số bằng chân, hai phần làm việc gì?",
+      "intent": "Mô tả chức năng tay côn điện tử theo sản phẩm, cách chuyển số và vị trí đèn. Tách khỏi các hệ hộp số tự động, dùng ví dụ khi đi chậm và khi dừng.",
+      "kw": "CB650R E-Clutch có cần đạp cần số không",
+      "kw2": [
+        "E-Clutch CB650R",
+        "CB650R có sang số chân"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/08/bop-tay-con-tren-cbr500r-eclutch-thi-den-tat-vi-sao/"
+      ],
+      "subtopic": "cb650r-eclutch-hien-den-ho-tro-nhung-van-sang-so-bang-chan-hai-phan-lam-viec-gi",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-83aed7e4e1c5",
+      "child_id": "C-DIEM-DEN",
+      "title": "Ở Hoàng thành, giếng gạch và giếng đất trong hồ sơ khảo cổ khác nhau ra sao?",
+      "intent": "Đọc hồ sơ theo lớp thời kỳ, vật liệu và dấu vết giếng. Dùng sơ đồ 18 Hoàng Diệu để biết phần nào có thể được giới thiệu, không coi mọi hố khai quật đang mở cho khách.",
+      "kw": "phân biệt giếng nước cổ Hoàng thành Thăng Long",
+      "kw2": [
+        "giếng nước cổ hoàng thành",
+        "giếng gạch hoàng thành"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/10/09/di-chuyen-giua-cac-di-tich-hoang-thanh-bang-xe-may/"
+      ],
+      "subtopic": "o-hoang-thanh-gieng-gach-va-gieng-dat-trong-ho-so-khao-co-khac-nhau-ra-sao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-cb2ba0c9314c",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Chùa Vĩnh Nghiêm còn gọi chùa La, nhận tam quan và kho mộc bản trong chuyến ghé ra sao?",
+      "intent": "Đọc dấu nhận diện tam quan trong hồ sơ và phạm vi mộc bản được giới thiệu. Tách việc tham quan kiến trúc với quyền vào nơi lưu giữ.",
+      "kw": "chùa La và mộc bản chùa Vĩnh Nghiêm",
+      "kw2": [
+        "chùa la mộc bản",
+        "chùa vĩnh nghiêm kho mộc bản"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/chua-vinh-nghiem-va-chua-bo-da-bac-giang-hai-chua-co-moc-ban-trong-mot-ngay/"
+      ],
+      "subtopic": "chua-vinh-nghiem-con-goi-chua-la-nhan-tam-quan-va-kho-moc-ban-trong-chuyen-ghe-r",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6f3b15fe6db5",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Honda NX500 dùng mâm 19 inch trước và 17 inch sau để đọc cỡ lốp thế nào?",
+      "intent": "Tách bề rộng, tỷ số hông và đường kính mâm theo trục. Cho ví dụ đọc bảng phụ tùng và điều cần kiểm khi đổi cỡ, không suy thông số của bản khác.",
+      "kw": "cỡ lốp mâm trước sau Honda NX500",
+      "kw2": [
+        "cỡ lốp NX500 trước sau",
+        "mâm NX500 19 inch"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "honda-nx500-dung-mam-19-inch-truoc-va-17-inch-sau-de-doc-co-lop-the-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6263047af059",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "CBR650R E-Clutch có thể dùng tay côn thủ công khi đèn hỗ trợ sáng không?",
+      "intent": "Đọc điều kiện hệ thống nhường thao tác và thời điểm khôi phục theo sổ, minh họa tình huống người lái chủ động kiểm soát. Giữ phạm vi khác việc đạp cần số.",
+      "kw": "dùng tay côn thủ công với E-Clutch CBR650R",
+      "kw2": [
+        "tay côn E-Clutch CBR650R",
+        "override E clutch"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/08/bop-tay-con-tren-cbr500r-eclutch-thi-den-tat-vi-sao/"
+      ],
+      "subtopic": "cbr650r-eclutch-co-the-dung-tay-con-thu-cong-khi-den-ho-tro-sang-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-377413223572",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ADV350 có thể xem mức tiêu hao theo Trip A và Trip B, dùng hai mốc cho hai chuyến thế nào?",
+      "intent": "Phân biệt tức thời và trung bình theo bộ đếm A/B. Hướng dẫn chọn hai mốc ghi, đọc khi nào mất số liệu và không dùng kết quả làm chuẩn cho mẫu khác.",
+      "kw": "dùng CONS A và CONS B Honda ADV350",
+      "kw2": [
+        "CONS A CONS B ADV350",
+        "mức tiêu hao ADV350 Trip"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/adv350-cho-hanh-ly-doc-gioi-han-cop-gia-sau-va-tong-tai/"
+      ],
+      "subtopic": "adv350-co-the-xem-muc-tieu-hao-theo-trip-a-va-trip-b-dung-hai-moc-cho-hai-chuyen",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-11ba16a80a1b",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Honda Africa Twin ghi chế độ giảm xóc theo tải, phân biệt tải người và túi trên màn hình ra sao?",
+      "intent": "Đọc các biểu tượng cấu hình tải, xe có và không có điều khiển điện tử. Giải thích bối cảnh chọn ở trạng thái phù hợp, tránh suy từ một bản sang bản khác.",
+      "kw": "chế độ tải giảm xóc Africa Twin Adventure Sports",
+      "kw2": [
+        "chọn tải Africa Twin",
+        "giảm xóc điện tử Africa Twin"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "honda-africa-twin-ghi-che-do-giam-xoc-theo-tai-phan-biet-tai-nguoi-va-tui-tren-m",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-23caed8dab10",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Lốp sau to hơn nhưng yên hẹp hơn, so xe cho hai người đi phố qua những thông số nào?",
+      "intent": "Chỉ dùng ví dụ các mẫu có bảng thông số, phân biệt khả năng chở, tầm chân người lái, gác người sau và khoảng cho hành lý. Dùng phép thử tại chỗ khi xe đỗ.",
+      "kw": "so yên và lốp xe cho hai người đi phố",
+      "kw2": [
+        "yên lốp chở hai người",
+        "so yên và lốp chở đôi"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/04/xe-so-hay-xe-ga-khi-cho-them-nguoi-phia-sau/"
+      ],
+      "subtopic": "lop-sau-to-hon-nhung-yen-hep-hon-so-xe-cho-hai-nguoi-di-pho-qua-nhung-thong-so-n",
+      "audience": "Người sử dụng hoặc thuê xe máy cần kiểm tra an toàn cho tình huống được nêu",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6f93759a58f0",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Vạn Phúc tự ở núi Phật Tích khác làng lụa Vạn Phúc trên bản đồ cuối tuần thế nào?",
+      "intent": "Tách tên chữ của chùa, vị trí núi và tên làng ở Hà Nội. Dùng ví dụ lọc kết quả chỉ đường theo tỉnh, thêm gợi ý đọc tên địa danh trước khi đặt xe.",
+      "kw": "Vạn Phúc tự Phật Tích hay làng lụa Vạn Phúc",
+      "kw2": [
+        "phật tích vạn phúc tự",
+        "chùa vạn phúc làng lụa"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/"
+      ],
+      "subtopic": "van-phuc-tu-o-nui-phat-tich-khac-lang-lua-van-phuc-tren-ban-do-cuoi-tuan-the-nao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-317791cb5a3e",
+      "child_id": "C-LONG-BIEN",
+      "title": "Chùa Kiến Sơ có tượng Phật hoàng được rước về năm 2026, đọc sự kiện và lịch sử chùa theo hai mốc thế nào?",
+      "intent": "Phân biệt mốc rước tượng theo thông báo xã với lịch sử của chùa trong quần thể Phù Đổng. Hướng dẫn dùng hồ sơ để xác nhận đúng điểm ghé, không suy lịch lễ hằng năm.",
+      "kw": "tượng Trần Nhân Tông ở chùa Kiến Sơ Phù Đổng",
+      "kw2": [
+        "tượng phật hoàng kiến sơ",
+        "chùa kiến sơ"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/16/chua-kien-so-canh-den-phu-dong-noi-khoi-dau-thien-phai-vo-ngon-thong-va-cach-ghe/"
+      ],
+      "subtopic": "chua-kien-so-co-tuong-phat-hoang-duoc-ruoc-ve-nam-2026-doc-su-kien-va-lich-su-ch",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-4ba255489619",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Gold Wing hiển thị áp suất từng lốp, vì sao lúc mới bật khóa chưa hiện số?",
+      "intent": "Đọc logic đo và thông báo của hệ thống, phân biệt điều kiện chờ cập nhật với cảnh báo thật. Hướng dẫn dùng số đo nguội và đúng phiên bản làm đối chiếu.",
+      "kw": "áp suất lốp Gold Wing chưa hiện sau bật khóa",
+      "kw2": [
+        "áp suất lốp Gold Wing",
+        "TPMS Gold Wing chưa hiện"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/09/gold-wing-co-che-do-lui-hay-che-do-di-cham-hai-huong/"
+      ],
+      "subtopic": "gold-wing-hien-thi-ap-suat-tung-lop-vi-sao-luc-moi-bat-khoa-chua-hien-so",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-9c5547fb842c",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Honda Gold Wing có hai điều khiển sưởi yên, thử riêng vị trí người ngồi sau thế nào?",
+      "intent": "Dùng sơ đồ nút riêng cho mỗi chỗ, tách đèn chỉ báo, mức và giới hạn trang bị theo bản. Hướng dẫn kiểm khi xe đỗ và bảo quản bề mặt theo sổ.",
+      "kw": "sưởi yên ghế sau Gold Wing",
+      "kw2": [
+        "sưởi yên Gold Wing",
+        "nút sưởi yên người ngồi sau"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/09/gold-wing-co-che-do-lui-hay-che-do-di-cham-hai-huong/"
+      ],
+      "subtopic": "honda-gold-wing-co-hai-dieu-khien-suoi-yen-thu-rieng-vi-tri-nguoi-ngoi-sau-the-n",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-0520555cd52f",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "ADV350 có đồng hồ nhiệt độ ngoài trời và nhiệt độ nước làm mát ở hai mục nào?",
+      "intent": "Đọc hai mục, dải hoặc cách hiển thị và mục nào ứng với điều kiện máy. So với đèn cảnh báo, chỉ cách truyền thông tin có giá trị cho xưởng.",
+      "kw": "phân biệt AIR TEMP và COOLANT TEMP ADV350",
+      "kw2": [
+        "nhiệt độ nước làm mát ADV350",
+        "AIR TEMP COOLANT ADV350"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "adv350-co-dong-ho-nhiet-do-ngoai-troi-va-nhiet-do-nuoc-lam-mat-o-hai-muc-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-317172fe215d",
+      "child_id": "C-CD-NOI-THANH",
+      "title": "Bản đồ lấy ý kiến tuyến metro số 5 khác gì với thông báo rào chắn đang áp dụng?",
+      "intent": "Chỉ cách nhận tên hồ sơ, mốc thời gian và hiệu lực, dùng một điểm trong phương án để minh họa cách kiểm thông báo đường đang chạy.",
+      "kw": "phân biệt phương án metro số 5 và rào chắn Hà Nội",
+      "kw2": [
+        "rào chắn metro 5",
+        "phương án metro số 5"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-noi-thanh/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/03/qua-cong-truong-metro-so-5-o-van-cao-va-nguyen-chi-thanh-di-xe-may-tu-ho-tay-xuo/"
+      ],
+      "subtopic": "ban-do-lay-y-kien-tuyen-metro-so-5-khac-gi-voi-thong-bao-rao-chan-dang-ap-dung",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-53ccfac9d424",
+      "child_id": "C-BAO-DUONG",
+      "title": "Chế độ bảo dưỡng có mục dầu phanh và dầu ly hợp, đọc nhầm hai dòng gây lỗi gì?",
+      "intent": "Đối chiếu sổ của mẫu có hai bình và hình bố trí, phân biệt chức năng và khoảng thời gian. Tách tác vụ kiểm với thay chất lỏng, ưu tiên nhờ xưởng.",
+      "kw": "phân biệt mục dầu phanh và dầu ly hợp trong sổ xe",
+      "kw2": [
+        "dầu ly hợp dầu phanh",
+        "lịch thay dầu ly hợp"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/09/kiem-tra-dau-phanh-xe-thue-truoc-khi-di-deo/"
+      ],
+      "subtopic": "che-do-bao-duong-co-muc-dau-phanh-va-dau-ly-hop-doc-nham-hai-dong-gay-loi-gi",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c4c78e7b42d8",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Ốp che nắp bình xăng Gold Wing mở ở đâu khi dừng đổ xăng?",
+      "intent": "Đọc hình vị trí nắp và ốp theo đúng mẫu. Phân biệt cách mở khóa, nắp vặn, thao tác đóng sau nạp và điều kiện đỗ khi nạp.",
+      "kw": "mở ốp che nắp bình xăng Gold Wing",
+      "kw2": [
+        "mở nắp bình xăng Gold Wing",
+        "vị trí nạp xăng Gold Wing"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/09/gold-wing-co-che-do-lui-hay-che-do-di-cham-hai-huong/"
+      ],
+      "subtopic": "op-che-nap-binh-xang-gold-wing-mo-o-dau-khi-dung-do-xang",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-42b57ca1fb1a",
+      "child_id": "C-QUY-DINH",
+      "title": "Chờ đèn ở đoạn đổ dốc, khoảng cách an toàn theo tốc độ có áp cho xe đang dừng?",
+      "intent": "Đối chiếu Điều 11 Thông tư 38 và nguyên tắc giữ khoảng cách theo điều kiện thực tế. Tách cự ly an toàn khi chạy với khoảng cần để xe trước không trôi hoặc mở cửa.",
+      "kw": "khoảng cách xe khi chờ đèn trên dốc",
+      "kw2": [
+        "khoảng cách khi dừng đèn đỏ",
+        "chờ đèn dốc khoảng cách"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "cho-den-o-doan-do-doc-khoang-cach-an-toan-theo-toc-do-co-ap-cho-xe-dang-dung",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-0211465261d3",
+      "child_id": "C-GIAY-TO",
+      "title": "Nếu biển số mới và giấy đăng ký điện tử cập nhật khác thời điểm, đối chiếu tài liệu nào trước?",
+      "intent": "Đọc điều khoản cấp đổi, chứng nhận điện tử và cơ chế tích hợp trong văn bản mới nhất. Tách lỗi đồng bộ khỏi sai thông tin trên hồ sơ chính thức.",
+      "kw": "đăng ký điện tử cập nhật sau khi đổi biển",
+      "kw2": [
+        "đổi biển chưa cập nhật điện tử",
+        "đăng ký xe điện tử biển mới"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/dang-ky-xe-may-dien-mua-moi-o-ha-noi-giay-to-nguon-goc-hoa-don-va-cac-buoc-de-du/"
+      ],
+      "subtopic": "neu-bien-so-moi-va-giay-dang-ky-dien-tu-cap-nhat-khac-thoi-diem-doi-chieu-tai-li",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-fa6605fee3b1",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Africa Twin hiện màn hình bản đồ rồi mất bảng tua máy, đổi bố cục nào để xem lại?",
+      "intent": "Đọc mục cấu hình màn hình và điều kiện kết nối. So hai trường thông tin hiển thị ở giao diện khác nhau, hướng dẫn thao tác khi dừng.",
+      "kw": "bố cục đồng hồ Honda Africa Twin khi xem bản đồ",
+      "kw2": [
+        "màn hình Africa Twin bản đồ",
+        "đồng hồ vòng tua Africa Twin"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "africa-twin-hien-man-hinh-ban-do-roi-mat-bang-tua-may-doi-bo-cuc-nao-de-xem-lai",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-50985f0183f1",
+      "child_id": "C-YAMAHA-SIRIUS",
+      "title": "Sirius FI có bản dùng vành đúc và vành nan hoa, đối chiếu lốp dự phòng thế nào?",
+      "intent": "So nguồn Yamaha về từng phiên bản, xác định cỡ và loại lốp thực xe. Dùng bảng phân biệt thông số lốp chính xác với tên vành, tránh mặc định xe vẫn nguyên bản.",
+      "kw": "tra lốp Sirius FI theo vành đúc và nan hoa",
+      "kw2": [
+        "Yamaha Sirius FI vành đúc nan hoa",
+        "lốp Sirius FI"
+      ],
+      "links": [
+        "/xe-may/yamaha-sirius/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/kiem-tra-lop-sirius-truoc-chuyen-di-bop-thu-do-cang-xem-gai-lop-va-vet-nut/"
+      ],
+      "subtopic": "sirius-fi-co-ban-dung-vanh-duc-va-vanh-nan-hoa-doi-chieu-lop-du-phong-the-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a0cdb2384150",
+      "child_id": "C-BAO-TANG",
+      "title": "Ở Bảo tàng Phụ nữ Việt Nam, “Phụ nữ trong Gia đình” bắt đầu từ nhóm đồ vật nào?",
+      "intent": "Bám hồ sơ trưng bày, so các nhóm vòng đời, sinh kế và nghi lễ. Dùng mẫu chọn điểm xem trong thời gian giới hạn và cách xác nhận lối tiếp cận.",
+      "kw": "xem phòng Phụ nữ trong Gia đình Bảo tàng Phụ nữ",
+      "kw2": [
+        "phụ nữ trong gia đình bảo tàng",
+        "gian phụ nữ trong gia đình"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/ghe-bao-tang-phu-nu-viet-nam-bang-xe-may-gui-xe-va-gio-mo-cua/"
+      ],
+      "subtopic": "o-bao-tang-phu-nu-viet-nam-phu-nu-trong-gia-dinh-bat-dau-tu-nhom-do-vat-nao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-0439b4d20b9c",
+      "child_id": "C-BAO-DUONG",
+      "title": "Chọn vỏ xe theo chỉ số tải, khi lốp mới có số lớn hơn liệu đã đủ tương thích?",
+      "intent": "Đọc bảng MICHELIN, so đủ cỡ, kết cấu, giới hạn mâm và chỉ số tốc độ. Phân biệt điều kiện cần với đủ và dẫn tài liệu đúng xe trước khi thay.",
+      "kw": "chỉ số tải lốp cao hơn có thay được không",
+      "kw2": [
+        "chỉ số tải lốp cao hơn",
+        "thay lốp chỉ số tải lớn hơn"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "chon-vo-xe-theo-chi-so-tai-khi-lop-moi-co-so-lon-hon-lieu-da-du-tuong-thich",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-645aa95bfcf4",
+      "child_id": "C-GPLX",
+      "title": "Mang giấy tờ điện tử tới điểm thi A1, tên và ảnh trên danh sách cần đối chiếu ra sao?",
+      "intent": "Dùng Điều 9–10, phân vai đơn vị nhận hồ sơ và nơi sát hạch. Tách nhận diện dự thi với cấp giấy phép. Kèm phương án liên hệ nếu sai ngày sinh hoặc ảnh.",
+      "kw": "đối chiếu danh sách thi A1 với giấy tờ điện tử",
+      "kw2": [
+        "giấy tờ đi thi A1",
+        "danh sách sát hạch tên sai"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/da-co-bang-o-to-muon-thi-them-bang-xe-may-a1-phan-nao-duoc-mien-va-phan-nao-van/"
+      ],
+      "subtopic": "mang-giay-to-dien-tu-toi-diem-thi-a1-ten-va-anh-tren-danh-sach-can-doi-chieu-ra",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-801c0973cbab",
+      "child_id": "C-QUY-DINH",
+      "title": "Chuyến xe máy có đoạn phải dắt qua khu đi bộ, đọc quy định của từng khu thế nào?",
+      "intent": "Đọc báo hiệu và thông báo khu cụ thể, tách hành vi điều khiển, dắt và gửi ngoài. Hướng dẫn xác nhận với nơi quản lý, không dựa vào một tình huống để suy khắp Hà Nội.",
+      "kw": "dắt xe máy qua khu đi bộ khi nào được",
+      "kw2": [
+        "dắt xe khu đi bộ",
+        "dắt xe phố đi bộ"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bam-coi-chao-ban-giuc-xe-phia-truoc-khi-den-vua-xanh-luat-chi-cho-dung-coi-xe-ma/"
+      ],
+      "subtopic": "chuyen-xe-may-co-doan-phai-dat-qua-khu-di-bo-doc-quy-dinh-cua-tung-khu-the-nao",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-07f8b2f5e331",
+      "child_id": "C-QUY-DINH",
+      "title": "Biển tốc độ ghi dưới hình xe cụ thể, kiểm phạm vi áp dụng theo luồng và loại xe thế nào?",
+      "intent": "Đọc việc đặt biển theo Điều 10 và quy chuẩn, phân biệt trường hợp biển nằm trên làn ưu tiên với hàng hình xe ở bảng phụ. Để QA pháp lý xác định đúng mã và hiệu lực.",
+      "kw": "tốc độ riêng cho loại xe đọc biển theo luồng",
+      "kw2": [
+        "tốc độ riêng theo loại xe",
+        "biển tốc độ theo làn"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "bien-toc-do-ghi-duoi-hinh-xe-cu-the-kiem-pham-vi-ap-dung-theo-luong-va-loai-xe-t",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-bce78ede5c34",
+      "child_id": "C-XE-LUA-CHON",
+      "title": "Móc giữ mũ GB350S nằm dưới phía nào và vì sao chỉ dùng khi đỗ?",
+      "intent": "Đối chiếu sơ đồ móc, mục thiết bị khi đỗ và vị trí dây, xác nhận hướng dẫn bỏ mũ trước khi chạy. Tách hộc chứa với móc treo.",
+      "kw": "móc mũ bảo hiểm Honda GB350S",
+      "kw2": [
+        "móc mũ GB350S",
+        "móc mũ bảo hiểm gb350s"
+      ],
+      "links": [
+        "/xe-may/chon-loai-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "moc-giu-mu-gb350s-nam-duoi-phia-nao-va-vi-sao-chi-dung-khi-do",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-8e1a18c33e50",
+      "child_id": "C-GPLX",
+      "title": "Cấp lại GPLX mô tô đã mất, phân biệt xác nhận còn trên hệ thống với việc đã gửi hồ sơ ra sao?",
+      "intent": "Dẫn Điều 20 và nhóm điều 30–33, tách tình trạng hồ sơ cấp lại, giá trị giấy và tìm thông tin cấp phép. Không khẳng định ảnh chụp thay được giấy.",
+      "kw": "kiểm dữ liệu hệ thống khi mất GPLX mô tô",
+      "kw2": [
+        "cấp lại giấy phép mất tra dữ liệu",
+        "giấy phép lái xe bị mất"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/09/doi-giay-phep-lai-xe-het-han-trong-luc-thue-xe-may/"
+      ],
+      "subtopic": "cap-lai-gplx-mo-to-da-mat-phan-biet-xac-nhan-con-tren-he-thong-voi-viec-da-gui-h",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-2abb4e777381",
+      "child_id": "C-GIAY-TO",
+      "title": "Chứng từ mua xe và chứng từ nguồn gốc xe nào được nộp khi đăng ký lần đầu?",
+      "intent": "Dẫn Điều 11 và 12, dùng ví dụ xe có hồ sơ điện tử và bản giấy. Tách chứng minh xuất xứ, chuyển quyền và trước bạ.",
+      "kw": "phân biệt chứng từ mua và nguồn gốc xe máy",
+      "kw2": [
+        "chứng từ nguồn gốc và mua xe",
+        "chứng nhận nguồn gốc xe"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "chung-tu-mua-xe-va-chung-tu-nguon-goc-xe-nao-duoc-nop-khi-dang-ky-lan-dau",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6e6036295be3",
+      "child_id": "C-QUY-DINH",
+      "title": "Người đi xe máy tới cầu phao, trước khi qua kiểm hiệu lệnh của ai và ở phía nào?",
+      "intent": "Dẫn Điều 23 Luật 36 và quy tắc báo hiệu, phân biệt cầu phao với phà ở ví dụ kiểm lượt. Tách chỉ dẫn trực tiếp của người điều hành và thông tin bản đồ.",
+      "kw": "hiệu lệnh tại cầu phao trước khi xe máy qua",
+      "kw2": [
+        "hiệu lệnh cầu phao",
+        "xe máy chờ cầu phao"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/qua-pha-cau-phao-tren-song-day-song-hong-bang-xe-may-luat-quy-dinh-ai-phai-xuong/"
+      ],
+      "subtopic": "nguoi-di-xe-may-toi-cau-phao-truoc-khi-qua-kiem-hieu-lenh-cua-ai-va-o-phia-nao",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-2b241ce880c5",
+      "child_id": "C-BAO-DUONG",
+      "title": "Ghi độ đảo vành tại hai lần kiểm, phân biệt với lốp biến dạng hoặc rơ ổ bi thế nào?",
+      "intent": "Dùng hai phiếu giả định và giải nghĩa độ đảo ngang với hướng kính. Nêu cách ghi vị trí/dụng cụ và yêu cầu xưởng so với sổ đúng xe, không đưa giới hạn chung.",
+      "kw": "đối chiếu độ đảo vành xe máy",
+      "kw2": [
+        "độ đảo vành xe máy",
+        "mâm đảo xe"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "ghi-do-dao-vanh-tai-hai-lan-kiem-phan-biet-voi-lop-bien-dang-hoac-ro-o-bi-the-na",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c8d6246ae46b",
+      "child_id": "C-QUY-DINH",
+      "title": "Có được dùng đèn cảnh báo nguy hiểm thay xi nhan khi chuyển hướng xe máy?",
+      "intent": "Đối chiếu Điều 15, 20 với ví dụ đèn hazard OEM. Phân biệt thiết bị có chức năng báo nguy với tín hiệu rõ hướng, nêu phạm vi mỗi thao tác.",
+      "kw": "đèn hazard thay xi nhan khi rẽ xe máy",
+      "kw2": [
+        "hazard thay xi nhan",
+        "rẽ bật cả hai xi nhan"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "co-duoc-dung-den-canh-bao-nguy-hiem-thay-xi-nhan-khi-chuyen-huong-xe-may",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-3143c6cb9410",
+      "child_id": "C-GIAY-TO",
+      "title": "Đổi màu xe máy và thay khung có phải một giấy khai điều chỉnh?",
+      "intent": "Dẫn Điều 18–20 và 31, lập bảng trường hợp màu và thay kết cấu, tách thông tin ghi nhận và hồ sơ nguồn gốc. Chỉ giải thích thủ tục, không chỉ tự cải tạo.",
+      "kw": "hồ sơ đổi màu và thay khung xe máy khác nhau",
+      "kw2": [
+        "thay khung đổi màu xe",
+        "khác nhau đổi màu và cải tạo"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/thay-may-hoac-thay-khung-xe-may-khi-sua-chua-truong-hop-nao-phai-lam-thu-tuc-doi/"
+      ],
+      "subtopic": "doi-mau-xe-may-va-thay-khung-co-phai-mot-giay-khai-dieu-chinh",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-8b79202d24f8",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Thiết bị ghi hình của người dân và camera nghiệp vụ có cùng bước tiếp nhận vi phạm không?",
+      "intent": "Đối chiếu Điều 24–26 về tiếp nhận và xác minh. Tách video có nguồn từ cá nhân với kết quả xử lý của cơ quan, nêu cách lưu nguồn nguyên bản.",
+      "kw": "dữ liệu người dân gửi và camera nghiệp vụ phạt nguội",
+      "kw2": [
+        "dữ liệu người dân gửi phạt nguội",
+        "camera người dân tố giác"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/camera-ai-o-cac-nut-giao-ha-noi-ghi-nhung-loi-nao-cua-xe-may-dieu-nguoi-thue-xe/"
+      ],
+      "subtopic": "thiet-bi-ghi-hinh-cua-nguoi-dan-va-camera-nghiep-vu-co-cung-buoc-tiep-nhan-vi-ph",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-2134bd58884e",
+      "child_id": "C-GIAY-TO",
+      "title": "Dùng kết quả trúng đấu giá để đăng ký xe, đọc thời hạn và mã biển ở hai tài liệu nào?",
+      "intent": "Tách chứng từ trúng, giấy chứng minh sở hữu và giấy hẹn. Dẫn điều 28–30, chỉ cách xác minh thời hạn, hình thức và điều kiện theo văn bản có hiệu lực.",
+      "kw": "đối chiếu kết quả trúng đấu giá và hồ sơ đăng ký xe",
+      "kw2": [
+        "giấy trúng đấu giá đăng ký xe",
+        "mã hồ sơ biển trúng đấu giá"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/giay-dang-ky-xe-may-co-thoi-han-khong-nhung-truong-hop-dang-ky-bi-thu-hoi-va-het/"
+      ],
+      "subtopic": "dung-ket-qua-trung-dau-gia-de-dang-ky-xe-doc-thoi-han-va-ma-bien-o-hai-tai-lieu",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c29bedb8728f",
+      "child_id": "C-GPLX",
+      "title": "Đổi GPLX nước ngoài trong thời gian ở Hà Nội, tên trên bản dịch phải khớp giấy nào?",
+      "intent": "Dẫn Điều 24, phân biệt bản dịch và giấy chứng minh việc ở Việt Nam. Mô tả ca thứ tự tên khác giữa hai giấy, cùng cách trao đổi trước khi nộp.",
+      "kw": "tên bản dịch giấy phép lái xe nước ngoài khi đổi",
+      "kw2": [
+        "bản dịch giấy phép lái xe tên khác",
+        "đổi bằng lái nước ngoài bản dịch"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/diem-giay-phep-lai-xe-may-hoat-dong-the-nao-12-diem-bi-tru-khi-nao-va-khi-nao-tu/"
+      ],
+      "subtopic": "doi-gplx-nuoc-ngoai-trong-thoi-gian-o-ha-noi-ten-tren-ban-dich-phai-khop-giay-na",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-fbe30dc43343",
+      "child_id": "C-BAO-DUONG",
+      "title": "Đọc báo giá thay dây cu-roa xe ga, khi nào thấy cả bi nồi và puly trong cùng báo giá?",
+      "intent": "So ngữ nghĩa các hạng mục trên báo giá giả định và dấu hiệu cùng tháo kiểm. Phân biệt thay lẻ với thay cả cụm, ghi lý do kỹ thuật yêu cầu xưởng giải thích.",
+      "kw": "báo giá thay dây cu-roa xe ga gồm gì",
+      "kw2": [
+        "giá thay dây curoa",
+        "báo giá cu roa xe ga"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "doc-bao-gia-thay-day-curoa-xe-ga-khi-nao-thay-ca-bi-noi-va-puly-trong-cung-bao-g",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-3f5c28ca6b76",
+      "child_id": "C-QUY-DINH",
+      "title": "Xe cơ giới nước ngoài vào Việt Nam theo tour, phân biệt chấp thuận đoàn với hồ sơ của từng xe ra sao?",
+      "intent": "Dẫn điều 32–35 NĐ151, tách doanh nghiệp, người điều khiển, phương tiện và giấy tờ khi tham gia giao thông. Không lấy điều kiện tour áp cho xe thuê nội địa.",
+      "kw": "hồ sơ từng xe mô tô nước ngoài trong tour",
+      "kw2": [
+        "xe nước ngoài tour thủ tục từng xe",
+        "đoàn xe cơ giới nước ngoài"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "xe-co-gioi-nuoc-ngoai-vao-viet-nam-theo-tour-phan-biet-chap-thuan-doan-voi-ho-so",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-f839dc17befd",
+      "child_id": "C-GPLX",
+      "title": "Hạng mô tô trên giấy phép quốc tế ghi khác hệ ký hiệu Việt Nam, đối chiếu phụ lục nào?",
+      "intent": "Dẫn Điều 26–29 và phụ lục. Phân biệt mẫu quốc tế, giấy phép quốc gia và nhóm xe, tập trung cách đối chiếu cặp giấy thay vì kết luận từ tiêu đề.",
+      "kw": "tra hạng mô tô trên mẫu giấy phép quốc tế",
+      "kw2": [
+        "hạng mô tô giấy phép quốc tế",
+        "ký hiệu idp hạng xe"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/diem-giay-phep-lai-xe-may-hoat-dong-the-nao-12-diem-bi-tru-khi-nao-va-khi-nao-tu/"
+      ],
+      "subtopic": "hang-mo-to-tren-giay-phep-quoc-te-ghi-khac-he-ky-hieu-viet-nam-doi-chieu-phu-luc",
+      "audience": "Người đi xe máy cần đối chiếu trường hợp của mình với thủ tục hoặc quy định hiện hành",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}

@@ -1,0 +1,1360 @@
+{
+  "_meta": {
+    "created": "2026-12-09",
+    "reviewed_against": "c116dade00ed99e73f5312d1532c272624d5cac7",
+    "source": "So với Master Matrix, tiêu đề nguồn BLOG 10K, và ledger. Lô bổ sung 2026-12-09.",
+    "source_references": {
+      "codex-add-69fa01ad7018": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/peIzXHI6aC1AOK5JAZ0S.pdf"
+        ],
+        "closest_matrix": "BLG-06630",
+        "closest_workbook": "TDE-2332"
+      },
+      "codex-add-763f313fbbb4": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "closest_matrix": "BLG-06549",
+        "closest_workbook": "TDE-1119"
+      },
+      "codex-add-9f4974a7707f": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "closest_matrix": "BLG-00591",
+        "closest_workbook": "TDE-1407"
+      },
+      "codex-add-286145accec1": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "closest_matrix": "BLG-00598",
+        "closest_workbook": "TDE-1803"
+      },
+      "codex-add-21cda677fe1d": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf"
+        ],
+        "closest_matrix": "BLG-06542",
+        "closest_workbook": "TDE-0104"
+      },
+      "codex-add-adc3d81a65e3": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "closest_matrix": "BLG-06559",
+        "closest_workbook": "TDE-1119"
+      },
+      "codex-add-2b6045a4860f": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "closest_matrix": "BLG-06632",
+        "closest_workbook": "TDE-2198"
+      },
+      "codex-add-59cc18ae32c4": {
+        "links": [
+          "data/business-facts.json"
+        ],
+        "closest_matrix": "BLG-02963",
+        "closest_workbook": "TDE-1832"
+      },
+      "codex-add-33e06ccf5518": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf"
+        ],
+        "closest_matrix": "BLG-06446",
+        "closest_workbook": "TDE-2584"
+      },
+      "codex-add-a271a3485463": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "closest_matrix": "BLG-03886",
+        "closest_workbook": "TDE-3380"
+      },
+      "codex-add-8c16bb58ae3d": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "closest_matrix": "BLG-03731",
+        "closest_workbook": "TDE-3384"
+      },
+      "codex-add-cb4b2a2c91b2": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf",
+          "https://yamaha-motor.com.vn/xe/"
+        ],
+        "closest_matrix": "BLG-00604",
+        "closest_workbook": "TDE-3276"
+      },
+      "codex-add-eaf2cf24064b": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "closest_matrix": "BLG-06561",
+        "closest_workbook": "TDE-1214"
+      },
+      "codex-add-707e25a59969": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2026/iQUwAustClg5O92rnTpi.pdf"
+        ],
+        "closest_matrix": "BLG-06550",
+        "closest_workbook": "TDE-0455"
+      },
+      "codex-add-56ae3fec7a86": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf"
+        ],
+        "closest_matrix": "BLG-06446",
+        "closest_workbook": "TDE-2584"
+      },
+      "codex-add-de1f871ed4ce": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-co-do-hoa-lu-2952",
+          "https://vietnam.travel/things-to-do/perfect-day-ninh-binh/"
+        ],
+        "closest_matrix": "BLG-05361",
+        "closest_workbook": "TDE-0085"
+      },
+      "codex-add-83ecae610a6a": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/peIzXHI6aC1AOK5JAZ0S.pdf"
+        ],
+        "closest_matrix": "BLG-06632",
+        "closest_workbook": "TDE-1803"
+      },
+      "codex-add-2afd2a5b7658": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/August2026/UKjJ5HtxKSPfwxsvx2lq.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/tOFNiq8LS4zGqR8zVg7f.pdf"
+        ],
+        "closest_matrix": "BLG-06546",
+        "closest_workbook": "TDE-2050"
+      },
+      "codex-add-18b3e541b476": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/chghOdG0U2acVrAenJCL.pdf"
+        ],
+        "closest_matrix": "BLG-06560",
+        "closest_workbook": "TDE-0403"
+      },
+      "codex-add-652cd309184c": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "closest_matrix": "BLG-06429",
+        "closest_workbook": "TDE-2754"
+      },
+      "codex-add-319af6d32510": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "closest_matrix": "BLG-06518",
+        "closest_workbook": "TDE-0044"
+      },
+      "codex-add-5494714bae86": {
+        "links": [
+          "https://dsvh.gov.vn/den-cua-ong-3280",
+          "https://dsvh.gov.vn/khu-di-tich-lich-su-nha-tran-tai-dong-trieu-2972"
+        ],
+        "closest_matrix": "BLG-03990",
+        "closest_workbook": "TDE-2198"
+      },
+      "codex-add-e30d234a7c98": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/chghOdG0U2acVrAenJCL.pdf"
+        ],
+        "closest_matrix": "BLG-06560",
+        "closest_workbook": "TDE-2811"
+      },
+      "codex-add-50f5ee7504c3": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/chghOdG0U2acVrAenJCL.pdf"
+        ],
+        "closest_matrix": "BLG-06560",
+        "closest_workbook": "TDE-0083"
+      },
+      "codex-add-800b4bf7f447": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "closest_matrix": "BLG-06429",
+        "closest_workbook": "TDE-2754"
+      },
+      "codex-add-11a13ffa0f05": {
+        "links": [
+          "https://hanoi.gov.vn/nhip-song-thu-do/dinh-huong-quy-hoach-phat-trien-khu-vuc-ho-tay-42741813.htm",
+          "https://hoangthanhthanglong.vn/den-quan-thanh-tran-bac-thanh-thang-long/"
+        ],
+        "closest_matrix": "BLG-01321",
+        "closest_workbook": "TDE-0064"
+      },
+      "codex-add-53df1483d45c": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-but-thap-huyen-thuan-thanh-tinh-bac-ninh-2980",
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-dau-huyen-thuan-thanh-tinh-bac-ninh-2981"
+        ],
+        "closest_matrix": "BLG-06206",
+        "closest_workbook": "BLG-06354"
+      },
+      "codex-add-4e6bdce36bfc": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "closest_matrix": "BLG-06518",
+        "closest_workbook": "TDE-0044"
+      },
+      "codex-add-c0eae0ae066d": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khu-lang-mo-va-den-tho-cac-vi-vua-trieu-ly-2983",
+          "https://hoangthanhthanglong.vn/dinh-dinh-bang-di-tich-quoc-gia-dac-biet-luu-giu-tinh-hoa-kien-truc-dan-gian-viet/"
+        ],
+        "closest_matrix": "BLG-04731",
+        "closest_workbook": "TDE-1987"
+      },
+      "codex-add-083e4b9304a6": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "closest_matrix": "BLG-05406",
+        "closest_workbook": "TDE-0951"
+      },
+      "codex-add-9cef6fadf076": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-chua-thay-va-khu-vuc-nui-da-sai-son-hoang-xa-phuong-cach-2991"
+        ],
+        "closest_matrix": "BLG-02997",
+        "closest_workbook": "TDE-1770"
+      },
+      "codex-add-a1b684213331": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-ho-hoan-kiem-va-den-ngoc-son-2978"
+        ],
+        "closest_matrix": "BLG-01235",
+        "closest_workbook": "TDE-1666"
+      },
+      "codex-add-a39d08697a46": {
+        "links": [
+          "https://badinh.hanoi.gov.vn/tin-tuc-su-kien-noi-bat/ba-dinh-khai-truong-diem-kinh-te-dem-sang-tao-khong-gian-van-hoa-ky-uc-ha-noi-danh-thuc-di-san-ket-noi-tinh-hoa-kien-tao-gia-tri-moi-2800261123215609726.htm",
+          "https://hoankiem.hanoi.gov.vn/thong-bao/thong-bao-dieu-chinh-thoi-gian-hoat-dong-cac-khong-gian-di-bo-tren-dia-ban-phuong-hoan-kiem-trong-thoi-gian-nghi-le-30-4-01-5-2812260425103624261.htm"
+        ],
+        "closest_matrix": "BLG-03979",
+        "closest_workbook": "BLG-06337"
+      },
+      "codex-add-a40954cb6949": {
+        "links": [
+          "https://hanoi.gov.vn/tin-dia-phuong/khoi-cong-du-an-duong-noi-san-bay-noi-bai-di-dai-lai-426120411200688.htm"
+        ],
+        "closest_matrix": "BLG-01390",
+        "closest_workbook": "TDE-1380"
+      },
+      "codex-add-12fe5b78e677": {
+        "links": [
+          "https://tayho.hanoi.gov.vn/xay-dung-quan-ly-do-thi/cong-bo-cong-khai-dieu-chinh-cuc-bo-quy-hoach-phan-khu-do-thi-khu-vuc-ho-tay-va-phu-can-a6-ty-le-1-2000-tai-02-o-quy-hoach-2-mn3-va-2-thpt1-2697261207163958865.htm"
+        ],
+        "closest_matrix": "BLG-03734",
+        "closest_workbook": "TDE-2664"
+      },
+      "codex-add-7343c5bbc06d": {
+        "links": [
+          "https://yamaha-motor.com.vn/xe/janus-phien-ban-dac-biet-mau-moi-2025-bj7x-2/",
+          "https://yamaha-motor.com.vn/xe/freego-s-abs-phien-ban-dac-biet-mau-moi-b4uc/"
+        ],
+        "closest_matrix": "BLG-06445",
+        "closest_workbook": "blog10k-20261129-0054"
+      },
+      "codex-add-65476e6a5556": {
+        "links": [
+          "https://hoangthanhthanglong.vn/den-quan-thanh-tran-bac-thanh-thang-long/"
+        ],
+        "closest_matrix": "BLG-01251",
+        "closest_workbook": "TDE-1773"
+      },
+      "codex-add-f7c247225f4d": {
+        "links": [
+          "https://vietnam.travel/things-to-do/7-essential-things-do-mai-chau/"
+        ],
+        "closest_matrix": "BLG-01030",
+        "closest_workbook": "TDE-1465"
+      },
+      "codex-add-27dd0b0522cf": {
+        "links": [
+          "https://baotangphunu.org.vn/trung-bay-thuong-xuyen-2/"
+        ],
+        "closest_matrix": "BLG-06728",
+        "closest_workbook": "TDE-0277"
+      },
+      "codex-add-b4d9a2bc09b0": {
+        "links": [
+          "https://dsvh.gov.vn/tet-khu-cu-te-cua-nguoi-la-chi-o-ha-giang-1052"
+        ],
+        "closest_matrix": "BLG-06587",
+        "closest_workbook": "TDE-2907"
+      },
+      "codex-add-20051d0373b5": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "closest_matrix": "BLG-04627",
+        "closest_workbook": "TDE-0944"
+      },
+      "codex-add-2c2690953fd2": {
+        "links": [
+          "https://longbien.hanoi.gov.vn/tin-tuc-su-kien-noi-bat/bien-phap-huu-hieu-giu-on-dinh-trat-tu-do-thi-tren-duong-co-linh-2811261203160824922.htm"
+        ],
+        "closest_matrix": "BLG-03599",
+        "closest_workbook": "TDE-0253"
+      },
+      "codex-add-6fad32aa2a8c": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "closest_matrix": "BLG-04013",
+        "closest_workbook": "TDE-2740"
+      },
+      "codex-add-9d418daa039f": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-con-son-kiep-bac-2954"
+        ],
+        "closest_matrix": "BLG-06589",
+        "closest_workbook": "blog10k-20261129-0078"
+      },
+      "codex-add-4806ec46e0d5": {
+        "links": [
+          "https://battrang.hanoi.gov.vn/van-hoa-xa-hoi/bat-trang-xay-dung-tour-du-lich-trai-nghiem-gan-voi-di-san-gom-co-kim-lan-va-vung-rau-van-duc-2757261204154617666.htm",
+          "https://battrang.museum/"
+        ],
+        "closest_matrix": "BLG-03454",
+        "closest_workbook": "TDE-0064"
+      },
+      "codex-add-fd65e67a3eb2": {
+        "links": [
+          "https://hoangthanhthanglong.vn/den-soc-va-hoi-giong-den-soc/"
+        ],
+        "closest_matrix": "BLG-01026",
+        "closest_workbook": "TDE-0003"
+      },
+      "codex-add-3563d27ffc34": {
+        "links": [
+          "https://hoangthanhthanglong.vn/chua-mot-cot/"
+        ],
+        "closest_matrix": "BLG-00666",
+        "closest_workbook": "TDE-2119"
+      },
+      "codex-add-371e87ca7dad": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-ho-hoan-kiem-va-den-ngoc-son-2978"
+        ],
+        "closest_matrix": "BLG-01235",
+        "closest_workbook": "TDE-3332"
+      },
+      "codex-add-e41e3921f406": {
+        "links": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf",
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "closest_matrix": "BLG-02838",
+        "closest_workbook": "blog10k-20261129-0126"
+      },
+      "codex-add-94e17c8b648d": {
+        "links": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-dau-huyen-thuan-thanh-tinh-bac-ninh-2981",
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-ho-hoan-kiem-va-den-ngoc-son-2978"
+        ],
+        "closest_matrix": "BLG-06592",
+        "closest_workbook": "BLG-06332"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-add-69fa01ad7018",
+      "child_id": "C-XE-SO",
+      "title": "Kiểm lưới lọc và lọc ly tâm dầu động cơ Honda Blade có cùng dòng bảo dưỡng?",
+      "intent": "Phân biệt hai mục kiểm tra và vệ sinh, đọc điều kiện dịch vụ ở sổ và ghi cách gọi từng chi tiết khi xem hóa đơn. Không tự tháo nếu thiếu dụng cụ.",
+      "kw": "lưới lọc và lọc dầu ly tâm Honda Blade",
+      "kw2": [
+        "lọc ly tâm Honda Blade",
+        "lưới lọc dầu Honda Blade"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "kiem-luoi-loc-va-loc-ly-tam-dau-dong-co-honda-blade-co-cung-dong-bao-duong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-763f313fbbb4",
+      "child_id": "C-XE-SO",
+      "title": "Trên CT125, số N và vạch đang vào số có phải hai chỉ báo thay thế nhau?",
+      "intent": "Đọc hai vị trí cùng bảng đồng hồ, xác định khi dắt xe và lúc chọn số theo hướng dẫn, tránh suy xe đang cơ học ở số nào nếu báo không nhất quán.",
+      "kw": "báo số N và chỉ số đang gài trên CT125",
+      "kw2": [
+        "chỉ báo số CT125",
+        "đèn N CT125"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-ct125-tu-so-4-ve-n-duoc-khi-nao/"
+      ],
+      "subtopic": "tren-ct125-so-n-va-vach-dang-vao-so-co-phai-hai-chi-bao-thay-the-nhau",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-9f4974a7707f",
+      "child_id": "C-HONDA-VISION",
+      "title": "Đọc dòng lặp chu kỳ ở cuối bảng bảo dưỡng Vision, lấy mốc nào cho xe đã qua nhiều kỳ?",
+      "intent": "Đọc ghi chú chu kỳ lặp của sổ đúng thị trường, phân loại hạng mục theo km, thời gian và điều kiện. Cho ví dụ theo lịch có lần bảo dưỡng trễ để tránh cộng sai.",
+      "kw": "tra kỳ bảo dưỡng lặp lại Honda Vision",
+      "kw2": [
+        "lịch bảo dưỡng xe Vision",
+        "lặp mốc bảo dưỡng Honda Vision"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/honda-vision-hop-voi-ai-khi-thue/"
+      ],
+      "subtopic": "doc-dong-lap-chu-ky-o-cuoi-bang-bao-duong-vision-lay-moc-nao-cho-xe-da-qua-nhieu",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-286145accec1",
+      "child_id": "C-HONDA-AIR-BLADE",
+      "title": "Air Blade tra lượng dầu láp sau khi xả và sau khi tháo máy ở dòng nào?",
+      "intent": "Phân biệt quy trình thay thông thường với tháo rã, tìm hàng dầu truyền động cuối khác dầu động cơ và ghi số liệu đúng bản trong sổ.",
+      "kw": "lượng dầu hộp số cuối Air Blade sau khi xả",
+      "kw2": [
+        "dầu láp Air Blade",
+        "dầu truyền động cuối Air Blade"
+      ],
+      "links": [
+        "/xe-may/honda-air-blade/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/air-blade-di-cap-voi-chuyen-cuoi-tuan/"
+      ],
+      "subtopic": "air-blade-tra-luong-dau-lap-sau-khi-xa-va-sau-khi-thao-may-o-dong-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-21cda677fe1d",
+      "child_id": "C-XE-SO",
+      "title": "Nhận Winner R có tay côn chỉnh lại, đọc phần tay côn và đầu dây khác nhau thế nào?",
+      "intent": "Đọc mô tả hạng mục cơ cấu chỉnh ở các vị trí và ý nghĩa khoảng còn có thể chỉnh. Trọng tâm là nhận diện đúng bộ phận trên phiếu kiểm, ngoài thao tác đã có về số đo độ rơ.",
+      "kw": "tay chỉnh cáp côn Winner R khác đầu cáp",
+      "kw2": [
+        "đầu dây côn Winner R",
+        "chỉnh côn Winner R"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "nhan-winner-r-co-tay-con-chinh-lai-doc-phan-tay-con-va-dau-day-khac-nhau-the-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-adc3d81a65e3",
+      "child_id": "C-XE-SO",
+      "title": "Đèn ABS CT125 còn sáng sau khi nổ máy, cần đọc mốc điều kiện nào trong sổ?",
+      "intent": "Đọc điều kiện tự kiểm đúng đời và khi đèn sáng lại. Phân biệt tình huống đứng yên với cảnh báo đang đi, hướng dẫn xác nhận với xưởng khi có dấu bất thường.",
+      "kw": "đèn ABS Honda CT125 sáng sau khi khởi động",
+      "kw2": [
+        "đèn ABS CT125",
+        "ABS CT125 sáng"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hop-dung-cu-honda-ct125-mo-bang-chia-nao/"
+      ],
+      "subtopic": "den-abs-ct125-con-sang-sau-khi-no-may-can-doc-moc-dieu-kien-nao-trong-so",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-2b6045a4860f",
+      "child_id": "C-HONDA-AIR-BLADE",
+      "title": "Đèn xi nhan sau và đèn soi biển số Air Blade có thay cùng kiểu bóng không?",
+      "intent": "Đọc bảng bóng đèn để phân biệt cụm LED và bóng tháo rời, so vị trí phía sau, ghi đúng đời xe khi cần hỏi linh kiện.",
+      "kw": "bóng xi nhan sau và đèn biển số Air Blade",
+      "kw2": [
+        "xi nhan sau air blade",
+        "đèn soi biển số air blade"
+      ],
+      "links": [
+        "/xe-may/honda-air-blade/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/quen-tat-xi-nhan-tren-honda-air-blade-nut-khong-tu-tra-ve-sau-khi-re-cach-an-tat/"
+      ],
+      "subtopic": "den-xi-nhan-sau-va-den-soi-bien-so-air-blade-co-thay-cung-kieu-bong-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-59cc18ae32c4",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Nhận và trả nhiều xe máy trong hai đợt, lập biên bản chi tiết hay một biên bản tổng?",
+      "intent": "So biên bản từng xe với bảng tổng có phụ lục. Mẫu ghi đúng trạng thái của xe còn giữ, xe đã trả và phụ kiện dùng chung, kèm mốc giao nhận khác nhau.",
+      "kw": "biên bản bàn giao nhiều xe máy theo đợt",
+      "kw2": [
+        "bàn giao nhiều xe",
+        "bàn giao theo đợt",
+        "biên bản tổng"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/"
+      ],
+      "subtopic": "nhan-va-tra-nhieu-xe-may-trong-hai-dot-lap-bien-ban-chi-tiet-hay-mot-bien-ban-to",
+      "audience": "Khách thuê xe máy hoặc người phụ trách thuê xe tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-33e06ccf5518",
+      "child_id": "C-XE-GA",
+      "title": "Dòng lượng nước làm mát Lead ABS phân biệt bình dự trữ và toàn hệ thống ra sao?",
+      "intent": "Đọc hai thể tích nếu sổ quy định, xác định vạch và điều kiện nhìn khi máy nguội. Tách kiểm mức khỏi chẩn đoán cạn nhanh để báo xưởng.",
+      "kw": "bình dự trữ nước làm mát Lead ABS",
+      "kw2": [
+        "nước làm mát Lead ABS",
+        "bình dự trữ Lead"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-lead-abs-doc-bang-khac-biet-theo-phien-ban/"
+      ],
+      "subtopic": "dong-luong-nuoc-lam-mat-lead-abs-phan-biet-binh-du-tru-va-toan-he-thong-ra-sao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a271a3485463",
+      "child_id": "C-HONDA-VISION",
+      "title": "Sổ Vision có hai mức dầu sau khi xả, làm sao đọc đúng cột phiên bản?",
+      "intent": "So mã phiên bản sách, hàng sau xả và sau vệ sinh lưới lọc. Hướng dẫn xác định mục nào dùng khi kiểm phiếu thay dầu gần nhất.",
+      "kw": "lượng dầu máy Honda Vision khác theo phiên bản",
+      "kw2": [
+        "lượng dầu Vision sau khi xả",
+        "dung tích dầu Vision"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/nhan-biet-phien-ban-honda-vision-dang-thue-chia-co-hay-khoa-thong-minh-doi-cu-ha/"
+      ],
+      "subtopic": "so-vision-co-hai-muc-dau-sau-khi-xa-lam-sao-doc-dung-cot-phien-ban",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-8c16bb58ae3d",
+      "child_id": "C-HONDA-AIR-BLADE",
+      "title": "Đỗ Air Blade dưới nắng, có nên để pin dự phòng và thiết bị sạc trong cốp?",
+      "intent": "Đọc cảnh báo nhiệt trong ngăn và cách đặt thiết bị khi có cổng sạc. Tách nhiệt do động cơ với do phơi nắng, chọn cách mang thiết bị theo.",
+      "kw": "Air Blade để pin dự phòng trong cốp khi đỗ nắng",
+      "kw2": [
+        "sạc trong cốp air blade",
+        "cốp air blade nóng",
+        "pin dự phòng cốp xe"
+      ],
+      "links": [
+        "/xe-may/honda-air-blade/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/di-hai-phong-bang-honda-air-blade-thue-theo-quoc-lo-5-lan-xe-may-xe-container-va/"
+      ],
+      "subtopic": "do-air-blade-duoi-nang-co-nen-de-pin-du-phong-va-thiet-bi-sac-trong-cop",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-cb4b2a2c91b2",
+      "child_id": "C-XE-SO-SANH",
+      "title": "So xe số Wave RSX và Sirius FI theo bộ bánh, cách chọn khi ở gần nhiều đường lát gạch?",
+      "intent": "Đọc bản căm, đúc và loại phanh từ tài liệu của cả hai, thêm thử tầm với và bề mặt đi chậm. Giữ phạm vi mẫu so cụ thể và không suy khả năng bám từ kiểu niềng.",
+      "kw": "so Wave RSX với Sirius FI theo bánh và phanh",
+      "kw2": [
+        "Wave RSX Sirius FI so sánh",
+        "Sirius Wave RSX bánh"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/",
+        "/xe-may/2026/09/30/so-sanh-sirius-va-wave-khi-thue-de-di-xa/"
+      ],
+      "subtopic": "so-xe-so-wave-rsx-va-sirius-fi-theo-bo-banh-cach-chon-khi-o-gan-nhieu-duong-lat",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-eaf2cf24064b",
+      "child_id": "C-XE-GA",
+      "title": "SH350i có ba dòng cầu chì chính A, B và C, tra mỗi nhóm ở chỗ nào?",
+      "intent": "Đọc bảng và hình khối hộp cầu chì, tách nhóm chính với nhóm khác và định mức. Chỉ mô tả ký hiệu nếu cần trao đổi với xưởng, không thử giá trị khác.",
+      "kw": "cầu chì chính A B C Honda SH350i",
+      "kw2": [
+        "cầu chì SH350i A B C",
+        "hộp cầu chì SH350i"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i/"
+      ],
+      "subtopic": "sh350i-co-ba-dong-cau-chi-chinh-a-b-va-c-tra-moi-nhom-o-cho-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-707e25a59969",
+      "child_id": "C-XE-GA",
+      "title": "Ổ khóa SH 125i ở trạng thái mở yên có còn cho vặn sang vị trí khóa cổ không?",
+      "intent": "Đọc sơ đồ vị trí và điều kiện chuyển từ SEAT hoặc FUEL sang OFF/LOCK đúng đời. Dùng ca dừng ngắn hay gửi xe qua đêm để tránh bỏ ổ ở sai vị trí.",
+      "kw": "vị trí SEAT và LOCK trên ổ Honda SH 125i",
+      "kw2": [
+        "SEAT LOCK SH",
+        "mở yên khóa cổ Honda SH"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-sh-125i-va-160i-bao-nhiet-cao-khac-nhau-ra-sao/"
+      ],
+      "subtopic": "o-khoa-sh-125i-o-trang-thai-mo-yen-co-con-cho-van-sang-vi-tri-khoa-co-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-56ae3fec7a86",
+      "child_id": "C-XE-GA",
+      "title": "Lead ABS bóp tay phanh nhưng không đề, tra điều kiện khởi động theo thứ tự nào?",
+      "intent": "Đọc phần nút đề, chống nghiêng và điều kiện phanh theo mẫu. Đưa bảng quan sát chỉ báo, âm thanh và trạng thái công tắc trước khi báo trợ giúp.",
+      "kw": "Lead ABS không đề dù đã bóp tay phanh",
+      "kw2": [
+        "Lead ABS không đề",
+        "điều kiện khởi động Lead"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-lead-abs-doc-bang-khac-biet-theo-phien-ban/"
+      ],
+      "subtopic": "lead-abs-bop-tay-phanh-nhung-khong-de-tra-dieu-kien-khoi-dong-theo-thu-tu-nao",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-de1f871ed4ce",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đền Đinh có cửa Đông và đường sang động Am Tiên, nên tách chuyến ghé hai điểm thế nào?",
+      "intent": "Đọc hồ sơ di tích và thực trạng có thể hỏi lại, tách lối giữa hai điểm, gửi xe và thời gian phần đi bộ. Không lấy khoảng cách cũ làm cam kết lối mở.",
+      "kw": "động Am Tiên từ cửa Đông đền Đinh Hoa Lư",
+      "kw2": [
+        "động am tiên cửa đông",
+        "đền đinh và động am tiên"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/co-do-hoa-lu-bang-xe-may-den-vua-dinh-vua-le-va-cach-ghep-voi-trang-an/"
+      ],
+      "subtopic": "den-dinh-co-cua-dong-va-duong-sang-dong-am-tien-nen-tach-chuyen-ghe-hai-diem-the",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-83ecae610a6a",
+      "child_id": "C-XE-SO",
+      "title": "Đọc bảng lốp Honda Blade, số trước và sau có cùng kiểu van không?",
+      "intent": "So ký hiệu trục, cấu tạo và loại lốp từ sổ, đối chiếu với lốp thực tế nếu chủ cũ đã thay. Chỉ ra lúc cần hỏi xưởng về độ tương thích.",
+      "kw": "tra lốp và van Honda Blade",
+      "kw2": [
+        "lốp honda blade",
+        "van lốp blade"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "doc-bang-lop-honda-blade-so-truoc-va-sau-co-cung-kieu-van-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-2afd2a5b7658",
+      "child_id": "C-XE-SO-SANH",
+      "title": "So Vario 125 và Vario 160 theo chỗ để chân khi hay mang đồ, đọc được gì từ ảnh hãng?",
+      "intent": "Đối chiếu hình cấu hình, phân biệt mặt sàn với chỗ móc đồ và không gian đầu gối. Mẫu thử tại chỗ với một vật mềm và vị trí chân, không bịa kích thước.",
+      "kw": "so sàn để chân Vario 125 và Vario 160",
+      "kw2": [
+        "sàn để chân Vario 125 160",
+        "so sánh Vario 125 160"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "so-vario-125-va-vario-160-theo-cho-de-chan-khi-hay-mang-do-doc-duoc-gi-tu-anh-ha",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-18b3e541b476",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Chọn xe cho người quen xe số, CT125 và Super Cub C125 khác gì khi chở một túi đồ?",
+      "intent": "So hai cấu hình giá, chỗ buộc và giới hạn theo đúng bản. Tách nhu cầu có túi nặng với vận hành thường ngày, không mặc định phụ kiện đã lắp ở xe cho thuê.",
+      "kw": "so CT125 và Super Cub C125 khi chở đồ",
+      "kw2": [
+        "CT125 Super Cub C125 chở đồ",
+        "so CT125 C125"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "chon-xe-cho-nguoi-quen-xe-so-ct125-va-super-cub-c125-khac-gi-khi-cho-mot-tui-do",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-652cd309184c",
+      "child_id": "C-XE-SO",
+      "title": "Future 125 FI có công tắc đèn phanh sau riêng với tay phanh không?",
+      "intent": "Đối chiếu hình và mục bảo dưỡng, kiểm sáng có người quan sát khi xe đứng yên, ghi khác biệt giữa pedal và tay phanh để báo chẩn đoán.",
+      "kw": "công tắc đèn phanh sau Future 125 FI",
+      "kw2": [
+        "công tắc đèn phanh Future",
+        "bàn đạp Future đèn phanh"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-future-125-fi-tra-so-loai-de-chon-so-tay-va-phu-tung/"
+      ],
+      "subtopic": "future-125-fi-co-cong-tac-den-phanh-sau-rieng-voi-tay-phanh-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-319af6d32510",
+      "child_id": "C-XE-GA",
+      "title": "Nhãn nhiên liệu dưới yên SH Mode nói gì về xăng có pha ethanol?",
+      "intent": "Đối chiếu mức ethanol và cấp octan mà tài liệu sổ công bố. Phân biệt hai thông số trên nhãn, cách hỏi đúng loại nếu tên thương mại khác.",
+      "kw": "đọc tỷ lệ ethanol trong sổ Honda SH Mode",
+      "kw2": [
+        "xăng ethanol SH Mode",
+        "xăng phù hợp SH Mode"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs/"
+      ],
+      "subtopic": "nhan-nhien-lieu-duoi-yen-sh-mode-noi-gi-ve-xang-co-pha-ethanol",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-5494714bae86",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Khi chọn xem Đền Cửa Ông hay khu Lăng mộ nhà Trần tại Đông Triều, đặt theo chủ đề nào?",
+      "intent": "Đối chiếu hai hồ sơ lịch sử để chọn một cụm cho thời lượng giới hạn. Giải thích đối tượng thờ và địa bàn riêng, không mặc định hai cụm đứng gần nhau.",
+      "kw": "so đền Cửa Ông và di tích nhà Trần Đông Triều",
+      "kw2": [
+        "đền cửa ông đông triều",
+        "cửa ông và đông triều"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/16/den-tran-thai-binh-o-hung-ha-bang-xe-may-khu-lang-mo-nha-tran-va-khac-gi-den-tra/"
+      ],
+      "subtopic": "khi-chon-xem-den-cua-ong-hay-khu-lang-mo-nha-tran-tai-dong-trieu-dat-theo-chu-de",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-e30d234a7c98",
+      "child_id": "C-XE-SO",
+      "title": "Super Cub C125 dùng khóa thông minh, chuông báo động và đèn khóa có giống nhau không?",
+      "intent": "Đọc hai nhóm trạng thái hiển thị và âm báo, tách chống trộm với xác nhận truy cập từ khóa, dùng ca nhận xe ở bãi.",
+      "kw": "chỉ báo báo động và khóa thông minh Super Cub C125",
+      "kw2": [
+        "đèn báo động Super Cub",
+        "chuông smartkey C125"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/super-cub-c125-de-lau-bam-nut-tim-xe-sao-khong-keu/"
+      ],
+      "subtopic": "super-cub-c125-dung-khoa-thong-minh-chuong-bao-dong-va-den-khoa-co-giong-nhau-kh",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-50f5ee7504c3",
+      "child_id": "C-XE-SO",
+      "title": "Honda Super Cub C125 gắn lốp bố chéo nhưng có săm hay không?",
+      "intent": "Giải thích kết cấu bố và khả năng dùng săm là hai trường khác nhau trong bảng. Đối chiếu cỡ lốp và van theo xe đúng đời, áp dụng khi tra đồ thay.",
+      "kw": "đọc lốp bố chéo không săm Super Cub C125",
+      "kw2": [
+        "lốp có săm Super Cub C125",
+        "lốp bố chéo cub"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/super-cub-c125-de-lau-bam-nut-tim-xe-sao-khong-keu/"
+      ],
+      "subtopic": "honda-super-cub-c125-gan-lop-bo-cheo-nhung-co-sam-hay-khong",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-800b4bf7f447",
+      "child_id": "C-XE-SO",
+      "title": "Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ?",
+      "intent": "Đọc bảng hạng mục pha, vị trí, rẽ và hậu. Dùng ví dụ điện thoại chụp tem đúng loại để so mua bóng với hỏi cả cụm LED.",
+      "kw": "bóng đèn tháo rời Honda Future 125 FI",
+      "kw2": [
+        "những bóng đèn Honda Future",
+        "Future LED bóng thay"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-future-125-fi-tra-so-loai-de-chon-so-tay-va-phu-tung/"
+      ],
+      "subtopic": "future-125-fi-dung-den-pha-led-nhung-bong-nao-van-co-cong-suat-w-ghi-trong-so",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-11a13ffa0f05",
+      "child_id": "C-HO-TAY",
+      "title": "Hồ Trúc Bạch và Hồ Tây nhìn từ đường Thanh Niên, mốc nào trên bản đồ chỉ hai phía khác nhau?",
+      "intent": "Đọc sơ đồ dành cho khách mới và hai hướng di chuyển, kết nối với mốc Quán Thánh và Chùa Trấn Quốc, nêu cách quay lại mà không dùng tên chung Hồ Tây.",
+      "kw": "phân biệt hai bên đường Thanh Niên hồ Tây Trúc Bạch",
+      "kw2": [
+        "hai bên đường thanh niên",
+        "trúc bạch hồ tây"
+      ],
+      "links": [
+        "/du-lich/ho-tay/",
+        "/du-lich/",
+        "/du-lich/2026/10/16/duong-thanh-nien-xua-la-de-co-ngu-cau-chuyen-con-duong-giua-hai-ho-khi-chay-xe-m/"
+      ],
+      "subtopic": "ho-truc-bach-va-ho-tay-nhin-tu-duong-thanh-nien-moc-nao-tren-ban-do-chi-hai-phia",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-53df1483d45c",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đi cả Chùa Dâu và Chùa Bút Tháp, tên Pháp Vân và Ninh Phúc trên biển dẫn đến đâu?",
+      "intent": "Ghép hai điểm bằng tên chữ và tên địa danh, đọc hạng mục nhận diện tại chỗ và cách xác nhận tuyến điện thoại trước khi đi. Giữ góc khác bài hướng dẫn đi cùng mẫu xe.",
+      "kw": "chùa Pháp Vân và chùa Ninh Phúc khi đi Thuận Thành",
+      "kw2": [
+        "pháp vân và ninh phúc",
+        "chùa dâu chùa bút tháp"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/"
+      ],
+      "subtopic": "di-ca-chua-dau-va-chua-but-thap-ten-phap-van-va-ninh-phuc-tren-bien-dan-den-dau",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-4e6bdce36bfc",
+      "child_id": "C-XE-GA",
+      "title": "Cảnh báo nhiệt nước làm mát SH Mode có giống biểu tượng cảnh báo phun xăng?",
+      "intent": "Dùng hình hai biểu tượng và hoàn cảnh sáng, yêu cầu ghi nhận dấu hiệu, ứng xử theo manual, không đoán nguyên nhân hay tiếp tục nếu hướng dẫn yêu cầu dừng.",
+      "kw": "phân biệt đèn nhiệt và đèn FI Honda SH Mode",
+      "kw2": [
+        "đèn báo nhiệt SH Mode",
+        "đèn nhiệt và FI SH Mode"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-sh-mode-co-abs-khong-phan-biet-ban-abs-va-ban-cbs/"
+      ],
+      "subtopic": "canh-bao-nhiet-nuoc-lam-mat-sh-mode-co-giong-bieu-tuong-canh-bao-phun-xang",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-c0eae0ae066d",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đi Đình Bảng, phân biệt tên Đình Bảng với đền Lý Bát Đế và khu lăng Cổ Pháp thế nào?",
+      "intent": "Lập bản đồ mốc đi theo ba điểm khác nhau, dùng hồ sơ đình và khu lăng. Cho biết mỗi nơi có loại hiện vật hoặc không gian gì, kiểm giờ và đường trước khi đi.",
+      "kw": "đình Đình Bảng và khu lăng mộ Cổ Pháp",
+      "kw2": [
+        "đình đình bảng và đền đô",
+        "khu lăng cổ pháp"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/"
+      ],
+      "subtopic": "di-dinh-bang-phan-biet-ten-dinh-bang-voi-den-ly-bat-de-va-khu-lang-co-phap-the-n",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-083e4b9304a6",
+      "child_id": "C-HONDA-AIR-BLADE",
+      "title": "Vạch OIL CHANGE trên Air Blade xuất hiện cùng mốc km nào trong sổ xe?",
+      "intent": "Đối chiếu đúng đời xe và lần nhắc đầu với lần nhắc sau, cách ghi lại mốc sau thay dầu và giới hạn của chỉ báo so với đo dầu thật.",
+      "kw": "Air Blade hiện OIL CHANGE khi nào",
+      "kw2": [
+        "oil change air blade",
+        "đèn thay dầu air blade"
+      ],
+      "links": [
+        "/xe-may/honda-air-blade/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/honda-air-blade-khac-gi-xe-ga-pho-thong/"
+      ],
+      "subtopic": "vach-oil-change-tren-air-blade-xuat-hien-cung-moc-km-nao-trong-so-xe",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-9cef6fadf076",
+      "child_id": "C-DIEM-DEN",
+      "title": "Chùa Thầy có cầu Nhật Tiên và Nguyệt Tiên, đọc hai hướng đi quanh hồ Long Trì thế nào?",
+      "intent": "Tách tên cầu, điểm tới và vị trí quanh hồ; đọc sơ đồ di tích để nhận đúng và tính phần đi bộ. Kiểm lối mở trước chuyến.",
+      "kw": "cầu Nhật Tiên Nguyệt Tiên chùa Thầy",
+      "kw2": [
+        "cầu nhật tiên nguyệt tiên",
+        "hồ long trì chùa thầy"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/"
+      ],
+      "subtopic": "chua-thay-co-cau-nhat-tien-va-nguyet-tien-doc-hai-huong-di-quanh-ho-long-tri-the",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a1b684213331",
+      "child_id": "C-PHO-CO",
+      "title": "Mặt cầu Thê Húc dẫn tới Đắc Nguyệt Lâu hay trấn Ba Đình ở đền Ngọc Sơn?",
+      "intent": "Đối chiếu mặt bằng sau cầu, tên từng công trình và điểm nhìn, tách Trấn Ba Đình tại đền khỏi địa danh hành chính Ba Đình.",
+      "kw": "Đắc Nguyệt Lâu và Trấn Ba Đình đền Ngọc Sơn",
+      "kw2": [
+        "đắc nguyệt lâu trấn ba đình",
+        "cầu thê húc đắc nguyệt lâu"
+      ],
+      "links": [
+        "/du-lich/pho-co/",
+        "/du-lich/",
+        "/du-lich/2026/12/08/thap-but-dai-nghien-va-cong-dac-nguyet-theo-thu-tu-nao/"
+      ],
+      "subtopic": "mat-cau-the-huc-dan-toi-dac-nguyet-lau-hay-tran-ba-dinh-o-den-ngoc-son",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a39d08697a46",
+      "child_id": "C-PHO-CO",
+      "title": "Bốt Hàng Đậu và chợ Đồng Xuân từng được nối trong lễ hội, chọn điểm gửi xe cho lộ trình thường ngày ra sao?",
+      "intent": "Tách mốc thông tin khu phố và phương án thời sự của lễ hội đã kết thúc. Dùng khoảng đi bộ, chiều quay về và chỗ gửi cần xác nhận, không quảng cáo ưu đãi sự kiện.",
+      "kw": "gửi xe để đi bộ Bốt Hàng Đậu và chợ Đồng Xuân",
+      "kw2": [
+        "bốt hàng đậu chợ đồng xuân gửi xe",
+        "gửi xe hàng đậu đồng xuân"
+      ],
+      "links": [
+        "/du-lich/pho-co/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/cho-dong-xuan-bang-xe-may-cong-nao-de-gui-xe-khu-hang-nao-nen-ghe-va-gio-tranh-x/"
+      ],
+      "subtopic": "bot-hang-dau-va-cho-dong-xuan-tung-duoc-noi-trong-le-hoi-chon-diem-gui-xe-cho-lo",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-a40954cb6949",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đi từ Nội Bài về Đại Lải, phân biệt đường dự kiến xây mới và tuyến đang đi ở đâu?",
+      "intent": "Dùng hồ sơ khởi công với hướng nối được mô tả và bản hướng dẫn tuyến hiện hành. Tách công trình mới chưa thông xe với đường khả dụng, thêm cách kiểm theo giờ.",
+      "kw": "đường Nội Bài Đại Lải kiểm tình trạng dự án",
+      "kw2": [
+        "đường nội bài đại lải",
+        "khởi công nội bài đại lải"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/05/cung-duong-ha-noi-chua-bai-dinh-trang-an-cuoi-tuan/"
+      ],
+      "subtopic": "di-tu-noi-bai-ve-dai-lai-phan-biet-duong-du-kien-xay-moi-va-tuyen-dang-di-o-dau",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-12fe5b78e677",
+      "child_id": "C-HO-TAY",
+      "title": "Ký hiệu A6 trên bản điều chỉnh quy hoạch Hồ Tây nói gì về khu vực quanh hồ?",
+      "intent": "Đọc thông báo chính thức và chú giải phạm vi điều chỉnh. Phân biệt đồ án với thông báo phân luồng thực tế và minh họa cách kiểm trước khi cập nhật tuyến đi.",
+      "kw": "đọc quy hoạch A6 Hồ Tây khi chuẩn bị tuyến",
+      "kw2": [
+        "quy hoạch a6 hồ tây",
+        "điều chỉnh a6 hồ tây"
+      ],
+      "links": [
+        "/du-lich/ho-tay/",
+        "/du-lich/"
+      ],
+      "subtopic": "ky-hieu-a6-tren-ban-dieu-chinh-quy-hoach-ho-tay-noi-gi-ve-khu-vuc-quanh-ho",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-7343c5bbc06d",
+      "child_id": "C-XE-SO-SANH",
+      "title": "Bánh lớn hơn có giúp đi dốc hầm dễ hơn, so Yamaha Janus và FreeGo theo tiêu chí nào?",
+      "intent": "Lấy hình và thông số phiên bản hai dòng, xét tay phanh, tầm chống chân và cách quay ở chiếu nghỉ. Tách trải nghiệm thử tại chỗ với thông số bánh.",
+      "kw": "so Janus FreeGo khi đi dốc hầm",
+      "kw2": [
+        "Janus FreeGo dốc hầm",
+        "so sánh Janus FreeGo"
+      ],
+      "links": [
+        "/xe-may/so-sanh-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/janus-grande-va-freego-chon-xe-theo-thao-tac-chong-chan/"
+      ],
+      "subtopic": "banh-lon-hon-co-giup-di-doc-ham-de-hon-so-yamaha-janus-va-freego-theo-tieu-chi-n",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-65476e6a5556",
+      "child_id": "C-HO-TAY",
+      "title": "Tượng Trấn Vũ và tấm biển Trấn Bắc, đi tới đền Quán Thánh cần phân biệt hai tên nào?",
+      "intent": "Giải thích tên thần, tên ngôi đền và vị trí trong tứ trấn bằng hồ sơ bảo tồn, xếp điểm trên dự định tham quan Hồ Tây mà không suy thời gian mở.",
+      "kw": "Trấn Vũ và trấn Bắc đền Quán Thánh",
+      "kw2": [
+        "trấn vũ trấn bắc quán thánh",
+        "đền quán thánh trấn vũ"
+      ],
+      "links": [
+        "/du-lich/ho-tay/",
+        "/du-lich/"
+      ],
+      "subtopic": "tuong-tran-vu-va-tam-bien-tran-bac-di-toi-den-quan-thanh-can-phan-biet-hai-ten-n",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-f7c247225f4d",
+      "child_id": "C-CD-MAI-CHAU",
+      "title": "Ở Mai Châu, chọn đi bộ quanh bản Lác hay dành buổi riêng cho chợ Pà Cò?",
+      "intent": "Dùng hồ sơ du lịch và thời điểm cần xác nhận, tách cự ly, thứ tự di chuyển và giờ chợ có thể đổi. Đưa hai lịch gần và xa ngoại bản.",
+      "kw": "bản Lác và chợ Pà Cò cùng lịch Mai Châu",
+      "kw2": [
+        "pà cò bản lác",
+        "chợ pà cò"
+      ],
+      "links": [
+        "/cung-duong/mai-chau/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/01/ban-lac-mai-chau-di-bang-xe-may-trai-nghiem-ban-lang/"
+      ],
+      "subtopic": "o-mai-chau-chon-di-bo-quanh-ban-lac-hay-danh-buoi-rieng-cho-cho-pa-co",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-27dd0b0522cf",
+      "child_id": "C-BAO-TANG",
+      "title": "Phong trào áo dài trong trưng bày Thời trang nữ, đọc chú giải trang phục theo vùng thế nào?",
+      "intent": "Dùng thông tin trưng bày chính thức để phân biệt chất liệu, công năng, vùng và mốc thời gian. Chỉ kết luận từ thông tin nhãn, không suy màu sắc áp cho mọi thời.",
+      "kw": "đọc trang phục tại trưng bày Thời trang nữ Hà Nội",
+      "kw2": [
+        "trưng bày thời trang nữ",
+        "trang phục bảo tàng phụ nữ"
+      ],
+      "links": [
+        "/du-lich/bao-tang/",
+        "/du-lich/"
+      ],
+      "subtopic": "phong-trao-ao-dai-trong-trung-bay-thoi-trang-nu-doc-chu-giai-trang-phuc-theo-vun",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-b4d9a2bc09b0",
+      "child_id": "C-CD-HA-GIANG",
+      "title": "Tết Khu Cù Tê của người La Chí, đọc lịch nghi lễ khác ngày tổ chức cho khách thế nào?",
+      "intent": "Tách trình tự nghi lễ trong hồ sơ di sản khỏi thông báo công cộng. Hướng dẫn xin phép khi đến bản, kiểm sự kiện đang diễn ra, không áp lịch cũ cho năm mới.",
+      "kw": "Tết Khu Cù Tê Hà Giang lịch nghi lễ",
+      "kw2": [
+        "khu cù tê hà giang",
+        "tết người la chí"
+      ],
+      "links": [
+        "/cung-duong/ha-giang/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/tet-khu-cu-te-o-hoang-su-phi-co-cung-ngay-o-cac-ban/"
+      ],
+      "subtopic": "tet-khu-cu-te-cua-nguoi-la-chi-doc-lich-nghi-le-khac-ngay-to-chuc-cho-khach-the",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-20051d0373b5",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đèn định vị sáng nhưng đèn chiếu gần không sáng, xác định đúng hai cụm trước khi báo tiệm thế nào?",
+      "intent": "Đọc cách nhận dạng theo sơ đồ, kiểm vị trí công tắc, điều kiện đèn của đúng mẫu và quan sát tại chỗ với người hỗ trợ. Tách lỗi thường trực khỏi thay đổi do chế độ.",
+      "kw": "đèn định vị sáng nhưng đèn chiếu gần tắt",
+      "kw2": [
+        "đèn định vị vẫn sáng",
+        "đèn chiếu gần không sáng"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "den-dinh-vi-sang-nhung-den-chieu-gan-khong-sang-xac-dinh-dung-hai-cum-truoc-khi",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-2c2690953fd2",
+      "child_id": "C-CD-NOI-THANH",
+      "title": "Cổ Linh có đoạn thay đổi tổ chức chỗ dừng, xem thông báo phường để chọn điểm đón ra sao?",
+      "intent": "Dùng thông báo Long Biên theo thời điểm, phân biệt đoạn phố và điểm hẹn cụ thể. Tìm cách tiếp cận hợp lệ cho hai hướng giao xe, xác nhận lại với cửa hàng.",
+      "kw": "đọc thông báo trật tự tuyến Cổ Linh khi hẹn đón xe",
+      "kw2": [
+        "cổ linh điều tiết",
+        "cổ linh điểm đón"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-noi-thanh/",
+        "/cung-duong/"
+      ],
+      "subtopic": "co-linh-co-doan-thay-doi-to-chuc-cho-dung-xem-thong-bao-phuong-de-chon-diem-don",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-6fad32aa2a8c",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đồng hồ đo tốc độ xe hiện đủ số nhưng bộ đếm chuyến đi không tăng, nên ghi lại gì?",
+      "intent": "Đọc chức năng ODO và Trip trong hai sổ mẫu. Xác định đang ở màn hình trống, A hay B, kiểm mốc trước và sau chuyến an toàn, báo mất số liệu có điều kiện lặp.",
+      "kw": "đồng hồ Trip không tăng dù xe báo tốc độ",
+      "kw2": [
+        "Trip không tăng",
+        "đồng hồ hành trình không chạy"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/24/den-nen-dong-ho-xe-thue-khong-sang-khi-di-dem-khong-doc-duoc-kim-xang-va-toc-do/"
+      ],
+      "subtopic": "dong-ho-do-toc-do-xe-hien-du-so-nhung-bo-dem-chuyen-di-khong-tang-nen-ghi-lai-gi",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-9d418daa039f",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Chùa Côn Sơn có tên chùa Hun, còn Thanh Hư động nằm về phía nào khi lập tuyến?",
+      "intent": "So tên chữ, tên dân gian và địa hình từ hồ sơ. Tách khu thung lũng và phần kiến trúc chùa, dự trù đi bộ theo thông tin mở đường đã xác nhận.",
+      "kw": "chùa Hun và Thanh Hư động trong khu Côn Sơn",
+      "kw2": [
+        "thanh hư động chùa hun",
+        "chùa côn sơn thanh hư"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/"
+      ],
+      "subtopic": "chua-con-son-co-ten-chua-hun-con-thanh-hu-dong-nam-ve-phia-nao-khi-lap-tuyen",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-4806ec46e0d5",
+      "child_id": "C-LONG-BIEN",
+      "title": "Kim Lan và Bát Tràng có hai không gian gốm, tìm hiện vật khảo cổ ở đâu trước?",
+      "intent": "Đối chiếu mục đích nơi lưu khảo cổ địa phương với sưu tập gốm nghệ nhân. Lập bảng địa danh, đầu mối và câu hỏi trước khi đi để không tới sai điểm.",
+      "kw": "phân biệt bảo tàng gốm Kim Lan và Bát Tràng",
+      "kw2": [
+        "bảo tàng gốm kim lan",
+        "khảo cổ kim lan"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/bao-tang-gom-bat-trang-bang-xe-may-tim-toa-nha-gui-xe-va-xem-trung-bay-trong-mot/"
+      ],
+      "subtopic": "kim-lan-va-bat-trang-co-hai-khong-gian-gom-tim-hien-vat-khao-co-o-dau-truoc",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-fd65e67a3eb2",
+      "child_id": "C-DIEM-DEN",
+      "title": "Đền Sóc có các điểm dưới chân núi và trên sườn, đọc tên đền Hạ và đền Thượng theo thứ tự nào?",
+      "intent": "Đối chiếu cụm các điểm theo hồ sơ bảo tồn, tách tuyến tham quan với câu chuyện truyền thuyết, ghi mốc cần hỏi khi có lễ hoặc lối đi hạn chế.",
+      "kw": "đền Hạ và đền Thượng khu di tích đền Sóc",
+      "kw2": [
+        "đền hạ đền thượng đền sóc",
+        "đền sóc thứ tự"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/"
+      ],
+      "subtopic": "den-soc-co-cac-diem-duoi-chan-nui-va-tren-suon-doc-ten-den-ha-va-den-thuong-theo",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-3563d27ffc34",
+      "child_id": "C-DIEM-DEN",
+      "title": "Cột đá chùa Một Cột và cả cụm Diên Hựu khác nhau ở phạm vi nào?",
+      "intent": "Đối chiếu khái niệm Liên Hoa Đài, hồ và không gian chùa qua hồ sơ bảo tồn. Phân biệt góc quan sát cột đá với phạm vi của toàn cụm.",
+      "kw": "phân biệt Liên Hoa Đài với chùa Diên Hựu",
+      "kw2": [
+        "liên hoa đài diên hựu",
+        "chùa một cột và chùa diên hựu"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/den-chua-mot-cot-bang-xe-may-gui-xe-va-duong-di/"
+      ],
+      "subtopic": "cot-da-chua-mot-cot-va-ca-cum-dien-huu-khac-nhau-o-pham-vi-nao",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-371e87ca7dad",
+      "child_id": "C-PHO-CO",
+      "title": "Mặt nghiên đá qua cổng Đài Nghiên nhìn thấy từ phần nào của lối vào đền Ngọc Sơn?",
+      "intent": "Đọc thứ tự Tháp Bút, Đài Nghiên, cầu và cổng đền theo hồ sơ, nêu đường quan sát bằng chân và cách không cản dòng người.",
+      "kw": "Đài Nghiên đền Ngọc Sơn nằm ở đâu",
+      "kw2": [
+        "đài nghiên vị trí",
+        "đài nghiên tháp bút"
+      ],
+      "links": [
+        "/du-lich/pho-co/",
+        "/du-lich/"
+      ],
+      "subtopic": "mat-nghien-da-qua-cong-dai-nghien-nhin-thay-tu-phan-nao-cua-loi-vao-den-ngoc-son",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-e41e3921f406",
+      "child_id": "C-BAO-DUONG",
+      "title": "Sổ thay dầu dùng từ “sau khi xả và vệ sinh lưới lọc”, có trùng lượng dầu sau đại tu không?",
+      "intent": "Dùng hai bảng Honda chính thức và mẫu phiếu, giải thích lượng dầu lưu lại tùy công việc và cách hỏi chính xác việc đã làm trước khi kiểm mức.",
+      "kw": "dung tích dầu sau vệ sinh lưới lọc và sau tháo máy",
+      "kw2": [
+        "sau vệ sinh lưới lọc lượng dầu",
+        "dầu sau tháo máy"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "so-thay-dau-dung-tu-sau-khi-xa-va-ve-sinh-luoi-loc-co-trung-luong-dau-sau-dai-tu",
+      "audience": "Người sử dụng xe máy đang đối chiếu đúng mẫu và tài liệu hướng dẫn",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-add-94e17c8b648d",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Tháp Hòa Phong ở chùa Dâu có trùng tên tháp bên hồ Hoàn Kiếm không?",
+      "intent": "Đối chiếu thời kỳ, chức năng và vị trí theo hai hồ sơ, dùng trên hai hành trình riêng. Giúp người đọc xác định điểm ảnh theo kiến trúc và ngữ cảnh.",
+      "kw": "hai tháp Hòa Phong chùa Dâu và hồ Hoàn Kiếm",
+      "kw2": [
+        "tháp hòa phong chùa dâu",
+        "tháp hòa phong hoàn kiếm"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/"
+      ],
+      "subtopic": "thap-hoa-phong-o-chua-dau-co-trung-ten-thap-ben-ho-hoan-kiem-khong",
+      "audience": "Người lên lịch chuyến đi bằng xe máy và muốn nhận đúng các điểm theo hồ sơ chính thức",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    }
+  ]
+}
