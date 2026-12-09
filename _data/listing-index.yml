@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 420
   size: 12
-  total: 5030
+  total: 5040
 chia-se:
   pages: 10
   size: 12
@@ -27,7 +27,7 @@ topic:
   an-toan-phap-ly_bien-bao:
     pages: 6
     size: 24
-    total: 121
+    total: 131
   cung-duong_cung-duong-cuoi-tuan:
     pages: 7
     size: 24
