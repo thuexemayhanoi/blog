@@ -1,8 +1,8 @@
 # Sinh bởi scripts/factory/generate-listing-pages.py. Không sửa tay.
 kinh-nghiem:
-  pages: 419
+  pages: 420
   size: 12
-  total: 5020
+  total: 5030
 chia-se:
   pages: 10
   size: 12
@@ -15,19 +15,19 @@ topic:
   xe-may_bao-duong-xe:
     pages: 8
     size: 24
-    total: 171
+    total: 172
   an-toan-phap-ly_bao-hiem:
     pages: 5
     size: 24
-    total: 109
+    total: 113
   du-lich_bao-tang:
     pages: 5
     size: 24
     total: 111
   an-toan-phap-ly_bien-bao:
-    pages: 5
+    pages: 6
     size: 24
-    total: 116
+    total: 121
   cung-duong_cung-duong-cuoi-tuan:
     pages: 7
     size: 24
