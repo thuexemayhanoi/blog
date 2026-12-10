@@ -1,26 +1,26 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-10T14:51:43Z",
+  "updated_at": "2026-12-10T19:01:43Z",
   "leases": {
     "W7": {
       "ids": [
-        "BLG-06753",
-        "BLG-06754",
-        "BLG-06755",
-        "BLG-06756",
-        "BLG-06757",
-        "BLG-06758",
-        "BLG-06759",
-        "BLG-06760",
-        "BLG-06761",
-        "BLG-06762"
+        "BLG-06713",
+        "BLG-06714",
+        "BLG-06715",
+        "BLG-06716",
+        "BLG-06717",
+        "BLG-06718",
+        "BLG-06719",
+        "BLG-06720",
+        "BLG-06721",
+        "BLG-06722"
       ],
       "session": "s-codex-w7",
       "epoch": 1,
-      "claimed_at": "2026-12-10T14:50:32Z",
-      "heartbeat_at": "2026-12-10T14:51:43Z",
+      "claimed_at": "2026-12-10T19:01:43Z",
+      "heartbeat_at": "2026-12-10T19:01:43Z",
       "ttl_hours": 48.0,
-      "expires_at": "2026-12-12T14:51:43Z",
+      "expires_at": "2026-12-12T19:01:43Z",
       "label": "codex"
     }
   }
