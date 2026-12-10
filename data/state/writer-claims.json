@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "updated_at": "2026-12-10T14:50:32Z",
+  "updated_at": "2026-12-10T14:51:43Z",
   "leases": {
     "W7": {
       "ids": [
@@ -18,9 +18,9 @@
       "session": "s-codex-w7",
       "epoch": 1,
       "claimed_at": "2026-12-10T14:50:32Z",
-      "heartbeat_at": "2026-12-10T14:50:32Z",
+      "heartbeat_at": "2026-12-10T14:51:43Z",
       "ttl_hours": 48.0,
-      "expires_at": "2026-12-12T14:50:32Z",
+      "expires_at": "2026-12-12T14:51:43Z",
       "label": "codex"
     }
   }
