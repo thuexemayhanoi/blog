@@ -6,8 +6,8 @@ Sinh bởi `scripts/factory/generate-reports.py`. Mốc dữ liệu: 2026-12-11.
 - Matrix: TẠO MỚI theo phê duyệt chủ xe 2026-09-27 (không phải khôi phục) — 6963 hàng tổng, phân tích chống trùng: `reports/factory/matrix-report.md`
 - Taxonomy: 7 parent hub, 56 child hub (khôi phục từ seed)
 - Inventory: 483 bài legacy, 100% ánh xạ, URL giữ nguyên
-- Trạng thái matrix: {'EXISTING': 473, 'REVIEW': 10, 'PUBLISHED': 6264, 'BLOCKED': 1, 'PLANNED': 215}
-- Tiến độ (bảo toàn, không reset): last_completed_article_id=BLG-06722, in_progress_chunk=None
-- Bài xuất bản qua factory: 6264
+- Trạng thái matrix: {'EXISTING': 473, 'REVIEW': 10, 'PUBLISHED': 6274, 'BLOCKED': 1, 'PLANNED': 205}
+- Tiến độ (bảo toàn, không reset): last_completed_article_id=BLG-06732, in_progress_chunk=None
+- Bài xuất bản qua factory: 6274
 - REVIEW legacy chờ xử lý: 10
 - Chi tiết: `reports/factory/progress.json`, `reports/factory/matrix-report.md`, `reports/factory/content-hierarchy.md`
