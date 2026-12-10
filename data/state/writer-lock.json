@@ -3,6 +3,6 @@
   "holder": null,
   "acquired_at": null,
   "expires_at": null,
-  "updated_at": "2026-12-09T10:41:41+00:00",
+  "updated_at": "2026-12-10T14:46:27+00:00",
   "note": "Lock phải được giữ trong suốt một chunk và nhả khi checkpoint an toàn. Không bao giờ chạy hai writer song song."
 }
