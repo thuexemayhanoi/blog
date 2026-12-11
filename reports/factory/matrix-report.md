@@ -22,7 +22,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 - Tổng hàng: 7363
 - Legacy EXISTING: 473 (giữ nguyên URL/mapping, không đổi ID)
 - Legacy REVIEW: 10 (giữ nguyên trạng thái, không tự PASS)
-- PLANNED mới: 550
+- PLANNED mới: 540
 - Năng lực danh nghĩa cũ: 10.000 hàng; tổng planned_target trong taxonomy: 6980
 
 ## Chống trùng (đã kiểm máy, tất cả PASS)
@@ -33,7 +33,7 @@ Sinh bởi `scripts/factory/generate-matrix.py` từ `data/state/matrix-seed.jso
 
 ## Chênh lệch với chỉ tiêu — BÁO THIẾU, KHÔNG ĐỆM
 
-Seed chỉ đăng ký được 550 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
+Seed chỉ đăng ký được 540 hàng có giá trị riêng (mỗi hàng một ý định tìm kiếm khác nhau, không sinh bằng đổi vài từ). Không tự đệm hàng rỗng để đạt 10.000 vì làm vậy tạo hàng nghìn bài gần giống nhau — đúng điều cấm. Phần thiếu sẽ được bổ sung bằng cách mở rộng seed sau khi có chủ đề thật.
 
 | Child | PLANNED đã có | planned_target (seed taxonomy) |
 |---|---|---|
@@ -52,11 +52,11 @@ Seed chỉ đăng ký được 550 hàng có giá trị riêng (mỗi hàng mộ
 | C-XE-DIEN | 0 | 160 |
 | C-XE-DAP-DIEN | 22 | 100 |
 | C-HONDA-WAVE | 10 | 120 |
-| C-HONDA-VISION | 7 | 120 |
-| C-HONDA-AIR-BLADE | 12 | 110 |
+| C-HONDA-VISION | 6 | 120 |
+| C-HONDA-AIR-BLADE | 7 | 110 |
 | C-HONDA-CLICK | 0 | 100 |
-| C-YAMAHA-SIRIUS | 8 | 100 |
-| C-BAO-DUONG | 16 | 140 |
+| C-YAMAHA-SIRIUS | 7 | 100 |
+| C-BAO-DUONG | 13 | 140 |
 | C-GPLX | 24 | 150 |
 | C-BAO-HIEM | 16 | 130 |
 | C-NOI-DO-CONG | 0 | 120 |
