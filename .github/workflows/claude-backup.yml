@@ -1,0 +1,91 @@
+# claude-backup.yml — Claude dự phòng qua GitHub Actions (quyết định chủ website 2026-12-11).
+# Chạy KHI CHỦ RA LỆNH: workflow_dispatch (nhập lệnh) hoặc comment/issue có "@claude" của
+# OWNER/MEMBER/COLLABORATOR. Claude làm việc như một AI writer/SEO bình thường và PHẢI tuân
+# AGENTS.md (writer-session, QA, publisher duy nhất; không tự sửa _posts/, không hạ gate,
+# không đổi title/meta/homepage/URL đã xuất bản). Ngân sách: data/factory/claude-api-budget.json
+# (mặc định 20 USD/ngày giờ VN), chặn trước khi chạy + trần --max-budget-usd mỗi lần chạy.
+# KHÔNG cron, KHÔNG tự kích hoạt. Ngoại lệ hợp đồng factory: xem docs/factory-workflow-contract.md.
+name: claude-backup
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: 'Lệnh cho Claude (vd: viết 10 bài theo AGENTS.md, rà SEO bài X...)'
+        required: true
+        type: string
+  issue_comment:
+    types: [created]
+  issues:
+    types: [opened]
+  pull_request_review_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+  id-token: write
+  actions: read
+
+concurrency:
+  group: claude-backup
+  cancel-in-progress: false
+
+jobs:
+  claude:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'),
+                github.event.comment.author_association || github.event.issue.author_association) &&
+       (contains(github.event.comment.body, '@claude') ||
+        contains(github.event.issue.body, '@claude') ||
+        contains(github.event.issue.title, '@claude')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      FACTORY_WRITER_SESSION: s-claude-gha
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Budget guard (USD/day)
+        id: budget
+        run: python3 scripts/claude-budget.py guard
+
+      - name: Claude
+        id: claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: ${{ github.event.inputs.prompt }}
+          claude_args: |
+            --model ${{ steps.budget.outputs.model }}
+            --max-budget-usd ${{ steps.budget.outputs.run_cap }}
+            --allowedTools Bash,Read,Edit,Write,Glob,Grep,WebFetch,WebSearch,TodoWrite
+            --append-system-prompt "Bạn là Claude dự phòng của chủ website trong GitHub Actions. Trả lời tiếng Việt, gọi chủ là Tổng Thống. TRƯỚC MỌI VIỆC đọc AGENTS.md và tuân thủ tuyệt đối: viết bài chỉ qua scripts/factory/writer-session.py (session đã đặt trong FACTORY_WRITER_SESSION, begin --slot auto, tối đa 10 bài mỗi push), không tự ghi _posts/, matrix, data/qa, checkpoint; không hạ quality gate; không đổi title, meta, homepage, permalink đã xuất bản; số liệu kinh doanh chỉ từ data/business-facts.json; mỗi đoạn văn tối đa 1 liên kết nội bộ; không force push. Báo cáo cuối: đã làm gì, bằng chứng, việc bị chặn."
+
+      - name: Record cost
+        if: always()
+        run: |
+          fallback=0
+          if [ "${{ steps.claude.outcome }}" != "skipped" ] && [ -n "${{ steps.budget.outputs.run_cap }}" ]; then
+            fallback="${{ steps.budget.outputs.run_cap }}"
+          fi
+          python3 scripts/claude-budget.py record "${{ steps.claude.outputs.execution_file }}" cost.json "$fallback"
+
+      - name: Upload cost
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-cost
+          path: cost.json
+          retention-days: 3

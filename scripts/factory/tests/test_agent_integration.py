@@ -271,7 +271,9 @@ class AgentIntegrationContractTest(unittest.TestCase):
                 writers.append(name)
         # mutator được duyệt: publisher (bài), refill (state refill) và helper
         # extract-rows (chỉ commit reports/factory/extracted-rows*.json)
-        self.assertEqual(writers, ['factory-extract-rows.yml',
+        # + claude-backup.yml: Claude dự phòng chủ duyệt 2026-12-11, làm writer qua
+        # writer-session (không publish; publisher vẫn là factory-publish.yml)
+        self.assertEqual(writers, ['claude-backup.yml', 'factory-extract-rows.yml',
                                    'factory-publish.yml',
                                    'factory-refill.yml'])
 

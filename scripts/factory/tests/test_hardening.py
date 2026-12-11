@@ -553,6 +553,13 @@ CURRENT_WORKFLOWS = [
     'quality-gate.yml',
 ]
 
+# Quyết định chủ website 2026-12-11: workflow Claude dự phòng NGOÀI hợp đồng factory.
+# Chỉ chạy khi chủ ra lệnh (dispatch / @claude của OWNER|MEMBER|COLLABORATOR), có
+# trần ngân sách ngày; mọi workflow factory ở CURRENT_WORKFLOWS vẫn KHÔNG AI/secret.
+OWNER_AI_WORKFLOWS = [
+    'claude-backup.yml',
+]
+
 RETIRED_WORKFLOWS = [
     'article-batch.yml',
     'factory-production.yml',
@@ -591,9 +598,10 @@ class StaticContract(unittest.TestCase):
         wf = sorted(f for f in os.listdir(os.path.join(ROOT,
                                                        '.github/workflows'))
                    if f.endswith('.yml'))
-        self.assertEqual(wf, CURRENT_WORKFLOWS,
+        self.assertEqual(wf, sorted(CURRENT_WORKFLOWS + OWNER_AI_WORKFLOWS),
                          'hop dong CHINH XAC 8 workflow (7 hop dong + helper '
-                         'factory-extract-rows) — khong them, '
+                         'factory-extract-rows) + workflow AI chu duyet '
+                         '(OWNER_AI_WORKFLOWS) — khong them, '
                          'khong bot workflow ngoai danh sach')
         # các workflow/test đã retire KHÔNG quay lại
         for name in RETIRED_WORKFLOWS:
@@ -994,6 +1002,39 @@ class StaticContract(unittest.TestCase):
                     self.assertRegex(st, r'uses:\s*actions/[\w-]+@',
                                      '%s: action ngoai GitHub: %s'
                                      % (wf, st))
+
+    def test_s7_owner_ai_workflow_guarded(self):
+        """claude-backup.yml (quyết định chủ 2026-12-11): chỉ chạy khi chủ ra lệnh,
+        chỉ dùng secret ANTHROPIC_API_KEY, chặn ngân sách TRƯỚC khi gọi Claude,
+        trần mỗi lần chạy, ghi chi phí kể cả khi lỗi, buộc tuân AGENTS.md."""
+        self.assertEqual(OWNER_AI_WORKFLOWS, ['claude-backup.yml'])
+        y = wf_text('claude-backup.yml')
+        on = y[y.index('\non:'):y.index('\npermissions:')]
+        self.assertNotRegex(on, r'schedule|cron|push:|pull_request:|workflow_run',
+                            'claude-backup chỉ chạy khi chủ ra lệnh')
+        self.assertIn('workflow_dispatch:', on)
+        self.assertIn('["OWNER","MEMBER","COLLABORATOR"]', y)
+        self.assertEqual(re.findall(r'secrets\.([A-Z_]+)', y), ['ANTHROPIC_API_KEY'])
+        i_guard = y.index('scripts/claude-budget.py guard')
+        i_claude = y.index('anthropics/claude-code-action@')
+        self.assertLess(i_guard, i_claude, 'budget guard phải chạy trước Claude')
+        self.assertIn('--max-budget-usd ${{ steps.budget.outputs.run_cap }}', y)
+        self.assertIn('scripts/claude-budget.py record', y)
+        self.assertEqual(y.count('if: always()'), 2, 'ghi + upload chi phí kể cả khi lỗi')
+        self.assertIn('AGENTS.md', y)
+        self.assertIn('group: claude-backup', y)
+        self.assertNotIn('--force', y)
+        self.assertNotIn('git push', y)
+        for line in y.splitlines():
+            st = line.strip()
+            if st.startswith('- uses:') or st.startswith('uses:'):
+                self.assertRegex(st, r'uses:\s*(actions/[\w-]+|anthropics/claude-code-action)@',
+                                 'action ngoài danh sách: %s' % st)
+        with open(os.path.join(ROOT, 'data/factory/claude-api-budget.json'),
+                  encoding='utf-8') as f:
+            cfg = json.load(f)
+        self.assertGreater(cfg['daily_usd'], 0)
+        self.assertLessEqual(cfg['per_run_usd'], cfg['daily_usd'])
 
     def test_s7_publish_gate_canonical(self):
         """publish-gate.py vẫn là người xuất bản duy nhất (tham chiếu

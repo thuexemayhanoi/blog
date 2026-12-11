@@ -1,0 +1,8 @@
+{
+  "_doc": "Ngân sách Claude API cho .github/workflows/claude-backup.yml. Quyết định chủ website 2026-12-11: tối đa 20 USD/ngày (giờ Việt Nam), chỉnh số ở đây khi cần. per_run_usd = trần một lần chạy; run bị chặn khi phần còn lại trong ngày < min_run_usd.",
+  "daily_usd": 20,
+  "per_run_usd": 10,
+  "min_run_usd": 0.5,
+  "timezone_offset_hours": 7,
+  "model": "claude-opus-5-5"
+}

@@ -53,6 +53,8 @@ session; retire `custom-domain-migration.yml` (migration đã xong); ghi nhận 
 
 | `factory-extract-rows.yml` (helper) | push main theo paths `data/factory/extract-request.json`, `data/factory/extract-request-W*.json` | `contents: write` | Helper cho writer không đọc được matrix CSV >1MB: đọc matrix, ghi `reports/factory/extracted-rows[-Wn].json` (mỗi slot một file riêng để 3 writer không đè nhau); chỉ commit các file `extracted-rows*.json`, push có bounded rebase retry, KHÔNG force, KHÔNG chạm state sản xuất, KHÔNG API ngoài. Không thuộc đường publish. |
 
+**Ngoài hợp đồng factory — workflow AI chủ duyệt (2026-12-11):** `claude-backup.yml` | `workflow_dispatch` (input `prompt`), `issue_comment` / `issues` opened / `pull_request_review_comment` có `@claude` của OWNER/MEMBER/COLLABORATOR; KHÔNG cron | `contents/issues/pull-requests: write`, `id-token: write`, `actions: read` | Claude dự phòng khi chủ ra lệnh (`anthropics/claude-code-action@v1`, secret `ANTHROPIC_API_KEY` duy nhất). `scripts/claude-budget.py guard` chặn theo ngân sách ngày (`data/factory/claude-api-budget.json`, mặc định 20 USD/ngày giờ VN) trước khi gọi Claude, `--max-budget-usd` trần mỗi lần chạy, `record` + artifact `claude-cost` ghi chi phí kể cả khi lỗi. Claude làm writer qua `writer-session.py` (session `s-claude-gha`) và tuân AGENTS.md; KHÔNG phải publisher, KHÔNG ghi `_posts/`. Concurrency group riêng `claude-backup`. Mọi workflow trong bảng trên vẫn không AI/secret/host ngoài.
+
 Pages deploy bằng cơ chế built-in của GitHub (branch main), không cần
 workflow riêng.
 
