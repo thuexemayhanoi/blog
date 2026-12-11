@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T19:19:02+00:00",
+  "generated_at": "2026-12-11T02:57:46+00:00",
   "data_through": "2026-12-11",
-  "data_fingerprint": "17ac47a904a06f53347b6038478b61d8edde328422875a7ad26c5bc09760591a",
-  "matrix_sha256": "d59373e20a353d2134cbd6965a3883276f38897061641f78222faab38b22d3f2",
+  "data_fingerprint": "8d3128fa9b4289aa74beddc82a2089a3d0b60b1f7c9998c363e34c033bc00f76",
+  "matrix_sha256": "4fc5c625b9f91207a662a70de00dfeacbda70251ec0239b5fdecda1c296afc39",
   "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
   "inventory_sha256": "6f49ba6547da9aae1824d5ab61ad4babfd01c8b8f2e30582f05cebf42036755f",
   "generated_by": "scripts/factory/generate-reports.py (từ dữ liệu thật, bảo toàn tiến độ)",
@@ -13,21 +13,21 @@
     "legacy_mapped": 483,
     "legacy_review": 10,
     "legacy_existing": 473,
-    "planned_total": 185,
+    "planned_total": 175,
     "writing": 0,
     "qa": 0,
     "pass": 0,
-    "published": 6294,
+    "published": 6304,
     "repair": 0,
     "blocked": 1,
     "fail": 0,
-    "planned_claimable": 185
+    "planned_claimable": 175
   },
   "taxonomy": {
     "parents": 7,
     "children": 56
   },
-  "published_through_factory": 6294,
+  "published_through_factory": 6304,
   "audit": {
     "repair_pending": 0,
     "review_pending": 10,
@@ -43,7 +43,7 @@
     "claims_stale": 0
   },
   "checkpoint_progress": {
-    "last_completed_article_id": "BLG-06782",
+    "last_completed_article_id": "BLG-06792",
     "last_batch_id": null,
     "next_claimable_id": "BLG-06336",
     "in_progress_chunk": null
