@@ -1,0 +1,1460 @@
+{
+  "_meta": {
+    "created": "2026-12-11",
+    "reviewed_against": "bf1a3884d2e43d2a2453016719149d2b2e8a8d83",
+    "source": "Đối chiếu matrix hiện hành, sổ xe, nguồn quản lý và kho BLOG 10K",
+    "source_references": {
+      "codex-refill-1211-1fbaa7d30dfb": {
+        "candidate_id": "codex-refill-1211-1fbaa7d30dfb",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "evidence_locator": "Bóng đèn",
+        "nearest_matrix": "0.210 BLG-06821 Đèn xi nhan sau và đèn soi biển số Air Blade có thay cùng kiểu bóng không? | 0.168 BLG-04113 Đèn soi biển số xe thuê tắt khi đi buổi tối: tự kiểm tra gì và báo cửa hàng ra sao | 0.097 BLG-06816 Vision có bóng xi nhan trước và sau giống nhau không, đọc bảng nào? | 0.076 BLG-01124 Thuê xe máy tuần khi xe nhà chờ thay linh kiện",
+        "nearest_workbook": "0.199 TDE-2198 Ghi triệu chứng của đèn soi biển số khi lỗi lúc có lúc không | 0.177 TDE-0735 Đèn soi biển số: tra vị trí và vai trò trong sơ đồ điện xe máy"
+      },
+      "codex-refill-1211-1a4450d6541b": {
+        "candidate_id": "codex-refill-1211-1a4450d6541b",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "evidence_locator": "Mòn guốc phanh",
+        "nearest_matrix": "0.135 BLG-06633 Mũi tên trên bát phanh Wave RSX trùng vạch báo gì? | 0.089 BLG-06812 Tra phanh đùm Wave Alpha phải đọc vạch guốc hay đo hành trình bàn phanh? | 0.087 BLG-05067 Tay phanh Honda Vision bóp sâu sát tay lái: dấu hiệu phanh mòn hoặc dây phanh chùng và cách báo tiệm kiểm tra | 0.084 BLG-04966 Phanh sau tang trống xe số kêu két két: nhìn vạch chỉ thị mòn má phanh ở bánh sau và lúc báo cửa hàng",
+        "nearest_workbook": "0.096 TDE-0993 Ví dụ đọc hồ sơ có biên bản ghi hiện trạng của người nhận thay từ đầu đến lúc xác nhận | 0.096 TDE-0453 Bàn giao xe sau kiểm má phanh đĩa trước: cần ghi rõ gì?"
+      },
+      "codex-refill-1211-13c1e68e008d": {
+        "candidate_id": "codex-refill-1211-13c1e68e008d",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "evidence_locator": "Kiểm tra hư hỏng lốp",
+        "nearest_matrix": "0.090 BLG-02175 Lốp xe máy bao nhiêu tuổi: đọc mã ngày sản xuất trên hông lốp | 0.088 BLG-05876 Mũi tên chiều quay trên hông lốp xe máy: vì sao lắp ngược chiều hoặc lẫn lốp trước, lốp sau là sai | 0.084 BLG-03360 Lốp xe máy bị phồng hông sau khi sập ổ gà: vì sao nguy hiểm và không được đi tiếp quãng xa | 0.079 BLG-02472 Kiểm tra lốp xe máy thuê khi nhận xe: mòn, nứt và độ căng",
+        "nearest_workbook": "0.123 TDE-2672 Kiểm tra dấu nhận dạng của dấu cân bằng trên hông lốp khi nhận xe cũ | 0.123 TDE-0962 Dấu cân bằng trên hông lốp ảnh hưởng thế nào đến phép đo ở bánh xe?"
+      },
+      "codex-refill-1211-d136699dc8cc": {
+        "candidate_id": "codex-refill-1211-d136699dc8cc",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "evidence_locator": "Thông hơi vách máy",
+        "nearest_matrix": "0.138 BLG-06517 Lọc gió giấy nhờn Honda Vision có được thổi sạch không? | 0.131 BLG-02166 Lọc gió xe máy bẩn: dấu hiệu khi đi xe và lúc nào cần vệ sinh hay thay | 0.119 BLG-00368 Đi xe máy qua khu công nghiệp lúc giờ tan ca | 0.114 BLG-06818 Sổ Vision có hai mức dầu sau khi xả, làm sao đọc đúng cột phiên bản?",
+        "nearest_workbook": "0.180 TDE-2446 Đọc sổ bảo dưỡng với mục lọc gió mút thế nào? | 0.133 TDE-2432 Lọc gió xe máy bẩn có sao không?"
+      },
+      "codex-refill-1211-5954dbbe5dba": {
+        "candidate_id": "codex-refill-1211-5954dbbe5dba",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "evidence_locator": "Dầu phanh Honda DOT",
+        "nearest_matrix": "0.198 BLG-01682 Kiểm tra dầu phanh xe thuê trước khi đi đèo | 0.177 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành | 0.172 BLG-02559 Phanh đĩa trước của Honda Air Blade: bóp phanh sao cho không chúi đầu | 0.157 BLG-06633 Mũi tên trên bát phanh Wave RSX trùng vạch báo gì?",
+        "nearest_workbook": "0.191 TDE-2411 Tìm sổ sử dụng Honda Wave RSX FI đúng phiên bản: nên đọc những mục nào? | 0.183 TDE-0453 Bàn giao xe sau kiểm má phanh đĩa trước: cần ghi rõ gì?"
+      },
+      "codex-refill-1211-6a8d0fd519b3": {
+        "candidate_id": "codex-refill-1211-6a8d0fd519b3",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "evidence_locator": "Xích tải",
+        "nearest_matrix": "0.125 BLG-06811 Một bóng đèn hậu Wave RSX ghi 18/5 W là vì sao có hai giá trị? | 0.113 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành | 0.107 BLG-06633 Mũi tên trên bát phanh Wave RSX trùng vạch báo gì? | 0.104 BLG-06631 Đèn pha Honda Blade có hơi mờ sau khi rửa: kiểm gì trước?",
+        "nearest_workbook": "0.194 TDE-1197 So sánh Honda Future và wave rsx theo nhu cầu sử dụng | 0.160 TDE-2234 Cầu chì ABS: theo dõi dấu hiệu sau mưa và sau khi rửa xe"
+      },
+      "codex-refill-1211-da88e8f0a464": {
+        "candidate_id": "codex-refill-1211-da88e8f0a464",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "evidence_locator": "Đèn vị trí",
+        "nearest_matrix": "0.177 BLG-06811 Một bóng đèn hậu Wave RSX ghi 18/5 W là vì sao có hai giá trị? | 0.133 BLG-06632 Bóng xi nhan Honda Blade trước và sau có cùng cách tiếp cận? | 0.132 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành | 0.130 BLG-06821 Đèn xi nhan sau và đèn soi biển số Air Blade có thay cùng kiểu bóng không?",
+        "nearest_workbook": "0.143 TDE-1343 Rơ-le xi-nhan: tra vị trí và vai trò trong sơ đồ điện xe máy | 0.135 TDE-1197 So sánh Honda Future và wave rsx theo nhu cầu sử dụng"
+      },
+      "codex-refill-1211-0d11d43dba68": {
+        "candidate_id": "codex-refill-1211-0d11d43dba68",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "evidence_locator": "Khe hở bugi",
+        "nearest_matrix": "0.174 BLG-06509 Đọc mã bugi NGK trước khi mua phụ tùng xe máy | 0.129 BLG-06957 So xe số Wave RSX và Sirius FI theo bộ bánh, cách chọn khi ở gần nhiều đường lát gạch? | 0.113 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành | 0.103 BLG-06811 Một bóng đèn hậu Wave RSX ghi 18/5 W là vì sao có hai giá trị?",
+        "nearest_workbook": "0.140 TDE-3276 Lập lịch sử dụng Honda Wave RSX FI theo chi phí đo được khi đi hằng ngày | 0.132 TDE-1197 So sánh Honda Future và wave rsx theo nhu cầu sử dụng"
+      },
+      "codex-refill-1211-38c1aa8efec1": {
+        "candidate_id": "codex-refill-1211-38c1aa8efec1",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "evidence_locator": "35/35 W",
+        "nearest_matrix": "0.145 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.131 BLG-06802 Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ? | 0.105 BLG-06811 Một bóng đèn hậu Wave RSX ghi 18/5 W là vì sao có hai giá trị? | 0.103 BLG-06813 Cầu chì chính và cầu chì khác trên Wave Alpha có định mức giống nhau không?",
+        "nearest_workbook": "0.134 TDE-3275 Dùng Honda Wave Alpha 110 trong mùa mưa: xem lưu ý ở đâu trong sổ? | 0.122 TDE-1576 Tìm sổ sử dụng Honda Wave Alpha 110 đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-14efe70a56fd": {
+        "candidate_id": "codex-refill-1211-14efe70a56fd",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "evidence_locator": "Số mắt xích",
+        "nearest_matrix": "0.148 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.140 BLG-06813 Cầu chì chính và cầu chì khác trên Wave Alpha có định mức giống nhau không? | 0.109 BLG-02168 Nhông xích đĩa xe số: khi nào phải thay cả bộ thay vì chỉ căng xích | 0.102 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành",
+        "nearest_workbook": "0.130 TDE-1576 Tìm sổ sử dụng Honda Wave Alpha 110 đúng phiên bản: nên đọc những mục nào? | 0.127 TDE-2393 Lập lịch sử dụng Honda Wave Alpha 110 theo chi phí đo được khi đi hằng ngày"
+      },
+      "codex-refill-1211-87fec0ddbf74": {
+        "candidate_id": "codex-refill-1211-87fec0ddbf74",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "evidence_locator": "Tốc độ cầm chừng",
+        "nearest_matrix": "0.183 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.116 BLG-06812 Tra phanh đùm Wave Alpha phải đọc vạch guốc hay đo hành trình bàn phanh? | 0.112 BLG-06813 Cầu chì chính và cầu chì khác trên Wave Alpha có định mức giống nhau không? | 0.106 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành",
+        "nearest_workbook": "0.134 TDE-2393 Lập lịch sử dụng Honda Wave Alpha 110 theo chi phí đo được khi đi hằng ngày | 0.126 TDE-1576 Tìm sổ sử dụng Honda Wave Alpha 110 đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-d28177638fa7": {
+        "candidate_id": "codex-refill-1211-d28177638fa7",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "evidence_locator": "Kích cỡ lốp",
+        "nearest_matrix": "0.213 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.160 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành | 0.128 BLG-06813 Cầu chì chính và cầu chì khác trên Wave Alpha có định mức giống nhau không? | 0.120 BLG-06820 Air Blade tra lượng dầu láp sau khi xả và sau khi tháo máy ở dòng nào?",
+        "nearest_workbook": "0.162 TDE-2106 Dùng chỉ số tải lốp để so xe: một ví dụ có số liệu | 0.143 TDE-0187 Hai nguồn ghi khác nhau về chỉ số tải lốp: cách xác định số nào phù hợp"
+      },
+      "codex-refill-1211-35da9f520b1e": {
+        "candidate_id": "codex-refill-1211-35da9f520b1e",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "evidence_locator": "Đèn báo vị trí số",
+        "nearest_matrix": "0.133 BLG-03101 Đèn kiểm tra động cơ sáng trên xe số thuê: lúc nào là bình thường, lúc nào phải dừng báo cửa hàng | 0.129 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.125 BLG-06177 Đèn báo vị trí số trên đồng hồ xe số hiện sai số, nhảy lung tung hoặc tắt hẳn: đi tiếp thế nào và khi nào báo cửa hàng | 0.124 BLG-02249 Đèn báo lỗi và biểu tượng trên đồng hồ xe máy điện: đọc thế nào",
+        "nearest_workbook": "0.139 TDE-3275 Dùng Honda Wave Alpha 110 trong mùa mưa: xem lưu ý ở đâu trong sổ? | 0.129 TDE-1576 Tìm sổ sử dụng Honda Wave Alpha 110 đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-9f42e6a72ef5": {
+        "candidate_id": "codex-refill-1211-9f42e6a72ef5",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/P8qeKg7vdU5RIqpRvC4v.pdf"
+        ],
+        "evidence_locator": "thanh phanh",
+        "nearest_matrix": "0.214 BLG-06812 Tra phanh đùm Wave Alpha phải đọc vạch guốc hay đo hành trình bàn phanh? | 0.134 BLG-02148 Wave Alpha hay Wave RSX: nhận biết bản xe đang thuê qua phanh và vành | 0.120 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.119 BLG-06813 Cầu chì chính và cầu chì khác trên Wave Alpha có định mức giống nhau không?",
+        "nearest_workbook": "0.171 TDE-2500 Bàn giao xe sau kiểm bàn đạp phanh sau: cần ghi rõ gì? | 0.166 TDE-1576 Tìm sổ sử dụng Honda Wave Alpha 110 đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-41edef17ffdc": {
+        "candidate_id": "codex-refill-1211-41edef17ffdc",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "evidence_locator": "Thông số kỹ thuật",
+        "nearest_matrix": "0.164 BLG-06483 Đọc mức tiêu hao Honda Future theo số loại và đời xe | 0.164 BLG-06429 Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng | 0.154 BLG-06504 Honda Future 125 FI và Yamaha Jupiter Finn: so thông số theo nhu cầu | 0.148 BLG-06799 Future 125 FI có công tắc đèn phanh sau riêng với tay phanh không?",
+        "nearest_workbook": "0.177 TDE-2754 Kiểm quyền và hồ sơ bảo hành khi mua lại Honda Future 125 FI | 0.174 blog10k-20261129-0052 Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng"
+      },
+      "codex-refill-1211-56fab8c3d88c": {
+        "candidate_id": "codex-refill-1211-56fab8c3d88c",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "evidence_locator": "Bu lông hộp xích",
+        "nearest_matrix": "0.180 BLG-06799 Future 125 FI có công tắc đèn phanh sau riêng với tay phanh không? | 0.175 BLG-06429 Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng | 0.161 BLG-06802 Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ? | 0.149 BLG-02873 Thấy ốc hoặc bu lông lỏng, mất trên xe thuê: tự siết hay báo cửa hàng",
+        "nearest_workbook": "0.207 TDE-1860 Dùng Honda Future 125 FI trong mùa mưa: xem lưu ý ở đâu trong sổ? | 0.202 TDE-2754 Kiểm quyền và hồ sơ bảo hành khi mua lại Honda Future 125 FI"
+      },
+      "codex-refill-1211-def2003aa79f": {
+        "candidate_id": "codex-refill-1211-def2003aa79f",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "evidence_locator": "Áp suất lốp",
+        "nearest_matrix": "0.245 BLG-06799 Future 125 FI có công tắc đèn phanh sau riêng với tay phanh không? | 0.232 BLG-06814 Sổ Wave Alpha ghi hai mức áp suất lốp sau theo tải, đọc cùng số người thế nào? | 0.211 BLG-06429 Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng | 0.208 BLG-06802 Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ?",
+        "nearest_workbook": "0.241 TDE-1860 Dùng Honda Future 125 FI trong mùa mưa: xem lưu ý ở đâu trong sổ? | 0.240 TDE-2754 Kiểm quyền và hồ sơ bảo hành khi mua lại Honda Future 125 FI"
+      },
+      "codex-refill-1211-39c7954bf7e6": {
+        "candidate_id": "codex-refill-1211-39c7954bf7e6",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "evidence_locator": "Sau khi rã máy",
+        "nearest_matrix": "0.200 BLG-06799 Future 125 FI có công tắc đèn phanh sau riêng với tay phanh không? | 0.193 BLG-06429 Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng | 0.169 BLG-06504 Honda Future 125 FI và Yamaha Jupiter Finn: so thông số theo nhu cầu | 0.167 BLG-06802 Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ?",
+        "nearest_workbook": "0.224 TDE-1860 Dùng Honda Future 125 FI trong mùa mưa: xem lưu ý ở đâu trong sổ? | 0.218 TDE-2754 Kiểm quyền và hồ sơ bảo hành khi mua lại Honda Future 125 FI"
+      },
+      "codex-refill-1211-2c63743abb5b": {
+        "candidate_id": "codex-refill-1211-2c63743abb5b",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/4S8C4gHZTWoGUUdFaj0K.pdf"
+        ],
+        "evidence_locator": "Xích tải",
+        "nearest_matrix": "0.209 BLG-06799 Future 125 FI có công tắc đèn phanh sau riêng với tay phanh không? | 0.196 BLG-06429 Honda Future 125 FI: tra số loại để chọn sổ tay và phụ tùng | 0.177 BLG-06802 Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ? | 0.140 BLG-06504 Honda Future 125 FI và Yamaha Jupiter Finn: so thông số theo nhu cầu",
+        "nearest_workbook": "0.216 TDE-2754 Kiểm quyền và hồ sơ bảo hành khi mua lại Honda Future 125 FI | 0.208 TDE-1860 Dùng Honda Future 125 FI trong mùa mưa: xem lưu ý ở đâu trong sổ?"
+      },
+      "codex-refill-1211-5827d8b6b240": {
+        "candidate_id": "codex-refill-1211-5827d8b6b240",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "evidence_locator": "Số khung",
+        "nearest_matrix": "0.113 BLG-06757 CT125 nhấp nháy vạch E hay hiện mẫu báo lỗi xăng? | 0.112 BLG-01135 Xe số chở nặng lên dốc: chọn số thế nào | 0.096 BLG-06795 Trên CT125, số N và vạch đang vào số có phải hai chỉ báo thay thế nhau? | 0.095 BLG-06549 Honda CT125 từ số 4 về N được khi nào?",
+        "nearest_workbook": "0.152 TDE-2361 Bàn giao thông tin về cặp số khung và số máy khi đổi người phụ trách | 0.141 TDE-2205 Kiểm tra số khung xe máy ở đâu?"
+      },
+      "codex-refill-1211-94b8aae54e9d": {
+        "candidate_id": "codex-refill-1211-94b8aae54e9d",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "evidence_locator": "Không để đồ đạc gần đèn",
+        "nearest_matrix": "0.140 BLG-05385 Túi nilon, hộp xốp, bó hoa treo hoặc kẹp sát ống xả xe số: dễ chảy dính, ám khét và cách xếp đồ ra xa chỗ nóng | 0.120 BLG-03134 Ống xả xe tay ga nóng: cách lên xuống xe, dắt xe và để chân người ngồi sau để tránh bỏng | 0.119 BLG-04820 Túi treo hông hai bên xe máy cho chuyến dài: lắp sao không chạm ống xả, bánh sau và chân người sau | 0.112 BLG-05817 Vết cháy xém, chảy nhựa sát ống xả trên xe thuê: ghi lại khi nhận và tránh để túi, áo mưa chạm pô",
+        "nearest_workbook": "0.196 TDE-2868 Honda CT125 chở hành lý: xác minh sức chứa và giới hạn tải | 0.127 TDE-1453 Ốp bảo vệ ống xả phát tiếng động hoặc có độ rơ: mô tả sao cho dễ kiểm?"
+      },
+      "codex-refill-1211-3fcd86baa0cc": {
+        "candidate_id": "codex-refill-1211-3fcd86baa0cc",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/October2025/E7l3SK6RPjzTY9YaXGpb.pdf"
+        ],
+        "evidence_locator": "10 HR",
+        "nearest_matrix": "0.132 BLG-02243 Đọc thông số xe máy điện: điện áp, Ah và công suất nói gì về quãng đường | 0.127 BLG-06503 Bình ắc quy xe máy sạc bao lâu: tính theo dung lượng Ah và dòng sạc | 0.086 BLG-05882 Đọc thông số in trên ắc quy xe máy: điện áp, dung lượng Ah, ắc quy khô và ắc quy nước khác nhau thế nào | 0.085 BLG-06540 Honda Vario 125 hiện số V và đèn bình: đọc khác nhau thế nào?",
+        "nearest_workbook": "0.091 TDE-0596 Thay ống thông hơi bình xăng: tra đúng mã và những bộ phận hay đi kèm | 0.078 TDE-3474 Đọc báo giá kiểm và thay ống thông hơi bình xăng trên xe máy"
+      },
+      "codex-refill-1211-c496317c04cf": {
+        "candidate_id": "codex-refill-1211-c496317c04cf",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf"
+        ],
+        "evidence_locator": "Kiểm tra tay ga",
+        "nearest_matrix": "0.213 BLG-06796 Nhận Winner R có tay côn chỉnh lại, đọc phần tay côn và đầu dây khác nhau thế nào? | 0.176 BLG-01231 Dây côn xe số: khi nào cần chỉnh | 0.166 BLG-06672 Số đo 10–20 mm trong sổ Winner R là độ rơ chỗ nào? | 0.161 BLG-06542 Tay côn Honda Winner R: nhận biết hành trình tự do",
+        "nearest_workbook": "0.159 TDE-0104 Xem Honda Winner R đã qua sử dụng: cần kiểm tra hồ sơ nào? | 0.158 TDE-1043 Tìm sổ sử dụng Honda Winner R đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-dba8bf749d2a": {
+        "candidate_id": "codex-refill-1211-dba8bf749d2a",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf"
+        ],
+        "evidence_locator": "Độ chùng xích tải",
+        "nearest_matrix": "0.163 BLG-06796 Nhận Winner R có tay côn chỉnh lại, đọc phần tay côn và đầu dây khác nhau thế nào? | 0.155 BLG-06542 Tay côn Honda Winner R: nhận biết hành trình tự do | 0.137 BLG-06672 Số đo 10–20 mm trong sổ Winner R là độ rơ chỗ nào? | 0.137 BLG-06543 Đèn ABS Honda Winner R sáng khi mở khóa và khi đang chạy",
+        "nearest_workbook": "0.166 TDE-0104 Xem Honda Winner R đã qua sử dụng: cần kiểm tra hồ sơ nào? | 0.157 TDE-1043 Tìm sổ sử dụng Honda Winner R đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-3028145f0b62": {
+        "candidate_id": "codex-refill-1211-3028145f0b62",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf"
+        ],
+        "evidence_locator": "sang số",
+        "nearest_matrix": "0.185 BLG-06543 Đèn ABS Honda Winner R sáng khi mở khóa và khi đang chạy | 0.134 BLG-06672 Số đo 10–20 mm trong sổ Winner R là độ rơ chỗ nào? | 0.133 BLG-06542 Tay côn Honda Winner R: nhận biết hành trình tự do | 0.111 BLG-06796 Nhận Winner R có tay côn chỉnh lại, đọc phần tay côn và đầu dây khác nhau thế nào?",
+        "nearest_workbook": "0.177 TDE-0104 Xem Honda Winner R đã qua sử dụng: cần kiểm tra hồ sơ nào? | 0.176 TDE-1043 Tìm sổ sử dụng Honda Winner R đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-bef6c6cfd0c8": {
+        "candidate_id": "codex-refill-1211-bef6c6cfd0c8",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/im0nZUX5oUFckKyXnVNi.pdf"
+        ],
+        "evidence_locator": "Chân chống nghiêng",
+        "nearest_matrix": "0.138 BLG-06543 Đèn ABS Honda Winner R sáng khi mở khóa và khi đang chạy | 0.125 BLG-06672 Số đo 10–20 mm trong sổ Winner R là độ rơ chỗ nào? | 0.125 BLG-06795 Trên CT125, số N và vạch đang vào số có phải hai chỉ báo thay thế nhau? | 0.122 BLG-06542 Tay côn Honda Winner R: nhận biết hành trình tự do",
+        "nearest_workbook": "0.169 TDE-1043 Tìm sổ sử dụng Honda Winner R đúng phiên bản: nên đọc những mục nào? | 0.165 TDE-0104 Xem Honda Winner R đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-4f11fabf2dee": {
+        "candidate_id": "codex-refill-1211-4f11fabf2dee",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/chghOdG0U2acVrAenJCL.pdf"
+        ],
+        "evidence_locator": "thay bộ lọc",
+        "nearest_matrix": "0.225 BLG-06801 Honda Super Cub C125 gắn lốp bố chéo nhưng có săm hay không? | 0.206 BLG-06800 Super Cub C125 dùng khóa thông minh, chuông báo động và đèn khóa có giống nhau không? | 0.200 BLG-06959 Chọn xe cho người quen xe số, CT125 và Super Cub C125 khác gì khi chở một túi đồ? | 0.187 BLG-06560 Super Cub C125 để lâu, bấm nút tìm xe sao không kêu?",
+        "nearest_workbook": "0.287 TDE-0403 Super Cub C125: tìm mục kiểm tra dầu trong sổ hãng | 0.269 TDE-0083 Xem Honda Super Cub C125 đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-731448836d1c": {
+        "candidate_id": "codex-refill-1211-731448836d1c",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/chghOdG0U2acVrAenJCL.pdf"
+        ],
+        "evidence_locator": "còi báo",
+        "nearest_matrix": "0.237 BLG-06800 Super Cub C125 dùng khóa thông minh, chuông báo động và đèn khóa có giống nhau không? | 0.199 BLG-06801 Honda Super Cub C125 gắn lốp bố chéo nhưng có săm hay không? | 0.195 BLG-06560 Super Cub C125 để lâu, bấm nút tìm xe sao không kêu? | 0.194 BLG-06959 Chọn xe cho người quen xe số, CT125 và Super Cub C125 khác gì khi chở một túi đồ?",
+        "nearest_workbook": "0.256 TDE-0403 Super Cub C125: tìm mục kiểm tra dầu trong sổ hãng | 0.246 TDE-0083 Xem Honda Super Cub C125 đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-f155d4a39d9a": {
+        "candidate_id": "codex-refill-1211-f155d4a39d9a",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "evidence_locator": "áp suất dầu thấp",
+        "nearest_matrix": "0.257 BLG-06532 Đèn áp suất dầu thấp Honda ADV350 sáng: cần làm gì? | 0.124 BLG-01686 Áp suất lốp xe ga thuê chuẩn bao nhiêu | 0.112 BLG-01375 Xe số chạy đường trường nên để áp suất lốp bao nhiêu | 0.107 BLG-06947 Gold Wing hiển thị áp suất từng lốp, vì sao lúc mới bật khóa chưa hiện số?",
+        "nearest_workbook": "0.147 TDE-0454 Nhận xe sau khi kỹ thuật viên xử lý cảm biến áp suất trong bánh: kiểm gì? | 0.144 TDE-0414 Nhận xe sau khi kỹ thuật viên xử lý cảm biến áp suất gắn ngoài: kiểm gì?"
+      },
+      "codex-refill-1211-e9b647ace795": {
+        "candidate_id": "codex-refill-1211-e9b647ace795",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "evidence_locator": "RoadSync",
+        "nearest_matrix": "0.168 BLG-06561 Hai biểu tượng kết nối điện thoại trên Honda SH350i | 0.149 BLG-03809 Ứng dụng kết nối trên xe máy điện thuê: xem mức pin, định vị xe và những điều nên hỏi chủ xe | 0.144 BLG-06512 VinFast Sadie và Rasad kết nối điện thoại thế nào? | 0.117 BLG-06663 Khôi phục mặc định ADV350 sẽ đặt lại những mục hiển thị nào?",
+        "nearest_workbook": "0.156 TDE-3483 Mất mạng khi dùng ứng dụng xe: kiểm lại thông tin về hồ sơ đổi điện thoại dùng app xe | 0.143 TDE-0108 Xe máy điện có kết nối điện thoại được không?"
+      },
+      "codex-refill-1211-b9ce6b0ba951": {
+        "candidate_id": "codex-refill-1211-b9ce6b0ba951",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "evidence_locator": "THÔNG MINH",
+        "nearest_matrix": "0.122 BLG-05579 Đã tắt khóa điện mà đèn nhỏ trên xe vẫn nhấp nháy đều: người mới nên hiểu là xe lỗi hay chỉ là đèn báo chống trộm | 0.093 BLG-06655 HISS Honda CB1000 Hornet nháy sau khi tắt khóa báo gì? | 0.093 BLG-04854 Đèn vàng nhấp nháy ở ngã tư Hà Nội lúc đêm khuya: xe máy được đi tiếp nhưng phải nhường ai | 0.093 BLG-04637 Đeo tai nghe, mở loa bluetooth nghe chỉ đường khi chạy xe máy ở Hà Nội: luật cấm thiết bị âm thanh ra sao",
+        "nearest_workbook": "0.124 TDE-3265 Bàn giao thông tin về xác nhận hợp đồng trên hai thiết bị khi đổi người phụ trách | 0.101 TDE-3481 Bàn giao thông tin về tài liệu điều kiện thử xe trước thuê khi đổi người phụ trách"
+      },
+      "codex-refill-1211-30925223d98a": {
+        "candidate_id": "codex-refill-1211-30925223d98a",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/muYGqOVXWpZspPGZQY3j.pdf"
+        ],
+        "evidence_locator": "Quá nhiệt",
+        "nearest_matrix": "0.124 BLG-06808 Cảnh báo nhiệt nước làm mát SH Mode có giống biểu tượng cảnh báo phun xăng? | 0.117 BLG-06437 Y-Connect hiện cảnh báo lỗi xe: lưu dữ liệu gì cho hãng? | 0.111 BLG-00933 Báo cửa hàng ngay khi nào trong lúc thuê xe | 0.108 BLG-06949 ADV350 có đồng hồ nhiệt độ ngoài trời và nhiệt độ nước làm mát ở hai mục nào?",
+        "nearest_workbook": "0.132 TDE-0109 Xe điện báo cảnh báo nhiệt: ghi nhận tải và điều kiện chạy | 0.112 TDE-0668 Tính phần chi phí đi lại liên quan đến báo nhiệt pin khi sạc"
+      },
+      "codex-refill-1211-7953a06e7d63": {
+        "candidate_id": "codex-refill-1211-7953a06e7d63",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "evidence_locator": "kiểm soát lực kéo",
+        "nearest_matrix": "0.127 BLG-06444 HSTC trên xe Honda: đọc đèn và nhận biết lúc can thiệp | 0.120 BLG-03101 Đèn kiểm tra động cơ sáng trên xe số thuê: lúc nào là bình thường, lúc nào phải dừng báo cửa hàng | 0.113 BLG-03339 Đèn báo lỗi động cơ trên xe phun xăng nháy hoặc sáng liên tục: ý nghĩa và việc nên làm ngay | 0.112 BLG-04120 Đèn phanh xe thuê sáng liên tục dù không bóp phanh: có nguy hiểm không và báo cửa hàng gì",
+        "nearest_workbook": "0.209 TDE-0615 Sau khi xe gặp mưa, ghi nhận gì nếu nghi vấn ở bộ kiểm soát lực kéo? | 0.174 TDE-0319 Đèn ABS và kiểm soát lực kéo cùng sáng: cách ghi nhận lỗi"
+      },
+      "codex-refill-1211-9ed6a1504913": {
+        "candidate_id": "codex-refill-1211-9ed6a1504913",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "evidence_locator": "bình điện",
+        "nearest_matrix": "0.175 BLG-06561 Hai biểu tượng kết nối điện thoại trên Honda SH350i | 0.142 BLG-06469 Trạm đổi pin còn pin hay hết: cách kiểm tra trước chuyến đi | 0.113 BLG-00211 Điện thoại trên xe máy: giá đỡ, sạc và thói quen an toàn | 0.102 BLG-03537 Đeo kính áp tròng khi chạy xe máy ở Hà Nội: gió, bụi và những gì nên mang theo",
+        "nearest_workbook": "0.129 TDE-0108 Xe máy điện có kết nối điện thoại được không? | 0.118 TDE-2528 Xe máy điện VinFast có kết nối điện thoại được không?"
+      },
+      "codex-refill-1211-afa99dc98fb5": {
+        "candidate_id": "codex-refill-1211-afa99dc98fb5",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "evidence_locator": "Chân chống nghiêng",
+        "nearest_matrix": "0.133 BLG-01644 Xe thuê bị kẹt chân chống giữa đường | 0.112 BLG-02057 Chân chống xe máy thuê bị gãy giữa chuyến: chống đổ và báo cửa hàng | 0.104 BLG-04827 Chất đồ lên xe và dỡ đồ xuống mà xe không đổ: chân chống giữa, thứ tự đặt và thứ tự tháo dây | 0.100 BLG-05287 Dựng xe tay ga bằng chân chống nghiêng khi đỗ ngắn: gạt chân chống bằng mũi giày, nghiêng xe rồi xuống xe",
+        "nearest_workbook": "0.118 TDE-0571 Chân chống giữa phát tiếng động hoặc có độ rơ: mô tả sao cho dễ kiểm? | 0.112 TDE-3329 Trước chuyến đi có hành lý, kiểm lò xo chân chống nghiêng theo sổ xe"
+      },
+      "codex-refill-1211-c9f3edd345e5": {
+        "candidate_id": "codex-refill-1211-c9f3edd345e5",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/R8BlCU6VrTkb1Zitb6V5.pdf"
+        ],
+        "evidence_locator": "Động cơ không khởi động",
+        "nearest_matrix": "0.163 BLG-04108 Xe máy điện thuê bật khóa nhưng không lên nguồn, màn hình tối đen: kiểm tra theo thứ tự nào | 0.100 BLG-01883 Chở màn hình máy tính trên xe máy: bọc và giữ hướng | 0.098 BLG-01848 Chở màn hình TV trên xe máy sao cho không vỡ | 0.098 BLG-02142 Bấm đề xe ga không phản ứng: những công tắc an toàn hay bị quên",
+        "nearest_workbook": "0.171 TDE-1279 Màn hình ghi mức sạc: dữ kiện nào giúp người dùng hiểu đúng? | 0.129 TDE-0508 Màn hình ghi mức sạc cho kết quả bất thường: lưu dữ kiện gì để hỏi hãng?"
+      },
+      "codex-refill-1211-f04b1c4318fc": {
+        "candidate_id": "codex-refill-1211-f04b1c4318fc",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf"
+        ],
+        "evidence_locator": "Quá nhiệt",
+        "nearest_matrix": "0.130 BLG-06446 Honda Lead ABS: đọc bảng khác biệt theo phiên bản | 0.109 BLG-06806 Lead ABS bóp tay phanh nhưng không đề, tra điều kiện khởi động theo thứ tự nào? | 0.106 BLG-06808 Cảnh báo nhiệt nước làm mát SH Mode có giống biểu tượng cảnh báo phun xăng? | 0.102 BLG-06673 Đèn THAY DẦU trên Lead ABS là nhắc lịch hay báo mức dầu?",
+        "nearest_workbook": "0.140 TDE-2734 Dùng Honda Lead ABS trong mùa mưa: xem lưu ý ở đâu trong sổ? | 0.127 blog10k-20261129-0110 Honda Lead ABS: đọc bảng khác biệt theo phiên bản"
+      },
+      "codex-refill-1211-885ab887cd6b": {
+        "candidate_id": "codex-refill-1211-885ab887cd6b",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf"
+        ],
+        "evidence_locator": "Hộp đựng đồ",
+        "nearest_matrix": "0.124 BLG-06446 Honda Lead ABS: đọc bảng khác biệt theo phiên bản | 0.115 BLG-06803 Dòng lượng nước làm mát Lead ABS phân biệt bình dự trữ và toàn hệ thống ra sao? | 0.106 BLG-06806 Lead ABS bóp tay phanh nhưng không đề, tra điều kiện khởi động theo thứ tự nào? | 0.106 BLG-06961 Xe có cốp dưới yên và xe có baga cố định, chọn theo tần suất lấy đồ giữa chuyến ra sao?",
+        "nearest_workbook": "0.134 blog10k-20261129-0110 Honda Lead ABS: đọc bảng khác biệt theo phiên bản | 0.123 TDE-0929 Tra loại lốp thay thế phù hợp cho Honda Lead ABS"
+      },
+      "codex-refill-1211-f4f737f025cd": {
+        "candidate_id": "codex-refill-1211-f4f737f025cd",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/a1ImE0kmkoA3Vj3r5eVr.pdf"
+        ],
+        "evidence_locator": "bình dự trữ",
+        "nearest_matrix": "0.187 BLG-06803 Dòng lượng nước làm mát Lead ABS phân biệt bình dự trữ và toàn hệ thống ra sao? | 0.135 BLG-06806 Lead ABS bóp tay phanh nhưng không đề, tra điều kiện khởi động theo thứ tự nào? | 0.121 BLG-06446 Honda Lead ABS: đọc bảng khác biệt theo phiên bản | 0.113 BLG-06673 Đèn THAY DẦU trên Lead ABS là nhắc lịch hay báo mức dầu?",
+        "nearest_workbook": "0.135 blog10k-20261129-0110 Honda Lead ABS: đọc bảng khác biệt theo phiên bản | 0.135 TDE-0929 Tra loại lốp thay thế phù hợp cho Honda Lead ABS"
+      },
+      "codex-refill-1211-7203d154e435": {
+        "candidate_id": "codex-refill-1211-7203d154e435",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/tOFNiq8LS4zGqR8zVg7f.pdf"
+        ],
+        "evidence_locator": "chống bó cứng phanh",
+        "nearest_matrix": "0.185 BLG-06539 Honda Vario 160 bản nào có ABS, đọc mã ACB160 ra sao? | 0.149 BLG-06958 So Vario 125 và Vario 160 theo chỗ để chân khi hay mang đồ, đọc được gì từ ảnh hãng? | 0.113 BLG-01843 Phanh trước và phanh sau: phối hợp thế nào cho an toàn | 0.110 BLG-06546 Honda Vario 125 và 160 dùng cổng sạc USB loại nào?",
+        "nearest_workbook": "0.202 TDE-2887 Kiểm quyền và hồ sơ bảo hành khi mua lại Honda Vario 160 | 0.197 TDE-0084 Tìm sổ sử dụng Honda Vario 160 đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-32649a896631": {
+        "candidate_id": "codex-refill-1211-32649a896631",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/tOFNiq8LS4zGqR8zVg7f.pdf"
+        ],
+        "evidence_locator": "Bóng đèn",
+        "nearest_matrix": "0.168 BLG-06802 Future 125 FI dùng đèn pha LED nhưng bóng nào vẫn có công suất W ghi trong sổ? | 0.134 BLG-06958 So Vario 125 và Vario 160 theo chỗ để chân khi hay mang đồ, đọc được gì từ ảnh hãng? | 0.132 BLG-06539 Honda Vario 160 bản nào có ABS, đọc mã ACB160 ra sao? | 0.131 BLG-06632 Bóng xi nhan Honda Blade trước và sau có cùng cách tiếp cận?",
+        "nearest_workbook": "0.170 TDE-1158 Xem Honda Vario 160 đã qua sử dụng: cần kiểm tra hồ sơ nào? | 0.168 TDE-0084 Tìm sổ sử dụng Honda Vario 160 đúng phiên bản: nên đọc những mục nào?"
+      },
+      "codex-refill-1211-89cc01400051": {
+        "candidate_id": "codex-refill-1211-89cc01400051",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/August2026/UKjJ5HtxKSPfwxsvx2lq.pdf"
+        ],
+        "evidence_locator": "hành trình",
+        "nearest_matrix": "0.154 BLG-06958 So Vario 125 và Vario 160 theo chỗ để chân khi hay mang đồ, đọc được gì từ ảnh hãng? | 0.150 BLG-00547 Biên bản giao nhận xe chứa những gì | 0.142 BLG-06519 Vì sao Honda SH Mode tự đặt lại hành trình A sau khi đổ xăng? | 0.125 BLG-06546 Honda Vario 125 và 160 dùng cổng sạc USB loại nào?",
+        "nearest_workbook": "0.168 TDE-0231 Tìm sổ sử dụng Honda Vario 125 đúng phiên bản: nên đọc những mục nào? | 0.167 TDE-1101 Xem Honda Vario 125 đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-58621714c94c": {
+        "candidate_id": "codex-refill-1211-58621714c94c",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/August2026/UKjJ5HtxKSPfwxsvx2lq.pdf"
+        ],
+        "evidence_locator": "THÔNG MINH",
+        "nearest_matrix": "0.174 BLG-06540 Honda Vario 125 hiện số V và đèn bình: đọc khác nhau thế nào? | 0.153 BLG-00126 Chở máy ảnh và thiết bị quay phim an toàn trên xe máy | 0.125 BLG-06546 Honda Vario 125 và 160 dùng cổng sạc USB loại nào? | 0.117 BLG-06958 So Vario 125 và Vario 160 theo chỗ để chân khi hay mang đồ, đọc được gì từ ảnh hãng?",
+        "nearest_workbook": "0.162 TDE-0785 So hai phương án sử dụng xe dựa trên thiết bị đo điện một chiều | 0.157 TDE-1101 Xem Honda Vario 125 đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-7effce683785": {
+        "candidate_id": "codex-refill-1211-7effce683785",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "evidence_locator": "thông tin cảnh báo",
+        "nearest_matrix": "0.269 BLG-06808 Cảnh báo nhiệt nước làm mát SH Mode có giống biểu tượng cảnh báo phun xăng? | 0.198 BLG-06491 Honda SH Mode có ABS không: phân biệt bản ABS và bản CBS | 0.169 BLG-02249 Đèn báo lỗi và biểu tượng trên đồng hồ xe máy điện: đọc thế nào | 0.148 BLG-06514 Đổi màn hình BAR và SIMPLE trên Honda SH Mode thế nào?",
+        "nearest_workbook": "0.239 TDE-0044 Honda SH Mode có ABS không? | 0.153 TDE-1785 Yamaha Sirius FI: đọc biểu tượng trên đồng hồ theo đúng phiên bản"
+      },
+      "codex-refill-1211-ac6232be5d87": {
+        "candidate_id": "codex-refill-1211-ac6232be5d87",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "evidence_locator": "hành trình",
+        "nearest_matrix": "0.294 BLG-06519 Vì sao Honda SH Mode tự đặt lại hành trình A sau khi đổ xăng? | 0.169 BLG-06491 Honda SH Mode có ABS không: phân biệt bản ABS và bản CBS | 0.156 BLG-06760 Đồng hồ SH Mode mất dòng vòng tua sau khi đổi giao diện? | 0.134 BLG-06518 Honda SH Mode: phân biệt nhắc bảo dưỡng và nhắc thay dầu",
+        "nearest_workbook": "0.231 TDE-0044 Honda SH Mode có ABS không? | 0.173 TDE-2848 Xem Honda SH Mode 125 đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-0aae87bdfe9e": {
+        "candidate_id": "codex-refill-1211-0aae87bdfe9e",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2026/7kXfgHya3T54I9eO7S9D.pdf"
+        ],
+        "evidence_locator": "độ sáng",
+        "nearest_matrix": "0.199 BLG-06760 Đồng hồ SH Mode mất dòng vòng tua sau khi đổi giao diện? | 0.189 BLG-06514 Đổi màn hình BAR và SIMPLE trên Honda SH Mode thế nào? | 0.155 BLG-06491 Honda SH Mode có ABS không: phân biệt bản ABS và bản CBS | 0.150 BLG-06518 Honda SH Mode: phân biệt nhắc bảo dưỡng và nhắc thay dầu",
+        "nearest_workbook": "0.181 TDE-0044 Honda SH Mode có ABS không? | 0.158 TDE-2848 Xem Honda SH Mode 125 đã qua sử dụng: cần kiểm tra hồ sơ nào?"
+      },
+      "codex-refill-1211-fcabd2181b10": {
+        "candidate_id": "codex-refill-1211-fcabd2181b10",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/November2025/yGA1ooMcYBDaX4NEkfnH.pdf"
+        ],
+        "evidence_locator": "Chú thích về bảo dưỡng",
+        "nearest_matrix": "0.114 BLG-05891 Bảng bảo dưỡng định kỳ trong sổ hướng dẫn xe máy: đọc các ký hiệu kiểm tra, làm sạch, thay thế, điều chỉnh | 0.113 BLG-01232 Vệ sinh họng gió xe ga định kỳ như thế nào | 0.112 BLG-02880 Tìm nhà vệ sinh khi đi xe máy cả ngày ở Hà Nội: dừng ở đâu cho tiện | 0.110 BLG-06817 Đọc dòng lặp chu kỳ ở cuối bảng bảo dưỡng Vision, lấy mốc nào cho xe đã qua nhiều kỳ?",
+        "nearest_workbook": "0.134 TDE-2831 Khi nào cần bảo dưỡng xe máy? | 0.132 TDE-2527 Khi nào nên bảo dưỡng xe máy?"
+      },
+      "codex-refill-1211-c1237a117437": {
+        "candidate_id": "codex-refill-1211-c1237a117437",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/September2025/EzA6x0gXYsjvv9AhkVm2.pdf"
+        ],
+        "evidence_locator": "nhông tải",
+        "nearest_matrix": "0.154 BLG-02168 Nhông xích đĩa xe số: khi nào phải thay cả bộ thay vì chỉ căng xích | 0.089 BLG-01273 Đền Cả Bồ Đề bằng xe máy ngày lễ: đường đi và gửi xe | 0.085 BLG-05784 Rơm rạ, dây nilon quấn vào nhông xích và trục bánh sau xe số: nhận biết tiếng lạ và gỡ ra cho an toàn | 0.074 BLG-02477 Nhận xe số thuê: thử cần số, xích và côn tự động trước khi đi",
+        "nearest_workbook": "0.158 TDE-1321 Dự trù chi phí xử lý nhông trước xe số: đọc mục công và phụ tùng | 0.125 TDE-1834 Đi nhiều đoạn dừng–chạy: theo dõi dấu hiệu liên quan đến nhông trước xe số"
+      },
+      "codex-refill-1211-9c9a833a05a1": {
+        "candidate_id": "codex-refill-1211-9c9a833a05a1",
+        "official_sources": [
+          "https://cdn.honda.com.vn/motorbike-manual/December2025/FgO9EU07CB768QM5Adl7.pdf"
+        ],
+        "evidence_locator": "Dầu truyền động cuối",
+        "nearest_matrix": "0.131 BLG-02543 Quãng ngắn trong nội thành: xe đạp điện, đi bộ hay gọi xe công nghệ | 0.092 BLG-05880 Chỉ chạy xe máy quãng vài trăm mét mỗi ngày trong phố: máy không kịp nóng thì nhớt và ống xả bị ảnh hưởng gì | 0.090 BLG-02143 Xe ga nổ máy nhưng vặn ga không đi: dấu hiệu hỏng bộ truyền động | 0.085 BLG-01926 Honda Vision chở người ngồi sau vững tay",
+        "nearest_workbook": "0.115 blog10k-20261129-0037 Bảo dưỡng theo thời gian hay số km: đọc bảng sổ xe | 0.108 TDE-2252 Truyền động giữa xe điện đã mòn đến mức nào? Cách đọc giới hạn theo tài liệu"
+      },
+      "codex-refill-1211-487e3deaa32c": {
+        "candidate_id": "codex-refill-1211-487e3deaa32c",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.240 BLG-06831 Mang giấy tờ điện tử tới điểm thi A1, tên và ảnh trên danh sách cần đối chiếu ra sao? | 0.168 BLG-05620 Học bằng A1 ở Hà Nội từ năm 2025: cơ sở đào tạo do ngành xây dựng quản lý, sát hạch và cấp bằng do công an | 0.167 BLG-06835 Hồ sơ thi A1 thiếu số định danh, cần sửa trước khi chốt danh sách hay chờ kết quả? | 0.161 BLG-04382 Đã có bằng ô tô muốn thi thêm bằng xe máy A1: phần nào được miễn và phần nào vẫn phải sát hạch",
+        "nearest_workbook": "0.098 TDE-2133 Phiếu tiếp nhận hồ sơ: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.083 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-refill-1211-1fbaa7d30dfb",
+      "child_id": "C-HONDA-VISION",
+      "title": "Bảng bóng Vision không ghi một dòng soi biển riêng, hỏi linh kiện theo cụm thế nào?",
+      "intent": "Đối chiếu bảng và hình đuôi xe, ghi dấu trên cụm đúng đời, chỉ kết luận trong phạm vi bản sổ.",
+      "kw": "Vision chọn mức đèn soi biển không có trong bảng",
+      "kw2": [
+        "Bảng bóng Vision không ghi một dòng soi biển riêng, hỏi linh kiện theo cụm thế nào",
+        "Vision chọn mức đèn soi biển không có trong bảng theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/hoi-dap/2026/10/16/den-soi-bien-so-xe-thue-tat-khi-di-buoi-toi-tu-kiem-tra-gi-va-bao-cua-hang-ra-sa/"
+      ],
+      "subtopic": "bang-bong-vision-khong-ghi-mot-dong-soi-bien-rieng-hoi-linh-kien-theo-cum-the-na",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1a4450d6541b",
+      "child_id": "C-HONDA-VISION",
+      "title": "Biên bản Vision ghi mòn phanh nhưng thiếu bánh, sổ có hai cách đọc dấu nào?",
+      "intent": "So mục má đĩa trước và dấu mòn guốc sau, ghi bánh và điều kiện kiểm, xác nhận với xưởng.",
+      "kw": "dấu mòn má trước và guốc sau Vision",
+      "kw2": [
+        "Biên bản Vision ghi mòn phanh nhưng thiếu bánh, sổ có hai cách đọc dấu nào",
+        "dấu mòn má trước và guốc sau Vision theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/12/09/mui-ten-tren-bat-phanh-wave-rsx-trung-vach-bao-gi/"
+      ],
+      "subtopic": "bien-ban-vision-ghi-mon-phanh-nhung-thieu-banh-so-co-hai-cach-doc-dau-nao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-13c1e68e008d",
+      "child_id": "C-HONDA-VISION",
+      "title": "Vision từng vướng mép vỉa, ghi vệt trên hông lốp với phép kiểm trong sổ ra sao?",
+      "intent": "Tra phần hư hỏng và mòn, tách dấu ban đầu, áp suất nguội và kiểm chuyên môn, tránh tự phán mức an toàn.",
+      "kw": "dấu chạm lốp Vision sau khi vướng vỉa",
+      "kw2": [
+        "Vision từng vướng mép vỉa, ghi vệt trên hông lốp với phép kiểm trong sổ ra sao",
+        "dấu chạm lốp Vision sau khi vướng vỉa theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/"
+      ],
+      "subtopic": "vision-tung-vuong-mep-via-ghi-vet-tren-hong-lop-voi-phep-kiem-trong-so-ra-sao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-d136699dc8cc",
+      "child_id": "C-HONDA-VISION",
+      "title": "Đi Vision qua khu công trình bụi, tra ghi chú của mục lọc gió khác mục thông hơi thế nào?",
+      "intent": "So chân trang của hai hàng, đối chiếu phiếu đã thay và việc xưởng vệ sinh mà không đồng nhất hai nhóm.",
+      "kw": "Vision có hai mốc kiểm lọc gió khi bụi",
+      "kw2": [
+        "Đi Vision qua khu công trình bụi, tra ghi chú của mục lọc gió khác mục thông hơi thế nào",
+        "Vision có hai mốc kiểm lọc gió khi bụi theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-vision/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/loc-gio-giay-nhon-honda-vision-co-duoc-thoi-sach-khong/"
+      ],
+      "subtopic": "di-vision-qua-khu-cong-trinh-bui-tra-ghi-chu-cua-muc-loc-gio-khac-muc-thong-hoi",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-5954dbbe5dba",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Tra dầu phanh Wave RSX khi bản dùng phanh đĩa trước, xem mã nào trong bảng?",
+      "intent": "Đọc mã AFP tương ứng, tìm dòng dầu phanh và bộ phận cần kiểm, xác nhận bản xe thực tế trước khi hỏi xưởng.",
+      "kw": "Wave RSX dầu phanh phiên bản phanh đĩa",
+      "kw2": [
+        "Tra dầu phanh Wave RSX khi bản dùng phanh đĩa trước, xem mã nào trong bảng",
+        "Wave RSX dầu phanh phiên bản phanh đĩa theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/10/09/kiem-tra-dau-phanh-xe-thue-truoc-khi-di-deo/"
+      ],
+      "subtopic": "tra-dau-phanh-wave-rsx-khi-ban-dung-phanh-dia-truoc-xem-ma-nao-trong-bang",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-6a8d0fd519b3",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Sau khi rửa Wave RSX, theo dõi xích tải và phần chân chống bằng hai mục nào?",
+      "intent": "Tra ghi chú lịch và phần kiểm xích, phân loại đồ cần kiểm theo xe đứng yên. Chỉ ghi trạng thái, chưa biết nguyên nhân đưa thợ.",
+      "kw": "Wave RSX chân chống và xích sau khi rửa",
+      "kw2": [
+        "Sau khi rửa Wave RSX, theo dõi xích tải và phần chân chống bằng hai mục nào",
+        "Wave RSX chân chống và xích sau khi rửa theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/mot-bong-den-hau-wave-rsx-ghi-185-w-la-vi-sao-co-hai-gia-tri/"
+      ],
+      "subtopic": "sau-khi-rua-wave-rsx-theo-doi-xich-tai-va-phan-chan-chong-bang-hai-muc-nao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-da88e8f0a464",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Hai bóng cạnh đèn pha Wave RSX ghi công suất khác nhau, nhận ra đèn vị trí bằng sơ đồ nào?",
+      "intent": "So đèn vị trí và đèn rẽ trước, kiểm chức năng cùng người quan sát khi xe đỗ. Nêu điện áp, công suất từ đúng sổ.",
+      "kw": "Wave RSX đèn vị trí nhỏ hơn đèn xi nhan",
+      "kw2": [
+        "Hai bóng cạnh đèn pha Wave RSX ghi công suất khác nhau, nhận ra đèn vị trí bằng sơ đồ nào",
+        "Wave RSX đèn vị trí nhỏ hơn đèn xi nhan theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/mot-bong-den-hau-wave-rsx-ghi-185-w-la-vi-sao-co-hai-gia-tri/"
+      ],
+      "subtopic": "hai-bong-canh-den-pha-wave-rsx-ghi-cong-suat-khac-nhau-nhan-ra-den-vi-tri-bang-s",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0d11d43dba68",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Sổ Wave RSX liệt kê hai mã bugi theo hãng, có được đổi chỉ theo tên cỡ ren không?",
+      "intent": "Đọc danh sách bugi tiêu chuẩn và khe hở theo bản xe. Yêu cầu thợ xác nhận mã đầy đủ, không suy cùng cỡ ren là dùng được.",
+      "kw": "Wave RSX chọn mẫu bugi hai thương hiệu",
+      "kw2": [
+        "Sổ Wave RSX liệt kê hai mã bugi theo hãng, có được đổi chỉ theo tên cỡ ren không",
+        "Wave RSX chọn mẫu bugi hai thương hiệu theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/doc-ma-bugi-ngk-truoc-khi-mua-phu-tung-xe-may/"
+      ],
+      "subtopic": "so-wave-rsx-liet-ke-hai-ma-bugi-theo-hang-co-duoc-doi-chi-theo-ten-co-ren-khong",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-38c1aa8efec1",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Đèn pha Wave Alpha ghi 35/35 W, hai số có phải một tổng để mua bóng không?",
+      "intent": "So đèn chiếu xa và gần theo công tắc, hỏi bóng đúng đui và công suất cho hai chức năng ở đúng bản.",
+      "kw": "Wave Alpha đèn pha 35 35 W giải nghĩa",
+      "kw2": [
+        "Đèn pha Wave Alpha ghi 35/35 W, hai số có phải một tổng để mua bóng không",
+        "Wave Alpha đèn pha 35 35 W giải nghĩa theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/so-wave-alpha-ghi-hai-muc-ap-suat-lop-sau-theo-tai-doc-cung-so-nguoi-the-nao/"
+      ],
+      "subtopic": "den-pha-wave-alpha-ghi-3535-w-hai-so-co-phai-mot-tong-de-mua-bong-khong",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-14efe70a56fd",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Wave Alpha có ba tên xích tiêu chuẩn nhưng cùng bảng nhông, hỏi mã thay theo hàng nào?",
+      "intent": "Đọc tên xích, số mắt và nhông trước sau, phân biệt tên hãng xích với tính tương thích sau khi xe đã thay bộ.",
+      "kw": "Wave Alpha so số mắt xích theo bộ nhông",
+      "kw2": [
+        "Wave Alpha có ba tên xích tiêu chuẩn nhưng cùng bảng nhông, hỏi mã thay theo hàng nào",
+        "Wave Alpha so số mắt xích theo bộ nhông theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/so-wave-alpha-ghi-hai-muc-ap-suat-lop-sau-theo-tai-doc-cung-so-nguoi-the-nao/"
+      ],
+      "subtopic": "wave-alpha-co-ba-ten-xich-tieu-chuan-nhung-cung-bang-nhong-hoi-ma-thay-theo-hang",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-87fec0ddbf74",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Phiếu Wave Alpha ghi kiểm tốc độ cầm chừng hàng năm, đọc cùng đơn vị vòng mỗi phút thế nào?",
+      "intent": "Tra dòng lịch và thông số, mô tả tình trạng tại chỗ cho kỹ thuật. Không tự vặn ốc để chỉnh từ một số đo không chuẩn.",
+      "kw": "Wave Alpha mốc hàng năm tốc độ cầm chừng",
+      "kw2": [
+        "Phiếu Wave Alpha ghi kiểm tốc độ cầm chừng hàng năm, đọc cùng đơn vị vòng mỗi phút thế nào",
+        "Wave Alpha mốc hàng năm tốc độ cầm chừng theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/so-wave-alpha-ghi-hai-muc-ap-suat-lop-sau-theo-tai-doc-cung-so-nguoi-the-nao/"
+      ],
+      "subtopic": "phieu-wave-alpha-ghi-kiem-toc-do-cam-chung-hang-nam-doc-cung-don-vi-vong-moi-phu",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-d28177638fa7",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Lốp Wave Alpha ghi hai chỉ số cuối khác nhau, kiểm đầu trước và sau khi nhận một bộ lốp?",
+      "intent": "Dùng bảng kỹ thuật, tách cỡ và chỉ số tải, tốc độ, xác nhận bộ lốp từ xe thật thay vì đọc một bên.",
+      "kw": "Wave Alpha số liệu lốp tính theo vòng quay vành",
+      "kw2": [
+        "Lốp Wave Alpha ghi hai chỉ số cuối khác nhau, kiểm đầu trước và sau khi nhận một bộ lốp",
+        "Wave Alpha số liệu lốp tính theo vòng quay vành theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/so-wave-alpha-ghi-hai-muc-ap-suat-lop-sau-theo-tai-doc-cung-so-nguoi-the-nao/"
+      ],
+      "subtopic": "lop-wave-alpha-ghi-hai-chi-so-cuoi-khac-nhau-kiem-dau-truoc-va-sau-khi-nhan-mot",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-35da9f520b1e",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Đèn báo lỗi Wave Alpha sáng thoáng lúc mở nguồn, xem chỗ nào để khỏi nhầm với đèn vị trí số?",
+      "intent": "Dẫn phần các đèn, xác định ký hiệu và thời điểm theo sổ. Ghi nhận khi xe đứng yên, hỏi xưởng nếu phản hồi khác.",
+      "kw": "Wave Alpha đèn báo lỗi và đèn số trên cùng bảng",
+      "kw2": [
+        "Đèn báo lỗi Wave Alpha sáng thoáng lúc mở nguồn, xem chỗ nào để khỏi nhầm với đèn vị trí số",
+        "Wave Alpha đèn báo lỗi và đèn số trên cùng bảng theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/10/14/den-kiem-tra-dong-co-sang-tren-xe-so-thue-luc-nao-la-binh-thuong-luc-nao-phai-du/"
+      ],
+      "subtopic": "den-bao-loi-wave-alpha-sang-thoang-luc-mo-nguon-xem-cho-nao-de-khoi-nham-voi-den",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9f42e6a72ef5",
+      "child_id": "C-HONDA-WAVE",
+      "title": "Kiểm bàn đạp Wave Alpha mà thanh phanh có dấu cong, ghi riêng mục nào ngoài độ rơ?",
+      "intent": "Tra phần kiểm đi kèm hành trình bàn đạp, mô tả vị trí và dấu quan sát, chuyển xưởng kiểm trước khi dùng.",
+      "kw": "Wave Alpha sách mục kiểm thanh phanh",
+      "kw2": [
+        "Kiểm bàn đạp Wave Alpha mà thanh phanh có dấu cong, ghi riêng mục nào ngoài độ rơ",
+        "Wave Alpha sách mục kiểm thanh phanh theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/honda-wave/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/tra-phanh-dum-wave-alpha-phai-doc-vach-guoc-hay-do-hanh-trinh-ban-phanh/"
+      ],
+      "subtopic": "kiem-ban-dap-wave-alpha-ma-thanh-phanh-co-dau-cong-ghi-rieng-muc-nao-ngoai-do-ro",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-41edef17ffdc",
+      "child_id": "C-XE-SO",
+      "title": "Trang sản phẩm Future và nhãn trên xe ghi số khác đơn vị, cách chuẩn hóa trước khi so?",
+      "intent": "Đọc kiểu loại và đơn vị của con số, kiểm là kết quả thử hay số đo chuyến. Dùng cùng bản xe và không gán số của đời khác.",
+      "kw": "Future 125 FI chọn sách theo mã và đơn vị tiêu hao",
+      "kw2": [
+        "Trang sản phẩm Future và nhãn trên xe ghi số khác đơn vị, cách chuẩn hóa trước khi so",
+        "Future 125 FI chọn sách theo mã và đơn vị tiêu hao theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/doc-muc-tieu-hao-honda-future-theo-so-loai-va-doi-xe/"
+      ],
+      "subtopic": "trang-san-pham-future-va-nhan-tren-xe-ghi-so-khac-don-vi-cach-chuan-hoa-truoc-kh",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-56fab8c3d88c",
+      "child_id": "C-XE-SO",
+      "title": "Phiếu Future 125 FI ghi siết hộp xích, hỏi động tác nào dùng giá trị trong bảng lực siết?",
+      "intent": "Đọc tên chính xác của chi tiết và số trong sách. Tách ốc hộp xích khỏi chi tiết giữ bánh, không hướng dẫn tự siết.",
+      "kw": "Future 125 FI lực siết bu lông hộp xích",
+      "kw2": [
+        "Phiếu Future 125 FI ghi siết hộp xích, hỏi động tác nào dùng giá trị trong bảng lực siết",
+        "Future 125 FI lực siết bu lông hộp xích theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/future-125-fi-co-cong-tac-den-phanh-sau-rieng-voi-tay-phanh-khong/"
+      ],
+      "subtopic": "phieu-future-125-fi-ghi-siet-hop-xich-hoi-dong-tac-nao-dung-gia-tri-trong-bang-l",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-def2003aa79f",
+      "child_id": "C-XE-SO",
+      "title": "Sổ Future 125 FI có hai hàng áp suất lốp sau, dùng dòng nào khi có người ngồi cùng?",
+      "intent": "Tra phiên bản đúng, tách bánh trước sau và đo nguội. Kiểm tem thực tế nếu xe đã thay vành.",
+      "kw": "Future 125 FI xem dòng lốp sau hai người",
+      "kw2": [
+        "Sổ Future 125 FI có hai hàng áp suất lốp sau, dùng dòng nào khi có người ngồi cùng",
+        "Future 125 FI xem dòng lốp sau hai người theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/future-125-fi-co-cong-tac-den-phanh-sau-rieng-voi-tay-phanh-khong/"
+      ],
+      "subtopic": "so-future-125-fi-co-hai-hang-ap-suat-lop-sau-dung-dong-nao-khi-co-nguoi-ngoi-cun",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-39c7954bf7e6",
+      "child_id": "C-XE-SO",
+      "title": "Phiếu sửa máy Future 125 FI ghi lượng dầu sau rã khác sau xả, đọc công việc nào trước?",
+      "intent": "Xem bảng thông số theo mã và tình trạng xưởng đã làm, giữ ngày và tên việc, không tự châm theo dòng sai.",
+      "kw": "Future 125 FI mốc dầu sau rã máy trên phiếu",
+      "kw2": [
+        "Phiếu sửa máy Future 125 FI ghi lượng dầu sau rã khác sau xả, đọc công việc nào trước",
+        "Future 125 FI mốc dầu sau rã máy trên phiếu theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/future-125-fi-co-cong-tac-den-phanh-sau-rieng-voi-tay-phanh-khong/"
+      ],
+      "subtopic": "phieu-sua-may-future-125-fi-ghi-luong-dau-sau-ra-khac-sau-xa-doc-cong-viec-nao-t",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-2c63743abb5b",
+      "child_id": "C-XE-SO",
+      "title": "Sổ Future 125 FI có danh sách xích khuyên dùng, xác nhận mã xích trước khi lấy báo giá?",
+      "intent": "Đọc mục xích và số mắt theo sổ, hỏi xưởng bộ nhông hiện hữu. Phân biệt đánh giá tình trạng với yêu cầu thay nguyên bộ.",
+      "kw": "Future 125 FI xích có ký hiệu khác hãng nhưng đúng sách",
+      "kw2": [
+        "Sổ Future 125 FI có danh sách xích khuyên dùng, xác nhận mã xích trước khi lấy báo giá",
+        "Future 125 FI xích có ký hiệu khác hãng nhưng đúng sách theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/future-125-fi-co-cong-tac-den-phanh-sau-rieng-voi-tay-phanh-khong/"
+      ],
+      "subtopic": "so-future-125-fi-co-danh-sach-xich-khuyen-dung-xac-nhan-ma-xich-truoc-khi-lay-ba",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-5827d8b6b240",
+      "child_id": "C-XE-SO",
+      "title": "Mua đồ cho Honda CT125 nhập khác thị trường, dùng mã model và số khung để chọn sổ thế nào?",
+      "intent": "Đọc mã quốc gia, bảng model và phần số sê ri trong sổ, chỉ đối chiếu thông tin tối thiểu với đầu mối có trách nhiệm.",
+      "kw": "CT125 số khung để tra bản phụ tùng",
+      "kw2": [
+        "Mua đồ cho Honda CT125 nhập khác thị trường, dùng mã model và số khung để chọn sổ thế nào",
+        "CT125 số khung để tra bản phụ tùng theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/"
+      ],
+      "subtopic": "mua-do-cho-honda-ct125-nhap-khac-thi-truong-dung-ma-model-va-so-khung-de-chon-so",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-94b8aae54e9d",
+      "child_id": "C-XE-SO",
+      "title": "Thùng buộc phía sau CT125 gần ống xả, mở phần trọng tải để kiểm vị trí nào?",
+      "intent": "Dùng sơ đồ xe và khuyến cáo không để hành lý gần đèn, ống xả. Tách giới hạn tải tổng với khoảng đặt đồ ổn định.",
+      "kw": "CT125 chở thùng chạm ống xả",
+      "kw2": [
+        "Thùng buộc phía sau CT125 gần ống xả, mở phần trọng tải để kiểm vị trí nào",
+        "CT125 chở thùng chạm ống xả theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/10/15/tui-nilon-hop-xop-bo-hoa-treo-hoac-kep-sat-ong-xa-xe-so-de-chay-dinh-am-khet-va/"
+      ],
+      "subtopic": "thung-buoc-phia-sau-ct125-gan-ong-xa-mo-phan-trong-tai-de-kiem-vi-tri-nao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3fcd86baa0cc",
+      "child_id": "C-XE-SO",
+      "title": "Bình điện CT125 ghi 3 Ah kèm 10 HR, giải thích hai trường trước khi hỏi bình thay?",
+      "intent": "Đọc mã bình, điện áp và đặc tính dung lượng theo bảng. Nhờ xưởng xác nhận phụ tùng tương thích, không tự so bằng mỗi Ah.",
+      "kw": "CT125 bình điện ghi Ah và số giờ thử",
+      "kw2": [
+        "Bình điện CT125 ghi 3 Ah kèm 10 HR, giải thích hai trường trước khi hỏi bình thay",
+        "CT125 bình điện ghi Ah và số giờ thử theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/doc-thong-so-xe-may-dien-dien-ap-ah-va-cong-suat-noi-gi-ve-quang-duong/"
+      ],
+      "subtopic": "binh-dien-ct125-ghi-3-ah-kem-10-hr-giai-thich-hai-truong-truoc-khi-hoi-binh-thay",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c496317c04cf",
+      "child_id": "C-XE-SO",
+      "title": "Phiếu sửa Winner R ghi chỉnh dây nhưng thiếu tên, tách thao tác tay ga và tay côn thế nào?",
+      "intent": "Tra hai mục liền nhau, xác định dấu hiệu và điểm đo riêng, dùng phiếu giả định để hỏi lại thợ.",
+      "kw": "Winner R dây ga và dây côn nhìn trên phiếu",
+      "kw2": [
+        "Phiếu sửa Winner R ghi chỉnh dây nhưng thiếu tên, tách thao tác tay ga và tay côn thế nào",
+        "Winner R dây ga và dây côn nhìn trên phiếu theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/nhan-winner-r-co-tay-con-chinh-lai-doc-phan-tay-con-va-dau-day-khac-nhau-the-nao/"
+      ],
+      "subtopic": "phieu-sua-winner-r-ghi-chinh-day-nhung-thieu-ten-tach-thao-tac-tay-ga-va-tay-con",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-dba8bf749d2a",
+      "child_id": "C-XE-SO",
+      "title": "Xích Winner R có đoạn chùng khác phần còn lại, hỏi xưởng kiểm nhông và mắt xích theo sổ?",
+      "intent": "Dẫn mục kiểm ở nhiều vị trí; ghi điểm quan sát và mức do kỹ thuật đọc, tránh tự dùng một số giữa để bỏ qua bất thường.",
+      "kw": "Winner R xích có vết chùng không đều",
+      "kw2": [
+        "Xích Winner R có đoạn chùng khác phần còn lại, hỏi xưởng kiểm nhông và mắt xích theo sổ",
+        "Winner R xích có vết chùng không đều theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/nhan-winner-r-co-tay-con-chinh-lai-doc-phan-tay-con-va-dau-day-khac-nhau-the-nao/"
+      ],
+      "subtopic": "xich-winner-r-co-doan-chung-khac-phan-con-lai-hoi-xuong-kiem-nhong-va-mat-xich-t",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3028145f0b62",
+      "child_id": "C-XE-SO",
+      "title": "Đèn trên Winner R sáng ở vòng tua nhất định, xác định có phải chỉ báo sang số theo sổ?",
+      "intent": "Tra bảng đồng hồ và đèn báo, đối chiếu phiên bản và ngữ cảnh, dừng để xem thay vì nhìn lâu khi đi.",
+      "kw": "Winner R góc nhìn đèn nhắc sang số",
+      "kw2": [
+        "Đèn trên Winner R sáng ở vòng tua nhất định, xác định có phải chỉ báo sang số theo sổ",
+        "Winner R góc nhìn đèn nhắc sang số theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/den-abs-honda-winner-r-sang-khi-mo-khoa-va-khi-dang-chay/"
+      ],
+      "subtopic": "den-tren-winner-r-sang-o-vong-tua-nhat-dinh-xac-dinh-co-phai-chi-bao-sang-so-the",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-bef6c6cfd0c8",
+      "child_id": "C-XE-SO",
+      "title": "Winner R để số N nhưng máy không hoạt động như mong đợi, đọc điều kiện chân chống nào?",
+      "intent": "Tra mục khởi động và hệ thống chân chống, tách tình trạng không quay mô tơ với máy không nổ trong báo cáo.",
+      "kw": "Winner R số N và chân chống lúc đề",
+      "kw2": [
+        "Winner R để số N nhưng máy không hoạt động như mong đợi, đọc điều kiện chân chống nào",
+        "Winner R số N và chân chống lúc đề theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/den-abs-honda-winner-r-sang-khi-mo-khoa-va-khi-dang-chay/"
+      ],
+      "subtopic": "winner-r-de-so-n-nhung-may-khong-hoat-dong-nhu-mong-doi-doc-dieu-kien-chan-chong",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-4f11fabf2dee",
+      "child_id": "C-XE-SO",
+      "title": "Phiếu Super Cub C125 ghi thay bộ lọc dầu, đối chiếu dòng dung tích nào trong sách?",
+      "intent": "Đọc hàng sau xả, sau thay bộ lọc và sau rã máy. Dùng số đúng sổ và hỏi chứng từ cụ thể.",
+      "kw": "Super Cub C125 mã lọc dầu và mốc vệ sinh",
+      "kw2": [
+        "Phiếu Super Cub C125 ghi thay bộ lọc dầu, đối chiếu dòng dung tích nào trong sách",
+        "Super Cub C125 mã lọc dầu và mốc vệ sinh theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/honda-super-cub-c125-gan-lop-bo-cheo-nhung-co-sam-hay-khong/"
+      ],
+      "subtopic": "phieu-super-cub-c125-ghi-thay-bo-loc-dau-doi-chieu-dong-dung-tich-nao-trong-sach",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-731448836d1c",
+      "child_id": "C-XE-SO",
+      "title": "Super Cub C125 nhận thiết bị nhưng không nghe tiếng, cách đọc phần cài âm báo theo sổ?",
+      "intent": "So đèn xác nhận và tình trạng thiết bị, ghi lựa chọn âm báo ảnh hưởng đến việc nghe. Hỏi người phụ trách nếu không rõ cài đặt.",
+      "kw": "Super Cub C125 âm báo bị tắt theo cài đặt",
+      "kw2": [
+        "Super Cub C125 nhận thiết bị nhưng không nghe tiếng, cách đọc phần cài âm báo theo sổ",
+        "Super Cub C125 âm báo bị tắt theo cài đặt theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-so/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/super-cub-c125-dung-khoa-thong-minh-chuong-bao-dong-va-den-khoa-co-giong-nhau-kh/"
+      ],
+      "subtopic": "super-cub-c125-nhan-thiet-bi-nhung-khong-nghe-tieng-cach-doc-phan-cai-am-bao-the",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f155d4a39d9a",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Đèn áp suất dầu ADV350 từng sáng và tắt sau khi dừng, giữ mốc nào để báo kỹ thuật?",
+      "intent": "Dẫn cảnh báo theo bản sổ và ca đã dừng. Ghi chính xác điều kiện lúc đèn xuất hiện, không tự đi tiếp để tái hiện.",
+      "kw": "ADV350 đồng hồ báo áp suất dầu và trạng thái đã dừng",
+      "kw2": [
+        "Đèn áp suất dầu ADV350 từng sáng và tắt sau khi dừng, giữ mốc nào để báo kỹ thuật",
+        "ADV350 đồng hồ báo áp suất dầu và trạng thái đã dừng theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/den-ap-suat-dau-thap-honda-adv350-sang-can-lam-gi/"
+      ],
+      "subtopic": "den-ap-suat-dau-adv350-tung-sang-va-tat-sau-khi-dung-giu-moc-nao-de-bao-ky-thuat",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-e9b647ace795",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "ADV350 đổi điện thoại, ghép lại ứng dụng nhưng biểu tượng báo chưa nối, đọc mục nào?",
+      "intent": "Phân biệt trạng thái xe nhận thiết bị và việc ghép qua ứng dụng theo sổ, chỉ hỗ trợ thao tác hợp lệ của chủ xe.",
+      "kw": "ADV350 ứng dụng không kết nối khi chuyển điện thoại",
+      "kw2": [
+        "ADV350 đổi điện thoại, ghép lại ứng dụng nhưng biểu tượng báo chưa nối, đọc mục nào",
+        "ADV350 ứng dụng không kết nối khi chuyển điện thoại theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i/"
+      ],
+      "subtopic": "adv350-doi-dien-thoai-ghep-lai-ung-dung-nhung-bieu-tuong-bao-chua-noi-doc-muc-na",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b9ce6b0ba951",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "ADV350 bắt đầu nháy chỉ báo khóa sau khi đổi người cầm thiết bị, ghi điều kiện nào?",
+      "intent": "Tra mục đèn khóa và phạm vi thiết bị, ghi lúc xuất hiện rồi liên hệ người giao, không tìm cách bỏ qua xác thực.",
+      "kw": "ADV350 báo chìa nhấp nháy khi rời điểm giao",
+      "kw2": [
+        "ADV350 bắt đầu nháy chỉ báo khóa sau khi đổi người cầm thiết bị, ghi điều kiện nào",
+        "ADV350 báo chìa nhấp nháy khi rời điểm giao theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/hoi-dap/2026/10/15/da-tat-khoa-dien-ma-den-nho-tren-xe-van-nhap-nhay-deu-nguoi-moi-nen-hieu-la-xe-l/"
+      ],
+      "subtopic": "adv350-bat-dau-nhay-chi-bao-khoa-sau-khi-doi-nguoi-cam-thiet-bi-ghi-dieu-kien-na",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-30925223d98a",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "ADV350 hiện cảnh báo nhiệt trong lúc chờ ở điểm đón, báo sự cố theo dòng nào trong sách?",
+      "intent": "Dẫn phần quá nhiệt, ưu tiên dừng ở nơi an toàn và báo kỹ thuật. Tách tình trạng nóng và chỉ báo xuất hiện khi dừng.",
+      "kw": "ADV350 đèn nhiệt ở mức dừng khi có hẹn",
+      "kw2": [
+        "ADV350 hiện cảnh báo nhiệt trong lúc chờ ở điểm đón, báo sự cố theo dòng nào trong sách",
+        "ADV350 đèn nhiệt ở mức dừng khi có hẹn theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/canh-bao-nhiet-nuoc-lam-mat-sh-mode-co-giong-bieu-tuong-canh-bao-phun-xang/"
+      ],
+      "subtopic": "adv350-hien-canh-bao-nhiet-trong-luc-cho-o-diem-don-bao-su-co-theo-dong-nao-tron",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-7953a06e7d63",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "SH350i hiện đèn kiểm soát lực kéo sau khi đi qua đường ướt, ghi sáng liên tục hay nháy?",
+      "intent": "Tra ý nghĩa từng trạng thái trong sổ, giữ mốc và ngữ cảnh đã thấy. Không cố tạo trượt để xem đèn.",
+      "kw": "SH350i đèn HSTC và chỉ báo bật tắt",
+      "kw2": [
+        "SH350i hiện đèn kiểm soát lực kéo sau khi đi qua đường ướt, ghi sáng liên tục hay nháy",
+        "SH350i đèn HSTC và chỉ báo bật tắt theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/hstc-tren-xe-honda-doc-den-va-nhan-biet-luc-can-thiep/"
+      ],
+      "subtopic": "sh350i-hien-den-kiem-soat-luc-keo-sau-khi-di-qua-duong-uot-ghi-sang-lien-tuc-hay",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9ed6a1504913",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "SH350i báo điện áp trong khi điện thoại vẫn kết nối, tách hai dữ kiện khi gọi hỗ trợ?",
+      "intent": "Tra chỉ báo liên quan theo sổ và mục kết nối. Ghi giá trị xe báo và tình trạng thiết bị theo thời điểm.",
+      "kw": "SH350i báo sạc và pin trên app",
+      "kw2": [
+        "SH350i báo điện áp trong khi điện thoại vẫn kết nối, tách hai dữ kiện khi gọi hỗ trợ",
+        "SH350i báo sạc và pin trên app theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/hai-bieu-tuong-ket-noi-dien-thoai-tren-honda-sh350i/"
+      ],
+      "subtopic": "sh350i-bao-dien-ap-trong-khi-dien-thoai-van-ket-noi-tach-hai-du-kien-khi-goi-ho",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-afa99dc98fb5",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Xe SH350i mất phản hồi khi chân chống xuống, ghi điều kiện kiểm theo sơ đồ có sẵn thế nào?",
+      "intent": "Đọc điều kiện hệ thống chân chống của đúng sổ, không nối tắt hay can thiệp, xin xưởng kiểm khi không bình thường.",
+      "kw": "SH350i ngắt động cơ do chân chống sau khi dắt",
+      "kw2": [
+        "Xe SH350i mất phản hồi khi chân chống xuống, ghi điều kiện kiểm theo sơ đồ có sẵn thế nào",
+        "SH350i ngắt động cơ do chân chống sau khi dắt theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/thue-xe/2026/10/07/xe-thue-bi-ket-chan-chong-giua-duong/"
+      ],
+      "subtopic": "xe-sh350i-mat-phan-hoi-khi-chan-chong-xuong-ghi-dieu-kien-kiem-theo-so-do-co-san",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c9f3edd345e5",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "SH350i bấm đề mà màn hình tối, nói rõ khóa, bình hay đèn theo dữ kiện nào?",
+      "intent": "Dẫn luồng xử lý không khởi động, ghi tình trạng nguồn và phản ứng thiết bị, không kết luận linh kiện nếu chưa được kiểm.",
+      "kw": "SH350i phân loại khởi động không lên màn hình",
+      "kw2": [
+        "SH350i bấm đề mà màn hình tối, nói rõ khóa, bình hay đèn theo dữ kiện nào",
+        "SH350i phân loại khởi động không lên màn hình theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/hoi-dap/2026/10/16/xe-may-dien-thue-bat-khoa-nhung-khong-len-nguon-man-hinh-toi-den-kiem-tra-theo-t/"
+      ],
+      "subtopic": "sh350i-bam-de-ma-man-hinh-toi-noi-ro-khoa-binh-hay-den-theo-du-kien-nao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f04b1c4318fc",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "LEAD báo nhiệt trong lúc đỗ và đèn đuôi vẫn sáng, lưu hai dấu hiệu sao cho không nhầm nguyên nhân?",
+      "intent": "Phân biệt hai vị trí hiển thị và tình trạng động cơ theo sổ, hướng dẫn báo theo mốc, không tự kiểm lúc nóng.",
+      "kw": "Lead ABS đèn phanh và nhiệt xuất hiện lúc đỗ",
+      "kw2": [
+        "LEAD báo nhiệt trong lúc đỗ và đèn đuôi vẫn sáng, lưu hai dấu hiệu sao cho không nhầm nguyên nhân",
+        "Lead ABS đèn phanh và nhiệt xuất hiện lúc đỗ theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-lead-abs-doc-bang-khac-biet-theo-phien-ban/"
+      ],
+      "subtopic": "lead-bao-nhiet-trong-luc-do-va-den-duoi-van-sang-luu-hai-dau-hieu-sao-cho-khong",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-885ab887cd6b",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Yên LEAD khó chốt sau khi chất đồ, đọc mục hộc dưới yên và xác nhận khóa ra sao?",
+      "intent": "Tra mục mở và đóng yên; phân biệt đồ vướng với vấn đề cơ cấu theo quan sát. Không ép yên bằng lực.",
+      "kw": "Lead ABS lẫy yên không khớp sau khi thêm đồ",
+      "kw2": [
+        "Yên LEAD khó chốt sau khi chất đồ, đọc mục hộc dưới yên và xác nhận khóa ra sao",
+        "Lead ABS lẫy yên không khớp sau khi thêm đồ theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/06/honda-lead-abs-doc-bang-khac-biet-theo-phien-ban/"
+      ],
+      "subtopic": "yen-lead-kho-chot-sau-khi-chat-do-doc-muc-hoc-duoi-yen-va-xac-nhan-khoa-ra-sao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f4f737f025cd",
+      "child_id": "C-XE-KHAC-PHUC",
+      "title": "Thấy vết khô quanh khu vực làm mát LEAD, ghi vị trí và thời điểm nào trước khi báo thợ?",
+      "intent": "Dựa mục kiểm máy nguội và tìm hư hỏng; phân biệt quan sát bên ngoài với kiểm áp. Không mở nắp lúc nóng.",
+      "kw": "Lead ABS két nước có dấu bẩn màu",
+      "kw2": [
+        "Thấy vết khô quanh khu vực làm mát LEAD, ghi vị trí và thời điểm nào trước khi báo thợ",
+        "Lead ABS két nước có dấu bẩn màu theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xu-ly-su-co-xe/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/dong-luong-nuoc-lam-mat-lead-abs-phan-biet-binh-du-tru-va-toan-he-thong-ra-sao/"
+      ],
+      "subtopic": "thay-vet-kho-quanh-khu-vuc-lam-mat-lead-ghi-vi-tri-va-thoi-diem-nao-truoc-khi-ba",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-7203d154e435",
+      "child_id": "C-XE-GA",
+      "title": "Các mã Vario 160 trên cùng sách dùng bộ phanh khác, xác định mục nào phù hợp với chiếc nhận?",
+      "intent": "Đọc mã xe và hình khối phanh, đặt câu hỏi cho người bàn giao để không áp phần ABS/CBS sai bản.",
+      "kw": "Vario 160 kiểm dòng phanh trước và sau trong sổ",
+      "kw2": [
+        "Các mã Vario 160 trên cùng sách dùng bộ phanh khác, xác định mục nào phù hợp với chiếc nhận",
+        "Vario 160 kiểm dòng phanh trước và sau trong sổ theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-vario-160-ban-nao-co-abs-doc-ma-acb160-ra-sao/"
+      ],
+      "subtopic": "cac-ma-vario-160-tren-cung-sach-dung-bo-phanh-khac-xac-dinh-muc-nao-phu-hop-voi",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-32649a896631",
+      "child_id": "C-XE-GA",
+      "title": "Đọc bảng đèn Vario 160, khi nào phải hỏi cả cụm thay vì hỏi công suất bóng?",
+      "intent": "Tra dòng đèn và mục cháy bóng, xác định nội dung có ghi LED, ghi vị trí hỏng cho xưởng.",
+      "kw": "Vario 160 công suất hai đèn vị trí khác nhau",
+      "kw2": [
+        "Đọc bảng đèn Vario 160, khi nào phải hỏi cả cụm thay vì hỏi công suất bóng",
+        "Vario 160 công suất hai đèn vị trí khác nhau theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/future-125-fi-dung-den-pha-led-nhung-bong-nao-van-co-cong-suat-w-ghi-trong-so/"
+      ],
+      "subtopic": "doc-bang-den-vario-160-khi-nao-phai-hoi-ca-cum-thay-vi-hoi-cong-suat-bong",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-89cc01400051",
+      "child_id": "C-XE-GA",
+      "title": "Đổi màn Vario 125 nhưng số km đổi, đọc trường nào để ghi biên bản giao nhận?",
+      "intent": "Đối chiếu hình công tơ mét và hành trình; lưu ảnh có mốc thời gian, tránh tự đặt lại giá trị không thuộc mình.",
+      "kw": "Vario 125 chế độ đồng hồ tổng và hành trình sau khi nhận",
+      "kw2": [
+        "Đổi màn Vario 125 nhưng số km đổi, đọc trường nào để ghi biên bản giao nhận",
+        "Vario 125 chế độ đồng hồ tổng và hành trình sau khi nhận theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/"
+      ],
+      "subtopic": "doi-man-vario-125-nhung-so-km-doi-doc-truong-nao-de-ghi-bien-ban-giao-nhan",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-58621714c94c",
+      "child_id": "C-XE-GA",
+      "title": "Vario 125 báo trạng thái khóa và thiết bị cùng lúc, đọc riêng chỉ báo trên xe với đèn trên thiết bị?",
+      "intent": "Tra báo khóa theo bản sổ. Nhận diện kết quả ở xe và trên thiết bị để báo xưởng an toàn.",
+      "kw": "Vario 125 hiển thị đèn pin thiết bị khi mở",
+      "kw2": [
+        "Vario 125 báo trạng thái khóa và thiết bị cùng lúc, đọc riêng chỉ báo trên xe với đèn trên thiết bị",
+        "Vario 125 hiển thị đèn pin thiết bị khi mở theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/honda-vario-125-hien-so-v-va-den-binh-doc-khac-nhau-the-nao/"
+      ],
+      "subtopic": "vario-125-bao-trang-thai-khoa-va-thiet-bi-cung-luc-doc-rieng-chi-bao-tren-xe-voi",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-7effce683785",
+      "child_id": "C-XE-GA",
+      "title": "SH Mode có thông báo ở vùng cảnh báo và biểu tượng riêng trên màn, nên chụp phần nào?",
+      "intent": "Mở hình bảng đồng hồ đúng phiên bản màn, phân biệt phần thông báo với đèn báo, lưu ảnh lúc đứng yên.",
+      "kw": "SH Mode thanh trạng thái và vùng biểu tượng cảnh báo",
+      "kw2": [
+        "SH Mode có thông báo ở vùng cảnh báo và biểu tượng riêng trên màn, nên chụp phần nào",
+        "SH Mode thanh trạng thái và vùng biểu tượng cảnh báo theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/11/canh-bao-nhiet-nuoc-lam-mat-sh-mode-co-giong-bieu-tuong-canh-bao-phun-xang/"
+      ],
+      "subtopic": "sh-mode-co-thong-bao-o-vung-canh-bao-va-bieu-tuong-rieng-tren-man-nen-chup-phan",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ac6232be5d87",
+      "child_id": "C-XE-GA",
+      "title": "Đồng hồ SH Mode có hành trình A và B, chọn số nào vào phiếu bàn giao khi cả hai vừa được đặt lại?",
+      "intent": "Tra cách đọc tổng quãng đường và hai bộ đếm. Ghi trạng thái trước và sau, giữ riêng số do người dùng tự theo dõi.",
+      "kw": "SH Mode tổng quãng đường sau hai lần đặt lại",
+      "kw2": [
+        "Đồng hồ SH Mode có hành trình A và B, chọn số nào vào phiếu bàn giao khi cả hai vừa được đặt lại",
+        "SH Mode tổng quãng đường sau hai lần đặt lại theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/07/vi-sao-honda-sh-mode-tu-dat-lai-hanh-trinh-a-sau-khi-do-xang/"
+      ],
+      "subtopic": "dong-ho-sh-mode-co-hanh-trinh-a-va-b-chon-so-nao-vao-phieu-ban-giao-khi-ca-hai-v",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0aae87bdfe9e",
+      "child_id": "C-XE-GA",
+      "title": "SH Mode vào bãi tối thấy màn hình sáng khác, tra chỉnh sáng trước khi hỏi lỗi bảng đồng hồ?",
+      "intent": "Dựa phần cài đặt đúng loại màn. Dùng điều kiện xe đứng để kiểm và giữ trạng thái ngày/đêm trước khi kết luận.",
+      "kw": "SH Mode mục độ sáng màn hình theo phiên bản",
+      "kw2": [
+        "SH Mode vào bãi tối thấy màn hình sáng khác, tra chỉnh sáng trước khi hỏi lỗi bảng đồng hồ",
+        "SH Mode mục độ sáng màn hình theo phiên bản theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/xe-ga/",
+        "/xe-may/",
+        "/xe-may/2026/12/10/dong-ho-sh-mode-mat-dong-vong-tua-sau-khi-doi-giao-dien/"
+      ],
+      "subtopic": "sh-mode-vao-bai-toi-thay-man-hinh-sang-khac-tra-chinh-sang-truoc-khi-hoi-loi-ban",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-fcabd2181b10",
+      "child_id": "C-BAO-DUONG",
+      "title": "Bảng bảo dưỡng xe ga có chữ K và V, phân biệt lần kiểm với lần vệ sinh khi xem phiếu?",
+      "intent": "Dẫn chú giải của mẫu Air Blade và ví dụ hai hạng mục trong một kỳ. Lưu công việc thực tế thay vì suy đã làm cả nhóm.",
+      "kw": "đọc biểu tượng vệ sinh và kiểm trên bảng bảo dưỡng xe ga",
+      "kw2": [
+        "Bảng bảo dưỡng xe ga có chữ K và V, phân biệt lần kiểm với lần vệ sinh khi xem phiếu",
+        "đọc biểu tượng vệ sinh và kiểm trên bảng bảo dưỡng xe ga theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/"
+      ],
+      "subtopic": "bang-bao-duong-xe-ga-co-chu-k-va-v-phan-biet-lan-kiem-voi-lan-ve-sinh-khi-xem-ph",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c1237a117437",
+      "child_id": "C-BAO-DUONG",
+      "title": "Xích mới nhưng nhông trước và sau còn cũ, đọc mục kiểm trong sổ để hỏi cả bộ thế nào?",
+      "intent": "So dữ kiện mắt xích và hình răng nhông, chỉ người dùng ghi nhận tình trạng với thợ, không tự tháo.",
+      "kw": "lựa chọn bộ nhông theo dấu mòn hai đầu",
+      "kw2": [
+        "Xích mới nhưng nhông trước và sau còn cũ, đọc mục kiểm trong sổ để hỏi cả bộ thế nào",
+        "lựa chọn bộ nhông theo dấu mòn hai đầu theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/nhong-xich-dia-xe-so-khi-nao-phai-thay-ca-bo-thay-vi-chi-cang-xich/"
+      ],
+      "subtopic": "xich-moi-nhung-nhong-truoc-va-sau-con-cu-doc-muc-kiem-trong-so-de-hoi-ca-bo-the",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9c9a833a05a1",
+      "child_id": "C-BAO-DUONG",
+      "title": "Vision chạy quãng ngắn cả năm, mốc dầu truyền động theo ngày ghi ở đâu trên phiếu?",
+      "intent": "Tra dòng dầu truyền động theo thời gian và tách lịch theo km của các việc khác, giữ ngày đã làm để chọn mốc.",
+      "kw": "kiểm hạn dầu truyền động theo thời gian quãng ngắn",
+      "kw2": [
+        "Vision chạy quãng ngắn cả năm, mốc dầu truyền động theo ngày ghi ở đâu trên phiếu",
+        "kiểm hạn dầu truyền động theo thời gian quãng ngắn theo sổ xe"
+      ],
+      "links": [
+        "/xe-may/bao-duong-xe/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/quang-ngan-trong-noi-thanh-xe-dap-dien-di-bo-hay-goi-xe-cong-nghe/"
+      ],
+      "subtopic": "vision-chay-quang-ngan-ca-nam-moc-dau-truyen-dong-theo-ngay-ghi-o-dau-tren-phieu",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-487e3deaa32c",
+      "child_id": "C-GPLX",
+      "title": "Giấy cho phép tổ chức sát hạch ghi số người theo hạng, thí sinh xác nhận phần nào trên danh sách?",
+      "intent": "Dẫn Điều 9 và mẫu quyết định, tách giấy tổ chức, danh sách dự thi và giấy tờ cá nhân. Chỉ cách liên hệ nơi nhận hồ sơ.",
+      "kw": "đối chiếu hạng A1 trên giấy cho phép sát hạch",
+      "kw2": [
+        "Giấy cho phép tổ chức sát hạch ghi số người theo hạng, thí sinh xác nhận phần nào trên danh sách",
+        "đối chiếu hạng A1 trên giấy cho phép sát hạch theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/20/hoc-bang-a1-o-ha-noi-tu-nam-2025-co-so-dao-tao-do-nganh-xay-dung-quan-ly-sat-hac/"
+      ],
+      "subtopic": "giay-cho-phep-to-chuc-sat-hach-ghi-so-nguoi-theo-hang-thi-sinh-xac-nhan-phan-nao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+{
+  "_meta": {
+    "created": "2026-12-11",
+    "reviewed_against": "bf1a3884d2e43d2a2453016719149d2b2e8a8d83",
+    "source": "Đối chiếu matrix hiện hành, sổ xe, nguồn quản lý và kho BLOG 10K",
+    "source_references": {
+      "codex-refill-1211-9774a5eef111": {
+        "candidate_id": "codex-refill-1211-9774a5eef111",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.193 BLG-01481 Bảo hiểm tai nạn cho người đi xe máy thuê nên mua không | 0.185 BLG-04842 Đi ngang một vụ tai nạn giao thông trên phố Hà Nội: người có mặt được luật yêu cầu làm những gì | 0.173 BLG-06298 Chở người bị thương đi cấp cứu bằng xe máy thuê: nghĩa vụ theo Điều 80 và khoản hỗ trợ từ Quỹ giảm thiểu thiệt hại | 0.132 BLG-04449 Gây va chạm, tai nạn khi trong người có cồn: trách nhiệm hình sự và dân sự nặng hơn thế nào",
+        "nearest_workbook": "0.123 TDE-3169 Bàn giao thông tin về thông báo hỗ trợ từ ứng dụng kết nối xe khi đổi người phụ trách | 0.117 TDE-2984 Bảo hiểm tai nạn xe máy có bắt buộc không?"
+      },
+      "codex-refill-1211-2d145d32fd7b": {
+        "candidate_id": "codex-refill-1211-2d145d32fd7b",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.098 BLG-02480 Cửa hàng đưa mẫu xe khác lúc hẹn: nên hỏi và xác nhận gì trước khi nhận | 0.094 BLG-01886 Gửi xe máy ở Nội Bài khi bay chuyến trong nước | 0.093 BLG-02905 Nhận xe ở Long Biên rồi đi đường dài: hướng nào ra khỏi Hà Nội thuận nhất | 0.091 BLG-02939 Xe thuê chết máy ngay chỗ đường sắt cắt ngang: ưu tiên rời khỏi đường ray",
+        "nearest_workbook": "0.107 TDE-2421 Xác nhận người nhận xe khi chủ vắng: xử lý khi thông tin hai bên ghi khác nhau | 0.105 TDE-0622 Sau sinh đi xe máy được không?"
+      },
+      "codex-refill-1211-c4f7a12ecfba": {
+        "candidate_id": "codex-refill-1211-c4f7a12ecfba",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.281 BLG-06666 Bốn bài thực hành xe gắn máy an toàn cho học sinh gồm những gì? | 0.177 BLG-06697 Cam kết giao xe cho học sinh gồm trách nhiệm nào của gia đình? | 0.140 BLG-05822 Va chạm với học sinh đi xe đạp điện gần cổng trường khi đang lái xe thuê: liên lạc phụ huynh và báo cửa hàng | 0.129 BLG-06319 Xe 50cc có phải kiểm định khí thải ở Hà Nội không: lộ trình riêng của xe gắn máy theo Quyết định 13/2026/QĐ-TTg",
+        "nearest_workbook": "0.135 TDE-0780 Xe 50cc có phải xe gắn máy không? | 0.124 TDE-1730 Biển cấm xe gắn máy có cấm xe máy không?"
+      },
+      "codex-refill-1211-8a240f2ce148": {
+        "candidate_id": "codex-refill-1211-8a240f2ce148",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2024-tt-bgtvt-43387.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.142 BLG-04582 Chữ, số và hình vẽ sơn trên mặt đường: đọc ký hiệu tốc độ, loại xe và hình xe máy trên từng làn | 0.136 BLG-06199 Hình thoi trắng sơn trên mặt đường giữa phố: vạch báo sắp đến lối người đi bộ qua đường, xe máy phải làm gì | 0.123 BLG-06388 Chữ R và dấu X lớn sơn trên mặt đường trước đường ngang không người gác: vạch 7.7 báo gì và xe máy phải làm gì | 0.109 BLG-01856 Gặp vệt dầu loang trên mặt đường sau xe tải: né và phanh thế nào",
+        "nearest_workbook": "0.093 BLG-06388 Chữ R và dấu X lớn sơn trên mặt đường trước đường ngang không người gác: vạch 7.7 báo gì và xe máy phải làm gì | 0.081 TDE-0197 Ví dụ đọc hồ sơ có phụ lục đổi mẫu xe giữa kỳ từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-fb425bff3534": {
+        "candidate_id": "codex-refill-1211-fb425bff3534",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/phat-hien-cung-truong-lac-tai-hoang-thanh-thang-long/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.216 BLG-06704 Chữ trên bát khai quật ở 18 Hoàng Diệu giúp nhận diện cung nào? | 0.139 BLG-06642 Mảnh gốm Ai Cập ở Hoàng thành cho biết gì về giao thương? | 0.119 BLG-06874 Ở Hoàng thành, giếng gạch và giếng đất trong hồ sơ khảo cổ khác nhau ra sao? | 0.093 BLG-06643 Lá đề chim phượng thời Lý ở Hoàng thành có hình thế nào?",
+        "nearest_workbook": "0.072 TDE-1755 Hồ sơ quản lý xe điện mất kết nối: đọc thế nào để khỏi hiểu sai? | 0.070 TDE-0052 Quyền vị trí theo phiên: đọc thế nào để khỏi hiểu sai?"
+      },
+      "codex-refill-1211-b59e1e7eb1b9": {
+        "candidate_id": "codex-refill-1211-b59e1e7eb1b9",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/gom-su-ai-cap-duoc-tim-thay-tai-hoang-thanh-thang-long-noi-nen-dieu-gi/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.226 BLG-06642 Mảnh gốm Ai Cập ở Hoàng thành cho biết gì về giao thương? | 0.219 BLG-00663 Đến Hoàng thành Thăng Long bằng xe máy: gửi xe và đường đi | 0.202 BLG-00664 Kinh nghiệm ghé thăm Hoàng thành Thăng Long nửa ngày | 0.199 BLG-00665 Những lưu ý khi chạy xe quanh Hoàng thành Thăng Long",
+        "nearest_workbook": "0.054 TDE-0346 Mô tả lỗi về hồ sơ quản lý xe điện mất kết nối để bộ phận hỗ trợ dễ kiểm tra | 0.054 BLG-06360 Qua công trường nút giao Vành đai 3,5 trên Đại lộ Thăng Long đến hết 2026: đường gom bị rào, xe máy được dẫn đi đâu"
+      },
+      "codex-refill-1211-2d811e57aee9": {
+        "candidate_id": "codex-refill-1211-2d811e57aee9",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/hau-lau-dau-tich-kien-truc-doc-dao-trong-hoang-thanh-thang-long/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.177 BLG-06571 Hậu Lâu, Tĩnh Bắc Lâu và Lầu Công chúa cùng chỉ nơi nào? | 0.136 BLG-06874 Ở Hoàng thành, giếng gạch và giếng đất trong hồ sơ khảo cổ khác nhau ra sao? | 0.113 BLG-06642 Mảnh gốm Ai Cập ở Hoàng thành cho biết gì về giao thương? | 0.105 BLG-06577 Đầu Rồng thời Trần ở Hoàng thành: nhận ra trong ảnh nào?",
+        "nearest_workbook": "0.072 TDE-2700 Đội công trình phải giữ vé trong cổng: nên ghi gì trong nhật ký sử dụng xe? | 0.065 TDE-0743 Đội công trình phải giữ vé trong cổng: chọn xe theo lịch và nhu cầu sử dụng"
+      },
+      "codex-refill-1211-61e717a7e20d": {
+        "candidate_id": "codex-refill-1211-61e717a7e20d",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/do-gom-trong-hoang-thanh-thang-long-gom-thoi-tran/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.203 BLG-06577 Đầu Rồng thời Trần ở Hoàng thành: nhận ra trong ảnh nào? | 0.174 BLG-06642 Mảnh gốm Ai Cập ở Hoàng thành cho biết gì về giao thương? | 0.137 BLG-06706 Thạp nắp hoa sen thuộc nhóm gốm hoa nâu thời Trần nào? | 0.120 BLG-06874 Ở Hoàng thành, giếng gạch và giếng đất trong hồ sơ khảo cổ khác nhau ra sao?",
+        "nearest_workbook": "0.098 blog10k-20261129-0127 Mô-men siết trong sổ xe: đọc N·m và xác định đúng vị trí | 0.067 TDE-0993 Ví dụ đọc hồ sơ có biên bản ghi hiện trạng của người nhận thay từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-cd983115a28c": {
+        "candidate_id": "codex-refill-1211-cd983115a28c",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/do-gom-trong-hoang-thanh-thang-long-gom-thoi-le/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.150 BLG-06642 Mảnh gốm Ai Cập ở Hoàng thành cho biết gì về giao thương? | 0.144 BLG-06577 Đầu Rồng thời Trần ở Hoàng thành: nhận ra trong ảnh nào? | 0.144 BLG-06643 Lá đề chim phượng thời Lý ở Hoàng thành có hình thế nào? | 0.142 BLG-06874 Ở Hoàng thành, giếng gạch và giếng đất trong hồ sơ khảo cổ khác nhau ra sao?",
+        "nearest_workbook": "0.118 TDE-0646 Khi gặp rơm hoặc lá khô dồn sát lề, dấu hiệu nào giúp chọn điểm dừng? | 0.090 TDE-0094 Lịch sử sử dụng điện trong ứng dụng: đọc thế nào để khỏi hiểu sai?"
+      },
+      "codex-refill-1211-1613c731f1d5": {
+        "candidate_id": "codex-refill-1211-1613c731f1d5",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/phat-hien-moi-ve-mui-ten-dong-thanh-co-loa/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.255 BLG-06711 Mũi tên đồng Cổ Loa cho phép hiểu gì về chuyện nỏ thần? | 0.150 BLG-00392 Thành Cổ Loa bằng xe máy | 0.125 BLG-01053 Đi thành Cổ Loa bằng xe máy: cung đường và lưu ý chạy xe | 0.116 BLG-06874 Ở Hoàng thành, giếng gạch và giếng đất trong hồ sơ khảo cổ khác nhau ra sao?",
+        "nearest_workbook": "0.088 TDE-0917 Ví dụ đọc hồ sơ có dấu hiệu hồ sơ có bản giấy và bản điện tử từ đầu đến lúc xác nhận | 0.087 TDE-0071 Ví dụ đọc hồ sơ có lịch sử phần mềm đồng hồ xe điện từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-f8a53a129e57": {
+        "candidate_id": "codex-refill-1211-f8a53a129e57",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/co-loa-duoi-thoi-vuong-ngo-quyen/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.200 BLG-06649 Vì sao Cổ Loa được gọi là kinh đô của Ngô Quyền sau Âu Lạc? | 0.169 BLG-02999 Thuê xe máy một ngày đi Cổ Loa và Đông Anh: thành cổ, đền An Dương Vương và đường đi qua cầu | 0.148 BLG-02265 Thành Cổ Loa bằng xe máy từ nội thành: đường đi và nên ghé những điểm nào | 0.145 BLG-00392 Thành Cổ Loa bằng xe máy",
+        "nearest_workbook": "0.068 TDE-1334 Khi gặp ngõ nhỏ thoát nước kém, dấu hiệu nào giúp chọn điểm dừng? | 0.067 TDE-1277 Khi gặp mặt cầu có gờ nối, dấu hiệu nào giúp chọn điểm dừng?"
+      },
+      "codex-refill-1211-e573f40657ec": {
+        "candidate_id": "codex-refill-1211-e573f40657ec",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-ho-hoan-kiem-va-den-ngoc-son-2978"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.278 BLG-01235 Đến Đền Ngọc Sơn bằng xe máy: gửi xe và đường đi | 0.235 BLG-01237 Những lưu ý khi chạy xe quanh Đền Ngọc Sơn | 0.217 BLG-01236 Kinh nghiệm ghé thăm Đền Ngọc Sơn nửa ngày | 0.206 BLG-06879 Mặt nghiên đá qua cổng Đài Nghiên nhìn thấy từ phần nào của lối vào đền Ngọc Sơn?",
+        "nearest_workbook": "0.071 TDE-0384 Đọc bản đồ trước khi đến đường trong ngõ có nhiều cửa cuốn | 0.069 TDE-3060 Đến gần đường trong ngõ có nhiều cửa cuốn: quan sát trước điểm nào?"
+      },
+      "codex-refill-1211-b1cc9ed5cb61": {
+        "candidate_id": "codex-refill-1211-b1cc9ed5cb61",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-danh-lam-thang-canh-ho-hoan-kiem-va-den-ngoc-son-2978"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.144 BLG-00693 Đến Khu Hồ Gươm và Tháp Rùa bằng xe máy: gửi xe và đường đi | 0.135 BLG-00695 Những lưu ý khi chạy xe quanh Khu Hồ Gươm và Tháp Rùa | 0.134 BLG-00694 Kinh nghiệm ghé thăm Khu Hồ Gươm và Tháp Rùa nửa ngày | 0.097 BLG-04004 Làng quan họ Diềm bằng xe máy: đền Vua Bà, giếng Ngọc và nghe quan họ ở Viêm Xá, Bắc Ninh",
+        "nearest_workbook": "0.074 blog10k-20261129-0135 Dùng Hà Nội Go để xác minh điểm đến và lối vào làng nghề | 0.068 TDE-0346 Mô tả lỗi về hồ sơ quản lý xe điện mất kết nối để bộ phận hỗ trợ dễ kiểm tra"
+      },
+      "codex-refill-1211-69b99c91a24f": {
+        "candidate_id": "codex-refill-1211-69b99c91a24f",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/den-quan-thanh-tran-bac-thanh-thang-long/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.240 BLG-06880 Hồ Trúc Bạch và Hồ Tây nhìn từ đường Thanh Niên, mốc nào trên bản đồ chỉ hai phía khác nhau? | 0.215 BLG-01251 Đến đền Quán Thánh bằng xe máy: gửi xe và đường đi | 0.174 BLG-06882 Tượng Trấn Vũ và tấm biển Trấn Bắc, đi tới đền Quán Thánh cần phân biệt hai tên nào? | 0.169 BLG-01321 Đi xe máy qua đường Thanh Niên và hồ Trúc Bạch: vòng đi và gửi xe",
+        "nearest_workbook": "0.124 TDE-2589 Cách lưu bằng chứng liên quan đến tên phường ghi khác nhau trên hai hồ sơ để sau này dễ tìm | 0.122 TDE-0727 Ví dụ đọc hồ sơ có tên phường ghi khác nhau trên hai hồ sơ từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-8de4510724d1": {
+        "candidate_id": "codex-refill-1211-8de4510724d1",
+        "official_sources": [
+          "https://hanoi.gov.vn/nhip-song-thu-do/dinh-huong-quy-hoach-phat-trien-khu-vuc-ho-tay-42741813.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.192 BLG-06881 Ký hiệu A6 trên bản điều chỉnh quy hoạch Hồ Tây nói gì về khu vực quanh hồ? | 0.119 BLG-01327 Đến chùa Vạn Niên ven hồ Tây bằng xe máy: gửi xe và giờ lễ | 0.113 BLG-06629 Xem bản vẽ quy hoạch ga S14.19 tại nhà văn hóa nào? | 0.105 BLG-06896 Đi từ Nội Bài về Đại Lải, phân biệt đường dự kiến xây mới và tuyến đang đi ở đâu?",
+        "nearest_workbook": "0.130 TDE-2304 Biên bản ghi hiện trạng của người nhận thay: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.106 TDE-1219 Đọc bản đồ trước khi đến đoạn đường ven hồ có dải phân cách thấp"
+      },
+      "codex-refill-1211-756427987d6c": {
+        "candidate_id": "codex-refill-1211-756427987d6c",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/chua-mach-trang-quang-linh-tu-2/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.233 BLG-06647 Ở Mạch Tràng, từ đình sang chùa Quang Linh nhìn hướng nào? | 0.182 BLG-00392 Thành Cổ Loa bằng xe máy | 0.153 BLG-06710 Lò gạch ngói Cổ Loa được phát hiện ở phần nào của Mạch Tràng? | 0.146 BLG-01053 Đi thành Cổ Loa bằng xe máy: cung đường và lưu ý chạy xe",
+        "nearest_workbook": "0.060 TDE-2010 Chọn nhãn liên hệ trên chìa khóa theo khí hậu và quãng đường sử dụng | 0.060 TDE-2238 Chọn thùng gắn kẹp nhanh theo khí hậu và quãng đường sử dụng"
+      },
+      "codex-refill-1211-51279a2d91ac": {
+        "candidate_id": "codex-refill-1211-51279a2d91ac",
+        "official_sources": [
+          "https://hoangthanhthanglong.vn/chua-quan-am-quan-am-tu/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.181 BLG-06644 Thượng Lão ở Xuân Canh là tên đình hay tên chùa? | 0.079 BLG-05404 Bảo dưỡng, sửa chữa và thay phụ tùng khác nhau ra sao: người thuê xe hiểu để hỏi tiệm đúng câu, báo đủ ý | 0.076 BLG-06742 Trung Am từ và Trình Quốc Công là hai mặt của cổng nào? | 0.075 BLG-00402 Thuê xe máy khi xe riêng đang sửa chữa",
+        "nearest_workbook": "0.071 TDE-0365 Chia sẻ thông tin về dấu hiệu hồ sơ có bản giấy và bản điện tử: giữ lại phần nào cho đúng mục đích? | 0.071 TDE-2798 Chia sẻ thông tin về lịch sử phiên bản báo giá: giữ lại phần nào cho đúng mục đích?"
+      },
+      "codex-refill-1211-96e18df611da": {
+        "candidate_id": "codex-refill-1211-96e18df611da",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-co-do-hoa-lu-2952"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.235 BLG-02685 Cố đô Hoa Lư bằng xe máy: đền vua Đinh, vua Lê và cách ghép với Tràng An | 0.134 BLG-06892 Đền Đinh có cửa Đông và đường sang động Am Tiên, nên tách chuyến ghé hai điểm thế nào? | 0.109 BLG-00620 Mất bằng lái xe máy: xin cấp lại thế nào | 0.099 BLG-00902 Thuê xe máy cho người từ tỉnh ra Hà Nội công tác",
+        "nearest_workbook": "0.088 TDE-1723 Cầu chì nhánh đèn vừa được thay: đối chiếu những mục nào trên phiếu sửa? | 0.067 TDE-0587 Ví dụ đọc hồ sơ có ghi nhận km khi đổi xe giữa kỳ từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-980595d097bb": {
+        "candidate_id": "codex-refill-1211-980595d097bb",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-con-son-kiep-bac-2954"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.233 BLG-06897 Chùa Côn Sơn có tên chùa Hun, còn Thanh Hư động nằm về phía nào khi lập tuyến? | 0.114 BLG-00797 Chạy xe máy từ Hà Nội lên Côn Sơn - Kiếp Bạc | 0.109 BLG-06904 Đi đền Trần Nam Định rồi sang chùa Phổ Minh, cần phân biệt tháp với ba đền trong cụm ra sao? | 0.109 BLG-00798 Kinh nghiệm đường đến Côn Sơn - Kiếp Bạc: xăng và nghỉ",
+        "nearest_workbook": "0.087 TDE-3141 Đèn pha LED nguyên cụm: tra vị trí và vai trò trong sơ đồ điện xe máy | 0.087 TDE-0887 Ổ USB nguyên bản: tra vị trí và vai trò trong sơ đồ điện xe máy"
+      },
+      "codex-refill-1211-05b49ce3f89d": {
+        "candidate_id": "codex-refill-1211-05b49ce3f89d",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-keo-huyen-vu-thu-tinh-thai-binh-2964"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.277 BLG-02689 Chùa Keo Thái Bình hay chùa Keo Hành Thiện: đi xe máy từ Hà Nội chọn nơi nào | 0.117 BLG-06590 Hai tam quan chùa Keo Vũ Thư nằm hai bên hồ nào? | 0.110 BLG-06580 Đình Thái Bình và chùa Diên Phúc: nhận đúng hai cổng ở gần đê | 0.096 BLG-06726 “Tứ thủy quy đường” ở chùa Chuông mô tả phần nào của kiến trúc?",
+        "nearest_workbook": "0.083 TDE-3304 Đọc tốc độ trung bình có dừng trong tài liệu hãng: phải xem điều kiện gì? | 0.079 TDE-2247 Ảnh chụp xác nhận trả xe: đối chiếu bằng nguồn nào trước khi xác nhận?"
+      },
+      "codex-refill-1211-de210e03b650": {
+        "candidate_id": "codex-refill-1211-de210e03b650",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-but-thap-huyen-thuan-thanh-tinh-bac-ninh-2980"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.178 BLG-06591 Tích Thiện am và tháp Cửu phẩm ở chùa Bút Tháp nằm đâu? | 0.176 BLG-05116 Yamaha Sirius đi chùa Dâu, chùa Bút Tháp ở Thuận Thành: đường liên tỉnh, đường làng và gửi xe cổng chùa | 0.168 BLG-05601 Xe 50cc sang Thuận Thành viếng chùa Dâu, chùa Bút Tháp: quãng đường sang Bắc Ninh, đường tỉnh và chỗ nghỉ | 0.156 BLG-02213 Thuê xe máy một ngày đi Bắc Ninh: Đền Đô, chùa Bút Tháp, làng tranh Đông Hồ",
+        "nearest_workbook": "0.102 TDE-1308 Đọc tốc độ tối đa trên thử nghiệm trong tài liệu hãng: phải xem điều kiện gì? | 0.080 TDE-2163 Ghi tốc độ tối đa trên thử nghiệm trong phiếu giao nhận hoặc chạy thử"
+      },
+      "codex-refill-1211-2029ca4d399a": {
+        "candidate_id": "codex-refill-1211-2029ca4d399a",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-but-thap-huyen-thuan-thanh-tinh-bac-ninh-2980"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.190 BLG-06591 Tích Thiện am và tháp Cửu phẩm ở chùa Bút Tháp nằm đâu? | 0.189 BLG-05116 Yamaha Sirius đi chùa Dâu, chùa Bút Tháp ở Thuận Thành: đường liên tỉnh, đường làng và gửi xe cổng chùa | 0.175 BLG-05601 Xe 50cc sang Thuận Thành viếng chùa Dâu, chùa Bút Tháp: quãng đường sang Bắc Ninh, đường tỉnh và chỗ nghỉ | 0.173 BLG-02213 Thuê xe máy một ngày đi Bắc Ninh: Đền Đô, chùa Bút Tháp, làng tranh Đông Hồ",
+        "nearest_workbook": "0.067 TDE-1134 Cầu chì chính: tra vị trí và vai trò trong sơ đồ điện xe máy | 0.066 TDE-1454 Cơ cấu sang số truyền lực ở đoạn nào của hệ thống?"
+      },
+      "codex-refill-1211-49dd57eaa1e3": {
+        "candidate_id": "codex-refill-1211-49dd57eaa1e3",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-dau-huyen-thuan-thanh-tinh-bac-ninh-2981"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.199 BLG-02681 Chùa Dâu và thành cổ Luy Lâu bằng xe máy từ Hà Nội: một buổi ở Thuận Thành | 0.099 BLG-06898 Tháp Hòa Phong ở chùa Dâu có trùng tên tháp bên hồ Hoàn Kiếm không? | 0.091 BLG-01201 Chở đồ đi lễ chùa đầu năm trên xe máy | 0.088 BLG-06582 Chợ Tó, đền Tó và chùa Tó: hỏi đường theo tên nào?",
+        "nearest_workbook": "0.089 TDE-0095 Theo dõi hồ sơ lỗi xuất hiện khi xe nguội qua nhiều lần sử dụng xe | 0.078 TDE-1452 Người nhận xe thay cần xem gì về hồ sơ lỗi xuất hiện khi xe nguội?"
+      },
+      "codex-refill-1211-1ddb7ee68fc2": {
+        "candidate_id": "codex-refill-1211-1ddb7ee68fc2",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-chua-dau-huyen-thuan-thanh-tinh-bac-ninh-2981"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.317 BLG-06592 Tháp Hòa Phong ở chùa Dâu vì sao còn ba tầng? | 0.295 BLG-06898 Tháp Hòa Phong ở chùa Dâu có trùng tên tháp bên hồ Hoàn Kiếm không? | 0.204 BLG-03409 Tháp Hòa Phong và Bưu điện Bờ Hồ: dạo phía đông Hồ Gươm bằng xe máy và chỗ dừng | 0.119 BLG-03461 Chùa Đậu ở Thường Tín bằng xe máy: đi theo quốc lộ 1A cũ và lưu ý khi vào chùa",
+        "nearest_workbook": "0.082 TDE-1134 Cầu chì chính: tra vị trí và vai trò trong sơ đồ điện xe máy | 0.078 TDE-1552 Bộ chỉnh lưu xe máy: tra vị trí và vai trò trong sơ đồ điện xe máy"
+      },
+      "codex-refill-1211-0c850b20a4cc": {
+        "candidate_id": "codex-refill-1211-0c850b20a4cc",
+        "official_sources": [
+          "https://dsvh.gov.vn/chua-phat-tich-tinh-bac-ninh-3208"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.177 BLG-04002 Chùa Phật Tích Tiên Du bằng xe máy: tượng A Di Đà thời Lý, dãy linh thú đá và đường từ Hà Nội | 0.134 BLG-06901 Vạn Phúc tự ở núi Phật Tích khác làng lụa Vạn Phúc trên bản đồ cuối tuần thế nào? | 0.099 BLG-00305 Làm quen xe máy điện lần đầu nên biết gì | 0.098 BLG-01358 Thuê xe máy lần đầu nên hỏi gì cửa hàng qua tin nhắn",
+        "nearest_workbook": "0.082 TDE-2679 Pin xe máy điện VinFast bảo hành như thế nào? | 0.080 TDE-2396 Tổ giao hàng kết nối các trạm sạc khác hãng: chọn xe theo lịch và nhu cầu sử dụng"
+      },
+      "codex-refill-1211-a9a83d42d176": {
+        "candidate_id": "codex-refill-1211-a9a83d42d176",
+        "official_sources": [
+          "https://dsvh.gov.vn/van-mieu-mao-dien-tinh-hai-duong-3248"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.267 BLG-06594 Hai nhà bia Mao Điền dựng năm nào và khắc thông tin gì? | 0.252 BLG-04158 Thuê xe máy một ngày đi Văn Miếu Mao Điền theo quốc lộ 5: xem nhà bia tiến sĩ và tránh xe tải đường dài | 0.141 BLG-01435 Thăm Văn Miếu bằng xe máy thuê chỗ gửi xe ở đâu | 0.131 BLG-00660 Đến Văn Miếu - Quốc Tử Giám bằng xe máy: gửi xe và đường đi",
+        "nearest_workbook": "0.131 TDE-1089 Trước và sau một ca sử dụng, ghi gì về hồ sơ vận chuyển pin xe điện? | 0.103 TDE-0899 Trước và sau một ca sử dụng, ghi gì về BMS trên xe máy điện?"
+      },
+      "codex-refill-1211-1e6757212aa3": {
+        "candidate_id": "codex-refill-1211-1e6757212aa3",
+        "official_sources": [
+          "https://dsvh.gov.vn/dinh-tho-tang-tinh-vinh-phuc-3252"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.211 BLG-06595 Đình Thổ Tang: xem ván nong chạm ở phần mái nào? | 0.154 BLG-06885 Đại đình và hậu cung đình Lỗ Giao nối nhau ra sao trên mặt bằng chữ Đinh? | 0.109 BLG-01253 Ghé Bảo tàng Hồ Chí Minh bằng xe máy: gửi xe và giờ mở cửa | 0.097 BLG-01254 Trải nghiệm Bảo tàng Hồ Chí Minh: nên đi cùng ai và lúc nào",
+        "nearest_workbook": "0.070 TDE-0071 Ví dụ đọc hồ sơ có lịch sử phần mềm đồng hồ xe điện từ đầu đến lúc xác nhận | 0.069 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao"
+      },
+      "codex-refill-1211-d6c311be6c24": {
+        "candidate_id": "codex-refill-1211-d6c311be6c24",
+        "official_sources": [
+          "https://dsvh.gov.vn/dinh-tho-tang-tinh-vinh-phuc-3252"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.195 BLG-06595 Đình Thổ Tang: xem ván nong chạm ở phần mái nào? | 0.073 BLG-04713 Nghề thuốc Bắc ở Ninh Hiệp: tìm đình thờ tổ nghề và các hiệu thuốc cũ trong làng bằng xe máy | 0.073 BLG-05520 Đình Mông Phụ ở làng cổ Đường Lâm bằng xe máy: mua vé, gửi xe và xem ngôi đình thờ Tản Viên Sơn Thánh | 0.072 BLG-06835 Hồ sơ thi A1 thiếu số định danh, cần sửa trước khi chốt danh sách hay chờ kết quả?",
+        "nearest_workbook": "0.084 TDE-1925 Hồ sơ vận chuyển pin xe điện: dữ kiện nào giúp người dùng hiểu đúng? | 0.079 TDE-1580 Đọc bản đồ trước khi đến nút giao hai tầng có dải phân cách"
+      },
+      "codex-refill-1211-8c5540b933b9": {
+        "candidate_id": "codex-refill-1211-8c5540b933b9",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-pho-hien-2992"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.229 BLG-06724 Văn Miếu Xích Đằng còn hai lầu chuông, khánh nào trước khu bia? | 0.142 BLG-06889 Đình Tây Đằng có hồ bán nguyệt và giếng đình, nhận hai mốc qua sơ đồ thế nào? | 0.140 BLG-06739 Nhà thủy đình ở đền Đô đứng ở phần nào của hồ bán nguyệt? | 0.136 BLG-01435 Thăm Văn Miếu bằng xe máy thuê chỗ gửi xe ở đâu",
+        "nearest_workbook": "0.070 TDE-3341 Đối chiếu hồ sơ vận chuyển pin xe điện khi mua xe máy điện cũ | 0.067 TDE-3268 Đối chiếu hồ sơ lỗi xuất hiện khi xe nguội tại nơi cho thuê hoặc bảo dưỡng"
+      },
+      "codex-refill-1211-7e38cae146bc": {
+        "candidate_id": "codex-refill-1211-7e38cae146bc",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-khu-di-tich-pho-hien-2992"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.188 BLG-06726 “Tứ thủy quy đường” ở chùa Chuông mô tả phần nào của kiến trúc? | 0.114 BLG-06555 Chùa Hạ Quất và dấu mốc trên chuông Phả Cốc tự | 0.097 BLG-06900 Chùa Vĩnh Nghiêm còn gọi chùa La, nhận tam quan và kho mộc bản trong chuyến ghé ra sao? | 0.093 BLG-00981 Thuê xe máy một ngày đi Phố Hiến Hưng Yên",
+        "nearest_workbook": "0.078 TDE-1964 Chứng từ thanh toán có số phiên thuê: đọc thế nào để khỏi hiểu sai? | 0.077 TDE-0971 Người cần chỗ gửi xe có chứng từ điện tử: dự trù các khoản thuê và đi lại thế nào?"
+      },
+      "codex-refill-1211-f3e2ff74cbdb": {
+        "candidate_id": "codex-refill-1211-f3e2ff74cbdb",
+        "official_sources": [
+          "https://dsvh.gov.vn/khu-di-tich-lich-su-nha-tran-tai-dong-trieu-2972"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.253 BLG-03998 Chùa Ngọa Vân và chùa Quỳnh Lâm Đông Triều bằng xe máy: theo dấu Trúc Lâm phía tây Yên Tử | 0.249 BLG-06893 Khi chọn xem Đền Cửa Ông hay khu Lăng mộ nhà Trần tại Đông Triều, đặt theo chủ đề nào? | 0.140 BLG-06722 Đền An Sinh và lăng Tư Phúc ở Đông Triều thờ, ghi nhớ ai? | 0.118 BLG-00740 Gia Lâm và các làng nghề gần đó chạy xe nửa ngày",
+        "nearest_workbook": "0.062 TDE-0227 Xe có triệu chứng gián đoạn: ghi nhận gì nếu nghi quạt làm mát động cơ? | 0.055 TDE-0656 Xe có triệu chứng gián đoạn: ghi nhận gì nếu nghi két nước làm mát?"
+      },
+      "codex-refill-1211-b04aa1841a51": {
+        "candidate_id": "codex-refill-1211-b04aa1841a51",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-khoi-nghia-bac-son-1593"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.190 BLG-06905 Những điểm di tích Khởi nghĩa Bắc Sơn có phải đều nằm cạnh đình Nông Lục? | 0.141 BLG-06593 Đình Nông Lục ở Bắc Sơn dựng sàn gỗ khác đình đồng bằng ra sao? | 0.102 BLG-06730 Đình Dĩnh Thép và chùa Lèo kể hai câu chuyện nào về Yên Thế? | 0.093 BLG-03966 Chùa Hòe Nhai ở phố Hàng Than: ghé ngôi chùa cổ sát rìa phố cổ bằng xe máy và gửi xe",
+        "nearest_workbook": "0.070 BLG-06352 Mùa quýt vàng Bắc Sơn cuối tháng 11 đến tháng 1: đi xe máy từ Hà Nội, mua quýt tại vườn và chở về không dập | 0.062 TDE-0155 Kiểm tên phường ghi khác nhau trên hai hồ sơ ở bước nào trong quy trình liên quan xe máy?"
+      },
+      "codex-refill-1211-6e35d35cea01": {
+        "candidate_id": "codex-refill-1211-6e35d35cea01",
+        "official_sources": [
+          "https://dsvh.gov.vn/danh-lam-thang-canh-quan-dao-cat-ba-huyen-cat-hai-thanh-pho-hai-phong-2982"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.209 BLG-06728 Đến Trung Trang ở Cát Bà là tìm thung lũng hay tìm cửa động? | 0.099 BLG-04885 Đi Cát Bà hai ngày: chạy xe máy thuê từ Hà Nội qua phà hay đi xe khách rồi thuê xe trên đảo | 0.098 BLG-02692 Đền Chử Đồng Tử Dạ Trạch và Đa Hòa bằng xe máy: nửa ngày gần Hà Nội | 0.096 BLG-06850 Trong hồ sơ điện tử vi phạm, trạng thái tiếp nhận và đã giải quyết khác nhau thế nào?",
+        "nearest_workbook": "0.066 TDE-1074 Nhận biết dây cu-roa truyền động đã bị thay khác cấu hình gốc | 0.063 TDE-0052 Quyền vị trí theo phiên: đọc thế nào để khỏi hiểu sai?"
+      },
+      "codex-refill-1211-778d84208c33": {
+        "candidate_id": "codex-refill-1211-778d84208c33",
+        "official_sources": [
+          "https://dsvh.gov.vn/tri-thuc-canh-tac-hoc-da-cua-cu-dan-cao-nguyen-da-ha-giang-1088"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.197 BLG-06717 Nương ngô giữa đá ở Đồng Văn vì sao có các vòng đá nhỏ? | 0.193 BLG-01574 Cao nguyên đá Đồng Văn chạy xe máy lưu ý gì | 0.144 BLG-06132 Cao nguyên đá Đồng Văn là Công viên địa chất toàn cầu UNESCO: gồm những nơi nào và dừng xe ngắm đá ở đâu | 0.089 BLG-01793 Trả xe máy thuê khi cửa hàng đã đóng cửa xử lý sao",
+        "nearest_workbook": "0.067 TDE-2747 Xem xe máy cũ có thay công tắc đèn phanh: cách đối chiếu hồ sơ | 0.067 TDE-2683 Bề mặt ghép đá ở phố đi bộ: kiểm những gì trước khi bắt đầu chuyến đi?"
+      },
+      "codex-refill-1211-8d2a79c18d61": {
+        "candidate_id": "codex-refill-1211-8d2a79c18d61",
+        "official_sources": [
+          "https://vietnam.travel/things-to-do/ha-giang-adventures/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.144 BLG-02729 Lịch trình Hà Giang bằng xe máy thuê từ Hà Nội: bốn ngày ba đêm chia thế nào | 0.136 BLG-02749 Chạy xe máy ở Hà Giang lúc chiều muộn: tính giờ để không phải đi đèo trong tối | 0.122 BLG-04276 Gõ tên phố không dấu trên bản đồ dễ dẫn sai chỗ: khách quốc tế tìm đúng địa điểm ở Hà Nội thế nào | 0.117 BLG-00789 Xe ga đi được Hà Giang không",
+        "nearest_workbook": "0.109 TDE-2907 Đi Hà Giang bằng xe ga được không? | 0.099 TDE-0931 Đi xe máy từ Hà Nội lên Hà Giang mất bao lâu?"
+      },
+      "codex-refill-1211-ba69af8891c8": {
+        "candidate_id": "codex-refill-1211-ba69af8891c8",
+        "official_sources": [
+          "https://dsvh.gov.vn/le-hoi-roong-pooc-cua-nguoi-giay-o-xa-ta-van,-huyen-sapa,-tinh-lao-cai-1100"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.249 BLG-06596 Ngày Thìn tháng Giêng ở Tả Van: tra lịch hội Roóng Poọc thế nào? | 0.100 BLG-00122 Chở hoa và cây cảnh trên xe máy sao cho an toàn | 0.080 BLG-06723 Nghĩa địa Gốc Ổi và cây đa bản Hẹo ở cùng khu Nhà tù Sơn La? | 0.079 BLG-01755 Chở chim cảnh và cây kiểng bằng xe máy được không",
+        "nearest_workbook": "0.084 TDE-1609 Rơ-le đề: tra vị trí và vai trò trong sơ đồ điện xe máy | 0.080 TDE-1343 Rơ-le xi-nhan: tra vị trí và vai trò trong sơ đồ điện xe máy"
+      },
+      "codex-refill-1211-f28bddde1704": {
+        "candidate_id": "codex-refill-1211-f28bddde1704",
+        "official_sources": [
+          "https://dsvh.gov.vn/nghe-cham-khac-bac-cua-nguoi-mong-o-sapa,-lao-cai-1104"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.203 BLG-06721 Vòng bạc người Mông ở Sa Pa có bản dẹt và bản tròn khác nhau ra sao? | 0.150 BLG-06221 Mua trang sức bạc ở phố Hàng Bạc bằng xe máy: cửa hàng hay xưởng nhận làm, hỏi hàm lượng bạc và gửi xe trong phố hẹp | 0.148 BLG-02752 Hà Nội đi Sa Pa bằng xe máy hai ngày: chia chặng và chọn nơi nghỉ đêm | 0.127 BLG-04868 Đi Sa Pa từ Hà Nội: chạy xe máy thuê suốt chặng hay đi xe giường nằm rồi thuê xe tại Sa Pa",
+        "nearest_workbook": "0.085 TDE-0993 Ví dụ đọc hồ sơ có biên bản ghi hiện trạng của người nhận thay từ đầu đến lúc xác nhận | 0.081 TDE-3205 Cách dùng trạng thái phiên sạc điện tử trong bảng theo dõi vận hành xe"
+      },
+      "codex-refill-1211-678574b6ba24": {
+        "candidate_id": "codex-refill-1211-678574b6ba24",
+        "official_sources": [
+          "https://vietnam.travel/things-to-do/7-essential-things-do-mai-chau/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.180 BLG-00778 Hà Nội đi Mai Châu bằng xe máy: chuẩn bị cung đường | 0.154 BLG-05426 Bản Văn Mai Châu: đường vào giữa ruộng bậc thang, nhà sàn người Thái và cách đi bằng xe máy | 0.141 BLG-01571 Thuê xe máy đi Mai Châu cuối tuần lịch trình gợi ý | 0.138 BLG-01059 Xe số hay xe ga đi Mai Châu: chọn xe cho cung đường đèo",
+        "nearest_workbook": "0.067 TDE-1582 Xác nhận hợp đồng trên hai thiết bị: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.066 TDE-0301 Chuẩn bị chỗ gửi xe khi có góc đỗ bị dột mái"
+      },
+      "codex-refill-1211-792874f762fd": {
+        "candidate_id": "codex-refill-1211-792874f762fd",
+        "official_sources": [
+          "https://vietnam.travel/things-to-do/7-essential-things-do-mai-chau/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.256 BLG-06902 Ở Mai Châu, chọn đi bộ quanh bản Lác hay dành buổi riêng cho chợ Pà Cò? | 0.213 BLG-00777 Nghỉ ở Mai Châu khi đi bằng xe máy | 0.158 BLG-01571 Thuê xe máy đi Mai Châu cuối tuần lịch trình gợi ý | 0.142 BLG-02719 Giữa các bản ở Mai Châu nên đạp xe hay chạy xe máy: Lác, Pom Coọng, Nà Phòn",
+        "nearest_workbook": "0.096 TDE-0058 Để xe lâu ngày, kiểm gì liên quan đến bộ chỉnh lưu xe máy trước khi dùng? | 0.092 TDE-2293 Sau khi xe gặp mưa, ghi nhận gì nếu nghi vấn ở bộ chỉnh lưu xe máy?"
+      },
+      "codex-refill-1211-1ee19a6d12f2": {
+        "candidate_id": "codex-refill-1211-1ee19a6d12f2",
+        "official_sources": [
+          "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-den-phu-dong-huyen-gia-lam-thanh-pho-ha-noi-2977"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.218 BLG-03446 Hội Gióng ở đền Phù Đổng tháng Tư âm lịch: đi xe máy ngày hội, gửi xe và tránh dòng người | 0.190 BLG-02292 Đền Phù Đổng bằng xe máy từ Long Biên: đường đi và thời điểm nên đến | 0.145 BLG-04721 Chùa Kiến Sơ cạnh đền Phù Đổng: nơi khởi đầu thiền phái Vô Ngôn Thông và cách ghé bằng xe máy | 0.133 BLG-01262 Đến Phủ Tây Hồ bằng xe máy: gửi xe và đường đi",
+        "nearest_workbook": "0.107 TDE-0727 Ví dụ đọc hồ sơ có tên phường ghi khác nhau trên hai hồ sơ từ đầu đến lúc xác nhận | 0.101 TDE-0085 Đi Phù Đổng xem nghề hoa giấy: hỏi điểm nào có thể ghé bằng xe máy?"
+      },
+      "codex-refill-1211-896cea8ce05c": {
+        "candidate_id": "codex-refill-1211-896cea8ce05c",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.151 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.133 BLG-02541 Đi thế nào để pin xe đạp điện đủ dùng cả buổi: thói quen tiết kiệm điện | 0.131 BLG-01553 Thuê xe đạp điện ở Hà Nội lưu ý gì | 0.129 BLG-03856 Xe đạp điện thuê không có gương hoặc gương nhỏ: ngoái nhìn phía sau thế nào trước khi tách lề, đổi hướng",
+        "nearest_workbook": "0.152 TDE-3182 Xe đạp điện VinFast có đổi pin được không? | 0.142 TDE-1483 Khi nào xe đạp điện hết điện?"
+      },
+      "codex-refill-1211-9d35b54414cf": {
+        "candidate_id": "codex-refill-1211-9d35b54414cf",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.151 BLG-04299 Nhận xe đạp điện thuê: thử phanh, xích, bàn đạp, đèn, chuông và mức pin trước khi đạp ra đường | 0.142 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.136 BLG-04939 Trả xe đạp điện thuê: mức pin, bộ sạc, giỏ xe, xích và bàn đạp cần bàn giao lại thế nào | 0.134 BLG-00308 Lập kế hoạch pin cho xe máy điện khi đi lại hằng ngày ở Hà Nội",
+        "nearest_workbook": "0.147 TDE-1616 Xe đạp điện có cần bảo dưỡng không? | 0.134 TDE-1483 Khi nào xe đạp điện hết điện?"
+      },
+      "codex-refill-1211-1d659cd9ca4f": {
+        "candidate_id": "codex-refill-1211-1d659cd9ca4f",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.192 BLG-01553 Thuê xe đạp điện ở Hà Nội lưu ý gì | 0.159 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.152 BLG-03834 Tay ga hay trợ lực bàn đạp trên xe đạp điện thuê: dùng cái nào khi xuất phát, đi phố đông và vào ngõ | 0.147 BLG-03848 Quen xe đạp trợ lực ở châu Âu, Nhật Bản: xe đạp điện thuê ở Hà Nội khác gì về tay ga, phanh và cảm giác lái",
+        "nearest_workbook": "0.151 TDE-2615 Quan sát tình trạng bộ vành bánh xe đạp điện giữa hai lần bảo dưỡng | 0.150 TDE-1483 Khi nào xe đạp điện hết điện?"
+      },
+      "codex-refill-1211-ae298516aa8b": {
+        "candidate_id": "codex-refill-1211-ae298516aa8b",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.170 BLG-02541 Đi thế nào để pin xe đạp điện đủ dùng cả buổi: thói quen tiết kiệm điện | 0.162 BLG-00583 Xe đạp điện có cần bằng lái không | 0.157 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.136 BLG-02005 Xe đạp điện đạp nặng khi hết pin: phương án di chuyển an toàn",
+        "nearest_workbook": "0.183 TDE-1616 Xe đạp điện có cần bảo dưỡng không? | 0.166 TDE-1483 Khi nào xe đạp điện hết điện?"
+      },
+      "codex-refill-1211-9b91b850bb89": {
+        "candidate_id": "codex-refill-1211-9b91b850bb89",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.143 BLG-01553 Thuê xe đạp điện ở Hà Nội lưu ý gì | 0.139 BLG-04939 Trả xe đạp điện thuê: mức pin, bộ sạc, giỏ xe, xích và bàn đạp cần bàn giao lại thế nào | 0.138 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.129 BLG-00583 Xe đạp điện có cần bằng lái không",
+        "nearest_workbook": "0.148 TDE-0345 So hai phương án sử dụng xe dựa trên bộ sạc gắn tường | 0.138 TDE-1483 Khi nào xe đạp điện hết điện?"
+      },
+      "codex-refill-1211-3042ec5f34c0": {
+        "candidate_id": "codex-refill-1211-3042ec5f34c0",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.154 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.145 BLG-01666 Xe đạp điện thuê có chở được hai bao đồ không | 0.145 BLG-01665 Xe đạp điện thuê có cần đội mũ bảo hiểm không | 0.144 BLG-00583 Xe đạp điện có cần bằng lái không",
+        "nearest_workbook": "0.154 TDE-1483 Khi nào xe đạp điện hết điện? | 0.150 TDE-1616 Xe đạp điện có cần bảo dưỡng không?"
+      },
+      "codex-refill-1211-b67a2a21a8c1": {
+        "candidate_id": "codex-refill-1211-b67a2a21a8c1",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.158 BLG-00583 Xe đạp điện có cần bằng lái không | 0.142 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.127 BLG-01666 Xe đạp điện thuê có chở được hai bao đồ không | 0.126 BLG-05011 Lắp pin rời trở lại xe máy điện sau khi sạc: nghe tiếng chốt, kiểm tra giắc và nhận biết pin lắp chưa khít",
+        "nearest_workbook": "0.144 TDE-3182 Xe đạp điện VinFast có đổi pin được không? | 0.139 TDE-1616 Xe đạp điện có cần bảo dưỡng không?"
+      },
+      "codex-refill-1211-aa7bfce8e877": {
+        "candidate_id": "codex-refill-1211-aa7bfce8e877",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.153 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.147 BLG-01553 Thuê xe đạp điện ở Hà Nội lưu ý gì | 0.141 BLG-04939 Trả xe đạp điện thuê: mức pin, bộ sạc, giỏ xe, xích và bàn đạp cần bàn giao lại thế nào | 0.136 BLG-01666 Xe đạp điện thuê có chở được hai bao đồ không",
+        "nearest_workbook": "0.167 TDE-1483 Khi nào xe đạp điện hết điện? | 0.137 TDE-1616 Xe đạp điện có cần bảo dưỡng không?"
+      },
+      "codex-refill-1211-cd8ba33663a4": {
+        "candidate_id": "codex-refill-1211-cd8ba33663a4",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.142 BLG-00582 Xe đạp điện khác gì xe máy điện | 0.127 BLG-01553 Thuê xe đạp điện ở Hà Nội lưu ý gì | 0.120 BLG-00583 Xe đạp điện có cần bằng lái không | 0.117 BLG-01666 Xe đạp điện thuê có chở được hai bao đồ không",
+        "nearest_workbook": "0.124 TDE-1483 Khi nào xe đạp điện hết điện? | 0.123 TDE-1616 Xe đạp điện có cần bảo dưỡng không?"
+      },
+      "codex-refill-1211-56a8b76fd876": {
+        "candidate_id": "codex-refill-1211-56a8b76fd876",
+        "official_sources": [
+          "https://www.giant-bicycles.com/global/manuals"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.160 BLG-01664 Xe đạp điện thuê đi chợ đầu ngày hợp không | 0.152 BLG-01553 Thuê xe đạp điện ở Hà Nội lưu ý gì | 0.152 BLG-01665 Xe đạp điện thuê có cần đội mũ bảo hiểm không | 0.146 BLG-00582 Xe đạp điện khác gì xe máy điện",
+        "nearest_workbook": "0.147 TDE-1616 Xe đạp điện có cần bảo dưỡng không? | 0.143 TDE-0662 Xe đạp điện chưa hết điện sạc có sao không?"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-refill-1211-9774a5eef111",
+      "child_id": "C-QUY-DINH",
+      "title": "Thấy tai nạn khi đi xe máy, đọc trách nhiệm báo tin và giữ vị trí ở đâu?",
+      "intent": "Dùng Điều 80–82, nhấn ưu tiên an toàn, cấp cứu, thông báo ở nơi phù hợp; tách người liên quan với người chứng kiến.",
+      "kw": "phân biệt hỗ trợ tai nạn và vị trí xe khi báo tin",
+      "kw2": [
+        "Thấy tai nạn khi đi xe máy, đọc trách nhiệm báo tin và giữ vị trí ở đâu",
+        "phân biệt hỗ trợ tai nạn và vị trí xe khi báo tin theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/07/bao-hiem-tai-nan-cho-nguoi-di-xe-may-thue-nen-mua-khong/"
+      ],
+      "subtopic": "thay-tai-nan-khi-di-xe-may-doc-trach-nhiem-bao-tin-va-giu-vi-tri-o-dau",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-2d145d32fd7b",
+      "child_id": "C-QUY-DINH",
+      "title": "Xe máy được chuyển khỏi đường để thông luồng, lưu mốc nhận xe ở đâu trong căn cứ xử lý?",
+      "intent": "Đọc Điều 69 và 76, xác nhận bên tiếp nhận và thông tin chính thức. Không tự nhận xe khi chưa được xác minh.",
+      "kw": "mở cổng bãi khi xe máy được đưa ra khỏi đường",
+      "kw2": [
+        "Xe máy được chuyển khỏi đường để thông luồng, lưu mốc nhận xe ở đâu trong căn cứ xử lý",
+        "mở cổng bãi khi xe máy được đưa ra khỏi đường theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "xe-may-duoc-chuyen-khoi-duong-de-thong-luong-luu-moc-nhan-xe-o-dau-trong-can-cu",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c4f7a12ecfba",
+      "child_id": "C-QUY-DINH",
+      "title": "Nhà trường tổ chức hướng dẫn kỹ năng xe gắn máy, phụ huynh hỏi phần thực hành và người hướng dẫn nào?",
+      "intent": "Đối chiếu Điều 5–6 NĐ151 cùng Điều 6 Luật 36. Hướng dẫn chuẩn bị, không xác định đủ điều kiện nếu hồ sơ chưa được kiểm.",
+      "kw": "học sinh bắt đầu đi xe gắn máy chương trình kỹ năng",
+      "kw2": [
+        "Nhà trường tổ chức hướng dẫn kỹ năng xe gắn máy, phụ huynh hỏi phần thực hành và người hướng dẫn nào",
+        "học sinh bắt đầu đi xe gắn máy chương trình kỹ năng theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/xe-may/2026/12/09/bon-bai-thuc-hanh-xe-gan-may-an-toan-cho-hoc-sinh-gom-nhung-gi/"
+      ],
+      "subtopic": "nha-truong-to-chuc-huong-dan-ky-nang-xe-gan-may-phu-huynh-hoi-phan-thuc-hanh-va",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8a240f2ce148",
+      "child_id": "C-BIEN-BAO",
+      "title": "Có chữ và vạch trên mặt đường gần cổng giao nhau, mở phụ lục nào để xác định chức năng?",
+      "intent": "Dùng hình và định nghĩa tương ứng của QCVN đang hiệu lực; chốt ví dụ sau khi đối chiếu mã cụ thể.",
+      "kw": "phân biệt vạch chỉ bề rộng và chữ trên mặt đường",
+      "kw2": [
+        "Có chữ và vạch trên mặt đường gần cổng giao nhau, mở phụ lục nào để xác định chức năng",
+        "phân biệt vạch chỉ bề rộng và chữ trên mặt đường theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bien-bao/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/chu-so-va-hinh-ve-son-tren-mat-duong-doc-ky-hieu-toc-do-loai-xe-va-hinh-xe-may-t/"
+      ],
+      "subtopic": "co-chu-va-vach-tren-mat-duong-gan-cong-giao-nhau-mo-phu-luc-nao-de-xac-dinh-chuc",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-fb425bff3534",
+      "child_id": "C-DIEM-DEN",
+      "title": "Đọc chữ trên mảnh hiện vật thế nào để hiểu phát hiện liên quan cung Trường Lạc?",
+      "intent": "Dựa hồ sơ khai quật, giữ hiện vật, vị trí phát hiện và mức độ chắc của diễn giải riêng; không dựng lại sơ đồ cung từ một mảnh.",
+      "kw": "cung Trường Lạc và dấu vết văn tự Hoàng thành",
+      "kw2": [
+        "Đọc chữ trên mảnh hiện vật thế nào để hiểu phát hiện liên quan cung Trường Lạc",
+        "cung Trường Lạc và dấu vết văn tự Hoàng thành theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/chu-tren-bat-khai-quat-o-18-hoang-dieu-giup-nhan-dien-cung-nao/"
+      ],
+      "subtopic": "doc-chu-tren-manh-hien-vat-the-nao-de-hieu-phat-hien-lien-quan-cung-truong-lac",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b59e1e7eb1b9",
+      "child_id": "C-DIEM-DEN",
+      "title": "Nhận ra mảnh gốm Islam trong hồ sơ Hoàng thành qua chất gốm và màu men ra sao?",
+      "intent": "Dẫn mô tả nguồn gốc và đặc điểm quan sát, tách nhận diện chất liệu khỏi suy đoán về người từng sở hữu.",
+      "kw": "gốm Islam tại Hoàng thành Thăng Long",
+      "kw2": [
+        "Nhận ra mảnh gốm Islam trong hồ sơ Hoàng thành qua chất gốm và màu men ra sao",
+        "gốm Islam tại Hoàng thành Thăng Long theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/manh-gom-ai-cap-o-hoang-thanh-cho-biet-gi-ve-giao-thuong/"
+      ],
+      "subtopic": "nhan-ra-manh-gom-islam-trong-ho-so-hoang-thanh-qua-chat-gom-va-mau-men-ra-sao",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-2d811e57aee9",
+      "child_id": "C-DIEM-DEN",
+      "title": "Xem Hậu Lâu, nhận ra đâu là công trình đang thấy và đâu là lớp nền được khảo cổ nhắc tới?",
+      "intent": "Dùng hồ sơ của Trung tâm bảo tồn, ghi công trình và mốc can thiệp theo nguồn. Địa điểm trưng bày phải kiểm trước.",
+      "kw": "Hậu Lâu và nền cũ ở Hoàng thành",
+      "kw2": [
+        "Xem Hậu Lâu, nhận ra đâu là công trình đang thấy và đâu là lớp nền được khảo cổ nhắc tới",
+        "Hậu Lâu và nền cũ ở Hoàng thành theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/07/hau-lau-tinh-bac-lau-va-lau-cong-chua-cung-chi-noi-nao/"
+      ],
+      "subtopic": "xem-hau-lau-nhan-ra-dau-la-cong-trinh-dang-thay-va-dau-la-lop-nen-duoc-khao-co-n",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-61e717a7e20d",
+      "child_id": "C-DIEM-DEN",
+      "title": "So một mảnh gốm Trần ở Hoàng thành, ghi chất men và hoa văn vào cách đọc nào?",
+      "intent": "Dựa hồ sơ của Trung tâm bảo tồn; dùng ví dụ trang trí, phân biệt xác định loại với xác định niên đại từ một ảnh.",
+      "kw": "gốm thời Trần và dấu trang trí Hoàng thành",
+      "kw2": [
+        "So một mảnh gốm Trần ở Hoàng thành, ghi chất men và hoa văn vào cách đọc nào",
+        "gốm thời Trần và dấu trang trí Hoàng thành theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/08/dau-rong-thoi-tran-o-hoang-thanh-nhan-ra-trong-anh-nao/"
+      ],
+      "subtopic": "so-mot-manh-gom-tran-o-hoang-thanh-ghi-chat-men-va-hoa-van-vao-cach-doc-nao",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-cd983115a28c",
+      "child_id": "C-DIEM-DEN",
+      "title": "Gốm thời Lê ở Hoàng thành có những dấu hiệu nào để phân biệt nhóm sử dụng trong cung?",
+      "intent": "Đọc phân nhóm theo hồ sơ, so dấu chữ hoặc họa tiết được nêu. Không tự xác định người dùng nếu tài liệu chưa nói.",
+      "kw": "gốm Hoàng thành thời Lê dấu ghi dụng",
+      "kw2": [
+        "Gốm thời Lê ở Hoàng thành có những dấu hiệu nào để phân biệt nhóm sử dụng trong cung",
+        "gốm Hoàng thành thời Lê dấu ghi dụng theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/manh-gom-ai-cap-o-hoang-thanh-cho-biet-gi-ve-giao-thuong/"
+      ],
+      "subtopic": "gom-thoi-le-o-hoang-thanh-co-nhung-dau-hieu-nao-de-phan-biet-nhom-su-dung-trong",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1613c731f1d5",
+      "child_id": "C-DIEM-DEN",
+      "title": "Mũi tên đồng trong hồ sơ Cổ Loa, phân biệt hiện vật tìm thấy với dấu hiệu chế tác ra sao?",
+      "intent": "Đọc hình, chất liệu và bối cảnh khai quật trong nguồn quản lý. Giữ mô tả lịch sử, không hướng dẫn chế tạo.",
+      "kw": "dấu vết sản xuất mũi tên đồng Cổ Loa",
+      "kw2": [
+        "Mũi tên đồng trong hồ sơ Cổ Loa, phân biệt hiện vật tìm thấy với dấu hiệu chế tác ra sao",
+        "dấu vết sản xuất mũi tên đồng Cổ Loa theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/mui-ten-dong-co-loa-cho-phep-hieu-gi-ve-chuyen-no-than/"
+      ],
+      "subtopic": "mui-ten-dong-trong-ho-so-co-loa-phan-biet-hien-vat-tim-thay-voi-dau-hieu-che-tac",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f8a53a129e57",
+      "child_id": "C-DIEM-DEN",
+      "title": "Dấu tích nào giúp đọc Cổ Loa trong giai đoạn Ngô Quyền, ngoài câu chuyện An Dương Vương?",
+      "intent": "Dùng bài của Trung tâm, phân biệt sử liệu và thần tích, nối với địa danh có nguồn. Không đưa lịch mở cửa theo suy đoán.",
+      "kw": "Cổ Loa dưới thời Ngô Quyền căn cứ sử liệu",
+      "kw2": [
+        "Dấu tích nào giúp đọc Cổ Loa trong giai đoạn Ngô Quyền, ngoài câu chuyện An Dương Vương",
+        "Cổ Loa dưới thời Ngô Quyền căn cứ sử liệu theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/diem-den/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/vi-sao-co-loa-duoc-goi-la-kinh-do-cua-ngo-quyen-sau-au-lac/"
+      ],
+      "subtopic": "dau-tich-nao-giup-doc-co-loa-trong-giai-doan-ngo-quyen-ngoai-cau-chuyen-an-duong",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-e573f40657ec",
+      "child_id": "C-PHO-CO",
+      "title": "Đền Ngọc Sơn có nhiều lớp công trình, ghi tên cổng và nếp thờ thế nào để không nhầm ảnh?",
+      "intent": "Đọc mô tả chính thức từ lối vào đến tiền đường/hậu cung, gắn ảnh đúng mốc khi có quyền chụp.",
+      "kw": "cửa vào đền Ngọc Sơn và khu thờ bên trong",
+      "kw2": [
+        "Đền Ngọc Sơn có nhiều lớp công trình, ghi tên cổng và nếp thờ thế nào để không nhầm ảnh",
+        "cửa vào đền Ngọc Sơn và khu thờ bên trong theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/pho-co/",
+        "/du-lich/",
+        "/du-lich/2026/10/04/den-den-ngoc-son-bang-xe-may-gui-xe-va-duong-di/"
+      ],
+      "subtopic": "den-ngoc-son-co-nhieu-lop-cong-trinh-ghi-ten-cong-va-nep-tho-the-nao-de-khong-nh",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b1cc9ed5cb61",
+      "child_id": "C-PHO-CO",
+      "title": "Đảo Ngọc và gò Tháp Rùa thuộc cùng hồ, xem từ bờ để nhận đâu là từng nơi?",
+      "intent": "Dùng hồ sơ hồ Hoàn Kiếm để phân biệt hai thực thể, mô tả điểm nhìn đã xác minh. Tránh gợi đi trên lối không mở.",
+      "kw": "đảo Ngọc và gò Tháp Rùa khác điểm nhìn",
+      "kw2": [
+        "Đảo Ngọc và gò Tháp Rùa thuộc cùng hồ, xem từ bờ để nhận đâu là từng nơi",
+        "đảo Ngọc và gò Tháp Rùa khác điểm nhìn theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/pho-co/",
+        "/du-lich/",
+        "/du-lich/2026/09/28/den-khu-ho-guom-va-thap-rua-bang-xe-may-gui-xe-va-duong-di/"
+      ],
+      "subtopic": "dao-ngoc-va-go-thap-rua-thuoc-cung-ho-xem-tu-bo-de-nhan-dau-la-tung-noi",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-69b99c91a24f",
+      "child_id": "C-HO-TAY",
+      "title": "Tìm đền Quán Thánh từ đường Thanh Niên, tên đường và tên đền có dùng thay nhau trên bản đồ?",
+      "intent": "Dựa hồ sơ quản lý xác định điểm giao đường và tên đền, so cách ghi ghim. Chỉ giờ hay bãi sau khi được kiểm.",
+      "kw": "Quán Thánh nhìn theo hai tên đường ở Hồ Tây",
+      "kw2": [
+        "Tìm đền Quán Thánh từ đường Thanh Niên, tên đường và tên đền có dùng thay nhau trên bản đồ",
+        "Quán Thánh nhìn theo hai tên đường ở Hồ Tây theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/ho-tay/",
+        "/du-lich/",
+        "/du-lich/2026/10/04/den-den-quan-thanh-bang-xe-may-gui-xe-va-duong-di/"
+      ],
+      "subtopic": "tim-den-quan-thanh-tu-duong-thanh-nien-ten-duong-va-ten-den-co-dung-thay-nhau-tr",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8de4510724d1",
+      "child_id": "C-HO-TAY",
+      "title": "Bản đồ quy hoạch ven Hồ Tây có tuyến mới, kiểm đường đang đi được từ nguồn nào?",
+      "intent": "Phân biệt bản định hướng với thông báo tổ chức giao thông và bản đồ hiện trạng. Không dùng tuyến chưa được mở.",
+      "kw": "tra quy hoạch Hồ Tây và lối đi hiện trạng",
+      "kw2": [
+        "Bản đồ quy hoạch ven Hồ Tây có tuyến mới, kiểm đường đang đi được từ nguồn nào",
+        "tra quy hoạch Hồ Tây và lối đi hiện trạng theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/ho-tay/",
+        "/du-lich/"
+      ],
+      "subtopic": "ban-do-quy-hoach-ven-ho-tay-co-tuyen-moi-kiem-duong-dang-di-duoc-tu-nguon-nao",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-756427987d6c",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Chùa Mạch Tràng và Quang Linh tự, nhận đúng địa điểm gần vùng Cổ Loa bằng tên nào?",
+      "intent": "Dẫn hồ sơ địa danh và vị trí quan hệ với thôn, tách người dùng gọi tên làng và tên chữ. Kiểm cổng xem thực tế.",
+      "kw": "chùa Mạch Tràng tên Quang Linh tự",
+      "kw2": [
+        "Chùa Mạch Tràng và Quang Linh tự, nhận đúng địa điểm gần vùng Cổ Loa bằng tên nào",
+        "chùa Mạch Tràng tên Quang Linh tự theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/o-mach-trang-tu-dinh-sang-chua-quang-linh-nhin-huong-nao/"
+      ],
+      "subtopic": "chua-mach-trang-va-quang-linh-tu-nhan-dung-dia-diem-gan-vung-co-loa-bang-ten-nao",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-51279a2d91ac",
+      "child_id": "C-NGOAI-THANH",
+      "title": "Bia Quan Âm tự bi ở Xuân Canh ghi phần nào về việc dựng và sửa chùa?",
+      "intent": "Dẫn phiên bản hồ sơ hiện có, tách niên đại bia và niên đại phần kiến trúc diễn giải. Không tự dịch phần không nhìn rõ.",
+      "kw": "bia Quan Âm tự bi Xuân Canh",
+      "kw2": [
+        "Bia Quan Âm tự bi ở Xuân Canh ghi phần nào về việc dựng và sửa chùa",
+        "bia Quan Âm tự bi Xuân Canh theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/ngoai-thanh/",
+        "/du-lich/",
+        "/du-lich/2026/12/09/thuong-lao-o-xuan-canh-la-ten-dinh-hay-ten-chua/"
+      ],
+      "subtopic": "bia-quan-am-tu-bi-o-xuan-canh-ghi-phan-nao-ve-viec-dung-va-sua-chua",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-96e18df611da",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Mặt bằng nội công ngoại quốc ở đền vua Đinh, nhận ra các lớp kiến trúc qua hồ sơ thế nào?",
+      "intent": "Dựa mô tả hồ sơ Hoa Lư, chỉ các nếp theo hình và phần không nên tự suy. Có ghi chú mốc nhận biết nơi xem.",
+      "kw": "đền vua Đinh Hoa Lư đọc mặt bằng nội công ngoại quốc",
+      "kw2": [
+        "Mặt bằng nội công ngoại quốc ở đền vua Đinh, nhận ra các lớp kiến trúc qua hồ sơ thế nào",
+        "đền vua Đinh Hoa Lư đọc mặt bằng nội công ngoại quốc theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/co-do-hoa-lu-bang-xe-may-den-vua-dinh-vua-le-va-cach-ghep-voi-trang-an/"
+      ],
+      "subtopic": "mat-bang-noi-cong-ngoai-quoc-o-den-vua-dinh-nhan-ra-cac-lop-kien-truc-qua-ho-so",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-980595d097bb",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đền thờ Trần Nguyên Đán trong khu Côn Sơn, đặt cạnh chùa Hun trên sơ đồ ra sao?",
+      "intent": "Dùng mô tả hạng mục và lịch sử theo hồ sơ, ghi vai trò từng điểm. Kiểm lối đi và thời gian tiếp cận trước khi lập lịch.",
+      "kw": "đền Trần Nguyên Đán trong tuyến Côn Sơn",
+      "kw2": [
+        "Đền thờ Trần Nguyên Đán trong khu Côn Sơn, đặt cạnh chùa Hun trên sơ đồ ra sao",
+        "đền Trần Nguyên Đán trong tuyến Côn Sơn theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/"
+      ],
+      "subtopic": "den-tho-tran-nguyen-dan-trong-khu-con-son-dat-canh-chua-hun-tren-so-do-ra-sao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-05b49ce3f89d",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Chùa Keo Thái Bình có gác chuông và không gian quanh hồ, xem mốc nào trước khi chụp ảnh kiến trúc?",
+      "intent": "Dùng hồ sơ bố cục, phân biệt gác chuông và lớp trước trong quần thể. Không tự ghi lối lên khi chưa xác minh.",
+      "kw": "hồ và gác chuông chùa Keo Thái Bình",
+      "kw2": [
+        "Chùa Keo Thái Bình có gác chuông và không gian quanh hồ, xem mốc nào trước khi chụp ảnh kiến trúc",
+        "hồ và gác chuông chùa Keo Thái Bình theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/chua-keo-thai-binh-hay-chua-keo-hanh-thien-di-xe-may-tu-ha-noi-chon-noi-nao/"
+      ],
+      "subtopic": "chua-keo-thai-binh-co-gac-chuong-va-khong-gian-quanh-ho-xem-moc-nao-truoc-khi-ch",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-de210e03b650",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Tháp Báo Nghiêm ở Bút Tháp, nhận ra tháp theo vật liệu và dáng nào trong hồ sơ?",
+      "intent": "Dựa mô tả chính thức, phân biệt tên chùa, tên tháp và dấu hiệu nhìn. Ghi điều kiện tiếp cận phải xác minh.",
+      "kw": "tháp Báo Nghiêm trong cụm chùa Bút Tháp",
+      "kw2": [
+        "Tháp Báo Nghiêm ở Bút Tháp, nhận ra tháp theo vật liệu và dáng nào trong hồ sơ",
+        "tháp Báo Nghiêm trong cụm chùa Bút Tháp theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/tich-thien-am-va-thap-cuu-pham-o-chua-but-thap-nam-dau/"
+      ],
+      "subtopic": "thap-bao-nghiem-o-but-thap-nhan-ra-thap-theo-vat-lieu-va-dang-nao-trong-ho-so",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-2029ca4d399a",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đọc cầu đá trong chùa Bút Tháp, nó nối những phần nào của sơ đồ chính?",
+      "intent": "Dùng hồ sơ di tích và mối liên hệ hạng mục, ghi chính xác tên tòa. Phần hình và lối đi cần kiểm tại nguồn.",
+      "kw": "cầu đá và tòa giữa chùa Bút Tháp",
+      "kw2": [
+        "Đọc cầu đá trong chùa Bút Tháp, nó nối những phần nào của sơ đồ chính",
+        "cầu đá và tòa giữa chùa Bút Tháp theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/tich-thien-am-va-thap-cuu-pham-o-chua-but-thap-nam-dau/"
+      ],
+      "subtopic": "doc-cau-da-trong-chua-but-thap-no-noi-nhung-phan-nao-cua-so-do-chinh",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-49dd57eaa1e3",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Chùa Dâu, Diên Ứng và Luy Lâu xuất hiện cùng trong hồ sơ, tên nào là chùa, tên nào là vùng?",
+      "intent": "Đọc các tên gọi theo sử liệu và hồ sơ địa điểm. So vị trí mô tả qua thời gian mà không trộn địa danh hành chính.",
+      "kw": "chùa Dâu tên Diên Ứng và vùng Luy Lâu",
+      "kw2": [
+        "Chùa Dâu, Diên Ứng và Luy Lâu xuất hiện cùng trong hồ sơ, tên nào là chùa, tên nào là vùng",
+        "chùa Dâu tên Diên Ứng và vùng Luy Lâu theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/13/chua-dau-va-thanh-co-luy-lau-bang-xe-may-tu-ha-noi-mot-buoi-o-thuan-thanh/"
+      ],
+      "subtopic": "chua-dau-dien-ung-va-luy-lau-xuat-hien-cung-trong-ho-so-ten-nao-la-chua-ten-nao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1ddb7ee68fc2",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Tháp Hòa Phong ở chùa Dâu, nhận mốc tháp trước khi vào các nếp chính thế nào?",
+      "intent": "Dựa bố cục và lịch sử theo hồ sơ, chỉ sự khác giữa tháp và chùa. Tra quy định tham quan trước chuyến.",
+      "kw": "tháp Hòa Phong trong sơ đồ chùa Dâu",
+      "kw2": [
+        "Tháp Hòa Phong ở chùa Dâu, nhận mốc tháp trước khi vào các nếp chính thế nào",
+        "tháp Hòa Phong trong sơ đồ chùa Dâu theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/thap-hoa-phong-o-chua-dau-vi-sao-con-ba-tang/"
+      ],
+      "subtopic": "thap-hoa-phong-o-chua-dau-nhan-moc-thap-truoc-khi-vao-cac-nep-chinh-the-nao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0c850b20a4cc",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Dấu nền tháp ở Phật Tích khác hạng mục dựng lại như thế nào trong hồ sơ?",
+      "intent": "Đọc mô tả khảo cổ và lịch sử chùa, liên hệ các thời đoạn có nguồn, tránh khẳng định tuổi từ bề ngoài.",
+      "kw": "chùa Phật Tích và dấu nền tháp cũ",
+      "kw2": [
+        "Dấu nền tháp ở Phật Tích khác hạng mục dựng lại như thế nào trong hồ sơ",
+        "chùa Phật Tích và dấu nền tháp cũ theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/16/chua-phat-tich-tien-du-bang-xe-may-tuong-a-di-da-thoi-ly-day-linh-thu-da-va-duon/"
+      ],
+      "subtopic": "dau-nen-thap-o-phat-tich-khac-hang-muc-dung-lai-nhu-the-nao-trong-ho-so",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-a9a83d42d176",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Hồ sơ Mao Điền nhắc Văn miếu trấn Hải Dương, phân biệt nơi lập trước và nơi còn đến xem?",
+      "intent": "Dẫn mốc dời và bố cục hiện tại, đối chiếu tên địa danh theo nguồn, tránh dùng địa chỉ cũ cho hành trình hiện nay.",
+      "kw": "Văn miếu Mao Điền trước và sau khi dời",
+      "kw2": [
+        "Hồ sơ Mao Điền nhắc Văn miếu trấn Hải Dương, phân biệt nơi lập trước và nơi còn đến xem",
+        "Văn miếu Mao Điền trước và sau khi dời theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/hai-nha-bia-mao-dien-dung-nam-nao-va-khac-thong-tin-gi/"
+      ],
+      "subtopic": "ho-so-mao-dien-nhac-van-mieu-tran-hai-duong-phan-biet-noi-lap-truoc-va-noi-con-d",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1e6757212aa3",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Gặp hồ nhỏ cạnh đình Thổ Tang, đọc hướng và mặt bằng trong hồ sơ thế nào?",
+      "intent": "Dựa mô tả nguồn và vị trí đại bái, tách phương hướng lịch sử với lối vào hiện nay cần xác nhận.",
+      "kw": "đình Thổ Tang hồ nhỏ và mặt đình chữ Đinh",
+      "kw2": [
+        "Gặp hồ nhỏ cạnh đình Thổ Tang, đọc hướng và mặt bằng trong hồ sơ thế nào",
+        "đình Thổ Tang hồ nhỏ và mặt đình chữ Đinh theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/dinh-tho-tang-xem-van-nong-cham-o-phan-mai-nao/"
+      ],
+      "subtopic": "gap-ho-nho-canh-dinh-tho-tang-doc-huong-va-mat-bang-trong-ho-so-the-nao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-d6c311be6c24",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Đình Thổ Tang có những đề tài chạm nào giúp hiểu sinh hoạt làng qua hồ sơ?",
+      "intent": "Đọc các mảng được nêu trong hồ sơ, dùng tên người hoặc cảnh theo nguồn, không chẩn niên đại chỉ qua một họa tiết.",
+      "kw": "bộ cửa võng đình Thổ Tang đọc đề tài chạm",
+      "kw2": [
+        "Đình Thổ Tang có những đề tài chạm nào giúp hiểu sinh hoạt làng qua hồ sơ",
+        "bộ cửa võng đình Thổ Tang đọc đề tài chạm theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/dinh-tho-tang-xem-van-nong-cham-o-phan-mai-nao/"
+      ],
+      "subtopic": "dinh-tho-tang-co-nhung-de-tai-cham-nao-giup-hieu-sinh-hoat-lang-qua-ho-so",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8c5540b933b9",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Hồ và các nếp ngoài của Văn miếu Xích Đằng, nhận đúng mốc khi đến Phố Hiến ra sao?",
+      "intent": "Đối chiếu hồ sơ cụm và bố trí trước nhà bia. Ghi mỗi công trình được nhắc theo tên chính thức.",
+      "kw": "hồ bán nguyệt ở Văn miếu Xích Đằng Phố Hiến",
+      "kw2": [
+        "Hồ và các nếp ngoài của Văn miếu Xích Đằng, nhận đúng mốc khi đến Phố Hiến ra sao",
+        "hồ bán nguyệt ở Văn miếu Xích Đằng Phố Hiến theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/11/van-mieu-xich-dang-con-hai-lau-chuong-khanh-nao-truoc-khu-bia/"
+      ],
+      "subtopic": "ho-va-cac-nep-ngoai-cua-van-mieu-xich-dang-nhan-dung-moc-khi-den-pho-hien-ra-sao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-7e38cae146bc",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Chùa Chuông, Kim Chung tự trong khu Phố Hiến, đọc hai tên và mốc kiến trúc thế nào?",
+      "intent": "Dẫn hồ sơ, phân biệt tên chữ với tên thường gọi và chỉ công trình được nêu. Hỏi giờ hay bãi ở nguồn hiện thời.",
+      "kw": "chùa Chuông và dấu nhận diện Kim Chung tự",
+      "kw2": [
+        "Chùa Chuông, Kim Chung tự trong khu Phố Hiến, đọc hai tên và mốc kiến trúc thế nào",
+        "chùa Chuông và dấu nhận diện Kim Chung tự theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/11/tu-thuy-quy-duong-o-chua-chuong-mo-ta-phan-nao-cua-kien-truc/"
+      ],
+      "subtopic": "chua-chuong-kim-chung-tu-trong-khu-pho-hien-doc-hai-ten-va-moc-kien-truc-the-nao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f3e2ff74cbdb",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Hồ sơ Nhà Trần tại Đông Triều có chùa Quỳnh Lâm và các lăng, xếp ghé chùa ở mốc nào?",
+      "intent": "Tách nhóm chùa và lăng theo danh mục, nêu câu hỏi đường tiếp cận và thời gian đã xác nhận.",
+      "kw": "chùa Quỳnh Lâm trong cụm Nhà Trần Đông Triều",
+      "kw2": [
+        "Hồ sơ Nhà Trần tại Đông Triều có chùa Quỳnh Lâm và các lăng, xếp ghé chùa ở mốc nào",
+        "chùa Quỳnh Lâm trong cụm Nhà Trần Đông Triều theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/16/chua-ngoa-van-va-chua-quynh-lam-dong-trieu-bang-xe-may-theo-dau-truc-lam-phia-ta/"
+      ],
+      "subtopic": "ho-so-nha-tran-tai-dong-trieu-co-chua-quynh-lam-va-cac-lang-xep-ghe-chua-o-moc-n",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b04aa1841a51",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Bó Tát và đồn Mỏ Nhài ở Bắc Sơn ghi hai mốc nào trong hồ sơ khởi nghĩa?",
+      "intent": "Dựa từng vị trí và sự kiện được nguồn ghi nhận, tách phế tích và địa điểm còn mốc. Không tự hướng dẫn lối khó tiếp cận.",
+      "kw": "đồn Mỏ Nhài và Bó Tát trong di tích Bắc Sơn",
+      "kw2": [
+        "Bó Tát và đồn Mỏ Nhài ở Bắc Sơn ghi hai mốc nào trong hồ sơ khởi nghĩa",
+        "đồn Mỏ Nhài và Bó Tát trong di tích Bắc Sơn theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/dinh-nong-luc-o-bac-son-dung-san-go-khac-dinh-dong-bang-ra-sao/"
+      ],
+      "subtopic": "bo-tat-va-don-mo-nhai-o-bac-son-ghi-hai-moc-nao-trong-ho-so-khoi-nghia",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-6e35d35cea01",
+      "child_id": "C-CD-CUOI-TUAN",
+      "title": "Hồ sơ Cát Bà ghi động Đá Hoa thuộc Gia Luận, tìm khác đường vào hang Trung Trang thế nào?",
+      "intent": "So vị trí theo nguồn và trạng thái tiếp cận kiểm mới; phân biệt hai hang và địa danh, không đoán đường tự vào.",
+      "kw": "động Đá Hoa và khu Gia Luận ở Cát Bà",
+      "kw2": [
+        "Hồ sơ Cát Bà ghi động Đá Hoa thuộc Gia Luận, tìm khác đường vào hang Trung Trang thế nào",
+        "động Đá Hoa và khu Gia Luận ở Cát Bà theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-cuoi-tuan/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/11/den-trung-trang-o-cat-ba-la-tim-thung-lung-hay-tim-cua-dong/"
+      ],
+      "subtopic": "ho-so-cat-ba-ghi-dong-da-hoa-thuoc-gia-luan-tim-khac-duong-vao-hang-trung-trang",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-778d84208c33",
+      "child_id": "C-CD-HA-GIANG",
+      "title": "Xem hốc canh tác ở cao nguyên đá, nhận ra đất giữ bằng hàng đá ở đâu theo hồ sơ?",
+      "intent": "Dựa hồ sơ tri thức canh tác, mô tả quan sát từ nơi được phép, không giẫm hoặc lấy đá để minh họa.",
+      "kw": "đọc lớp đất và hàng đá ở hốc canh tác Đồng Văn",
+      "kw2": [
+        "Xem hốc canh tác ở cao nguyên đá, nhận ra đất giữ bằng hàng đá ở đâu theo hồ sơ",
+        "đọc lớp đất và hàng đá ở hốc canh tác Đồng Văn theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/ha-giang/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/11/nuong-ngo-giua-da-o-dong-van-vi-sao-co-cac-vong-da-nho/"
+      ],
+      "subtopic": "xem-hoc-canh-tac-o-cao-nguyen-da-nhan-ra-dat-giu-bang-hang-da-o-dau-theo-ho-so",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8d2a79c18d61",
+      "child_id": "C-CD-HA-GIANG",
+      "title": "Hành trình Hà Giang có điểm ngắm và điểm ở lại, lưu hai loại mốc trên bản đồ thế nào?",
+      "intent": "Dùng nguồn du lịch quốc gia để phân nhóm thực thể và chọn địa điểm cập nhật hiện trạng trước lúc chạy. Không tự đặt thời lượng qua đèo.",
+      "kw": "đọc tên làng và điểm qua đèo trong chuyến Hà Giang",
+      "kw2": [
+        "Hành trình Hà Giang có điểm ngắm và điểm ở lại, lưu hai loại mốc trên bản đồ thế nào",
+        "đọc tên làng và điểm qua đèo trong chuyến Hà Giang theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/ha-giang/",
+        "/cung-duong/",
+        "/cung-duong/2026/10/14/lich-trinh-ha-giang-bang-xe-may-thue-tu-ha-noi-bon-ngay-ba-dem-chia-the-nao/"
+      ],
+      "subtopic": "hanh-trinh-ha-giang-co-diem-ngam-va-diem-o-lai-luu-hai-loai-moc-tren-ban-do-the",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ba69af8891c8",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Lễ Roóng poọc có quả còn và cây nêu, đọc vai trò của từng vật theo hồ sơ ra sao?",
+      "intent": "Dẫn hồ sơ diễn tiến chuẩn bị, tách hoạt động nghi lễ với phần công cộng. Kiểm lịch và việc khách được tham gia.",
+      "kw": "quả còn và cây nêu trong lễ Roóng poọc Tả Van",
+      "kw2": [
+        "Lễ Roóng poọc có quả còn và cây nêu, đọc vai trò của từng vật theo hồ sơ ra sao",
+        "quả còn và cây nêu trong lễ Roóng poọc Tả Van theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/08/ngay-thin-thang-gieng-o-ta-van-tra-lich-hoi-roong-pooc-the-nao/"
+      ],
+      "subtopic": "le-roong-pooc-co-qua-con-va-cay-neu-doc-vai-tro-cua-tung-vat-theo-ho-so-ra-sao",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f28bddde1704",
+      "child_id": "C-CD-PHO-BAC",
+      "title": "Đọc hồ sơ nghề bạc Sa Pa, phân biệt cách dùng trang sức hàng ngày và trong nghi lễ?",
+      "intent": "Dựa mô tả đã công bố, không hứa cửa hàng đang mở và không đánh đồng mọi sản phẩm bạc là nghi lễ.",
+      "kw": "trang sức bạc đời thường và nghi lễ của người Mông Sa Pa",
+      "kw2": [
+        "Đọc hồ sơ nghề bạc Sa Pa, phân biệt cách dùng trang sức hàng ngày và trong nghi lễ",
+        "trang sức bạc đời thường và nghi lễ của người Mông Sa Pa theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/cung-duong-pho-bac/",
+        "/cung-duong/",
+        "/cung-duong/2026/12/11/vong-bac-nguoi-mong-o-sa-pa-co-ban-det-va-ban-tron-khac-nhau-ra-sao/"
+      ],
+      "subtopic": "doc-ho-so-nghe-bac-sa-pa-phan-biet-cach-dung-trang-suc-hang-ngay-va-trong-nghi-l",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-678574b6ba24",
+      "child_id": "C-CD-MAI-CHAU",
+      "title": "Đi Mai Châu muốn xem dệt và ghé nhà sàn, hẹn hai hoạt động qua kênh nào trước khi tới?",
+      "intent": "Dẫn nguồn du lịch quốc gia về hai hoạt động, kiểm cơ sở và giấc nghỉ riêng, tránh coi mọi nhà sàn có lịch dệt.",
+      "kw": "nhà sàn và điểm dệt Mai Châu đọc chuẩn bị chuyến",
+      "kw2": [
+        "Đi Mai Châu muốn xem dệt và ghé nhà sàn, hẹn hai hoạt động qua kênh nào trước khi tới",
+        "nhà sàn và điểm dệt Mai Châu đọc chuẩn bị chuyến theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/mai-chau/",
+        "/cung-duong/",
+        "/cung-duong/2026/09/28/ha-noi-di-mai-chau-bang-xe-may-chuan-bi-cung-duong/"
+      ],
+      "subtopic": "di-mai-chau-muon-xem-det-va-ghe-nha-san-hen-hai-hoat-dong-qua-kenh-nao-truoc-khi",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-792874f762fd",
+      "child_id": "C-CD-MAI-CHAU",
+      "title": "Ở Mai Châu muốn dành buổi sáng đi bộ quanh bản, chọn chỗ lưu xe và mốc quay lại ra sao?",
+      "intent": "Dùng gợi ý đi bộ của nguồn du lịch, chỉ quy trình kiểm bãi với nơi nghỉ. Tách đoạn đi bộ và đoạn có thể chạy xe theo xác nhận.",
+      "kw": "đi bộ ở Mai Châu trước khi lấy lại xe máy",
+      "kw2": [
+        "Ở Mai Châu muốn dành buổi sáng đi bộ quanh bản, chọn chỗ lưu xe và mốc quay lại ra sao",
+        "đi bộ ở Mai Châu trước khi lấy lại xe máy theo tình huống thực tế"
+      ],
+      "links": [
+        "/cung-duong/mai-chau/",
+        "/cung-duong/",
+        "/cung-duong/2026/09/28/nghi-o-mai-chau-khi-di-bang-xe-may/"
+      ],
+      "subtopic": "o-mai-chau-muon-danh-buoi-sang-di-bo-quanh-ban-chon-cho-luu-xe-va-moc-quay-lai-r",
+      "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
+      "location_scope": "Hà Nội và miền Bắc",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1ee19a6d12f2",
+      "child_id": "C-LONG-BIEN",
+      "title": "Đọc hồ sơ đền Phù Đổng, nối tên đền và các điểm nghi lễ trên lịch thế nào?",
+      "intent": "Tách tên đền chính và những địa điểm được hồ sơ nêu, lấy lịch cụ thể từ cơ quan địa phương. Không tự ghim lối đang đóng.",
+      "kw": "đền Phù Đổng và các nơi gắn lễ hội Gióng",
+      "kw2": [
+        "Đọc hồ sơ đền Phù Đổng, nối tên đền và các điểm nghi lễ trên lịch thế nào",
+        "đền Phù Đổng và các nơi gắn lễ hội Gióng theo tình huống thực tế"
+      ],
+      "links": [
+        "/du-lich/long-bien/",
+        "/du-lich/",
+        "/du-lich/2026/10/15/hoi-giong-o-den-phu-dong-thang-tu-am-lich-di-xe-may-ngay-hoi-gui-xe-va-tranh-don/"
+      ],
+      "subtopic": "doc-ho-so-den-phu-dong-noi-ten-den-va-cac-diem-nghi-le-tren-lich-the-nao",
+      "audience": "Khách tham quan cần nhận đúng địa điểm và dấu hiệu tại Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-896cea8ce05c",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Nhận hai pin xe đạp điện nhìn giống nhau, đối chiếu mã nào trước khi dùng pin dự phòng?",
+      "intent": "Đọc tài liệu đúng đời để xác nhận mã phần cứng, sạc và kiểu gắn, chỉ quan sát bên ngoài nếu người thuê không được tháo pin.",
+      "kw": "xe đạp điện nhận pin dự phòng cùng mẫu nhưng mã khác",
+      "kw2": [
+        "Nhận hai pin xe đạp điện nhìn giống nhau, đối chiếu mã nào trước khi dùng pin dự phòng",
+        "xe đạp điện nhận pin dự phòng cùng mẫu nhưng mã khác theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/xe-dap-dien-khac-gi-xe-may-dien/"
+      ],
+      "subtopic": "nhan-hai-pin-xe-dap-dien-nhin-giong-nhau-doi-chieu-ma-nao-truoc-khi-dung-pin-du",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9d35b54414cf",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Xe đạp điện qua hai người trong ngày, ghi mức pin theo mốc nghỉ sao để lập kế hoạch đường về?",
+      "intent": "Tách hiển thị khi vừa dùng và lúc xe nghỉ, ghi trợ lực đang dùng và chặng còn cần. Không quy phần trăm ra tầm chạy bảo đảm.",
+      "kw": "ghi mức pin xe đạp điện trước mỗi chặng hai người dùng",
+      "kw2": [
+        "Xe đạp điện qua hai người trong ngày, ghi mức pin theo mốc nghỉ sao để lập kế hoạch đường về",
+        "ghi mức pin xe đạp điện trước mỗi chặng hai người dùng theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/thue-xe/2026/10/15/nhan-xe-dap-dien-thue-thu-phanh-xich-ban-dap-den-chuong-va-muc-pin-truoc-khi-dap/"
+      ],
+      "subtopic": "xe-dap-dien-qua-hai-nguoi-trong-ngay-ghi-muc-pin-theo-moc-nghi-sao-de-lap-ke-hoa",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1d659cd9ca4f",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Đổi mức trợ lực xe đạp điện ở điểm dừng, nhớ trạng thái qua ký hiệu nào?",
+      "intent": "Dùng tài liệu của chính bảng điều khiển, phân biệt chế độ đã chọn và phần chỉ báo pin, quan sát ở chỗ đứng yên.",
+      "kw": "tra tình trạng trợ lực sau khi đổi mode xe đạp điện",
+      "kw2": [
+        "Đổi mức trợ lực xe đạp điện ở điểm dừng, nhớ trạng thái qua ký hiệu nào",
+        "tra tình trạng trợ lực sau khi đổi mode xe đạp điện theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/07/thue-xe-dap-dien-o-ha-noi-luu-y-gi/"
+      ],
+      "subtopic": "doi-muc-tro-luc-xe-dap-dien-o-diem-dung-nho-trang-thai-qua-ky-hieu-nao",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ae298516aa8b",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Đế pin xe đạp điện có bụi sau khi gửi ngoài trời, hỏi cách kiểm và làm sạch đúng mẫu nào?",
+      "intent": "Tra hướng dẫn nhà sản xuất, phân biệt phần nhìn được với tiếp xúc điện. Không hướng dẫn cạy hoặc xử lý cổng khi đang có nguồn.",
+      "kw": "xe đạp điện thấy đế pin có bụi sau khi gửi",
+      "kw2": [
+        "Đế pin xe đạp điện có bụi sau khi gửi ngoài trời, hỏi cách kiểm và làm sạch đúng mẫu nào",
+        "xe đạp điện thấy đế pin có bụi sau khi gửi theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/11/di-the-nao-de-pin-xe-dap-dien-du-dung-ca-buoi-thoi-quen-tiet-kiem-dien/"
+      ],
+      "subtopic": "de-pin-xe-dap-dien-co-bui-sau-khi-gui-ngoai-troi-hoi-cach-kiem-va-lam-sach-dung",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9b91b850bb89",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Hai xe đạp điện dùng tại văn phòng có bộ sạc gần giống, thiết lập cách lưu đồ theo mã thế nào?",
+      "intent": "Lập cột model, mã pin và mã sạc; đánh dấu trên tủ chứ không lên đầu nối. Tra nhà sản xuất trước khi dùng chéo.",
+      "kw": "tách bộ sạc xe đạp điện gắn nhãn theo nhóm",
+      "kw2": [
+        "Hai xe đạp điện dùng tại văn phòng có bộ sạc gần giống, thiết lập cách lưu đồ theo mã thế nào",
+        "tách bộ sạc xe đạp điện gắn nhãn theo nhóm theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/07/thue-xe-dap-dien-o-ha-noi-luu-y-gi/"
+      ],
+      "subtopic": "hai-xe-dap-dien-dung-tai-van-phong-co-bo-sac-gan-giong-thiet-lap-cach-luu-do-the",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3042ec5f34c0",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Xe đạp điện dùng hai ca, hỏi thời gian và vị trí sạc nào khi chỗ làm có khu riêng?",
+      "intent": "Đọc hướng dẫn sạc đúng mẫu và quy định cơ sở; lập lịch ai phụ trách theo dõi, không khẳng định giờ hoàn thành.",
+      "kw": "chọn giờ sạc xe đạp điện tại chỗ làm",
+      "kw2": [
+        "Xe đạp điện dùng hai ca, hỏi thời gian và vị trí sạc nào khi chỗ làm có khu riêng",
+        "chọn giờ sạc xe đạp điện tại chỗ làm theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/xe-dap-dien-khac-gi-xe-may-dien/"
+      ],
+      "subtopic": "xe-dap-dien-dung-hai-ca-hoi-thoi-gian-va-vi-tri-sac-nao-khi-cho-lam-co-khu-rieng",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b67a2a21a8c1",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Pin rời xe đạp điện vừa được lắp lại, xin người giao kiểm phần giữ và báo trạng thái nào?",
+      "intent": "Tra quy trình chính hãng, không yêu cầu tháo thử nếu người dùng không được phép. Ghi kết quả giữ chắc đã xác nhận và người thực hiện.",
+      "kw": "kiểm móc pin xe đạp điện sau một lần tháo được phép",
+      "kw2": [
+        "Pin rời xe đạp điện vừa được lắp lại, xin người giao kiểm phần giữ và báo trạng thái nào",
+        "kiểm móc pin xe đạp điện sau một lần tháo được phép theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/xe-dap-dien-co-can-bang-lai-khong/"
+      ],
+      "subtopic": "pin-roi-xe-dap-dien-vua-duoc-lap-lai-xin-nguoi-giao-kiem-phan-giu-va-bao-trang-t",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-aa7bfce8e877",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Nếu bộ sạc xe đạp điện gửi nhầm nơi nhận, kiểm trước khi dùng thiết bị khác thế nào?",
+      "intent": "Ghi nơi giữ bộ sạc gốc, mã cấu hình đã được xác nhận; hỏi chính hãng hoặc bên cho thuê về thiết bị thay, không dùng bộ tương tự ngay.",
+      "kw": "xe đạp điện mượn bộ sạc qua hai địa chỉ",
+      "kw2": [
+        "Nếu bộ sạc xe đạp điện gửi nhầm nơi nhận, kiểm trước khi dùng thiết bị khác thế nào",
+        "xe đạp điện mượn bộ sạc qua hai địa chỉ theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/xe-dap-dien-khac-gi-xe-may-dien/"
+      ],
+      "subtopic": "neu-bo-sac-xe-dap-dien-gui-nham-noi-nhan-kiem-truoc-khi-dung-thiet-bi-khac-the-n",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-cd8ba33663a4",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Mục công suất và dung lượng pin xe đạp điện ghi W với Wh, dùng mỗi số để hỏi gì?",
+      "intent": "Giải nghĩa đơn vị theo dữ liệu hãng, tách công suất và năng lượng, minh họa đọc hai nhãn mà không suy thời gian sử dụng.",
+      "kw": "xác nhận chữ watt và watt giờ trong tài liệu xe đạp điện",
+      "kw2": [
+        "Mục công suất và dung lượng pin xe đạp điện ghi W với Wh, dùng mỗi số để hỏi gì",
+        "xác nhận chữ watt và watt giờ trong tài liệu xe đạp điện theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/09/27/xe-dap-dien-khac-gi-xe-may-dien/"
+      ],
+      "subtopic": "muc-cong-suat-va-dung-luong-pin-xe-dap-dien-ghi-w-voi-wh-dung-moi-so-de-hoi-gi",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-56a8b76fd876",
+      "child_id": "C-XE-DAP-DIEN",
+      "title": "Chỗ sát ổ điện không đủ đặt xe đạp điện, hỏi người quản lý về nơi sạc phù hợp ra sao?",
+      "intent": "Tra nơi sạc được phép và hướng dẫn của hãng, kiểm điểm đứng xe, không tư vấn đấu dây tạm hoặc dùng bộ nối không xác nhận.",
+      "kw": "hỏi về sạc xe đạp điện tại phòng có dây kéo",
+      "kw2": [
+        "Chỗ sát ổ điện không đủ đặt xe đạp điện, hỏi người quản lý về nơi sạc phù hợp ra sao",
+        "hỏi về sạc xe đạp điện tại phòng có dây kéo theo tình huống thực tế"
+      ],
+      "links": [
+        "/xe-may/xe-dap-dien/",
+        "/xe-may/",
+        "/xe-may/2026/10/09/xe-dap-dien-thue-di-cho-dau-ngay-hop-khong/"
+      ],
+      "subtopic": "cho-sat-o-dien-khong-du-dat-xe-dap-dien-hoi-nguoi-quan-ly-ve-noi-sac-phu-hop-ra",
+      "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}

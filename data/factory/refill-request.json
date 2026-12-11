@@ -1,5 +1,5 @@
 {
-  "seq": 194,
-  "requested_at": "2026-12-09T08:02:55Z",
-  "note": "Refill theo yêu cầu ngày 09/12/2026: 200 đề mới sau đối chiếu cùng TDE-0064 đã STAGED. Operator đã cấp ID bằng lệnh refill có khóa, đồng bộ checkpoint. PLANNED 104 -> 305."
+  "seq": 195,
+  "requested_at": "2026-12-11T12:09:00Z",
+  "note": "Refill yêu cầu 11/12/2026: 400 đề sau đối chiếu kho BLOG 10K và matrix. Operator cấp ID bằng lệnh refill có khóa. PLANNED 150 -> 550."
 }

@@ -1,0 +1,1453 @@
+{
+  "_meta": {
+    "created": "2026-12-11",
+    "reviewed_against": "bf1a3884d2e43d2a2453016719149d2b2e8a8d83",
+    "source": "Đối chiếu matrix hiện hành, sổ xe, nguồn quản lý và kho BLOG 10K",
+    "source_references": {
+      "codex-refill-1211-cb396390defc": {
+        "candidate_id": "codex-refill-1211-cb396390defc",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.265 BLG-02041 Hoàn tiền cọc khi trả xe máy thuê: kiểm đếm và xác nhận | 0.205 BLG-01417 Đặt cọc thuê xe máy bằng chuyển khoản hoàn thế nào | 0.195 BLG-06778 Một người nhận hoàn cọc thay cả nhóm thuê xe, cần đối chiếu khoản nào trước? | 0.189 BLG-06780 Tiền cọc đã được hoàn từng phần, lưu bảng đối soát thế nào cho kỳ thuê dài?",
+        "nearest_workbook": "0.154 TDE-3431 Đổi người dùng xe: bàn giao thông tin về mã giao dịch điện tử khi trả xe thế nào? | 0.130 TDE-1167 Đối chiếu xác nhận người nhận xe khi chủ vắng tại nơi cho thuê hoặc bảo dưỡng"
+      },
+      "codex-refill-1211-bb80de189d27": {
+        "candidate_id": "codex-refill-1211-bb80de189d27",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.160 BLG-02039 Đặt cọc xe máy bằng tiền mặt: đếm và chụp lại thế nào | 0.149 BLG-04248 Nghi đã chuyển cọc thuê xe cho kẻ lừa đảo: báo ngân hàng, giữ bằng chứng và trình báo công an | 0.146 BLG-02041 Hoàn tiền cọc khi trả xe máy thuê: kiểm đếm và xác nhận | 0.145 BLG-01370 Đặt cọc bằng tiền mặt hay chuyển khoản khi thuê xe",
+        "nearest_workbook": "0.094 TDE-3385 Cách lưu bằng chứng liên quan đến bản sao điều khoản cọc để sau này dễ tìm | 0.092 TDE-1278 Cách lưu bằng chứng liên quan đến các dòng tách tiền thuê và tiền đặt cọc để sau này dễ tìm"
+      },
+      "codex-refill-1211-54fe1adc40fe": {
+        "candidate_id": "codex-refill-1211-54fe1adc40fe",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.146 BLG-04252 Tiệm không đưa biên nhận cọc, chỉ nói đã ghi sổ: tự lập bằng chứng bằng tin nhắn xác nhận tại chỗ | 0.140 BLG-03685 Biên nhận tiền cọc thuê xe máy ở Hà Nội: những dòng nên có trước khi hai bên ký nhận | 0.136 BLG-04259 Đổi sang xe khác giữa kỳ thuê: cập nhật biển số mới trên biên nhận cọc và tin nhắn xác nhận | 0.128 BLG-01934 Hỏi: đặt cọc thuê xe máy bao nhiêu và nhận lại thế nào",
+        "nearest_workbook": "0.115 TDE-2855 Bản sao điều khoản cọc: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.102 TDE-1696 Bàn giao thông tin về bản sao điều khoản cọc khi đổi người phụ trách"
+      },
+      "codex-refill-1211-999eec23a289": {
+        "candidate_id": "codex-refill-1211-999eec23a289",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.197 BLG-02980 Chuyển khoản giữ xe trước khi đến: ghi nội dung thế nào để cửa hàng dễ đối chiếu | 0.148 BLG-02446 Bố mẹ hoặc bạn bè chuyển cọc hộ người thuê xe: khớp tên và nội dung chuyển khoản | 0.125 BLG-00317 Mang tiền đặt cọc đi giao dịch an toàn | 0.120 BLG-06779 Chuyển tiền cọc gộp cho nhiều xe, xin biên nhận tách theo từng xe thế nào?",
+        "nearest_workbook": "0.213 TDE-3431 Đổi người dùng xe: bàn giao thông tin về mã giao dịch điện tử khi trả xe thế nào? | 0.162 TDE-0449 Mã giao dịch điện tử khi trả xe: đọc thế nào để khỏi hiểu sai?"
+      },
+      "codex-refill-1211-696d99a434e1": {
+        "candidate_id": "codex-refill-1211-696d99a434e1",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.120 BLG-06779 Chuyển tiền cọc gộp cho nhiều xe, xin biên nhận tách theo từng xe thế nào? | 0.118 BLG-04249 Chuyển nhầm tiền cọc sang tài khoản lạ vì gõ sai số: liên hệ ngân hàng và báo tiệm thuê xe ra sao | 0.118 BLG-00317 Mang tiền đặt cọc đi giao dịch an toàn | 0.116 BLG-02445 Chuyển cọc xong mà chủ xe báo chưa nhận được tiền: các bước kiểm tra",
+        "nearest_workbook": "0.136 TDE-1128 Giao dịch bị treo khi mất mạng: đọc thế nào để khỏi hiểu sai? | 0.129 TDE-3046 Giao dịch bị treo khi mất mạng lệch giữa hai thiết bị: cần đối chiếu gì?"
+      },
+      "codex-refill-1211-61f457e4dc6b": {
+        "candidate_id": "codex-refill-1211-61f457e4dc6b",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.140 BLG-01768 Khách quốc tế không có GPLX Việt Nam thuê xe được không | 0.137 BLG-02043 Thuê xe máy giao tận khách sạn cho khách quốc tế | 0.135 BLG-00975 Chi phí thuê xe máy cho khách quốc tế ở Hà Nội | 0.133 BLG-01127 Khách quốc tế dùng ứng dụng dịch nói chuyện với chủ xe",
+        "nearest_workbook": "0.090 TDE-1167 Đối chiếu xác nhận người nhận xe khi chủ vắng tại nơi cho thuê hoặc bảo dưỡng | 0.078 TDE-1756 Theo dõi xác nhận người nhận xe khi chủ vắng qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-2dc1d1d2eb4e": {
+        "candidate_id": "codex-refill-1211-2dc1d1d2eb4e",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.135 BLG-02042 Bàn giao xe máy cho khách quốc tế: những điểm cần dặn kỹ | 0.134 BLG-04276 Gõ tên phố không dấu trên bản đồ dễ dẫn sai chỗ: khách quốc tế tìm đúng địa điểm ở Hà Nội thế nào | 0.121 BLG-03829 Khách quốc tế thuê xe máy điện ở Hà Nội: những điểm khác xe xăng cần hỏi trước khi nhận xe | 0.118 BLG-02354 Biển và câu tiếng Việt thường gặp ở bãi gửi xe: khách nước ngoài đọc sao",
+        "nearest_workbook": "0.123 TDE-0316 Tra một điểm du lịch đổi tên hành chính khi bản đồ và cổng du lịch ghi khác nhau | 0.083 TDE-0211 Điểm hẹn giao xe ở khu đông người: phân biệt cửa ga, cửa bãi và địa chỉ hẹn"
+      },
+      "codex-refill-1211-ba93dea75073": {
+        "candidate_id": "codex-refill-1211-ba93dea75073",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.176 BLG-00992 Ứng dụng bản đồ tiếng Anh cho khách quốc tế thuê xe máy | 0.167 BLG-00234 Dùng bản đồ và chỉ đường an toàn khi chạy xe máy ở Hà Nội | 0.148 BLG-00288 Không phụ thuộc vào một ứng dụng bản đồ khi đi xe máy | 0.137 BLG-01309 Người mới chạy xe máy có cần bản đồ số không",
+        "nearest_workbook": "0.144 TDE-2421 Xác nhận người nhận xe khi chủ vắng: xử lý khi thông tin hai bên ghi khác nhau | 0.104 TDE-1756 Theo dõi xác nhận người nhận xe khi chủ vắng qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-07277a3295f9": {
+        "candidate_id": "codex-refill-1211-07277a3295f9",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.144 BLG-06768 Người trả tiền và người đứng tên hợp đồng thuê xe máy khác nhau, ghi nhận thế nào? | 0.131 BLG-04255 Nhóm bạn thuê nhiều xe, một người đứng tên cọc chung: thỏa thuận trong nhóm khi một xe bị trầy xước | 0.124 BLG-03577 Đặt xe rồi nhưng đến nhận muộn một ngày: ngày cửa hàng giữ xe có bị tính tiền thuê không | 0.123 BLG-05366 Thuê xe máy một ngày khi nhóm có người không đi được xe máy: ai ngồi sau, ai đi xe buýt hoặc gọi xe",
+        "nearest_workbook": "0.106 TDE-1427 Đối chiếu chi phí sau chuyến cho nhóm nhận xe không dùng cùng điện thoại | 0.100 TDE-0990 Nhóm đi công tác nhận xe theo hai đợt: lập bảng giao nhận xe đơn giản"
+      },
+      "codex-refill-1211-f6fbbca97f48": {
+        "candidate_id": "codex-refill-1211-f6fbbca97f48",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.182 BLG-03183 Trả xe máy trước giờ ra sân bay Nội Bài: khách quốc tế sắp thời gian thế nào cho kịp | 0.122 BLG-01125 Khách quốc tế trả xe và nhận lại giấy tờ: chốt gì | 0.120 BLG-03069 Trả xe máy thuê trước chuyến bay ở Nội Bài: tính lùi giờ trả xe, giờ ra sân bay và kẹt xe | 0.118 BLG-00504 Kiểm tra xe trước khi ký nhận",
+        "nearest_workbook": "0.085 TDE-0295 Giao nhận xe máy ở khu vực đổi hướng theo giờ: chọn điểm hẹn dự phòng | 0.082 TDE-1864 Người di chuyển với đồ chống mưa cồng kềnh: dự trù các khoản thuê và đi lại thế nào?"
+      },
+      "codex-refill-1211-debd78bdf611": {
+        "candidate_id": "codex-refill-1211-debd78bdf611",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.144 BLG-00515 Thuê xe theo ngày nên nhận xe buổi nào tiện | 0.130 BLG-06783 Đến nhận xe đúng lịch nhưng chiếc xe chưa vệ sinh xong, cần chốt lại mốc nào? | 0.124 BLG-00547 Biên bản giao nhận xe chứa những gì | 0.095 BLG-04921 Trách nhiệm với xe thuê bắt đầu từ lúc nào: mốc bàn giao khi nhận tại tiệm, khi giao tận nơi và khi trả xe",
+        "nearest_workbook": "0.104 TDE-0939 Người nhận xe thay cần xem gì về bàn giao xe sau khi tháo thùng? | 0.099 TDE-2041 Người nhận xe thay cần xem gì về mốc kiểm xe trước ngày cao điểm?"
+      },
+      "codex-refill-1211-8711f7f2de41": {
+        "candidate_id": "codex-refill-1211-8711f7f2de41",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.217 BLG-04307 Mất điện thoại hoặc lỡ xóa ảnh chụp lúc nhận xe trước ngày trả: còn bằng chứng nào để đối chiếu tình trạng | 0.172 BLG-01133 Cốp xe ga không mở được lúc trả xe | 0.158 BLG-03207 Bị cho là làm hỏng xe lúc trả mà bạn không gây ra: dùng ảnh lúc nhận xe để đối chiếu | 0.137 BLG-00504 Kiểm tra xe trước khi ký nhận",
+        "nearest_workbook": "0.120 TDE-2247 Ảnh chụp xác nhận trả xe: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.093 TDE-3429 Bàn giao thông tin về ảnh chụp xác nhận trả xe khi đổi người phụ trách"
+      },
+      "codex-refill-1211-76e6fea54dc5": {
+        "candidate_id": "codex-refill-1211-76e6fea54dc5",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.154 BLG-06911 Tới điểm hẹn giao xe dưới cầu vượt, chọn điểm đứng khi hai bên gặp ở hai tầng khác nhau? | 0.096 BLG-06940 Đặt xe máy giao ở khu đông người, ghi tên cửa ga và ghim bản đồ thế nào? | 0.094 BLG-01540 Giao xe thuê tận nơi nên kiểm tra thế nào | 0.083 BLG-02492 Người nhận lại xe không phải người đã giao xe: cách tránh lệch thông tin",
+        "nearest_workbook": "0.100 TDE-0822 Kiểm tin nhắn thay đổi điểm giao ở bước nào trong quy trình liên quan xe máy? | 0.096 TDE-1580 Đọc bản đồ trước khi đến nút giao hai tầng có dải phân cách"
+      },
+      "codex-refill-1211-c259bf8292d2": {
+        "candidate_id": "codex-refill-1211-c259bf8292d2",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.163 BLG-02963 Biên bản bàn giao xe thuê: các mục cần ghi khi nhận xe và khi trả xe | 0.140 BLG-00547 Biên bản giao nhận xe chứa những gì | 0.104 BLG-06789 Nhận và trả nhiều xe máy trong hai đợt, lập biên bản chi tiết hay một biên bản tổng? | 0.103 BLG-02042 Bàn giao xe máy cho khách quốc tế: những điểm cần dặn kỹ",
+        "nearest_workbook": "0.124 TDE-3280 Bàn giao thông tin về thời điểm cập nhật ảnh thân xe khi đổi người phụ trách | 0.122 TDE-0447 Ví dụ đọc hồ sơ có chứng từ bàn giao xe đã thanh toán từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-0befce47c6c2": {
+        "candidate_id": "codex-refill-1211-0befce47c6c2",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.147 BLG-04289 Giữ ảnh, video và tin nhắn bàn giao sau khi đã trả xe thuê: lưu bao lâu và sắp xếp ra sao để tra lại | 0.138 BLG-01829 Để quên đồ trên xe thuê đã trả: xử lý thế nào | 0.136 BLG-03289 Trả Honda Air Blade thuê đúng hẹn: mức xăng, rửa xe, đồ để quên trong cốp và giờ tiệm mở cửa | 0.121 BLG-05838 Mở cốp xe thuê thấy đồ của người khác hoặc vật lạ: không dùng, chụp ảnh và báo cửa hàng ngay trong ngày",
+        "nearest_workbook": "0.099 TDE-3083 Bảng bàn giao phụ kiện sạc: mẫu thông tin cần có để dễ tra lại | 0.098 TDE-1205 Bàn giao công việc liên quan đến bảng bàn giao phụ kiện sạc sang ca sau"
+      },
+      "codex-refill-1211-1a529126e724": {
+        "candidate_id": "codex-refill-1211-1a529126e724",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.147 BLG-03823 Ghi số km và phần trăm pin sau mỗi lần sạc: tự tính mức tiêu hao thật của xe máy điện đang thuê | 0.122 BLG-06933 Trên đồng hồ xe thuê hiển thị giờ 12 tiếng, làm sao ghi giờ thực khi chụp ảnh bàn giao? | 0.116 BLG-06848 Ảnh ghi vi phạm hiển thị giờ lệch với lịch nhận xe thuê, đề nghị đối chiếu dữ liệu nào? | 0.113 BLG-03809 Ứng dụng kết nối trên xe máy điện thuê: xem mức pin, định vị xe và những điều nên hỏi chủ xe",
+        "nearest_workbook": "0.118 TDE-1159 Xe máy điện thuê pin và mua pin khác nhau như thế nào? | 0.114 TDE-0643 Ứng dụng báo pin xe máy điện khác đồng hồ: đọc số nào?"
+      },
+      "codex-refill-1211-b9d5171737b6": {
+        "candidate_id": "codex-refill-1211-b9d5171737b6",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.126 BLG-06785 Hai phiếu kiểm xe thuê ghi tình trạng khác nhau, xác nhận lại trước khi nhận xe thế nào? | 0.108 BLG-00512 Nên thử xe như thế nào khi nhận xe máy thuê | 0.101 BLG-06647 Ở Mạch Tràng, từ đình sang chùa Quang Linh nhìn hướng nào? | 0.097 BLG-04509 Dừng chờ đèn đỏ đè vạch dừng hoặc lấn vạch người đi bộ: vị trí dừng đúng để không bị camera ghi lỗi",
+        "nearest_workbook": "0.140 TDE-0169 Nút giao có hai lối rẽ sát nhau: đánh dấu điểm nhận ra lối xe máy trên bản đồ | 0.121 TDE-3150 Đến gần vòng xuyến có hai lối ra gần nhau: quan sát trước điểm nào?"
+      },
+      "codex-refill-1211-e6e3a0a9b29e": {
+        "candidate_id": "codex-refill-1211-e6e3a0a9b29e",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.156 BLG-00547 Biên bản giao nhận xe chứa những gì | 0.134 BLG-02963 Biên bản bàn giao xe thuê: các mục cần ghi khi nhận xe và khi trả xe | 0.117 BLG-04303 Nhân viên đến giao xe tận nơi: xác nhận đúng người của cửa hàng trước khi đưa giấy tờ, tiền và ký nhận | 0.113 BLG-05356 Cửa hàng cử người đến lấy xe thuê hỏng giữa phố: xác nhận đúng người, chụp xe và ghi giờ bàn giao",
+        "nearest_workbook": "0.122 TDE-2839 Theo dõi ghi nhận việc xe chờ bảo dưỡng trong kho qua nhiều lần sử dụng xe | 0.107 TDE-1946 Theo dõi biên bản tiếp nhận kiểm tra phanh qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-025f5461f772": {
+        "candidate_id": "codex-refill-1211-025f5461f772",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.153 BLG-06792 Xe thuê hỏng giữa lượt bàn giao qua ca, lập một báo cáo sự cố dùng cho cả hai người thế nào? | 0.134 BLG-02513 Mẫu câu tiếng Việt đơn giản để nhờ giúp khi xe thuê hỏng giữa đường | 0.129 BLG-01353 Đổi xe giữa chu kỳ thuê khi xe gặp sự cố: quy trình | 0.118 BLG-02414 Một tuần thuê xe có hai chuyến qua đêm: chia lịch giữa Hà Nội và ngoại tỉnh",
+        "nearest_workbook": "0.123 TDE-1191 Sau khi xe gặp mưa, ghi nhận gì nếu nghi vấn ở ổ khóa cơ? | 0.122 TDE-0331 Sau khi xe gặp mưa, ghi nhận gì nếu nghi vấn ở cáp đồng hồ cơ?"
+      },
+      "codex-refill-1211-44ad824c809a": {
+        "candidate_id": "codex-refill-1211-44ad824c809a",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.122 BLG-00933 Báo cửa hàng ngay khi nào trong lúc thuê xe | 0.107 BLG-05818 Tiệm nhắn xin ảnh xe giữa kỳ thuê tháng: chụp những góc nào, gửi thế nào và giữ bản gốc ra sao | 0.104 BLG-02500 Chụp ảnh và quay video khi xe thuê gặp sự cố: cần ghi lại những gì | 0.104 BLG-06308 Có cần thuộc biển số xe thuê ngay khi nhận không: dùng khi gửi xe, tìm xe trong bãi và báo sự cố cho tiệm",
+        "nearest_workbook": "0.102 TDE-1677 Ví dụ đọc hồ sơ có ảnh chụp xác nhận trả xe từ đầu đến lúc xác nhận | 0.102 TDE-0746 Chia sẻ thông tin về thời điểm cập nhật ảnh thân xe: giữ lại phần nào cho đúng mục đích?"
+      },
+      "codex-refill-1211-0630b2e01f27": {
+        "candidate_id": "codex-refill-1211-0630b2e01f27",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.152 BLG-03707 Tiệm thuê xe chuyển địa chỉ khi bạn đang thuê dài ngày: cập nhật biên nhận cọc và nơi trả xe | 0.143 BLG-06784 Thợ sửa giao xe thuê thẳng cho người dùng, ai xác nhận xe đã sẵn sàng chạy lại? | 0.104 BLG-06847 Thông báo phạt nguội gửi tới nơi đang giữ hồ sơ xe hay địa chỉ người sử dụng? | 0.099 BLG-06153 Lỡ làm hỏng xe thuê phải nằm xưởng vài ngày: tiệm đòi thêm tiền những ngày không cho thuê được có đúng không",
+        "nearest_workbook": "0.114 TDE-1167 Đối chiếu xác nhận người nhận xe khi chủ vắng tại nơi cho thuê hoặc bảo dưỡng | 0.104 TDE-2421 Xác nhận người nhận xe khi chủ vắng: xử lý khi thông tin hai bên ghi khác nhau"
+      },
+      "codex-refill-1211-3943c8aa4201": {
+        "candidate_id": "codex-refill-1211-3943c8aa4201",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.132 BLG-01533 Ghi lại tình trạng xe khi thuê xe máy dài hạn | 0.125 BLG-01938 Xe thuê hỏng giữa chuyến: trình tự gọi hỗ trợ | 0.112 BLG-00278 Hồ sơ bàn giao xe thuê: ghi nhận trầy xước và tình trạng xe | 0.112 BLG-00550 Chụp lại tình trạng xe khi nhận và khi trả",
+        "nearest_workbook": "0.093 TDE-1805 Đóng phạt nguội khác tỉnh được không? | 0.090 TDE-0341 Người chuyển từ xe ga sang xe số khi đổi xe thuê: dự trù các khoản thuê và đi lại thế nào?"
+      },
+      "codex-refill-1211-7b9da641b067": {
+        "candidate_id": "codex-refill-1211-7b9da641b067",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.116 BLG-03204 Xe thuê gặp sự cố trên đường đê sông Hồng buổi tối: dừng ở chỗ sáng và chờ hỗ trợ an toàn | 0.114 BLG-05820 Hai xe thuê trong cùng nhóm bạn va vào nhau khi đi chơi: kiểm tra người, chụp cả hai xe và báo cửa hàng | 0.113 BLG-06792 Xe thuê hỏng giữa lượt bàn giao qua ca, lập một báo cáo sự cố dùng cho cả hai người thế nào? | 0.098 BLG-00274 Hai người dùng chung một chiếc xe thuê trong nhà: sắp xếp thế nào cho thuận",
+        "nearest_workbook": "0.125 TDE-0323 Ví dụ đọc hồ sơ có điều khoản báo hỏng xe giữa kỳ từ đầu đến lúc xác nhận | 0.104 TDE-0974 Khi có sai lệch về điều khoản báo hỏng xe giữa kỳ, cần ghi nhận gì trước?"
+      },
+      "codex-refill-1211-89f0ae9c30ef": {
+        "candidate_id": "codex-refill-1211-89f0ae9c30ef",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.124 BLG-00556 Nhờ cứu hộ xe máy thuê ở Hà Nội | 0.109 BLG-00279 Hồ sơ và hóa đơn khi thuê xe máy cho công việc | 0.106 BLG-01422 Xe ga thuê có hợp để chở đồ cồng kềnh không | 0.104 BLG-02784 Đi qua chỗ vừa xảy ra va chạm: giảm tốc, không dừng xem và nhường lối cho cứu hộ",
+        "nearest_workbook": "0.097 TDE-2725 Bàn giao công việc liên quan đến phiếu yêu cầu hãng kiểm thiết bị kết nối sang ca sau | 0.092 TDE-0430 Bàn giao công việc liên quan đến phiếu kiểm tra trước khi giao xe sang ca sau"
+      },
+      "codex-refill-1211-6334dc67f9f0": {
+        "candidate_id": "codex-refill-1211-6334dc67f9f0",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.136 BLG-01583 Gửi xe máy thuê ở bãi giữ xe qua đêm lưu ý gì | 0.132 BLG-02103 Gửi xe máy qua đêm ở bãi trông giữ | 0.125 BLG-00850 Xe máy thuê để ở bãi gửi có an toàn không | 0.125 BLG-01301 Gửi xe máy qua đêm ở Hà Nội: chọn bãi và lưu ý",
+        "nearest_workbook": "0.121 TDE-1908 Đối chiếu biên bản gửi xe qua đêm tại xưởng tại nơi cho thuê hoặc bảo dưỡng | 0.097 TDE-1984 Đối chiếu thời hạn đối chiếu phí phát sinh tại nơi cho thuê hoặc bảo dưỡng"
+      },
+      "codex-refill-1211-b46f0ee844bf": {
+        "candidate_id": "codex-refill-1211-b46f0ee844bf",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.118 BLG-05486 Ký hợp đồng thuê xe xong mới đọc kỹ và thấy một điều khoản băn khoăn: hỏi giải thích hay xin ghi bổ sung | 0.114 BLG-03703 Tiệm đề nghị bổ sung cọc giữa kỳ thuê: hỏi lý do, ghi nhận bằng văn bản và giữ biên nhận mới | 0.110 BLG-04288 Về đến khách sạn mới thấy vết xước chưa ghi trong biên bản nhận xe thuê: nhắn bổ sung ngay thế nào | 0.096 BLG-05576 Tiệm đã sửa hoặc đổi xe mà lỗi cũ lại xuất hiện hôm sau: ghi lại từng lần, quay video và hỏi tiệm hướng xử lý",
+        "nearest_workbook": "0.098 TDE-1414 Người nhận xe thay cần xem gì về quy trình kiểm dây ga sau sửa? | 0.082 TDE-2668 Theo dõi quy trình kiểm dây ga sau sửa qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-a1aa7cb2a054": {
+        "candidate_id": "codex-refill-1211-a1aa7cb2a054",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.179 BLG-01037 Gửi xe ở khách sạn và nhà nghỉ khi đi xe máy | 0.140 BLG-02408 Hỏi khách sạn hoặc homestay về chỗ để xe trước khi chốt thuê xe máy | 0.140 BLG-03180 Khách sạn phố cổ không có chỗ để xe máy: hỏi lễ tân và tìm chỗ gửi xe qua đêm | 0.139 BLG-02043 Thuê xe máy giao tận khách sạn cho khách quốc tế",
+        "nearest_workbook": "0.110 TDE-0211 Điểm hẹn giao xe ở khu đông người: phân biệt cửa ga, cửa bãi và địa chỉ hẹn | 0.091 TDE-0295 Giao nhận xe máy ở khu vực đổi hướng theo giờ: chọn điểm hẹn dự phòng"
+      },
+      "codex-refill-1211-f1983ae8e559": {
+        "candidate_id": "codex-refill-1211-f1983ae8e559",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.105 BLG-02102 Gửi xe máy trước cổng trường lúc tan học | 0.100 BLG-00168 Đi lại theo ca làm việc bằng xe máy thuê: ca đêm, ca xoay và ca sớm | 0.095 BLG-06078 Cần mở bản đồ trên điện thoại suốt ngày: chọn xe thuê theo cổng sạc, hộc để máy và chỗ gắn giá đỡ | 0.093 BLG-01912 Thuê xe máy theo tuần khi đi công tác dài ngày",
+        "nearest_workbook": "0.139 TDE-2608 Kiểm phụ lục đổi mẫu xe giữa kỳ ở bước nào trong quy trình liên quan xe máy? | 0.133 TDE-0197 Ví dụ đọc hồ sơ có phụ lục đổi mẫu xe giữa kỳ từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-9a4952aced21": {
+        "candidate_id": "codex-refill-1211-9a4952aced21",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.142 BLG-06940 Đặt xe máy giao ở khu đông người, ghi tên cửa ga và ghim bản đồ thế nào? | 0.133 BLG-02624 Lần đầu tự chạy xe máy đi bảo tàng ở Hà Nội: tìm đúng chỗ trên bản đồ điện thoại | 0.130 BLG-04276 Gõ tên phố không dấu trên bản đồ dễ dẫn sai chỗ: khách quốc tế tìm đúng địa điểm ở Hà Nội thế nào | 0.118 BLG-02904 Đọc địa chỉ ở Hà Nội để tìm đúng chỗ nhận xe: số nhà, ngõ, ngách và phường",
+        "nearest_workbook": "0.100 TDE-0295 Giao nhận xe máy ở khu vực đổi hướng theo giờ: chọn điểm hẹn dự phòng | 0.099 TDE-0169 Nút giao có hai lối rẽ sát nhau: đánh dấu điểm nhận ra lối xe máy trên bản đồ"
+      },
+      "codex-refill-1211-ebac7716820f": {
+        "candidate_id": "codex-refill-1211-ebac7716820f",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.168 BLG-05954 Biển điểm dừng xe buýt và vạch sơn ở trạm: xe máy dừng đón, trả người tại đó có bị coi là sai | 0.156 BLG-00824 Đi sau xe buýt đúng khoảng cách | 0.136 BLG-04902 Đi chùa Thầy và chùa Tây Phương trong một ngày: thuê xe máy hay đi xe buýt rồi đi bộ giữa hai chùa | 0.134 BLG-02958 Thuê xe máy hay đi xe buýt và tàu điện ở Hà Nội: chọn cách nào",
+        "nearest_workbook": "0.107 TDE-0153 Đọc bản đồ trước khi đến điểm tiếp giáp hai tuyến xe buýt | 0.101 TDE-0763 Có thể chọn đường nào khi cần tránh điểm tiếp giáp hai tuyến xe buýt?"
+      },
+      "codex-refill-1211-d0bbaf2a743a": {
+        "candidate_id": "codex-refill-1211-d0bbaf2a743a",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.137 BLG-01369 Thuê xe máy theo tháng cho người đi làm ca đêm | 0.128 BLG-05467 Nhân viên giao xe hướng dẫn nhanh hoặc trả lời chưa chắc: xin nhắc lại, gọi hỏi người phụ trách và ghi lại | 0.112 BLG-02112 Thuê xe máy đi tan ca đêm: an toàn và tuyến về | 0.111 BLG-01003 Đến Nhà thờ Lớn Hà Nội bằng xe máy: gửi xe và đường đi",
+        "nearest_workbook": "0.182 TDE-2662 Đối chiếu chi phí sau chuyến cho người làm ca tối để xe qua nhiều bãi | 0.169 TDE-1997 Người làm ca tối để xe qua nhiều bãi: dự trù các khoản thuê và đi lại thế nào?"
+      },
+      "codex-refill-1211-42ee18c0cda5": {
+        "candidate_id": "codex-refill-1211-42ee18c0cda5",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.124 BLG-04492 Không đội mũ bảo hiểm khi đi qua camera giám sát: lỗi của người lái và người ngồi sau được ghi nhận ra sao | 0.089 BLG-00422 Thuê xe máy ở Hà Nội cho người lớn tuổi: những cân nhắc thực tế | 0.089 BLG-04511 Chạy xe máy thuê ra ngoại thành theo quốc lộ: tốc độ, làn đường và lỗi camera giám sát hay ghi nhận | 0.088 BLG-06938 Đoàn thuê nhiều xe máy nhưng ngày bắt đầu khác nhau, lập một bảng theo dõi thế nào?",
+        "nearest_workbook": "0.094 TDE-2833 Người làm hai nơi có lịch đi khác nhau: những điều cần thống nhất trước khi đặt xe | 0.094 TDE-2092 Nhóm đi khảo sát nhiều điểm đỗ một chiều: dự trù các khoản thuê và đi lại thế nào?"
+      },
+      "codex-refill-1211-0fe72bff3d7c": {
+        "candidate_id": "codex-refill-1211-0fe72bff3d7c",
+        "official_sources": [
+          "data/business-facts.json"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.143 BLG-01075 Thuê xe máy cho người đi làm: đi lại hàng ngày an toàn | 0.121 BLG-00897 Thuê xe máy dài hạn cho người đi làm trong nội thành | 0.106 BLG-01369 Thuê xe máy theo tháng cho người đi làm ca đêm | 0.103 BLG-00401 Thuê xe ga hay xe số theo tháng cho người đi làm đều đặn",
+        "nearest_workbook": "0.198 TDE-1630 Lắp hoặc mang theo gioăng chống mưa cho túi thiết bị: kiểm các điểm có thể vướng | 0.180 TDE-2409 Thử độ phù hợp của gioăng chống mưa cho túi thiết bị trước khi sử dụng trên xe máy"
+      },
+      "codex-refill-1211-107a632751a1": {
+        "candidate_id": "codex-refill-1211-107a632751a1",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.195 BLG-05787 Bóp phanh tay đèn phanh sáng mà đạp phanh chân xe số thì không: công tắc ở bàn đạp và cách nhờ người kiểm tra | 0.152 BLG-02886 Quen xe số, lần đầu thuê xe tay ga: làm quen trong buổi đầu thế nào | 0.146 BLG-02921 Quen xe số, lần đầu lên xe ga: những thứ cần làm quen khi thuê | 0.146 BLG-05790 Bàn đạp phanh chân xe số không tự bật về sau khi nhả: phanh sau bị bó và cách đi tiếp tới chỗ sửa an toàn",
+        "nearest_workbook": "0.175 TDE-2937 Bàn đạp phanh sau tham gia vào thao tác phanh thế nào? | 0.148 TDE-1636 Người chuyển từ xe ga sang xe số khi đổi xe thuê: lập bảng giao nhận xe đơn giản"
+      },
+      "codex-refill-1211-defda7ab8ab2": {
+        "candidate_id": "codex-refill-1211-defda7ab8ab2",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.190 BLG-03779 Tay nhỏ bóp phanh xe tay ga không tới: cách đặt ngón, kiểm tra hành trình tay phanh và báo tiệm | 0.159 BLG-06962 Chọn xe có tay phanh chỉnh khoảng với, điều này khác như thế nào với xe có tay phanh cố định? | 0.147 BLG-05188 Vô tình vặn thêm ga khi bóp phanh gấp: đặt cổ tay thấp để tay ga không bị kéo theo | 0.127 BLG-05006 Bóp nhẹ tay phanh là xe máy điện mất ga: công tắc ngắt động cơ ở tay phanh hoạt động thế nào",
+        "nearest_workbook": "0.117 TDE-1415 Xem thông số kính chắn gió chỉnh tay trước khi chọn xe hoặc lắp phụ kiện | 0.090 TDE-0451 Xem thông số chặn góc lái trước khi chọn xe hoặc lắp phụ kiện"
+      },
+      "codex-refill-1211-356659de04fc": {
+        "candidate_id": "codex-refill-1211-356659de04fc",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.166 BLG-03517 Dắt xe máy bằng tay khi tắt máy: dắt qua cửa hẹp, quay xe trong nhà và lên bậc | 0.122 BLG-04318 Gập gương xe tay ga khi dắt qua khe hẹp và xếp xe ở bãi gửi: gập đúng chiều, chỉnh lại trước khi lăn bánh | 0.116 BLG-04014 Giữ khoảng cách ngang với xe máy bên cạnh trong dòng xe đông Hà Nội: tránh va gương, chạm tay lái | 0.106 BLG-00272 Gửi xe trong hầm tòa nhà: dốc hầm và cua hẹp cần lưu ý",
+        "nearest_workbook": "0.096 TDE-2232 Khi dùng xe hằng ngày, núm chặn tay lái dễ gây vướng trong tình huống nào? | 0.088 TDE-0124 Dùng góc quay tay lái để so xe: một ví dụ có số liệu"
+      },
+      "codex-refill-1211-5fc3014ba64e": {
+        "candidate_id": "codex-refill-1211-5fc3014ba64e",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.149 BLG-05326 Ngủ sai tư thế bị vẹo cổ, cứng cổ hoặc đau lưng khó xoay người: quay đầu nhìn gương và điểm mù khi chạy xe máy | 0.113 BLG-02076 Quay đầu xe máy trên đường vắng: chọn điểm và trình tự | 0.111 BLG-03282 Chỉnh gương và tư thế ngồi trên Honda Vision trước khi chạy: thấy điểm mù và đỡ mỏi vai | 0.105 BLG-06916 Đeo bao giày đi mưa trên xe số, thử vướng cần số khi xe đứng yên thế nào?",
+        "nearest_workbook": "0.128 TDE-0165 Thử độ phù hợp của mũ lật hàm trước khi sử dụng trên xe máy | 0.124 TDE-2865 Thử độ phù hợp của mũ nửa đầu có kính ngắn trước khi sử dụng trên xe máy"
+      },
+      "codex-refill-1211-1c7ad8580478": {
+        "candidate_id": "codex-refill-1211-1c7ad8580478",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.175 BLG-01355 Hai người đi phố cổ nên chọn xe số hay xe ga | 0.129 BLG-03282 Chỉnh gương và tư thế ngồi trên Honda Vision trước khi chạy: thấy điểm mù và đỡ mỏi vai | 0.123 BLG-06785 Hai phiếu kiểm xe thuê ghi tình trạng khác nhau, xác nhận lại trước khi nhận xe thế nào? | 0.120 BLG-03575 Hai người thay nhau lái một xe máy thuê: giá có khác không và cần báo cửa hàng những gì",
+        "nearest_workbook": "0.095 TDE-0826 Xem thông số núm chặn tay lái trước khi chọn xe hoặc lắp phụ kiện | 0.090 TDE-1186 Ghi nhận linh kiện đã thay: xử lý khi thông tin hai bên ghi khác nhau"
+      },
+      "codex-refill-1211-9bdb36d96ffd": {
+        "candidate_id": "codex-refill-1211-9bdb36d96ffd",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.133 BLG-04118 Nút đề xe thuê bị kẹt, củ đề quay mãi không nhả: tắt máy ngay và báo cửa hàng ra sao | 0.118 BLG-04994 Làm quen các nút trên tay lái xe 50cc thuê: nút đề, còi, xi nhan, đèn pha cos trước khi ra phố | 0.110 BLG-03844 Các nút trên tay lái xe đạp điện thuê: công tắc nguồn, đèn, còi, xi nhan, nút tốc độ và vạch báo pin | 0.107 BLG-04330 Trẻ nhỏ trèo lên xe tay ga đang đỗ, nghịch tay ga và nút đề: tắt khóa, cất remote và tránh bỏng ống xả",
+        "nearest_workbook": "0.106 TDE-0169 Nút giao có hai lối rẽ sát nhau: đánh dấu điểm nhận ra lối xe máy trên bản đồ | 0.098 TDE-3356 Nhận xe điện dùng chung: xác nhận dữ liệu điện năng theo phiên sạc với người bàn giao"
+      },
+      "codex-refill-1211-47cb1f1d1992": {
+        "candidate_id": "codex-refill-1211-47cb1f1d1992",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.129 BLG-02883 Người thấp dưới 1m55 thuê xe máy: chọn xe yên thấp, chân chạm đất | 0.125 BLG-02549 Honda Air Blade cho người thấp: kiểm tra yên, chân chạm đất và cách dừng xe | 0.120 BLG-02950 Người thấp nhỏ thuê xe ga hay xe số: chân chạm đất và dắt xe | 0.113 BLG-06916 Đeo bao giày đi mưa trên xe số, thử vướng cần số khi xe đứng yên thế nào?",
+        "nearest_workbook": "0.083 TDE-2417 Mưa bụi bám mặt kính: kiểm những gì trước khi bắt đầu chuyến đi? | 0.082 TDE-2114 Khi có sai lệch về tin nhắn thay đổi điểm giao, cần ghi nhận gì trước?"
+      },
+      "codex-refill-1211-1e0e0b7db3f1": {
+        "candidate_id": "codex-refill-1211-1e0e0b7db3f1",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.179 BLG-06913 Đường tạm qua công trình có bậc chuyển tiếp và rãnh thoát nước, nhận diện lối chạy được bằng gì? | 0.149 BLG-01979 Đi xe máy qua đoạn đường ngập nước | 0.138 BLG-03724 Chìa khóa xe thuê rơi xuống cống hoặc khe rãnh thoát nước: lấy lên thế nào cho an toàn | 0.126 BLG-00828 Đi xe máy qua đoạn ngập nước trong nội đô",
+        "nearest_workbook": "0.309 TDE-2188 Đọc bản đồ trước khi đến mép đường có rãnh thoát nước | 0.294 TDE-3480 Đến gần mép đường có rãnh thoát nước: quan sát trước điểm nào?"
+      },
+      "codex-refill-1211-0baabca6bc2a": {
+        "candidate_id": "codex-refill-1211-0baabca6bc2a",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.122 BLG-06395 Ô tô đang đỗ ven đường bất ngờ lăn bánh, quay đầu ra giữa phố: đọc đèn phanh, đèn lùi và bánh trước khi đi xe máy qua | 0.117 BLG-01292 Gặp xe tải lùi ra khỏi cổng: giữ khoảng cách thế nào | 0.116 BLG-05219 Ô tô phía trước dừng rồi lùi vào chỗ đỗ ven phố: đừng chen vào khoảng trống ngay sau đuôi xe | 0.106 BLG-05331 Đỗ xe máy cạnh ô tô trong ngõ hoặc sân chung: tránh sát bánh, cửa xe và đuôi xe đang chuẩn bị lùi",
+        "nearest_workbook": "0.114 TDE-1201 Khi gặp nồm ẩm trong gara kín, dấu hiệu nào giúp chọn điểm dừng? | 0.100 BLG-06395 Ô tô đang đỗ ven đường bất ngờ lăn bánh, quay đầu ra giữa phố: đọc đèn phanh, đèn lùi và bánh trước khi đi xe máy qua"
+      },
+      "codex-refill-1211-a1d99d9ee87f": {
+        "candidate_id": "codex-refill-1211-a1d99d9ee87f",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.136 BLG-01747 Đi sau xe tải hít bụi và chắn tầm nhìn xử lý sao | 0.135 BLG-05212 Xe buýt, xe tải phía trước che mất đèn tín hiệu ở ngã tư: nhìn đèn ở đâu và khi nào mới được đi | 0.128 BLG-05476 Ra quốc lộ từ đường làng ở ngoại thành: xe tải chạy nhanh, ruộng ngô che tầm nhìn và dừng hẳn trước khi nhập | 0.118 BLG-02790 Xe phía trước đi loạng choạng, lạng lách: giữ khoảng cách và vượt thế nào",
+        "nearest_workbook": "0.089 TDE-2641 Xe máy có được vượt bên phải không? | 0.084 TDE-2527 Khi nào nên bảo dưỡng xe máy?"
+      },
+      "codex-refill-1211-62817667bf6e": {
+        "candidate_id": "codex-refill-1211-62817667bf6e",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.142 BLG-00844 Gửi xe ở khu vực không có bãi giữ xe: phương án nào | 0.130 BLG-02089 Người đi bộ băng đường đột ngột: phản ứng an toàn | 0.129 BLG-00825 Người đi bộ bỗng xuất hiện: cách phản ứng | 0.126 BLG-05530 Đoàn khách hay học sinh đi bộ xếp hàng băng qua đường: dừng chờ hết đoàn, không chen giữa, không bấm còi giục",
+        "nearest_workbook": "0.146 TDE-0321 Ghi lộ trình có đoạn đi qua chợ có xe hàng quay đầu để chuyến sau dễ đi hơn | 0.140 TDE-0465 Đi theo nhóm qua đường một chiều song song tuyến đi bộ: hẹn điểm tập hợp ở đâu?"
+      },
+      "codex-refill-1211-aa6fd7ef4fad": {
+        "candidate_id": "codex-refill-1211-aa6fd7ef4fad",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.107 BLG-05991 Dân phòng, bảo vệ dân phố, nhân viên công trường ra hiệu dừng xe máy: ai là người điều khiển giao thông | 0.091 BLG-05330 Chọn chỗ để xe qua đêm đủ sáng: ngõ tối, góc khuất và sân có đèn khác nhau thế nào khi giữ xe thuê | 0.090 BLG-05467 Nhân viên giao xe hướng dẫn nhanh hoặc trả lời chưa chắc: xin nhắc lại, gọi hỏi người phụ trách và ghi lại | 0.088 BLG-04532 Không dừng xe máy khi cảnh sát giao thông ra hiệu: vì sao sau đó vẫn có thể nhận thông báo xử phạt",
+        "nearest_workbook": "0.090 TDE-2739 Đi theo nhóm qua lối rẽ sang bãi đỗ qua làn đối diện: hẹn điểm tập hợp ở đâu? | 0.086 TDE-0321 Ghi lộ trình có đoạn đi qua chợ có xe hàng quay đầu để chuyến sau dễ đi hơn"
+      },
+      "codex-refill-1211-5c1eb765222d": {
+        "candidate_id": "codex-refill-1211-5c1eb765222d",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.161 BLG-04621 Đèn xanh vẫn phải nhường người đi bộ và xe lăn đang qua đường: quy định người đi xe máy cần nắm | 0.154 BLG-04357 Người khuyết tật lái xe mô tô ba bánh dùng riêng: được cấp giấy phép lái xe hạng nào theo luật mới | 0.153 BLG-04434 Xe máy ba bánh của người khuyết tật ở Hà Nội: mua bảo hiểm TNDS bắt buộc theo loại xe nào cho đúng | 0.130 BLG-04659 Chở thêm ông bà già yếu hoặc người khuyết tật trên xe máy: khi nào luật cho phép người lái chở hai người",
+        "nearest_workbook": "0.119 TDE-3412 Người cần chỗ gửi xe có chứng từ điện tử: lập bảng giao nhận xe đơn giản | 0.098 TDE-0343 Chọn trang bị cho chuyến đi gặp điểm sạc hở mưa"
+      },
+      "codex-refill-1211-a9b2a2bb416b": {
+        "candidate_id": "codex-refill-1211-a9b2a2bb416b",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.110 BLG-03517 Dắt xe máy bằng tay khi tắt máy: dắt qua cửa hẹp, quay xe trong nhà và lên bậc | 0.105 BLG-01135 Xe số chở nặng lên dốc: chọn số thế nào | 0.084 BLG-01844 Bị chó đuổi khi đi xe máy: xử lý thế nào | 0.080 BLG-01945 Hỏi: đặt xe trước qua tin nhắn có giữ xe không",
+        "nearest_workbook": "0.086 TDE-2966 Nhóm nhận xe không dùng cùng điện thoại: những điều cần thống nhất trước khi đặt xe | 0.085 TDE-3098 Xác nhận lịch chốt trước giờ đóng cửa: đối chiếu bằng nguồn nào trước khi xác nhận?"
+      },
+      "codex-refill-1211-8cddf0ba16ef": {
+        "candidate_id": "codex-refill-1211-8cddf0ba16ef",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.166 BLG-05841 Vật rơi từ giàn giáo công trình trúng người hoặc xe thuê đang chạy: sơ cứu, ghi nhận và báo cửa hàng | 0.119 BLG-04802 Đi dọc công trình cao tầng đang xây ngày gió lớn: lưới che, vật liệu rơi và tấm tôn rào bị gió xô | 0.090 BLG-04203 Đang xây nhà ở ven đô Hà Nội: chủ nhà thuê xe máy theo tuần đi giám sát công trình, mua vật tư và gặp thợ | 0.077 BLG-03205 Xe thuê dính sơn, vữa xi măng hoặc nhựa đường từ công trình: làm sạch được gì và nên báo gì",
+        "nearest_workbook": "0.093 TDE-1220 Chuẩn bị chỗ gửi xe khi có vệt dầu loang sau mưa | 0.080 TDE-3184 Có thể chọn đường nào khi cần tránh đường vào chợ đầu mối lúc giao hàng?"
+      },
+      "codex-refill-1211-6c948076a01e": {
+        "candidate_id": "codex-refill-1211-6c948076a01e",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.099 BLG-00016 Đèn xe và tầm nhìn khi đi xe máy ban đêm | 0.098 BLG-05476 Ra quốc lộ từ đường làng ở ngoại thành: xe tải chạy nhanh, ruộng ngô che tầm nhìn và dừng hẳn trước khi nhập | 0.095 BLG-02087 Đi xe máy qua đoạn thi công đường có rào chắn tạm | 0.094 BLG-04808 Từ đường khô chạy thẳng vào màn mưa rào trắng xóa mùa hè: tầm nhìn tụt nhanh, làm gì trong vài giây đầu",
+        "nearest_workbook": "0.089 TDE-0725 Có thể chọn đường nào khi cần tránh cổng vào bến xe tách khu xe máy? | 0.085 TDE-0763 Có thể chọn đường nào khi cần tránh điểm tiếp giáp hai tuyến xe buýt?"
+      },
+      "codex-refill-1211-81258a4afbdf": {
+        "candidate_id": "codex-refill-1211-81258a4afbdf",
+        "official_sources": [
+          "https://www.hondamotopub.com/HVN/"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.133 BLG-05205 Đi qua ngã ba chữ Y bằng xe máy: nhánh rẽ chéo, xe cắt ngang góc hẹp và cách chọn nhánh từ sớm | 0.113 BLG-06912 Ngã ba có biển tên phố gần nhau nhưng chỉ một nhánh cho xe máy, đọc biển nào trước ghim bản đồ? | 0.112 BLG-02448 Qua ngã tư đông xe ở Hà Nội bằng xe máy: cách hòa vào dòng xe lần đầu | 0.108 BLG-02725 Từ ngã ba Tòng Đậu vào Mai Châu: rẽ khỏi Quốc lộ 6, qua thị trấn tới bản Lác",
+        "nearest_workbook": "0.109 TDE-1694 Đi theo nhóm qua đoạn đi qua chợ có xe hàng quay đầu: hẹn điểm tập hợp ở đâu? | 0.088 TDE-0685 Đi theo nhóm qua đoạn đi qua đường ray trong phố: hẹn điểm tập hợp ở đâu?"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-refill-1211-cb396390defc",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Tài khoản từng chuyển tiền cọc đã đóng trước ngày trả xe, xin xác nhận người nhận hoàn thế nào?",
+      "intent": "Đối chiếu mã giao dịch gốc, người đứng tên và quy trình xác minh thay đổi tài khoản. Tránh gửi thông tin qua số chưa kiểm.",
+      "kw": "tiền cọc thuê xe từ tài khoản bị đóng",
+      "kw2": [
+        "Tài khoản từng chuyển tiền cọc đã đóng trước ngày trả xe, xin xác nhận người nhận hoàn thế nào",
+        "tiền cọc thuê xe từ tài khoản bị đóng theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/hoan-tien-coc-khi-tra-xe-may-thue-kiem-dem-va-xac-nhan/"
+      ],
+      "subtopic": "tai-khoan-tung-chuyen-tien-coc-da-dong-truoc-ngay-tra-xe-xin-xac-nhan-nguoi-nhan",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-bb80de189d27",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Nộp cọc một phần tiền mặt, phần còn lại qua ngân hàng, lưu chứng từ theo từng khoản ra sao?",
+      "intent": "Dùng hai mốc nhận cọc và một xác nhận tổng. Tách khoản từ hai người và cách đối chiếu khi kết thúc mà chưa nêu cách hoàn.",
+      "kw": "giữ bằng chứng tiền cọc trả một phần tiền mặt",
+      "kw2": [
+        "Nộp cọc một phần tiền mặt, phần còn lại qua ngân hàng, lưu chứng từ theo từng khoản ra sao",
+        "giữ bằng chứng tiền cọc trả một phần tiền mặt theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/dat-coc-xe-may-bang-tien-mat-dem-va-chup-lai-the-nao/"
+      ],
+      "subtopic": "nop-coc-mot-phan-tien-mat-phan-con-lai-qua-ngan-hang-luu-chung-tu-theo-tung-khoa",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-54fe1adc40fe",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Biên nhận cọc được in lại cùng số, làm sao biết đó là bản sao hay thêm một khoản?",
+      "intent": "Đối chiếu mã, mã giao dịch, ngày lập gốc và lý do cấp lại. Chỉ cách ghi bản được dùng khi kiểm đã đưa bao nhiêu.",
+      "kw": "biên nhận cọc thuê xe được lập lại cùng số",
+      "kw2": [
+        "Biên nhận cọc được in lại cùng số, làm sao biết đó là bản sao hay thêm một khoản",
+        "biên nhận cọc thuê xe được lập lại cùng số theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/tiem-khong-dua-bien-nhan-coc-chi-noi-da-ghi-so-tu-lap-bang-chung-bang-tin-nhan-x/"
+      ],
+      "subtopic": "bien-nhan-coc-duoc-in-lai-cung-so-lam-sao-biet-do-la-ban-sao-hay-them-mot-khoan",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-999eec23a289",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Nội dung chuyển cọc thiếu mã đơn, nhờ cửa hàng ghép giao dịch đúng xe thế nào?",
+      "intent": "So người gửi, giờ, mã giao dịch và số đã chuyển. Xin xác nhận phân bổ sau khi đối chiếu, tránh chuyển lại khi giao dịch đầu chưa rõ.",
+      "kw": "tra giao dịch cọc xe khi nội dung chuyển nhầm",
+      "kw2": [
+        "Nội dung chuyển cọc thiếu mã đơn, nhờ cửa hàng ghép giao dịch đúng xe thế nào",
+        "tra giao dịch cọc xe khi nội dung chuyển nhầm theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/chuyen-khoan-giu-xe-truoc-khi-den-ghi-noi-dung-the-nao-de-cua-hang-de-doi-chieu/"
+      ],
+      "subtopic": "noi-dung-chuyen-coc-thieu-ma-don-nho-cua-hang-ghep-giao-dich-dung-xe-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-696d99a434e1",
+      "child_id": "C-THUE-DAT-COC",
+      "title": "Lệnh chuyển tiền cọc báo đang xử lý sát giờ đi nhận, cần chốt phương án nào với cửa hàng?",
+      "intent": "Tách lệnh đã gửi, tiền đã ghi có và biên nhận của bên thuê. Xác nhận lịch hoặc phương án trả sau khi kiểm kênh, tránh giao dịch trùng.",
+      "kw": "số giao dịch cọc ngân hàng khi chuyển bị treo",
+      "kw2": [
+        "Lệnh chuyển tiền cọc báo đang xử lý sát giờ đi nhận, cần chốt phương án nào với cửa hàng",
+        "số giao dịch cọc ngân hàng khi chuyển bị treo theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/dat-coc/",
+        "/thue-xe/"
+      ],
+      "subtopic": "lenh-chuyen-tien-coc-bao-dang-xu-ly-sat-gio-di-nhan-can-chot-phuong-an-nao-voi-c",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-61f457e4dc6b",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Tên đoàn trên đơn thuê xe và tên đặt phòng không cùng thứ tự, nhờ xác nhận người gặp thế nào?",
+      "intent": "Dùng tên ghi trên xác nhận và mã nhóm, kiểm ai đứng tên nhận tại địa chỉ. Tránh lấy tên rút gọn khách sạn thay dữ liệu sẽ đối chiếu.",
+      "kw": "đơn thuê xe khách quốc tế không khớp thứ tự tên",
+      "kw2": [
+        "Tên đoàn trên đơn thuê xe và tên đặt phòng không cùng thứ tự, nhờ xác nhận người gặp thế nào",
+        "đơn thuê xe khách quốc tế không khớp thứ tự tên theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/",
+        "/hoi-dap/2026/10/09/khach-quoc-te-khong-co-gplx-viet-nam-thue-xe-duoc-khong/"
+      ],
+      "subtopic": "ten-doan-tren-don-thue-xe-va-ten-dat-phong-khong-cung-thu-tu-nho-xac-nhan-nguoi",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-2dc1d1d2eb4e",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Địa chỉ giao xe bị phiên âm khác trong điện thoại khách nước ngoài, gửi tọa độ và cổng ra sao?",
+      "intent": "Tách tên tiếng Việt, ghim vị trí, tên cổng và câu hỏi ngắn song ngữ. Dùng ví dụ hai địa chỉ cùng tên, xác nhận trên kênh đang dùng.",
+      "kw": "chốt điểm giao xe quốc tế khi bản đồ phiên âm",
+      "kw2": [
+        "Địa chỉ giao xe bị phiên âm khác trong điện thoại khách nước ngoài, gửi tọa độ và cổng ra sao",
+        "chốt điểm giao xe quốc tế khi bản đồ phiên âm theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/11/ban-giao-xe-may-cho-khach-quoc-te-nhung-diem-can-dan-ky/"
+      ],
+      "subtopic": "dia-chi-giao-xe-bi-phien-am-khac-trong-dien-thoai-khach-nuoc-ngoai-gui-toa-do-va",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ba93dea75073",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Hai người nhận xe dùng bản đồ khác nhau, đồng bộ ghim và chỉ dẫn tại nhà nhiều cổng thế nào?",
+      "intent": "Cho phương án gửi tên đường, số nhà, ghim và ảnh nhận diện công khai. Tách tín hiệu đã tới khỏi xác nhận người giao đang đợi.",
+      "kw": "khách đi xe thuê dùng hai ứng dụng bản đồ khác nhau",
+      "kw2": [
+        "Hai người nhận xe dùng bản đồ khác nhau, đồng bộ ghim và chỉ dẫn tại nhà nhiều cổng thế nào",
+        "khách đi xe thuê dùng hai ứng dụng bản đồ khác nhau theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/30/ung-dung-ban-do-tieng-anh-cho-khach-quoc-te-thue-xe-may/"
+      ],
+      "subtopic": "hai-nguoi-nhan-xe-dung-ban-do-khac-nhau-dong-bo-ghim-va-chi-dan-tai-nha-nhieu-co",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-07277a3295f9",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Người đứng tên nhóm tới muộn một ngày, xác nhận ai được nhận xe đợt đầu?",
+      "intent": "Tách người nhận sớm và người đứng tên, kiểm thỏa thuận bằng văn bản và kế hoạch đợt sau, giữ lịch hai nhóm riêng để đơn không đảo thứ tự.",
+      "kw": "giao xe cho nhóm có chuyến đến khác ngày",
+      "kw2": [
+        "Người đứng tên nhóm tới muộn một ngày, xác nhận ai được nhận xe đợt đầu",
+        "giao xe cho nhóm có chuyến đến khác ngày theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/",
+        "/thue-xe/2026/12/11/nguoi-tra-tien-va-nguoi-dung-ten-hop-dong-thue-xe-may-khac-nhau-ghi-nhan-the-nao/"
+      ],
+      "subtopic": "nguoi-dung-ten-nhom-toi-muon-mot-ngay-xac-nhan-ai-duoc-nhan-xe-dot-dau",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f6fbbca97f48",
+      "child_id": "C-THUE-QUOC-TE",
+      "title": "Trả xe trước khi lấy vali gửi ở nơi khác, lập lịch hai điểm theo giờ Hà Nội thế nào?",
+      "intent": "Đặt ba mốc trả xe, nhận hành lý, đi ga hoặc sân bay. Ghi kênh dự phòng nếu mất mạng và tính thời gian di chuyển đã kiểm.",
+      "kw": "lịch trả xe và giờ nhận vali nhóm quốc tế",
+      "kw2": [
+        "Trả xe trước khi lấy vali gửi ở nơi khác, lập lịch hai điểm theo giờ Hà Nội thế nào",
+        "lịch trả xe và giờ nhận vali nhóm quốc tế theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/khach-quoc-te/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/tra-xe-may-truoc-gio-ra-san-bay-noi-bai-khach-quoc-te-sap-thoi-gian-the-nao-cho/"
+      ],
+      "subtopic": "tra-xe-truoc-khi-lay-vali-gui-o-noi-khac-lap-lich-hai-diem-theo-gio-ha-noi-the-n",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-debd78bdf611",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Đã lấy chìa nhưng xe vẫn đang được đưa tới điểm nhận, ghi mốc nào để bàn giao?",
+      "intent": "Tách thời điểm nhận chìa, thời điểm xe có mặt và điểm bắt đầu được chốt. Dùng tình huống người nhận chìa khác người kiểm xe.",
+      "kw": "nhận xe thuê sau khi chìa giao trước",
+      "kw2": [
+        "Đã lấy chìa nhưng xe vẫn đang được đưa tới điểm nhận, ghi mốc nào để bàn giao",
+        "nhận xe thuê sau khi chìa giao trước theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/thue-xe-theo-ngay-nen-nhan-xe-buoi-nao-tien/"
+      ],
+      "subtopic": "da-lay-chia-nhung-xe-van-dang-duoc-dua-toi-diem-nhan-ghi-moc-nao-de-ban-giao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8711f7f2de41",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Người đi trả không mở được ảnh lúc nhận, đối chiếu tình trạng với ai trước khi ký?",
+      "intent": "Hỏi bản lưu ở người nhận và bên cho thuê; ghi điểm đã nhìn cùng điều còn thiếu và hẹn kiểm, tránh tự coi hình cũ bị xóa.",
+      "kw": "trả xe thuê thiếu bản ảnh lúc nhận",
+      "kw2": [
+        "Người đi trả không mở được ảnh lúc nhận, đối chiếu tình trạng với ai trước khi ký",
+        "trả xe thuê thiếu bản ảnh lúc nhận theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/mat-dien-thoai-hoac-lo-xoa-anh-chup-luc-nhan-xe-truoc-ngay-tra-con-bang-chung-na/"
+      ],
+      "subtopic": "nguoi-di-tra-khong-mo-duoc-anh-luc-nhan-doi-chieu-tinh-trang-voi-ai-truoc-khi-ky",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-76e6fea54dc5",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Người giao ở tầng khác và lối dắt bộ khác lối xe, chọn điểm bàn giao rõ thế nào?",
+      "intent": "Ví dụ quy trình bãi cho phép gặp ở quầy, xác nhận người phải có mặt và nơi không chắn luồng. Không khẳng định sơ đồ một bãi thật.",
+      "kw": "giao xe qua hai tầng bãi không cùng lối",
+      "kw2": [
+        "Người giao ở tầng khác và lối dắt bộ khác lối xe, chọn điểm bàn giao rõ thế nào",
+        "giao xe qua hai tầng bãi không cùng lối theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/"
+      ],
+      "subtopic": "nguoi-giao-o-tang-khac-va-loi-dat-bo-khac-loi-xe-chon-diem-ban-giao-ro-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c259bf8292d2",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Giấy trả xe ghi ngày sau do cập nhật muộn, lưu ngày bàn giao thực tế thế nào?",
+      "intent": "Phân biệt ngày ghi, mốc giao và thời điểm hai bên xác nhận. Dùng ví dụ trả tối và bổ sung chứng từ buổi sáng.",
+      "kw": "biên bản giao xe có mốc ngày trên hai giấy",
+      "kw2": [
+        "Giấy trả xe ghi ngày sau do cập nhật muộn, lưu ngày bàn giao thực tế thế nào",
+        "biên bản giao xe có mốc ngày trên hai giấy theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/14/bien-ban-ban-giao-xe-thue-cac-muc-can-ghi-khi-nhan-xe-va-khi-tra-xe/"
+      ],
+      "subtopic": "giay-tra-xe-ghi-ngay-sau-do-cap-nhat-muon-luu-ngay-ban-giao-thuc-te-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0befce47c6c2",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Khi bàn giao cốp có đồ cá nhân cùng đồ của tiệm, ghi ảnh để tránh trả nhầm ra sao?",
+      "intent": "Dựng danh sách theo chủ sở hữu, mẫu mô tả từng món và người giữ, kèm thủ tục riêng nếu có đồ để quên.",
+      "kw": "lưu ảnh đồ cá nhân và phụ kiện xe thuê",
+      "kw2": [
+        "Khi bàn giao cốp có đồ cá nhân cùng đồ của tiệm, ghi ảnh để tránh trả nhầm ra sao",
+        "lưu ảnh đồ cá nhân và phụ kiện xe thuê theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/giu-anh-video-va-tin-nhan-ban-giao-sau-khi-da-tra-xe-thue-luu-bao-lau-va-sap-xep/"
+      ],
+      "subtopic": "khi-ban-giao-cop-co-do-ca-nhan-cung-do-cua-tiem-ghi-anh-de-tranh-tra-nham-ra-sao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1a529126e724",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Phiếu nhận xe điện ghi phần trăm pin còn ứng dụng hiển thị số khác, lưu mốc nào?",
+      "intent": "So nguồn hiển thị, giờ đọc trên xe và ứng dụng, chờ đồng bộ hoặc hỏi bên giao. Tránh suy sức khỏe pin từ hai ảnh lệch giờ.",
+      "kw": "kiểm biên bản xe thuê có chỗ ghi mực pin khác",
+      "kw2": [
+        "Phiếu nhận xe điện ghi phần trăm pin còn ứng dụng hiển thị số khác, lưu mốc nào",
+        "kiểm biên bản xe thuê có chỗ ghi mực pin khác theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/xe-may/2026/10/15/ghi-so-km-va-phan-tram-pin-sau-moi-lan-sac-tu-tinh-muc-tieu-hao-that-cua-xe-may/"
+      ],
+      "subtopic": "phieu-nhan-xe-dien-ghi-phan-tram-pin-con-ung-dung-hien-thi-so-khac-luu-moc-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b9d5171737b6",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Hai cơ quan cạnh nhau dùng cùng số nhà phụ, ghi lối vào xe máy nào khi nhận xe?",
+      "intent": "Lập mẫu chốt tên đơn vị, cổng, hướng tiếp cận và vị trí đứng an toàn. Kiểm người giao phản hồi trước khi khởi hành.",
+      "kw": "điểm giao xe có hai cơ quan sát nhau",
+      "kw2": [
+        "Hai cơ quan cạnh nhau dùng cùng số nhà phụ, ghi lối vào xe máy nào khi nhận xe",
+        "điểm giao xe có hai cơ quan sát nhau theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/12/11/hai-phieu-kiem-xe-thue-ghi-tinh-trang-khac-nhau-xac-nhan-lai-truoc-khi-nhan-xe-t/"
+      ],
+      "subtopic": "hai-co-quan-canh-nhau-dung-cung-so-nha-phu-ghi-loi-vao-xe-may-nao-khi-nhan-xe",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-e6e3a0a9b29e",
+      "child_id": "C-THUE-NHAN-TRA",
+      "title": "Xe thuê vừa được xưởng giữ lịch kiểm lại, ghi hẹn sao để người nhận dùng đúng?",
+      "intent": "Tách việc đã làm, giấy xác nhận, lần kiểm tiếp và điều kiện theo dõi. Ghi người có quyền đưa xe đến xưởng theo thỏa thuận.",
+      "kw": "biên bản giao xe có bảo dưỡng chưa chốt",
+      "kw2": [
+        "Xe thuê vừa được xưởng giữ lịch kiểm lại, ghi hẹn sao để người nhận dùng đúng",
+        "biên bản giao xe có bảo dưỡng chưa chốt theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/nhan-tra-xe/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/bien-ban-giao-nhan-xe-chua-nhung-gi/"
+      ],
+      "subtopic": "xe-thue-vua-duoc-xuong-giu-lich-kiem-lai-ghi-hen-sao-de-nguoi-nhan-dung-dung",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-025f5461f772",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Xe gặp sự cố sau khi chuyển qua hai bãi, viết dòng thời gian để tìm xe và chìa thế nào?",
+      "intent": "Đối chiếu từng điểm, người giữ và số vé. Kèm triệu chứng theo mốc, xác nhận bên cho thuê chọn điểm tiếp nhận.",
+      "kw": "xe thuê hỏng sau khi đi qua hai điểm giữ",
+      "kw2": [
+        "Xe gặp sự cố sau khi chuyển qua hai bãi, viết dòng thời gian để tìm xe và chìa thế nào",
+        "xe thuê hỏng sau khi đi qua hai điểm giữ theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/thue-xe/2026/12/11/xe-thue-hong-giua-luot-ban-giao-qua-ca-lap-mot-bao-cao-su-co-dung-cho-ca-hai-ngu/"
+      ],
+      "subtopic": "xe-gap-su-co-sau-khi-chuyen-qua-hai-bai-viet-dong-thoi-gian-de-tim-xe-va-chia-th",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-44ad824c809a",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Ảnh gửi cửa hàng lúc báo lỗi lại là chiếc khác cùng loại, sửa thông tin thế nào?",
+      "intent": "Giữ bản gốc, gửi bổ sung đúng biển và giờ, giải thích ảnh nào thuộc chiếc nào, xin xác nhận hồ sơ đã cập nhật.",
+      "kw": "báo sự cố xe thuê có ảnh sai xe",
+      "kw2": [
+        "Ảnh gửi cửa hàng lúc báo lỗi lại là chiếc khác cùng loại, sửa thông tin thế nào",
+        "báo sự cố xe thuê có ảnh sai xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/xe-may/2026/09/29/bao-cua-hang-ngay-khi-nao-trong-luc-thue-xe/"
+      ],
+      "subtopic": "anh-gui-cua-hang-luc-bao-loi-lai-la-chiec-khac-cung-loai-sua-thong-tin-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0630b2e01f27",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Xưởng dời xe thuê sang cơ sở khác để kiểm, ai xác nhận trước khi chủ xe tới nhận?",
+      "intent": "Ghi phạm vi đã được đồng ý, địa chỉ xuất phát đến, người giữ và chứng từ. Kiểm liệu bên cho thuê đồng ý di chuyển trước.",
+      "kw": "nơi sửa chuyển địa chỉ lúc xe thuê đang nằm xưởng",
+      "kw2": [
+        "Xưởng dời xe thuê sang cơ sở khác để kiểm, ai xác nhận trước khi chủ xe tới nhận",
+        "nơi sửa chuyển địa chỉ lúc xe thuê đang nằm xưởng theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/15/tiem-thue-xe-chuyen-dia-chi-khi-ban-dang-thue-dai-ngay-cap-nhat-bien-nhan-coc-va/"
+      ],
+      "subtopic": "xuong-doi-xe-thue-sang-co-so-khac-de-kiem-ai-xac-nhan-truoc-khi-chu-xe-toi-nhan",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3943c8aa4201",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Đang chờ hỗ trợ xe thuê và người lái không vào mạng được, chuyển báo qua người khác thế nào?",
+      "intent": "Đặt thông tin thứ tự bằng tin nhắn gọi thường hoặc người đầu mối, ghi ai nói gì, cách xác nhận kênh thật và nơi đợi an toàn.",
+      "kw": "tình trạng xe thuê khi người lái không có mạng",
+      "kw2": [
+        "Đang chờ hỗ trợ xe thuê và người lái không vào mạng được, chuyển báo qua người khác thế nào",
+        "tình trạng xe thuê khi người lái không có mạng theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/07/ghi-lai-tinh-trang-xe-khi-thue-xe-may-dai-han/"
+      ],
+      "subtopic": "dang-cho-ho-tro-xe-thue-va-nguoi-lai-khong-vao-mang-duoc-chuyen-bao-qua-nguoi-kh",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-7b9da641b067",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Hai xe thuê cùng nhóm dùng chung tên gọi, lập báo sự cố để người hỗ trợ nhận đúng chiếc?",
+      "intent": "Tách mã hợp đồng, biển, ảnh nhận diện và điều kiện gặp. Dùng ví dụ xe vẫn dùng và xe đã đứng yên ở hai nơi.",
+      "kw": "báo hỏng xe thuê trùng mã của hai chiếc",
+      "kw2": [
+        "Hai xe thuê cùng nhóm dùng chung tên gọi, lập báo sự cố để người hỗ trợ nhận đúng chiếc",
+        "báo hỏng xe thuê trùng mã của hai chiếc theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/"
+      ],
+      "subtopic": "hai-xe-thue-cung-nhom-dung-chung-ten-goi-lap-bao-su-co-de-nguoi-ho-tro-nhan-dung",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-89f0ae9c30ef",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Phải giao xe thuê cho cứu hộ trong khi cốp có thiết bị làm việc, ghi ai giữ đồ và chìa ra sao?",
+      "intent": "Dùng bảng thời điểm lấy đồ, xác nhận giao chìa và nơi người dùng có thể nhận lại. Chỉ quan sát khi đã an toàn.",
+      "kw": "hỗ trợ xe thuê còn để đồ công việc",
+      "kw2": [
+        "Phải giao xe thuê cho cứu hộ trong khi cốp có thiết bị làm việc, ghi ai giữ đồ và chìa ra sao",
+        "hỗ trợ xe thuê còn để đồ công việc theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/thue-xe/2026/09/27/nho-cuu-ho-xe-may-thue-o-ha-noi/"
+      ],
+      "subtopic": "phai-giao-xe-thue-cho-cuu-ho-trong-khi-cop-co-thiet-bi-lam-viec-ghi-ai-giu-do-va",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-6334dc67f9f0",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Xe thuê phải dừng ở bãi có giờ đóng, báo mốc chuyển xe và nơi giữ tạm thế nào?",
+      "intent": "Lấy xác nhận của bãi và bên cho thuê về nơi giữ, thời hạn và người trực. Không giả định được phép đưa xe ra theo cách không an toàn.",
+      "kw": "xe thuê hư tại nơi không cho để qua đêm",
+      "kw2": [
+        "Xe thuê phải dừng ở bãi có giờ đóng, báo mốc chuyển xe và nơi giữ tạm thế nào",
+        "xe thuê hư tại nơi không cho để qua đêm theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/",
+        "/ky-nang/2026/10/07/gui-xe-may-thue-o-bai-giu-xe-qua-dem-luu-y-gi/"
+      ],
+      "subtopic": "xe-thue-phai-dung-o-bai-co-gio-dong-bao-moc-chuyen-xe-va-noi-giu-tam-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-b46f0ee844bf",
+      "child_id": "C-THUE-SU-CO",
+      "title": "Nhận xe thuê sau sửa rồi thấy một dấu hiệu mới, bổ sung hồ sơ sự cố thế nào?",
+      "intent": "Ghi báo cáo ban đầu và kết quả xưởng, thêm dòng mới kèm giờ và điều kiện. Nhờ thợ đánh giá quan hệ thay vì cho là cùng nguyên nhân.",
+      "kw": "lưu hồ sơ xe thuê đã sửa nhưng lỗi khác",
+      "kw2": [
+        "Nhận xe thuê sau sửa rồi thấy một dấu hiệu mới, bổ sung hồ sơ sự cố thế nào",
+        "lưu hồ sơ xe thuê đã sửa nhưng lỗi khác theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/su-co/",
+        "/thue-xe/"
+      ],
+      "subtopic": "nhan-xe-thue-sau-sua-roi-thay-mot-dau-hieu-moi-bo-sung-ho-so-su-co-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-a1aa7cb2a054",
+      "child_id": "C-THUE-DIA-DIEM",
+      "title": "Khách sạn có khu nhận hàng riêng không qua sảnh, hẹn giao xe máy ở nơi nào?",
+      "intent": "Hỏi khách sạn quy trình đón người giao và xác nhận với tiệm. Lập ví dụ chỗ hẹn cụ thể và chặng dắt xe an toàn.",
+      "kw": "nhận xe khách sạn có khu gửi riêng ngoài sảnh",
+      "kw2": [
+        "Khách sạn có khu nhận hàng riêng không qua sảnh, hẹn giao xe máy ở nơi nào",
+        "nhận xe khách sạn có khu gửi riêng ngoài sảnh theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-dia-diem/",
+        "/thue-xe/",
+        "/ky-nang/2026/10/01/gui-xe-o-khach-san-va-nha-nghi-khi-di-xe-may/"
+      ],
+      "subtopic": "khach-san-co-khu-nhan-hang-rieng-khong-qua-sanh-hen-giao-xe-may-o-noi-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f1983ae8e559",
+      "child_id": "C-THUE-DIA-DIEM",
+      "title": "Điểm công tác đóng cổng phụ lúc đổi ca, hẹn nhận xe theo cổng nào?",
+      "intent": "Xin đơn vị quản lý xác nhận cổng, giờ và quy trình người giao, dự phòng ngoài khu làm việc có địa điểm rõ.",
+      "kw": "xe thuê ở điểm công trường có cổng đổi theo ca",
+      "kw2": [
+        "Điểm công tác đóng cổng phụ lúc đổi ca, hẹn nhận xe theo cổng nào",
+        "xe thuê ở điểm công trường có cổng đổi theo ca theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-dia-diem/",
+        "/thue-xe/"
+      ],
+      "subtopic": "diem-cong-tac-dong-cong-phu-luc-doi-ca-hen-nhan-xe-theo-cong-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9a4952aced21",
+      "child_id": "C-THUE-DIA-DIEM",
+      "title": "Bản đồ hiện hai khu nhà cùng tên, gửi gì để bên giao xe tìm đúng?",
+      "intent": "Tách tên đầy đủ, số nhà, phường theo biển và kênh dự phòng. Không ghim vào lối cấm hoặc lối không rõ.",
+      "kw": "nhận xe thuê ở khu nhà tên giống trên bản đồ",
+      "kw2": [
+        "Bản đồ hiện hai khu nhà cùng tên, gửi gì để bên giao xe tìm đúng",
+        "nhận xe thuê ở khu nhà tên giống trên bản đồ theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-dia-diem/",
+        "/thue-xe/",
+        "/du-lich/2026/10/13/lan-dau-tu-chay-xe-may-di-bao-tang-o-ha-noi-tim-dung-cho-tren-ban-do-dien-thoai/"
+      ],
+      "subtopic": "ban-do-hien-hai-khu-nha-cung-ten-gui-gi-de-ben-giao-xe-tim-dung",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ebac7716820f",
+      "child_id": "C-THUE-DIA-DIEM",
+      "title": "Trả xe rồi đi xe buýt với túi đồ nặng, chọn điểm bàn giao theo lối đi bộ nào?",
+      "intent": "So nơi dừng xác nhận, khoảng đi bộ và chỗ qua đường thuận tiện. Dùng tình huống giả định, kiểm thực tế trước.",
+      "kw": "chọn điểm trả xe giữa bãi gửi và trạm xe buýt",
+      "kw2": [
+        "Trả xe rồi đi xe buýt với túi đồ nặng, chọn điểm bàn giao theo lối đi bộ nào",
+        "chọn điểm trả xe giữa bãi gửi và trạm xe buýt theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-dia-diem/",
+        "/thue-xe/",
+        "/an-toan-phap-ly/2026/10/15/bien-diem-dung-xe-buyt-va-vach-son-o-tram-xe-may-dung-don-tra-nguoi-tai-do-co-bi/"
+      ],
+      "subtopic": "tra-xe-roi-di-xe-buyt-voi-tui-do-nang-chon-diem-ban-giao-theo-loi-di-bo-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-d0bbaf2a743a",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Nhân viên làm ca tối đổi điểm tan, chốt giờ trả xe và đường đi tiếp thế nào?",
+      "intent": "Dùng lịch tan ca không cố định, mốc bên cho thuê tiếp nhận và phương án đi từ nơi trả đến nhà, hỏi rõ điều kiện.",
+      "kw": "thuê xe cho người phụ trách giao ca tối",
+      "kw2": [
+        "Nhân viên làm ca tối đổi điểm tan, chốt giờ trả xe và đường đi tiếp thế nào",
+        "thuê xe cho người phụ trách giao ca tối theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/05/thue-xe-may-theo-thang-cho-nguoi-di-lam-ca-dem/"
+      ],
+      "subtopic": "nhan-vien-lam-ca-toi-doi-diem-tan-chot-gio-tra-xe-va-duong-di-tiep-the-nao",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-42ee18c0cda5",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Đoàn giám sát đi các điểm gần nhau nhưng cần thay người ghi, xếp xe và người giữ hồ sơ thế nào?",
+      "intent": "Tách người lái đã xác nhận, người ghi và người giữ giấy. Chốt mốc dùng xe dài nhất và cách người hỗ trợ cập nhật.",
+      "kw": "thuê xe của đoàn giám sát đi nhiều điểm ngắn",
+      "kw2": [
+        "Đoàn giám sát đi các điểm gần nhau nhưng cần thay người ghi, xếp xe và người giữ hồ sơ thế nào",
+        "thuê xe của đoàn giám sát đi nhiều điểm ngắn theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/",
+        "/an-toan-phap-ly/2026/10/15/khong-doi-mu-bao-hiem-khi-di-qua-camera-giam-sat-loi-cua-nguoi-lai-va-nguoi-ngoi/"
+      ],
+      "subtopic": "doan-giam-sat-di-cac-diem-gan-nhau-nhung-can-thay-nguoi-ghi-xep-xe-va-nguoi-giu",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0fe72bff3d7c",
+      "child_id": "C-THUE-DOI-TUONG",
+      "title": "Người đi làm mang hai túi thiết bị, kiểm cách đặt và lấy đồ trước lúc thuê xe?",
+      "intent": "Dùng kích thước, tải mô tả, chỗ làm và lối đi an toàn làm tiêu chí. Nếu không phù hợp, tách đồ sang chuyến khác.",
+      "kw": "thuê xe cho người phải mang hai túi thiết bị",
+      "kw2": [
+        "Người đi làm mang hai túi thiết bị, kiểm cách đặt và lấy đồ trước lúc thuê xe",
+        "thuê xe cho người phải mang hai túi thiết bị theo tình huống thực tế"
+      ],
+      "links": [
+        "/thue-xe/thue-theo-doi-tuong/",
+        "/thue-xe/",
+        "/thue-xe/2026/10/01/thue-xe-may-cho-nguoi-di-lam-di-lai-hang-ngay-an-toan/"
+      ],
+      "subtopic": "nguoi-di-lam-mang-hai-tui-thiet-bi-kiem-cach-dat-va-lay-do-truoc-luc-thue-xe",
+      "audience": "Khách thuê xe máy và người phụ trách lịch xe ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-107a632751a1",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Đổi từ xe có bàn đạp phanh sang xe có hai tay phanh, làm quen ở nơi đỗ thế nào?",
+      "intent": "Lập sơ đồ vị trí từng điều khiển theo sổ và bài kiểm đứng yên cùng người giao, phân biệt thao tác không tải với đi thử có giám sát.",
+      "kw": "nhận biết điều khiển khi đổi xe phanh chân sang tay",
+      "kw2": [
+        "Đổi từ xe có bàn đạp phanh sang xe có hai tay phanh, làm quen ở nơi đỗ thế nào",
+        "nhận biết điều khiển khi đổi xe phanh chân sang tay theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/xe-may/2026/10/15/bop-phanh-tay-den-phanh-sang-ma-dap-phanh-chan-xe-so-thi-khong-cong-tac-o-ban-da/"
+      ],
+      "subtopic": "doi-tu-xe-co-ban-dap-phanh-sang-xe-co-hai-tay-phanh-lam-quen-o-noi-do-the-nao",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-defda7ab8ab2",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Khó với hết tay phanh trên xe vừa nhận, kiểm tầm ngón và góc cổ tay trước khi chọn xe?",
+      "intent": "Dùng hai trạng thái thả và chạm, nhờ người giao xác nhận điều khiển tương ứng. Dừng thử nếu không cầm và tiếp cận chắc.",
+      "kw": "kiểm góc cổ tay khi bóp phanh tay nhỏ",
+      "kw2": [
+        "Khó với hết tay phanh trên xe vừa nhận, kiểm tầm ngón và góc cổ tay trước khi chọn xe",
+        "kiểm góc cổ tay khi bóp phanh tay nhỏ theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/xe-may/2026/10/15/tay-nho-bop-phanh-xe-tay-ga-khong-toi-cach-dat-ngon-kiem-tra-hanh-trinh-tay-phan/"
+      ],
+      "subtopic": "kho-voi-het-tay-phanh-tren-xe-vua-nhan-kiem-tam-ngon-va-goc-co-tay-truoc-khi-cho",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-356659de04fc",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Dắt xe qua cửa hẹp, lấy mốc gương hay tay lái để biết có đủ khoảng trống?",
+      "intent": "Đo bề rộng thực và cửa ở đoạn hẹp, kiểm chiều cao của tay gạt cửa, chọn hướng khác nếu không đủ. Giữ xe tắt và nhờ người chỉ đường.",
+      "kw": "gương xe bị vướng cửa khi dắt vào kho",
+      "kw2": [
+        "Dắt xe qua cửa hẹp, lấy mốc gương hay tay lái để biết có đủ khoảng trống",
+        "gương xe bị vướng cửa khi dắt vào kho theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/ky-nang/2026/10/15/dat-xe-may-bang-tay-khi-tat-may-dat-qua-cua-hep-quay-xe-trong-nha-va-len-bac/"
+      ],
+      "subtopic": "dat-xe-qua-cua-hep-lay-moc-guong-hay-tay-lai-de-biet-co-du-khoang-trong",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-5fc3014ba64e",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Mũ chạm cổ áo khi quay đầu nhìn bên, thử tầm nhìn và tư thế ở chỗ xe đứng yên thế nào?",
+      "intent": "Đối chiếu mũ đã cài, độ vướng của cổ áo và gương ở cùng một tư thế, thay đồ phù hợp nếu không quan sát được.",
+      "kw": "kiểm điểm chạm của mũ khi quay quan sát",
+      "kw2": [
+        "Mũ chạm cổ áo khi quay đầu nhìn bên, thử tầm nhìn và tư thế ở chỗ xe đứng yên thế nào",
+        "kiểm điểm chạm của mũ khi quay quan sát theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/ky-nang/2026/10/15/ngu-sai-tu-the-bi-veo-co-cung-co-hoac-dau-lung-kho-xoay-nguoi-quay-dau-nhin-guon/"
+      ],
+      "subtopic": "mu-cham-co-ao-khi-quay-dau-nhin-ben-thu-tam-nhin-va-tu-the-o-cho-xe-dung-yen-the",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1c7ad8580478",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Xe dùng chung có hai người chỉnh gương khác nhau, ghi hai vị trí mà vẫn kiểm lại trước khi đi?",
+      "intent": "Tạo bảng ảnh nhìn từ vị trí người lái, kiểm điểm mù ra sao tại chỗ, tránh dùng vị trí gương ghi nhớ thay cho lần chỉnh mới.",
+      "kw": "lặp lại đổi tay lái trên xe ga hai người cùng dùng",
+      "kw2": [
+        "Xe dùng chung có hai người chỉnh gương khác nhau, ghi hai vị trí mà vẫn kiểm lại trước khi đi",
+        "lặp lại đổi tay lái trên xe ga hai người cùng dùng theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/hoi-dap/2026/10/04/hai-nguoi-di-pho-co-nen-chon-xe-so-hay-xe-ga/"
+      ],
+      "subtopic": "xe-dung-chung-co-hai-nguoi-chinh-guong-khac-nhau-ghi-hai-vi-tri-ma-van-kiem-lai",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9bdb36d96ffd",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Nhận xe có cụm nút đề và nút tắt máy nằm sát nhau, đọc hai chức năng theo sơ đồ nào?",
+      "intent": "So hình ở đúng sổ, tìm nhãn, điều kiện dùng và trạng thái nguồn. Kiểm với người giao khi xe đứng, tránh thử ngẫu nhiên.",
+      "kw": "phân biệt nút tắt máy với nút đề trên tay phải",
+      "kw2": [
+        "Nhận xe có cụm nút đề và nút tắt máy nằm sát nhau, đọc hai chức năng theo sơ đồ nào",
+        "phân biệt nút tắt máy với nút đề trên tay phải theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/hoi-dap/2026/10/16/nut-de-xe-thue-bi-ket-cu-de-quay-mai-khong-nha-tat-may-ngay-va-bao-cua-hang-ra-s/"
+      ],
+      "subtopic": "nhan-xe-co-cum-nut-de-va-nut-tat-may-nam-sat-nhau-doc-hai-chuc-nang-theo-so-do-n",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-47cb1f1d1992",
+      "child_id": "C-KY-NANG-CO-BAN",
+      "title": "Cùng xe mà đổi sang đôi giày đi mưa thấy khó chống chân, kiểm thứ tự gì trước khi rời bãi?",
+      "intent": "So độ bám đế, tầm chân, chỗ đứng và độ vững. Thử với xe tắt và người hỗ trợ, xem phương án khác nếu không ổn định.",
+      "kw": "học điểm chân chạm đất khi giày thay đổi",
+      "kw2": [
+        "Cùng xe mà đổi sang đôi giày đi mưa thấy khó chống chân, kiểm thứ tự gì trước khi rời bãi",
+        "học điểm chân chạm đất khi giày thay đổi theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/ky-nang-lai-co-ban/",
+        "/ky-nang/",
+        "/thue-xe/2026/10/14/nguoi-thap-duoi-1m55-thue-xe-may-chon-xe-yen-thap-chan-cham-dat/"
+      ],
+      "subtopic": "cung-xe-ma-doi-sang-doi-giay-di-mua-thay-kho-chong-chan-kiem-thu-tu-gi-truoc-khi",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1e0e0b7db3f1",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Rãnh thoát nước lộ sát mép phố, chọn chỗ dừng hay đi tiếp thế nào khi phải nhường xe?",
+      "intent": "Nêu cách đọc bề mặt bằng tầm nhìn, giữ khoảng an toàn, đợi chỗ đủ rộng. Không đưa tốc độ hay đường lách qua rãnh.",
+      "kw": "đi xe máy qua đoạn có rãnh thoát nước sát mép",
+      "kw2": [
+        "Rãnh thoát nước lộ sát mép phố, chọn chỗ dừng hay đi tiếp thế nào khi phải nhường xe",
+        "đi xe máy qua đoạn có rãnh thoát nước sát mép theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/ky-nang/2026/10/10/di-xe-may-qua-doan-duong-ngap-nuoc/"
+      ],
+      "subtopic": "ranh-thoat-nuoc-lo-sat-mep-pho-chon-cho-dung-hay-di-tiep-the-nao-khi-phai-nhuong",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-0baabca6bc2a",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Gặp ô tô lùi khỏi gara trên dốc hẹp, giữ điểm chờ xe máy ở đâu?",
+      "intent": "Quan sát hướng lùi và không gian đủ thấy nhau, chọn điểm đứng bằng hơn nếu có. Đặt ví dụ chưa biết tài xế nhìn thấy.",
+      "kw": "đường dốc có xe đang lùi khỏi gara",
+      "kw2": [
+        "Gặp ô tô lùi khỏi gara trên dốc hẹp, giữ điểm chờ xe máy ở đâu",
+        "đường dốc có xe đang lùi khỏi gara theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/ky-nang/2026/12/05/o-to-dang-do-ven-duong-bat-ngo-lan-banh-quay-dau-ra-giua-pho-doc-den-phanh-den-l/"
+      ],
+      "subtopic": "gap-o-to-lui-khoi-gara-tren-doc-hep-giu-diem-cho-xe-may-o-dau",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-a1d99d9ee87f",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Ô tô tải che tầm nhìn ở đầu ngõ, khi nào nên giữ xe đợi người phía trước đi khỏi?",
+      "intent": "Dùng tình huống tĩnh để xác định góc khuất, khoảng chờ và lối ra rõ. Tránh vượt sát xe tải hoặc dựa vào còi thay tầm nhìn.",
+      "kw": "ra ngõ sau xe tải vừa mất tầm nhìn bên phải",
+      "kw2": [
+        "Ô tô tải che tầm nhìn ở đầu ngõ, khi nào nên giữ xe đợi người phía trước đi khỏi",
+        "ra ngõ sau xe tải vừa mất tầm nhìn bên phải theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/ky-nang/2026/10/09/di-sau-xe-tai-hit-bui-va-chan-tam-nhin-xu-ly-sao/"
+      ],
+      "subtopic": "o-to-tai-che-tam-nhin-o-dau-ngo-khi-nao-nen-giu-xe-doi-nguoi-phia-truoc-di-khoi",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-62817667bf6e",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Đoàn người đi bộ băng ngang lối ra bãi, giữ xe ở đâu để luồng đi được thông?",
+      "intent": "Đặt mốc chờ trước khu vực người qua, hỏi nhân viên bãi. Thử ví dụ có người thành hai nhóm và luồng phía sau đang dồn.",
+      "kw": "xe máy chờ đường một chiều có đoàn đi bộ qua bãi",
+      "kw2": [
+        "Đoàn người đi bộ băng ngang lối ra bãi, giữ xe ở đâu để luồng đi được thông",
+        "xe máy chờ đường một chiều có đoàn đi bộ qua bãi theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/ky-nang/2026-09-29/gui-xe-o-khu-vuc-khong-co-bai-giu-xe-phuong-an-nao/"
+      ],
+      "subtopic": "doan-nguoi-di-bo-bang-ngang-loi-ra-bai-giu-xe-o-dau-de-luong-di-duoc-thong",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-aa6fd7ef4fad",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Nhân viên bãi ra hiệu dắt tiếp nhưng đoạn sau tối, dừng ở đâu để hỏi lại?",
+      "intent": "Ghi vị trí đủ sáng, xác nhận đường và mặt bằng rồi làm theo chỉ dẫn. Phân biệt ra hiệu đường trống với việc bạn đã nhìn thấy.",
+      "kw": "giữ xe khi nhân viên dẫn đi qua lối vắng ánh sáng",
+      "kw2": [
+        "Nhân viên bãi ra hiệu dắt tiếp nhưng đoạn sau tối, dừng ở đâu để hỏi lại",
+        "giữ xe khi nhân viên dẫn đi qua lối vắng ánh sáng theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/"
+      ],
+      "subtopic": "nhan-vien-bai-ra-hieu-dat-tiep-nhung-doan-sau-toi-dung-o-dau-de-hoi-lai",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-5c1eb765222d",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Gặp điểm làm việc có xe đón người cần lối rộng, chọn chỗ chờ xe máy ra sao?",
+      "intent": "Xác định lối người đi bộ, khoảng mở cửa và vị trí nhân viên xác nhận. Không chặn dốc lên khi chỉ đỗ ngắn.",
+      "kw": "dừng xe để nhường người khuyết tật lên xuống",
+      "kw2": [
+        "Gặp điểm làm việc có xe đón người cần lối rộng, chọn chỗ chờ xe máy ra sao",
+        "dừng xe để nhường người khuyết tật lên xuống theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/an-toan-phap-ly/2026/10/15/den-xanh-van-phai-nhuong-nguoi-di-bo-va-xe-lan-dang-qua-duong-quy-dinh-nguoi-di/"
+      ],
+      "subtopic": "gap-diem-lam-viec-co-xe-don-nguoi-can-loi-rong-chon-cho-cho-xe-may-ra-sao",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-a9b2a2bb416b",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Cửa nâng của hầm còn đang lên, nhìn dấu nào trước khi dắt xe đi qua?",
+      "intent": "Đợi xác nhận cửa đã mở và nơi quản lý cho phép, quan sát chiều cao cùng đồ trên xe. Không luồn dưới khi chưa an toàn.",
+      "kw": "lối vào có cửa nâng lên chưa mở hết",
+      "kw2": [
+        "Cửa nâng của hầm còn đang lên, nhìn dấu nào trước khi dắt xe đi qua",
+        "lối vào có cửa nâng lên chưa mở hết theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/"
+      ],
+      "subtopic": "cua-nang-cua-ham-con-dang-len-nhin-dau-nao-truoc-khi-dat-xe-di-qua",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8cddf0ba16ef",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Đường có vệt cát hoặc sỏi mới đổ, lấy thông tin nào để chọn vòng tránh?",
+      "intent": "Nhận dạng vùng bẩn, luồng xe và nơi chuyển hướng được phép. Nêu thời điểm phải chọn đường khác, không hướng dẫn phanh thử.",
+      "kw": "đi qua vệt vật liệu rơi từ công trình",
+      "kw2": [
+        "Đường có vệt cát hoặc sỏi mới đổ, lấy thông tin nào để chọn vòng tránh",
+        "đi qua vệt vật liệu rơi từ công trình theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/thue-xe/2026/10/15/vat-roi-tu-gian-giao-cong-trinh-trung-nguoi-hoac-xe-thue-dang-chay-so-cuu-ghi-nh/"
+      ],
+      "subtopic": "duong-co-vet-cat-hoac-soi-moi-do-lay-thong-tin-nao-de-chon-vong-tranh",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-6c948076a01e",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Rào di động che tầm nhìn ở lối quen, chọn đường thay thế ngay từ điểm nào?",
+      "intent": "Giữ mốc trước khi vào đoạn bị che, hỏi kênh quản lý chính thức. Tách có lối đi bộ với việc có thể tiếp tục bằng xe máy.",
+      "kw": "đổi tuyến khi lối đi xe máy có vật che tạm",
+      "kw2": [
+        "Rào di động che tầm nhìn ở lối quen, chọn đường thay thế ngay từ điểm nào",
+        "đổi tuyến khi lối đi xe máy có vật che tạm theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/"
+      ],
+      "subtopic": "rao-di-dong-che-tam-nhin-o-loi-quen-chon-duong-thay-the-ngay-tu-diem-nao",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-81258a4afbdf",
+      "child_id": "C-KY-NANG-TINH-HUONG",
+      "title": "Đoàn chạy rời nhau trước ngã ba, hẹn điểm đếm người sau chỗ rẽ thế nào?",
+      "intent": "Chọn khu vực dừng hợp lệ ngoài dòng xe, một người giữ nhóm, một người chỉ điểm bằng bản đồ. Không bắt đoàn quay đầu cùng lúc.",
+      "kw": "đồng bộ điểm chờ khi đoàn xe qua ngã ba",
+      "kw2": [
+        "Đoàn chạy rời nhau trước ngã ba, hẹn điểm đếm người sau chỗ rẽ thế nào",
+        "đồng bộ điểm chờ khi đoàn xe qua ngã ba theo tình huống thực tế"
+      ],
+      "links": [
+        "/ky-nang/tinh-huong-giao-thong/",
+        "/ky-nang/",
+        "/ky-nang/2026/10/15/di-qua-nga-ba-chu-y-bang-xe-may-nhanh-re-cheo-xe-cat-ngang-goc-hep-va-cach-chon/"
+      ],
+      "subtopic": "doan-chay-roi-nhau-truoc-nga-ba-hen-diem-dem-nguoi-sau-cho-re-the-nao",
+      "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
+      "location_scope": "Hà Nội",
+      "word_target": 1200
+    }
+  ]
+}

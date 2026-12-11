@@ -1,0 +1,1598 @@
+{
+  "_meta": {
+    "created": "2026-12-11",
+    "reviewed_against": "bf1a3884d2e43d2a2453016719149d2b2e8a8d83",
+    "source": "Đối chiếu matrix hiện hành, sổ xe, nguồn quản lý và kho BLOG 10K",
+    "source_references": {
+      "codex-refill-1211-57a8f0bffed0": {
+        "candidate_id": "codex-refill-1211-57a8f0bffed0",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.146 BLG-06837 Điểm thi A1 trên màn hình và biên bản có khác nhau, đề nghị xác nhận ở bước nào? | 0.121 BLG-06831 Mang giấy tờ điện tử tới điểm thi A1, tên và ảnh trên danh sách cần đối chiếu ra sao? | 0.112 BLG-05626 Ốm hoặc có việc gấp đúng ngày sát hạch A1: báo vắng, giữ hồ sơ và đăng ký kỳ thi sau thế nào | 0.107 BLG-05979 Mua mô tô phân khối lớn nhập khẩu ở Hà Nội: tờ khai hải quan, giấy kiểm tra chất lượng và hồ sơ đăng ký",
+        "nearest_workbook": "0.124 TDE-1647 Mô-tơ đề vừa được thay: đối chiếu những mục nào trên phiếu sửa? | 0.096 TDE-0163 Sau khi xe gặp mưa, ghi nhận gì nếu nghi vấn ở mô-tơ đề?"
+      },
+      "codex-refill-1211-90a3895d345f": {
+        "candidate_id": "codex-refill-1211-90a3895d345f",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.267 BLG-04357 Người khuyết tật lái xe mô tô ba bánh dùng riêng: được cấp giấy phép lái xe hạng nào theo luật mới | 0.169 BLG-04434 Xe máy ba bánh của người khuyết tật ở Hà Nội: mua bảo hiểm TNDS bắt buộc theo loại xe nào cho đúng | 0.141 BLG-06382 Thi bằng B1 để lái xe mô tô ba bánh theo Thông tư 108/2026: lý thuyết thêm phần nào, bài tiến chữ chi và lùi ngược lại | 0.135 BLG-04345 Sắp đủ 18 tuổi muốn có bằng A1: khi nào được đăng ký học và khi nào được dự sát hạch",
+        "nearest_workbook": "0.101 TDE-0906 Mô-tơ đề: khi nào dấu hiệu ở đồng hồ cần tra sổ xe? | 0.096 TDE-3349 Dùng khoảng sáng gầm theo điều kiện đo để xác minh xe phù hợp với nhu cầu của mình"
+      },
+      "codex-refill-1211-21baf05172da": {
+        "candidate_id": "codex-refill-1211-21baf05172da",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.207 BLG-06835 Hồ sơ thi A1 thiếu số định danh, cần sửa trước khi chốt danh sách hay chờ kết quả? | 0.170 BLG-04373 Người không biết đọc, viết tiếng Việt muốn thi bằng A1: học và sát hạch lý thuyết theo hình thức riêng ra sao | 0.145 BLG-06837 Điểm thi A1 trên màn hình và biên bản có khác nhau, đề nghị xác nhận ở bước nào? | 0.143 BLG-05626 Ốm hoặc có việc gấp đúng ngày sát hạch A1: báo vắng, giữ hồ sơ và đăng ký kỳ thi sau thế nào",
+        "nearest_workbook": "0.106 TDE-3349 Dùng khoảng sáng gầm theo điều kiện đo để xác minh xe phù hợp với nhu cầu của mình | 0.085 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao"
+      },
+      "codex-refill-1211-9ff3db1b845d": {
+        "candidate_id": "codex-refill-1211-9ff3db1b845d",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.198 BLG-06383 Trượt hoặc vắng một phần thi bằng A1 trong năm 2026: thi lại theo cách cũ đến hết tháng 2/2027 hay theo Thông tư 108 | 0.178 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao | 0.163 BLG-06382 Thi bằng B1 để lái xe mô tô ba bánh theo Thông tư 108/2026: lý thuyết thêm phần nào, bài tiến chữ chi và lùi ngược lại | 0.154 BLG-04355 Trượt sát hạch bằng A1: bảo lưu phần đã đạt, đăng ký thi lại và luyện lại phần trượt thế nào",
+        "nearest_workbook": "0.183 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao | 0.121 BLG-06380 Đang có lỗi giao thông chưa xử lý xong có được dự sát hạch bằng A1 không: quy định của Thông tư 108/2026 và Luật 36"
+      },
+      "codex-refill-1211-1c9bfe749892": {
+        "candidate_id": "codex-refill-1211-1c9bfe749892",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.144 BLG-06381 Thiết bị chấm điểm hoặc xe sát hạch trục trặc giữa bài thi bằng A1: kết quả bị hủy và được thi lại ra sao | 0.136 BLG-05263 Không đồng ý kết quả sát hạch bằng lái A1: quyền đề nghị xem lại, khiếu nại và thời hạn | 0.132 BLG-06835 Hồ sơ thi A1 thiếu số định danh, cần sửa trước khi chốt danh sách hay chờ kết quả? | 0.129 BLG-05626 Ốm hoặc có việc gấp đúng ngày sát hạch A1: báo vắng, giữ hồ sơ và đăng ký kỳ thi sau thế nào",
+        "nearest_workbook": "0.141 TDE-3250 Bàn giao thông tin về phiếu tiếp nhận hồ sơ khi đổi người phụ trách | 0.119 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao"
+      },
+      "codex-refill-1211-12c268b1fe69": {
+        "candidate_id": "codex-refill-1211-12c268b1fe69",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.178 BLG-06837 Điểm thi A1 trên màn hình và biên bản có khác nhau, đề nghị xác nhận ở bước nào? | 0.145 BLG-06381 Thiết bị chấm điểm hoặc xe sát hạch trục trặc giữa bài thi bằng A1: kết quả bị hủy và được thi lại ra sao | 0.140 BLG-06831 Mang giấy tờ điện tử tới điểm thi A1, tên và ảnh trên danh sách cần đối chiếu ra sao? | 0.139 BLG-06835 Hồ sơ thi A1 thiếu số định danh, cần sửa trước khi chốt danh sách hay chờ kết quả?",
+        "nearest_workbook": "0.129 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao | 0.115 TDE-1908 Đối chiếu biên bản gửi xe qua đêm tại xưởng tại nơi cho thuê hoặc bảo dưỡng"
+      },
+      "codex-refill-1211-915ac6028c34": {
+        "candidate_id": "codex-refill-1211-915ac6028c34",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.168 BLG-06851 Nếu biển số mới và giấy đăng ký điện tử cập nhật khác thời điểm, đối chiếu tài liệu nào trước? | 0.158 BLG-06855 Ô số máy trên hợp đồng mua xe cũ có ký tự khác giấy đăng ký, xác minh ở bước nào? | 0.142 BLG-06832 Cấp lại GPLX mô tô đã mất, phân biệt xác nhận còn trên hệ thống với việc đã gửi hồ sơ ra sao? | 0.132 BLG-06831 Mang giấy tờ điện tử tới điểm thi A1, tên và ảnh trên danh sách cần đối chiếu ra sao?",
+        "nearest_workbook": "0.121 TDE-3123 Gửi hãng yêu cầu hỗ trợ về mô-tơ đề: cần cung cấp gì? | 0.105 TDE-2902 Tài liệu về họng ga điện tử dùng những đơn vị và giới hạn nào?"
+      },
+      "codex-refill-1211-9910864cf4ae": {
+        "candidate_id": "codex-refill-1211-9910864cf4ae",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.139 BLG-05263 Không đồng ý kết quả sát hạch bằng lái A1: quyền đề nghị xem lại, khiếu nại và thời hạn | 0.112 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao | 0.110 BLG-04382 Đã có bằng ô tô muốn thi thêm bằng xe máy A1: phần nào được miễn và phần nào vẫn phải sát hạch | 0.098 BLG-04354 Vừa thi đỗ sát hạch A1 nhưng chưa nhận thẻ: đã được tự đi xe máy ra đường hay chưa",
+        "nearest_workbook": "0.114 BLG-06379 Hồ sơ gốc bằng lái xe máy theo Thông tư 108/2026: biên bản kết quả sát hạch là gì, ai giữ và mất thì sao | 0.083 BLG-06381 Thiết bị chấm điểm hoặc xe sát hạch trục trặc giữa bài thi bằng A1: kết quả bị hủy và được thi lại ra sao"
+      },
+      "codex-refill-1211-9f85aa2e3fed": {
+        "candidate_id": "codex-refill-1211-9f85aa2e3fed",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.307 BLG-06833 Đổi GPLX nước ngoài trong thời gian ở Hà Nội, tên trên bản dịch phải khớp giấy nào? | 0.215 BLG-01371 Khách quốc tế thuê xe máy cần bản dịch giấy tờ gì | 0.206 BLG-06147 Du khách mang xe máy biển số nước ngoài vào Việt Nam du lịch: cần giấy phép, bản dịch giấy tờ và biển số tạm thời nào | 0.205 BLG-05613 Người nước ngoài sống ở Hà Nội nhiều năm: tiếp tục dùng IDP hay đổi sang giấy phép lái xe Việt Nam",
+        "nearest_workbook": "0.188 TDE-2565 Giấy phép lái xe máy có phải đổi không? | 0.177 TDE-2566 Đổi bằng giấy phép lái xe máy ở đâu?"
+      },
+      "codex-refill-1211-cbe60f9f237f": {
+        "candidate_id": "codex-refill-1211-cbe60f9f237f",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.286 BLG-06833 Đổi GPLX nước ngoài trong thời gian ở Hà Nội, tên trên bản dịch phải khớp giấy nào? | 0.225 BLG-05614 Bằng lái Việt Nam đổi cho người nước ngoài có thời hạn bao lâu: theo thị thực, thẻ tạm trú hay thường trú | 0.222 BLG-01561 Giấy phép lái sắp hết hạn có thuê được xe máy không | 0.213 BLG-00616 Đổi bằng lái khi giấy hết hạn",
+        "nearest_workbook": "0.124 TDE-3148 Giấy phép lái xe máy a1 có thời hạn không? | 0.121 TDE-1984 Đối chiếu thời hạn đối chiếu phí phát sinh tại nơi cho thuê hoặc bảo dưỡng"
+      },
+      "codex-refill-1211-debd63d2874b": {
+        "candidate_id": "codex-refill-1211-debd63d2874b",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.282 BLG-00535 Giấy phép lái xe quốc tế và giấy phép công nhận tại Việt Nam | 0.273 BLG-01561 Giấy phép lái sắp hết hạn có thuê được xe máy không | 0.252 BLG-06834 Hạng mô tô trên giấy phép quốc tế ghi khác hệ ký hiệu Việt Nam, đối chiếu phụ lục nào? | 0.220 BLG-05612 Giấy phép lái xe quốc tế do Việt Nam cấp có dùng thay bằng A1 khi đi xe máy trong nước được không",
+        "nearest_workbook": "0.178 TDE-3148 Giấy phép lái xe máy a1 có thời hạn không? | 0.174 TDE-2565 Giấy phép lái xe máy có phải đổi không?"
+      },
+      "codex-refill-1211-e5e46e34ded6": {
+        "candidate_id": "codex-refill-1211-e5e46e34ded6",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.176 BLG-00535 Giấy phép lái xe quốc tế và giấy phép công nhận tại Việt Nam | 0.161 BLG-06834 Hạng mô tô trên giấy phép quốc tế ghi khác hệ ký hiệu Việt Nam, đối chiếu phụ lục nào? | 0.160 BLG-06855 Ô số máy trên hợp đồng mua xe cũ có ký tự khác giấy đăng ký, xác minh ở bước nào? | 0.160 BLG-05760 Mất giấy phép lái xe quốc tế khi đang ở Hà Nội: khách quốc tế xin lại từ nước mình và tạm dừng tự lái thế nào",
+        "nearest_workbook": "0.147 TDE-2566 Đổi bằng giấy phép lái xe máy ở đâu? | 0.142 TDE-2565 Giấy phép lái xe máy có phải đổi không?"
+      },
+      "codex-refill-1211-8b264b034edf": {
+        "candidate_id": "codex-refill-1211-8b264b034edf",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.171 BLG-06838 Biên nhận đổi GPLX ghi nơi trả kết quả khác nơi gửi hồ sơ, đọc mốc nào để theo dõi? | 0.154 BLG-04369 Đổi bằng lái xe máy trực tuyến trên Cổng dịch vụ công: điều kiện, các bước nộp và cách nhận thẻ mới | 0.116 BLG-06832 Cấp lại GPLX mô tô đã mất, phân biệt xác nhận còn trên hệ thống với việc đã gửi hồ sơ ra sao? | 0.113 BLG-04522 Dịch vụ nhận xóa lỗi phạt nguội, gỡ vi phạm trên mạng: vì sao không đáng tin và rủi ro khi đưa thông tin xe",
+        "nearest_workbook": "0.179 TDE-3080 Bàn giao thông tin về mã tra cứu hồ sơ dịch vụ công khi đổi người phụ trách | 0.158 TDE-2475 Chia sẻ thông tin về mã tra cứu hồ sơ dịch vụ công: giữ lại phần nào cho đúng mục đích?"
+      },
+      "codex-refill-1211-a3355fb49cde": {
+        "candidate_id": "codex-refill-1211-a3355fb49cde",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.216 BLG-05265 Bằng lái xe quân sự có được dùng để đi xe máy dân sự không: đổi sang giấy phép dân sự khi nào | 0.143 BLG-06834 Hạng mô tô trên giấy phép quốc tế ghi khác hệ ký hiệu Việt Nam, đối chiếu phụ lục nào? | 0.137 BLG-04360 Xe mô tô ba bánh chở hàng ở Hà Nội cần giấy phép lái xe hạng B1: hiểu đúng hạng mới từ năm 2025 | 0.135 BLG-06144 Giấy phép lái xe tích hợp nhiều hạng bị tước quyền sử dụng: chỉ tước phần hạng của xe vi phạm và phần còn lại vẫn được cấp, đổi",
+        "nearest_workbook": "0.150 TDE-2565 Giấy phép lái xe máy có phải đổi không? | 0.143 TDE-2566 Đổi bằng giấy phép lái xe máy ở đâu?"
+      },
+      "codex-refill-1211-fa2e9318b88b": {
+        "candidate_id": "codex-refill-1211-fa2e9318b88b",
+        "official_sources": [
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055/67051.htm",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55281-1-2025471-47212-2025-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44366/55284-1-2025473-47412-2025-tt-bca.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.158 BLG-03367 Bảo tàng Công an nhân dân ở Hà Nội: đi xe máy, gửi xe và những hiện vật nên xem trước | 0.132 BLG-04591 Giấy phép lái xe còn ghi số chứng minh nhân dân cũ: có bắt buộc đổi khi đã có thẻ căn cước | 0.125 BLG-06834 Hạng mô tô trên giấy phép quốc tế ghi khác hệ ký hiệu Việt Nam, đối chiếu phụ lục nào? | 0.113 BLG-05971 Đăng ký xe máy ghi số chứng minh nhân dân cũ hoặc họ tên trước khi cải chính: khi nào phải đổi cho khớp",
+        "nearest_workbook": "0.096 TDE-3262 Đối chiếu chi phí sau chuyến cho đội công trình phải giữ vé trong cổng | 0.084 TDE-3251 Công tơ đo điện sạc: dữ kiện nào giúp người dùng hiểu đúng?"
+      },
+      "codex-refill-1211-9086b6033442": {
+        "candidate_id": "codex-refill-1211-9086b6033442",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.192 BLG-03605 Tra cứu thông tin đăng ký kinh doanh của cửa hàng cho thuê xe máy trước khi đặt: xem ở đâu | 0.173 BLG-06095 Thông tin hai bên ở đầu hợp đồng thuê xe máy: hộ kinh doanh, người đại diện, người ký có khớp với tiệm không | 0.148 BLG-04262 Thuê xe máy của cá nhân đăng trên chợ mạng: đối chiếu tên chủ xe trên giấy đăng ký trước khi giao cọc | 0.139 BLG-05165 Cách đọc giấy chứng nhận đăng ký xe máy: tên chủ xe, số khung, số máy, dung tích và ngày đăng ký",
+        "nearest_workbook": "0.115 TDE-2499 Tra cáp côn xe máy trong sổ xe: cần đối chiếu những thông số nào? | 0.113 TDE-1886 Ảnh giấy đăng ký xe bị lóa: đối chiếu bằng nguồn nào trước khi xác nhận?"
+      },
+      "codex-refill-1211-c41515878214": {
+        "candidate_id": "codex-refill-1211-c41515878214",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.238 BLG-06852 Chứng từ mua xe và chứng từ nguồn gốc xe nào được nộp khi đăng ký lần đầu? | 0.175 BLG-06510 Xe máy nhập khẩu: nối mẫu bán với hồ sơ số loại | 0.170 BLG-03934 Honda Click Thái hay Click lắp ráp trong nước: nhận biết bản xe đang thuê qua đèn, đồng hồ và tem | 0.145 BLG-05979 Mua mô tô phân khối lớn nhập khẩu ở Hà Nội: tờ khai hải quan, giấy kiểm tra chất lượng và hồ sơ đăng ký",
+        "nearest_workbook": "0.181 blog10k-20261129-0128 Xe máy nhập khẩu: nối mẫu bán với hồ sơ số loại | 0.118 TDE-2248 Nhận xe điện dùng chung: xác nhận nguồn cấp cho xe hai pin với người bàn giao"
+      },
+      "codex-refill-1211-54360cec28a4": {
+        "candidate_id": "codex-refill-1211-54360cec28a4",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.252 BLG-06854 Dùng kết quả trúng đấu giá để đăng ký xe, đọc thời hạn và mã biển ở hai tài liệu nào? | 0.196 BLG-05980 Mua xe máy thanh lý từ tài sản tịch thu qua đấu giá: giấy tờ cần nhận để đăng ký đứng tên mình | 0.189 BLG-06201 Trúng đấu giá biển số xe máy: hạn nộp tiền, hạn gắn biển cho xe và khi bán xe có giữ được biển số đẹp không | 0.148 BLG-04402 Xe máy mới mua chưa có biển số: mua bảo hiểm TNDS ghi số khung, số máy trên giấy chứng nhận ra sao",
+        "nearest_workbook": "0.126 TDE-0150 Tại sao mua xe máy phải đóng thuế? | 0.103 TDE-1775 Theo dõi giấy chứng nhận đã kiểm tra điện qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-507077b13896": {
+        "candidate_id": "codex-refill-1211-507077b13896",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.212 BLG-06852 Chứng từ mua xe và chứng từ nguồn gốc xe nào được nộp khi đăng ký lần đầu? | 0.172 BLG-06857 Số đăng ký xe máy và số chứng từ trước bạ không giống nhau, đâu là mã dùng để đối soát? | 0.165 BLG-05979 Mua mô tô phân khối lớn nhập khẩu ở Hà Nội: tờ khai hải quan, giấy kiểm tra chất lượng và hồ sơ đăng ký | 0.143 BLG-05972 Giấy đăng ký xe máy in sai số khung, số máy hoặc nhãn hiệu so với xe thật: đề nghị cấp đổi thế nào",
+        "nearest_workbook": "0.144 TDE-1292 Bảo hiểm xe máy có cần ghi số khung không? | 0.133 TDE-2205 Kiểm tra số khung xe máy ở đâu?"
+      },
+      "codex-refill-1211-241ae011c320": {
+        "candidate_id": "codex-refill-1211-241ae011c320",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.208 BLG-06857 Số đăng ký xe máy và số chứng từ trước bạ không giống nhau, đâu là mã dùng để đối soát? | 0.145 BLG-06854 Dùng kết quả trúng đấu giá để đăng ký xe, đọc thời hạn và mã biển ở hai tài liệu nào? | 0.145 BLG-05162 Đăng ký xe máy mới mua trực tuyến trên VNeID: chuẩn bị gì và nhận biển số, đăng ký xe ra sao | 0.142 BLG-05973 Lệ phí trước bạ khi mua xe máy ở Hà Nội: cách tính cho xe mới, xe cũ sang tên và cách nộp trực tuyến",
+        "nearest_workbook": "0.158 TDE-0095 Theo dõi hồ sơ lỗi xuất hiện khi xe nguội qua nhiều lần sử dụng xe | 0.127 TDE-2926 Có thể đăng ký xe máy ở đâu?"
+      },
+      "codex-refill-1211-3a21497c94e2": {
+        "candidate_id": "codex-refill-1211-3a21497c94e2",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.217 BLG-05162 Đăng ký xe máy mới mua trực tuyến trên VNeID: chuẩn bị gì và nhận biển số, đăng ký xe ra sao | 0.173 BLG-06859 Giấy hẹn đăng ký xe lần đầu có phải dùng được như giấy đăng ký tạm? | 0.155 BLG-06854 Dùng kết quả trúng đấu giá để đăng ký xe, đọc thời hạn và mã biển ở hai tài liệu nào? | 0.153 BLG-05973 Lệ phí trước bạ khi mua xe máy ở Hà Nội: cách tính cho xe mới, xe cũ sang tên và cách nộp trực tuyến",
+        "nearest_workbook": "0.215 blog10k-20261129-0133 Đọc trạng thái hồ sơ thu hồi đăng ký xe trên cổng dịch vụ công | 0.155 TDE-2926 Có thể đăng ký xe máy ở đâu?"
+      },
+      "codex-refill-1211-5e22de211295": {
+        "candidate_id": "codex-refill-1211-5e22de211295",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.212 BLG-06856 Xe có hồ sơ thu hồi đăng ký, trả lại bản gốc hay nhận giấy chứng nhận thu hồi ở đâu? | 0.192 BLG-05170 Bố mẹ tặng cho hoặc để lại thừa kế xe máy: lập giấy tờ và làm thủ tục sang tên cho con ra sao | 0.181 BLG-06329 Mua lại xe máy cũ trong Hà Nội: người mua đăng ký sang tên ở công an phường nào, chuẩn bị gì và bao lâu có kết quả | 0.177 BLG-05157 Vừa bán xe máy cũ ở Hà Nội: người bán làm thủ tục thu hồi đăng ký, biển số thế nào cho đúng",
+        "nearest_workbook": "0.181 blog10k-20261129-0133 Đọc trạng thái hồ sơ thu hồi đăng ký xe trên cổng dịch vụ công | 0.115 TDE-0447 Ví dụ đọc hồ sơ có chứng từ bàn giao xe đã thanh toán từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-c1ed4c3e4132": {
+        "candidate_id": "codex-refill-1211-c1ed4c3e4132",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.167 BLG-05159 Xe máy mua lại đã qua nhiều đời chủ, không tìm được chủ cũ: làm thủ tục sang tên ra sao | 0.134 BLG-06329 Mua lại xe máy cũ trong Hà Nội: người mua đăng ký sang tên ở công an phường nào, chuẩn bị gì và bao lâu có kết quả | 0.114 BLG-04401 Mua xe máy cũ còn hạn bảo hiểm TNDS: sang tên xong có cần mua giấy chứng nhận bảo hiểm mới không | 0.097 BLG-04925 Muốn mua lại chiếc xe máy đang thuê: hỏi cửa hàng những gì và thủ tục sang tên cần biết",
+        "nearest_workbook": "0.082 TDE-0996 Bàn giao công việc liên quan đến hồ sơ chờ linh kiện theo đời xe sang ca sau | 0.081 TDE-1737 Theo dõi hồ sơ chờ linh kiện theo đời xe qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-3353cc99dfcf": {
+        "candidate_id": "codex-refill-1211-3353cc99dfcf",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.168 BLG-06853 Đổi màu xe máy và thay khung có phải một giấy khai điều chỉnh? | 0.159 BLG-04595 Xe máy dán decal đổi màu khác với đăng ký xe: người lái xe thuê có bị làm khó không | 0.128 BLG-05165 Cách đọc giấy chứng nhận đăng ký xe máy: tên chủ xe, số khung, số máy, dung tích và ngày đăng ký | 0.128 BLG-04259 Đổi sang xe khác giữa kỳ thuê: cập nhật biển số mới trên biên nhận cọc và tin nhắn xác nhận",
+        "nearest_workbook": "0.138 TDE-3155 Ghi nhận linh kiện đã thay: mẫu thông tin cần có để dễ tra lại | 0.124 TDE-2057 Khi có sai lệch về phụ lục đổi mẫu xe giữa kỳ, cần ghi nhận gì trước?"
+      },
+      "codex-refill-1211-fb134870b69a": {
+        "candidate_id": "codex-refill-1211-fb134870b69a",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.161 BLG-04605 Giấy đăng ký xe máy có thời hạn không: những trường hợp đăng ký bị thu hồi và hết giá trị | 0.148 BLG-05165 Cách đọc giấy chứng nhận đăng ký xe máy: tên chủ xe, số khung, số máy, dung tích và ngày đăng ký | 0.147 BLG-05177 Chứng nhận đăng ký xe điện tử trên VNeID và VNeTraffic: chủ xe xem và xuất trình thay bản giấy ra sao | 0.143 BLG-05162 Đăng ký xe máy mới mua trực tuyến trên VNeID: chuẩn bị gì và nhận biển số, đăng ký xe ra sao",
+        "nearest_workbook": "0.130 TDE-2095 Số loại trên chứng nhận đăng ký: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.122 TDE-3203 Bàn giao thông tin về số loại trên chứng nhận đăng ký khi đổi người phụ trách"
+      },
+      "codex-refill-1211-217ef4382a4b": {
+        "candidate_id": "codex-refill-1211-217ef4382a4b",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.190 BLG-04593 Cách đọc biển số xe máy ở Hà Nội: ký hiệu địa phương, sê-ri đăng ký và màu nền biển | 0.182 BLG-05175 Lệ phí cấp đăng ký và biển số xe máy ở Hà Nội năm 2026: mức thu theo giá trị xe và trường hợp được miễn | 0.169 BLG-05983 Mất giấy đăng ký của xe máy biển tỉnh khi đang sống ở Hà Nội: cấp lại ở đâu và có phải về quê không | 0.169 BLG-04600 Làm mất giấy đăng ký của xe máy thuê giữa kỳ: báo chủ xe và thủ tục cấp lại cần biết",
+        "nearest_workbook": "0.128 TDE-2926 Có thể đăng ký xe máy ở đâu? | 0.105 TDE-1886 Ảnh giấy đăng ký xe bị lóa: đối chiếu bằng nguồn nào trước khi xác nhận?"
+      },
+      "codex-refill-1211-f092d1255c95": {
+        "candidate_id": "codex-refill-1211-f092d1255c95",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.238 BLG-06859 Giấy hẹn đăng ký xe lần đầu có phải dùng được như giấy đăng ký tạm? | 0.122 BLG-04605 Giấy đăng ký xe máy có thời hạn không: những trường hợp đăng ký bị thu hồi và hết giá trị | 0.121 BLG-06851 Nếu biển số mới và giấy đăng ký điện tử cập nhật khác thời điểm, đối chiếu tài liệu nào trước? | 0.116 BLG-06858 Ngày cấp giấy đăng ký xe khác năm sản xuất, đọc điều gì khi cần chứng minh tuổi xe?",
+        "nearest_workbook": "0.160 TDE-1390 Ghi lộ trình có điểm tiếp giáp hai tuyến xe buýt để chuyến sau dễ đi hơn | 0.150 TDE-2986 Ghi lộ trình có điểm nhập đường trước trạm thu phí để chuyến sau dễ đi hơn"
+      },
+      "codex-refill-1211-fd5c6cfcadf6": {
+        "candidate_id": "codex-refill-1211-fd5c6cfcadf6",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.221 BLG-05975 Nhờ người khác làm thủ tục đăng ký, sang tên hoặc thu hồi xe máy: lập văn bản ủy quyền thế nào cho hợp lệ | 0.196 BLG-05157 Vừa bán xe máy cũ ở Hà Nội: người bán làm thủ tục thu hồi đăng ký, biển số thế nào cho đúng | 0.161 BLG-06202 Xe máy hỏng nát, bán phế liệu hoặc bị mất không tìm lại được: làm thủ tục thu hồi đăng ký, biển số và giữ số biển | 0.160 BLG-06856 Xe có hồ sơ thu hồi đăng ký, trả lại bản gốc hay nhận giấy chứng nhận thu hồi ở đâu?",
+        "nearest_workbook": "0.173 TDE-3481 Bàn giao thông tin về tài liệu điều kiện thử xe trước thuê khi đổi người phụ trách | 0.173 TDE-3429 Bàn giao thông tin về ảnh chụp xác nhận trả xe khi đổi người phụ trách"
+      },
+      "codex-refill-1211-5821dcfe9d7d": {
+        "candidate_id": "codex-refill-1211-5821dcfe9d7d",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.256 BLG-06854 Dùng kết quả trúng đấu giá để đăng ký xe, đọc thời hạn và mã biển ở hai tài liệu nào? | 0.222 BLG-06201 Trúng đấu giá biển số xe máy: hạn nộp tiền, hạn gắn biển cho xe và khi bán xe có giữ được biển số đẹp không | 0.149 BLG-05980 Mua xe máy thanh lý từ tài sản tịch thu qua đấu giá: giấy tờ cần nhận để đăng ký đứng tên mình | 0.096 BLG-04078 Muốn gia hạn nhưng chiếc xe đã có khách khác đặt tiếp: hỏi tiệm đổi xe hay trả đúng hẹn",
+        "nearest_workbook": "0.108 TDE-3007 Ví dụ đọc hồ sơ có xác nhận đã bàn giao một chìa khóa từ đầu đến lúc xác nhận | 0.107 TDE-1848 Ví dụ đọc hồ sơ có xác nhận lịch chốt trước giờ đóng cửa từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-01437f92bcde": {
+        "candidate_id": "codex-refill-1211-01437f92bcde",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53043-1-20241339-134079-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43337/53056-1-20241341-134279-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ky-hieu-bien-so-xe-o-to-xe-may-tai-cac-dia-phuong-119250704073354464.htm",
+          "https://xaydungchinhsach.chinhphu.vn/toan-van-thong-tu-so-37-2026-tt-bca-ve-dang-ky-kiem-dinh-phuong-tien-119260429143832445.htm",
+          "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2026-tt-bca-469658/65510.htm"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.204 BLG-05166 Số khung, số máy xe máy bị mờ hoặc hoen gỉ: khi nào được đóng lại số và cần giấy tờ gì | 0.150 BLG-06855 Ô số máy trên hợp đồng mua xe cũ có ký tự khác giấy đăng ký, xác minh ở bước nào? | 0.120 BLG-06419 Số khung, số máy xe Yamaha Sirius nằm ở đâu: tìm đúng chỗ để đối chiếu với giấy đăng ký khi nhận xe hoặc mua xe cũ | 0.117 BLG-06330 Cách biết năm sản xuất xe máy để đối chiếu mức khí thải: ký tự thứ 10 số khung theo Thông tư 79/2024",
+        "nearest_workbook": "0.134 TDE-1088 Ví dụ đọc hồ sơ có cặp số khung và số máy từ đầu đến lúc xác nhận | 0.130 TDE-2874 Dấu hiệu hồ sơ có bản giấy và bản điện tử: đối chiếu bằng nguồn nào trước khi xác nhận?"
+      },
+      "codex-refill-1211-1ec5243705e2": {
+        "candidate_id": "codex-refill-1211-1ec5243705e2",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.256 BLG-04402 Xe máy mới mua chưa có biển số: mua bảo hiểm TNDS ghi số khung, số máy trên giấy chứng nhận ra sao | 0.246 BLG-04403 Giấy chứng nhận bảo hiểm xe máy ghi sai biển số hoặc tên chủ xe: sửa thế nào để không mất quyền lợi | 0.229 BLG-04423 Cách đọc giấy chứng nhận bảo hiểm TNDS xe máy: số seri, thời hạn, mức trách nhiệm và đường dây nóng | 0.225 BLG-04404 Mất giấy chứng nhận bảo hiểm xe máy bản giấy: xin cấp lại hay tra cứu bản điện tử để xuất trình",
+        "nearest_workbook": "0.222 TDE-1292 Bảo hiểm xe máy có cần ghi số khung không? | 0.211 TDE-2357 Mua bảo hiểm xe máy có cần số khung số máy không?"
+      },
+      "codex-refill-1211-9c1e9b571e27": {
+        "candidate_id": "codex-refill-1211-9c1e9b571e27",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.185 BLG-01929 Mang theo giấy bảo hiểm xe máy khi đi đường | 0.183 BLG-00624 Mua bảo hiểm xe máy ở đâu và hiệu lực ra sao | 0.172 BLG-00625 Không có bảo hiểm xe máy bị phạt thế nào | 0.172 BLG-06842 Tai nạn xảy ra sát mốc hết hạn bảo hiểm, kiểm thời điểm hiệu lực trên chứng nhận thế nào?",
+        "nearest_workbook": "0.141 TDE-2091 Mua bảo hiểm xe máy cần giấy tờ gì? | 0.133 TDE-1996 Bảo hiểm xe máy còn bắt buộc không?"
+      },
+      "codex-refill-1211-bfaa8f2c2bd3": {
+        "candidate_id": "codex-refill-1211-bfaa8f2c2bd3",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.207 BLG-06118 Được chào mua bảo hiểm xe máy tự nguyện: quyền hỏi rõ điều khoản loại trừ và nhận bản điều khoản trước khi ký | 0.204 BLG-05895 Mua bảo hiểm TNDS xe máy qua ứng dụng ngân hàng, ví điện tử: nhập đúng thông tin xe, lưu giấy chứng nhận | 0.200 BLG-04404 Mất giấy chứng nhận bảo hiểm xe máy bản giấy: xin cấp lại hay tra cứu bản điện tử để xuất trình | 0.190 BLG-04405 Bảo hiểm xe máy bán dạo ven đường ở Hà Nội: cách kiểm tra giấy chứng nhận thật trước khi trả tiền",
+        "nearest_workbook": "0.197 TDE-2091 Mua bảo hiểm xe máy cần giấy tờ gì? | 0.167 TDE-1179 Mua bảo hiểm xe máy online có được không?"
+      },
+      "codex-refill-1211-f22b5c583ceb": {
+        "candidate_id": "codex-refill-1211-f22b5c583ceb",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.181 BLG-06847 Thông báo phạt nguội gửi tới nơi đang giữ hồ sơ xe hay địa chỉ người sử dụng? | 0.181 BLG-01929 Mang theo giấy bảo hiểm xe máy khi đi đường | 0.154 BLG-00624 Mua bảo hiểm xe máy ở đâu và hiệu lực ra sao | 0.143 BLG-06422 Bảo hiểm bắt buộc xe máy ghi tên ai khi xe mượn, xe chưa sang tên hoặc người mua bảo hiểm không phải chủ xe",
+        "nearest_workbook": "0.157 TDE-1273 Bảo hiểm xe máy có tác dụng gì? | 0.156 TDE-2091 Mua bảo hiểm xe máy cần giấy tờ gì?"
+      },
+      "codex-refill-1211-bd03a2aae1d5": {
+        "candidate_id": "codex-refill-1211-bd03a2aae1d5",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.198 BLG-05901 Lỡ mua hai giấy bảo hiểm TNDS cho cùng một xe máy: hợp đồng nào được dùng để bồi thường và xin hoàn phí ra sao | 0.158 BLG-06675 Nhiều xe hết bảo hiểm lệch ngày có thể đưa về cùng ngày gia hạn? | 0.148 BLG-04404 Mất giấy chứng nhận bảo hiểm xe máy bản giấy: xin cấp lại hay tra cứu bản điện tử để xuất trình | 0.139 BLG-01929 Mang theo giấy bảo hiểm xe máy khi đi đường",
+        "nearest_workbook": "0.105 TDE-1273 Bảo hiểm xe máy có tác dụng gì? | 0.098 TDE-2091 Mua bảo hiểm xe máy cần giấy tờ gì?"
+      },
+      "codex-refill-1211-ab32cfc44799": {
+        "candidate_id": "codex-refill-1211-ab32cfc44799",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.174 BLG-06840 Bên mua gửi thông báo tai nạn và doanh nghiệp gửi biên nhận, hai mốc đó phục vụ việc gì? | 0.142 BLG-01128 Mũ bảo hiểm khi nhận xe thuê: kiểm tra gì | 0.139 BLG-04404 Mất giấy chứng nhận bảo hiểm xe máy bản giấy: xin cấp lại hay tra cứu bản điện tử để xuất trình | 0.138 BLG-00624 Mua bảo hiểm xe máy ở đâu và hiệu lực ra sao",
+        "nearest_workbook": "0.130 TDE-2091 Mua bảo hiểm xe máy cần giấy tờ gì? | 0.121 TDE-1179 Mua bảo hiểm xe máy online có được không?"
+      },
+      "codex-refill-1211-75bc334071e0": {
+        "candidate_id": "codex-refill-1211-75bc334071e0",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.211 BLG-06841 Chi phí cứu chữa và chi phí sửa tài sản của người bị nạn được kê trên hai nhóm tài liệu nào? | 0.192 BLG-06839 Ảnh hiện trường do người lái xe thuê và chủ xe gửi riêng, doanh nghiệp bảo hiểm cần đối chiếu gì? | 0.161 BLG-06843 Khi bên thứ ba đề nghị tự thỏa thuận, hồ sơ bảo hiểm xe máy cần ghi riêng khoản nào? | 0.157 BLG-04432 Bị ô tô tải, xe của doanh nghiệp tông khi đi xe máy: đòi doanh nghiệp chủ xe và bảo hiểm của xe đó bồi thường",
+        "nearest_workbook": "0.129 TDE-3397 Đối chiếu chi phí sau chuyến cho người làm hai nơi có lịch đi khác nhau | 0.126 TDE-1579 Đối chiếu chi phí sau chuyến cho doanh nghiệp cần hóa đơn riêng theo người dùng"
+      },
+      "codex-refill-1211-c815ef3edb72": {
+        "candidate_id": "codex-refill-1211-c815ef3edb72",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.143 BLG-04414 Giám định thiệt hại xe máy sau va chạm: doanh nghiệp bảo hiểm làm những gì và không đồng ý kết quả thì sao | 0.129 BLG-06841 Chi phí cứu chữa và chi phí sửa tài sản của người bị nạn được kê trên hai nhóm tài liệu nào? | 0.120 BLG-06839 Ảnh hiện trường do người lái xe thuê và chủ xe gửi riêng, doanh nghiệp bảo hiểm cần đối chiếu gì? | 0.120 BLG-00624 Mua bảo hiểm xe máy ở đâu và hiệu lực ra sao",
+        "nearest_workbook": "0.119 TDE-1501 Xe không chính chủ mua bảo hiểm xe máy được không? | 0.107 TDE-0993 Ví dụ đọc hồ sơ có biên bản ghi hiện trạng của người nhận thay từ đầu đến lúc xác nhận"
+      },
+      "codex-refill-1211-49071d7c5bb8": {
+        "candidate_id": "codex-refill-1211-49071d7c5bb8",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.192 BLG-04392 Bị xe máy khác va vào khi đang đi đường: người bị hại yêu cầu bảo hiểm TNDS của bên gây tai nạn thế nào | 0.191 BLG-05912 Người bị tai nạn xe máy còn nằm viện: ủy quyền cho người thân làm hồ sơ, nhận tiền bồi thường bảo hiểm | 0.151 BLG-05250 Người bị va chạm không đội mũ bảo hiểm: lỗi của chính họ có làm giảm phần bồi thường của bên gây tai nạn | 0.149 BLG-06841 Chi phí cứu chữa và chi phí sửa tài sản của người bị nạn được kê trên hai nhóm tài liệu nào?",
+        "nearest_workbook": "0.152 TDE-1482 Bị phạt nguội có nộp hộ được không? | 0.118 TDE-2971 Chia sẻ lịch nhắc với người nhận xe lệch giữa hai thiết bị: cần đối chiếu gì?"
+      },
+      "codex-refill-1211-cc1a220df5f2": {
+        "candidate_id": "codex-refill-1211-cc1a220df5f2",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46433-1-20231019-102067-2023-nd-cp.pdf",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=218555"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.178 BLG-04404 Mất giấy chứng nhận bảo hiểm xe máy bản giấy: xin cấp lại hay tra cứu bản điện tử để xuất trình | 0.174 BLG-04403 Giấy chứng nhận bảo hiểm xe máy ghi sai biển số hoặc tên chủ xe: sửa thế nào để không mất quyền lợi | 0.142 BLG-04423 Cách đọc giấy chứng nhận bảo hiểm TNDS xe máy: số seri, thời hạn, mức trách nhiệm và đường dây nóng | 0.139 BLG-04405 Bảo hiểm xe máy bán dạo ven đường ở Hà Nội: cách kiểm tra giấy chứng nhận thật trước khi trả tiền",
+        "nearest_workbook": "0.131 TDE-2095 Số loại trên chứng nhận đăng ký: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.119 TDE-1775 Theo dõi giấy chứng nhận đã kiểm tra điện qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-73c27e7f091c": {
+        "candidate_id": "codex-refill-1211-73c27e7f091c",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.177 BLG-04497 Vi phạm bao lâu thì có thông báo phạt nguội: các mốc xác minh, gửi thông báo và hẹn giải quyết | 0.142 BLG-03188 Nhận thông báo phạt nguội sau khi đã trả xe thuê: xác minh lỗi vi phạm và phối hợp với cửa hàng | 0.140 BLG-00636 Tra cứu phạt nguội bằng cách nào | 0.136 BLG-05933 Tự tra cứu thấy lỗi phạt nguội nhưng chưa nhận thông báo: có nên chủ động liên hệ công an để giải quyết sớm",
+        "nearest_workbook": "0.147 TDE-3076 Vnetraffic có thông báo phạt nguội không? | 0.121 TDE-0326 Ghi nhận việc xe chờ bảo dưỡng trong kho: xử lý khi thông tin hai bên ghi khác nhau"
+      },
+      "codex-refill-1211-523818bbc45b": {
+        "candidate_id": "codex-refill-1211-523818bbc45b",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.128 BLG-06855 Ô số máy trên hợp đồng mua xe cũ có ký tự khác giấy đăng ký, xác minh ở bước nào? | 0.121 BLG-06787 Xe thuê đang ở bãi giữ xe lúc hai bên hẹn trả, cần xác nhận quyền lấy xe thế nào? | 0.121 BLG-03188 Nhận thông báo phạt nguội sau khi đã trả xe thuê: xác minh lỗi vi phạm và phối hợp với cửa hàng | 0.111 BLG-06123 Xe máy còn quyết định xử phạt chưa chấp hành: có làm thủ tục đăng ký, sang tên hay đổi biển được không",
+        "nearest_workbook": "0.138 blog10k-20261129-0009 Kiểm tra chữ ký điện tử trên hợp đồng thuê xe máy | 0.095 TDE-1946 Theo dõi biên bản tiếp nhận kiểm tra phanh qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-6c8f3082c1d7": {
+        "candidate_id": "codex-refill-1211-6c8f3082c1d7",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.117 BLG-06847 Thông báo phạt nguội gửi tới nơi đang giữ hồ sơ xe hay địa chỉ người sử dụng? | 0.114 BLG-05933 Tự tra cứu thấy lỗi phạt nguội nhưng chưa nhận thông báo: có nên chủ động liên hệ công an để giải quyết sớm | 0.110 BLG-04500 Thông báo phạt nguội nghi nhầm biển số hoặc xe bị làm biển giả: đối chiếu hình ảnh và đề nghị xác minh | 0.102 BLG-05256 Tra cứu bằng lái xe máy thật hay giả: kiểm tra thông tin giấy phép trên kênh chính thức",
+        "nearest_workbook": "0.088 TDE-1335 Thông báo hỗ trợ từ ứng dụng kết nối xe: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.084 TDE-0354 Gioăng chống mưa cho túi thiết bị: thông số giới hạn nào cần đọc trên nhãn hoặc hướng dẫn?"
+      },
+      "codex-refill-1211-3da4b7781d9c": {
+        "candidate_id": "codex-refill-1211-3da4b7781d9c",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.165 BLG-06850 Trong hồ sơ điện tử vi phạm, trạng thái tiếp nhận và đã giải quyết khác nhau thế nào? | 0.153 BLG-03707 Tiệm thuê xe chuyển địa chỉ khi bạn đang thuê dài ngày: cập nhật biên nhận cọc và nơi trả xe | 0.144 BLG-04514 Nhận thông báo phạt nguội nhưng không đến giải quyết: cơ quan công an xử lý tiếp theo trình tự nào | 0.144 BLG-06845 Thiết bị ghi hình của người dân và camera nghiệp vụ có cùng bước tiếp nhận vi phạm không?",
+        "nearest_workbook": "0.130 BLG-06401 Va chạm xe máy có người bị thương nhẹ ở Hà Nội: CSGT giải quyết trong bao lâu và buổi mời lên thông báo kết quả | 0.096 TDE-3375 Tra đĩa xích xe số trong sổ xe: cần đối chiếu những thông số nào?"
+      },
+      "codex-refill-1211-012b991e3abc": {
+        "candidate_id": "codex-refill-1211-012b991e3abc",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.135 BLG-06845 Thiết bị ghi hình của người dân và camera nghiệp vụ có cùng bước tiếp nhận vi phạm không? | 0.100 BLG-04495 Phạt nguội từ clip người dân gửi qua VNeTraffic: hình ảnh nào có thể thành căn cứ xử phạt | 0.097 BLG-00546 Ghi hình xe khi nhận và trả để làm bằng chứng | 0.089 BLG-05159 Xe máy mua lại đã qua nhiều đời chủ, không tìm được chủ cũ: làm thủ tục sang tên ra sao",
+        "nearest_workbook": "0.101 TDE-0882 Theo dõi ảnh trước khi tháo dàn áo qua nhiều lần sử dụng xe | 0.100 TDE-0095 Theo dõi hồ sơ lỗi xuất hiện khi xe nguội qua nhiều lần sử dụng xe"
+      },
+      "codex-refill-1211-ff5f023c8dbb": {
+        "candidate_id": "codex-refill-1211-ff5f023c8dbb",
+        "official_sources": [
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43336/53041-1-20241339-134073-2024-tt-bca.pdf",
+          "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/2/cong-bao-so-178-ngay-02-04-47094_1775091606_signed.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.143 BLG-06851 Nếu biển số mới và giấy đăng ký điện tử cập nhật khác thời điểm, đối chiếu tài liệu nào trước? | 0.131 BLG-00637 Nhận thông báo phạt nguội của xe thuê xử lý thế nào | 0.127 BLG-06845 Thiết bị ghi hình của người dân và camera nghiệp vụ có cùng bước tiếp nhận vi phạm không? | 0.120 BLG-06848 Ảnh ghi vi phạm hiển thị giờ lệch với lịch nhận xe thuê, đề nghị đối chiếu dữ liệu nào?",
+        "nearest_workbook": "0.110 TDE-2095 Số loại trên chứng nhận đăng ký: đối chiếu bằng nguồn nào trước khi xác nhận? | 0.094 TDE-1148 Giấy chứng nhận đã kiểm tra điện: xử lý khi thông tin hai bên ghi khác nhau"
+      },
+      "codex-refill-1211-f073c1c0cab2": {
+        "candidate_id": "codex-refill-1211-f073c1c0cab2",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.135 BLG-06866 Xe máy nhập từ ngõ nhỏ vào đường đang có xe đạp, so cách nhường ở nút với chuyển làn thế nào? | 0.120 BLG-04621 Đèn xanh vẫn phải nhường người đi bộ và xe lăn đang qua đường: quy định người đi xe máy cần nắm | 0.115 BLG-06909 Xe trước bật đèn hazard rồi tấp vào, phân biệt sắp dừng với đang chuyển hướng qua dấu nào? | 0.111 BLG-00825 Người đi bộ bỗng xuất hiện: cách phản ứng",
+        "nearest_workbook": "0.101 TDE-1288 Xem áo mưa bộ đã qua sử dụng: đọc dấu hiệu hao mòn nào? | 0.088 TDE-0782 Đến gần mặt đường lát đá gần khu đi bộ: quan sát trước điểm nào?"
+      },
+      "codex-refill-1211-784e9e7a2ffd": {
+        "candidate_id": "codex-refill-1211-784e9e7a2ffd",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.225 BLG-06003 Qua phà, cầu phao trên sông Đáy, sông Hồng bằng xe máy: luật quy định ai phải xuống xe và thứ tự lên xuống | 0.212 BLG-01476 Xe điện thuê qua phà có được không | 0.146 BLG-01855 Qua phà sông Hồng bằng xe máy: xếp hàng và giữ xe trên phà | 0.110 BLG-04528 Vi phạm trước khi quy định mới có hiệu lực nhưng đến sau mới nhận phạt nguội: áp dụng mức xử phạt nào",
+        "nearest_workbook": "0.128 TDE-0277 Lập tuyến qua phà: xác minh tình trạng phục vụ trước khi đi | 0.107 TDE-1998 Có thể chọn đường nào khi cần tránh lối lên phà có dốc trơn?"
+      },
+      "codex-refill-1211-a75d515bf7d0": {
+        "candidate_id": "codex-refill-1211-a75d515bf7d0",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.177 BLG-04539 Biển báo, đèn tín hiệu và người điều khiển giao thông chỉ dẫn khác nhau: xe máy phải theo cái nào trước | 0.166 BLG-04562 Biển giao nhau với đường sắt có rào chắn và không có rào chắn: xe máy qua đường ngang thế nào | 0.150 BLG-06863 Người đi xe máy tới cầu phao, trước khi qua kiểm hiệu lệnh của ai và ở phía nào? | 0.139 BLG-06004 Đoàn xe máy câu lạc bộ, rước dâu, từ thiện diễu hành trên phố Hà Nội: khi nào phải xin phép theo luật",
+        "nearest_workbook": "0.097 TDE-3199 Biển báo hiệu lệnh hình gì? | 0.088 TDE-2946 Biển báo hiệu lệnh có đặc điểm gì?"
+      },
+      "codex-refill-1211-c8b1b84b6dfe": {
+        "candidate_id": "codex-refill-1211-c8b1b84b6dfe",
+        "official_sources": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+          "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43411/53258-1-20241379-1380151-2024-nd-cp.pdf"
+        ],
+        "evidence_locator": "",
+        "nearest_matrix": "0.154 BLG-00556 Nhờ cứu hộ xe máy thuê ở Hà Nội | 0.124 BLG-00643 Biển chỉ dẫn và biển phụ hiểu thế nào | 0.116 BLG-01364 Giá thuê xe máy có bao gồm phí cứu hộ không | 0.110 BLG-00998 Quy định tốc độ xe máy trong đô thị và ngoài đô thị",
+        "nearest_workbook": "0.132 TDE-0607 Kiểm mã tra cứu hồ sơ dịch vụ công ở bước nào trong quy trình liên quan xe máy? | 0.123 TDE-2941 Thử độ phù hợp của hộp cứu hộ đi đường trước khi sử dụng trên xe máy"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "codex-refill-1211-57a8f0bffed0",
+      "child_id": "C-GPLX",
+      "title": "Điểm thi mô tô thay đổi sau khi phát lịch, căn cứ vào thông báo nào để tránh đến nhầm?",
+      "intent": "Đối chiếu Điều 9–10 và thông báo của đơn vị quản lý, so tên sân, ngày giờ và mã kỳ với lịch đăng ký.",
+      "kw": "chuyển điểm sát hạch mô tô khác bản đăng ký",
+      "kw2": [
+        "Điểm thi mô tô thay đổi sau khi phát lịch, căn cứ vào thông báo nào để tránh đến nhầm",
+        "chuyển điểm sát hạch mô tô khác bản đăng ký theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "diem-thi-mo-to-thay-doi-sau-khi-phat-lich-can-cu-vao-thong-bao-nao-de-tranh-den",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-90a3895d345f",
+      "child_id": "C-GPLX",
+      "title": "Người khuyết tật dự sát hạch xe mô tô, hỏi điều kiện của xe thi và hình thức trước khi đăng ký?",
+      "intent": "Đọc Điều 13 cùng điều kiện hồ sơ, phân biệt hình thức thi và xe được dùng. Kiểm phiên bản còn hiệu lực và thẩm quyền.",
+      "kw": "thí sinh thi mô tô dùng xe phù hợp tình trạng khuyết tật",
+      "kw2": [
+        "Người khuyết tật dự sát hạch xe mô tô, hỏi điều kiện của xe thi và hình thức trước khi đăng ký",
+        "thí sinh thi mô tô dùng xe phù hợp tình trạng khuyết tật theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/nguoi-khuyet-tat-lai-xe-mo-to-ba-banh-dung-rieng-duoc-cap-giay-phep-lai-xe-hang/"
+      ],
+      "subtopic": "nguoi-khuyet-tat-du-sat-hach-xe-mo-to-hoi-dieu-kien-cua-xe-thi-va-hinh-thuc-truo",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-21baf05172da",
+      "child_id": "C-GPLX",
+      "title": "Trường hợp được sát hạch theo điều khoản dành cho người dân tộc thiểu số, xác minh yêu cầu gì?",
+      "intent": "Đọc Điều 14–16 và các điều kiện kèm theo. Trình bày câu hỏi theo cá nhân và nơi tiếp nhận, tránh suy mọi trường hợp đều áp dụng.",
+      "kw": "chuẩn bị hồ sơ sát hạch A1 dân tộc thiểu số",
+      "kw2": [
+        "Trường hợp được sát hạch theo điều khoản dành cho người dân tộc thiểu số, xác minh yêu cầu gì",
+        "chuẩn bị hồ sơ sát hạch A1 dân tộc thiểu số theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/nguoi-khong-biet-doc-viet-tieng-viet-muon-thi-bang-a1-hoc-va-sat-hach-ly-thuyet/"
+      ],
+      "subtopic": "truong-hop-duoc-sat-hach-theo-dieu-khoan-danh-cho-nguoi-dan-toc-thieu-so-xac-min",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9ff3db1b845d",
+      "child_id": "C-GPLX",
+      "title": "Đăng ký sát hạch lại với hồ sơ còn kết quả bảo lưu, kiểm số kỳ cũ ở chỗ nào?",
+      "intent": "Dẫn Điều 12 và hồ sơ Điều 16–17. Tách số kỳ sát hạch cũ, mục cần dự lại và hồ sơ ở kỳ mới. Đọc điều khoản chuyển tiếp tại Điều 41–42 Thông tư 108/2026.",
+      "kw": "kiểm lại giấy hẹn khi kết quả thi mô tô có bảo lưu",
+      "kw2": [
+        "Đăng ký sát hạch lại với hồ sơ còn kết quả bảo lưu, kiểm số kỳ cũ ở chỗ nào",
+        "kiểm lại giấy hẹn khi kết quả thi mô tô có bảo lưu theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/truot-hoac-vang-mot-phan-thi-bang-a1-trong-nam-2026-thi-lai-theo-cach-cu-den-het/"
+      ],
+      "subtopic": "dang-ky-sat-hach-lai-voi-ho-so-con-ket-qua-bao-luu-kiem-so-ky-cu-o-cho-nao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1c9bfe749892",
+      "child_id": "C-GPLX",
+      "title": "Ai là người tiếp nhận khi thí sinh cần xác minh thông tin tại sân sát hạch mô tô?",
+      "intent": "Dùng Điều 6–10 để phân vai hội đồng, sát hạch viên, thư ký và nơi tiếp nhận hồ sơ. Dựa sơ đồ trách nhiệm, không hướng dẫn can thiệp kết quả.",
+      "kw": "thẻ sát hạch viên và tên người điều hành A1",
+      "kw2": [
+        "Ai là người tiếp nhận khi thí sinh cần xác minh thông tin tại sân sát hạch mô tô",
+        "thẻ sát hạch viên và tên người điều hành A1 theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/thiet-bi-cham-diem-hoac-xe-sat-hach-truc-trac-giua-bai-thi-bang-a1-ket-qua-bi-hu/"
+      ],
+      "subtopic": "ai-la-nguoi-tiep-nhan-khi-thi-sinh-can-xac-minh-thong-tin-tai-san-sat-hach-mo-to",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-12c268b1fe69",
+      "child_id": "C-GPLX",
+      "title": "Sân thi A1 có ghi hình, tra cứu kết quả qua đâu nếu cần đối chiếu biên bản?",
+      "intent": "Đối chiếu Điều 11 và 17 về giám sát/lưu hồ sơ. Nêu thời điểm, mã kỳ và đầu mối, không khẳng định người dự thi tự tải được dữ liệu.",
+      "kw": "video sân sát hạch mô tô và bản lưu kết quả",
+      "kw2": [
+        "Sân thi A1 có ghi hình, tra cứu kết quả qua đâu nếu cần đối chiếu biên bản",
+        "video sân sát hạch mô tô và bản lưu kết quả theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/12/06/thiet-bi-cham-diem-hoac-xe-sat-hach-truc-trac-giua-bai-thi-bang-a1-ket-qua-bi-hu/"
+      ],
+      "subtopic": "san-thi-a1-co-ghi-hinh-tra-cuu-ket-qua-qua-dau-neu-can-doi-chieu-bien-ban",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-915ac6028c34",
+      "child_id": "C-GPLX",
+      "title": "Giấy phép mô tô đã cấp nhưng dữ liệu điện tử khác hạng, hỏi đơn vị nào theo hồ sơ?",
+      "intent": "So Điều 18–19, Điều 31–34. Dùng một trường sai lệch, tách giấy đã cấp và mục tra cứu; đưa mốc yêu cầu xác minh hợp lệ.",
+      "kw": "giấy phép mô tô điện tử cập nhật hạng khác",
+      "kw2": [
+        "Giấy phép mô tô đã cấp nhưng dữ liệu điện tử khác hạng, hỏi đơn vị nào theo hồ sơ",
+        "giấy phép mô tô điện tử cập nhật hạng khác theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/nguoi-khuyet-tat-lai-xe-mo-to-ba-banh-dung-rieng-duoc-cap-giay-phep-lai-xe-hang/"
+      ],
+      "subtopic": "giay-phep-mo-to-da-cap-nhung-du-lieu-dien-tu-khac-hang-hoi-don-vi-nao-theo-ho-so",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9910864cf4ae",
+      "child_id": "C-GPLX",
+      "title": "Thi hai đợt cho hai hạng xe, xem căn cứ cùng ghi hạng trên GPLX ở phần nào?",
+      "intent": "Dẫn Điều 18–19 và mẫu giấy, phân biệt hạng đã được cấp với hạng mới thi. Nêu cách kiểm ngày và tình trạng dữ liệu.",
+      "kw": "gộp kết quả sát hạch hai hạng giấy phép",
+      "kw2": [
+        "Thi hai đợt cho hai hạng xe, xem căn cứ cùng ghi hạng trên GPLX ở phần nào",
+        "gộp kết quả sát hạch hai hạng giấy phép theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/khong-dong-y-ket-qua-sat-hach-bang-lai-a1-quyen-de-nghi-xem-lai-khieu-nai-va-tho/"
+      ],
+      "subtopic": "thi-hai-dot-cho-hai-hang-xe-xem-can-cu-cung-ghi-hang-tren-gplx-o-phan-nao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9f85aa2e3fed",
+      "child_id": "C-GPLX",
+      "title": "Giấy phép lái xe nước ngoài có sẵn hai ngôn ngữ, khi đổi sang giấy Việt Nam cần hỏi gì về bản dịch?",
+      "intent": "Đối chiếu Điều 24 để hỏi mẫu giấy, ngôn ngữ và yêu cầu bản dịch hiện hành; không suy song ngữ tự thay hồ sơ.",
+      "kw": "bản dịch giấy phép lái xe nước ngoài có hai ngôn ngữ",
+      "kw2": [
+        "Giấy phép lái xe nước ngoài có sẵn hai ngôn ngữ, khi đổi sang giấy Việt Nam cần hỏi gì về bản dịch",
+        "bản dịch giấy phép lái xe nước ngoài có hai ngôn ngữ theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/10/05/khach-quoc-te-thue-xe-may-can-ban-dich-giay-to-gi/"
+      ],
+      "subtopic": "giay-phep-lai-xe-nuoc-ngoai-co-san-hai-ngon-ngu-khi-doi-sang-giay-viet-nam-can-h",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-cbe60f9f237f",
+      "child_id": "C-GPLX",
+      "title": "Đổi giấy phép nước ngoài khi giấy cư trú sắp hết hạn, đối chiếu các mốc nào trước khi nộp?",
+      "intent": "Dẫn Điều 24. Tách hiệu lực giấy nước ngoài, giấy dùng chứng minh tình trạng ở Việt Nam và ngày nộp; hỏi cơ quan có thẩm quyền.",
+      "kw": "thời hạn giấy tờ cư trú khi đổi GPLX nước ngoài",
+      "kw2": [
+        "Đổi giấy phép nước ngoài khi giấy cư trú sắp hết hạn, đối chiếu các mốc nào trước khi nộp",
+        "thời hạn giấy tờ cư trú khi đổi GPLX nước ngoài theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/20/bang-lai-viet-nam-doi-cho-nguoi-nuoc-ngoai-co-thoi-han-bao-lau-theo-thi-thuc-the/"
+      ],
+      "subtopic": "doi-giay-phep-nuoc-ngoai-khi-giay-cu-tru-sap-het-han-doi-chieu-cac-moc-nao-truoc",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-debd63d2874b",
+      "child_id": "C-GPLX",
+      "title": "Giấy phép lái xe quốc tế và giấy phép quốc gia hết hạn khác ngày, đối chiếu cặp giấy thế nào?",
+      "intent": "Dẫn Điều 27–30, đọc đúng mẫu và thời hạn từng giấy, nêu ca đi ngắn còn sát mốc, tránh khẳng định cho nước không thuộc phạm vi.",
+      "kw": "giấy phép quốc tế dùng cùng giấy quốc gia sắp hết hạn",
+      "kw2": [
+        "Giấy phép lái xe quốc tế và giấy phép quốc gia hết hạn khác ngày, đối chiếu cặp giấy thế nào",
+        "giấy phép quốc tế dùng cùng giấy quốc gia sắp hết hạn theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/09/27/giay-phep-lai-xe-quoc-te-va-giay-phep-cong-nhan-tai-viet-nam/"
+      ],
+      "subtopic": "giay-phep-lai-xe-quoc-te-va-giay-phep-quoc-gia-het-han-khac-ngay-doi-chieu-cap-g",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-e5e46e34ded6",
+      "child_id": "C-GPLX",
+      "title": "Số GPLX nội địa đổi sau khi đã đăng ký giấy quốc tế, cần hỏi cách đối chiếu ở bước nào?",
+      "intent": "Tra Điều 29–30 và dữ liệu hạng được cấp, phân biệt trường đã nộp, giấy mới và tình trạng hồ sơ; xác minh với nơi cấp.",
+      "kw": "số giấy phép lái xe cũ trên hồ sơ cấp quốc tế",
+      "kw2": [
+        "Số GPLX nội địa đổi sau khi đã đăng ký giấy quốc tế, cần hỏi cách đối chiếu ở bước nào",
+        "số giấy phép lái xe cũ trên hồ sơ cấp quốc tế theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/09/27/giay-phep-lai-xe-quoc-te-va-giay-phep-cong-nhan-tai-viet-nam/"
+      ],
+      "subtopic": "so-gplx-noi-dia-doi-sau-khi-da-dang-ky-giay-quoc-te-can-hoi-cach-doi-chieu-o-buo",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-8b264b034edf",
+      "child_id": "C-GPLX",
+      "title": "Hồ sơ đổi bằng do một người hỗ trợ thao tác, ai xác nhận thông tin và theo dõi kết quả?",
+      "intent": "Dẫn Điều 21 và kênh nộp chính thức, tách hỗ trợ kỹ thuật khỏi tư cách người đề nghị. Bảo vệ thông tin đăng nhập.",
+      "kw": "tài khoản dịch vụ công và hồ sơ GPLX gửi hộ",
+      "kw2": [
+        "Hồ sơ đổi bằng do một người hỗ trợ thao tác, ai xác nhận thông tin và theo dõi kết quả",
+        "tài khoản dịch vụ công và hồ sơ GPLX gửi hộ theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/doi-bang-lai-xe-may-truc-tuyen-tren-cong-dich-vu-cong-dieu-kien-cac-buoc-nop-va/"
+      ],
+      "subtopic": "ho-so-doi-bang-do-mot-nguoi-ho-tro-thao-tac-ai-xac-nhan-thong-tin-va-theo-doi-ke",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-a3355fb49cde",
+      "child_id": "C-GPLX",
+      "title": "Người có giấy phép quân sự muốn lái xe mô tô dân sự, đối chiếu phần chuyển đổi nào?",
+      "intent": "Dùng Điều 22 và phân loại hạng trong mẫu hiện hành, tách điều kiện đối tượng và giấy quản lý do cơ quan xác nhận.",
+      "kw": "đổi giấy phép mô tô từ hồ sơ quân sự",
+      "kw2": [
+        "Người có giấy phép quân sự muốn lái xe mô tô dân sự, đối chiếu phần chuyển đổi nào",
+        "đổi giấy phép mô tô từ hồ sơ quân sự theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bang-lai-xe-quan-su-co-duoc-dung-de-di-xe-may-dan-su-khong-doi-sang-giay-phep-da/"
+      ],
+      "subtopic": "nguoi-co-giay-phep-quan-su-muon-lai-xe-mo-to-dan-su-doi-chieu-phan-chuyen-doi-na",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-fa2e9318b88b",
+      "child_id": "C-GPLX",
+      "title": "Giấy phép mô tô do đơn vị trong Công an nhân dân cấp, kiểm điều kiện đổi nào trước?",
+      "intent": "Dùng Điều 23 và biểu mẫu, tách hạng ghi trên giấy, hồ sơ chứng minh và trường hợp thuộc đối tượng. Không suy thẩm quyền chỉ từ địa chỉ.",
+      "kw": "thủ tục đối chiếu GPLX do lực lượng công an cấp",
+      "kw2": [
+        "Giấy phép mô tô do đơn vị trong Công an nhân dân cấp, kiểm điều kiện đổi nào trước",
+        "thủ tục đối chiếu GPLX do lực lượng công an cấp theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-phep-lai-xe/",
+        "/an-toan-phap-ly/",
+        "/du-lich/2026/10/15/bao-tang-cong-an-nhan-dan-o-ha-noi-di-xe-may-gui-xe-va-nhung-hien-vat-nen-xem-tr/"
+      ],
+      "subtopic": "giay-phep-mo-to-do-don-vi-trong-cong-an-nhan-dan-cap-kiem-dieu-kien-doi-nao-truo",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9086b6033442",
+      "child_id": "C-GIAY-TO",
+      "title": "Xe máy dùng cho hộ kinh doanh, dữ liệu chủ xe cần đối chiếu theo giấy nào khi khai đăng ký?",
+      "intent": "Đọc Điều 9–10 và mẫu, so tư cách cá nhân/tổ chức với thông tin đăng ký thực tế, xác nhận qua đầu mối chính thức.",
+      "kw": "ghi chủ xe là hộ kinh doanh trong giấy khai xe",
+      "kw2": [
+        "Xe máy dùng cho hộ kinh doanh, dữ liệu chủ xe cần đối chiếu theo giấy nào khi khai đăng ký",
+        "ghi chủ xe là hộ kinh doanh trong giấy khai xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/10/15/tra-cuu-thong-tin-dang-ky-kinh-doanh-cua-cua-hang-cho-thue-xe-may-truoc-khi-dat/"
+      ],
+      "subtopic": "xe-may-dung-cho-ho-kinh-doanh-du-lieu-chu-xe-can-doi-chieu-theo-giay-nao-khi-kha",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c41515878214",
+      "child_id": "C-GIAY-TO",
+      "title": "Phiếu nguồn gốc xe máy nhập khẩu và xe lắp ráp trong nước đọc ở hai mục nào?",
+      "intent": "Dùng Điều 11 và hồ sơ lần đầu, tách chứng nhận nguồn gốc, quyền sở hữu và thông tin kiểu loại.",
+      "kw": "chứng nhận nguồn gốc xe sản xuất và xe nhập",
+      "kw2": [
+        "Phiếu nguồn gốc xe máy nhập khẩu và xe lắp ráp trong nước đọc ở hai mục nào",
+        "chứng nhận nguồn gốc xe sản xuất và xe nhập theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/xe-may/2026/12/07/xe-may-nhap-khau-noi-mau-ban-voi-ho-so-so-loai/"
+      ],
+      "subtopic": "phieu-nguon-goc-xe-may-nhap-khau-va-xe-lap-rap-trong-nuoc-doc-o-hai-muc-nao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-54360cec28a4",
+      "child_id": "C-GIAY-TO",
+      "title": "Mua xe máy từ đấu giá tài sản, giấy chứng minh sở hữu khác giấy biển số đấu giá ra sao?",
+      "intent": "Đối chiếu Điều 12 và nhóm 28–30. Tách trường hợp mua một chiếc xe với trúng đấu giá biển, ghi tài liệu phải hỏi.",
+      "kw": "xe máy mua qua đấu giá tài sản cần chứng nhận nào",
+      "kw2": [
+        "Mua xe máy từ đấu giá tài sản, giấy chứng minh sở hữu khác giấy biển số đấu giá ra sao",
+        "xe máy mua qua đấu giá tài sản cần chứng nhận nào theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/mua-xe-may-thanh-ly-tu-tai-san-tich-thu-qua-dau-gia-giay-to-can-nhan-de-dang-ky/"
+      ],
+      "subtopic": "mua-xe-may-tu-dau-gia-tai-san-giay-chung-minh-so-huu-khac-giay-bien-so-dau-gia-r",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-507077b13896",
+      "child_id": "C-GIAY-TO",
+      "title": "Số khung trên chứng từ nguồn gốc thiếu một ký tự so với giấy khai, hỏi đâu sửa trước?",
+      "intent": "Đối chiếu Điều 8–14, tách dữ liệu nhập từ nguồn với lỗi nhập mẫu. Giữ bản ban đầu và liên hệ đơn vị cung cấp để sửa.",
+      "kw": "ghi số khung trong hồ sơ đăng ký lần đầu bị thiếu chữ",
+      "kw2": [
+        "Số khung trên chứng từ nguồn gốc thiếu một ký tự so với giấy khai, hỏi đâu sửa trước",
+        "ghi số khung trong hồ sơ đăng ký lần đầu bị thiếu chữ theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/mua-mo-to-phan-khoi-lon-nhap-khau-o-ha-noi-to-khai-hai-quan-giay-kiem-tra-chat-l/"
+      ],
+      "subtopic": "so-khung-tren-chung-tu-nguon-goc-thieu-mot-ky-tu-so-voi-giay-khai-hoi-dau-sua-tr",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-241ae011c320",
+      "child_id": "C-GIAY-TO",
+      "title": "Thanh toán nghĩa vụ tài chính cho xe có hai mã tham chiếu, dùng số nào để theo dõi hồ sơ đăng ký?",
+      "intent": "Dẫn Điều 13–14. Phân biệt thông báo phải nộp, giao dịch đã thực hiện và dữ liệu chứng từ được tiếp nhận.",
+      "kw": "chứng từ lệ phí xuất hiện hai mã nộp đăng ký xe",
+      "kw2": [
+        "Thanh toán nghĩa vụ tài chính cho xe có hai mã tham chiếu, dùng số nào để theo dõi hồ sơ đăng ký",
+        "chứng từ lệ phí xuất hiện hai mã nộp đăng ký xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/dang-ky-xe-may-moi-mua-truc-tuyen-tren-vneid-chuan-bi-gi-va-nhan-bien-so-dang-ky/"
+      ],
+      "subtopic": "thanh-toan-nghia-vu-tai-chinh-cho-xe-co-hai-ma-tham-chieu-dung-so-nao-de-theo-do",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3a21497c94e2",
+      "child_id": "C-GIAY-TO",
+      "title": "Hồ sơ đăng ký xe lần đầu đã nộp trực tuyến nhưng còn yêu cầu kiểm xe, đọc trạng thái nào?",
+      "intent": "Đọc Điều 14 và quy trình đúng trường hợp. Tách mốc nộp, xác nhận kiểm xe, nhận kết quả qua kênh công bố.",
+      "kw": "đăng ký xe lần đầu xác nhận hồ sơ trực tuyến chưa kiểm xe",
+      "kw2": [
+        "Hồ sơ đăng ký xe lần đầu đã nộp trực tuyến nhưng còn yêu cầu kiểm xe, đọc trạng thái nào",
+        "đăng ký xe lần đầu xác nhận hồ sơ trực tuyến chưa kiểm xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/dang-ky-xe-may-moi-mua-truc-tuyen-tren-vneid-chuan-bi-gi-va-nhan-bien-so-dang-ky/"
+      ],
+      "subtopic": "ho-so-dang-ky-xe-lan-dau-da-nop-truc-tuyen-nhung-con-yeu-cau-kiem-xe-doc-trang-t",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-5e22de211295",
+      "child_id": "C-GIAY-TO",
+      "title": "Cùng có giấy thu hồi và giấy giao xe, bản nào dùng để tiếp tục sang tên?",
+      "intent": "Dẫn nhóm Điều 16–17, 25–26; đi theo giấy tờ từng bước. Không coi chứng từ bàn giao thay giấy thu hồi.",
+      "kw": "mẫu thu hồi đăng ký xe dùng cho hồ sơ sang tên",
+      "kw2": [
+        "Cùng có giấy thu hồi và giấy giao xe, bản nào dùng để tiếp tục sang tên",
+        "mẫu thu hồi đăng ký xe dùng cho hồ sơ sang tên theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bo-me-tang-cho-hoac-de-lai-thua-ke-xe-may-lap-giay-to-va-lam-thu-tuc-sang-ten-ch/"
+      ],
+      "subtopic": "cung-co-giay-thu-hoi-va-giay-giao-xe-ban-nao-dung-de-tiep-tuc-sang-ten",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c1ed4c3e4132",
+      "child_id": "C-GIAY-TO",
+      "title": "Xe qua hai lần chuyển sở hữu, đối chiếu chuỗi giấy khi sang tên theo trường hợp nào?",
+      "intent": "Đọc Điều 32 và quy định hiệu lực, tách chuỗi chứng từ có sẵn với trường hợp chưa xác định. Đưa câu hỏi cho cơ quan.",
+      "kw": "giấy khai xe sang tên có hai chủ từ hồ sơ cũ",
+      "kw2": [
+        "Xe qua hai lần chuyển sở hữu, đối chiếu chuỗi giấy khi sang tên theo trường hợp nào",
+        "giấy khai xe sang tên có hai chủ từ hồ sơ cũ theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/xe-may-mua-lai-da-qua-nhieu-doi-chu-khong-tim-duoc-chu-cu-lam-thu-tuc-sang-ten-r/"
+      ],
+      "subtopic": "xe-qua-hai-lan-chuyen-so-huu-doi-chieu-chuoi-giay-khi-sang-ten-theo-truong-hop-n",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3353cc99dfcf",
+      "child_id": "C-GIAY-TO",
+      "title": "Biên nhận đổi đăng ký có mục thay màu sơn, kiểm gì để khớp với tình trạng xe thực?",
+      "intent": "Tra Điều 18–20 và giấy khai, phân biệt yêu cầu khi đổi với xác nhận đã cấp, không tự suy từ hình ảnh.",
+      "kw": "ghi nhận đổi màu sơn đã có hồ sơ trước",
+      "kw2": [
+        "Biên nhận đổi đăng ký có mục thay màu sơn, kiểm gì để khớp với tình trạng xe thực",
+        "ghi nhận đổi màu sơn đã có hồ sơ trước theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/xe-may-dan-decal-doi-mau-khac-voi-dang-ky-xe-nguoi-lai-xe-thue-co-bi-lam-kho-kho/"
+      ],
+      "subtopic": "bien-nhan-doi-dang-ky-co-muc-thay-mau-son-kiem-gi-de-khop-voi-tinh-trang-xe-thuc",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-fb134870b69a",
+      "child_id": "C-GIAY-TO",
+      "title": "Chứng nhận đăng ký bị hỏng còn biển số nguyên vẹn, đọc phạm vi hồ sơ đổi theo mục nào?",
+      "intent": "So Điều 18–20, tách đổi một giấy với đổi cả biển. Lấy ví dụ giấy khó đọc, hỏi giấy tờ phải xuất trình theo trường hợp.",
+      "kw": "đổi đăng ký xe do giấy hỏng nhưng biển còn nguyên",
+      "kw2": [
+        "Chứng nhận đăng ký bị hỏng còn biển số nguyên vẹn, đọc phạm vi hồ sơ đổi theo mục nào",
+        "đổi đăng ký xe do giấy hỏng nhưng biển còn nguyên theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/giay-dang-ky-xe-may-co-thoi-han-khong-nhung-truong-hop-dang-ky-bi-thu-hoi-va-het/"
+      ],
+      "subtopic": "chung-nhan-dang-ky-bi-hong-con-bien-so-nguyen-ven-doc-pham-vi-ho-so-doi-theo-muc",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-217ef4382a4b",
+      "child_id": "C-GIAY-TO",
+      "title": "Xe mất cả đăng ký và biển số, hồ sơ cấp lại cần ghi hai mục riêng ra sao?",
+      "intent": "Dẫn Điều 21 và mẫu khai. Tách tình trạng mỗi giấy, mốc xác minh và cách theo dõi kết quả ở đầu mối có thẩm quyền.",
+      "kw": "mất cùng lúc giấy đăng ký và biển số xe máy",
+      "kw2": [
+        "Xe mất cả đăng ký và biển số, hồ sơ cấp lại cần ghi hai mục riêng ra sao",
+        "mất cùng lúc giấy đăng ký và biển số xe máy theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/cach-doc-bien-so-xe-may-o-ha-noi-ky-hieu-dia-phuong-seri-dang-ky-va-mau-nen-bien/"
+      ],
+      "subtopic": "xe-mat-ca-dang-ky-va-bien-so-ho-so-cap-lai-can-ghi-hai-muc-rieng-ra-sao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f092d1255c95",
+      "child_id": "C-GIAY-TO",
+      "title": "Giấy đăng ký tạm đã ghi tuyến, phát sinh điểm giao khác thì cần xác nhận gì?",
+      "intent": "Đọc Điều 22–24, phân biệt thời hạn và phạm vi đã ghi. Hỏi cơ quan trước khi dùng phương án mới, không suy giấy cũ đã bao phủ.",
+      "kw": "đăng ký tạm xe máy ghi lộ trình có điểm đổi",
+      "kw2": [
+        "Giấy đăng ký tạm đã ghi tuyến, phát sinh điểm giao khác thì cần xác nhận gì",
+        "đăng ký tạm xe máy ghi lộ trình có điểm đổi theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/giay-dang-ky-xe-may-co-thoi-han-khong-nhung-truong-hop-dang-ky-bi-thu-hoi-va-het/"
+      ],
+      "subtopic": "giay-dang-ky-tam-da-ghi-tuyen-phat-sinh-diem-giao-khac-thi-can-xac-nhan-gi",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-fd5c6cfcadf6",
+      "child_id": "C-GIAY-TO",
+      "title": "Xe đang làm thủ tục thu hồi mà người phụ trách thay đổi, kiểm phần xác nhận ủy quyền nào?",
+      "intent": "Đọc Điều 10, 25–26 và kênh thực hiện. Tách người giữ tài liệu khỏi người đứng tên, hỏi cơ quan xác minh.",
+      "kw": "biên bản thu hồi xe do đổi người đứng tên hồ sơ",
+      "kw2": [
+        "Xe đang làm thủ tục thu hồi mà người phụ trách thay đổi, kiểm phần xác nhận ủy quyền nào",
+        "biên bản thu hồi xe do đổi người đứng tên hồ sơ theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/nho-nguoi-khac-lam-thu-tuc-dang-ky-sang-ten-hoac-thu-hoi-xe-may-lap-van-ban-uy-q/"
+      ],
+      "subtopic": "xe-dang-lam-thu-tuc-thu-hoi-ma-nguoi-phu-trach-thay-doi-kiem-phan-xac-nhan-uy-qu",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-5821dcfe9d7d",
+      "child_id": "C-GIAY-TO",
+      "title": "Đã có xác nhận trúng đấu giá biển nhưng đổi chiếc xe định đăng ký, phải hỏi gì trước?",
+      "intent": "Dẫn Điều 28–30 và luật hiện hành. Tách quyền theo kết quả đấu giá khỏi điều kiện của hồ sơ xe cụ thể.",
+      "kw": "tra số nhãn hiệu trong hồ sơ cấp biển trúng đấu giá",
+      "kw2": [
+        "Đã có xác nhận trúng đấu giá biển nhưng đổi chiếc xe định đăng ký, phải hỏi gì trước",
+        "tra số nhãn hiệu trong hồ sơ cấp biển trúng đấu giá theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/30/trung-dau-gia-bien-so-xe-may-han-nop-tien-han-gan-bien-cho-xe-va-khi-ban-xe-co-g/"
+      ],
+      "subtopic": "da-co-xac-nhan-trung-dau-gia-bien-nhung-doi-chiec-xe-dinh-dang-ky-phai-hoi-gi-tr",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-01437f92bcde",
+      "child_id": "C-GIAY-TO",
+      "title": "Hồ sơ xe có quyết định đóng lại số máy, đối chiếu dấu trên xe theo giấy nào?",
+      "intent": "Dẫn Điều 31 và biểu mẫu, tách thông tin đã xác nhận từ cơ quan với quan sát thực tế. Không hướng dẫn tự tác động số nhận diện.",
+      "kw": "xe đóng lại số máy có văn bản xác nhận",
+      "kw2": [
+        "Hồ sơ xe có quyết định đóng lại số máy, đối chiếu dấu trên xe theo giấy nào",
+        "xe đóng lại số máy có văn bản xác nhận theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/giay-to/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/so-khung-so-may-xe-may-bi-mo-hoac-hoen-gi-khi-nao-duoc-dong-lai-so-va-can-giay-t/"
+      ],
+      "subtopic": "ho-so-xe-co-quyet-dinh-dong-lai-so-may-doi-chieu-dau-tren-xe-theo-giay-nao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-1ec5243705e2",
+      "child_id": "C-BAO-HIEM",
+      "title": "Thông tin biển số đúng nhưng số khung trên giấy bảo hiểm lệch, xác minh và cập nhật thế nào?",
+      "intent": "Đọc Điều 10; ghép trường chứng nhận với giấy xe, xác nhận bản đang có hiệu lực và mốc điều chỉnh với doanh nghiệp.",
+      "kw": "giấy chứng nhận bảo hiểm xe máy số khung khác biển",
+      "kw2": [
+        "Thông tin biển số đúng nhưng số khung trên giấy bảo hiểm lệch, xác minh và cập nhật thế nào",
+        "giấy chứng nhận bảo hiểm xe máy số khung khác biển theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/xe-may-moi-mua-chua-co-bien-so-mua-bao-hiem-tnds-ghi-so-khung-so-may-tren-giay-c/"
+      ],
+      "subtopic": "thong-tin-bien-so-dung-nhung-so-khung-tren-giay-bao-hiem-lech-xac-minh-va-cap-nh",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-9c1e9b571e27",
+      "child_id": "C-BAO-HIEM",
+      "title": "Giấy bảo hiểm được phát hành hôm nay nhưng ngày hiệu lực khác, đọc hai trường thế nào?",
+      "intent": "Đối chiếu Điều 9–10 và ví dụ lịch, tách phát hành, hiệu lực, thanh toán; không giả định giao dịch tự bắt đầu bảo hiểm.",
+      "kw": "bảo hiểm xe máy ghi thời hạn và thời điểm phát hành",
+      "kw2": [
+        "Giấy bảo hiểm được phát hành hôm nay nhưng ngày hiệu lực khác, đọc hai trường thế nào",
+        "bảo hiểm xe máy ghi thời hạn và thời điểm phát hành theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/10/mang-theo-giay-bao-hiem-xe-may-khi-di-duong/"
+      ],
+      "subtopic": "giay-bao-hiem-duoc-phat-hanh-hom-nay-nhung-ngay-hieu-luc-khac-doc-hai-truong-the",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-bfaa8f2c2bd3",
+      "child_id": "C-BAO-HIEM",
+      "title": "Mua bảo hiểm xe máy qua đại lý nhưng chứng nhận ghi doanh nghiệp khác tên, hỏi ai xác nhận?",
+      "intent": "Đọc trường doanh nghiệp/tên đại lý theo Điều 10 và liên hệ chính thức. Giữ chứng từ, tránh suy đại lý là bên thực hiện hợp đồng.",
+      "kw": "bản giấy bảo hiểm xe có mã doanh nghiệp đổi tên",
+      "kw2": [
+        "Mua bảo hiểm xe máy qua đại lý nhưng chứng nhận ghi doanh nghiệp khác tên, hỏi ai xác nhận",
+        "bản giấy bảo hiểm xe có mã doanh nghiệp đổi tên theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/24/duoc-chao-mua-bao-hiem-xe-may-tu-nguyen-quyen-hoi-ro-dieu-khoan-loai-tru-va-nhan/"
+      ],
+      "subtopic": "mua-bao-hiem-xe-may-qua-dai-ly-nhung-chung-nhan-ghi-doanh-nghiep-khac-ten-hoi-ai",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f22b5c583ceb",
+      "child_id": "C-BAO-HIEM",
+      "title": "Hồ sơ bảo hiểm ghi hai địa chỉ liên hệ của người mua, lấy địa chỉ nào lúc thông báo sự việc?",
+      "intent": "Đọc Điều 10–12 và xác nhận kênh chính thức. Tách địa chỉ trên giấy, nơi xảy ra, nơi nhận phản hồi.",
+      "kw": "giấy bảo hiểm xe máy có hai địa chỉ người mua",
+      "kw2": [
+        "Hồ sơ bảo hiểm ghi hai địa chỉ liên hệ của người mua, lấy địa chỉ nào lúc thông báo sự việc",
+        "giấy bảo hiểm xe máy có hai địa chỉ người mua theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/10/mang-theo-giay-bao-hiem-xe-may-khi-di-duong/"
+      ],
+      "subtopic": "ho-so-bao-hiem-ghi-hai-dia-chi-lien-he-cua-nguoi-mua-lay-dia-chi-nao-luc-thong-b",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-bd03a2aae1d5",
+      "child_id": "C-BAO-HIEM",
+      "title": "Một xe có hai giấy bảo hiểm bao trùm cùng ngày, hỏi phạm vi và quy trình gì trước khi sử dụng?",
+      "intent": "Đối chiếu các nguyên tắc tại Điều 4, 9, 12. Kiểm tồn tại các hợp đồng, điểm hiệu lực và liên hệ doanh nghiệp, không hứa khoản chi.",
+      "kw": "bảo hiểm nhiều hợp đồng còn hiệu lực cùng xe",
+      "kw2": [
+        "Một xe có hai giấy bảo hiểm bao trùm cùng ngày, hỏi phạm vi và quy trình gì trước khi sử dụng",
+        "bảo hiểm nhiều hợp đồng còn hiệu lực cùng xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/lo-mua-hai-giay-bao-hiem-tnds-cho-cung-mot-xe-may-hop-dong-nao-duoc-dung-de-boi/"
+      ],
+      "subtopic": "mot-xe-co-hai-giay-bao-hiem-bao-trum-cung-ngay-hoi-pham-vi-va-quy-trinh-gi-truoc",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ab32cfc44799",
+      "child_id": "C-BAO-HIEM",
+      "title": "Bên mua bảo hiểm là doanh nghiệp và người liên hệ nghỉ việc, xin cập nhật kênh hồ sơ thế nào?",
+      "intent": "Dẫn Điều 10, 12–13. Tách bên mua và người liên hệ, xác minh người được phân công và giữ bằng chứng gửi.",
+      "kw": "xe thuê chuyển người liên hệ bảo hiểm khi thay quản lý",
+      "kw2": [
+        "Bên mua bảo hiểm là doanh nghiệp và người liên hệ nghỉ việc, xin cập nhật kênh hồ sơ thế nào",
+        "xe thuê chuyển người liên hệ bảo hiểm khi thay quản lý theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/10/03/mu-bao-hiem-khi-nhan-xe-thue-kiem-tra-gi/"
+      ],
+      "subtopic": "ben-mua-bao-hiem-la-doanh-nghiep-va-nguoi-lien-he-nghi-viec-xin-cap-nhat-kenh-ho",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-75bc334071e0",
+      "child_id": "C-BAO-HIEM",
+      "title": "Hai xưởng báo cách sửa tài sản khác nhau, đối chiếu tài liệu gửi doanh nghiệp bảo hiểm thế nào?",
+      "intent": "Dẫn Điều 12–13. Giữ bản gốc, ghi phạm vi từng báo, tình trạng đã kiểm; quyết định bồi thường qua đơn vị có trách nhiệm.",
+      "kw": "chi phí tài sản nhiều báo giá trong hồ sơ bảo hiểm",
+      "kw2": [
+        "Hai xưởng báo cách sửa tài sản khác nhau, đối chiếu tài liệu gửi doanh nghiệp bảo hiểm thế nào",
+        "chi phí tài sản nhiều báo giá trong hồ sơ bảo hiểm theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bi-o-to-tai-xe-cua-doanh-nghiep-tong-khi-di-xe-may-doi-doanh-nghiep-chu-xe-va-ba/"
+      ],
+      "subtopic": "hai-xuong-bao-cach-sua-tai-san-khac-nhau-doi-chieu-tai-lieu-gui-doanh-nghiep-bao",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c815ef3edb72",
+      "child_id": "C-BAO-HIEM",
+      "title": "Có biên bản giám định lần đầu rồi có lần bổ sung, dùng hai bản để xem diễn biến ra sao?",
+      "intent": "Đọc Điều 12–13, xác định mốc, người lập, nội dung thêm, các mục chưa được xác nhận. Không chỉnh sửa tài liệu gốc.",
+      "kw": "lưu kết quả giám định bổ sung trong hồ sơ bảo hiểm xe",
+      "kw2": [
+        "Có biên bản giám định lần đầu rồi có lần bổ sung, dùng hai bản để xem diễn biến ra sao",
+        "lưu kết quả giám định bổ sung trong hồ sơ bảo hiểm xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/giam-dinh-thiet-hai-xe-may-sau-va-cham-doanh-nghiep-bao-hiem-lam-nhung-gi-va-kho/"
+      ],
+      "subtopic": "co-bien-ban-giam-dinh-lan-dau-roi-co-lan-bo-sung-dung-hai-ban-de-xem-dien-bien-r",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-49071d7c5bb8",
+      "child_id": "C-BAO-HIEM",
+      "title": "Người thân hỗ trợ nộp hồ sơ bảo hiểm, đối chiếu vai trò với người bị thiệt hại thế nào?",
+      "intent": "Dẫn Điều 12–13 và hỏi doanh nghiệp về giấy tờ theo vai trò. Không mặc định người gửi cũng là người nhận tiền.",
+      "kw": "xác nhận người bị thiệt hại và người nộp hồ sơ xe",
+      "kw2": [
+        "Người thân hỗ trợ nộp hồ sơ bảo hiểm, đối chiếu vai trò với người bị thiệt hại thế nào",
+        "xác nhận người bị thiệt hại và người nộp hồ sơ xe theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/bi-xe-may-khac-va-vao-khi-dang-di-duong-nguoi-bi-hai-yeu-cau-bao-hiem-tnds-cua-b/"
+      ],
+      "subtopic": "nguoi-than-ho-tro-nop-ho-so-bao-hiem-doi-chieu-vai-tro-voi-nguoi-bi-thiet-hai-th",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-cc1a220df5f2",
+      "child_id": "C-BAO-HIEM",
+      "title": "Đã đổi xe đang sử dụng nhưng giấy bảo hiểm vẫn ghi chiếc cũ, tra phạm vi chứng nhận ở đâu?",
+      "intent": "Dẫn đối tượng và trường nhận diện trong Điều 5, 10. Tra từng hồ sơ, liên hệ doanh nghiệp để xác minh tư cách và hiệu lực.",
+      "kw": "chứng nhận bảo hiểm ghi phương tiện cũ trong kỳ đổi",
+      "kw2": [
+        "Đã đổi xe đang sử dụng nhưng giấy bảo hiểm vẫn ghi chiếc cũ, tra phạm vi chứng nhận ở đâu",
+        "chứng nhận bảo hiểm ghi phương tiện cũ trong kỳ đổi theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/bao-hiem/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/mat-giay-chung-nhan-bao-hiem-xe-may-ban-giay-xin-cap-lai-hay-tra-cuu-ban-dien-tu/"
+      ],
+      "subtopic": "da-doi-xe-dang-su-dung-nhung-giay-bao-hiem-van-ghi-chiec-cu-tra-pham-vi-chung-nh",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-73c27e7f091c",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Cổng tra cứu và giấy thông báo hiện hai ngày khác nhau, ghi mốc nào khi xin xác minh vụ việc?",
+      "intent": "Đối chiếu Điều 24 Thông tư 73 bản đã sửa bởi Thông tư 13/2025. Tách ngày sự việc, ngày gửi, ngày xem và thông tin do cơ quan xác nhận.",
+      "kw": "thông báo phạt nguội đến hai kênh khác ngày",
+      "kw2": [
+        "Cổng tra cứu và giấy thông báo hiện hai ngày khác nhau, ghi mốc nào khi xin xác minh vụ việc",
+        "thông báo phạt nguội đến hai kênh khác ngày theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/vi-pham-bao-lau-thi-co-thong-bao-phat-nguoi-cac-moc-xac-minh-gui-thong-bao-va-he/"
+      ],
+      "subtopic": "cong-tra-cuu-va-giay-thong-bao-hien-hai-ngay-khac-nhau-ghi-moc-nao-khi-xin-xac-m",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-523818bbc45b",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Xe thuê đang dùng một biển khác biển trên hợp đồng cũ, tra theo mốc vi phạm thế nào?",
+      "intent": "Dùng Điều 24 và giấy đăng ký/timeline của chủ xe. Xác định biển theo mốc sự việc, giữ dữ liệu gốc và hỏi cơ quan.",
+      "kw": "xe thuê đổi biển đã xác nhận khi tra thông báo cũ",
+      "kw2": [
+        "Xe thuê đang dùng một biển khác biển trên hợp đồng cũ, tra theo mốc vi phạm thế nào",
+        "xe thuê đổi biển đã xác nhận khi tra thông báo cũ theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/12/11/xe-thue-dang-o-bai-giu-xe-luc-hai-ben-hen-tra-can-xac-nhan-quyen-lay-xe-the-nao/"
+      ],
+      "subtopic": "xe-thue-dang-dung-mot-bien-khac-bien-tren-hop-dong-cu-tra-theo-moc-vi-pham-the-n",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-6c8f3082c1d7",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Thông báo có giờ và ảnh nhưng địa danh khó đọc, chuẩn bị thông tin gì khi xin kiểm tra?",
+      "intent": "Dẫn Điều 23–25 để tách nội dung thông báo và nguồn xác minh, hỏi qua kênh chính thức. Không hướng dẫn dùng góc khuất.",
+      "kw": "chủ xe nhận thông báo hình ảnh không đọc rõ địa danh",
+      "kw2": [
+        "Thông báo có giờ và ảnh nhưng địa danh khó đọc, chuẩn bị thông tin gì khi xin kiểm tra",
+        "chủ xe nhận thông báo hình ảnh không đọc rõ địa danh theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "thong-bao-co-gio-va-anh-nhung-dia-danh-kho-doc-chuan-bi-thong-tin-gi-khi-xin-kie",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-3da4b7781d9c",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Vụ việc từ thiết bị ghi hình được chuyển nơi tiếp nhận, tra địa điểm giải quyết ở đâu?",
+      "intent": "Đọc Điều 22–24, tách địa điểm phát hiện, chuyển và nơi giải quyết. Kiểm hướng dẫn hiệu lực trên thông báo.",
+      "kw": "địa chỉ cơ quan giải quyết trong hồ sơ chuyển địa bàn",
+      "kw2": [
+        "Vụ việc từ thiết bị ghi hình được chuyển nơi tiếp nhận, tra địa điểm giải quyết ở đâu",
+        "địa chỉ cơ quan giải quyết trong hồ sơ chuyển địa bàn theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/10/15/tiem-thue-xe-chuyen-dia-chi-khi-ban-dang-thue-dai-ngay-cap-nhat-bien-nhan-coc-va/"
+      ],
+      "subtopic": "vu-viec-tu-thiet-bi-ghi-hinh-duoc-chuyen-noi-tiep-nhan-tra-dia-diem-giai-quyet-o",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-012b991e3abc",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Video người dân được chuyển qua nhiều người, ghi nguồn ban đầu trước khi gửi xác minh thế nào?",
+      "intent": "Dựa Điều 25 và lưu nguồn, mốc, bản gốc, người thực sự quan sát. Tránh coi video chuyển tiếp là kết luận.",
+      "kw": "hồ sơ phản ánh ghi hình qua nhiều người chuyển tiếp",
+      "kw2": [
+        "Video người dân được chuyển qua nhiều người, ghi nguồn ban đầu trước khi gửi xác minh thế nào",
+        "hồ sơ phản ánh ghi hình qua nhiều người chuyển tiếp theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "video-nguoi-dan-duoc-chuyen-qua-nhieu-nguoi-ghi-nguon-ban-dau-truoc-khi-gui-xac",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-ff5f023c8dbb",
+      "child_id": "C-PHAT-NGUOI",
+      "title": "Đã đổi chứng nhận xe sau thời điểm ghi hình, dùng giấy cũ và mới để giải thích sai khác thế nào?",
+      "intent": "Đọc Điều 24 cùng lịch đăng ký có xác nhận, tách biển và mốc cấp lại; không suy thay giấy xóa nghĩa vụ.",
+      "kw": "đối chiếu biển cũ trên dữ liệu xử lý phạt nguội",
+      "kw2": [
+        "Đã đổi chứng nhận xe sau thời điểm ghi hình, dùng giấy cũ và mới để giải thích sai khác thế nào",
+        "đối chiếu biển cũ trên dữ liệu xử lý phạt nguội theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/phat-nguoi/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/09/28/nhan-thong-bao-phat-nguoi-cua-xe-thue-xu-ly-the-nao/"
+      ],
+      "subtopic": "da-doi-chung-nhan-xe-sau-thoi-diem-ghi-hinh-dung-giay-cu-va-moi-de-giai-thich-sa",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-f073c1c0cab2",
+      "child_id": "C-QUY-DINH",
+      "title": "Định rẽ mà người đi bộ đã vào phần đường, tra điều kiện quan sát và nhường ở điều nào?",
+      "intent": "Dẫn Điều 15, 22 và 30; dùng sơ đồ tình huống hợp lệ, phân biệt tín hiệu rẽ với thời điểm có thể thực hiện.",
+      "kw": "quy tắc chuyển hướng thấy người đi bộ đã vào phần đường",
+      "kw2": [
+        "Định rẽ mà người đi bộ đã vào phần đường, tra điều kiện quan sát và nhường ở điều nào",
+        "quy tắc chuyển hướng thấy người đi bộ đã vào phần đường theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/"
+      ],
+      "subtopic": "dinh-re-ma-nguoi-di-bo-da-vao-phan-duong-tra-dieu-kien-quan-sat-va-nhuong-o-dieu",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-784e9e7a2ffd",
+      "child_id": "C-QUY-DINH",
+      "title": "Xe máy đợi qua phà, dùng quy định nào để phân biệt thứ tự lên xuống và vị trí người đi cùng?",
+      "intent": "Dẫn Điều 23, phân biệt hai chiều và nhân viên hướng dẫn. Tránh áp quy trình của bến cụ thể nếu chưa xác minh.",
+      "kw": "đọc yêu cầu xe máy qua phà có chỗ chờ riêng",
+      "kw2": [
+        "Xe máy đợi qua phà, dùng quy định nào để phân biệt thứ tự lên xuống và vị trí người đi cùng",
+        "đọc yêu cầu xe máy qua phà có chỗ chờ riêng theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/15/qua-pha-cau-phao-tren-song-day-song-hong-bang-xe-may-luat-quy-dinh-ai-phai-xuong/"
+      ],
+      "subtopic": "xe-may-doi-qua-pha-dung-quy-dinh-nao-de-phan-biet-thu-tu-len-xuong-va-vi-tri-ngu",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-a75d515bf7d0",
+      "child_id": "C-QUY-DINH",
+      "title": "Cầu chung với đường sắt có người điều hành, xe máy xem thứ tự hiệu lệnh nào trước?",
+      "intent": "Dẫn Điều 11 và 24 trên sơ đồ tĩnh; nhắc tránh tự suy tín hiệu đã hết khi chưa được phép qua.",
+      "kw": "đi qua cầu chung đường sắt có người điều hành",
+      "kw2": [
+        "Cầu chung với đường sắt có người điều hành, xe máy xem thứ tự hiệu lệnh nào trước",
+        "đi qua cầu chung đường sắt có người điều hành theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/an-toan-phap-ly/2026/10/16/bien-bao-den-tin-hieu-va-nguoi-dieu-khien-giao-thong-chi-dan-khac-nhau-xe-may-ph/"
+      ],
+      "subtopic": "cau-chung-voi-duong-sat-co-nguoi-dieu-hanh-xe-may-xem-thu-tu-hieu-lenh-nao-truoc",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    },
+    {
+      "candidate_id": "codex-refill-1211-c8b1b84b6dfe",
+      "child_id": "C-QUY-DINH",
+      "title": "Có khoảng trống gần cổng xe cứu hộ, đọc quy định dừng và đỗ trước khi để xe thế nào?",
+      "intent": "Dẫn Điều 18 và biển/chỉ dẫn áp dụng, tách chờ ngắn với đỗ. Không khẳng định quy trình địa điểm thật.",
+      "kw": "đỗ xe tại nơi có cổng cứu hộ và vạch tổ chức",
+      "kw2": [
+        "Có khoảng trống gần cổng xe cứu hộ, đọc quy định dừng và đỗ trước khi để xe thế nào",
+        "đỗ xe tại nơi có cổng cứu hộ và vạch tổ chức theo tình huống thực tế"
+      ],
+      "links": [
+        "/an-toan-phap-ly/quy-dinh-giao-thong/",
+        "/an-toan-phap-ly/",
+        "/thue-xe/2026/09/27/nho-cuu-ho-xe-may-thue-o-ha-noi/"
+      ],
+      "subtopic": "co-khoang-trong-gan-cong-xe-cuu-ho-doc-quy-dinh-dung-va-do-truoc-khi-de-xe-the-n",
+      "audience": "Người đi xe máy cần tra đúng thủ tục hoặc điều kiện áp dụng",
+      "location_scope": "Việt Nam",
+      "word_target": 1200
+    }
+  ]
+}
