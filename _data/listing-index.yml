@@ -1,8 +1,8 @@
 # Sinh bởi scripts/factory/generate-listing-pages.py. Không sửa tay.
 kinh-nghiem:
-  pages: 426
+  pages: 427
   size: 12
-  total: 5111
+  total: 5116
 chia-se:
   pages: 10
   size: 12
@@ -103,11 +103,11 @@ topic:
   xe-may_honda-vision:
     pages: 5
     size: 24
-    total: 105
+    total: 108
   xe-may_honda-wave:
     pages: 5
     size: 24
-    total: 108
+    total: 110
   ky-nang_cho-do-va-hanh-ly:
     pages: 6
     size: 24
