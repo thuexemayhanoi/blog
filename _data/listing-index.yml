@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 438
   size: 12
-  total: 5246
+  total: 5256
 chia-se:
   pages: 10
   size: 12
@@ -219,7 +219,7 @@ topic:
   xe-may_xu-ly-su-co-xe:
     pages: 4
     size: 24
-    total: 85
+    total: 86
   xe-may_chon-loai-xe:
     pages: 4
     size: 24
@@ -231,7 +231,7 @@ topic:
   xe-may_so-sanh-xe:
     pages: 5
     size: 24
-    total: 102
+    total: 111
   xe-may_yamaha-sirius:
     pages: 4
     size: 24
