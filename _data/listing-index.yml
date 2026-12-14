@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 443
   size: 12
-  total: 5306
+  total: 5316
 chia-se:
   pages: 10
   size: 12
@@ -179,7 +179,7 @@ topic:
   thue-xe_nhan-tra-xe:
     pages: 9
     size: 24
-    total: 212
+    total: 214
   thue-xe_khach-quoc-te:
     pages: 7
     size: 24
@@ -187,7 +187,7 @@ topic:
   thue-xe_su-co:
     pages: 9
     size: 24
-    total: 199
+    total: 207
   thue-xe_thue-thang:
     pages: 8
     size: 24
