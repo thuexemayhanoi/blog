@@ -1,0 +1,37 @@
+{%- comment -%}
+  Một dịch vụ cho mỗi trang giá theo loại xe. Chỉ thêm giá ngày khi bảng công khai
+  có đơn giá duy nhất. Giá liên hệ, tiền cọc và chi phí giao nhận không phải giá thuê.
+{%- endcomment -%}
+{%- assign rental_title = page.title | split: ' - ' | first -%}
+{%- assign rental_rows = site.data.pricing.vehicles | where: 'category', page.rental_category -%}
+{%- assign rental_site = site.url | append: site.baseurl | append: '/' -%}
+{
+  "@type": "Service",
+  "@id": {{ seo_abs_url | append: '#service' | jsonify }},
+  "url": {{ seo_abs_url | jsonify }},
+  "name": {{ rental_title | jsonify | replace: '</', '<\/' }},
+  "description": {{ page.description | jsonify | replace: '</', '<\/' }},
+  "provider": {"@id": {{ rental_site | append: '#localbusiness' | jsonify }}},
+  "areaServed": {"@type": "City", "name": {{ site.data.business.address.region | jsonify | replace: '</', '<\/' }}}
+  {%- assign first_rate = true -%}
+  {%- if page.pricing_table -%}
+    {%- for row in rental_rows -%}
+      {%- assign day = row.rates.day -%}
+      {%- if day.min and day.min == day.max -%}
+        {%- if first_rate -%}, "offers": [{%- assign first_rate = false -%}{%- else -%},{%- endif %}
+        {
+          "@type": "Offer",
+          "name": {{ row.name | append: ' theo ngày' | jsonify | replace: '</', '<\/' }},
+          "url": {{ seo_abs_url | jsonify }},
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": {{ day.min | jsonify }},
+            "priceCurrency": {{ site.data.pricing.currency | jsonify }},
+            "unitCode": "DAY"
+          }
+        }
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- unless first_rate -%}]{%- endunless %}
+}

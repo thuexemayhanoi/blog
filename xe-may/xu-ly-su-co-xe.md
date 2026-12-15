@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Xử lý sự cố xe máy thuê - Xe máy & dòng xe"
-seo_title: "Xe máy thuê hỏng giữa đường: cách xử lý sự cố"
+seo_title: "Dấu hiệu xe máy thuê cần dừng để kiểm tra"
 description: "Các bước khi xe thuê trục trặc: tấp vào chỗ an toàn, xét nguyên nhân như không nổ máy, ắc quy yếu, xịt lốp, tuột xích, mất chìa và lúc nên gọi cửa hàng."
 lang: vi
 permalink: /xe-may/xu-ly-su-co-xe/
@@ -15,4 +15,6 @@ Xe chết máy giữa ngã tư hay xịt lốp trên cầu Long Biên là lúc r
 
 Bạn sẽ gặp các tình huống như không nổ máy, ắc quy yếu, đèn pha không sáng khi đi đêm, phanh yếu hoặc kêu, mùi khét, rung giật lúc tăng ga, tuột xích, mất chìa khóa, xe điện không nhận sạc. Có bài ghi rõ lúc nào nên dừng hẳn và báo cửa hàng ngay, có bài dành cho cả nhóm khi một xe hỏng, hoặc khi phải để xe lại qua đêm.
 
-Ai chịu chi phí sửa và cách phối hợp xử lý phụ thuộc vào thỏa thuận thuê, nên hãy hỏi rõ qua [liên hệ](/lien-he/) trước khi nhận xe. Muốn phòng từ sớm, đọc [Bảo dưỡng xe máy](/xe-may/bao-duong-xe/).
+Đừng cố tự xác định nguyên nhân khi đang chạy xe. Nếu xe rung bất thường, phanh yếu hoặc có mùi khét, hãy dừng tại nơi an toàn. Ghi lại dấu hiệu, thời điểm và vị trí rồi [báo cho nơi cho thuê xe](/thue-xe/su-co/).
+
+Khi nhận lại xe, hỏi hạng mục đã kiểm tra và mốc cần theo dõi tiếp theo, nhất là với xe [thuê dài ngày](/thue-xe/thue-thang/).

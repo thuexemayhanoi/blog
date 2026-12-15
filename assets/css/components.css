@@ -2421,6 +2421,12 @@
     box-shadow: var(--shadow-xl);
   }
 
+  /* Neo bảng giá theo cạnh phải của nút để không tràn màn hình máy tính. */
+  .nav-list .mega-menu--pricing {
+    left: auto;
+    right: 0;
+  }
+
   .nav-list .mega-menu--topics {
     width: min(680px, calc(100vw - 32px));
     grid-template-columns: repeat(3, minmax(0, 1fr));

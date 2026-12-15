@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Giấy tờ xe & cá nhân - An toàn & pháp lý"
-seo_title: "Giấy tờ cần mang khi đi xe máy: căn cước, đăng ký"
+seo_title: "Giấy tờ cần kiểm tra khi nhận xe máy thuê"
 description: "Căn cước, VNeID, đăng ký xe, biển số và giấy cần xuất trình khi bị dừng xe; trường hợp xe thuê, xe mượn, xe đứng tên công ty, mất căn cước giữa kỳ thuê."
 lang: vi
 permalink: /an-toan-phap-ly/giay-to/
@@ -15,4 +15,6 @@ Trước khi ra khỏi cửa, thử mở túi hoặc điện thoại xem: có đ
 
 Các bài cũng xét hoàn cảnh cụ thể: xe thuê, xe mượn, xe đứng tên công ty, xe mua trả góp; mất căn cước hay điện thoại giữa kỳ thuê; trẻ đi cùng cần mang gì. Người mua bán xe cũ sẽ gặp phần sang tên và nhận biết giấy giả.
 
-Với xe thuê, cửa hàng Nguyễn Tú sẽ cho bạn biết trực tiếp giấy tờ cần đưa khi nhận xe, nên hỏi trước cùng khoản cọc nếu có. Hai loại giấy hay bị kiểm tra cùng lúc nằm ở [Giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/) và [Bảo hiểm xe máy](/an-toan-phap-ly/bao-hiem/).
+Để ký hợp đồng, người thuê chuẩn bị [giấy tờ tùy thân theo hướng dẫn của Nguyễn Tú](/thue-xe/thu-tuc/). Để điều khiển xe trên đường, cần kiểm tra giấy tờ của phương tiện và điều kiện của người lái.
+
+Đối chiếu biển số trên đăng ký và chứng nhận bảo hiểm với xe trước mặt. Xe gắn máy thuộc trường hợp miễn giấy phép lái xe vẫn có yêu cầu về giấy tờ xe. Xem [Điều 56 của Luật Trật tự, an toàn giao thông đường bộ](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf).

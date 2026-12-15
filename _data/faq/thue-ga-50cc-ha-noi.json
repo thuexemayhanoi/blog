@@ -1,0 +1,21 @@
+{
+  "schema": true,
+  "heading": "Câu hỏi thường gặp khi thuê xe 50cc",
+  "items": [
+    {
+      "q": "Có thể thuê xe ga 50cc trong một buổi không?",
+      "a": "Một ngày thuê tính đủ 24 giờ kể từ lúc nhận xe. Thời gian thuê tối thiểu là một ngày.",
+      "src": "page"
+    },
+    {
+      "q": "Học sinh 17 tuổi có thể tự đứng tên thuê xe 50cc không?",
+      "a": "Nguyễn Tú yêu cầu người đứng tên thuê xe đủ 18 tuổi. Vì vậy, học sinh 16 hoặc 17 tuổi chưa đáp ứng điều kiện thuê tại cửa hàng, kể cả khi đã đủ tuổi điều khiển xe gắn máy.",
+      "src": "page"
+    },
+    {
+      "q": "Muốn thuê xe 50cc dài ngày thì hỏi giá thế nào?",
+      "a": "Thuê theo tuần hoặc tháng cần báo giá riêng theo lịch nhận và trả.",
+      "src": "page"
+    }
+  ]
+}

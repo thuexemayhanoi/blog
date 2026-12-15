@@ -1,8 +1,9 @@
 ---
 layout: page
-title: "Bảng giá xe ga - Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Bảng giá thuê xe tay ga"
-description: "Giá thuê xe tay ga tại Hà Nội theo ngày, tuần và tháng. Honda Vision, Honda Air Blade, Honda Click, Yamaha Mio từ Nguyễn Tú."
+title: "Thuê xe tay ga Hà Nội theo ngày, tuần và tháng"
+seo_title: "Thuê xe tay ga Hà Nội, giá Vision và Air Blade"
+description: "So sánh giá thuê xe tay ga Hà Nội theo ngày, tuần, tháng và tiền cọc cho Honda Vision, Air Blade, Click và Yamaha Mio. Hỏi lịch nhận xe tại Long Biên."
+rental_category: "Xe ga"
 lang: vi
 translation_key: xe-ga
 permalink: /bang-gia-xe-ga/
@@ -16,23 +17,17 @@ image_height: 630
 {% assign pricing = site.data.pricing %}
 {% assign business = site.data.business %}
 
-## Bảng giá thuê xe ga tại Hà Nội
+## Giá thuê xe ga và mức cọc từng mẫu
 
-Xe ga (xe tay ga) là loại xe sử dụng hộp số tự động: người lái chỉ cần vặn ga là xe chạy, không cần phối hợp côn và chân số. Nhờ thao tác đơn giản, tư thế ngồi thẳng và khoang để chân rộng, xe ga là lựa chọn được ưa chuộng nhất của khách mới lái, khách nữ và du khách nước ngoài khi di chuyển trong phố thị Hà Nội.
+Nếu đi làm cả tháng, bạn nên so cột giá tháng và tiền cọc trước khi chọn xe. Vision và Air Blade có cùng giá ngày trong bảng dưới đây nhưng khác số tiền cần chuẩn bị khi nhận xe.
 
-Trang này cập nhật bảng giá tham khảo cho các mẫu xe ga tại Nguyễn Tú, kèm hướng dẫn chọn mẫu xe phù hợp với nhu cầu của bạn.
-
-## Giá thuê xe ga
-
-Mức giá tham khảo hiện hành:
-
-- Honda Vision: 200.000đ/ngày, 1.000.000đ/tuần, 1.800.000 – 2.000.000đ/tháng
-- Honda Air Blade: 200.000đ/ngày, 1.000.000đ/tuần, 1.500.000đ/tháng
-- Honda Click / Yamaha Mio: 150.000đ/ngày, 700.000đ/tuần, 900.000 – 1.200.000đ/tháng
+Bạn muốn một chiếc xe nhỏ cho những chặng ngắn? [Xe tay ga 50cc tại Hà Nội](/bang-gia-xe-50cc/) có bảng giá và điều kiện lái riêng.
 
 {% include pricing-rate-table.html category="Xe ga" title="Bảng giá Xe ga" %}
 
 Đây là giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
+
+{% include rental-contact.html %}
 
 ## Ưu điểm của xe ga
 
@@ -58,7 +53,7 @@ Dòng xe ga thể thao, động cơ mạnh hơn, thân xe dài và chắc chắn
 
 ### Honda Click / Yamaha Mio
 
-Cặp xe ga nhỏ gọn, giá thuê thấp nhất trong nhóm xe ga (150.000đ/ngày). Phù hợp với khách thuê ngắn ngày, ngân sách tiết kiệm nhưng vẫn muốn sự tiện lợi của xe tự động.
+Hai mẫu xe nhỏ gọn có cùng mức giá ngày trong bảng trên. Phù hợp với khách thuê ngắn ngày, ngân sách tiết kiệm nhưng vẫn muốn sự tiện lợi của xe tự động.
 
 {% include photo-gallery.html set='xe-ga-click-mio' caption='Honda Click, Yamaha Mio và các xe ga nhỏ tại cửa hàng Nguyễn Tú. Ảnh thật, biển số đã được làm mờ.' %}
 
@@ -69,25 +64,27 @@ Cặp xe ga nhỏ gọn, giá thuê thấp nhất trong nhóm xe ga (150.000đ/n
 - Người đi làm, đi học cần xe dễ sử dụng hằng ngày
 - Khách đi đôi trong nội thành
 
-Nếu bạn chạy đường dài hoặc muốn tối ưu chi phí nhiên liệu, [xe số]({{ '/bang-gia-xe-so/' | relative_url }}) có thể phù hợp hơn. So sánh chi tiết giữa các nhóm xe trong bài [xe số, xe ga hay xe 50cc]({{ '/chia sẻ/2026/09/13/xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao/' | relative_url }}).
+Nếu bạn đã quen chuyển số bằng chân, hãy so [giá thuê xe số](/bang-gia-xe-so/) cho cùng thời gian thuê.
 
-Kinh nghiệm dùng từng mẫu có trong cẩm nang [xe tay ga]({{ '/xe-may/xe-ga/' | relative_url }}), [Honda Vision]({{ '/xe-may/honda-vision/' | relative_url }}), [Honda Air Blade]({{ '/xe-may/honda-air-blade/' | relative_url }}) và [Honda Click]({{ '/xe-may/honda-click/' | relative_url }}).
+Trước khi quyết định, hãy thử những điểm dễ khác nhau giữa các mẫu xe.
+
+- [Honda Vision](/xe-may/honda-vision/) có vừa tầm chống chân và dễ dắt lùi không?
+- [Honda Air Blade](/xe-may/honda-air-blade/) có đủ chỗ cho người ngồi sau và hành lý không?
+- Với [Honda Click](/xe-may/honda-click/), bạn có quay xe được trong lối vào nơi ở không?
 
 ## Thuê xe ga theo tuần và tháng
 
-Với nhu cầu trên 5 đến 7 ngày, thuê theo tuần thường rẻ hơn thuê lẻ theo ngày. Với người sống và làm việc tại Hà Nội, thuê theo tháng là mức kinh tế nhất. Ví dụ theo bảng giá tham khảo:
+Nếu chỉ cần xe trong tuần làm việc, hãy đối chiếu tiền thuê năm ngày với giá trọn tuần. Với lịch dài hơn, xem [cách tính kỳ thuê theo tháng](/thue-xe/thue-thang/) và hỏi thêm về ngày lẻ.
 
-- Honda Vision thuê tháng: 1.800.000 – 2.000.000đ/tháng, tương đương khoảng 60.000 – 67.000đ/ngày
-- Honda Air Blade thuê tháng: 1.500.000đ/tháng
-- Honda Click / Yamaha Mio thuê tháng: 900.000 – 1.200.000đ/tháng
+Nếu có hai mẫu cùng giá ngày, hãy so chi phí theo tháng trong bảng ở đầu trang. Khi tính bình quân, chia tiền thuê cả kỳ cho số ngày thực sự sử dụng xe. Cách này giúp bạn tính cả những ngày nghỉ không đi làm.
 
 Mức giá tuần và tháng luôn được xác nhận trực tiếp trước khi nhận xe.
 
 ## Quy trình thuê xe ga
 
 1. **Liên hệ:** Gọi điện, Zalo hoặc WhatsApp để hỏi mẫu xe ga đang sẵn có.
-2. **Xác nhận giá:** Chốt giá theo ngày, tuần hoặc tháng cùng tiền đặt cọc 2.000.000 – 5.000.000đ.
-3. **Chuẩn bị giấy tờ:** Xuất trình CMND/CCCD (khách Việt Nam) hoặc hộ chiếu (khách nước ngoài), kèm giấy phép lái xe phù hợp.
+2. **Xác nhận giá.** Thống nhất tiền thuê và khoản cọc theo đúng mẫu xe nhận.
+3. **Chuẩn bị giấy tờ:** Xuất trình thẻ căn cước hoặc căn cước công dân còn hiệu lực (khách Việt Nam) hoặc hộ chiếu (khách nước ngoài), kèm giấy phép lái xe phù hợp.
 4. **Nhận xe:** Nhận xe tại Long Biên hoặc yêu cầu giao xe trong khu vực phục vụ, trong giờ 09:00 – 21:00.
 5. **Trả xe:** Trả đúng giờ đã hẹn; nếu cần trả muộn, hãy liên hệ Nguyễn Tú trước giờ hẹn để xác nhận thời gian và chi phí phát sinh (nếu có) theo hợp đồng hoặc thỏa thuận.
 
@@ -96,7 +93,7 @@ Mức giá tuần và tháng luôn được xác nhận trực tiếp trước k
 - **Kiểm tra xe khi nhận:** đèn, còi, phanh tay, phanh chân, lốp và mức xăng.
 - **Ga nhẹ khi khởi hành:** xe ga dễ bị giật nếu vặn ga mạnh, đặc biệt khi chở người phía sau.
 - **Cẩn thận với đường trơn:** trời mưa ở Hà Nội thường xen kẽ nắng, mặt đường, đường ray tàu điện và vạch sơn dễ trơn.
-- **Gửi xe:** nhiều điểm gửi xe trong phố, chi phí vài nghìn đồng mỗi lượt.
+- **Gửi xe.** Chọn bãi được phép hoạt động, hỏi giá và giữ vé để nhận lại xe.
 - **Đội mũ bảo hiểm:** mũ đi kèm xe; bắt buộc theo luật.
 - **Đổ xăng:** các cửa hàng xăng dầu phân bố khắp thành phố; đổ đầy khi nhận xe để chủ động.
 

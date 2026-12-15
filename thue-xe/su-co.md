@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Sự cố khi thuê xe - Thuê xe máy Hà Nội"
-seo_title: "Sự cố khi thuê xe máy: hỏng hóc, va chạm, mất xe"
-description: "Từ chết máy, thủng lốp, kẹt chìa đến va chạm hay mất xe: ưu tiên an toàn cho người, chụp ảnh hiện trường, báo cửa hàng, cả khi ngập nước hay bãi gửi đóng cửa."
+title: "Xe máy thuê bị hỏng hoặc va chạm"
+seo_title: "Xe máy thuê bị hỏng giữa đường cần làm gì?"
+description: "Cách báo vị trí, mô tả sự cố và lưu bằng chứng khi xe máy thuê hỏng, va chạm hoặc mất chìa khóa. Xác nhận phương án xử lý trước khi đưa xe đi sửa."
 lang: vi
 permalink: /thue-xe/su-co/
 parent_id: P-THUE-XE
@@ -11,8 +11,8 @@ parent_slug: thue-xe
 child_id: C-THUE-SU-CO
 ---
 
-Xe chết máy giữa đường, thủng lốp, kẹt chìa, trầy xước lúc đỗ, hay nặng hơn là va chạm hoặc mất xe: không ai muốn nghĩ tới, nhưng đọc trước sẽ đỡ rối khi chuyện xảy ra thật. Hub Sự cố khi thuê xe đi từ lỗi vặt tự kiểm tra được tới tình huống cần dừng hẳn và gọi người.
+Nếu xe mất phanh, lốp xẹp hoặc có mùi khét, hãy dừng ở vị trí an toàn ngay khi có thể. Đừng cố chạy tiếp để kịp giờ trả. Nếu có người bị thương, ưu tiên gọi cấp cứu và báo cơ quan chức năng.
 
-Nguyên tắc lặp lại trong nhiều bài là ưu tiên an toàn cho người trước, xe sau; chụp ảnh hiện trường, ghi giờ, giữ liên lạc với cửa hàng và nhờ cơ quan chức năng xác nhận khi cần. Bạn cũng gặp tình huống rất Hà Nội như ngập nước sau mưa, giông lốc hay bãi gửi xe đóng cửa khi xe còn bên trong.
+Khi đã an toàn, [gọi Nguyễn Tú theo số {{ site.data.business.contact.phone }}]({{ site.data.business.contact.phone_uri }}). Gửi ghim vị trí, chiều đường, biển số và ảnh đồng hồ nếu có thể chụp an toàn. Hãy mô tả điều vừa xảy ra thay vì tự đoán bộ phận bị hỏng.
 
-Trách nhiệm bồi thường hay thủ tục trình báo phụ thuộc vào hợp đồng và quy định hiện hành, và quy định có thể thay đổi. Hãy đối chiếu nguồn chính thức và đọc lại điều khoản đã ký. Phần pháp lý có ở [An toàn & pháp lý](/an-toan-phap-ly/); việc kiểm xe lúc bàn giao nằm ở [Nhận xe & trả xe](/thue-xe/nhan-tra-xe/).
+Thống nhất nơi đưa xe đến, người nhận xe và cách duyệt chi phí trước khi sửa. Nếu mất chìa khóa hoặc không tìm thấy xe, báo ngay cho cửa hàng và nơi trông xe, giữ vé gửi xe cùng thông tin người chứng kiến. Lưu lại tin nhắn và chứng từ để [đối chiếu khi bàn giao](/thue-xe/nhan-tra-xe/).

@@ -1,7 +1,7 @@
 ---
 layout: hub
 title: "Xe máy & dòng xe - Cẩm nang Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Các dòng xe máy cho thuê: xe số, xe ga, 50cc, xe điện"
+seo_title: "Các loại xe máy cho thuê và cách chọn xe"
 description: "Kiến thức về xe số, xe tay ga, xe 50cc, xe điện và các mẫu Wave, Vision, Air Blade, Click, Sirius, kèm cách chọn xe, so sánh, chăm xe và xử lý khi xe trục trặc."
 lang: vi
 permalink: /xe-may/
@@ -12,7 +12,9 @@ parent_slug: xe-may
 
 Thuê xe ở Hà Nội thường bắt đầu từ một câu hỏi rất cụ thể: loại xe nào hợp với chuyến đi này của mình? Phần Xe máy & dòng xe gom các bài viết để bạn trả lời câu hỏi đó từ góc nhìn của người ngồi trên yên, chứ không chỉ dựa vào tên xe. Bạn sẽ gặp những tình huống quen như luồn ngõ nhỏ, đi dưới mưa, chở thêm người hay mang hành lý.
 
-Cửa hàng Nguyễn Tú cho thuê xe số, xe tay ga, xe 50cc, xe máy điện và xe đạp điện. Mỗi nhóm khác nhau ở cách lái, độ nhẹ tay, cách tiếp xăng hoặc sạc pin nên có một trang riêng. Ngoài ra là các trang theo mẫu xe được hỏi nhiều: Honda Wave, Honda Vision, Honda Air Blade, Honda Click và Yamaha Sirius. Mẫu nào đang có sẵn, giá, tiền cọc và điều kiện nhận xe cần xác nhận trực tiếp trước khi đặt; bạn có thể xem [bảng giá](/bang-gia/) hoặc hỏi qua [liên hệ](/lien-he/).
+Trước khi chọn, bạn có thể so [giá thuê và cọc của từng loại xe](/bang-gia/) cho cùng một kỳ thuê. Honda Wave, Vision, Air Blade, Click và Yamaha Mio có mức tham khảo trong bảng. Các bài về mẫu xe khác giúp bạn so sánh đặc điểm. Hãy hỏi xe còn trống theo đúng lịch.
+
+Nếu đang tìm phương tiện cho một người đi trong nội thành, xem [xe ga 50cc tại Hà Nội](/bang-gia-xe-50cc/) để kiểm tra điều kiện về tuổi và giấy phép trước khi chọn.
 
 Một nhóm trang khác đi cùng bạn suốt thời gian thuê: chọn xe theo nhu cầu, so sánh phương án, chăm xe đơn giản và xử lý khi xe trục trặc. Chưa biết bắt đầu từ đâu thì đọc trang chọn loại xe trước.
 

@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Thuê xe theo đối tượng - Thuê xe máy Hà Nội"
-seo_title: "Thuê xe máy cho sinh viên, gia đình, người mới lái"
-description: "Bài xếp theo hoàn cảnh người thuê: đi làm, gia đình có con nhỏ, ông bà lớn tuổi, cặp đôi, nhóm bạn, người mới lái, kèm mẹo ngồi thử xe cho người thấp, cao to."
+title: "Thuê xe máy cho sinh viên và người đi làm"
+seo_title: "Thuê xe máy cho sinh viên, người đi làm ở Hà Nội"
+description: "Sinh viên, người đi thực tập và người mới đi làm nên thuê xe máy theo tuần hay tháng? Xem giấy tờ, khoản cọc và cách chọn xe đi học ở Hà Nội."
 lang: vi
 permalink: /thue-xe/thue-theo-doi-tuong/
 parent_id: P-THUE-XE
@@ -11,8 +11,8 @@ parent_slug: thue-xe
 child_id: C-THUE-DOI-TUONG
 ---
 
-Một sinh viên, một bác sĩ trực đêm, một cặp ông bà lên trông cháu và một nhiếp ảnh gia chở thiết bị cần những chiếc xe và cách thuê rất khác nhau. Hub Thuê xe theo đối tượng sắp bài theo người đọc, để bạn tìm đúng hoàn cảnh của mình khi thuê xe máy cho một nhóm người cụ thể.
+Sinh viên đủ 18 tuổi có thể hỏi thuê tại Nguyễn Tú. Bạn cần chuẩn bị giấy tờ, khoản cọc và giấy phép phù hợp với xe sẽ lái. Nếu chưa có bằng, hãy xem [điều kiện thuê xe tay ga 50cc](/bang-gia-xe-50cc/) trước khi chọn mẫu.
 
-Có bài dành cho người đi làm, gia đình có trẻ nhỏ, người lớn tuổi, cặp đôi, nhóm bạn, người mới lái hay đã lâu không chạm vào xe máy. Có cả bài về vóc dáng: người thấp, người cao to nên chú ý gì khi ngồi thử, hoặc người quen xe số lần đầu thử xe tay ga và ngược lại.
+Nếu chỉ lên trường vài buổi, thử ghi lại một tuần thực tế. Ngoài tiền thuê, cộng cả phí gửi xe ở trường, chỗ trọ và xăng. Nếu đi thực tập liên tục, hãy đối chiếu với [chi phí thuê xe theo tháng](/thue-xe/thue-thang/) và số tiền cọc phải để riêng.
 
-Mỗi nhóm có một mối bận tâm riêng, nên bạn chỉ cần đọc phần của mình thay vì đọc hết. Khách từ nước ngoài có hub riêng là [Thuê xe cho khách quốc tế](/thue-xe/khach-quoc-te/); người cần xe cho nhiều tháng thì xem [Thuê xe theo tháng](/thue-xe/thue-thang/).
+Khi đi làm về muộn, nên hỏi nhà trọ giờ khóa cửa, lối xuống hầm và nơi để xe qua đêm. Gia đình có nhiều người muốn dùng chung xe cần hỏi điều kiện về người lái trước khi ký. Không tự giao xe thuê cho người khác.

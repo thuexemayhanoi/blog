@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Honda Vision - Xe máy & dòng xe"
-seo_title: "Honda Vision: xe ga gọn cho đi làm, đi học, dạo phố"
-description: "Kinh nghiệm dùng Honda Vision: cốp chứa đồ, chở vali cabin, gửi xe quanh phố cổ, xử lý ắc quy yếu, thủng lốp, chết máy và các chặng trong ngày hợp xe ga nhỏ."
+title: "Thuê Honda Vision đi làm và đi học tại Hà Nội"
+seo_title: "Thuê Honda Vision ở Hà Nội, cách kiểm tra xe"
+description: "Chọn Honda Vision để đi làm, đi học tại Hà Nội. Kiểm tra cốp, khóa thông minh, chiều cao yên và so tiền thuê theo tháng với các mẫu xe ga khác."
 lang: vi
 permalink: /xe-may/honda-vision/
 parent_id: P-XE-MAY
@@ -11,8 +11,10 @@ parent_slug: xe-may
 child_id: C-HONDA-VISION
 ---
 
-Người đi làm mỗi ngày, sinh viên thuê theo tháng, khách nước ngoài mới làm quen xe ga: họ là nhóm xuất hiện nhiều nhất trong các bài về Honda Vision. Hub chia nội dung thành hai mảng. Mảng đầu là đi phố: khoang đồ chứa được gì và món nào không nên để lại lúc nắng gắt, chở vali cabin, đón người thân ở bến xe, gửi xe quanh phố cổ. Mảng sau là những việc nhỏ khi xe có chuyện: canh kim xăng, ắc quy yếu sau khi để lâu, thủng lốp, máy tự tắt giữa đường.
+Nếu phải dắt xe qua cửa hẹp mỗi sáng, hãy thử xoay tay lái và lùi Vision khi chưa nổ máy. Nhìn cả vị trí tay phanh và gương, vì đây thường là những điểm dễ vướng cửa. Khi ngồi lên, kiểm tra xem hai chân có giữ xe vững lúc dừng đèn đỏ không.
 
-Vài bài kể chuyện đi xa hơn như hồ Đại Lải, chùa Thầy hay Ninh Bình trong ngày, và cân nhắc xem chặng nào hợp với một chiếc xe ga nhỏ.
+Vision có nhiều phiên bản. Hãy hỏi chiếc xe nhận dùng chìa cơ hay khóa thông minh, thử mở yên và kiểm tra cốp với chiếc túi thường mang theo. Không để đồ có giá trị trong cốp khi gửi xe.
 
-Đang đắn đo giữa các xe ga, hãy đặt cạnh [Honda Click](/xe-may/honda-click/) hoặc đọc nền tảng ở [Xe tay ga](/xe-may/xe-ga/). Xe đang sẵn có và giá thuê, bạn hỏi trực tiếp qua [liên hệ](/lien-he/).
+Nếu định thuê trong kỳ thực tập, hãy xem [chi phí thuê xe máy theo tháng](/thue-xe/thue-thang/) rồi so cả khoản cọc.
+
+Khi thường xuyên có người ngồi sau, thử thêm [Honda Air Blade](/xe-may/honda-air-blade/) để so tư thế ngồi.

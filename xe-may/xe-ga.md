@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Xe tay ga - Xe máy & dòng xe"
-seo_title: "Xe tay ga khi thuê: cốp, khóa thông minh, lỗi hay gặp"
-description: "Điều nên biết khi thuê xe tay ga: khoang dưới yên, khóa thông minh, hộp số vô cấp, xử lý xe rung, giật cục, bốc mùi, tự tắt và lưu ý cho người ngồi sau."
+title: "Chọn xe tay ga để đi phố Hà Nội"
+seo_title: "Chọn xe tay ga khi thuê, thử cốp, phanh và khóa"
+description: "Nên thuê Vision, Air Blade hay Click để đi phố Hà Nội? Kiểm tra độ cao yên, chiều rộng tay lái, dung tích cốp, phanh và chìa khóa khi nhận xe ga."
 lang: vi
 permalink: /xe-may/xe-ga/
 parent_id: P-XE-MAY
@@ -11,8 +11,10 @@ parent_slug: xe-may
 child_id: C-XE-GA
 ---
 
-Xe tay ga bỏ hẳn cần số, nên người mới cầm lái thường thấy nhẹ nhõm hơn. Nhưng dễ lái không có nghĩa là không có gì để biết. Các bài trong cụm này đi vào những chi tiết rất đời thường: khoang dưới yên chứa được gì, món nào không nên để lại khi đỗ nắng, khóa thông minh mở máy ra sao, và vì sao hộp số vô cấp vẫn tự tăng tốc mà bạn chẳng phải sang số.
+Khi chọn xe ga để đi phố, bạn nên thử dắt lùi trước khi ngồi lên yên. Một chiếc xe vừa chân khi đứng yên vẫn có thể khó xoay trở nếu chỗ trọ có bậc cao hoặc phải quay đầu trong sân hẹp.
 
-Phần còn lại là xử lý tình huống: xe rung khi phanh gấp, giật cục lúc vừa vặn ga, bốc mùi khét, đề không nổ khi trời lạnh hay tự tắt ở đèn đỏ. Người ngồi sau cũng có bài riêng, từ chỗ đặt chân tới chuyện quay người chụp ảnh khi xe đang chạy.
+Nếu phải đi nhiều điểm trong ngày, hãy kiểm tra chỗ cất áo mưa và túi nhỏ trên [Honda Vision](/xe-may/honda-vision/).
 
-Đang cân nhắc một mẫu cụ thể? Hãy sang [Honda Vision](/xe-may/honda-vision/) hoặc [Honda Click](/xe-may/honda-click/) cho xe nhỏ gọn, hoặc quay lại [Xe số](/xe-may/xe-so/) nếu muốn đối chiếu với kiểu có cần số. Giá thuê xe ga xem ở [bảng giá xe ga](/bang-gia-xe-ga/).
+Nếu thường chở thêm người, thử xem người ngồi sau có đủ chỗ để chân trên [Honda Air Blade](/xe-may/honda-air-blade/).
+
+Nhờ người giao xe chỉ cách mở cốp, mở nắp xăng và kiểm tra tín hiệu của khóa trên chính chiếc xe nhận. Ghi số chìa khóa hoặc bộ điều khiển vào biên bản. Với xe nhỏ dùng cho chặng ngắn, xem thêm [điều kiện thuê xe ga 50cc](/bang-gia-xe-50cc/).

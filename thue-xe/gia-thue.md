@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Giá thuê xe máy - Thuê xe máy Hà Nội"
-seo_title: "Giá thuê xe máy: cách đọc báo giá và khoản phụ thu"
-description: "Học cách đọc báo giá thuê xe máy: giá đổi theo loại xe, thuê giờ hay ngày, dịp lễ tết, cùng khoản dễ quên như trả muộn, giới hạn kilomet, tiền xăng."
+title: "Cách tính tổng chi phí thuê xe máy"
+seo_title: "Cách tính chi phí thuê xe máy và khoản phát sinh"
+description: "Cách so hai báo giá thuê xe máy khi khác giờ nhận trả, phí giao xe và tiền cọc. Tách khoản cần mang lúc nhận xe khỏi chi phí thực của chuyến đi."
 lang: vi
 permalink: /thue-xe/gia-thue/
 parent_id: P-THUE-XE
@@ -11,8 +11,8 @@ parent_slug: thue-xe
 child_id: C-THUE-GIA
 ---
 
-Cùng một chiếc xe nhưng hai báo giá có thể lệch nhau nếu một bên gộp sẵn đồ đi kèm còn bên kia tính riêng từng khoản. Vì thế, khi tìm hiểu giá thuê xe máy, việc đáng làm đầu tiên là học cách đọc báo giá, chứ chưa phải săn con số thấp nhất.
+Để so hai báo giá, hãy dùng cùng loại xe, cùng lịch và cùng điểm trả. Một báo giá chỉ ghi tiền xe tại cửa hàng sẽ khó so với báo giá đã tính cả hai lượt giao nhận ở khách sạn.
 
-Các bài trong hub này đi qua những yếu tố hay làm giá đổi khác: xe số, xe tay ga hay xe máy điện, thuê theo giờ hay theo ngày, cuối tuần hay dịp lễ tết. Bạn cũng gặp những khoản dễ quên như phụ thu khi trả muộn, giới hạn kilomet, tiền xăng, cùng cách dự toán chi phí cho một chuyến đi.
+**Chi phí chuyến đi** gồm tiền thuê theo kỳ đã chốt, phí giao nhận nếu có, xăng hoặc sạc, gửi xe và khoản phát sinh theo hợp đồng. **Tiền cọc** là khoản phải chuẩn bị riêng. Đừng cộng toàn bộ tiền cọc vào chi phí cuối cùng khi khoản đó được hoàn lại.
 
-Giá có thể được điều chỉnh theo từng thời điểm, nên hãy đối chiếu [Bảng giá](/bang-gia/) hoặc hỏi qua [Liên hệ](/lien-he/) trước khi chốt. Đã rõ mức giá mà còn lăn tăn khoản giữ lại lúc nhận xe thì mời bạn sang [Đặt cọc & giữ giấy tờ](/thue-xe/dat-coc/); còn muốn tính cho thời gian thuê dài hơn, hãy xem [Thuê xe theo tháng](/thue-xe/thue-thang/).
+Chẳng hạn, bạn cần xe từ chiều thứ Sáu đến tối Chủ nhật. Hãy nhập số ngày vào [công cụ tính giá thuê xe máy](/bang-gia/#tinh-gia) rồi gửi giờ trả chính xác để cửa hàng tính phần vượt giờ. Nếu một nơi chỉ báo giá giao chiều đi, hãy hỏi luôn phí nhận lại xe và địa điểm bàn giao.

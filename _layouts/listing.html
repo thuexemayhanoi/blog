@@ -9,8 +9,8 @@ Số bài mỗi trang: page_size frontmatter (12). Không JS.
 <section class="section page-section">
   <div class="container">
     {% include breadcrumb.html %}
-    <h1>{{ page.category | default: page.title | split: ' - ' | first }}</h1>
-    <p class="page-description">Trang {{ page.page_num }} / {{ page.total_pages }}.</p>
+    <h1>{{ page.category | default: page.title | split: ' - ' | first }}, trang {{ page.page_num }}</h1>
+    <p class="page-description">Danh sách gồm {{ page.total_pages }} trang.</p>
     {% assign offset = page.page_num | minus: 1 | times: page.page_size %}
     {%- comment -%}
       site.categories[...] là mảng bài của danh mục do Jekyll nhóm sẵn (mới nhất trước, cùng thứ tự site.posts) —

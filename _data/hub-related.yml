@@ -26,3 +26,6 @@ C-HONDA-VISION: {price: {u: /bang-gia-xe-ga/, t: "Bảng giá thuê xe tay ga"}}
 C-HONDA-CLICK: {price: {u: /bang-gia-xe-ga/, t: "Bảng giá thuê xe tay ga"}}
 C-XE-DIEN: {price: {u: /bang-gia-xe-dien/, t: "Bảng giá thuê xe điện"}}
 C-XE-DAP-DIEN: {price: {u: /bang-gia-xe-dien/, t: "Bảng giá thuê xe điện"}}
+C-XE-SO: {price: {u: /bang-gia-xe-so/, t: "Bảng giá thuê xe số"}}
+C-XE-GA: {price: {u: /bang-gia-xe-ga/, t: "Bảng giá thuê xe tay ga"}}
+C-HONDA-AIR-BLADE: {price: {u: /bang-gia-xe-ga/, t: "Bảng giá thuê xe tay ga"}}

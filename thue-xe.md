@@ -1,8 +1,8 @@
 ---
 layout: hub
-title: "Thuê xe máy Hà Nội - Cẩm nang Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Cẩm nang thuê xe máy ở Hà Nội: giá, thủ tục, đặt cọc"
-description: "Đi theo mạch một lần thuê xe: đọc báo giá, giấy tờ, chọn thuê ngày, tuần hay tháng, đặt cọc, nhận và trả xe, xử lý sự cố, kèm nhóm bài cho khách quốc tế."
+title: "Thuê xe máy Hà Nội tại Nguyễn Tú"
+seo_title: "Thuê xe máy Hà Nội, chọn xe và đặt lịch nhận"
+description: "Nguyễn Tú cho thuê xe máy Hà Nội theo ngày, tuần và tháng. So sánh xe số, xe ga, xe 50cc, xe điện và hẹn nhận xe ở Long Biên hoặc hỏi phí giao tận nơi."
 lang: vi
 permalink: /thue-xe/
 parent_id: P-THUE-XE
@@ -10,22 +10,29 @@ parent_title: Thuê xe máy Hà Nội
 parent_slug: thue-xe
 ---
 
-Muốn thuê xe máy ở Hà Nội mà chưa biết bắt đầu từ đâu, bạn có thể đi theo thứ tự quen thuộc của người đi thuê: xem giá và các khoản đi kèm, nắm thủ tục, chọn khoảng thời gian thuê, rồi mới tới chuyện nhận xe, trả xe và phòng khi có sự cố. Phần Thuê xe máy Hà Nội này được chia đúng theo mạch đó, để bạn mở thẳng chỗ mình đang vướng thay vì lục từng bài lẻ.
+{% assign business = site.data.business %}
+{% assign wave = site.data.pricing.vehicles | where: "id", "honda-wave" | first %}
+{% assign small = site.data.pricing.vehicles | where: "id", "xe-tay-ga-50cc" | first %}
 
-Cửa hàng Nguyễn Tú cho thuê xe số, xe tay ga, xe 50cc, xe máy điện và xe đạp điện, nên các bài xoay quanh những loại xe này. Giá, tiền cọc và điều kiện nhận xe có thể khác nhau tùy loại xe và thời điểm, vì vậy hãy xác nhận trực tiếp trước khi đặt. Bạn có thể xem [Bảng giá](/bang-gia/) để nắm mặt bằng chung, hoặc nhắn qua trang [Liên hệ](/lien-he/) khi cần hỏi riêng.
+Bạn có thể nhận xe tại **{{ business.address.full }}** trong khung {{ business.hours }}. Nếu muốn nhận ở khách sạn, hãy gửi địa chỉ, giờ đến và điểm trả để cửa hàng kiểm tra lịch xe cùng phí giao nhận.
 
-## Các chủ đề trong phần này
+Nếu bạn chưa chốt ngày về, hãy so tổng chi phí cho hai lịch trả dự kiến và hỏi xem có thể gia hạn hay không trước khi ký hợp đồng.
 
-- [Giá thuê xe máy](/thue-xe/gia-thue/): cách đọc một báo giá, những yếu tố làm giá nhích lên xuống và khoản phụ dễ bị bỏ sót.
-- [Thủ tục thuê xe](/thue-xe/thu-tuc/): từ tin nhắn hỏi xe đến hợp đồng, biên bản và việc gia hạn hay hủy đặt.
-- [Thuê xe theo ngày](/thue-xe/thue-ngay/): dành cho nhu cầu gọn trong một ngày, kèm gợi ý lộ trình đi chơi.
-- [Thuê xe theo tuần](/thue-xe/thue-tuan/): hợp với người ở Hà Nội vài hôm dài hơn một chuyến đi ngắn.
-- [Thuê xe theo tháng](/thue-xe/thue-thang/): cho người ở trọ, đi làm hằng ngày hay chờ đổi xe mới.
-- [Đặt cọc & giữ giấy tờ](/thue-xe/dat-coc/): khoản giữ lại khi nhận xe, biên nhận và cách tránh bị lừa.
-- [Thuê xe cho khách quốc tế](/thue-xe/khach-quoc-te/): giấy tờ, giao tiếp và những bỡ ngỡ của người từ nước ngoài.
-- [Nhận xe & trả xe](/thue-xe/nhan-tra-xe/): danh sách việc cần kiểm và ghi lại ở hai thời điểm dễ phát sinh tranh cãi.
-- [Sự cố khi thuê xe](/thue-xe/su-co/): hỏng hóc, va quẹt, mất cắp và cách giữ bình tĩnh.
-- [Thuê xe theo đối tượng](/thue-xe/thue-theo-doi-tuong/): kinh nghiệm riêng cho sinh viên, gia đình, người lớn tuổi, người mới lái.
-- [Thuê xe theo địa điểm](/thue-xe/thue-theo-dia-diem/): đi từ ga, bến xe, sân bay hay khu bạn ở tới chỗ nhận xe.
+{% include rental-contact.html %}
 
-Một vài chủ đề chạm tới quy định, chẳng hạn giấy phép lái xe của người nước ngoài hay việc xử lý khi va chạm. Quy định có thể thay đổi theo thời gian, nên hãy đối chiếu nguồn chính thức; nhóm bài về an toàn và pháp lý được gom riêng tại [An toàn & pháp lý](/an-toan-phap-ly/).
+## Thuê xe máy tại Hà Nội một ngày hết bao nhiêu?
+
+Honda Wave có giá tham khảo {% include vnd.html n=wave.rates.day.min %}đ/ngày. Một ngày thuê tính đủ 24 giờ từ lúc nhận xe. Nếu nhận lúc 15 giờ hôm nay, mốc kết thúc ngày thuê đầu tiên là 15 giờ ngày mai. Tiền cọc được ghi riêng. Bạn có thể [tính tiền thuê và xem mức cọc từng xe](/bang-gia/#tinh-gia) trước khi đặt.
+
+## Chọn xe theo chuyến đi
+
+- **Đi một mình, chặng ngắn.** [Xe tay ga 50cc](/bang-gia-xe-50cc/) có giá tham khảo {% include vnd.html n=small.rates.day.min %}đ/ngày. Hãy kiểm tra điều kiện lái và tuổi người đứng tên trước khi hẹn nhận.
+- **Đi làm hằng ngày, quen chuyển số.** So sánh [giá xe số theo ngày, tuần và tháng](/bang-gia-xe-so/) nếu muốn dự trù cả kỳ thuê.
+- **Cần chỗ cất đồ.** Khi chọn [xe tay ga](/bang-gia-xe-ga/), hãy hỏi về kích thước cốp của mẫu thực tế, nhất là khi mang máy tính.
+- **Có chỗ sạc ở nơi lưu trú.** Với [xe điện](/bang-gia-xe-dien/), cho cửa hàng biết quãng đường đi và về để hỏi về pin, sạc và giá thuê.
+
+## Ba bước đặt xe tại Nguyễn Tú
+
+1. Gửi giờ nhận, giờ trả, địa điểm và loại xe. Nếu đón tàu, hãy tính thời gian từ ga tới [điểm nhận xe](/thue-xe/thue-theo-dia-diem/).
+2. Xác nhận tổng tiền thuê, khoản cọc và phí giao nhận. Người thuê cần đủ 18 tuổi. Xem [giấy tờ cần chuẩn bị](/thue-xe/thu-tuc/) theo loại xe và người lái.
+3. Đối chiếu biển số, chụp mức xăng, kiểm tra phanh và ghi nhận vết xước vào [biên bản bàn giao](/thue-xe/nhan-tra-xe/). Giữ lại một bản để so sánh khi trả xe.

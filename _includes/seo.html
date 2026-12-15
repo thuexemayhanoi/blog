@@ -4,8 +4,7 @@
 {%- comment -%}
   Title link (SEO wave 4, 2026-10-31): hậu tố thương hiệu NGẮN " | <business.brand>" (giống title trang chủ đã duyệt
   "… | Nguyễn Tú") thay cho " - <site.title>" (" - Thuê Xe Máy Hà Nội Nguyễn Tú"), vốn đưa từ khóa thương mại đầu
-  "thuê xe máy Hà Nội" vào ~7.000 title (trái chiến lược K01: blog không tranh head term với website chính) và là
-  boilerplate dài lặp lại (https://developers.google.com/search/docs/appearance/title-link).
+  "thuê xe máy Hà Nội" vào ~7.000 title. Dùng cụm thương mại trên trang đúng nhu cầu, tránh lặp dài (https://developers.google.com/search/docs/appearance/title-link).
   - page.seo_title (tùy chọn, chỉ trang tĩnh/hub ngoài _posts) ghi đè chữ hiển thị trong <title>; H1 vẫn lấy page.title.
   - Hậu tố dài cũ còn cứng trong front matter (hub " - Cẩm nang …", trang tĩnh/danh sách " - …") được bỏ khi render.
   - Trang chủ giữ nguyên meta_title (đóng băng, scripts/seo/frozen-homepage.json).
@@ -169,6 +168,18 @@
         "@id": "{{ ld_site }}#organization"
       }
     }
+    {% elsif page.layout == 'hub' or page.layout == 'topic' or page.layout == 'category' or page.rental_category or page.url == '/bang-gia/' %}
+    ,{
+      "@type": "{% if page.layout == 'page' %}WebPage{% else %}CollectionPage{% endif %}",
+      "@id": {{ seo_abs_url | jsonify }},
+      "url": {{ seo_abs_url | jsonify }},
+      "name": {{ page.title | split: ' - ' | first | jsonify | replace: '</', '<\/' }},
+      "description": {{ page.description | jsonify | replace: '</', '<\/' }},
+      "inLanguage": "vi",
+      "isPartOf": {"@id": {{ site.url | append: site.baseurl | append: '/#website' | jsonify }}}
+      {% if page.rental_category %},"mainEntity": {"@id": {{ seo_abs_url | append: '#service' | jsonify }}}{% endif %}
+    }
+    {% if page.rental_category %},{% include seo-rental.html %}{% endif %}
     {% endif %}
   ]
 }

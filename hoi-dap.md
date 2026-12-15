@@ -1,7 +1,7 @@
 ---
 layout: hub
 title: "Hỏi đáp thuê xe máy - Cẩm nang Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Hỏi đáp thuê xe máy: giá, thủ tục, pháp lý, sự cố"
+seo_title: "Hỏi đáp thuê xe máy Hà Nội, giá và giấy tờ"
 description: "Câu trả lời ngắn cho thắc mắc trước và trong khi thuê xe máy, xếp theo nhóm: tiền thuê, giấy tờ, quy định, chọn dòng xe, xe trục trặc và lần thuê đầu tiên."
 lang: vi
 permalink: /hoi-dap/
@@ -23,6 +23,10 @@ Cách đọc nhanh nhất là chọn nhóm gần nhất với điều bạn đan
 - [Hỏi đáp sự cố](/hoi-dap/hoi-dap-su-co/): chết máy, thủng lốp, mất chìa khóa, đèn phanh và cách báo cửa hàng.
 - [Hỏi đáp người mới](/hoi-dap/hoi-dap-nguoi-moi/): chuẩn bị cho lần đầu, làm quen xe, tập tuyến dễ và những điều nên hỏi cửa hàng.
 
-Các bài hỏi đáp chỉ ở mức tham khảo chung. Giá, tiền cọc và điều kiện nhận xe cần xác nhận trực tiếp với cửa hàng trước khi đặt, nên [bảng giá](/bang-gia/) hoặc tin nhắn qua [trang liên hệ](/lien-he/) mới là căn cứ cuối cùng. Quy định giao thông có thể thay đổi, vì vậy chuyện pháp lý hãy đối chiếu văn bản hiện hành. Cửa hàng Nguyễn Tú cho thuê xe số, xe tay ga, xe 50cc, xe máy điện và xe đạp điện; nếu nhu cầu của bạn nằm ngoài các loại này, hãy hỏi lại trước khi đặt.
+## Trước khi đặt xe ở Nguyễn Tú
 
-Muốn tìm hiểu rộng hơn, bạn có thể đi từ câu hỏi sang các mục nền tảng: [giá thuê](/thue-xe/gia-thue/), [thủ tục thuê xe](/thue-xe/thu-tuc/), [an toàn và pháp lý](/an-toan-phap-ly/), [chọn loại xe](/xe-may/chon-loai-xe/) và [xử lý sự cố khi thuê](/thue-xe/su-co/).
+**Thuê trong vài giờ được không?** Thời gian thuê tối thiểu là một ngày. Để so sánh các lựa chọn, hãy nhập số ngày vào [công cụ tính tiền thuê](/bang-gia/#tinh-gia).
+
+**Chưa có bằng lái thì cần hỏi gì?** Hãy xác định xe thuộc loại nào và kiểm tra riêng điều kiện ký hợp đồng. Xem [điều kiện thuê xe 50cc](/bang-gia-xe-50cc/) trước khi hẹn nhận.
+
+**Nhận tại khách sạn có mất phí không?** Gửi địa chỉ và giờ hẹn để [hỏi phí giao nhận từng chiều](/thue-xe/thue-theo-dia-diem/).

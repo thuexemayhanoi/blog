@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Hỏi đáp thủ tục - Hỏi đáp thuê xe máy"
-seo_title: "Hỏi đáp thủ tục thuê xe máy: giấy tờ, đặt xe, gia hạn"
+seo_title: "Hỏi đáp thuê xe máy, căn cước và gia hạn xe"
 description: "Câu hỏi về giấy tờ cần mang, độ tuổi thuê, hộ chiếu đang xin gia hạn, gửi ảnh giấy tờ qua Zalo an toàn, đặt xe bằng tin nhắn, đổi người thuê và đọc hợp đồng."
 lang: vi
 permalink: /hoi-dap/hoi-dap-thu-tuc/
@@ -15,4 +15,6 @@ Giữa lúc chọn xe và lúc cầm chìa khóa còn cả một đoạn giấy 
 
 Cụm câu hỏi về thủ tục thuê xe còn gồm chuyện đặt xe bằng tin nhắn hay tổng đài, nhắn đổi giờ giao, đổi người thuê, gia hạn có phải ký lại không, và cách đọc hợp đồng. Thói quen đáng giữ là lưu lại tin nhắn xác nhận.
 
-Yêu cầu giấy tờ và điều kiện nhận xe có thể khác theo từng trường hợp, nên hãy xác nhận trực tiếp qua [trang liên hệ](/lien-he/) trước ngày đến. Nếu băn khoăn xoay quanh bằng lái và luật, sang [hỏi đáp pháp lý](/hoi-dap/hoi-dap-phap-ly/); còn quy trình tổng quát có ở [thủ tục thuê xe](/thue-xe/thu-tuc/).
+**Cửa hàng có giữ căn cước không?** Nguyễn Tú xem và chụp giấy tờ để đối chiếu khi nhận xe, không giữ bản gốc giấy tờ tùy thân. Hãy kiểm tra thêm [điều kiện ký hợp đồng](/thue-xe/thu-tuc/) theo loại xe.
+
+**Muốn ở thêm một ngày thì làm gì?** Báo trước giờ trả, hỏi xe có lịch tiếp theo chưa và đề nghị xác nhận chi phí mới qua [kênh liên hệ của cửa hàng](/lien-he/).

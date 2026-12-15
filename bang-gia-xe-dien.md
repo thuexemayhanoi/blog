@@ -1,8 +1,9 @@
 ---
 layout: page
-title: "Bảng giá xe điện - Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Bảng giá thuê xe điện"
-description: "Thuê xe máy điện và xe đạp điện tại Hà Nội: đặc điểm, phạm vi hoạt động và lưu ý khi sạc pin. Liên hệ Nguyễn Tú để biết giá hiện tại."
+title: "Thuê xe máy điện và xe đạp điện tại Hà Nội"
+seo_title: "Thuê xe máy điện Hà Nội, hỏi giá và kiểm tra pin"
+description: "Hỏi giá thuê xe máy điện và xe đạp điện tại Hà Nội theo lịch đi của bạn. Kiểm tra pin, bộ sạc, điều kiện nhận xe và nơi có thể sạc trước khi đặt."
+rental_category: "Xe máy điện"
 lang: vi
 translation_key: xe-dien
 permalink: /bang-gia-xe-dien/
@@ -14,22 +15,13 @@ image_height: 630
 
 {% assign business = site.data.business %}
 
-## Thuê xe máy điện tại Hà Nội
+## Cách hỏi giá xe điện cho hành trình của bạn
 
-Xe máy điện là loại xe sử dụng động cơ điện chạy bằng pin, không tiêu thụ xăng và không phát thải khí thải trực tiếp. Xe vận hành êm, gần như không tiếng ồn, chi phí năng lượng thấp và thao tác đơn giản giống xe ga. Với người di chuyển trong nội thành Hà Nội, quan tâm đến chi phí nhiên liệu hoặc muốn trải nghiệm xe điện, đây là nhóm xe đáng cân nhắc.
+Nguyễn Tú báo giá riêng theo mẫu xe và thời gian thuê. Trước khi đặt, hãy gửi quãng đường cả đi lẫn về, nơi có thể sạc và số ngày cần xe. Hỏi rõ tiền thuê, tiền cọc, bộ sạc đi kèm và phí giao nhận nếu có.
 
-Mức giá thuê xe máy điện và xe đạp điện thay đổi theo mẫu xe, dung lượng pin và tình trạng xe sẵn có. Vui lòng liên hệ trực tiếp Nguyễn Tú để kiểm tra giá hiện tại trước khi đặt xe.
+Ví dụ, bạn ở Long Biên, đi làm cách nhà 8 km và mỗi chiều ghé đón người thân thêm 3 km. Hãy tính cả lượt về và phần đường đi vòng, rồi hỏi mức pin còn lại khi giao xe. Xem [cách dự trù quãng đường cho xe máy điện](/xe-may/xe-dien/) nếu chỗ ở không cho sạc qua đêm.
 
-## Giá thuê xe điện
-
-Giá thuê không cố định vì phụ thuộc vào:
-
-- Mẫu xe (xe máy điện hay xe đạp điện)
-- Dung lượng pin và quãng đường di chuyển được mỗi lần sạc
-- Thời gian thuê (ngày, tuần hay tháng)
-- Yêu cầu giao nhận xe (nếu có)
-
-Hãy gọi điện, Zalo hoặc WhatsApp để được báo giá xe điện đang sẵn có tại thời điểm bạn cần thuê.
+{% include rental-contact.html %}
 
 ## Xe máy điện và xe đạp điện khác nhau thế nào?
 
@@ -65,9 +57,9 @@ Hãy gọi điện, Zalo hoặc WhatsApp để được báo giá xe điện đa
 - **Tốc độ:** phần lớn xe điện có tốc độ tối đa thấp hơn xe xăng cùng phân khúc.
 - **Trọng lượng pin:** xe điện thường nặng hơn xe xăng cùng cỡ.
 
-Nếu chuyến đi của bạn cần quãng đường dài hoặc linh hoạt đổ nhiên liệu, hãy xem [xe ga]({{ '/bang-gia-xe-ga/' | relative_url }}) hoặc [xe số]({{ '/bang-gia-xe-so/' | relative_url }}).
+Nếu nơi ở không có chỗ sạc, bạn có thể [so sánh xe xăng và xe điện theo tuyến đi](/xe-may/chon-loai-xe/).
 
-Cách tính pin, chỗ sạc và quãng đường thực tế có trong cẩm nang [xe máy điện]({{ '/xe-may/xe-dien/' | relative_url }}) và [xe đạp điện]({{ '/xe-may/xe-dap-dien/' | relative_url }}).
+Với những điểm đến gần nhau, xem cách [chọn xe đạp điện cho hành trình ngắn](/xe-may/xe-dap-dien/).
 
 ## Ai phù hợp với xe điện?
 
@@ -89,7 +81,7 @@ Cách tính pin, chỗ sạc và quãng đường thực tế có trong cẩm na
 
 1. **Liên hệ:** Gọi điện, Zalo hoặc WhatsApp để hỏi mẫu xe điện sẵn có.
 2. **Xác nhận giá:** Chốt mức giá theo thời gian thuê cùng tiền đặt cọc.
-3. **Chuẩn bị giấy tờ:** Xuất trình CMND/CCCD hoặc hộ chiếu; giấy phép lái xe tùy loại xe theo quy định hiện hành.
+3. **Chuẩn bị giấy tờ:** Xuất trình thẻ căn cước hoặc căn cước công dân còn hiệu lực hoặc hộ chiếu; giấy phép lái xe tùy loại xe theo quy định hiện hành.
 4. **Nhận xe:** Nhận xe tại Long Biên hoặc yêu cầu giao xe trong khu vực phục vụ, trong giờ 09:00 – 21:00.
 5. **Trả xe:** Trả xe đúng giờ kèm bộ sạc và phụ kiện theo tình trạng ban đầu.
 
@@ -138,7 +130,7 @@ Giá thay đổi theo mẫu xe và thời gian thuê. Vui lòng liên hệ Nguy�
 
 ### Xe điện có cần giấy phép lái xe không?
 
-Tùy công suất và tốc độ tối đa theo quy định hiện hành. Một số mẫu xe điện được phân loại như xe gắn máy (không cần giấy phép), một số như xe máy (cần giấy phép). Hãy hỏi rõ khi đặt xe.
+Hãy xem phân loại trên giấy tờ xe. Với xe hai bánh chạy điện, xe gắn máy có vận tốc thiết kế không quá 50 km/h và công suất động cơ không quá 4 kW, không bao gồm xe đạp máy. Người lái xe gắn máy được miễn giấy phép lái xe. Nếu xe thuộc loại mô tô điện, bạn cần giấy phép phù hợp. Xem Điều 34 và 56 của [Luật Trật tự, an toàn giao thông đường bộ](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf).
 
 ### Thuê xe điện dài hạn có lợi không?
 

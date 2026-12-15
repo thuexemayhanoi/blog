@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Honda Air Blade - Xe máy & dòng xe"
-seo_title: "Honda Air Blade: cảm giác ga, đi dốc và đường xa"
+seo_title: "Thuê Honda Air Blade đi hai người tại Hà Nội"
 description: "Air Blade cho chuyến cần thêm sức như Tam Đảo, Ba Vì, quốc lộ: nhẹ tay ga khi mưa, dừng giữa dốc cầu, đọc đồng hồ, smart key, lưu ý cho người thấp, lớn tuổi."
 lang: vi
 permalink: /xe-may/honda-air-blade/
@@ -15,4 +15,6 @@ child_id: C-HONDA-AIR-BLADE
 
 Thân xe nặng hơn xe ga nhỏ khi dắt bộ, nên có bài riêng cho người thấp và người lớn tuổi tự lái.
 
-Muốn xe gọn hơn cho phố, xem [Honda Vision](/xe-may/honda-vision/) hoặc [Honda Click](/xe-may/honda-click/). Giá thuê xe ga xem tại [bảng giá xe ga](/bang-gia-xe-ga/).
+Khi đi hai người, hãy kiểm tra vị trí gác chân sau, khoảng trống trên yên và khả năng chống chân khi xe dừng. Nếu phải thường xuyên dắt lùi trên dốc, nên thử cả [Honda Vision](/xe-may/honda-vision/) trên nền phẳng trước khi chọn.
+
+Khi dự trù chi phí, hãy so tiền thuê trọn kỳ với tiền cọc. Giá ngày của hai xe có thể giống nhau trong khi [chi phí thuê cả tháng](/thue-xe/thue-thang/) lại khác.

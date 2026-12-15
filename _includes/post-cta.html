@@ -1,12 +1,27 @@
 {%- comment -%} CTA liên hệ/bảng giá dùng chung cho bài viết, hub và topic (chỉ dùng dữ liệu _data/business.yml; không số liệu mới). {%- endcomment -%}
 {%- assign business = site.data.business -%}
+{%- assign price_path = '/bang-gia/' -%}
+{%- assign price_text = 'Xem bảng giá' -%}
+{%- if page.layout == 'post' -%}
+  {%- assign price_link = site.data.hub-related[include.child].price -%}
+  {%- if price_link -%}
+    {%- assign price_path = price_link.u -%}
+    {%- assign price_text = price_link.t -%}
+  {%- endif -%}
+  {%- comment -%} Tính cả bài hỏi đáp, pháp lý có nhắc 50cc nhưng không khớp 150cc, 250cc... {%- endcomment -%}
+  {%- assign topic_title = page.title | downcase | prepend: ' ' | replace: '50 cc', '50cc' -%}
+  {%- if include.child == 'C-XE-50CC' or topic_title contains ' 50cc' or topic_title contains ' 50 phân khối' -%}
+    {%- assign price_path = '/bang-gia-xe-50cc/' -%}
+    {%- assign price_text = 'Giá thuê xe 50cc Hà Nội' -%}
+  {%- endif -%}
+{%- endif -%}
 <div class="post-cta">
       {%- comment -%} h2 (không phải h3): khối CTA là mục ngang hàng, không phải con của "Bài viết liên quan" (SEO wave 4). {%- endcomment %}
       <h2 class="post-cta__title">Bạn cần thuê xe máy?</h2>
-      <p>Liên hệ <strong>{{ business.display_name }}</strong> để biết tình trạng xe và điều kiện cho kỳ thuê của bạn. Các khoản như tiền đặt cọc hoặc phát sinh cần xác nhận trực tiếp trước khi đặt.</p>
+      <p>Gửi loại xe, giờ nhận, giờ trả và điểm hẹn cho <strong>{{ business.brand }}</strong> để hỏi xe còn trống, tiền thuê, tiền cọc và phí giao nhận.</p>
       <div class="cta-group">
         <a href="{{ business.contact.phone_uri }}" class="btn btn-primary">Gọi {{ business.contact.phone }}</a>
         <a href="{{ business.contact.zalo }}" class="btn btn-secondary">Zalo</a>
-        <a href="{{ '/bang-gia/' | relative_url }}" class="btn btn-outline">Xem bảng giá</a>
+        <a href="{{ price_path | relative_url }}" class="btn btn-outline">{{ price_text | escape }}</a>
       </div>
     </div>

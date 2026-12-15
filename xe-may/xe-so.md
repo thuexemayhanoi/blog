@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Xe số - Xe máy & dòng xe"
-seo_title: "Thuê xe số: cách vào số, hãm tốc và đi phố đông"
-description: "Cho người quen xe ga lần đầu cầm xe số: nổ máy, vào số, hãm tốc bằng số thấp, xe chết máy ở đèn đỏ, mỏi cổ chân và dấu hiệu nên dừng xe báo cửa hàng."
+title: "Khi nào nên thuê xe số để đi Hà Nội?"
+seo_title: "Thuê xe số đi Hà Nội, cách thử phanh và cần số"
+description: "Những điểm nên thử khi thuê xe số ở Hà Nội, từ cần số, phanh chân đến tư thế lái. Cân nhắc Honda Wave cho lịch đi làm và các tuyến có nhiều dốc."
 lang: vi
 permalink: /xe-may/xe-so/
 parent_id: P-XE-MAY
@@ -11,8 +11,8 @@ parent_slug: xe-may
 child_id: C-XE-SO
 ---
 
-Chân trái gạt số, tay phải giữ ga, mắt vẫn phải nhìn đường: đó là điều đầu tiên người quen xe ga cần làm quen khi thuê xe số. Các bài trong hub này xoay quanh đúng cảm giác ấy, từ lần nổ máy đầu tiên, vào số mo, hãm tốc bằng số thấp cho tới chuyện xe chết máy ở đèn đỏ hay mỏi cổ chân giữa phố đông.
+Xe số phù hợp khi bạn đã quen dùng chân trái chuyển số và chân phải điều khiển phanh sau. Nếu trước đây chỉ đi xe ga, hãy dành thời gian làm quen với vị trí các bàn đạp trước khi quyết định thuê.
 
-Bạn nên đọc nếu chưa từng đi xe số, đã lâu không đi, hoặc muốn biết loại xe này hợp đến đâu với việc chở đồ ra chợ, luồn ngõ nhỏ và leo dốc. Nhiều bài nói rõ khi nào tiếng máy lạ hay đèn báo là chuyện cần dừng xe và báo cửa hàng, thay vì tự xử lý dọc đường.
+Khi xem [Honda Wave](/xe-may/honda-wave/), thử chống cả hai chân, đưa chân về vị trí gác và kiểm tra xem mũi giày có vướng cần số không. Nếu cần số kẹt, phanh phản hồi chậm hoặc xe phát tiếng lạ, đề nghị cửa hàng kiểm tra trước khi nhận.
 
-Còn đang phân vân giữa hai kiểu lái, hãy xem [Xe tay ga](/xe-may/xe-ga/). Đã thích một mẫu cụ thể thì [Honda Wave](/xe-may/honda-wave/) là chỗ để bắt đầu. Giá thuê xe số có ở [bảng giá xe số](/bang-gia-xe-so/), còn điều kiện nhận xe nên hỏi trực tiếp.
+Một lịch đi làm nhiều ngày còn phụ thuộc chỗ gửi xe. Hãy thử khóa cổ và hỏi cách mở yên để tiếp nhiên liệu. Nếu muốn giảm thao tác khi đi phố đông, so sánh với [xe tay ga](/xe-may/xe-ga/) trước khi chốt.

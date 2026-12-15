@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Hỏi đáp người mới - Hỏi đáp thuê xe máy"
-seo_title: "Hỏi đáp người mới thuê xe máy: chuẩn bị và tập lái"
+seo_title: "Lần đầu thuê xe máy cần kiểm tra những gì?"
 description: "Lần đầu thuê xe nên hỏi cửa hàng gì, chuẩn bị gì, đọc biên nhận ra sao, chọn xe số hay xe ga, rồi tập dần từ đường vắng tới đường đông và giữ liên lạc khi đi."
 lang: vi
 permalink: /hoi-dap/hoi-dap-nguoi-moi/
@@ -15,4 +15,6 @@ Lần đầu thuê xe ở Hà Nội thường vừa háo hức vừa hơi run. H
 
 Phần còn lại là chuyện tập tành sau khi nhận xe. Có bài vạch lộ trình luyện từ đường vắng đến đường đông, gợi ý tuyến cuối tuần dễ chạy, tuyến nên tránh khi còn mới, cách làm quen xe ga, tập chở người ngồi sau, dùng bản đồ số, hay tự hỏi bao giờ mới đủ tự tin. Người đi một mình, đi khuya hoặc đi nhóm cũng có bài riêng về giữ liên lạc.
 
-Đọc cụm câu hỏi của người mới thuê xe này trước ngày nhận xe sẽ đỡ bỡ ngỡ hơn. Khi cần chọn dòng cụ thể, mở [hỏi đáp chọn xe](/hoi-dap/hoi-dap-chon-xe/); muốn luyện tay lái bài bản thì xem [kỹ năng lái cơ bản](/ky-nang/ky-nang-lai-co-ban/).
+Lần đầu thuê xe, hãy dành thời gian kiểm tra xe trước khi đi. Dùng [mẫu bàn giao có thể sao chép](/thue-xe/nhan-tra-xe/#mau-ban-giao) để ghi lại tình trạng xe, phụ kiện và mức xăng.
+
+Nếu bạn chưa tự tin khi dắt xe hoặc bóp phanh, hãy nhờ người giao xe giải thích các thao tác và chỉ chọn mẫu mình đã biết điều khiển. [Xe 50cc](/xe-may/xe-50cc/) vẫn đòi hỏi kỹ năng và sự tập trung khi đi phố.

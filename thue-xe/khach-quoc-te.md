@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Thuê xe cho khách quốc tế - Thuê xe máy Hà Nội"
-seo_title: "Thuê xe máy cho người nước ngoài: giấy tờ và lưu ý"
-description: "Cho du khách, người nước ngoài sống ở Việt Nam và Việt kiều về thăm nhà: hộ chiếu, visa, bản dịch giấy tờ, trao đổi với chủ xe, đọc biển báo, đổ xăng lần đầu."
+title: "Thuê xe máy cho người nước ngoài tại Hà Nội"
+seo_title: "Người nước ngoài thuê xe máy ở Hà Nội cần gì?"
+description: "Chuẩn bị hộ chiếu, đối chiếu giấy phép quốc tế và giấy phép quốc gia, chọn loại xe phù hợp và hẹn nhận xe tại khách sạn ở Hà Nội cho khách nước ngoài."
 lang: vi
 permalink: /thue-xe/khach-quoc-te/
 parent_id: P-THUE-XE
@@ -11,8 +11,8 @@ parent_slug: thue-xe
 child_id: C-THUE-QUOC-TE
 ---
 
-Du khách mới đặt chân tới Hà Nội thường hỏi cùng một câu: giấy tờ của mình có đủ để thuê và tự lái xe máy không? Hub Thuê xe cho khách quốc tế gom các bài trả lời theo hướng thực tế, cho người nước ngoài, người sống lâu ở Việt Nam và cả người Việt từ nước ngoài về thăm nhà.
+Khách nước ngoài nên chuẩn bị hộ chiếu và kiểm tra giấy phép trước khi đặt xe mô tô. Tên trên giấy tờ, thời hạn và hạng xe được phép lái đều cần được đối chiếu. Giấy phép lái ô tô không tự động cho phép lái xe mô tô.
 
-Nội dung đi từ hộ chiếu, visa, bản dịch giấy tờ và cách trao đổi với chủ xe, sang chuyện chạy xe: đọc biển báo và đồng hồ, đổ xăng lần đầu, đội mũ bảo hiểm, dắt xe trong ngõ nhỏ, đi trong mùa mưa, lạc đường thì dừng ở đâu. Ai cần thuê xe máy cho người nước ngoài sẽ thấy buổi nhận xe bớt bỡ ngỡ hơn.
+Nếu sử dụng giấy phép lái xe quốc tế do nước thành viên Công ước Viên 1968 cấp, người lái phải mang theo cả giấy phép quốc gia còn hiệu lực, phù hợp với hạng xe điều khiển. Với trường hợp khác, cần kiểm tra căn cứ công nhận theo [khoản 7 và 8 Điều 57 của Luật Trật tự, an toàn giao thông đường bộ](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf).
 
-Giấy phép lái xe quốc tế hay giấy phép do nước khác cấp có được công nhận hay không là vấn đề pháp lý, và quy định có thể thay đổi. Hãy đối chiếu nguồn chính thức và hỏi cửa hàng về điều kiện nhận xe. Xem thêm [Thủ tục thuê xe](/thue-xe/thu-tuc/) và nhóm [Giấy phép lái xe](/an-toan-phap-ly/giay-phep-lai-xe/).
+Nếu muốn [thuê xe gắn máy 50cc](/bang-gia-xe-50cc/), hãy kiểm tra phân loại thực tế của xe. Khi nhận tại khách sạn, nhờ lễ tân chỉ chỗ được phép dừng và thống nhất chi phí từng chiều với cửa hàng.

@@ -1,8 +1,8 @@
 ---
 layout: category
-title: "Kinh nghiệm - Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Kinh nghiệm thuê và đi xe máy"
-description: "Kinh nghiệm thuê xe máy tại Hà Nội: chọn xe, giấy tờ, đặt cọc, kiểm tra xe và lưu ý khi di chuyển an toàn."
+title: "Kinh nghiệm thuê xe máy tại Hà Nội"
+seo_title: "Kinh nghiệm thuê xe máy Hà Nội từ nhận đến trả"
+description: "Cách chọn xe, so báo giá, chuẩn bị giấy tờ và kiểm tra xe máy khi thuê ở Hà Nội. Lưu ý khi ký biên bản, đổi giờ trả và đối chiếu khoản cọc tại cửa hàng."
 lang: vi
 translation_key: experience
 category: Kinh nghiem
@@ -13,9 +13,7 @@ permalink: /kinh-nghiem/
 {% assign posts = site.posts | where: "lang", "vi" %}
 {% assign business = site.data.business %}
 
-## Kinh nghiệm thuê xe máy tại Hà Nội
-
-Thuê xe máy tại Hà Nội không khó, nhưng nếu bạn nắm trước quy trình và các lưu ý thực tế, chuyến đi sẽ suôn sẻ và tránh được những chi phí hoặc rắc rối không đáng có. Chuyên mục này tổng hợp các bài viết kinh nghiệm của chúng tôi, kèm hướng dẫn chi tiết từ lúc chọn xe đến lúc trả xe.
+Trước khi chọn mẫu xe, hãy ghi giờ dự kiến nhận và trả, số người cùng đi và quãng đường xa nhất trong ngày. Dùng ba thông tin đó để [hỏi thuê xe máy tại Hà Nội](/thue-xe/), sau đó đối chiếu từng khoản trên báo giá với hợp đồng.
 
 ## Bài viết kinh nghiệm
 
@@ -51,14 +49,14 @@ Loại xe quyết định trải nghiệm chuyến đi. Ba câu hỏi giúp bạ
 
 1. **Bạn đã quen lái xe số chưa?** Nếu quen, xe số tiết kiệm xăng và giá thuê thấp. Nếu chưa, chọn xe ga vì thao tác đơn giản hơn.
 2. **Bạn đi quãng đường nào?** Nội thành quãng ngắn: mọi loại xe đều phù hợp, kể cả xe 50cc và xe điện. Chuyến dài liên tục: ưu tiên xe số hoặc xe ga có bình xăng lớn.
-3. **Bạn có giấy phép lái xe không?** Với xe trên 50cc, giấy phép lái xe phù hợp là bắt buộc. Nếu không có, xe 50cc là lựa chọn phù hợp theo quy định hiện hành.
+3. **Bạn có giấy phép lái xe phù hợp không?** Khi chưa có bằng lái, hãy xem [điều kiện điều khiển xe gắn máy 50cc](/bang-gia-xe-50cc/) và kiểm tra phân loại của chiếc xe sẽ nhận.
 
-Chi tiết giá từng nhóm xe xem tại [bảng giá thuê xe máy]({{ '/bang-gia/' | relative_url }}) hoặc các trang [xe số]({{ '/bang-gia-xe-so/' | relative_url }}), [xe ga]({{ '/bang-gia-xe-ga/' | relative_url }}), [xe 50cc]({{ '/bang-gia-xe-50cc/' | relative_url }}), [xe điện]({{ '/bang-gia-xe-dien/' | relative_url }}).
+Để so sánh cùng một kỳ thuê, xem [bảng giá kèm tiền cọc từng loại xe](/bang-gia/).
 
 ## Bước 2: Chuẩn bị giấy tờ
 
-- **Khách Việt Nam:** chứng minh nhân dân hoặc căn cước công dân, kèm giấy phép lái xe phù hợp nếu thuê xe trên 50cc.
-- **Khách nước ngoài:** hộ chiếu, kèm giấy phép lái xe quốc tế hoặc giấy phép lái xe Việt Nam cho xe trên 50cc.
+- **Khách Việt Nam:** thẻ căn cước hoặc căn cước công dân còn hiệu lực, kèm giấy phép lái xe phù hợp nếu thuê xe trên 50cc.
+- **Khách nước ngoài** cần hộ chiếu và giấy phép được công nhận tại Việt Nam nếu loại xe yêu cầu. Xem [hướng dẫn cho người nước ngoài](/thue-xe/khach-quoc-te/).
 - **Độ tuổi:** người thuê cần đủ 18 tuổi trở lên.
 
 Giấy tờ được xuất trình khi nhận xe. Chuẩn bị sẵn giúp bạn nhận xe nhanh, không phải quay lại lấy.
@@ -146,7 +144,7 @@ Có thể phát sinh chi phí theo hợp đồng hoặc thỏa thuận giữa ha
 
 ### Có nên thuê xe số hay xe ga khi chưa quen đường?
 
-Nếu bạn đã quen xe số thì xe số tiết kiệm chi phí hơn. Nếu chưa quen hoặc muốn thao tác đơn giản, xe ga dễ lái hơn trong điều kiện kẹt xe, phải dừng và khởi động liên tục. Bạn có thể so sánh chi tiết hai nhóm xe tại trang [giá thuê xe số]({{ '/bang-gia-xe-so/' | relative_url }}) và [giá thuê xe tay ga]({{ '/bang-gia-xe-ga/' | relative_url }}).
+Nếu bạn đã quen chuyển số bằng chân, hãy thử xe số. Nếu thường dừng và đi tiếp trong phố đông, cân nhắc xe tay ga. Xem [cách so sánh xe số và xe ga](/xe-may/so-sanh-xe/) theo tuyến đi và tư thế ngồi.
 
 ### Tôi muốn đổi loại xe sau khi nhận được sao?
 
@@ -156,7 +154,7 @@ Liên hệ trực tiếp để hỏi; việc đổi xe tùy thuộc vào xe sẵ
 
 Giờ hoạt động 09:00 – 21:00 hằng ngày. Không giao xe máy ngoài giờ hoạt động. Thời gian và chi phí giao nhận cần được xác nhận trước khi đặt xe.
 
-Xem thêm [bảng giá]({{ '/bang-gia/' | relative_url }}), [du lịch Hà Nội bằng xe máy]({{ '/du-lich/' | relative_url }}) hoặc [giới thiệu về Nguyễn Tú]({{ '/gioi-thieu/' | relative_url }}).
+Nếu cần gợi ý cho ngày đầu tiên, xem [lộ trình đi xe máy quanh Hà Nội](/du-lich/) kèm lưu ý về chỗ gửi xe.
 
 <div class="cta-group">
   <a href="{{ '/bai-viet/' | relative_url }}" class="btn btn-outline">Về blog</a>

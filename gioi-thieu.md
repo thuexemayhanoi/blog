@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Giới thiệu - Thuê Xe Máy Hà Nội Nguyễn Tú"
+title: "Cửa hàng cho thuê xe máy Nguyễn Tú tại Hà Nội"
 seo_title: "Giới thiệu dịch vụ cho thuê xe máy Nguyễn Tú"
-description: "Giới thiệu Nguyễn Tú và dịch vụ cho thuê xe máy tại Hà Nội: các loại xe, quy trình thuê, tiền đặt cọc, giao nhận xe và khu vực phục vụ."
+description: "Cửa hàng Nguyễn Tú cho thuê xe máy tại 112 Nguyễn Văn Cừ, Long Biên, Hà Nội. Xem các loại xe, điều kiện nhận xe, giờ mở cửa và cách liên hệ đặt xe."
 lang: vi
 translation_key: about
 permalink: /gioi-thieu/
@@ -55,15 +55,11 @@ Mỗi hình thức thuê phù hợp với một nhóm nhu cầu khác nhau:
 
 1. **Thuê theo ngày:** phù hợp cho du khách đi tham quan 1 đến vài ngày, hoặc người cần xe tạm thời cho công việc phát sinh. Giá theo ngày được tính cho một chu kỳ 24 giờ kể từ thời điểm nhận xe.
 2. **Thuê theo tuần:** phù hợp cho khách công tác, khách du lịch dài ngày hoặc người đang chờ phương tiện cá nhân. Giá theo tuần thường thấp hơn mức giá ngày nhân bảy.
-3. **Thuê theo tháng:** phù hợp cho người sinh sống và làm việc dài hạn tại Hà Nội. Giá theo tháng là mức ưu đãi nhất trong ba hình thức.
+3. **Thuê theo tháng** phù hợp với khách đi làm, đi học thường xuyên. Hãy thỏa thuận ngày kết thúc, cách gia hạn và phạm vi đi lại trước khi ký.
 
-Vài mức giá tham khảo theo bảng giá hiện hành:
+Tra [giá thuê xe máy và tiền cọc theo từng mẫu xe](/bang-gia/) để dự trù số tiền cần chuẩn bị.
 
-- Honda Wave (xe số): 150.000đ/ngày, 700.000đ/tuần, 900.000 – 1.200.000đ/tháng
-- Honda Vision: 200.000đ/ngày, 1.000.000đ/tuần, 1.800.000 – 2.000.000đ/tháng
-- Honda Air Blade: 200.000đ/ngày, 1.000.000đ/tuần, 1.500.000đ/tháng
-- Honda Click / Yamaha Mio: 150.000đ/ngày, 700.000đ/tuần, 900.000 – 1.200.000đ/tháng
-- Xe tay ga 50cc: 200.000đ/ngày; giá tuần, tháng báo giá riêng
+Nếu bạn muốn [thuê xe tay ga 50cc tại Hà Nội](/bang-gia-xe-50cc/), bảng giá có đơn giá ngày. Phí thuê theo tuần và tháng được báo riêng theo lịch nhận, trả.
 
 Đây là giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
 
@@ -74,7 +70,7 @@ Quy trình thuê xe tại Nguyễn Tú gồm các bước sau:
 1. **Liên hệ:** Gọi điện, nhắn tin Zalo hoặc WhatsApp đến Nguyễn Tú để hỏi về loại xe đang sẵn có.
 2. **Chọn xe:** Trao đổi nhu cầu sử dụng, thời gian thuê và khu vực di chuyển để chọn loại xe phù hợp.
 3. **Xác nhận giá và điều kiện:** Xác nhận giá thuê, tiền đặt cọc, thời gian nhận và trả xe, cùng chi phí giao nhận nếu có.
-4. **Chuẩn bị giấy tờ:** Người thuê xuất trình chứng minh nhân dân hoặc căn cước công dân (khách Việt Nam), hộ chiếu (khách nước ngoài). Với xe trên 50cc, người thuê cần có giấy phép lái xe phù hợp.
+4. **Chuẩn bị giấy tờ:** Người thuê xuất trình thẻ căn cước hoặc căn cước công dân còn hiệu lực (khách Việt Nam), hộ chiếu (khách nước ngoài). Với xe trên 50cc, người thuê cần có giấy phép lái xe phù hợp.
 5. **Đặt cọc và nhận xe:** Đặt cọc theo thỏa thuận, kiểm tra tình trạng xe cùng Nguyễn Tú trước khi nhận.
 6. **Trả xe:** Trả xe đúng giờ tại địa điểm đã thỏa thuận; tiền đặt cọc được hoàn trả theo điều khoản hợp đồng sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan.
 
@@ -133,16 +129,16 @@ Một số điểm cần nhớ khi sử dụng dịch vụ:
 - Chấp hành luật giao thông: đội mũ bảo hiểm, chạy đúng làn, không vượt đèn đỏ.
 - Không cho người khác điều khiển xe trong thời gian thuê.
 - Trả xe đúng giờ. Nếu cần trả muộn, hãy báo trước với Nguyễn Tú để xác nhận lại thời gian và chi phí phát sinh (nếu có) theo hợp đồng hoặc thỏa thuận.
-- Bảo hiểm xe máy do người thuê tự mua. Nguyễn Tú không cung cấp bảo hiểm cho người thuê.
+- Kiểm tra thông tin trên chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc của xe trước khi nhận.
 - Báo ngay cho Nguyễn Tú nếu xe gặp sự cố kỹ thuật trong thời gian thuê.
 
-Ngoài ra, bạn có thể tham khảo thêm các bài viết trong [cẩm nang thuê xe máy]({{ '/thue-xe/' | relative_url }}) và [du lịch Hà Nội bằng xe máy]({{ '/du-lich/' | relative_url }}) để chuẩn bị tốt hơn cho chuyến đi.
+Tham khảo [cách đặt thuê xe máy ở Hà Nội](/thue-xe/) khi chưa xác định được giờ nhận hoặc loại xe.
 
 ## Câu hỏi thường gặp
 
 ### Tôi cần giấy tờ gì để thuê xe?
 
-Khách Việt Nam cần chứng minh nhân dân hoặc căn cước công dân. Khách nước ngoài cần hộ chiếu. Với các loại xe trên 50cc, bạn cần có giấy phép lái xe phù hợp theo quy định.
+Khách Việt Nam cần thẻ căn cước hoặc căn cước công dân còn hiệu lực. Khách nước ngoài cần hộ chiếu. Với các loại xe trên 50cc, bạn cần có giấy phép lái xe phù hợp theo quy định.
 
 ### Thời gian thuê tối thiểu là bao lâu?
 
@@ -158,7 +154,7 @@ Mức tham khảo từ 2.000.000đ đến 5.000.000đ tùy loại xe. Mức chí
 
 ### Xe có bảo hiểm không?
 
-Người thuê tự mua bảo hiểm xe máy cho bản thân. Nguyễn Tú không cung cấp bảo hiểm.
+Giá thuê không bao gồm bảo hiểm tai nạn hoặc vật chất tự nguyện. Hãy đối chiếu chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc của xe khi bàn giao.
 
 ### Tôi có thể hủy lịch đặt xe không?
 
@@ -176,7 +172,7 @@ Khi cần thuê xe máy tại Hà Nội, hãy liên hệ trực tiếp:
 - **WhatsApp:** [Nhắn tin qua WhatsApp]({{ business.contact.whatsapp }})
 - **Google Maps:** [Xem vị trí trên bản đồ]({{ business.contact.maps }})
 
-Bạn cũng có thể xem [bảng giá thuê xe máy]({{ '/bang-gia/' | relative_url }}) hoặc đọc [hướng dẫn liên hệ và đặt xe]({{ '/lien-he/' | relative_url }}) để biết thêm chi tiết.
+Gửi giờ nhận, giờ trả và loại xe cần thuê qua [trang liên hệ Nguyễn Tú](/lien-he/).
 
 <div class="cta-group">
   <a href="{{ business.contact.phone_uri }}" class="btn btn-primary">Gọi {{ business.contact.phone }}</a>

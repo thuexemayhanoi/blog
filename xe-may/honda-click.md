@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Honda Click - Xe máy & dòng xe"
-seo_title: "Honda Click: xe ga nhỏ cho phố cổ và ngõ hẹp"
+seo_title: "Thuê Honda Click đi phố, thử cốp và tay lái"
 description: "Honda Click qua tình huống thật: đi chợ, chở người, người thấp hay mới chuyển từ xe số, chở đồ dịp Tết, gió ngang trên cầu, kèm so sánh với Yamaha Mio và Wave."
 lang: vi
 permalink: /xe-may/honda-click/
@@ -20,4 +20,6 @@ Honda Click hay xuất hiện khi bạn cần một chiếc xe ga chui được 
 
 Cũng có những bài đặt Click cạnh Yamaha Mio hay cạnh Wave để bạn thấy khác biệt thay vì chỉ nghe tên xe, cùng các câu hỏi thận trọng như gió ngang trên cầu Nhật Tân có làm xe nhẹ bị lạng không.
 
-Để so tiếp, mở [Honda Vision](/xe-may/honda-vision/); muốn nhìn rộng về kiểu xe, xem [Xe tay ga](/xe-may/xe-ga/). Xe đang có và giá thuê, bạn xác nhận qua [liên hệ](/lien-he/).
+Khi ở nhà trong ngõ, thử dắt Click qua khoảng trống hẹp tương tự cửa nhà. Gập chân chống, giữ tay phanh và xem gương có vướng không. Bạn có thể đối chiếu với [Honda Vision](/xe-may/honda-vision/) về tư thế ngồi và khoảng để chân.
+
+Trong bảng giá, Honda Click và Yamaha Mio dùng chung một dòng. Nếu cần đúng Honda Click, hãy [xác nhận mẫu xe theo ngày nhận](/lien-he/) trước khi đến.

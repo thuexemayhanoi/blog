@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Phố cổ Hoàn Kiếm - Du lịch Hà Nội"
-seo_title: "Phố cổ Hoàn Kiếm bằng xe máy: gửi xe và dạo phố"
-description: "Chỗ gửi xe quanh Hồ Gươm rồi đi bộ, phố đi bộ cuối tuần, khung giờ nên tránh chạy xe trong phố cổ, chợ hoa, phố đèn lồng dịp Tết, phở, bún chả và chợ Đồng Xuân."
+title: "Thuê xe máy đi Phố Cổ và Hoàn Kiếm"
+seo_title: "Thuê xe máy đi Phố Cổ Hà Nội, nhận và gửi xe"
+description: "Kinh nghiệm hẹn giao xe máy gần khách sạn ở Phố Cổ Hà Nội, tìm chỗ gửi xe quanh Hồ Gươm và chọn đoạn đi bộ khi đến các phố hạn chế phương tiện."
 lang: vi
 permalink: /du-lich/pho-co/
 parent_id: P-DU-LICH
@@ -15,4 +15,6 @@ Phố cổ Hoàn Kiếm hợp với người thích đi chậm: ngõ nhỏ, hàn
 
 Nội dung còn trải theo mùa và nhu cầu: chợ hoa, phố đèn lồng dịp Tết, đêm giao thừa quanh hồ, mùa thu, mùa đông, rồi chuyện ăn phở, bún chả, ghé chợ Đồng Xuân. Có bài riêng cho người đi cùng người lớn tuổi hay bạn nước ngoài. Lịch phố đi bộ và sự kiện do bên tổ chức công bố, có thể đổi, nên xem thông báo mới nhất trước khi đi.
 
-Từ đây có thể sang [Hồ Tây & lân cận](/du-lich/ho-tay/) hoặc qua cầu đến [Long Biên & Gia Lâm](/du-lich/long-bien/). Cần xe cho buổi dạo phố, hãy hỏi cửa hàng Nguyễn Tú ở Long Biên qua trang [liên hệ](/lien-he/).
+Muốn thuê xe máy gần Hồ Gươm, hãy hỏi lễ tân xem xe có thể dừng trước cửa khách sạn vào giờ nhận hay không. Nếu ở trong ngõ nhỏ, hãy [hẹn điểm giao xe ở Hoàn Kiếm](/thue-xe/thue-theo-dia-diem/) bằng ghim bản đồ và xác nhận phí hai chiều trước khi đặt.
+
+Nếu chỉ đi vài phố liền nhau, bạn có thể đi bộ. Xe hữu ích hơn khi nối chuyến từ [Long Biên](/du-lich/long-bien/) đến khu vực hồ rồi tiếp tục sang Văn Miếu hoặc Hồ Tây.

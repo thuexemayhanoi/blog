@@ -10,7 +10,7 @@ layout: default
     {%- comment -%} Không in mô tả hai lần khi thân bài trùng đúng câu mô tả. {%- endcomment -%}
     {%- assign lead_body = content | strip_html | normalize_whitespace | strip -%}
     {%- assign lead_desc = page.description | default: '' | normalize_whitespace | strip -%}
-    {% if page.description and lead_body != lead_desc %}
+    {% if page.description and lead_body != lead_desc and page.rental_category == nil %}
     <p class="page-description">{{ page.description }}</p>
     {% endif %}
     

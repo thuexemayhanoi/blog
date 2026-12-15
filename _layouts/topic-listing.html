@@ -31,8 +31,8 @@ Lọc bài qua child_id (frontmatter hoặc factory-map), 24 bài/trang, không 
       ]
     }
     </script>
-    <h1>{{ tl_child.t | default: page.title | split: ' - ' | first }}</h1>
-    <p class="page-description">Trang {{ page.page_num }} / {{ page.total_pages }}.</p>
+    <h1>{{ tl_child.t | default: page.title | split: ' - ' | first }}, trang {{ page.page_num }}</h1>
+    <p class="page-description">Danh sách gồm {{ page.total_pages }} trang.</p>
     {% assign offset = page.page_num | minus: 1 | times: page.page_size %}
     {% assign limit_to = offset | plus: page.page_size %}
     <div class="post-grid">

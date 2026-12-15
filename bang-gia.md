@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "Bảng giá thuê xe máy Hà Nội - Thuê Xe Máy Hà Nội Nguyễn Tú"
-description: "Bảng giá thuê xe máy tại Hà Nội theo ngày, tuần và tháng. Giá tham khảo các dòng xe số, xe ga và hướng dẫn đặt cọc, giao nhận từ Nguyễn Tú."
+title: "Bảng giá thuê xe máy Hà Nội"
+description: "Tra giá thuê xe máy tại Hà Nội theo ngày, tuần, tháng và tiền cọc từng dòng xe. Tính thử chi phí thuê Honda Wave, Vision, Air Blade hoặc xe tay ga 50cc."
+seo_title: "Bảng giá thuê xe máy Hà Nội ngày, tuần, tháng"
 lang: vi
 translation_key: pricing
 permalink: /bang-gia/
@@ -11,7 +12,7 @@ pricing_table: true
 {% assign pricing = site.data.pricing %}
 {% assign business = site.data.business %}
 
-## Bảng giá thuê xe máy tại Hà Nội
+## Thuê xe máy một ngày, một tuần hay một tháng hết bao nhiêu?
 
 {% comment %} Trả lời nhanh (TF1-B2, 2026-11-21): khoảng giá tính từ _data/pricing.yml, không gõ tay số — bảng giá đổi thì câu này đổi theo. {% endcomment %}
 {%- assign qa_day = "" | split: "" -%}{%- assign qa_week = "" | split: "" -%}{%- assign qa_month = "" | split: "" -%}
@@ -22,19 +23,11 @@ pricing_table: true
 {%- endfor -%}
 {%- assign qa_day = qa_day | sort -%}{%- assign qa_week = qa_week | sort -%}{%- assign qa_month = qa_month | sort %}
 
-**Trả lời nhanh:** giá thuê xe máy tại Nguyễn Tú từ {% include vnd.html n=qa_day.first %}đ đến {% include vnd.html n=qa_day.last %}đ một ngày tùy dòng xe; thuê theo tuần từ {% include vnd.html n=qa_week.first %}đ và theo tháng từ {% include vnd.html n=qa_month.first %}đ. Tiền đặt cọc là khoản riêng, từ {% include vnd.html n=pricing.deposit_policy.min %}đ đến {% include vnd.html n=pricing.deposit_policy.max %}đ tùy loại xe. Xe máy điện và xe đạp điện được báo giá khi liên hệ.
+Giá thuê xe máy tại Nguyễn Tú từ {% include vnd.html n=qa_day.first %}đ đến {% include vnd.html n=qa_day.last %}đ một ngày tùy dòng xe; thuê theo tuần từ {% include vnd.html n=qa_week.first %}đ và theo tháng từ {% include vnd.html n=qa_month.first %}đ. Tiền đặt cọc là khoản riêng, từ {% include vnd.html n=pricing.deposit_policy.min %}đ đến {% include vnd.html n=pricing.deposit_policy.max %}đ tùy loại xe. Xe máy điện và xe đạp điện được báo giá khi liên hệ.
 
-Tất cả mức giá trong trang này được niêm yết bằng Đồng Việt Nam (VND). Đây là bảng giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
+Một ngày thuê tính đủ 24 giờ kể từ khi nhận xe. Nếu lịch trình kéo dài qua cuối tuần, hãy nhập tổng số ngày vào công cụ rồi hỏi thêm chi phí giao nhận tại [điểm hẹn của bạn](/thue-xe/thue-theo-dia-diem/).
 
-Bảng giá được chia theo ba hình thức thuê chính:
-
-- **Theo ngày:** tính cho một chu kỳ 24 giờ kể từ thời điểm nhận xe, phù hợp với chuyến đi ngắn hoặc nhu cầu tạm thời.
-- **Theo tuần:** tính cho 7 ngày liên tiếp, phù hợp với khách công tác hoặc du lịch dài ngày.
-- **Theo tháng:** tính cho 30 ngày, dành cho người sinh sống và làm việc dài hạn tại Hà Nội.
-
-Thời gian thuê tối thiểu là 1 ngày. Mức giá theo tuần và theo tháng thấp hơn so với giá ngày nhân số ngày tương ứng.
-
-## Tính giá thuê nhanh
+## Cách ước tính chi phí cho chuyến đi
 
 Sử dụng công cụ tính giá bên dưới để ước tính chi phí thuê theo loại xe và thời gian. Kết quả chỉ mang tính tham khảo; giá cuối cùng luôn được xác nhận trực tiếp khi đặt xe.
 
@@ -60,7 +53,7 @@ Chi tiết từng dòng xe ga được cập nhật tại trang [giá thuê xe t
 
 ### Xe 50cc
 
-Xe 50cc nhẹ nhàng, dung tích xi-lanh nhỏ, dễ điều khiển, thường được du khách nước ngoài lựa chọn cho các chuyến đi ngắn trong nội thành. Giá thuê theo ngày tham khảo của xe tay ga 50cc là 200.000đ; giá theo tuần và theo tháng được báo riêng, vui lòng liên hệ Nguyễn Tú để biết giá hiện tại, vì mức giá phụ thuộc vào mẫu xe sẵn có.
+Giá ngày áp dụng cho xe tay ga 50cc. Nếu bạn cần xe theo tuần hoặc tháng, cửa hàng báo giá riêng. Máy tính chỉ ước lượng theo giá ngày khi chưa có giá trọn kỳ.
 
 {% include pricing-rate-table.html category="Xe 50cc" title="Bảng giá Xe 50cc" %}
 
@@ -80,18 +73,18 @@ Muốn chọn kỳ hạn phù hợp, bạn có thể đọc thêm:
 - Kinh nghiệm thuê [theo tuần]({{ '/thue-xe/thue-tuan/' | relative_url }}).
 - Kinh nghiệm thuê [theo tháng]({{ '/thue-xe/thue-thang/' | relative_url }}).
 
-## Loại hình thuê
+## Ví dụ tính chi phí thuê Honda Wave trong 5 ngày
 
-{% comment %} Hình thức thuê lấy từ _data/pricing.yml (rental_types chỉ có tên, không có mô tả): in danh sách thay vì H4 + đoạn rỗng (nhảy cấp H2->H4). {% endcomment %}
-<ul class="rental-types">
-  {% for rental in pricing.rental_types %}
-  <li class="rental-type"><strong>{{ rental.name }}</strong>{% if rental.description %}: {{ rental.description }}{% endif %}</li>
-  {% endfor %}
-</ul>
+{% assign wave = pricing.vehicles | where: "id", "honda-wave" | first %}
+{% assign five_days = wave.rates.day.min | times: 5 %}
+
+Tính theo ngày, 5 ngày thuê Honda Wave có giá tham khảo **{% include vnd.html n=five_days %}đ**. Giá tuần là **{% include vnd.html n=wave.rates.week.min %}đ**. Hãy hỏi cửa hàng có áp dụng gói tuần cho lịch của bạn hay không, nhất là khi dự định trả xe sớm hoặc đi ngoài thành phố.
+
+Chi phí chuyến đi còn có xăng, gửi xe và phí giao nhận nếu có. Để tính số tiền cần chuẩn bị khi nhận xe, hãy tính riêng khoản cọc dưới đây.
 
 ## Tiền đặt cọc
 
-Mọi hợp đồng thuê xe đều có tiền đặt cọc. Mức tham khảo từ 2.000.000đ đến 5.000.000đ tùy loại xe. Tiền cọc được hoàn trả theo điều khoản hợp đồng sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan.
+Mọi hợp đồng thuê xe đều có tiền đặt cọc. Xem [cách ghi biên nhận và đối chiếu khi hoàn cọc](/thue-xe/dat-coc/).
 
 Tiền đặt cọc tham khảo theo dòng xe (khoản riêng, không tính vào giá thuê):
 
@@ -115,16 +108,16 @@ Hai nguyên tắc về giao nhận:
 
 ## Trả xe và phí trả muộn
 
-Vui lòng trả xe đúng thời gian đã thỏa thuận. Nếu cần trả muộn hoặc kéo dài thời gian thuê, hãy liên hệ Nguyễn Tú sớm để xác nhận lịch xe và chi phí phát sinh (nếu có) theo hợp đồng hoặc thỏa thuận giữa hai bên.
+Trả xe trễ tính phí 20.000đ mỗi giờ. Trễ quá 6 tiếng tính thêm một ngày thuê. Nếu cần đổi lịch, hãy liên hệ trước giờ hẹn để xác nhận tình trạng xe và thời gian gia hạn.
 
 ## Bảo hiểm
 
-Bảo hiểm xe máy do người thuê tự mua. Nguyễn Tú không cung cấp bảo hiểm cho người thuê. Bạn nên cân nhắc mua bảo hiểm du lịch hoặc bảo hiểm tai nạn phù hợp trước khi sử dụng dịch vụ.
+Giá thuê không bao gồm bảo hiểm tai nạn hoặc vật chất tự nguyện. Khi nhận xe, bạn nên đối chiếu chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc với biển số xe.
 
 ## Lưu ý quan trọng
 
 - Tất cả giá đều là giá tham khảo và có thể thay đổi tùy theo tình trạng xe.
-- Giấy tờ cần thiết: chứng minh nhân dân hoặc căn cước công dân (khách Việt Nam), hộ chiếu (khách nước ngoài); giấy phép lái xe phù hợp với xe trên 50cc.
+- Giấy tờ cần thiết: thẻ căn cước hoặc căn cước công dân còn hiệu lực (khách Việt Nam), hộ chiếu (khách nước ngoài); giấy phép lái xe phù hợp với xe trên 50cc.
 - Người thuê đủ 18 tuổi trở lên.
 - Không sử dụng xe vào mục đích trái pháp luật, không cho người khác điều khiển xe trong thời gian thuê.
 - Vui lòng xác nhận giá cuối cùng và tình trạng xe trực tiếp với Nguyễn Tú trước khi đặt xe.
@@ -138,15 +131,15 @@ Không. Đây là giá tham khảo. Giá thực tế, tình trạng xe, tiền �
 
 ### Tôi nên thuê theo ngày hay theo tuần?
 
-Nếu thuê từ 5 – 7 ngày trở lên, giá theo tuần thường rẻ hơn thuê lẻ từng ngày. Với nhu cầu trên một tháng, giá theo tháng là mức kinh tế nhất. Hãy liên hệ để được báo giá theo thời gian cụ thể.
+Hãy so tổng tiền cho đúng lịch nhận và trả. Xe số và một số xe ga có giá tuần công khai. Riêng xe tay ga 50cc cần hỏi giá tuần trực tiếp.
 
 ### Tiền đặt cọc bao nhiêu và khi nào được hoàn?
 
-Mức tham khảo 2.000.000 – 5.000.000đ tùy loại xe. Tiền cọc được hoàn trả theo điều khoản hợp đồng sau khi bạn bàn giao xe và hoàn thành các nghĩa vụ liên quan.
+Mức tham khảo {% include vnd-range.html min=pricing.deposit_policy.min max=pricing.deposit_policy.max %} tùy loại xe. {{ pricing.deposit_policy.refund }}
 
 ### Trả xe muộn bị tính thế nào?
 
-Nếu dự kiến trả xe muộn, hãy liên hệ cửa hàng trước giờ hẹn. Thời gian gia hạn và chi phí phát sinh (nếu có) cần được xác nhận theo hợp đồng hoặc thỏa thuận giữa hai bên.
+Ví dụ, nếu bạn trả lúc 17 giờ thay vì 15 giờ như đã hẹn, tiền trễ hai giờ là 40.000đ. Hãy báo sớm cho cửa hàng nếu có thay đổi.
 
 ### Có phát sinh chi phí khác không?
 

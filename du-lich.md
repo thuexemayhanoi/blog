@@ -1,7 +1,7 @@
 ---
 layout: category
-title: "Du lịch - Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Du lịch Hà Nội bằng xe máy: lộ trình và kinh nghiệm"
+title: "Du lịch Hà Nội bằng xe máy"
+seo_title: "Du lịch Hà Nội bằng xe máy, lộ trình và chỗ gửi"
 description: "Khám phá Hà Nội trên hai bánh: Phố Cổ, Hồ Tây, Ba Đình, Long Biên, chuyến đi ngày tới Sóc Sơn, Ba Vì, kèm mẹo về giờ cao điểm, đỗ xe và thời tiết từng mùa."
 lang: vi
 translation_key: travel
@@ -13,9 +13,7 @@ permalink: /du-lich/
 {% assign posts = site.posts | where: "lang", "vi" %}
 {% assign business = site.data.business %}
 
-## Du lịch Hà Nội bằng xe máy
-
-Hà Nội là thành phố phù hợp để khám phá bằng xe máy: các điểm tham quan nằm rải rác nhưng không quá xa nhau, phố xá hẹp nơi ô tô khó luồn, và nhịp sống đường phố là một phần của trải nghiệm. Thuê một chiếc xe máy cho phép bạn chủ động thời gian, dừng lại ở bất kỳ quán cà phê hay gánh hàng rong nào mình thích.
+Nếu ở gần Hồ Gươm, bạn có thể đi bộ giữa các điểm trong Phố Cổ và dành ngày thuê xe cho những chặng xa hơn như Hồ Tây và Long Biên. Hãy đánh dấu chỗ gửi xe cùng giờ hẹn trả trước khi [chọn xe máy cho một ngày đi chơi](/thue-xe/thue-ngay/).
 
 Chuyên mục này tổng hợp các bài viết du lịch của chúng tôi, kèm cẩm nang thiết thực khi di chuyển trong Hà Nội trên hai bánh.
 
@@ -90,7 +88,7 @@ Với các tuyến dài, hãy báo trước khi thuê xe để được tư vấ
 ## Kinh nghiệm di chuyển trong Hà Nội
 
 - **Giờ cao điểm:** 07:00 – 08:30 và 17:00 – 19:00, các tuyến chính như Nguyễn Văn Cừ, Chương Dương, Giải Phóng rất đông. Nếu chỉ đi tham quan, hãy tránh các khung giờ này.
-- **Đỗ xe:** hầu hết vỉa hè khu trung tâm có người trông giữ xe, phí vài nghìn đồng mỗi lượt. Không đỗ xe trước cửa nhà dân, trước lối đi.
+- **Gửi xe.** Tìm điểm trông giữ được phép hoạt động. Hỏi giá, giờ đóng cửa và giữ vé đến khi nhận lại xe.
 - **Đèn đỏ và làn đường:** chấp hành tín hiệu đèn, chạy đúng làn, giữ bên phải. Nhiều đoạn có làn dành riêng cho xe buýt.
 - **Thời tiết:** Hà Nội mùa hè nóng và có mưa rào chiều, mùa đông lạnh và ẩm. Mang theo áo mưa gấp gọn và kiểm tra dự báo trước khi đi cả ngày.
 - **Bản đồ:** dùng ứng dụng bản đồ để định vị; tên đường dài dễ nhầm giữa các đoạn, hỏi thêm người dân khi cần.
@@ -122,7 +120,7 @@ Giao thông Hà Nội sau 21:00 vắng hơn nhưng vẫn có một số điểm 
 
 ## Nghỉ ngơi và ăn uống trên đường
 
-Một trong những lợi ích của xe máy là dừng được ở mọi nơi. Khắp Hà Nội có quán cà phê, trà đá vỉa hè và hàng ăn nhỏ. Khi dừng nghỉ, nhớ đỗ xe gọn gàng nơi có người trông giữ, khóa cổ xe và mang theo tư trang. Uống đủ nước vào mùa hè, và nên ăn sáng trước khi khởi hành chuyến dài.
+Khi ghé quán ăn, hãy hỏi chủ quán chỗ để xe và xem biển cấm dừng, đỗ trước khi tấp vào. Đừng chắn lối đi bộ hoặc lối ra vào của nhà dân.
 
 ## Chuẩn bị cho chuyến đi trên xe máy
 
@@ -147,7 +145,7 @@ Trước khi thuê xe để du lịch, hãy xác nhận với Nguyễn Tú:
 
 Giờ hoạt động 09:00 – 21:00 hằng ngày. Không giao xe máy ngoài giờ hoạt động. Thời gian và chi phí giao nhận cần được xác nhận trước khi đặt xe.
 
-Xem thêm [bảng giá thuê xe máy]({{ '/bang-gia/' | relative_url }}), [cẩm nang thuê xe]({{ '/thue-xe/' | relative_url }}) hoặc [giới thiệu về Nguyễn Tú]({{ '/gioi-thieu/' | relative_url }}).
+Trước khi chốt ngày đi, xem [bảng giá thuê xe máy theo từng dòng xe](/bang-gia/) để dành ngân sách cho xăng và gửi xe.
 
 <div class="cta-group">
   <a href="{{ '/bai-viet/' | relative_url }}" class="btn btn-outline">Về blog</a>

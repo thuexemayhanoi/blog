@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Đặt cọc & giữ giấy tờ - Thuê xe máy Hà Nội"
-seo_title: "Đặt cọc khi thuê xe máy: giữ giấy tờ và nhận lại cọc"
-description: "Khoản cọc dùng để làm gì, chuyển qua ví hay mã QR ra sao, biên nhận cần ghi những gì, hỏi gì khi tiệm muốn giữ thẻ ngân hàng và dấu hiệu lừa đảo cần tránh."
+title: "Tiền cọc thuê xe máy và cách nhận lại cọc"
+seo_title: "Tiền cọc thuê xe máy và cách đối chiếu khi trả"
+description: "Nguyễn Tú có cho thuê xe máy không cọc không? Xem khoản cọc từng loại xe, việc đối chiếu giấy tờ gốc, cách lưu biên nhận và kiểm tra khi trả xe."
 lang: vi
 permalink: /thue-xe/dat-coc/
 parent_id: P-THUE-XE
@@ -11,8 +11,8 @@ parent_slug: thue-xe
 child_id: C-THUE-DAT-COC
 ---
 
-Đưa tiền hay đưa giấy tờ ngay trước khi cầm chìa là lúc nhiều người thuê xe thấy lăn tăn nhất. Hub Đặt cọc & giữ giấy tờ giúp bạn hiểu khoản đặt cọc khi thuê xe máy dùng để làm gì, tiệm có thể giữ lại bằng hình thức nào và khi nào bạn nhận lại.
+**Nguyễn Tú yêu cầu đặt cọc với mọi hợp đồng thuê xe.** Cửa hàng xem và chụp giấy tờ để đối chiếu khi nhận xe, không giữ bản gốc giấy tờ tùy thân của khách. Nếu bạn tìm chỗ thuê xe máy không cọc, hãy lưu ý điều kiện này trước khi đến.
 
-Phần lớn bài là các tình huống cụ thể: chuyển cọc qua ví điện tử hay mã QR, người thân chuyển hộ, chuyển trùng, biên nhận nên có những dòng nào, vì sao đừng ký khi biên nhận còn trống, và nếu tiệm đề nghị giữ thẻ ngân hàng thì nên hỏi gì. Một nhóm bài khác nói về dấu hiệu lừa đảo: ảnh xe lấy từ nơi khác, đường link lạ, bị hỏi mã OTP, bị giục chuyển tiền ngay.
+Khoản cọc tách riêng khỏi tiền thuê. Xem [bảng cọc theo từng dòng xe](/bang-gia/) và xác nhận lại mức cụ thể khi chọn xe. Nếu đổi mẫu ngay tại quầy, cần cập nhật cả số tiền lẫn biển số trên biên nhận.
 
-Hình thức giữ giấy tờ và điều kiện nhận lại cọc có thể khác nhau giữa các cửa hàng, nên hãy hỏi rõ và lưu lại bằng tin nhắn. Cần mức giá thì xem [Bảng giá](/bang-gia/); việc đối chiếu khoản bị trừ lúc trả xe nằm ở [Nhận xe & trả xe](/thue-xe/nhan-tra-xe/).
+Giữ lại chứng từ thanh toán, ảnh hiện trạng và bản ghi có đủ ngày giờ. Khi trả xe, đối chiếu từng mục với [biên bản nhận xe](/thue-xe/nhan-tra-xe/). Tiền cọc được hoàn theo hợp đồng sau khi bàn giao xe và hoàn thành các nghĩa vụ liên quan. Nếu có khoản khấu trừ, đề nghị ghi rõ lý do, số tiền và phần còn lại.

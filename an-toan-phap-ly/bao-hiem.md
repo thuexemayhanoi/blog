@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Bảo hiểm xe máy - An toàn & pháp lý"
-seo_title: "Bảo hiểm xe máy: bắt buộc, tự nguyện và bồi thường"
+seo_title: "Bảo hiểm xe máy thuê, kiểm tra gì khi nhận xe?"
 description: "Phân biệt bảo hiểm trách nhiệm dân sự với bảo hiểm vật chất, tai nạn; nhận biết giấy chứng nhận thật, lưu bản điện tử và làm hồ sơ bồi thường sau va chạm."
 lang: vi
 permalink: /an-toan-phap-ly/bao-hiem/
@@ -13,7 +13,7 @@ child_id: C-BAO-HIEM
 
 Va chạm nhỏ ở ngã tư, hai bên dừng giữa đường, và câu hỏi tiếp theo là giấy bảo hiểm đâu, ai chi trả phần nào. Cụm bảo hiểm xe máy này trả lời trước: trách nhiệm dân sự khác gì bảo hiểm vật chất hay tai nạn; mua ở đâu, phân biệt giấy chứng nhận thật với loại bán dạo, lưu bản điện tử thế nào.
 
-Thuê xe ở Nguyễn Tú? Cửa hàng không kèm bảo hiểm cho người thuê; trước khi nhận xe, hãy hỏi rõ trách nhiệm khi xe hỏng hay mất qua [trang liên hệ](/lien-he/).
+Giá thuê tại Nguyễn Tú không bao gồm bảo hiểm tai nạn hoặc vật chất tự nguyện. Khi [kiểm tra xe lúc bàn giao](/thue-xe/nhan-tra-xe/), hãy đối chiếu chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc với chiếc xe bạn nhận.
 
 Sau tai nạn, các bài đi tiếp sang hồ sơ bồi thường, giám định thiệt hại, cách khiếu nại khi bị từ chối, và khác biệt giữa xe máy điện với xe đạp điện.
 

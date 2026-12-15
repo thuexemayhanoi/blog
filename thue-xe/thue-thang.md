@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Thuê xe theo tháng - Thuê xe máy Hà Nội"
-seo_title: "Thuê xe máy theo tháng: kinh nghiệm cho người ở lâu"
-description: "Dành cho người ở trọ, sinh viên, dân văn phòng hay người chờ đổi xe mới: chọn xe số hay xe ga đi làm, giữ xe qua đêm, sạc xe điện và khoản chi ngoài tiền thuê."
+title: "Thuê xe máy theo tháng ở Hà Nội"
+seo_title: "Thuê xe máy theo tháng Hà Nội, giá và điều kiện"
+description: "So sánh giá thuê xe máy tháng ở Hà Nội cho sinh viên, người đi làm và khách ở dài ngày. Xem tiền cọc, cách tính ngày lẻ, gia hạn và trả trước hạn."
 lang: vi
 permalink: /thue-xe/thue-thang/
 parent_id: P-THUE-XE
@@ -12,8 +12,12 @@ child_id: C-THUE-THANG
 pricing_table: true
 ---
 
-Đi làm mỗi ngày, đưa con đến trường, chạy lịch gặp khách: khi chiếc xe máy gắn với nhịp sống hằng ngày thì thuê xe theo tháng thực tế hơn nhiều so với tính từng ngày lẻ. Hub này viết cho người ở lại Hà Nội đủ lâu để cần một phương tiện ổn định.
+Khi thuê để đi học hoặc đi làm, hãy ghi ngày nhận và ngày cuối cùng cần xe. Nếu bắt đầu thực tập giữa tháng, bạn nên xác nhận mốc kết thúc ghi trong hợp đồng, nhất là khi tháng sau có ít ngày hơn.
 
-Bạn sẽ gặp bài dành cho người ở trọ, sinh viên, nhân viên văn phòng, người giao hàng, thợ dịch vụ, công nhân khu công nghiệp và cả người đang chờ đổi xe mới. Nội dung xoay quanh việc dài hơi: chọn xe số hay xe ga cho quãng đường đi làm, giữ xe qua đêm ở nhà trọ, sạc xe điện ở đâu, khoản chi ngoài tiền thuê, và giữ hay trả xe khi về quê dịp Tết. Với người thuê xe máy theo tháng, chi tiết nhỏ mới quyết định sự dễ chịu.
+**Cùng một giá ngày chưa chắc cùng giá tháng.** So hai dòng Vision và Air Blade trong bảng bên dưới, rồi xem khoản cọc cần chuẩn bị cho từng xe. Nếu muốn [thuê xe 50cc theo tháng](/bang-gia-xe-50cc/), hãy gửi lịch để nhận báo giá riêng.
 
-Hồ sơ, tiền cọc và điều kiện nhận xe cho kỳ thuê dài có thể khác thuê ngắn ngày, nên hãy hỏi rõ trước. Phần liên quan nằm ở [Thủ tục thuê xe](/thue-xe/thu-tuc/) và [Đặt cọc & giữ giấy tờ](/thue-xe/dat-coc/).
+Trước khi ký, bạn nên thống nhất ba việc.
+
+- Hỏi ai liên hệ bảo dưỡng, nơi kiểm tra xe và cách báo khi xe có dấu hiệu bất thường.
+- Chốt phạm vi di chuyển. Gói tháng áp dụng trong thành phố theo thỏa thuận, đi xa cần báo tuyến và hỏi lại giá.
+- Chọn kỳ thuê sát lịch thực tế. Nguyễn Tú không hoàn tiền cho phần thời gian trả trước hạn đã ký. Nếu muốn ở thêm, hãy báo trước và [xác nhận gia hạn bằng văn bản](/thue-xe/thu-tuc/).

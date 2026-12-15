@@ -1,8 +1,8 @@
 ---
 layout: topic
-title: "Xe máy điện - Xe máy & dòng xe"
-seo_title: "Thuê xe máy điện: tính pin, sạc và quãng đường"
-description: "Ước lượng pin cho cả ngày, vì sao dốc, kẹt xe, chở nặng hay mưa làm quãng đi thực tế lệch thông số, cùng lưu ý sạc ở nhà trọ, hầm chung cư, trạm công cộng."
+title: "Xe máy điện đi được bao xa khi thuê ở Hà Nội?"
+seo_title: "Thuê xe máy điện, tính quãng đường và chỗ sạc"
+description: "Cách dự trù lượng pin khi thuê xe máy điện ở Hà Nội. Tính cả lượt về, điểm dừng, tải chở và kiểm tra nơi sạc pin tại khách sạn hoặc nhà trọ."
 lang: vi
 permalink: /xe-may/xe-dien/
 parent_id: P-XE-MAY
@@ -11,8 +11,8 @@ parent_slug: xe-may
 child_id: C-XE-DIEN
 ---
 
-Hết pin giữa đường là nỗi lo lớn nhất khi thuê xe máy điện, và phần lớn bài ở đây sinh ra để bạn bớt lo chuyện đó. Cụm bài xoay quanh việc tính pin cho một ngày đi: đường đê dài, dốc cầu vượt, kẹt xe giờ cao điểm, chở nặng hay đi trong mưa đều làm quãng đường thật khác con số trên giấy. Bên cạnh là các bài về sạc ở nhà trọ, hầm chung cư, trạm công cộng và những lưu ý an toàn như để pin nguội trước khi cắm hoặc xử lý khi sạc mãi không đầy.
+Lấy tổng quãng đường đi và về, cộng các điểm rẽ, rồi dự phòng cho đoạn phải đi vòng. Ví dụ, từ nhà đến nơi làm việc 9 km, ghé siêu thị thêm 4 km trên đường về thì cả ngày bạn đi khoảng 22 km. Hãy hỏi xe còn bao nhiêu pin và quãng đường thực tế với số người cùng đi.
 
-Hub hợp với người đi làm hằng ngày, người dạo quanh hồ, người ra sân bay đón khách, và cả ai còn lăn tăn giữa xe điện với xe xăng. Giá thuê xe máy điện do cửa hàng báo khi liên hệ, nên hãy nhắn qua [liên hệ](/lien-he/) kèm quãng đường dự định.
+Khi [hỏi giá thuê xe điện](/bang-gia-xe-dien/), cần xác nhận loại sạc, nơi được phép sạc và cách xử lý khi pin yếu. Nếu khách sạn không có chỗ sạc, đừng mặc định mọi trạm công cộng đều dùng được với chiếc xe của bạn.
 
-Muốn phương tiện nhẹ hơn, xem [Xe đạp điện](/xe-may/xe-dap-dien/). Muốn đặt cạnh xe xăng, xem [So sánh khi thuê xe máy](/xe-may/so-sanh-xe/).
+Trước lúc trả, đối chiếu mức pin đã thỏa thuận, dây sạc và phụ kiện. Nếu chỉ đi chặng rất ngắn, bạn có thể cân nhắc [xe đạp điện](/xe-may/xe-dap-dien/) theo tuyến đường và khả năng gửi xe.

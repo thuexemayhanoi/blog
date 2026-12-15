@@ -1,7 +1,7 @@
 ---
 layout: topic
 title: "Hỏi đáp về giá - Hỏi đáp thuê xe máy"
-seo_title: "Hỏi đáp giá thuê xe máy: cách tính và khoản phát sinh"
+seo_title: "Hỏi đáp tiền thuê xe máy, ngày lẻ và phụ phí"
 description: "Giải đáp cách tính tiền theo giờ, ngày, tuần, tháng, giá cuối tuần và dịp lễ, giá đã gồm mũ hay xăng chưa, đếm ngày khi trả muộn, gia hạn và báo giá bị lệch."
 lang: vi
 permalink: /hoi-dap/hoi-dap-gia/
@@ -15,4 +15,6 @@ Bảng giá nhìn thì gọn, nhưng đến lúc định thuê, người ta thư
 
 Nhiều bài đi vào chi tiết đời thường, như đếm ngày khi trả xe muộn, gia hạn từng ngày, xe nằm yên vì mưa, hay báo giá lúc nhắn tin khác lúc nhận xe. Lời khuyên chung: hỏi rõ từng khoản và nhờ cửa hàng nhắn lại bằng chữ để cùng đối chiếu.
 
-Hub này hợp nếu bạn đang so sánh các gói thuê. Mức giá cụ thể luôn xem ở [bảng giá](/bang-gia/) hoặc hỏi qua [trang liên hệ](/lien-he/). Chuyện giấy tờ và tiền cọc khi nhận xe nằm bên [hỏi đáp thủ tục](/hoi-dap/hoi-dap-thu-tuc/).
+Nguyễn Tú tính một ngày thuê theo 24 giờ từ lúc nhận xe. Nếu bạn lấy xe vào chiều hôm trước và trả sáng hôm sau thì vẫn nằm trong ngày thuê đầu tiên. Xem thêm [cách tính khi trả xe muộn](/bang-gia/) để dự trù chi phí.
+
+Nếu chỉ thuê một buổi, mức tối thiểu vẫn là một ngày. Với [xe tay ga 50cc](/bang-gia-xe-50cc/), hãy hỏi giá tuần hoặc tháng theo lịch thực tế.

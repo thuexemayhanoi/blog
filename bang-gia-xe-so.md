@@ -1,8 +1,9 @@
 ---
 layout: page
-title: "Bảng giá xe số - Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Bảng giá thuê xe số"
-description: "Giá thuê xe số tại Hà Nội theo ngày, tuần và tháng. Honda Wave và các mẫu xe số phổ biến khác từ Nguyễn Tú."
+title: "Thuê xe số Honda Wave tại Hà Nội"
+seo_title: "Thuê xe số Hà Nội, giá Honda Wave và tiền cọc"
+description: "Xem giá thuê Honda Wave tại Hà Nội theo ngày, tuần và tháng, tiền cọc và giấy tờ cần mang. So sánh xe số với xe ga trước khi hẹn nhận tại Long Biên."
+rental_category: "Xe số"
 lang: vi
 translation_key: xe-so
 permalink: /bang-gia-xe-so/
@@ -16,22 +17,16 @@ image_height: 630
 {% assign pricing = site.data.pricing %}
 {% assign business = site.data.business %}
 
-## Bảng giá thuê xe số tại Hà Nội
+## Honda Wave giá bao nhiêu một ngày?
 
-Xe số có hộp số nhiều cấp, người lái chuyển số bằng cần số ở chân. Các mẫu phổ biến như Honda Wave sử dụng ly hợp tự động, không có tay côn để bóp; xe côn tay là nhóm khác. Xe số quen thuộc tại Việt Nam nhờ khả năng tiết kiệm nhiên liệu, độ bền và chi phí thuê hợp lý. Nếu bạn đã quen lái xe số, đây là lựa chọn kinh tế cho hầu hết nhu cầu di chuyển tại Hà Nội.
-
-Trang này cập nhật bảng giá tham khảo cho xe số tại Nguyễn Tú, cùng những lưu ý để bạn quyết định xe số có phù hợp với chuyến đi của mình hay không.
-
-## Giá thuê xe số
-
-Mức giá tham khảo hiện hành:
-
-- Honda Wave: 150.000đ/ngày, 700.000đ/tuần, 900.000 – 1.200.000đ/tháng
-- Giá thực tế theo mẫu xe, tình trạng xe và thời gian thuê được xác nhận trực tiếp trước khi đặt xe.
+{% assign wave = pricing.vehicles | where: "id", "honda-wave" | first %}
+Giá tham khảo cho Honda Wave là **{% include vnd.html n=wave.rates.day.min %}đ/ngày**. Nếu quen dùng cần số chân và thường đi một mình, bạn có thể so tiền thuê cả tuần với số ngày thực sự cần xe trong bảng dưới đây.
 
 {% include pricing-rate-table.html category="Xe số" title="Bảng giá Xe số" %}
 
 Đây là giá tham khảo. Giá thực tế, tình trạng xe, tiền đặt cọc và chi phí giao nhận cần được xác nhận trực tiếp với Nguyễn Tú trước khi đặt xe.
+
+{% include rental-contact.html %}
 
 ## Ưu điểm của xe số
 
@@ -52,7 +47,9 @@ Xe số phù hợp với:
 - Người thường di chuyển quãng đường trung bình và xa trong ngày.
 - Người cần xe bền, ít lo hỏng vặt trong chuyến đi dài.
 
-Nếu bạn chưa từng lái xe số, đặc biệt là khách nước ngoài mới đến Việt Nam, hãy cân nhắc [xe tay ga]({{ '/bang-gia-xe-ga/' | relative_url }}) hoặc [xe 50cc]({{ '/bang-gia-xe-50cc/' | relative_url }}) vì hai nhóm này dễ điều khiển hơn cho người mới.
+Nếu chưa quen chuyển số, bạn có thể tham khảo [các mẫu xe tay ga](/bang-gia-xe-ga/) và thử vị trí tay phanh khi nhận xe.
+
+Với chặng ngắn trong phố, hãy cân nhắc [điều kiện thuê xe 50cc](/bang-gia-xe-50cc/) và quãng đường bạn định đi.
 
 ## Xe số và xe ga: nên chọn loại nào?
 
@@ -61,7 +58,9 @@ Hai nhóm xe này phục vụ các nhu cầu khác nhau:
 - **Xe số** tiết kiệm xăng hơn, giá thuê thấp hơn, phù hợp người quen tay lái và chuyến đi dài.
 - **Xe ga** dễ lái hơn, không cần phối hợp côn số, tư thế ngồi thoải mái hơn, phù hợp người mới và di chuyển trong phố.
 
-Nếu bạn vẫn phân vân, bài viết [Xe số, xe ga hay xe 50cc: nên chọn loại nào?]({{ '/chia sẻ/2026/09/13/xe-so-xe-ga-hay-xe-50cc-nen-chon-loai-nao/' | relative_url }}) trên blog của chúng tôi so sánh chi tiết ba nhóm xe này. Bạn cũng nên đọc [thủ tục khi thuê xe máy]({{ '/thue-xe/thu-tuc/' | relative_url }}), cẩm nang [Honda Wave]({{ '/xe-may/honda-wave/' | relative_url }}) và [kiến thức chung về xe số]({{ '/xe-may/xe-so/' | relative_url }}) trước khi quyết định.
+Bạn có thể [so sánh xe số, xe ga và xe 50cc](/xe-may/so-sanh-xe/) theo sức kéo, thao tác lái và tổng tiền phải chuẩn bị.
+
+Khi đã chọn được loại xe, xem [giấy tờ cần mang khi nhận xe](/thue-xe/thu-tuc/).
 
 ## Honda Wave: mẫu xe số tiêu biểu
 
@@ -72,7 +71,7 @@ Honda Wave là mẫu xe số quen thuộc nhất tại Việt Nam, xuất hiện
 - **Dễ tìm phụ tùng:** hệ thống sửa chữa rộng khắp, không lo kẹt xe khi có sự cố.
 - **Chở được hai người thoải mái:** khung xe và yên xe rộng rãi cho nhu cầu đi đôi.
 
-Mức giá tham khảo 150.000đ/ngày, 700.000đ/tuần và 900.000 – 1.200.000đ/tháng. Tình trạng xe cụ thể được xác nhận khi bạn liên hệ đặt xe.
+Trước khi hẹn lấy xe, hỏi phiên bản, loại phanh, chiều cao yên và [những điểm cần thử trên Honda Wave](/xe-may/honda-wave/).
 
 {% include photo-gallery.html set='xe-so' caption='Xe số tại cửa hàng Nguyễn Tú: Honda Wave, Super Cub. Ảnh thật, biển số đã được làm mờ.' %}
 
@@ -80,13 +79,13 @@ Mức giá tham khảo 150.000đ/ngày, 700.000đ/tuần và 900.000 – 1.200.0
 
 1. **Liên hệ:** Gọi điện, Zalo hoặc WhatsApp để hỏi các mẫu xe số đang sẵn có.
 2. **Xác nhận giá:** Chốt mức giá theo ngày, tuần hoặc tháng cùng tiền đặt cọc.
-3. **Chuẩn bị giấy tờ:** Xuất trình chứng minh nhân dân, căn cước công dân hoặc hộ chiếu; kèm giấy phép lái xe phù hợp.
+3. **Chuẩn bị giấy tờ:** Xuất trình thẻ căn cước hoặc căn cước công dân còn hiệu lực hoặc hộ chiếu; kèm giấy phép lái xe phù hợp.
 4. **Nhận xe:** Đến địa chỉ ở Long Biên nhận xe hoặc thỏa thuận giao xe trong khu vực phục vụ, trong giờ hoạt động 09:00 – 21:00.
 5. **Trả xe:** Trả xe đúng giờ đã hẹn; tiền đặt cọc được hoàn trả theo điều khoản hợp đồng sau khi bàn giao xe.
 
 ## Tiền đặt cọc và các khoản cần xác nhận
 
-Tiền đặt cọc tham khảo từ 2.000.000đ đến 5.000.000đ tùy từng loại xe. Trước khi đặt xe, hãy xác nhận với Nguyễn Tú:
+Tiền đặt cọc tham khảo của Honda Wave là {% include vnd-range.html min=wave.deposit.min max=wave.deposit.max %}. Trước khi đặt xe, hãy xác nhận với Nguyễn Tú:
 
 - Mức giá hiện hành của mẫu xe bạn chọn
 - Mức tiền đặt cọc và điều kiện hoàn trả
@@ -99,7 +98,7 @@ Không giao xe máy ngoài giờ hoạt động. Thời gian và chi phí giao n
 
 - **Kiểm tra xe trước khi nhận:** đèn, còi, phanh, lốp, mức xăng và các vết trầy sẵn có.
 - **Số 1 khi khởi hành:** khởi đầu ở số thấp để tránh chết máy, đặc biệt khi chở nặng.
-- **Chạy đúng làn:** giao thông Hà Nội đông, hãy giữ làn bên phải và quan sát gương.
+- **Chạy đúng làn.** Theo biển báo và vạch kẻ đường, quan sát phía sau trước khi chuyển hướng.
 - **Giữ khoảng cách:** tránh bám sát quá gần xe phía trước để có thời gian phản ứng.
 - **Đội mũ bảo hiểm:** bắt buộc theo luật giao thông Việt Nam; mũ bảo hiểm đi kèm xe khi nhận.
 - **Trả xe đúng giờ:** nếu cần gia hạn hoặc trả muộn, hãy liên hệ Nguyễn Tú trước giờ hẹn để xác nhận thời gian mới và chi phí phát sinh (nếu có) theo thỏa thuận.
@@ -124,7 +123,7 @@ Nếu bạn chưa từng lái xe số, thao tác sang số bằng chân và phan
 
 ### Giá thuê xe số theo tuần và tháng là bao nhiêu?
 
-Theo bảng giá tham khảo, Honda Wave có giá 700.000đ/tuần và 900.000 – 1.200.000đ/tháng. Mức giá thực tế thay đổi theo mẫu xe và thời điểm, vui lòng liên hệ trực tiếp để nhận báo giá chính xác.
+Có giá tuần và tháng cho Honda Wave. Xem [bảng tính theo số ngày sử dụng](/bang-gia/#tinh-gia) rồi xác nhận báo giá cho lịch cụ thể.
 
 ### Xe số có tiêu hao xăng nhiều không?
 

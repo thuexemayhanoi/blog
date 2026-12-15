@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Blog - Thuê Xe Máy Hà Nội Nguyễn Tú"
-seo_title: "Tất cả bài viết cẩm nang xe máy"
-description: "Các bài viết mới nhất về thuê xe máy ở Hà Nội: kinh nghiệm, cung đường du lịch, kỹ năng lái xe và hướng dẫn từ Nguyễn Tú."
+title: "Cẩm nang thuê xe máy và đi lại tại Hà Nội"
+seo_title: "Cẩm nang thuê xe máy và đi lại ở Hà Nội"
+description: "Tìm bài viết về thuê xe máy tại Hà Nội theo nhu cầu, từ chọn mẫu xe và kiểm tra giấy tờ đến dự trù chi phí, tìm nơi gửi xe và lên lịch đi chơi trong phố."
 lang: vi
 translation_key: blog
 permalink: /bai-viet/
@@ -115,11 +115,11 @@ Nếu bạn không có thời gian đọc nhiều, đây là những điều cơ
 2. Các nhóm xe cho thuê: xe số, xe tay ga, xe 50cc, xe máy điện và xe đạp điện.
 3. Hình thức thuê: theo ngày, tuần hoặc tháng; tối thiểu 1 ngày.
 4. Tiền đặt cọc tham khảo: 2.000.000 – 5.000.000đ tùy loại xe.
-5. Giấy tờ: CMND/CCCD hoặc hộ chiếu; giấy phép lái xe phù hợp với xe trên 50cc.
+5. Giấy tờ: thẻ căn cước hoặc căn cước công dân còn hiệu lực hoặc hộ chiếu; giấy phép lái xe phù hợp với xe trên 50cc.
 6. Giao xe tận nơi trong khu vực phục vụ, trong giờ hoạt động; chi phí giao nhận xác nhận trước khi đặt.
-7. Bảo hiểm do người thuê tự mua; Nguyễn Tú không cung cấp bảo hiểm.
+7. Giá thuê không bao gồm bảo hiểm tai nạn hoặc vật chất tự nguyện. Khi nhận xe, bạn nên đối chiếu chứng nhận bảo hiểm trách nhiệm dân sự bắt buộc với biển số xe.
 
-Chi tiết từng mục có trong [giới thiệu]({{ '/gioi-thieu/' | relative_url }}) và [bảng giá]({{ '/bang-gia/' | relative_url }}).
+Xem [hướng dẫn chọn và đặt xe tại Hà Nội](/thue-xe/) để đối chiếu giấy tờ, chi phí và cách nhận xe.
 
 ## Cách sử dụng thông tin trong blog
 
@@ -138,10 +138,10 @@ Trước khi đặt xe, hãy dành vài phút chuẩn bị những thông tin sa
 - Thời gian thuê cụ thể: ngày nhận xe, ngày trả xe.
 - Loại xe bạn muốn: xe số, xe ga, xe 50cc hay xe điện.
 - Địa điểm nhận xe: đến trực tiếp Long Biên hay yêu cầu giao xe.
-- Giấy tờ: CMND/CCCD hoặc hộ chiếu, và giấy phép lái xe nếu thuê xe trên 50cc.
+- Giấy tờ: thẻ căn cước hoặc căn cước công dân còn hiệu lực hoặc hộ chiếu, và giấy phép lái xe nếu thuê xe trên 50cc.
 - Câu hỏi về giá, đặt cọc và giao nhận để xác nhận trước khi chốt.
 
-Sau khi đọc xong các bài viết phù hợp, bạn có thể ước tính chi phí qua công cụ tính giá tại trang [bảng giá]({{ '/bang-gia/' | relative_url }}), hoặc đọc thêm [kinh nghiệm thuê xe máy tại Hà Nội]({{ '/kinh-nghiem/' | relative_url }}) nếu đây là lần đầu bạn thuê xe tại Việt Nam.
+Khi đã có lịch trình, bạn có thể [tính tiền thuê theo số ngày](/bang-gia/#tinh-gia) và kiểm tra khoản cọc cần mang.
 
 ## Bạn cần thuê xe máy?
 
