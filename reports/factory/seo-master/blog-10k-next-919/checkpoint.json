@@ -1,0 +1,216 @@
+{
+  "status": "EDITORIAL_QUEUE_PREPARED",
+  "main_snapshot": "53398428917ac9a6773af9dde0a6cc7dab7772b7",
+  "source_audit_commit": "b53e4029e11fff9da66bc637ee1dae2dd45d7366",
+  "source_audit_pr": 239,
+  "queue_path": "data/source/BLOG-10K-NEXT-919.csv",
+  "queue_sha256": "44505d841e21228a97d38b32dc7a4ed8b25448bf145d4906219a143cb12db7af",
+  "queued_for_review": 919,
+  "review_status_counts": {
+    "READY_RECHECK": 2,
+    "PENDING_QA": 917
+  },
+  "priority_counts": {
+    "EXISTING_BRIEF": 2,
+    "RENTAL_CONVERSION": 134,
+    "HANOI_LOCAL": 23,
+    "RENTAL_AND_VEHICLE_SUPPORT": 383,
+    "OTHER_SUPPORT": 377
+  },
+  "current_exact_matrix_or_ledger_collisions": 0,
+  "existing_factory_planned": 10,
+  "new_factory_planned": 0,
+  "refill_thresholds": {
+    "min_ready_queue": 100,
+    "refill_target": 300
+  },
+  "factory_ledger": {
+    "staged": 0,
+    "materialized": 5564
+  },
+  "brief_preflight": {
+    "code_only_verification": {
+      "blog10k-20261129-0039": "G1_G9_PASS",
+      "blog10k-20261129-0128": "G1_G9_PASS"
+    },
+    "combined_gate_exit": 0,
+    "next_check": "Revalidate source evidence and do a final editorial check on the two existing briefs against current posts before refill."
+  },
+  "batch_size_max": 50,
+  "first_batch": "NEXT-01",
+  "next_review_order": 1,
+  "next_source_id": "blog10k-20261129-0039",
+  "batch_log": [
+    {
+      "batch": "NEXT-01",
+      "rows": 50,
+      "first_order": 1,
+      "last_order": 50,
+      "first_id": "blog10k-20261129-0039",
+      "last_id": "TDE-1028",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-02",
+      "rows": 50,
+      "first_order": 51,
+      "last_order": 100,
+      "first_id": "TDE-1031",
+      "last_id": "TDE-2270",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-03",
+      "rows": 50,
+      "first_order": 101,
+      "last_order": 150,
+      "first_id": "TDE-2296",
+      "last_id": "TDE-0277",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-04",
+      "rows": 50,
+      "first_order": 151,
+      "last_order": 200,
+      "first_id": "TDE-0295",
+      "last_id": "TDE-0380",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-05",
+      "rows": 50,
+      "first_order": 201,
+      "last_order": 250,
+      "first_id": "TDE-0415",
+      "last_id": "TDE-0742",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-06",
+      "rows": 50,
+      "first_order": 251,
+      "last_order": 300,
+      "first_id": "TDE-0759",
+      "last_id": "TDE-1146",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-07",
+      "rows": 50,
+      "first_order": 301,
+      "last_order": 350,
+      "first_id": "TDE-1159",
+      "last_id": "TDE-1545",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-08",
+      "rows": 50,
+      "first_order": 351,
+      "last_order": 400,
+      "first_id": "TDE-1552",
+      "last_id": "TDE-1994",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-09",
+      "rows": 50,
+      "first_order": 401,
+      "last_order": 450,
+      "first_id": "TDE-2008",
+      "last_id": "TDE-2582",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-10",
+      "rows": 50,
+      "first_order": 451,
+      "last_order": 500,
+      "first_id": "TDE-2583",
+      "last_id": "TDE-3110",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-11",
+      "rows": 50,
+      "first_order": 501,
+      "last_order": 550,
+      "first_id": "TDE-3118",
+      "last_id": "TDE-0098",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-12",
+      "rows": 50,
+      "first_order": 551,
+      "last_order": 600,
+      "first_id": "TDE-0099",
+      "last_id": "TDE-0432",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-13",
+      "rows": 50,
+      "first_order": 601,
+      "last_order": 650,
+      "first_id": "TDE-0437",
+      "last_id": "TDE-0813",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-14",
+      "rows": 50,
+      "first_order": 651,
+      "last_order": 700,
+      "first_id": "TDE-0827",
+      "last_id": "TDE-1174",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-15",
+      "rows": 50,
+      "first_order": 701,
+      "last_order": 750,
+      "first_id": "TDE-1192",
+      "last_id": "TDE-1627",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-16",
+      "rows": 50,
+      "first_order": 751,
+      "last_order": 800,
+      "first_id": "TDE-1646",
+      "last_id": "TDE-2119",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-17",
+      "rows": 50,
+      "first_order": 801,
+      "last_order": 850,
+      "first_id": "TDE-2121",
+      "last_id": "TDE-2566",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-18",
+      "rows": 50,
+      "first_order": 851,
+      "last_order": 900,
+      "first_id": "TDE-2575",
+      "last_id": "TDE-3122",
+      "status": "QUEUED_FOR_REVIEW"
+    },
+    {
+      "batch": "NEXT-19",
+      "rows": 19,
+      "first_order": 901,
+      "last_order": 919,
+      "first_id": "TDE-3124",
+      "last_id": "TDE-3449",
+      "status": "QUEUED_FOR_REVIEW"
+    }
+  ]
+}
