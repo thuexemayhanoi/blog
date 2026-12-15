@@ -46,7 +46,7 @@ Ba nhầm lẫn hay gặp nhất:
 2. **Coi mức thấp là mức chắc chắn.** Đầu dưới của khoảng là một khả năng, không phải lời hứa. Nếu ngân sách sát, đừng lấy mức thấp làm mốc duy nhất.
 3. **Coi khoảng là biên độ để mặc cả.** Khoảng giá phản ánh khác biệt giữa các trường hợp thuê, không phải lời mời trả giá xuống đầu dưới.
 
-Nếu bạn thường nghe giá qua lời nói, kiểu "tám trăm đến một triệu", bài [đọc giá thuê xe máy bằng tiếng Việt](/thue-xe/2026/10/11/oc-gia-thue-xe-may-bang-tieng-viet-150k-1tr8-mot-tram-ruoi-la-bao-nhieu/) giải thích kỹ các cách nói tắt quen thuộc ở Hà Nội.
+Nếu bạn thường nghe giá qua lời nói, kiểu "tám trăm đến một triệu", bài [đọc giá thuê xe máy bằng tiếng Việt](/thue-xe/2026/10/11/doc-gia-thue-xe-may-bang-tieng-viet-150k-1tr8-mot-tram-ruoi-la-bao-nhieu/) giải thích kỹ các cách nói tắt quen thuộc ở Hà Nội.
 
 ## Vì sao giá thuê xe có hai mức cho cùng một gói
 
