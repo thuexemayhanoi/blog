@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 458
   size: 12
-  total: 5486
+  total: 5496
 chia-se:
   pages: 10
   size: 12
@@ -109,9 +109,9 @@ topic:
     size: 24
     total: 119
   ky-nang_cho-do-va-hanh-ly:
-    pages: 6
+    pages: 7
     size: 24
-    total: 141
+    total: 149
   ky-nang_ky-nang-lai-co-ban:
     pages: 9
     size: 24
@@ -127,7 +127,7 @@ topic:
   ky-nang_thoi-tiet-va-duong-sa:
     pages: 8
     size: 24
-    total: 169
+    total: 171
   ky-nang_tinh-huong-giao-thong:
     pages: 10
     size: 24
