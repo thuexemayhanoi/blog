@@ -1,108 +1,8 @@
 {
   "active": false,
-  "updated_at": "2026-12-18T12:53:41+00:00",
+  "updated_at": "2026-12-18T12:57:56+00:00",
   "pending": null,
   "history": [
-    {
-      "article_id": "BLG-07250",
-      "started_at": "2026-12-17T10:14:47+00:00",
-      "source": "_drafts/2026-12-17-qua-ham-doc-cong-co-guong-cau-dung-hinh-phan-chieu-de-cho-nhau-o-diem-nao.md",
-      "destination": "_posts/2026-12-17-qua-ham-doc-cong-co-guong-cau-dung-hinh-phan-chieu-de-cho-nhau-o-diem-nao.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:14:47+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07251",
-      "started_at": "2026-12-17T10:14:47+00:00",
-      "source": "_drafts/2026-12-17-ranh-thoat-nuoc-lo-sat-mep-pho-chon-cho-dung-hay-di-tiep-the-nao-khi-phai-nhuong.md",
-      "destination": "_posts/2026-12-17-ranh-thoat-nuoc-lo-sat-mep-pho-chon-cho-dung-hay-di-tiep-the-nao-khi-phai-nhuong.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:14:47+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07252",
-      "started_at": "2026-12-17T10:15:08+00:00",
-      "source": "_drafts/2026-12-17-gap-o-to-lui-khoi-gara-tren-doc-hep-giu-diem-cho-xe-may-o-dau.md",
-      "destination": "_posts/2026-12-17-gap-o-to-lui-khoi-gara-tren-doc-hep-giu-diem-cho-xe-may-o-dau.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:15:08+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07253",
-      "started_at": "2026-12-17T10:15:08+00:00",
-      "source": "_drafts/2026-12-17-o-to-tai-che-tam-nhin-o-dau-ngo-khi-nao-nen-giu-xe-doi-nguoi-phia-truoc-di-khoi.md",
-      "destination": "_posts/2026-12-17-o-to-tai-che-tam-nhin-o-dau-ngo-khi-nao-nen-giu-xe-doi-nguoi-phia-truoc-di-khoi.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:15:08+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07254",
-      "started_at": "2026-12-17T10:15:28+00:00",
-      "source": "_drafts/2026-12-17-doan-nguoi-di-bo-bang-ngang-loi-ra-bai-giu-xe-o-dau-de-luong-di-duoc-thong.md",
-      "destination": "_posts/2026-12-17-doan-nguoi-di-bo-bang-ngang-loi-ra-bai-giu-xe-o-dau-de-luong-di-duoc-thong.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:15:29+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07255",
-      "started_at": "2026-12-17T10:15:29+00:00",
-      "source": "_drafts/2026-12-17-nhan-vien-bai-ra-hieu-dat-tiep-nhung-doan-sau-toi-dung-o-dau-de-hoi-lai.md",
-      "destination": "_posts/2026-12-17-nhan-vien-bai-ra-hieu-dat-tiep-nhung-doan-sau-toi-dung-o-dau-de-hoi-lai.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:15:29+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07256",
-      "started_at": "2026-12-17T10:15:49+00:00",
-      "source": "_drafts/2026-12-17-gap-diem-lam-viec-co-xe-don-nguoi-can-loi-rong-chon-cho-cho-xe-may-ra-sao.md",
-      "destination": "_posts/2026-12-17-gap-diem-lam-viec-co-xe-don-nguoi-can-loi-rong-chon-cho-cho-xe-may-ra-sao.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:15:49+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07257",
-      "started_at": "2026-12-17T10:15:49+00:00",
-      "source": "_drafts/2026-12-17-cua-nang-cua-ham-con-dang-len-nhin-dau-nao-truoc-khi-dat-xe-di-qua.md",
-      "destination": "_posts/2026-12-17-cua-nang-cua-ham-con-dang-len-nhin-dau-nao-truoc-khi-dat-xe-di-qua.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:15:50+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07258",
-      "started_at": "2026-12-17T10:16:10+00:00",
-      "source": "_drafts/2026-12-17-duong-co-vet-cat-hoac-soi-moi-do-lay-thong-tin-nao-de-chon-vong-tranh.md",
-      "destination": "_posts/2026-12-17-duong-co-vet-cat-hoac-soi-moi-do-lay-thong-tin-nao-de-chon-vong-tranh.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:16:10+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
-    {
-      "article_id": "BLG-07259",
-      "started_at": "2026-12-17T10:16:10+00:00",
-      "source": "_drafts/2026-12-17-rao-di-dong-che-tam-nhin-o-loi-quen-chon-duong-thay-the-ngay-tu-diem-nao.md",
-      "destination": "_posts/2026-12-17-rao-di-dong-che-tam-nhin-o-loi-quen-chon-duong-thay-the-ngay-tu-diem-nao.md",
-      "result": "PUBLISHED",
-      "commit_sha": "f6b81484abac8ac7bd9fee62f38d6621ef4fa02a",
-      "finished_at": "2026-12-17T10:16:10+00:00",
-      "rollback": "revert commit promote; chạy lại generate-reports.py"
-    },
     {
       "article_id": "BLG-07260",
       "started_at": "2026-12-17T10:22:22+00:00",
@@ -501,6 +401,106 @@
       "result": "PUBLISHED",
       "commit_sha": "38cae0ec4110d34ecdaee736a240047eec2bf0b3",
       "finished_at": "2026-12-18T12:53:41+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06969",
+      "started_at": "2026-12-18T12:57:01+00:00",
+      "source": "_drafts/2026-12-18-xe-thue-dung-den-thu-sau-roi-bo-trong-cuoi-tuan-so-tra-som-voi-giu-toi-thu-hai-t.md",
+      "destination": "_posts/2026-12-18-xe-thue-dung-den-thu-sau-roi-bo-trong-cuoi-tuan-so-tra-som-voi-giu-toi-thu-hai-t.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:01+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06974",
+      "started_at": "2026-12-18T12:57:01+00:00",
+      "source": "_drafts/2026-12-18-ten-tren-don-thue-xe-mat-dau-hoac-dao-ho-ten-xin-xac-nhan-sua-truoc-ban-giao-ra.md",
+      "destination": "_posts/2026-12-18-ten-tren-don-thue-xe-mat-dau-hoac-dao-ho-ten-xin-xac-nhan-sua-truoc-ban-giao-ra.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:01+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06977",
+      "started_at": "2026-12-18T12:57:15+00:00",
+      "source": "_drafts/2026-12-18-bieu-mau-dat-xe-ghi-ngay-khac-tin-xac-nhan-hoi-nguoi-giao-theo-moc-nao.md",
+      "destination": "_posts/2026-12-18-bieu-mau-dat-xe-ghi-ngay-khac-tin-xac-nhan-hoi-nguoi-giao-theo-moc-nao.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:15+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06979",
+      "started_at": "2026-12-18T12:57:15+00:00",
+      "source": "_drafts/2026-12-18-doi-sang-xe-khac-nhung-ho-so-giao-van-mang-ma-cu-doi-chieu-giay-nao-truoc-khi-nh.md",
+      "destination": "_posts/2026-12-18-doi-sang-xe-khac-nhung-ho-so-giao-van-mang-ma-cu-doi-chieu-giay-nao-truoc-khi-nh.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:15+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06989",
+      "started_at": "2026-12-18T12:57:28+00:00",
+      "source": "_drafts/2026-12-18-cong-viec-du-kien-nghi-trua-dai-va-di-lien-tuc-chieu-chon-khung-nhan-xe-nao-tran.md",
+      "destination": "_posts/2026-12-18-cong-viec-du-kien-nghi-trua-dai-va-di-lien-tuc-chieu-chon-khung-nhan-xe-nao-tran.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:29+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-06996",
+      "started_at": "2026-12-18T12:57:29+00:00",
+      "source": "_drafts/2026-12-18-xuong-hen-kiem-vao-mot-ngay-giua-tuan-thue-co-phai-dieu-chinh-ca-gio-tra-xe.md",
+      "destination": "_posts/2026-12-18-xuong-hen-kiem-vao-mot-ngay-giua-tuan-thue-co-phai-dieu-chinh-ca-gio-tra-xe.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:29+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-07000",
+      "started_at": "2026-12-18T12:57:42+00:00",
+      "source": "_drafts/2026-12-18-mot-xe-dung-cho-nhieu-ca-can-ghi-nguoi-duoc-phep-nhan-va-ban-giao-noi-bo-ra-sao.md",
+      "destination": "_posts/2026-12-18-mot-xe-dung-cho-nhieu-ca-can-ghi-nguoi-duoc-phep-nhan-va-ban-giao-noi-bo-ra-sao.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:42+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-07001",
+      "started_at": "2026-12-18T12:57:42+00:00",
+      "source": "_drafts/2026-12-18-ba-xe-thue-theo-thang-bat-dau-ngay-khac-nhau-thiet-lap-bang-nhac-cung-doi-the-na.md",
+      "destination": "_posts/2026-12-18-ba-xe-thue-theo-thang-bat-dau-ngay-khac-nhau-thiet-lap-bang-nhac-cung-doi-the-na.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:42+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-07011",
+      "started_at": "2026-12-18T12:57:55+00:00",
+      "source": "_drafts/2026-12-18-hai-nguoi-nhan-xe-dung-ban-do-khac-nhau-dong-bo-ghim-va-chi-dan-tai-nha-nhieu-co.md",
+      "destination": "_posts/2026-12-18-hai-nguoi-nhan-xe-dung-ban-do-khac-nhau-dong-bo-ghim-va-chi-dan-tai-nha-nhieu-co.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:55+00:00",
+      "rollback": "revert commit promote; chạy lại generate-reports.py"
+    },
+    {
+      "article_id": "BLG-07018",
+      "started_at": "2026-12-18T12:57:55+00:00",
+      "source": "_drafts/2026-12-18-nguoi-di-tra-khong-mo-duoc-anh-luc-nhan-doi-chieu-tinh-trang-voi-ai-truoc-khi-ky.md",
+      "destination": "_posts/2026-12-18-nguoi-di-tra-khong-mo-duoc-anh-luc-nhan-doi-chieu-tinh-trang-voi-ai-truoc-khi-ky.md",
+      "result": "PUBLISHED",
+      "commit_sha": "bb622a090a9ce82d74bd95860fc4cb64f3548c3b",
+      "finished_at": "2026-12-18T12:57:56+00:00",
       "rollback": "revert commit promote; chạy lại generate-reports.py"
     }
   ],
