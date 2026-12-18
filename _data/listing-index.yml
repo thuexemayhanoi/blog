@@ -1,8 +1,8 @@
 # Sinh bởi scripts/factory/generate-listing-pages.py. Không sửa tay.
 kinh-nghiem:
-  pages: 461
+  pages: 462
   size: 12
-  total: 5526
+  total: 5536
 chia-se:
   pages: 10
   size: 12
@@ -177,9 +177,9 @@ topic:
     size: 24
     total: 187
   thue-xe_nhan-tra-xe:
-    pages: 9
+    pages: 10
     size: 24
-    total: 215
+    total: 217
   thue-xe_khach-quoc-te:
     pages: 7
     size: 24
@@ -187,7 +187,7 @@ topic:
   thue-xe_su-co:
     pages: 9
     size: 24
-    total: 207
+    total: 208
   thue-xe_thue-thang:
     pages: 8
     size: 24
@@ -203,11 +203,11 @@ topic:
   xe-may_xe-50cc:
     pages: 7
     size: 24
-    total: 153
+    total: 154
   xe-may_xe-dap-dien:
-    pages: 4
+    pages: 5
     size: 24
-    total: 95
+    total: 97
   xe-may_xe-dien:
     pages: 9
     size: 24
@@ -215,7 +215,7 @@ topic:
   xe-may_xe-ga:
     pages: 9
     size: 24
-    total: 214
+    total: 216
   xe-may_xu-ly-su-co-xe:
     pages: 5
     size: 24
@@ -227,11 +227,11 @@ topic:
   xe-may_xe-so:
     pages: 9
     size: 24
-    total: 195
+    total: 196
   xe-may_so-sanh-xe:
     pages: 5
     size: 24
-    total: 113
+    total: 114
   xe-may_yamaha-sirius:
     pages: 4
     size: 24
