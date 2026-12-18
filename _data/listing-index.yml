@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 463
   size: 12
-  total: 5546
+  total: 5556
 chia-se:
   pages: 10
   size: 12
@@ -47,7 +47,7 @@ topic:
   cung-duong_cung-duong-noi-thanh:
     pages: 5
     size: 24
-    total: 100
+    total: 103
   cung-duong_cung-duong-pho-bac:
     pages: 5
     size: 24
@@ -55,7 +55,7 @@ topic:
   du-lich_diem-den:
     pages: 10
     size: 24
-    total: 220
+    total: 221
   an-toan-phap-ly_giay-to:
     pages: 5
     size: 24
@@ -89,9 +89,9 @@ topic:
     size: 24
     total: 76
   du-lich_ho-tay:
-    pages: 4
+    pages: 5
     size: 24
-    total: 96
+    total: 99
   xe-may_honda-air-blade:
     pages: 5
     size: 24
@@ -151,7 +151,7 @@ topic:
   du-lich_pho-co:
     pages: 5
     size: 24
-    total: 100
+    total: 103
   an-toan-phap-ly_quy-dinh-giao-thong:
     pages: 7
     size: 24
