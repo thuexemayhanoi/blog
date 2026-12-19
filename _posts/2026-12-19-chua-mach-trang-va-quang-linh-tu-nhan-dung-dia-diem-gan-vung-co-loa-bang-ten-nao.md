@@ -45,3 +45,5 @@ Nếu đi cùng người thân đang ở Cổ Loa, gửi ghim hẹn và ảnh l�
 Bài của Hoàng thành nói về một dòng niên đại ở tam quan, được giải thích là một lần tu bổ. Nếu nhìn thấy dòng ấy qua ảnh hoặc tư liệu, ghi rõ nó gắn với hạng mục và đợt tu bổ theo văn bản. Đừng dùng năm đó cho toàn bộ ngôi chùa. Các truyền thuyết giải nghĩa tên làng có thể được ghi như lời truyền, hữu ích khi hiểu cách người dân kể về địa danh. Khi tìm đường, ưu tiên thông tin dễ xác minh như tên chùa, tam quan và hướng vào.
 
 Khi lên một buổi quanh Cổ Loa, xem thêm [cách sắp lịch tham quan Hà Nội theo những điểm gần nhau]({{ '/du-lich/' | relative_url }}). Giữ mốc quay lại lấy xe và thời gian đi bộ như hai dòng rõ ràng. Sổ tay chỉ cần ghi “chùa Mạch Tràng, tên chữ Quang Linh tự, đi vào theo …, gửi ở … đã xác nhận”. Chi tiết ấy đủ giúp người đến sau dùng cả hai tên mà vẫn tìm đúng một địa điểm.
+
+Nếu thấy biển ghi tên chữ ở sát cổng, chụp một ảnh có biển và một phần mặt đường, khi được phép. Ghim có ảnh nhận diện như vậy giúp nhóm sau tìm đúng cửa ngay cả lúc tên chùa trên ứng dụng bị rút gọn.

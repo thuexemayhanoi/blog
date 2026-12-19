@@ -32,7 +32,7 @@
     "forbidden_claims": true,
     "phone_ok": true
   },
-  "word_count": 845,
+  "word_count": 891,
   "word_target": 1200,
   "bad_routes": [],
   "cannibalization_clash": [],
@@ -47,9 +47,43 @@
   "legal": "NOT_REQUIRED",
   "critical_failure": false,
   "source_path": "_posts/2026-12-19-chua-mach-trang-va-quang-linh-tu-nhan-dung-dia-diem-gan-vung-co-loa-bang-ten-nao.md",
-  "content_sha256": "c823965595c26c8dfdbd58b944e3f92f6794f18d85e9c0d4f4aa189c96a60c47",
+  "content_sha256": "84921e1d26df572282e68ae6f58708fa217da4ab011e73a85f2a233eaeb4000e",
   "matrix_row_sha256": "6c5055794f28473a442b2c0a18cc69ebc6347cda14035a0c7c63feb3eb272928",
   "result": "PASS",
   "grade": "PASS",
-  "published_at": "2026-12-19T08:20:41+00:00"
+  "published_at": "2026-12-19T08:20:41+00:00",
+  "revision": {
+    "schema": "revision/1",
+    "kind": "content-revision",
+    "purpose": "Hoàn thiện độ dài bài hướng dẫn thuộc lô 40 bài",
+    "reason": "Bổ sung cách nhận diện biển tên cho bài BLG-07208 để phần nội dung hiển thị vượt 800 từ.",
+    "approval_ref": "Yêu cầu lô hướng dẫn 800–1.200 từ và ủy quyền xuất bản, chỉnh SEO trực tiếp trên /blog trong cuộc trò chuyện",
+    "batch_id": "revise-20261219-blg07208-do-dai-01",
+    "revised_at": "2026-12-19T08:40:27+00:00",
+    "previous_evidence_sha256": "4bb79fa4cf50630ac62dfb8189eca40245bc9ed100d5f0ea6c70c9f9d2782b33",
+    "previous_content_sha256": "c823965595c26c8dfdbd58b944e3f92f6794f18d85e9c0d4f4aa189c96a60c47",
+    "previous_matrix_row_sha256": "6c5055794f28473a442b2c0a18cc69ebc6347cda14035a0c7c63feb3eb272928",
+    "new_content_sha256": "84921e1d26df572282e68ae6f58708fa217da4ab011e73a85f2a233eaeb4000e",
+    "edit_count": 1,
+    "edits_sha256": "16a85ed82a47c9eebcc82e030822e19c3e90b1fc1f534492f1ae7b34f2628a6b",
+    "chars_changed": 360,
+    "previous_scores": {
+      "quality": 100,
+      "seo": 85,
+      "grade": "PASS"
+    },
+    "base": "INTACT",
+    "scorer": "operator-qa-deterministic-v1",
+    "thresholds": {
+      "quality_min": 75,
+      "seo_min": 70
+    },
+    "tool": "scripts/factory/revise-published.py",
+    "tool_commit": "d1e3db028a647f91d0b6cf176ad79234255fc193",
+    "tool_sha256": "599380ad1b60204477cbdcbf9663a294d5a3c7e338c7074ebeb40d04b6f98c29",
+    "scorer_code_sha256": "6455431545f463412d5aa015ce327d983e3b29a0a7c33716028920c374f8f81a",
+    "business_facts_sha256": "261d7de1abefdb3c2862278e0e3c712d8e103cd0bf40cc2bceeecbcaef9f1b1d",
+    "taxonomy_sha256": "c541bcb4d74c31cfd0d4892b7b410ce04cb43afe91d6772bb09154eb9a6d9156",
+    "note": "scored_at/published_at o cap tren giu moc lich su goc (watchdog doc chung nhu tin hieu hoat dong); noi dung da duoc sua theo danh sach sua co sha256 nay, cham diem doc lap luc revised_at"
+  }
 }

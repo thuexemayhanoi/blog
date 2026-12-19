@@ -68,9 +68,10 @@
    "revise-20261204-seo-legal-a",
    "revise-20261204-seo-legal-b",
    "revise-20261204-seo-legal-c",
-   "revise-20261204-seo-o4"
+   "revise-20261204-seo-o4",
+   "revise-20261219-blg07208-do-dai-01"
   ],
-  "count": 818
+  "count": 819
  },
  "posts": {
   "BLG-00484": {
@@ -2526,6 +2527,9 @@
   },
   "BLG-06204": {
    "modified": "2026-12-04T15:36:09+07:00"
+  },
+  "BLG-07208": {
+   "modified": "2026-12-19T15:40:27+07:00"
   }
  }
 }
