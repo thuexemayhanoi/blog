@@ -2,73 +2,73 @@
   "schema_version": "2",
   "mode": "new",
   "queue": [
-    "BLG-07151",
-    "BLG-07152",
-    "BLG-07153",
-    "BLG-07154",
-    "BLG-07155",
-    "BLG-07156",
-    "BLG-07157",
-    "BLG-07158",
-    "BLG-07159",
-    "BLG-07160"
+    "BLG-07135",
+    "BLG-07136",
+    "BLG-07137",
+    "BLG-07138",
+    "BLG-07139",
+    "BLG-07140",
+    "BLG-07141",
+    "BLG-07142",
+    "BLG-07143",
+    "BLG-07144"
   ],
   "pair_size": 2,
-  "started": "2026-12-19T17:24:54Z",
-  "finished": "2026-12-19T17:26:27Z",
+  "started": "2026-12-19T17:29:44Z",
+  "finished": "2026-12-19T17:30:47Z",
   "pairs": [
     {
       "pair_index": 1,
       "ids": [
-        "BLG-07151",
-        "BLG-07152"
+        "BLG-07135",
+        "BLG-07136"
       ],
       "status": "published"
     },
     {
       "pair_index": 2,
       "ids": [
-        "BLG-07153",
-        "BLG-07154"
+        "BLG-07137",
+        "BLG-07138"
       ],
       "status": "published"
     },
     {
       "pair_index": 3,
       "ids": [
-        "BLG-07155",
-        "BLG-07156"
+        "BLG-07139",
+        "BLG-07140"
       ],
       "status": "published"
     },
     {
       "pair_index": 4,
       "ids": [
-        "BLG-07157",
-        "BLG-07158"
+        "BLG-07141",
+        "BLG-07142"
       ],
       "status": "published"
     },
     {
       "pair_index": 5,
       "ids": [
-        "BLG-07159",
-        "BLG-07160"
+        "BLG-07143",
+        "BLG-07144"
       ],
       "status": "published"
     }
   ],
   "published": [
-    "BLG-07151",
-    "BLG-07152",
-    "BLG-07153",
-    "BLG-07154",
-    "BLG-07155",
-    "BLG-07156",
-    "BLG-07157",
-    "BLG-07158",
-    "BLG-07159",
-    "BLG-07160"
+    "BLG-07135",
+    "BLG-07136",
+    "BLG-07137",
+    "BLG-07138",
+    "BLG-07139",
+    "BLG-07140",
+    "BLG-07141",
+    "BLG-07142",
+    "BLG-07143",
+    "BLG-07144"
   ],
   "recoverable": [],
   "deferred": [],
