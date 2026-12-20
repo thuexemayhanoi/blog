@@ -50858,6 +50858,24 @@
           "audience": "Người sử dụng xe máy đang xác định mẫu và việc cần kiểm",
           "location_scope": "Việt Nam",
           "word_target": 1200
+        },
+        {
+          "title": "Ký hiệu M/C, TL và TT trên lốp xe máy đọc thế nào?",
+          "intent": "Bảng tra ký hiệu thật, giải thích cách phân biệt kết cấu lốp và khả năng dùng săm theo vành và hướng dẫn hãng.",
+          "kw": "lốp xe máy gắn ký hiệu M C",
+          "kw2": [
+            "TL TT lốp xe máy",
+            "ký hiệu lốp motor"
+          ],
+          "links": [
+            "/xe-may/bao-duong-xe/",
+            "/xe-may/",
+            "/xe-may/2026/10/15/xe-so-vanh-nan-hay-vanh-duc-lop-co-sam-lop-khong-sam-va-dieu-can-biet-khi-bi-din/"
+          ],
+          "subtopic": "tech-ky-hieu-mc-tl-va-tt-tren-lop-xe-may-doc-the-nao",
+          "audience": "Người chọn xe hoặc đọc tài liệu bảo dưỡng",
+          "location_scope": "Việt Nam",
+          "word_target": 1200
         }
       ]
     },
@@ -82577,6 +82595,25 @@
           "audience": "Khách từ Hà Nội muốn chuẩn bị hành trình và nhận diện di sản miền Bắc",
           "location_scope": "Hà Nội và miền Bắc",
           "word_target": 1200
+        },
+        {
+          "title": "Phú Vinh và Chàng Sơn: lập tuyến tham quan làng nghề một ngày",
+          "intent": "Đối chiếu tuyến kết nối, thời gian dành cho xưởng và cửa ra vào theo nguồn địa phương; xác minh trải nghiệm đặt trước.",
+          "kw": "kết nối làng nghề Phú Vinh với Chàng Sơn xe máy",
+          "kw2": [
+            "cung đường làng nghề Chương Mỹ Thạch Thất",
+            "xe máy Phú Vinh Chàng Sơn"
+          ],
+          "links": [
+            "/cung-duong/cung-duong-cuoi-tuan/",
+            "/cung-duong/",
+            "/cung-duong/2026/10/11/di-lang-nghe-quat-chang-son-bang-xe-may-tu-ha-noi/",
+            "/du-lich/2026/10/13/lang-may-tre-dan-phu-vinh-o-chuong-my-bang-xe-may-di-xem-tho-dan-the-nao/"
+          ],
+          "subtopic": "local-phu-vinh-va-chang-son-lap-tuyen-tham-quan-lang-nghe-mot-ngay",
+          "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -99281,6 +99318,23 @@
           "audience": "Người đi xe máy cần xử lý tình huống an toàn ở Hà Nội",
           "location_scope": "Hà Nội",
           "word_target": 1200
+        },
+        {
+          "title": "Bãi trông xe số ở Hà Nội: tra thông tin trước khi thanh toán",
+          "intent": "Chỉ ra nguồn quản lý và đầu mối công bố, kiểm chứng định danh bãi; phân biệt nguồn chủ bãi với mã thanh toán không rõ.",
+          "kw": "hà nội tra dịch vụ công trông giữ xe số quét QR",
+          "kw2": [
+            "trông giữ xe số Hà Nội",
+            "bãi giữ xe số hóa Hà Nội"
+          ],
+          "links": [
+            "/ky-nang/gui-xe-va-giu-xe/",
+            "/ky-nang/"
+          ],
+          "subtopic": "local-bai-trong-xe-so-o-ha-noi-tra-thong-tin-truoc-khi-thanh-toan",
+          "audience": "Người đi xe hoặc tham quan tại Hà Nội",
+          "location_scope": "Hà Nội",
+          "word_target": 1200
         }
       ]
     },
@@ -107497,6 +107551,24 @@
           "subtopic": "xe-thue-cho-kiem-qua-doi-ca-tho-xin-mot-moc-phan-hoi-va-nguoi-nhan-thong-tin-the",
           "audience": "Khách đang chuẩn bị nhận và sử dụng xe máy",
           "location_scope": "Hà Nội",
+          "word_target": 1200
+        },
+        {
+          "title": "Nghi website thuê xe máy giả mạo: kiểm tra trước khi cọc",
+          "intent": "Cách đối chiếu tên miền, thông tin bên nhận tiền và dấu hiệu mạo danh; quy trình lưu bằng chứng nếu đã chuyển.",
+          "kw": "website thuê xe máy giả mạo kiểm tra tên miền",
+          "kw2": [
+            "kiểm tra website thuê xe thật",
+            "phòng tránh giả mạo đặt xe"
+          ],
+          "links": [
+            "/hoi-dap/hoi-dap-su-co/",
+            "/hoi-dap/",
+            "/thue-xe/2026/10/15/fanpage-mao-danh-tiem-thue-xe-may-o-ha-noi-doi-chieu-ten-so-dien-thoai-va-dia-ch/"
+          ],
+          "subtopic": "dig-nghi-website-thue-xe-may-gia-mao-kiem-tra-truoc-khi-coc",
+          "audience": "Người sử dụng xe hoặc dịch vụ đặt xe có tính năng số",
+          "location_scope": "Việt Nam",
           "word_target": 1200
         }
       ]

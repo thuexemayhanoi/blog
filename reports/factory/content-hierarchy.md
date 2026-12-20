@@ -27,7 +27,7 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-XE-MAY | Honda Air Blade (C-HONDA-AIR-BLADE) | 1 | 118 | 110 | /xe-may/honda-air-blade/ |
 | P-XE-MAY | Honda Click (C-HONDA-CLICK) | 1 | 88 | 100 | /xe-may/honda-click/ |
 | P-XE-MAY | Yamaha Sirius (C-YAMAHA-SIRIUS) | 0 | 88 | 100 | /xe-may/yamaha-sirius/ |
-| P-XE-MAY | Bảo dưỡng xe máy (C-BAO-DUONG) | 13 | 175 | 140 | /xe-may/bao-duong-xe/ |
+| P-XE-MAY | Bảo dưỡng xe máy (C-BAO-DUONG) | 13 | 176 | 140 | /xe-may/bao-duong-xe/ |
 | P-PHAP-LY | Giấy phép lái xe (C-GPLX) | 2 | 144 | 150 | /an-toan-phap-ly/giay-phep-lai-xe/ |
 | P-PHAP-LY | Bảo hiểm xe máy (C-BAO-HIEM) | 10 | 119 | 130 | /an-toan-phap-ly/bao-hiem/ |
 | P-PHAP-LY | Nồng độ cồn (C-NOI-DO-CONG) | 2 | 90 | 120 | /an-toan-phap-ly/noi-do-cong/ |
@@ -42,7 +42,7 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-DU-LICH | Long Biên & Gia Lâm (C-LONG-BIEN) | 0 | 115 | 110 | /du-lich/long-bien/ |
 | P-DU-LICH | Ngoại thành Hà Nội (C-NGOAI-THANH) | 1 | 146 | 110 | /du-lich/ngoai-thanh/ |
 | P-CUNG-DUONG | Cung đường nội thành (C-CD-NOI-THANH) | 1 | 103 | 100 | /cung-duong/cung-duong-noi-thanh/ |
-| P-CUNG-DUONG | Cung đường cuối tuần (C-CD-CUOI-TUAN) | 10 | 164 | 130 | /cung-duong/cung-duong-cuoi-tuan/ |
+| P-CUNG-DUONG | Cung đường cuối tuần (C-CD-CUOI-TUAN) | 10 | 165 | 130 | /cung-duong/cung-duong-cuoi-tuan/ |
 | P-CUNG-DUONG | Mai Châu (C-CD-MAI-CHAU) | 0 | 58 | 80 | /cung-duong/mai-chau/ |
 | P-CUNG-DUONG | Mộc Châu (C-CD-MOC-CHAU) | 0 | 68 | 80 | /cung-duong/moc-chau/ |
 | P-CUNG-DUONG | Hà Giang (C-CD-HA-GIANG) | 0 | 64 | 80 | /cung-duong/ha-giang/ |
@@ -51,13 +51,13 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 | P-KY-NANG | Tình huống giao thông (C-KY-NANG-TINH-HUONG) | 97 | 142 | 180 | /ky-nang/tinh-huong-giao-thong/ |
 | P-KY-NANG | Thời tiết & đường sá (C-KY-NANG-THOI-TIET) | 41 | 130 | 150 | /ky-nang/thoi-tiet-va-duong-sa/ |
 | P-KY-NANG | Chở đồ & hành lý (C-KY-NANG-CHO-DO) | 23 | 127 | 130 | /ky-nang/cho-do-va-hanh-ly/ |
-| P-KY-NANG | Gửi xe & giữ xe (C-KY-NANG-GUI-XE) | 19 | 125 | 120 | /ky-nang/gui-xe-va-giu-xe/ |
+| P-KY-NANG | Gửi xe & giữ xe (C-KY-NANG-GUI-XE) | 19 | 126 | 120 | /ky-nang/gui-xe-va-giu-xe/ |
 | P-KY-NANG | Sức khỏe khi lái xe (C-KY-NANG-SUC-KHOE) | 24 | 91 | 110 | /ky-nang/suc-khoe-khi-lai-xe/ |
 | P-HOI-DAP | Hỏi đáp về giá (C-HD-GIA) | 0 | 61 | 90 | /hoi-dap/hoi-dap-gia/ |
 | P-HOI-DAP | Hỏi đáp thủ tục (C-HD-THU-TUC) | 0 | 76 | 90 | /hoi-dap/hoi-dap-thu-tuc/ |
 | P-HOI-DAP | Hỏi đáp pháp lý (C-HD-PHAP-LY) | 0 | 88 | 90 | /hoi-dap/hoi-dap-phap-ly/ |
 | P-HOI-DAP | Hỏi đáp chọn xe (C-HD-CHON-XE) | 0 | 94 | 90 | /hoi-dap/hoi-dap-chon-xe/ |
-| P-HOI-DAP | Hỏi đáp sự cố (C-HD-SU-CO) | 0 | 79 | 90 | /hoi-dap/hoi-dap-su-co/ |
+| P-HOI-DAP | Hỏi đáp sự cố (C-HD-SU-CO) | 0 | 80 | 90 | /hoi-dap/hoi-dap-su-co/ |
 | P-HOI-DAP | Hỏi đáp người mới (C-HD-NGUOI-MOI) | 18 | 63 | 90 | /hoi-dap/hoi-dap-nguoi-moi/ |
 | P-THUE-XE | Thuê xe theo đối tượng (C-THUE-DOI-TUONG) | 0 | 64 | 80 | /thue-xe/thue-theo-doi-tuong/ |
 | P-THUE-XE | Thuê xe theo địa điểm (C-THUE-DIA-DIEM) | 0 | 47 | 70 | /thue-xe/thue-theo-dia-diem/ |
@@ -68,4 +68,4 @@ Matrix: PRESENT_CREATED_NEW. Bảng dưới ghi số hàng PLANNED trong matrix 
 ## Cảnh báo
 
 - REVIEW (cặp cannibalization legacy, cần đọc nội dung để xử lý): BLG-00005, BLG-00017, BLG-00018, BLG-00053, BLG-00227, BLG-00228, BLG-00410, BLG-00411, BLG-00423, BLG-00424
-- Matrix TẠO MỚI có 6880 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
+- Matrix TẠO MỚI có 6884 hàng PLANNED so với planned_target tổng 6980 trong seed taxonomy — phần thiếu đã được báo trong `reports/factory/matrix-report.md`, không đệm hàng rỗng.
