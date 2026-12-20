@@ -2,7 +2,7 @@
 kinh-nghiem:
   pages: 466
   size: 12
-  total: 5586
+  total: 5587
 chia-se:
   pages: 10
   size: 12
@@ -35,7 +35,7 @@ topic:
   cung-duong_ha-giang:
     pages: 3
     size: 24
-    total: 63
+    total: 64
   cung-duong_mai-chau:
     pages: 3
     size: 24
@@ -61,9 +61,9 @@ topic:
     size: 24
     total: 113
   an-toan-phap-ly_giay-phep-lai-xe:
-    pages: 6
+    pages: 7
     size: 24
-    total: 140
+    total: 146
   hoi-dap_hoi-dap-chon-xe:
     pages: 4
     size: 24
@@ -147,7 +147,7 @@ topic:
   an-toan-phap-ly_phat-nguoi:
     pages: 5
     size: 24
-    total: 109
+    total: 111
   du-lich_pho-co:
     pages: 5
     size: 24
@@ -155,7 +155,7 @@ topic:
   an-toan-phap-ly_quy-dinh-giao-thong:
     pages: 7
     size: 24
-    total: 153
+    total: 154
   thue-xe_dat-coc:
     pages: 5
     size: 24
